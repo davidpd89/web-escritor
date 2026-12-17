@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788412988840",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Se dirige a lectores que buscan poesía en un volumen breve de 56 páginas. Su propuesta pertenece a la lectura lírica y responde a expectativas diferentes de las de quienes prefieren una narración extensa o un argumento novelesco.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 56 páginas de poesía en castellano. Su extensión reducida y encuadernación flexible facilitan el transporte, la lectura en sesiones breves y la relectura de fragmentos seleccionados.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte el género poético con La noche a solas: 17 (La garza roja). El libro de Manuel Vivanco presenta una selección cuya cantidad de poemas figura en el título, mientras que el volumen de Alfredo Buxán ofrece una extensión total de 56 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "1f7ad5290f0b182d",
+  "origen": "chatgpt-web"
+}

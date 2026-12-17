@@ -1,0 +1,126 @@
+name: CI plan
+
+# Job ligero que decide, antes de arrancar los runners pesados, si una suite de navegador corre y con cuántos shards
+# (scripts/ci_plan.py). Lo llaman sitewide-reflow-qa, pa11y-baseline, lighthouse-ci y visual-regression-qa:
+#
+#   plan:
+#     uses: ./.github/workflows/ci-plan.yml
+#     with: {suite: reflow}
+#   pesado:
+#     needs: plan
+#     if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}   # plan caído = suite completa
+#
+# Solo descarga `scripts/` (sin blobs del resto): decide en segundos en vez de hacer un checkout de ~46.000 ficheros
+# por shard.
+
+on:
+  workflow_call:
+    inputs:
+      suite:
+        description: reflow | pa11y | lighthouse | visual | indices
+        required: true
+        type: string
+    outputs:
+      run:
+        value: ${{ jobs.plan.outputs.run }}
+      shards:
+        value: ${{ jobs.plan.outputs.shards }}
+      total:
+        value: ${{ jobs.plan.outputs.total }}
+      lane:
+        value: ${{ jobs.plan.outputs.lane }}
+      detail_budget:
+        value: ${{ jobs.plan.outputs.detail_budget }}
+      force:
+        value: ${{ jobs.plan.outputs.force }}
+      routes:
+        description: 'rutas sueltas a auditar, separadas por comas (vacío = la selección de siempre)'
+        value: ${{ jobs.plan.outputs.routes }}
+      grupos:
+        description: 'suite indices: JSON con los grupos que corren (vacío = la matriz completa por defecto)'
+        value: ${{ jobs.plan.outputs.grupos }}
+      omitidos:
+        description: 'suite indices: JSON con los grupos sin nada que comprobar'
+        value: ${{ jobs.plan.outputs.omitidos }}
+      borrador:
+        description: "'true' en una PR en borrador (ADR 0008 F2): run=false y el check obligatorio falla a propósito"
+        value: ${{ jobs.plan.outputs.borrador }}
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.borrador.outputs.run || steps.plan.outputs.run }}
+      shards: ${{ steps.plan.outputs.shards }}
+      total: ${{ steps.plan.outputs.total }}
+      lane: ${{ steps.plan.outputs.lane }}
+      detail_budget: ${{ steps.plan.outputs.detail_budget }}
+      force: ${{ steps.plan.outputs.force }}
+      routes: ${{ steps.plan.outputs.routes }}
+      grupos: ${{ steps.plan.outputs.grupos }}
+      omitidos: ${{ steps.borrador.outputs.omitidos || steps.plan.outputs.omitidos }}
+      borrador: ${{ steps.borrador.outputs.borrador || 'false' }}
+    steps:
+      # ADR 0008 F2: una PR en borrador no gasta runners pesados. Los workflows obligatorios escuchan
+      # ready_for_review, así que `gh pr ready` relanza la CI completa sobre el mismo commit. Los checks obligatorios
+      # FALLAN en borrador (no se saltan): un check saltado cuenta como superado y, al pasar a lista, el auto-merge
+      # podría fusionar antes de que arranque la CI de verdad.
+      - name: Borrador
+        id: borrador
+        if: github.event_name == 'pull_request'
+        env:
+          SUITE: ${{ inputs.suite }}
+          # Estado VIVO, no el payload (puede estar viejo: #2412, 17/12). Repo público: basta contents: read del llamador.
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          DRAFT_PAYLOAD: ${{ github.event.pull_request.draft }}
+        run: |
+          if vivo=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}" --jq .draft) && [ "$vivo" = true -o "$vivo" = false ]; then
+            echo "Estado vivo de la PR: draft=${vivo} (payload del evento: draft=${DRAFT_PAYLOAD})"
+          else
+            vivo="$DRAFT_PAYLOAD"
+            echo "::warning::La API no devolvió el estado vivo de la PR; uso el payload del evento: draft=${vivo}"
+          fi
+          [ "$vivo" = true ] || exit 0
+          echo 'PR en borrador: sin CI pesada hasta `gh pr ready` (ADR 0008 F2)'
+          { echo run=false; echo borrador=true; } >> "$GITHUB_OUTPUT"
+          # content-index-check: los tres grupos salen por `omitido`, que falla en borrador.
+          [ "$SUITE" != indices ] || echo 'omitidos=["catalogo", "paginas", "general"]' >> "$GITHUB_OUTPUT"
+
+      - name: Checkout (solo scripts, sin blobs)
+        if: steps.borrador.outputs.borrador != 'true'
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout: scripts
+          fetch-depth: 0
+
+      - name: Plan
+        id: plan
+        if: steps.borrador.outputs.borrador != 'true'
+        env:
+          SUITE: ${{ inputs.suite }}
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          HEAD_REF: ${{ github.head_ref || github.ref_name }}
+        # La copia de la rama base: una PR no puede cambiar las reglas que deciden cómo se la audita. Si la base aún
+        # no tiene el plan, o no conoce la suite (rc 2: la PR que la estrena), suite completa con los shards de
+        # siempre (el job pesado usa sus valores por defecto).
+        run: |
+          base="$RUNNER_TEMP/plan-base"; mkdir -p "$base"
+          if git archive "${BASE_SHA:-origin/main}" scripts | tar -x -C "$base" && [ -f "$base/scripts/ci_plan.py" ]; then
+            LANE_ROOT="$PWD" python3 "$base/scripts/ci_plan.py" || {
+              rc=$?
+              [ "$rc" -eq 2 ] || exit "$rc"
+              echo "la base no conoce la suite $SUITE: suite completa"
+              echo "run=true" >> "$GITHUB_OUTPUT"
+            }
+          else
+            echo "la base no tiene scripts/ci_plan.py: suite completa"
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi

@@ -7,7 +7,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 JOBS = yaml.safe_load((ROOT / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8'))['jobs']
-TRABAJOS = ['contratos-1', 'contratos-2', 'contratos-3', 'comprobaciones', 'evidencia-2', 'evidencia-3', 'public-artifact-contract', 'sonar']
+TRABAJOS = ['contratos-1', 'contratos-2', 'contratos-3', 'comprobaciones', 'evidencia-2', 'evidencia-3', 'public-artifact-contract']
 TOPE_RUNNER = 360  # minutos: máximo de un job en un runner de GitHub, aunque timeout-minutes declare más
 
 
@@ -31,27 +31,23 @@ class GateEsperaTests(unittest.TestCase):
             self.assertNotIn('congelar_main', wf.read_text(encoding='utf-8'), wf.name)
 
     def test_la_puerta_no_puede_quedar_saltada(self):
-        self.assertNotIn('if', JOBS['previa'])
+        # 17/12: previa, orden y construir son un solo job de nivel 1 (un nivel menos de cola de runners).
+        self.assertNotIn('if', JOBS['construir'])
+        self.assertNotIn('needs', JOBS['construir'])
         puerta = JOBS['required-merge-gate']
-        self.assertEqual(puerta['needs'], ['previa', 'construir', *TRABAJOS, 'catalogo-humo'])
+        self.assertEqual(puerta['needs'], ['construir', *TRABAJOS, 'catalogo-humo'])
         # El humo del catálogo sí lleva if (solo corre si la PR toca el catálogo): la puerta exige su resultado
         # según el modo de la previa, y saltado solo vale con modo none (ADR 0003).
         self.assertIn('catalogue_mode', JOBS['catalogo-humo']['if'])
         # #1939: los generados se construyen una vez (job construir) y los jobs que los usan esperan a ese job.
-        self.assertEqual(JOBS['construir']['needs'], 'previa')
-        self.assertNotIn('if', JOBS['construir'])
         # always() y no !cancelled(): con una dependencia cancelada el agregador quedaba saltado y GitHub da por
         # aprobado un check obligatorio saltado; los pasos test rechazan cancelled y skipped.
         self.assertEqual(puerta['if'], '${{ always() }}')
         # Todo corre tras la previa, y la puerta exige cada resultado: saltados o cancelados = roja.
         # Jobs sueltos, sin matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
-        # Los trozos de contratos esperan además a `orden` (10/12): los tres reparten con la misma lista. Si `orden`
-        # falla, los trozos quedan saltados y la puerta, roja.
-        self.assertNotIn('if', JOBS['orden'])
+        # El orden de los contratos (10/12) lo sube `construir`: los tres trozos reparten con la misma lista.
         for job in TRABAJOS:
-            permitidos = (['previa', 'construir', 'orden'],) if job.startswith('contratos-') else (
-                'previa', ['previa', 'construir'])
-            self.assertIn(JOBS[job]['needs'], permitidos, job)
+            self.assertEqual(JOBS[job]['needs'], 'construir', job)
             self.assertNotIn('if', JOBS[job])
             self.assertNotIn('strategy', JOBS[job])
         exige = [s for s in puerta['steps'] if s.get('env') == {
@@ -59,10 +55,9 @@ class GateEsperaTests(unittest.TestCase):
             'CONTRATOS_3': '${{ needs.contratos-3.result }}',
             'COMPROBACIONES': '${{ needs.comprobaciones.result }}',
             'EVIDENCIA_2': '${{ needs.evidencia-2.result }}', 'EVIDENCIA_3': '${{ needs.evidencia-3.result }}',
-            'ARTEFACTO': '${{ needs.public-artifact-contract.result }}',
-            'SONAR': '${{ needs.sonar.result }}'}]
+            'ARTEFACTO': '${{ needs.public-artifact-contract.result }}'}]
         self.assertEqual([s['run'].strip() for s in exige],
-                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success && test "$ARTEFACTO" = success && test "$SONAR" = success'])
+                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success && test "$ARTEFACTO" = success'])
         self.assertTrue(all('if' not in s for s in exige))
 
     def test_los_trozos_de_contratos_cubren_todos(self):
@@ -94,9 +89,18 @@ class GateEsperaTests(unittest.TestCase):
 
     def test_si_la_previa_no_acaba_bien_la_puerta_cae(self):
         pasos = [s for s in JOBS['required-merge-gate']['steps'] if 'run' in s]
-        self.assertEqual(pasos[0]['env'], {'PREVIA': '${{ needs.previa.result }}', 'CONSTRUIR': '${{ needs.construir.result }}'})
+        self.assertEqual(pasos[0]['env'], {'CONSTRUIR': '${{ needs.construir.result }}'})
         self.assertNotIn('if', pasos[0])
-        self.assertEqual(pasos[0]['run'].strip(), 'test "$PREVIA" = success && test "$CONSTRUIR" = success')
+        self.assertEqual(pasos[0]['run'].strip(), 'test "$CONSTRUIR" = success')
+
+    def test_sonar_va_en_la_evidencia_3_sin_job_propio(self):
+        """17/12: SonarCloud era un job de 6 s de p50 en un nivel aparte; va al final de la evidencia 3/3."""
+        self.assertNotIn('sonar', JOBS)
+        pasos = JOBS['evidencia-3']['steps']
+        sonar = [i for i, s in enumerate(pasos) if 'sonar_puerta.py' in s.get('run', '')]
+        self.assertEqual(len(sonar), 1)
+        self.assertEqual(sonar[0], len(pasos) - 1, 'el último: cuando llega, SonarCloud suele haber terminado')
+        self.assertEqual(JOBS['evidencia-3']['permissions'].get('checks'), 'read')
 
     def test_gate_local_conoce_todas_las_expresiones(self):
         local = _modulo('gate_local', 'scripts/gate-local.py')
@@ -105,7 +109,7 @@ class GateEsperaTests(unittest.TestCase):
         for paso in local.steps():
             for texto in [paso['run'], *map(str, (paso.get('env') or {}).values())]:
                 local.expand(texto, valores)
-        self.assertEqual(valores['needs.previa.result'], 'success')
+        self.assertEqual(valores['needs.construir.result'], 'success')
 
     def test_gate_local_da_a_cada_paso_su_propio_log(self):
         """Los trozos se llaman igual en el workflow: en local cada una escribe su log (Codex, #1801)."""

@@ -1,0 +1,211 @@
+# Hosts that commonly block automated CI clients or return challenge pages.
+# These are excluded from HTTP reachability only; commercial URLs remain
+# subject to the editorial release gate and canonical-data checks.
+https?://([^/]+\.)?instagram\.com/.*
+https?://([^/]+\.)?facebook\.com/.*
+https?://([^/]+\.)?(twitter|x)\.com/.*
+https?://([^/]+\.)?amazon\.[^/]+/.*
+# amzn.to es el acortador de Amazon: redirige a amazon.es, que responde 302 antibot al CI.
+https?://amzn\.to/.*
+https?://([^/]+\.)?goodreads\.com/.*
+https?://([^/]+\.)?casadellibro\.com/.*
+https?://([^/]+\.)?fnac\.es/.*
+https?://([^/]+\.)?elcorteingles\.es/.*
+https?://([^/]+\.)?todostuslibros\.com/.*
+https?://([^/]+\.)?linkedin\.com/.*
+https?://([^/]+\.)?librarything\.com/.*
+https?://([^/]+\.)?reddit\.com/.*
+https?://([^/]+\.)?thestorygraph\.com/.*
+https?://([^/]+\.)?siarchives\.si\.edu/.*
+https?://([^/]+\.)?tandfonline\.com/.*
+https?://([^/]+\.)?planetadelibros\.com/.*
+https?://([^/]+\.)?diversidadliteraria\.com/.*
+
+# docta.ucm.es (repositorio institucional de la Universidad Complutense de
+# Madrid) responde correctamente en un navegador real, pero de forma
+# intermitente supera el timeout de 25s de este workflow bajo la
+# concurrencia del checker -- ha vuelto a fallar por esta misma URL en
+# ejecuciones separadas. No es un enlace roto ni un host que bloquee bots
+# deliberadamente, solo un único servidor académico lento. La cita
+# bibliográfica (tesis de Szigriszt Pazos en herramientas/legibilidad/) sigue
+# siendo la fuente correcta y autorizada; no se ha sustituido por una
+# alternativa sin confirmar que sea igual de autorizada y más estable.
+^https://docta\.ucm\.es/entities/publication/72b6bb4b-0773-4ca2-84f6-748c83076ace$
+
+# librosindie.net/product/samuel-entre-mundos/ (editorial de Samuel entre
+# mundos) falla el handshake TLS de Lychee de forma consistente y
+# reproducible en dos ejecuciones separadas (2026-09-09) -- "TLS handshake
+# failed. Check SSL/TLS configuration". Verificado independientemente con
+# curl: el sitio responde 200 OK con contenido correcto sobre HTTPS real
+# sin ningún problema, así que no es un enlace roto, solo una
+# incompatibilidad del cliente TLS de Lychee (Rust/rustls) con la
+# configuración concreta de este servidor -- el mismo patrón que
+# docta.ucm.es arriba. Acotado a esta URL exacta, no a todo el dominio:
+# librosindie.net tiene más URLs citadas en el sitio (autor, catálogo) que
+# deben seguir bajo control de Lychee como cualquier otra.
+^https://librosindie\.net/product/samuel-entre-mundos/$
+
+# Estas dos referencias DOI resuelven a proveedores que bloquean/limitan
+# clientes automatizados en sus redirecciones finales. Se ignoran únicamente
+# las citas conocidas: futuros enlaces doi.org siguen sometidos a Lychee.
+^https://doi\.org/10\.1016/j\.rmal\.2024\.100168$
+^https://doi\.org/10\.1017/S0272263123000384$
+
+# URLs canónicas del propio sitio. Este workflow comprueba enlaces EXTERNOS
+# contra la web en vivo, y toda página nueva de una rama de integración
+# devuelve 404 en producción hasta que se mergea: las canónicas de
+# /editoriales/, /convocatorias-escritores/ o /las-manecillas-del-recuerdo/
+# fragmentos/ hacían fallar el check por existir solo en la rama. Los enlaces
+# internos ya los valida check-internal-graph.py contra los archivos reales
+# del repo, que es la comprobación correcta para ellos.
+https?://([^/]+\.)?davidportodiaz\.com/.*
+
+# Fuentes oficiales de editoriales y convocatorias que fallan de forma
+# intermitente o sistemática bajo clientes CI (timeouts, TLS, 403/429 anti-bot
+# o 5xx transitorio). Se acotan a las URLs realmente publicadas por esta rama:
+# no se excluye el dominio completo, para que futuros enlaces rotos sigan
+# fallando en CI.
+^https://www\.bibliotecapopular\.org/concurso/2026/index\.shtml$
+^https://foem\.edomex\.gob\.mx/publica-foem$
+^https://foem\.edomex\.gob\.mx/$
+^https://navonaed\.com/contacto/$
+^https://navonaed\.com/$
+^https://lom\.cl/pages/procedimiento-manuscritos$
+^https://lom\.cl/$
+^https://www\.edicioneslabnar\.com/pages/corporativo/publicar-con-nosotros$
+^https://www\.edicioneslabnar\.com/$
+^https://edicionestyt\.com/blogs/noticias/recepcion-de-manuscritos$
+^https://edicionestyt\.com/$
+^https://feafesmelilla\.es/concurso-literario-amparo-perez-alamino$
+^https://sede\.madrid\.es/portal/site/tramites/menuitem\.62876cb64654a55e2dbd7003a8a409a0/\?target=enLinea&vgnextchannel=1b8637c190180210VgnVCM100000c90da8c0RCRD&vgnextfmt=default&vgnextoid=16f21825ff3b0a10VgnVCM200000f921e388RCRD$
+^https://www\.madrid\.es/portales/munimadrid/es/FormularioElectronico/Sancho-Davila/Formulario-de-participacion-X-Concurso-de-relatos-Cuarto-y-Mitad-/\?vgnextchannel=9726a3575e2ee210VgnVCM2000000c205a0aRCRD&vgnextfmt=default&vgnextoid=9d48a947b12b4610VgnVCM1000001d4a900aRCRD$
+^https://www\.caminosantiago\.org/CPPEREGRINO/prensa/verprensa\.asp\?PrensaID=23405$
+^https://www\.injuve\.es/node/86593/printable/print$
+^https://www\.fundae\.es/actualidad/gestion-del-talento-capital-radio/concurso-microrrelatos$
+^https://www\.tijola\.es/Servicios/cmsdipro/index\.nsf/fiestas\.xsp\?documentId=D4256D3DC0FBDA8FC1258E480042BB53&p=Tijola$
+^https://www\.alamutediciones\.com/$
+^https://edicionesdorna\.com/recepcionmanuscritos/$
+^https://edicionesdorna\.com/$
+^https://editorialandromeda\.es/manuscritos/$
+^https://editorialandromeda\.es/$
+^https://www\.editorialminuscula\.com/manuscritos/$
+^https://www\.editorialminuscula\.com/$
+^https://www\.editorialrunaris\.es/manuscritos/$
+^https://www\.editorialrunaris\.es/$
+^https://patoediciones\.com/manuscritos/$
+^https://patoediciones\.com/$
+^https://blogs\.es\.amnesty\.org/madrid/escribir-por-derechos/$
+^https://bracamonteenegro\.com/concursos/$
+
+# Enlaces validos que devuelven 403/404 a clientes automatizados de CI. Se dejan
+# como excepciones exactas para no silenciar futuros rotos en esos dominios.
+^https://quelibroleo\.com/samuel-entre-mundos$
+^https://axendacultural\.aelg\.gal/tag/certame-literario-de-relato-de-aventuras-anton-aviles-de-taramancos/$
+^https://www\.akelarreediciones\.com/publicacion/60/akelarre-ediciones-publicara-la-antologia--pajaros-en-la-cabeza-$
+
+# Fuentes verificadas que responden correctamente en navegación normal/buscadores,
+# pero agotan el timeout de Lychee en GitHub Actions. Excepciones URL-específicas:
+# no se silencian los dominios completos y futuros enlaces rotos seguirán fallando.
+^https://eltransbordador\.es/$
+^https://eltransbordador\.es/nueva-web/$
+^https://oralhistory\.org/principles-and-best-practices-revised-2018/$
+
+# Blogger/Google confirma que esta fuente existe, pero redirige a una pantalla
+# anti-abuso y devuelve 429 a Lychee en CI. Excepcion exacta, no de dominio.
+^https://almansafeminista\.blogspot\.com/2026/08/iii-concurso-microrrelato-2026-almansa\.html$
+
+# Revisión de concursos 2026-10-19, CI 39219465883: 403 en GitHub Actions,
+# pero 200 y contenido correcto comprobados por separado (PDF de Paracuellos,
+# fichas 2026 de Madrid y evento XII Festival de las Ánimas). Solo estas URLs:
+^https://paracuellosdejarama\.es/sites/default/files/repositorio-archivos/BASES%20Y%20ANEXO%20DE%20PARTICIPACION%202026%20%28V2%29\.pdf$
+^https://sede\.madrid\.es/portal/site/tramites/menuitem\.62876cb64654a55e2dbd7003a8a409a0/\?vgnextchannel=1b8637c190180210VgnVCM100000c90da8c0RCRD&vgnextfmt=d&vgnextoid=2a8178a6d4556810VgnVCM1000001d4a900aRCRD$
+^https://sede\.madrid\.es/portal/site/tramites/menuitem\.62876cb64654a55e2dbd7003a8a409a0/\?vgnextchannel=d4968173cec9c410VgnVCM100000171f5a0aRCRD&vgnextfmt=default&vgnextoid=c54baadeab830a10VgnVCM200000f921e388RCRD$
+^https://www\.festivaldelasanimas\.com/eventos/xii-concurso-de-terror-y-fantasa-festival-de-las-nimas-2026-03-26-12-00/$
+
+# Misma revisión: Cloudflare devuelve un managed challenge 403 a clientes
+# automáticos. La reproducción completa de las bases 2027 se recuperó mediante
+# búsqueda/lectura web; la ficha sigue PENDIENTE de contraste primario, sin ICS.
+
+# CelebrArt supera los reintentos/timeout de CI; la URL existente se volvió a
+# comprobar con GET 200 y la convocatoria Letras correcta el 2026-10-19.
+^https://premioscelebrart\.com/premio-de-literatura-letras/$
+
+# Las Afueras responde correctamente en navegador, pero devuelve 429 a Lychee
+# tras múltiples peticiones del mismo job. Excepción exacta a la raíz citada;
+# otras URLs del dominio siguen bajo validación.
+^https://lasafueras\.com/$
+
+# Obscura mantiene activa la página oficial de manuscritos, pero Shopify
+# devuelve 429 a Lychee tras múltiples peticiones del mismo job. Excepción
+# exacta para esta fuente; el resto de obscura.es sigue bajo validación.
+^https://obscura\.es/pages/manuscritos$
+
+# Fuentes verificadas que fallan únicamente bajo Lychee/Google anti-bot o por
+# timeout del runner. Excepciones exactas: no se excluyen los dominios.
+^https://laorilladelasletras\.blogspot\.com/2026/09/entrevista-davis-porto-diaz\.html$
+^https://web\.constanti\.cat/2026/09/02/xx-premis-literaris-de-constanti-2026-relats-de-pagesia/$
+^https://automaticaeditorial\.com/contacto$
+
+# Fuentes editoriales verificadas que responden correctamente fuera de Lychee
+# pero devolvieron 500 transitorio al runner. Excepciones exactas.
+^https://edicionesfatcap\.es/content/7-recepcion-de-manuscritos$
+^https://magnificaeditorial\.com/contacto/$
+^https://magnificaeditorial\.com/quienes-somos/$
+
+# PLATANAL mantiene publicada su página oficial de convocatoria 2026, pero
+# Shopify devuelve 429 a Lychee en CI. Excepción exacta; el resto del dominio
+# continúa bajo validación normal.
+^https://platanal\.net/pages/envio-de-manuscritos-y-criterios-de-publicacion$
+
+# Kit gráfico privado de prensa en Google Drive. La carpeta está restringida a
+# propósito: visitantes sin permiso deben pasar por el flujo nativo de
+# "Solicitar acceso" de Drive. Lychee no puede validar una carpeta privada sin
+# autenticación, así que se excluye únicamente esta URL exacta.
+^https://drive\.google\.com/drive/folders/16DoCPC-s5ySXzxHwQX-6O6QOJ6FzXnMz\?usp=sharing$
+
+# La pagina oficial de contacto de Crononauta abre correctamente en navegador
+# (verificada el 2026-10-07), pero Shopify devuelve 403 al cliente de Lychee.
+# Excepcion exacta: el resto del dominio sigue sometido al control de enlaces.
+^https://shop\.crononauta\.es/pages/contact$
+
+# JANUS: tres ejecuciones de Lychee en GitHub reciben 403 de Shopify.
+# GET y Chromium normales verificados el 2026-10-19: HTTP 200, bases del
+# concurso de relatos y cierre 30/10/2026 presentes. Solo esta URL exacta;
+# el resto del dominio y los fallos de otras fuentes siguen bajo control.
+^https://fermentar\.org/pages/concurso-de-relatos$
+
+# Zaragoza: conexión TCP agotada desde Ubuntu y Windows de GitHub Actions
+# (39410798920), pero GET local con HTTP 200 y título de convocatoria correcto
+# verificados el 2026-10-20: V Relatos Ángel Sanz Briz 2026 (4322) y VIII
+# Epitafios para el Cementerio de Torrero (4321). Solo estas dos fichas;
+# no se excluye el dominio ni se aceptan errores HTTP en el recheck general.
+^https://www\.zaragoza\.es/sede/portal/cementerios/servicio/premios-concursos/4322$
+^https://www\.zaragoza\.es/sede/servicio/premios-concursos/4321$
+
+# Sitios de concursos y editoriales con caidas intermitentes o bloqueo a clientes de CI
+# (000/500/503 puntuales; se revisan a mano desde el monitor de fuentes del radar).
+https?://(www\.)?pre-textos\.com/.*
+https?://(www\.)?ayto-caceres\.es/.*
+https?://(www\.)?editorialamordemadre\.com/.*
+https?://fundacion\.atlantic-copper\.com/.*
+https?://(www\.)?labuenaletra\.es/.*
+https?://(www\.)?rivaslaica\.org/.*
+https?://(www\.)?esstudioediciones\.com/.*
+https?://(www\.)?planetadelibros\.com\.mx/.*
+https?://(www\.)?bne\.es/.*
+https?://(www\.)?uc\.pt/.*
+https?://(www\.)?ox\.ac\.uk/.*
+https?://(www\.)?bertrand\.pt/.*
+https?://(www\.)?coe\.int/.*
+https?://(www\.)?elbatracioamarillo\.com/.*
+https?://(www\.)?armaeniaeditorial\.com/.*
+https?://(www\.)?edicionesgigamesh\.com/.*
+https?://(www\.)?altamarea\.es/.*
+
+# Concursos de A Coruña (CI 42365802026, 2026-11-07): 403 a GitHub Actions y 200
+# comprobado desde fuera. Solo estas URLs:
+^https://www\.coruna\.gal/informacionxuvenil/gl/convocatorias/concursos-e-premios/detalle-concursos/xxi-certame-de-narrativa-curta-o-exame/suceso/1453918739931$
+^https://www\.coruna\.gal/informacionjuvenil/es/convocatorias/concursos-y-premios\?argIdioma=es&argPag=2&categoriaID=1220003419689$
+# PR #1546 (23/11): 200 desde España con el agente de Lychee y 403 solo desde Actions (bloqueo de IP, no enlace roto).
+# Orwell Society: fuente de la ficha de George Orwell. London Library: atlas-literario, ya en main.
+^https://www\.londonlibrary\.co\.uk/$

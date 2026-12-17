@@ -1,0 +1,77 @@
+name: Navigation round trips (advisory)
+
+on:
+  # ADR 0003: en la PR solo si cambia su propio test; ADR 0005: en la PR no corre, se vigila en main.
+  push:
+    branches: [main]
+    paths:
+      - 'data/navigation.json'
+      - 'data/content-registry.json'
+      - 'assets/v1-shell.js'
+      - 'recomendaciones/**'
+      - 'qa/reading-navigation-roundtrips.mjs'
+      - '.github/workflows/navigation-roundtrip-audit.yml'
+  schedule:
+    - cron: '23 4 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+
+concurrency:
+  group: navigation-roundtrips-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  journeys:
+    name: Navigation history journeys (advisory)
+    runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-journeys', github.run_id) }}
+      queue: max
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install existing browser dependencies
+        run: npm ci --ignore-scripts
+      - uses: actions/cache@v6
+        id: browsers
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ hashFiles('package-lock.json') }}
+      - name: Install browser and OS dependencies
+        if: steps.browsers.outputs.cache-hit != 'true'
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+      - name: Install OS dependencies for cached browser
+        if: steps.browsers.outputs.cache-hit == 'true'
+        run: bash scripts/ci/playwright-install-deps.sh deps chromium
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+      - name: Follow links and exercise real document history
+        run: node qa/reading-navigation-roundtrips.mjs
+      - name: Publish diagnostic summary
+        if: always()
+        run: |
+          if [ -f .ci/navigation-roundtrips/report.md ]; then
+            cat .ci/navigation-roundtrips/report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Preserve results and failure screenshots
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: navigation-roundtrips
+          path: .ci/navigation-roundtrips/
+          retention-days: 30
+          if-no-files-found: warn

@@ -1,0 +1,251 @@
+name: Recommendations browser QA
+
+on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
+  push:
+    branches: [main]
+    paths:
+      - 'recomendaciones/**'
+      - 'assets/v1-recommendations.css'
+      - 'assets/reading-catalogue.*'
+      - 'assets/guia-web.js'
+      - 'assets/guia-web.css'
+      - 'data/reading-catalogue.json'
+      - 'data/reading-catalogue/*.json'
+      - 'data/reading-catalogue/libros/*.json'
+      - 'scripts/build-reading-catalogue.py'
+      - 'scripts/templates/reading-catalogue.html.tmpl'
+      - 'tests/test-reading-catalogue.py'
+      - 'qa/reading-catalogue-browser.mjs'
+      - 'qa/reading-catalogue-script-failure-smoke.mjs'
+      - 'qa/reading-commerce-browser.mjs'
+      - 'qa/catalogue-ratings-trust.mjs'
+      - 'qa/reading-type-selector-browser.mjs'
+      - 'qa/reading-catalogue-v2-browser.mjs'
+      - 'qa/catalogue-mobile-discovery.mjs'
+      - 'qa/catalogue-pagination-shareable-url.mjs'
+      - 'qa/catalogue-device-matrix.mjs'
+      - 'qa/catalogue-facet-count-parity.mjs'
+      - 'qa/catalogue-sequence-fuzz.mjs'
+      - 'qa/catalogue-facet-count-dependent.mjs'
+      - 'qa/catalogue-filter-matrix.mjs'
+      - 'qa/catalogue-filter-interaction-matrix.mjs'
+      - 'qa/catalogue-filter-parity.mjs'
+      - 'qa/catalogue-filter-reference.mjs'
+      - 'qa/catalogue-random-walk.mjs'
+      - 'qa/reading-upcoming-browser.mjs'
+      - 'qa/guia-web-browser.mjs'
+      - 'qa/reading-novedades-browser.mjs'
+      - 'qa/reading-intake-browser.mjs'
+      - 'tests/test_reading_catalogue_isbn_search_smoke.py'
+      - 'qa/build-reading-scale-fixture.py'
+      - 'assets/reading-market.json'
+      - 'data/reading-authors.json'
+      - 'qa/recommendations-browser.mjs'
+      - '.github/workflows/recommendations-browser-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+
+concurrency:
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+
+jobs:
+  recommendations:
+    runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-recommendations', github.run_id) }}
+      queue: max
+    # 35 min se quedó corto con 16 390 libros (run 46703972821 cancelado subiendo artefactos, 01/12).
+    timeout-minutes: 65
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Content lane (lote de datos => sin matrices exhaustivas)
+        id: lane
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+          HEAD_REF: ${{ github.head_ref || github.ref_name }}
+        # r23 (02/12): un lote solo de contenido generado no cambia el código de filtros ni la plantilla; las cinco
+        # matrices exhaustivas (dispositivos, fuzz, filtros, interacciones, paseo aleatorio) eran la mayor parte de
+        # los ~50 min. Las relanza completas la auditoría nocturna (weekly-full-audit.yml) sobre main.
+        run: |
+          base="$RUNNER_TEMP/lane-base"; mkdir -p "$base"
+          if git archive "${BASE_SHA:-origin/main}" scripts | tar -x -C "$base" && [ -f "$base/scripts/ci_content_lane.py" ]; then
+            LANE_ROOT="$PWD" python3 "$base/scripts/ci_content_lane.py"
+          else
+            echo "lane=full | la base no tiene scripts/ci_content_lane.py"
+            printf 'lane=full\nroutes=\n' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install CI/QA dependencies (Node)
+        run: npm ci --ignore-scripts
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium (with OS deps)
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+
+      - name: Install Playwright OS deps only (browser cached)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: bash scripts/ci/playwright-install-deps.sh deps chromium
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
+      - name: Start static server
+        shell: bash
+        run: |
+          python scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/recommendations-server.log 2>&1 &
+          for i in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:4173/recomendaciones/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/recommendations-server.log
+          exit 1
+      - name: Browser QA and screenshots
+        env:
+          RECOMMENDATIONS_BASE_URL: http://127.0.0.1:4173
+          RECOMMENDATIONS_ARTIFACT_DIR: artifacts/recommendations
+        run: node qa/recommendations-browser.mjs
+      - name: Set up Python for catalogue validation
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install shared Python dependencies
+        run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
+      - name: Validate reading catalogue and fixture interactions
+        env:
+          RECOMMENDATIONS_ARTIFACT_DIR: artifacts/recommendations/catalogue
+          LANE: ${{ steps.lane.outputs.lane }}
+        # Todos los pasos corren aunque falle uno: la carga recibe la lista completa de fallos de una vez y no
+        # uno por relanzamiento (15/11).
+        # Independientes y de solo lectura sobre el servidor de 4173: corren de 3 en 3 (eran 17 min en serie, 05/12).
+        # Ordenados del más lento al más rápido para repartir mejor. Todos corren aunque falle uno: la carga recibe la
+        # lista completa de fallos de una vez y no uno por relanzamiento (15/11). Los exhaustivos, solo en la vía
+        # completa (código, plantilla o auditoría nocturna).
+        run: |
+          q='QA_ORIGIN=http://127.0.0.1:4173'
+          # Paridad: las consultas deterministas (cada orden, select y valor de faceta) corren siempre. En la vía de
+          # contenido el código del motor no cambia y basta una muestra de 50 aleatorias (consulta GPT 05/12); la vía
+          # completa y la auditoría nocturna siguen con el presupuesto entero.
+          if [ "$LANE" = "content" ]; then paridad='QA_PARITY_QUERIES=0 QA_PARITY_MIN_RANDOM=50 '; else paridad=''; fi
+          pasos=(
+            'python scripts/build-reading-catalogue.py --check'
+            "$paridad$q node qa/catalogue-filter-parity.mjs"
+            'node qa/reading-catalogue-browser.mjs'
+            "$q node qa/catalogue-facet-count-dependent.mjs"
+            "$q node qa/catalogue-pagination-shareable-url.mjs"
+            'node qa/reading-catalogue-v2-browser.mjs'
+            'node qa/reading-intake-browser.mjs'
+            'node qa/reading-commerce-browser.mjs'
+            "$q node qa/catalogue-ratings-trust.mjs"
+            "$q node qa/catalogue-mobile-discovery.mjs"
+            "$q node qa/catalogue-facet-count-parity.mjs"
+            "$q node qa/reading-catalogue-script-failure-smoke.mjs"
+            'node qa/reading-type-selector-browser.mjs'
+            'node qa/reading-upcoming-browser.mjs'
+            'node qa/guia-web-browser.mjs'
+            'node qa/reading-novedades-browser.mjs'
+            'python tests/test-reading-static-pagination.py'
+            'python tests/test_reading_catalogue_isbn_search_smoke.py'
+            'python tests/test-catalogue-performance-budget-coverage.py'
+            'python tests/test-ahrefs-schema-regressions.py'
+          )
+          if [ "$LANE" = "content" ]; then
+            echo "vía de contenido: omito los exhaustivos (device-matrix, sequence-fuzz, filter-matrix, filter-interaction-matrix, random-walk)"
+          else
+            pasos=(
+              "${pasos[@]:0:3}"
+              "$q node qa/catalogue-sequence-fuzz.mjs"
+              "${pasos[@]:3}"
+              "$q node qa/catalogue-filter-matrix.mjs"
+              "$q node qa/catalogue-device-matrix.mjs"
+              "$q node qa/catalogue-random-walk.mjs"
+              "$q node qa/catalogue-filter-interaction-matrix.mjs"
+            )
+          fi
+          python scripts/ci/pasos_paralelo.py --jobs 3 "${pasos[@]}"
+      - name: Use lockfile-pinned Lighthouse CI
+        if: always()
+        run: echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
+      - name: Configure recommendations Lighthouse
+        if: always()
+        shell: bash
+        run: |
+          cat > /tmp/recommendations-lighthouserc.json <<'JSON'
+          {
+            "ci": {
+              "collect": {
+                "staticDistDir": "./",
+                "url": [
+                  "http://localhost/recomendaciones/",
+                  "http://localhost/recomendaciones/portal-fantasy-espanol/",
+                  "http://localhost/recomendaciones/magia-con-coste/"
+                ],
+                "numberOfRuns": 1,
+                "settings": { "chromeFlags": "--no-sandbox" }
+              },
+              "assert": {
+                "assertions": {
+                  "categories:performance": ["warn", { "minScore": 0.85 }],
+                  "categories:accessibility": ["error", { "minScore": 0.97 }],
+                  "categories:best-practices": ["warn", { "minScore": 0.95 }],
+                  "categories:seo": ["error", { "minScore": 0.98 }],
+                  "largest-contentful-paint": ["warn", { "maxNumericValue": 3500 }],
+                  "cumulative-layout-shift": ["error", { "maxNumericValue": 0.1 }],
+                  "total-blocking-time": ["warn", { "maxNumericValue": 400 }]
+                }
+              }
+            }
+          }
+          JSON
+      - name: Lighthouse collect
+        if: always()
+        run: lhci collect --config=/tmp/recommendations-lighthouserc.json
+      - name: Lighthouse assert
+        if: always()
+        run: lhci assert --config=/tmp/recommendations-lighthouserc.json
+      - name: Save server log
+        if: always()
+        run: |
+          mkdir -p artifacts/recommendations
+          cp /tmp/recommendations-server.log artifacts/recommendations/server.log || true
+      - name: Upload QA artifacts
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: recommendations-qa
+          path: |
+            artifacts/recommendations/
+            .lighthouseci/
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 14

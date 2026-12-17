@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {
+      "slug": "manuscrito-analisis",
+      "name": "Analizador de manuscrito",
+      "href": "/herramientas/manuscrito/",
+      "category": "revisar-manuscrito",
+      "summary": "Métricas y agrupaciones para encontrar repeticiones, inconsistencias y niveles de diálogo vs. narración.",
+      "privacy": "local",
+      "input": "file",
+      "source_doc": "assets/analizador-capitulos.js"
+    },
+    {
+      "slug": "personajes-matriz",
+      "name": "Matriz de personajes",
+      "href": "/herramientas/personajes/",
+      "category": "personajes-estructura",
+      "summary": "Ficha y matriz de relaciones entre personajes con señales para huecos de motivación.",
+      "privacy": "local",
+      "input": "json",
+      "source_doc": "assets/mapa-personajes.js"
+    },
+    {
+      "slug": "dialogo",
+      "name": "Medidor de diálogo",
+      "href": "/herramientas/dialogo/",
+      "category": "revisar-texto",
+      "summary": "Calcula el porcentaje de diálogo frente a narración en un texto pegado, reconociendo rayas y comillas españolas.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/dialogo-espanol.js"
+    },
+    {
+      "slug": "dialogo-convenciones",
+      "name": "Revisor de convenciones de diálogo",
+      "href": "/herramientas/dialogo-convenciones/",
+      "category": "revisar-texto",
+      "summary": "Detecta guion en lugar de raya, mezcla de estilos de comillas y posibles acotaciones con puntuación problemática en diálogo en español.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/dialogo-convenciones.js"
+    },
+    {
+      "slug": "legibilidad",
+      "name": "Legibilidad en español",
+      "href": "/herramientas/legibilidad/",
+      "category": "revisar-texto",
+      "summary": "Analiza la legibilidad de un texto con fórmulas adaptadas al español (Inflesz, Fernández-Huerta).",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/legibilidad-espanol.js"
+    },
+    {
+      "slug": "repeticiones",
+      "name": "Detector de repeticiones",
+      "href": "/herramientas/repeticiones/",
+      "category": "revisar-texto",
+      "summary": "Localiza duplicados, ecos cercanos, comienzos repetidos y tics propios en un texto pegado.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/repeticiones-espanol.js"
+    },
+    {
+      "slug": "variedad-lexica",
+      "name": "Variedad léxica",
+      "href": "/herramientas/variedad-lexica/",
+      "category": "revisar-texto",
+      "summary": "Mide la diversidad léxica de un texto y su perfil por tramos de longitud.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/variedad-lexica.js"
+    },
+    {
+      "slug": "nombres-personajes",
+      "name": "Comprobador de nombres",
+      "href": "/herramientas/nombres-personajes/",
+      "category": "personajes-estructura",
+      "summary": "Detecta nombres de personajes que pueden confundir al lector por ser demasiado parecidos entre sí.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/nombres-personajes.js"
+    },
+    {
+      "slug": "eventos-ics",
+      "name": "Generador de evento + calendario",
+      "href": "/herramientas/eventos-ics/",
+      "category": "lectura-eventos",
+      "summary": "Desde un evento confirmado, genera HTML visible, JSON-LD Event y un archivo .ics listo para calendarios.",
+      "privacy": "local",
+      "input": "form",
+      "source_doc": "assets/evento-escritor-core.js"
+    },
+    {
+      "slug": "tiempo-lectura-voz-alta",
+      "name": "Tiempo de lectura en voz alta",
+      "href": "/herramientas/tiempo-lectura-voz-alta/",
+      "category": "lectura-eventos",
+      "summary": "Calcula cuánto tardas en leer un texto en voz alta y cuántas palabras caben en un tiempo objetivo.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/tiempo-lectura-voz-alta.js"
+    },
+    {
+      "slug": "distribucion-pov",
+      "name": "Distribución de POV por escenas",
+      "href": "/herramientas/distribucion-pov/",
+      "category": "personajes-estructura",
+      "summary": "Visualiza cómo se reparten los puntos de vista de una novela por escenas: secuencia, carriles, porcentaje, rachas y huecos.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/pov-distribucion-engine.js"
+    },
+    {
+      "slug": "metadatos-libro",
+      "name": "Preview de metadatos para libros",
+      "href": "/herramientas/metadatos-libro/",
+      "category": "publicar-web",
+      "summary": "Genera y previsualiza title, description, Open Graph y X Card para la ficha de un libro antes de publicarla.",
+      "privacy": "local",
+      "input": "json",
+      "source_doc": "assets/metadatos-libro.js"
+    },
+    {
+      "slug": "json-ld-escritores",
+      "name": "Generador JSON-LD para escritores",
+      "href": "/herramientas/json-ld-escritores/",
+      "category": "publicar-web",
+      "summary": "Genera JSON-LD conservador para perfil de autor, libro, artículo o evento, indicando qué documenta Google realmente.",
+      "privacy": "local",
+      "input": "json",
+      "source_doc": "assets/jsonld-escritores-core.js"
+    },
+    {
+      "slug": "kit-prensa-escritores",
+      "name": "Generador de kit de prensa",
+      "href": "/herramientas/kit-prensa-escritores/",
+      "category": "publicar-promocionar",
+      "summary": "Genera un ZIP de prensa (bios, ficha del libro, imágenes, permisos, manifiesto y checksums) para cualquier autor, sin subir nada.",
+      "privacy": "local",
+      "input": "form",
+      "source_doc": "assets/kit-prensa-core.js"
+    },
+    {
+      "slug": "tarjeta-estoy-leyendo",
+      "name": "Tarjeta «Estoy leyendo»",
+      "href": "/herramientas/tarjeta-estoy-leyendo/",
+      "category": "publicar-promocionar",
+      "summary": "Genera una tarjeta HTML o Markdown portable para compartir qué estás leyendo, sin subir ni guardar el contenido y sin backlink obligatorio.",
+      "privacy": "local",
+      "input": "form",
+      "source_doc": "assets/tarjeta-estoy-leyendo.js"
+    },
+    {
+      "slug": "entrevista-familiar",
+      "name": "Preparador de entrevista familiar",
+      "href": "/herramientas/entrevista-familiar/",
+      "category": "investigar-recordar",
+      "summary": "Genera un guion de preguntas abiertas para entrevistar a un familiar, con repreguntas y hoja imprimible.",
+      "privacy": "local",
+      "input": "form",
+      "source_doc": "assets/entrevista-familiar-core.js"
+    },
+    {
+      "slug": "ficha-objeto-heredado",
+      "name": "Ficha de objeto heredado",
+      "href": "/recursos/ficha-historia-objeto-heredado/",
+      "category": "investigar-recordar",
+      "summary": "Documenta la procedencia de un objeto familiar: propietarios, fuentes, memoria oral y cronología, separando lo comprobado de lo recordado.",
+      "privacy": "local",
+      "input": "form",
+      "source_doc": "assets/objeto-heredado-core.js"
+    },
+    {
+      "slug": "club-sesion",
+      "name": "Preparar sesión de club de lectura",
+      "href": "/clubes-de-lectura/preparar-sesion/",
+      "category": "lectura-eventos",
+      "summary": "Genera una agenda de 30, 60 o 90 minutos con preguntas abiertas, actividad y cierre, adaptada al tipo de libro y al tono del grupo.",
+      "privacy": "local",
+      "input": "form",
+      "source_doc": "assets/club-session-engine.js"
+    },
+    {
+      "slug": "tipo-lector",
+      "name": "¿Qué tipo de lector eres?",
+      "href": "/herramientas/que-tipo-de-lector-eres/",
+      "category": "lectores",
+      "summary": "Test breve de 6 preguntas sobre tus preferencias de lectura, con 6 perfiles posibles y resultado calculado en tu navegador.",
+      "privacy": "local",
+      "input": "form",
+      "source_doc": "assets/tipo-lector-engine.js"
+    },
+    {
+      "slug": "contador-palabras",
+      "name": "Contador de palabras",
+      "href": "/herramientas/contador-palabras/",
+      "category": "revisar-texto",
+      "summary": "Cuenta palabras, caracteres, frases y párrafos de un texto pegado, y estima el tiempo de lectura.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/contador-palabras-engine.js"
+    },
+    {
+      "slug": "limpiador-manuscritos",
+      "name": "Limpiador de manuscritos",
+      "href": "/herramientas/limpiador-manuscritos/",
+      "category": "revisar-texto",
+      "summary": "Corrige espacios dobles, comillas rectas, guiones de diálogo y otros artefactos habituales al pegar un manuscrito.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/limpiador-manuscritos-engine.js"
+    },
+    {
+      "slug": "auditor-pagina-libro",
+      "name": "Auditor de página de libro",
+      "href": "/herramientas/auditor-pagina-libro/",
+      "category": "publicar-web",
+      "summary": "Pega el HTML de la página de un libro y comprueba título, autoría, portada, disponibilidad, compra y JSON-LD Book, sin nota ni SEO score.",
+      "privacy": "local",
+      "input": "text",
+      "source_doc": "assets/book-page-audit-rules.js"
+    }
+  ],
+  "directories": [
+    {
+      "name": "Convocatorias para escritores",
+      "href": "/convocatorias-escritores/",
+      "summary": "Directorio de concursos, premios, ayudas y becas verificados contra su fuente oficial."
+    },
+    {
+      "name": "Editoriales que aceptan manuscritos",
+      "href": "/editoriales/",
+      "summary": "Directorio verificado de editoriales: estado de recepción, requisitos y canal oficial."
+    }
+  ]
+}

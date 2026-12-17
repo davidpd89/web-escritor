@@ -1,0 +1,317 @@
+/* V7 — shared reflow hardening.
+   Owns only cross-family fixes discovered by the WCAG reflow/text-spacing gate.
+   Do not use this file as a generic overflow-hiding layer: every rule below
+   preserves content and changes the responsible shared component. */
+
+/* Home masthead: the logo width used viewport units while the avatar and gap
+   occupied additional inline space. At 200% zoom this could push the avatar
+   6–11 CSS px outside the viewport even though every individual asset looked
+   correctly sized. Constrain the image by the actual flex row, not viewport
+   width alone. */
+@media (max-width:899px){
+  html.v1[data-lrb-home="true"] .masthead__brand-row{
+    width:100%;
+    max-width:100%;
+    min-width:0;
+  }
+  html.v1[data-lrb-home="true"] .masthead__logo-image{
+    min-width:0;
+    flex:1 1 auto;
+    max-width:calc(100% - clamp(52px,7vw,92px) - clamp(.6rem,1.6vw,1.1rem));
+  }
+}
+
+/* Context navigation: on phones the component previously relied on one
+   horizontally scrollable, nowrap row. Under 200% zoom + WCAG text spacing,
+   that produced content hundreds of CSS px outside the viewport on Samuel,
+   Fragmento and Noveris. Navigation labels do not intrinsically require a
+   two-dimensional layout, so the narrow form reflows instead of hiding or
+   clipping them. The bar also stops being sticky once it can occupy several
+   rows, avoiding a large persistent viewport obstruction. */
+@media (max-width:639px){
+  html.v1:not([data-lrb-home="true"]){
+    scroll-padding-top:calc(var(--dp-lrb-utility-h,54px) + 12px);
+  }
+  html.v1 .section-context{
+    position:relative;
+    top:auto;
+  }
+  html.v1 .section-context__inner{
+    min-width:0;
+    /* Base layout (assets/v1-editorial-interior-v4.css) is a 2-column grid,
+       `auto minmax(0,1fr)` -- title column sized to its own content, links
+       column takes the rest. min-width:0 alone only lets the *links* column
+       shrink; the title's `auto` track never does, so a long title (e.g.
+       "Samuel entre mundos") at 200% zoom can by itself claim close to the
+       full viewport width, leaving ~0px for links and pushing their wrapped
+       content out the right edge (confirmed on libros/samuel-entre-mundos/,
+       universo/noveris/ and clubes-de-lectura/samuel-entre-mundos/ alike --
+       this was never page-specific). Stacking to one column removes the
+       competition entirely instead of trying to out-shrink an auto track.
+       Sitewide reflow QA is what caught the width fix already covered
+       here for the wrong root cause; this is the actual missing piece. */
+    grid-template-columns:minmax(0,1fr);
+  }
+  html.v1 .section-context__title{
+    min-width:0;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    line-height:1.2;
+    border-right:0;
+    padding:.5rem 0 0;
+    margin-right:0;
+  }
+  html.v1 .section-context__links{
+    min-width:0;
+    flex-wrap:wrap;
+    overflow-x:visible;
+    overscroll-behavior-inline:auto;
+  }
+  html.v1 .section-context__links a{
+    min-width:0;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    line-height:1.25;
+    padding-block:.5rem;
+  }
+}
+
+/* Footer social row: .text-action is display:inline-flex, and as a flex
+   child of .social-row its default min-width:auto floors it at its content's
+   min-content width -- normally invisible, but at 200% zoom + WCAG text
+   spacing "Goodreads" alone measured 315px, wider than the row itself,
+   pushing it ~27px past the viewport on every page's footer. min-width:0
+   lets it size down; flex-wrap lets the trailing arrow (a second flex item,
+   same shape as .yale-text-link below) drop under the label instead of
+   trailing off past the edge once the label itself has shrunk. */
+html.v1 .social-row .text-action{min-width:0;flex-wrap:wrap}
+
+/* Home intro overlay: .intro__enter is centered via left:50% + a negative
+   translate, so its own width (driven by 3rem of horizontal padding plus
+   WCAG text-spacing widening "ENTRAR") grows symmetrically past both edges
+   of a narrow viewport at 200% zoom, even though it looks centered. Cut the
+   padding at the one width where that matters -- the button's fixed
+   position and pill shape are otherwise unaffected. The extra attribute
+   selector isn't decorative: v1-home.css defines the base rule and loads
+   after this file (imported from v1-shell.css, itself before v1-home.css
+   in every page's <link> order), so at equal specificity it would
+   otherwise win regardless of this media query matching. */
+@media (max-width:399px){
+  html.v1[data-lrb-home="true"] .intro__enter{padding-inline:1.2rem}
+}
+
+/* Section-head "see all" links: .yale-text-link is inline-flex with the
+   trailing arrow as a second flex item (nowrap by default), so it never
+   drops below the label even once the label's own text has wrapped to two
+   lines to fit -- at 200% zoom + WCAG text spacing the arrow then sits to
+   the right of whichever wrapped line is longest, past the viewport edge.
+   Letting the flex line wrap puts the arrow on its own row when needed. */
+html.v1[data-lrb-home="true"] .yale-text-link{flex-wrap:wrap}
+
+/* Sitemap directory group labels: "01 Orientación"-style headers use
+   justify-content:space-between with no min-width:0 on either span, so the
+   category name doesn't shrink and, being a single word, can't wrap either
+   -- at 200% zoom + WCAG text spacing it ran past the row's own edge. */
+html.v1 [data-family="findability"] .directory-group__label{flex-wrap:wrap}
+html.v1 [data-family="findability"] .directory-group__label span{min-width:0;overflow-wrap:anywhere}
+
+/* F.2 — Resize Text 200% exposes min-content floors that normal reflow and
+   page zoom do not. These rules keep the existing component semantics and
+   merely allow their own tracks/controls to shrink inside the available
+   inline size. No overflow is hidden. */
+@media (max-width:639px){
+  /* Shared newsletter and compact forms: several input rules elsewhere use
+     intrinsic/fixed widths. At 200% root text those widths can outgrow the
+     now narrower content column. Form controls are fluid by contract. The
+     form's sibling copy column (.editorial-newsletter__copy) is a grid item
+     in the same single-column track once .editorial-newsletter collapses to
+     grid-template-columns:1fr (v1-editorial.css); without min-width:0 its
+     default auto floor let the heading's own min-content width push the
+     page 30px past the viewport at 200% zoom + text spacing. */
+  html.v1 :is(.editorial-newsletter__copy,.editorial-newsletter__form,.book-newsletter__form,.form__grid,.tool-workspace form,.record-row){
+    min-width:0;
+    max-width:100%;
+  }
+  html.v1 :is(.editorial-newsletter__form,.book-newsletter__form,.form__grid,.tool-workspace form,.record-row) :is(input,textarea,select){
+    min-width:0;
+    width:100%;
+    max-width:100%;
+    box-sizing:border-box;
+  }
+
+  /* Shared mastheads/headers must let text-bearing children shrink instead
+     of retaining a min-content width larger than the viewport. */
+  html.v1 :is(.v1-masthead,.cuaderno-masthead,.article-header,.masthead-main)>*{
+    min-width:0;
+    max-width:100%;
+  }
+  html.v1 :is(.v1-masthead,.cuaderno-masthead,.article-header,.masthead-main) :is(h1,p,.eyebrow,.v1-masthead__lead,.article-deck){
+    min-width:0;
+    max-width:100%;
+    overflow-wrap:anywhere;
+  }
+
+  /* Text actions are flex controls with a trailing glyph. Let the label/glyph
+     wrap instead of preserving a min-content row that protrudes at 200%. */
+  html.v1 .text-action{
+    min-width:0;
+    max-width:100%;
+    flex-wrap:wrap;
+    white-space:normal;
+    overflow-wrap:anywhere;
+  }
+
+  /* Editorial continuation rows and recommendation navigation are ordinary
+     one-dimensional links; their labels may wrap without changing meaning. */
+  html.v1 :is(.article-end__body,.article-related,.recommendations-index,.recommendations-method,.recommendations-method__copy){
+    min-width:0;
+    max-width:100%;
+  }
+  html.v1 :is(.article-related a,.recommendations-index li,.recommendations-index a,.recommendations-method__copy p){
+    min-width:0;
+    max-width:100%;
+    overflow-wrap:anywhere;
+  }
+
+  /* Data/agenda/press grids: remove auto/min-content track floors on phones.
+     They remain grids where their owner defines grid display, but collapse to
+     one fluid track under the same breakpoint used by the site shell. */
+  html.v1 :is(.event-year,.event-list,.event-entry,.fair-record,.fair-record__body,.fair-ledger,.trust-strip,.trust-item,
+              .tool-grid,.tool-two-col,.tool-workspace,.jsonld-fields,.quiz-options,.record-rows,.record-row){
+    min-width:0;
+    max-width:100%;
+  }
+  html.v1 :is(.event-entry,.fair-ledger>div,.trust-strip,.tool-grid,.tool-two-col,.tool-workspace,.jsonld-fields,.quiz-options,.record-row){
+    grid-template-columns:minmax(0,1fr);
+  }
+  html.v1 :is(.event-entry,.fair-ledger>div,.trust-item,.tool-field,.tool-check,.quiz-options>li,.quiz-option,.record-row)>*{
+    min-width:0;
+    max-width:100%;
+    overflow-wrap:anywhere;
+  }
+
+  /* Tool and quiz controls are authored as full-row choices. Keep them full
+     row while allowing their internal label text to wrap. */
+  html.v1 :is(.quiz-option,button.quiz-option,.tool-check){
+    min-width:0;
+    width:100%;
+    max-width:100%;
+    white-space:normal;
+  }
+  html.v1 .tool-check span{min-width:0;max-width:100%;overflow-wrap:anywhere}
+
+  /* A table may scroll inside its explicit .article-table-wrap, but it must
+     not enlarge the page itself. At narrow widths the editorial owner already
+     converts wrapped tables to block rows; make every resulting box fluid. */
+  html.v1 .article-table-wrap,
+  html.v1 .article-table-wrap :is(table,thead,tbody,tr,th,td){
+    max-width:100%;
+    min-width:0;
+  }
+
+  /* Home feature stacks use reverse/offset composition at normal sizes. Text
+     resizing is a readability mode, so the cards must stay within the fluid
+     stack instead of preserving decorative lateral offsets. */
+  html.v1[data-lrb-home="true"] :is(.yale-feature__grid,.yale-feature__stack,.yale-feature-card){
+    min-width:0;
+    max-width:100%;
+  }
+}
+
+/* Samuel: at <=1100px the feature reflows to one column. The horizontal
+   card rules live in the first child while the old vertical rail lived on
+   the later book child, so the same seam that is joined on desktop opened
+   again on tablet/mobile. Put one continuous rail on the outer stacked
+   feature: it spans cards, inter-row gap and book. The cards already use a
+   negative left margin equal to this inset, so their rules meet this axis. */
+@media (max-width:1100px){
+  html.v1[data-lrb-home="true"] .yale-feature--samuel .yale-feature__grid--reverse{
+    --samuel-responsive-rail-inset:clamp(1.2rem,2.6vw,2rem);
+    position:relative;
+    padding-left:var(--samuel-responsive-rail-inset);
+  }
+  html.v1[data-lrb-home="true"] .yale-feature--samuel .yale-feature__grid--reverse::before{
+    content:"";
+    position:absolute;
+    top:0;
+    bottom:0;
+    left:0;
+    width:2.5px;
+    background:#1d4f96;
+    pointer-events:none;
+    z-index:2;
+  }
+  html.v1[data-lrb-home="true"] .yale-feature--samuel .yale-feature-book{
+    background-image:none;
+    padding-left:0;
+  }
+}
+
+/* /libros/: the stage transition reserves 10px below the ordinary stage
+   padding for the blue/gold separator stack. The first design pass extended
+   the copy rail by only --books-stage-pad, so on desktop it necessarily
+   stopped 10px before that separator. Match the bottom compensation to the
+   actual parent padding so the rail reaches the transition physically. */
+@media (min-width:901px){
+  html.v1[data-editorial-context="obras"] main[data-family="books-index"] .books-stage__copy{
+    margin-top:calc(-1 * var(--books-stage-pad));
+    margin-bottom:calc(-1 * (var(--books-stage-pad) + 10px));
+    padding-top:var(--books-stage-pad);
+    padding-bottom:calc(var(--books-stage-pad) + 10px);
+  }
+}
+
+/* /libros/: base .books-stage keeps a desktop-scale grid gap after it changes
+   to one column at 900px. Combined with the media margin from the new stacked
+   composition that produced a large accidental void between cover and copy
+   on tablets. The stacked layout owns one deliberate gap only. */
+@media (max-width:900px){
+  html.v1[data-editorial-context="obras"] main[data-family="books-index"] :is(.books-stage,.books-stage-anthology){
+    gap:clamp(1.35rem,4vw,2.2rem);
+  }
+  html.v1[data-editorial-context="obras"] main[data-family="books-index"] .books-stage__media{margin-bottom:0}
+}
+
+/* The Obras context strip is deliberately sticky on larger screens, but the
+   page-specific selector has higher specificity than the generic <=639px
+   reflow rule above. Reassert the narrow non-sticky form explicitly so a
+   wrapped multi-row context menu never becomes a tall viewport obstruction. */
+@media (max-width:639px){
+  html.v1[data-editorial-context="obras"] .section-context{
+    position:relative;
+    top:auto;
+  }
+}
+
+/* Handwritten catalogue actions still need to survive 200% zoom/text spacing.
+   The arrow is a separate flex item, so permit it to wrap rather than forcing
+   an otherwise valid label past the inline edge. */
+html.v1[data-editorial-context="obras"] main[data-family="books-index"] :is(
+  .books-stage__actions .primary-action,
+  .books-stage__actions .text-action,
+  #recursos .ledger__action
+){
+  min-width:0;
+  flex-wrap:wrap;
+}
+
+/* /libros/: percentage-sized cover images used intrinsic shrink-to-fit figure
+   sizing. At exactly 1280px the Manecillas picture could therefore load with a
+   valid naturalWidth but collapse to a zero-width painted box. Give figure and
+   picture an explicit grid box before applying the image percentage; the same
+   rule keeps all three covers centered and removes the circular sizing path. */
+html.v1[data-editorial-context="obras"] main[data-family="books-index"] .books-stage__media figure,
+html.v1[data-editorial-context="obras"] main[data-family="books-index"] .books-stage__media picture{
+  display:grid;
+  place-items:center;
+  width:100%;
+}
+
+/* /libros/: the floating launcher is a duplicate of the sticky header's
+   Asistente entry. On <=1300px the catalogue copy reaches the viewport edge,
+   so any fixed launcher necessarily sits over reading content somewhere while
+   scrolling. Remove only this duplicate control; the widget remains mounted
+   and the sticky header still opens the same assistant panel. */
+@media (max-width:1300px){
+  html.v1[data-editorial-context="obras"] .assistant-widget__launcher{display:none}
+}

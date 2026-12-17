@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9791387745493",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee Poesía de Visor Libros y sigue a Jaime Siles en formato breve. No encaja con quien busca novela extensa, porque Colvmnae: 1319 (Visor de Poesía), de 92 páginas, es un poemario en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda. Sus 92 páginas en tapa blanda de Visor Libros se llevan en el bolsillo y se leen de una sentada; al ser un Visor de Poesía ligero, funciona para consulta rápida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Himnos tardíos: 1320 (Visor de Poesía), también de Jaime Siles, comparte colección y autor, pero son títulos distintos con numeración diferente, 1319 frente a 1320. Respecto a 100 poemas para matar el tiempo, aquel es antología para pasar el rato y este es un libro de autor único centrado en Colvmnae: 1319 (Visor de Poesía).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387745660",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "86486da2e064a984",
+  "origen": "meta-web"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "isbn-9791399153378",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a lectores de cómics que buscan reflexiones ligeras sobre comunicación y relaciones, presentes en la narrativa de Ella Frances Sanders. No encaja con quien busque información técnica estricta o guías de referencia pura, dado su formato gráfico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se empareja con «Lost in translation», de Ella Frances Sanders, manteniendo la misma autora y temática introspectiva en formato cómic. A diferencia de «Lost in translation AGAIN», donde el título ya indica una secuela directa, este estuche agrupa obras previas sin esa continuidad explícita en el nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399205541",
+        "isbn-9791399205558"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "bdd02052931dc6cc",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

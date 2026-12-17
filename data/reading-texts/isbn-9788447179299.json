@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9788447179299",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic y novela gráfica que siguen al equipo de Salvat y quieren una entrega autoconclusiva. No encaja con quien busca prosa sin ilustración, porque Los Vengadores es un cómic de 240 páginas en castellano.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa dura, con 240 páginas, edición de Salvat. El cartoné aporta rigidez para estantería y lectura compartida, y mantiene el mismo tamaño que otras entregas de la colección.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Daredevil, de Salvat, coincide en editorial, formato y extensión, pero cambia el protagonista solitario por el grupo. Con Spiderman: Cacería macabra, de Salvat, la base común es Salvat en tapa dura de 240 páginas, con enfoque coral en Los Vengadores frente a historia centrada en Spiderman.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788447179282",
+        "isbn-9788447179268"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7e9ed88e7cc89ab2",
+  "origen": "meta-web"
+}

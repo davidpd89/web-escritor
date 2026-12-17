@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9781365846663",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para lectores de poesía que siguen la obra de Miguel Ariza bajo el título En la piel de la mujer. Entra si interesa un poemario en tapa blanda de 132 páginas, no si se busca ensayo o novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición listada es tapa blanda de Lulu.com, con 132 páginas en castellano. Ese soporte permite lectura lineal y anotaciones en margen, sin alternativa Kindle entre los formatos disponibles para este título.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, comparte estante de poesía en español y se distingue por autoría, Miguel Ariza frente a Edmundo Llamas. Con (B)andadas, de David Rejas Plazas, coincide en libro breve de poesía y cambia la voz y el proyecto del autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781716131264",
+        "isbn-9791388532122"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "866604a7c6684a88",
+  "origen": "meta-web"
+}

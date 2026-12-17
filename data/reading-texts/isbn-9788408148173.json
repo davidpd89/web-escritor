@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788408148173",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a lectores juveniles interesados en la ciencia ficción, según la clasificación de la editoria Austral Editorial. No encaja con quienes busquen terror o ficción contemporánea sin elementos futuristas o distópicos.",
+      "evidencias": [
+        "categorias",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La única opción disponible es la tapa blanda. Con sus 256 páginas, ofrece una extensión manejable para lectura en cualquier lugar, aunque carece de la rigidez de una portada dura para uso intensivo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se encuentra catalogado junto a «1984 (Austral Mínima)», de George Orwell, compartiendo el sello Austral y los temas de distopía o control social propios de la ciencia ficción. También está vinculado a «Mecanoscrito del segundo origen: 1 (Novela gráfica)», de Martín Pardo, Manuel de Pedrolo, que adapta la misma obra a formato cómic.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411615907",
+        "isbn-9788445021248"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "57f3f4fe219cf927",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

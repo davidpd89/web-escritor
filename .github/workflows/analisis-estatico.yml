@@ -1,0 +1,107 @@
+name: Análisis estático
+
+# Tres empleados de limpieza recomendados por GPT (05/12): Ruff (errores y código muerto en Python), Pyright
+# (tipos en Python, sin anotaciones obligatorias) y Knip (ficheros, exportaciones y dependencias de npm sin uso).
+# Informativo y semanal: cada uno deja su recuento y los primeros avisos en el resumen y nunca bloquea una PR
+# (un linter que bloquea frena a los agentes sin arreglar nada). Cuando uno quede limpio puede pasar a PR.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 5 * * 3'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  python:
+    name: Ruff y Pyright
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            scripts/
+            tests/
+            qa/
+      - name: Ruff
+        id: ruff
+        continue-on-error: true
+        run: |
+          pipx run ruff==0.8.4 check --exit-zero --output-format concise --select E9,F,B,PLE scripts tests qa > ruff.txt 2>&1
+          pipx run ruff==0.8.4 check --exit-zero --statistics --select E9,F,B,PLE scripts tests qa > ruff-stats.txt 2>&1
+      - name: Pyright
+        id: pyright
+        continue-on-error: true
+        run: |
+          # basic: errores de tipos claros (atributos que no existen, llamadas con argumentos de más); sin pedir anotaciones.
+          # Se instala sin scripts de ciclo de vida y se ejecuta el binario local (npx sin --yes no descarga nada).
+          npm install --no-save --no-package-lock --ignore-scripts --prefix "$RUNNER_TEMP/pyright" pyright@1.1.390 > /dev/null
+          "$RUNNER_TEMP/pyright/node_modules/.bin/pyright" --level error --pythonversion 3.11 scripts > pyright.txt 2>&1 || true
+      - name: Resumen
+        if: always()
+        run: |
+          {
+            echo "## Ruff (E9, F, B, PLE)"; echo '```'; head -n 40 ruff-stats.txt 2>/dev/null; echo '```'
+            echo '<details><summary>Primeros avisos</summary>'; echo; echo '```'; head -n 150 ruff.txt 2>/dev/null; echo '```'; echo '</details>'
+            echo "## Pyright"; echo '```'; tail -n 1 pyright.txt 2>/dev/null; echo '```'
+            echo '<details><summary>Primeros errores</summary>'; echo; echo '```'; grep -E ' - error' pyright.txt 2>/dev/null | head -n 150; echo '```'; echo '</details>'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Guardar informes
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: analisis-python
+          path: |
+            ruff.txt
+            ruff-stats.txt
+            pyright.txt
+          if-no-files-found: ignore
+          retention-days: 30
+
+  knip:
+    name: Knip
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/
+            !/recomendaciones/
+            !/textos/
+      - name: Knip
+        id: knip
+        continue-on-error: true
+        run: |
+          npm ci --ignore-scripts
+          npm install --no-save --ignore-scripts knip@5.41.1 > /dev/null
+          ./node_modules/.bin/knip --no-exit-code --no-progress --reporter compact > knip.txt 2>&1
+      - name: Resumen
+        if: always()
+        run: |
+          {
+            echo "## Knip"; echo '```'; grep -E '^[A-Z][A-Za-z ]+ \([0-9]+\)' knip.txt 2>/dev/null || tail -n 20 knip.txt 2>/dev/null; echo '```'
+            echo '<details><summary>Detalle</summary>'; echo; echo '```'; head -n 200 knip.txt 2>/dev/null; echo '```'; echo '</details>'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Guardar informe
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: analisis-knip
+          path: knip.txt
+          if-no-files-found: ignore
+          retention-days: 30

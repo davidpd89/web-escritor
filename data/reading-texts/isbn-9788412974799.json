@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9788412974799",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca ensayo sobre libros y autores desde 1945 y quiere una lectura larga de 574 páginas en tapa blanda. No encaja con quien busca novela o una introducción breve.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda en Ediciones del Subsuelo, con 574 páginas. Es un volumen de 2026-10-28 que, por extensión, se presta a lectura por tramos y a consulta de libros y autores desde 1945 en castellano. Al ser tapa blanda, pesa menos que la tapa dura para ese número de páginas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), de Carlos Brito Díaz, Antonio Cano Ginés, María del Cristo Rodríguez Gómez, coincide en el formato de ensayo en castellano y difiere en el objeto, centrado en textos coloniales frente a libros y autores desde 1945.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788491925422"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "489be1f7295a9e76",
+  "origen": "meta-web"
+}

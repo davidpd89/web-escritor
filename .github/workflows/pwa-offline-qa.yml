@@ -1,0 +1,81 @@
+name: PWA offline QA
+
+on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
+  push:
+    branches: [main]
+    paths:
+      - "service-worker.js"
+      - "offline.html"
+      - "manifest.json"
+      - "assets/icon-*.png"
+      - "assets/fonts/is-normal-400-latin.woff2"
+      - "assets/fonts/mr-normal-400-700-latin.woff2"
+      - "qa/pwa-offline.mjs"
+      - "qa/pwa-cache-freshness-contract.mjs"
+      - "qa/pwa-shortcuts-contract.mjs"
+      - ".github/workflows/pwa-offline-qa.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+
+concurrency:
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+
+jobs:
+  pwa-offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Verify cache freshness / media-range policy
+        run: node qa/pwa-cache-freshness-contract.mjs
+
+      - name: Verify canonical manifest shortcuts
+        run: node qa/pwa-shortcuts-contract.mjs
+
+      - name: Install CI/QA dependencies (Node)
+        run: npm ci --ignore-scripts
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium (with OS deps)
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+
+      - name: Install Playwright OS deps only (browser cached)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: bash scripts/ci/playwright-install-deps.sh deps chromium
+
+      - name: Run PWA/offline contract QA
+        run: node qa/pwa-offline.mjs
+
+      - name: Upload PWA/offline evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: pwa-offline-evidence
+          path: artifacts/pwa-offline/
+          if-no-files-found: warn

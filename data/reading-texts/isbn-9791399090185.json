@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9791399090185",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Drácula, de Bram Stocker, encaja con quien busca Terror y con interés por la etiqueta Arte y diseño que le da Poebooks. No encaja con quien quiera alejarse de esos dos ámbitos que constan en la ficha editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa dura, sus 600 páginas de Drácula aguantan mejor la relectura y el regalo en estantería. Es el único que figura, pensado para lectura en papel.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Cine de terror contado a los niños (Imágenes), comparte el Terror pero desde el cine explicado a niños, no desde la novela de Bram Stocker. Frente a Nosferatu: 1 (Novela gráfica), ambos parten del mito del vampiro, uno en prosa en tapa dura y otro en lenguaje de viñetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788415448723",
+        "isbn-9788410492233"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d339b43e43e9d8c0",
+  "origen": "meta-web"
+}

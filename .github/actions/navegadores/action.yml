@@ -1,0 +1,49 @@
+name: Navegadores de Playwright con caché de apt
+description: >
+  Instala los navegadores de Playwright y sus librerías del sistema con dos cachés: la de los navegadores y la de los
+  paquetes .deb que apt descarga. Con la caché llena, apt instala desde disco en segundos aunque el espejo vaya lento.
+  02/12/2026: Cross-engine y Post-deploy caían por apt lento (install-deps de WebKit pasaba de 300 s y dejaba el
+  cerrojo de dpkg tomado). La clave usaba `env.ImageOS`, que en ese contexto está vacío: la caché de otra imagen
+  servía navegadores enlazados con librerías que la imagen nueva no trae. La imagen va ahora en un paso que la lee del
+  entorno del runner.
+inputs:
+  browsers:
+    description: Navegadores separados por espacios (chromium firefox webkit)
+    required: true
+runs:
+  using: composite
+  steps:
+    - id: img
+      shell: bash
+      run: |
+        echo "os=${ImageOS:-desconocida}-$(. /etc/os-release && echo "$VERSION_ID")" >> "$GITHUB_OUTPUT"
+        echo "nombre=$(echo '${{ inputs.browsers }}' | tr ' ' '-')" >> "$GITHUB_OUTPUT"
+
+    - id: nav
+      uses: actions/cache@v6
+      with:
+        path: ~/.cache/ms-playwright
+        key: playwright-${{ steps.img.outputs.nombre }}-${{ steps.img.outputs.os }}-${{ hashFiles('package-lock.json') }}
+
+    - uses: actions/cache@v6
+      with:
+        path: ~/.cache/pw-apt
+        key: pw-apt-${{ steps.img.outputs.nombre }}-${{ steps.img.outputs.os }}-${{ hashFiles('package-lock.json') }}
+        restore-keys: pw-apt-${{ steps.img.outputs.nombre }}-${{ steps.img.outputs.os }}-
+
+    - name: apt descarga en la carpeta cacheada y conserva los .deb
+      shell: bash
+      run: |
+        mkdir -p "$HOME/.cache/pw-apt/partial"
+        printf 'Dir::Cache::Archives "%s";\nBinary::apt::APT::Keep-Downloaded-Packages "true";\nAPT::Keep-Downloaded-Packages "true";\nAPT::Sandbox::User "root";\n' \
+          "$HOME/.cache/pw-apt" | sudo tee /etc/apt/apt.conf.d/99pw-cache >/dev/null
+        sudo rm -f /etc/apt/apt.conf.d/docker-clean
+
+    - name: Instalar navegadores y librerías
+      shell: bash
+      run: bash scripts/ci/playwright-install-deps.sh ${{ steps.nav.outputs.cache-hit == 'true' && 'deps' || 'full' }} ${{ inputs.browsers }}
+
+    - name: Dejar la caché de apt legible para guardarla
+      if: always()
+      shell: bash
+      run: sudo chmod -R a+rX "$HOME/.cache/pw-apt" && sudo rm -f "$HOME/.cache/pw-apt/lock"

@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791388356513",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Está dirigido a quienes buscan una obra poética de extensión reducida y prefieren alternar la lectura con pausas. Sus 98 páginas corresponden a un libro de poesía, no a una novela con una trama continuada.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 98 páginas en tapa blanda permiten disponer de un volumen de extensión reducida para llevar fuera de casa. El soporte impreso también permite marcar poemas y volver sobre determinados versos durante la relectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corte/frecuencia: 652 (Colección Valparaíso de Poesía) comparte con 100 poemas para matar el tiempo el género poético. Son obras de autores distintos: Roberto Vudoyra presenta un volumen de 98 páginas, mientras que Manuel Vivanco identifica su libro mediante el número de poemas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "199b9bbb1e2cebf8",
+  "origen": "chatgpt-web"
+}

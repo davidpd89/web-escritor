@@ -1,0 +1,31 @@
+{
+  "id": "isbn-9788412663167",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de novela gráfica, memoria histórica y testimonios biográficos ilustrados. Quienes busquen un estudio histórico académico en prosa o narrativa tradicional no hallarán aquí ese planteamiento.",
+      "evidencias": [
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y técnica de viñetas con Siegfried, de Jordi Peidro, obra centrada en la vida de Siegfried Meier. Con Insurrección (MEMORIA GRAFICA), también de Jordi Peidro, coincide en la misma línea editorial y el rescate de la memoria a través de la ilustración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412944051",
+        "isbn-9788412835694"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "63c9d7bae623acd9",
+  "origen": "gemini-api:gemini-flash-latest"
+}

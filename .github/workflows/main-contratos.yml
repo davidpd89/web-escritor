@@ -1,0 +1,113 @@
+name: Contratos en main tras fusionar
+
+# Las PR de código pasan su puerta contra el main de ese momento y el ruleset no exige rama al día (strict apagado el
+# 25/10: reiniciaba la CI de todos los lotes). Dos PR verdes por separado pueden dejar main en rojo: el 24/11 #1564 y
+# #1395 entraron con una hora de diferencia, el test de una no reconocía la paginación de la otra y nadie lo vio hasta
+# que las cargas de la noche cayeron una tras otra en la puerta (45517390273, 45528652551).
+#
+# Aquí corren los mismos contratos Python y Node que la puerta (scripts/run-*-contracts.sh) sobre main tras cada fusión
+# de código. scripts/night-autorepair.py vigila este flujo: si sale rojo lo relanza y, si repite, lo repara con IA, de
+# modo que un main roto por la tarde llega arreglado a la carga de la 01:17.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'qa/**'
+      - '.github/workflows/**'
+      - 'package.json'
+      - 'package-lock.json'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  # ADR 0009: conservar el run activo y como mucho un pendiente, sustituido por el main más reciente.
+  # Cancelar el activo en cada fusión deja main sin validar durante las ráfagas (seis cancelados el 17/12).
+  group: main-contratos
+  cancel-in-progress: false
+
+jobs:
+  contratos:
+    name: Contratos en main (${{ matrix.orden }})
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+      contents: read
+    # ADR 0003 fase 1d: en push a main el environment hace esperar al job sin ocupar runner (wait timer), y el
+    # productor «Generados en main» arranca primero. En PR y a mano, un environment sin reglas.
+    environment:
+      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      deployment: false
+    # Un job por orden y límite holgado: en serie pasaban de 60 min y GitHub da el límite agotado por «cancelled», que
+    # main_verde.py no cuenta: main quedaba sin comprobar y la carga seguía con el verde anterior (30/11: 46437236347).
+    timeout-minutes: 190
+    strategy:
+      fail-fast: false
+      matrix:
+        orden:
+          - bash scripts/run-python-contracts.sh todos 1/2
+          - bash scripts/run-python-contracts.sh todos 2/2
+          - bash scripts/run-node-contracts.sh
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install shared Python dependencies
+        run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
+      # pagefind/ ya no se versiona: los contratos Python lo leen del disco y los Node (test-seo-discoverability-smoke)
+      # construyen el dist, que exige pagefind-ui.js. En main guarda la caché que usan las PR.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+      - name: Run contracts
+        shell: bash
+        run: ${{ matrix.orden }}
+  reintentar-carga:
+    # Hueco 1 del 17/12 (.ci/cargas-2407-2399-2026-12-17.md): una PR de datos roja por un rojo de main esperaba a la
+    # carga de la noche siguiente aunque main volviera a verde por la mañana. Tras un verde que sigue a un rojo,
+    # scripts/reintento_main_verde.py despacha UNA carga motivo=reintento si hay PR de lote propio con obligatorios
+    # en rojo y ninguna carga en cola o en curso (el libro de la noche evita repetir con la misma cabeza y main).
+    # Un verde sin rojo previo no despacha nada: el script sale en segundos.
+    needs: contratos
+    if: success() && github.ref == 'refs/heads/main' && vars.READING_INTAKE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write       # libro de la noche (rama catalogo-estado, scripts/noche.py)
+      actions: write        # despachar reading-catalogue-sync.yml
+      pull-requests: read
+      statuses: read
+      checks: read
+    concurrency:
+      group: reintento-main-verde
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+          filter: blob:none
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Reanudar la PR de datos roja si main volvió a verde
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
+        run: python scripts/reintento_main_verde.py

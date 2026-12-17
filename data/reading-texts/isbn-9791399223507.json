@@ -1,0 +1,31 @@
+{
+  "id": "isbn-9791399223507",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a lectores que disfrutan de los relatos de terror, un subgénero dentro de la narrativa breve. No encaja con quienes busquen aventuras de acción o comedias, ya que la obra se clasifica específicamente en el ámbito del terror.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se asemeja a «Anatomía del miedo», de Rubin Editorial, porque ambos recogen textos breves donde la normalidad se desmorona ante lo macabro. También mantiene el tono de horror presente en «Ahí fuera gritando (Terror)», de Jordan Peele, aunque el enfoque temático puede variar en la ejecución narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445018347",
+        "isbn-9786316730589"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "0abe54798c810afe",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

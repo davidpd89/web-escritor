@@ -1,0 +1,31 @@
+html,body.assistant-embed{height:100%;min-height:0;background:var(--surface-page,#fff)}
+/* assistant.css scopes --assistant-* to .assistant-shell, which only exists
+   on /asistente/ itself -- this embed document (loaded in the widget's
+   iframe, see assets/assistant-widget.js) never gets that wrapper, so every
+   rule using those variables silently fell back to no color at all. Most
+   visibly, the send button rendered as a transparent square with a white
+   icon: invisible against the page background (reported live, screenshot
+   showed an empty box next to the textarea with no button visible). */
+body.assistant-embed{--assistant-blue:#1d4f96;--assistant-blue-deep:#0d2c57;--assistant-gold:#b8860b;--assistant-pale:#eefaff}
+body.assistant-embed{margin:0;overflow:hidden}
+.assistant-embed .assistant-chat{height:100%;min-height:0;max-height:none;border:0;border-radius:0;box-shadow:none}
+.assistant-embed .assistant-chat__log{padding:0 .9rem}
+.assistant-embed .assistant-message__bubble{padding-block:.95rem 1.05rem}
+.assistant-embed .assistant-message__bubble p{font-size:.96rem;line-height:1.5}
+.assistant-embed .assistant-message--user{padding-block:.75rem}
+.assistant-embed .assistant-message--user .assistant-message__bubble{width:min(88%,28rem);padding:.72rem .8rem}
+.assistant-embed .assistant-message__sources{margin-top:.75rem}
+.assistant-embed .assistant-message__sources a{min-height:42px;font-size:.74rem}
+.assistant-embed .assistant-starters{grid-template-columns:1fr;margin:0 .9rem}
+.assistant-embed .assistant-example{min-height:46px;border-right:0;border-bottom:1px solid color-mix(in srgb,var(--dp-ink,#171412) 15%,transparent);font-size:.84rem}
+.assistant-embed .assistant-example:last-child{border-bottom:0}
+.assistant-embed .assistant-message__suggestions{grid-template-columns:1fr}
+.assistant-embed .assistant-reply-chip{min-height:46px;border-right:0;border-bottom:1px solid color-mix(in srgb,var(--dp-ink,#171412) 15%,transparent)}
+.assistant-embed .assistant-reply-chip:last-child{border-bottom:0}
+.assistant-embed .assistant-composer{padding:.75rem .9rem calc(.75rem + env(safe-area-inset-bottom))}
+@media(max-width:420px){
+  .assistant-embed .assistant-chat__log{padding-inline:.72rem}
+  .assistant-embed .assistant-starters{margin-inline:.72rem}
+  .assistant-embed .assistant-composer{padding-inline:.72rem}
+  .assistant-embed .assistant-message--user .assistant-message__bubble{width:93%}
+}

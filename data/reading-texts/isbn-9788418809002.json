@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788418809002",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic y novela gráfica que siguen a Anabel Colazo y buscan historias cortas en castellano. No encaja con quien espera novela de texto largo, porque son 116 páginas en tapa blanda ilustrada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 116 páginas de Encuentros cercanos (Anabel Colazo) se leen de una sentada y se prestan bien. Al figurar solo tapa blanda entre los formatos disponibles, no hay versión Kindle ni audiolibro para este título.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a El Cristal Imposible (La mansión en llamas), de Anabel Colazo, por compartir autora y estante de cómic y novela gráfica. Frente a No mires atrás (NOVELA GRAFICA), de Anabel Colazo, mantiene el dibujo de la autora pero cambia la historia y los personajes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494323270",
+        "isbn-9788410264816"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "8cb2237b14a09903",
+  "origen": "meta-web"
+}

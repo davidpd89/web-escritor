@@ -1,0 +1,73 @@
+name: Editorial facts check
+
+on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'autor.html'
+      - 'libros/**'
+      - 'las-manecillas-del-recuerdo/**'
+      - 'prensa.html'
+      - 'premios.html'
+      - 'eventos.html'
+      - 'ferias.html'
+      - 'ai/**'
+      - 'llms*.txt'
+      - 'humans.txt'
+      - 'press-kit/**'
+      - 'manifest.json'
+      - 'editorial-facts.json'
+      - 'scripts/check-editorial-facts.py'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Estado que se quiere validar'
+        required: true
+        default: auto
+        type: choice
+        options:
+          - auto
+          - prelaunch
+          - launch
+
+permissions:
+  contents: read
+  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+
+concurrency:
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+
+jobs:
+  editorial-facts:
+    runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-1' || format('qa-{0}-editorial-facts', github.run_id) }}
+      queue: max
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      # arbol_publicado.listar materializa sin caché (~8 min) si falta lo generado: antes, la acción (con caché).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
+      - name: Check launch-critical editorial facts
+        env:
+          MANUAL_MODE: ${{ github.event.inputs.mode || 'auto' }}
+        run: python scripts/check-editorial-facts.py --mode "$MANUAL_MODE"
+      - name: Check Las manecillas del recuerdo prelaunch markers
+        run: python scripts/apply-manecillas-launch-state.py --check

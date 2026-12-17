@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "autopublish": true,
+  "generate_audio": false,
+  "max_new_books": 200,
+  "max_requests": 1200,
+  "request_delay_seconds": 1.5,
+  "lookback_days": 365,
+  "preorder_days": 180,
+  "amazon_partner_tag": "davidporto-21",
+  "sources": [
+    {
+      "id": "penguin-es",
+      "provider": "penguin",
+      "hosts": [
+        "www.penguinlibros.com"
+      ],
+      "index_urls": [
+        "https://www.penguinlibros.com/es/content/113-novedades-en-libros",
+        "https://www.penguinlibros.com/es/content/113-novedades-en-libros?page=2",
+        "https://www.penguinlibros.com/es/content/113-novedades-en-libros?page=3",
+        "https://www.penguinlibros.com/es/content/113-novedades-en-libros?page=4",
+        "https://www.penguinlibros.com/es/content/113-novedades-en-libros?page=5",
+        "https://www.penguinlibros.com/es/"
+      ],
+      "cover_use_basis": "Cubierta proporcionada en la ficha oficial de la edición para su identificación bibliográfica, con atribución y enlace a la editorial. No se declara licencia abierta ni se reutiliza como imagen de Pinterest.",
+      "enabled": true
+    },
+    {
+      "id": "planeta-es",
+      "provider": "planeta",
+      "hosts": [
+        "www.planetadelibros.com"
+      ],
+      "index_urls": [
+        "https://www.planetadelibros.com/libros-proximamente/p/1",
+        "https://www.planetadelibros.com/libros-proximamente/p/2",
+        "https://www.planetadelibros.com/libros-proximamente/p/3",
+        "https://www.planetadelibros.com/libros-proximamente/p/4",
+        "https://www.planetadelibros.com/libros-proximamente/p/5",
+        "https://www.planetadelibros.com/libros-proximamente/p/6",
+        "https://www.planetadelibros.com/libros-novedades/p/1",
+        "https://www.planetadelibros.com/libros-novedades/p/2",
+        "https://www.planetadelibros.com/libros-novedades/p/3",
+        "https://www.planetadelibros.com/libros-novedades/p/4",
+        "https://www.planetadelibros.com/libros-novedades/p/5",
+        "https://www.planetadelibros.com/libros-novedades/p/6",
+        "https://www.planetadelibros.com/libros-novedades/p/7",
+        "https://www.planetadelibros.com/libros-novedades/p/8"
+      ],
+      "cover_use_basis": "Cubierta proporcionada en la ficha oficial de la edición para su identificación bibliográfica, con atribución y enlace a la editorial. No se declara licencia abierta ni se reutiliza como imagen de Pinterest.",
+      "enabled": true
+    },
+    {
+      "id": "anagrama-es",
+      "provider": "generic",
+      "hosts": [
+        "www.anagrama-ed.es"
+      ],
+      "cover_hosts": [
+        "cms.anagrama-ed.es"
+      ],
+      "index_urls": [
+        "https://www.anagrama-ed.es/catalogo"
+      ],
+      "product_path": "/libro/[a-z0-9_-]+/[^/]+/97[89][0-9]{10}/[A-Z0-9_]+",
+      "default_publisher": "Editorial Anagrama",
+      "collection_from_path": 1,
+      "collection_names": {
+        "panorama-de-narrativas": "Panorama de narrativas",
+        "narrativas-hispanicas": "Narrativas hispánicas",
+        "cronicas": "Crónicas",
+        "argumentos": "Argumentos",
+        "nuevos-cuadernos-anagrama": "Nuevos cuadernos Anagrama",
+        "compactos": "Compactos",
+        "intervenciones": "Intervenciones",
+        "la-bella-varsovia": "La bella Varsovia",
+        "contraseñas": "Contraseñas"
+      },
+      "subject_by_collection": {
+        "panorama-de-narrativas": "Narrativa",
+        "narrativas-hispanicas": "Narrativa",
+        "cronicas": "Crónica",
+        "argumentos": "Ensayo",
+        "nuevos-cuadernos-anagrama": "Ensayo",
+        "intervenciones": "Ensayo",
+        "la-bella-varsovia": "Poesía"
+      },
+      "cover_use_basis": "Cubierta proporcionada en la ficha oficial de la edición para su identificación bibliográfica, con atribución y enlace a la editorial. No se declara licencia abierta ni se reutiliza como imagen de Pinterest.",
+      "enabled": true,
+      "cover_order": [
+        "og",
+        "jsonld"
+      ]
+    },
+    {
+      "id": "nordica-es",
+      "provider": "generic",
+      "hosts": [
+        "nordicalibros.com"
+      ],
+      "cover_hosts": [
+        "nordicalibros.com"
+      ],
+      "index_urls": [
+        "https://nordicalibros.com/",
+        "https://nordicalibros.com/novedades/"
+      ],
+      "product_path": "/product/[a-z0-9-]+/",
+      "default_publisher": "Nórdica Libros",
+      "author_link": "/autor/",
+      "regex": {
+        "pvp": "Comprar libro en papel[^<]*<span[^>]*>([^<]*€)"
+      },
+      "author_order": "last_first",
+      "cover_order": [
+        "og",
+        "jsonld"
+      ],
+      "cover_use_basis": "Cubierta proporcionada en la ficha oficial de la edición para su identificación bibliográfica, con atribución y enlace a la editorial. No se declara licencia abierta ni se reutiliza como imagen de Pinterest.",
+      "enabled": true
+    },
+    {
+      "id": "duomo-es",
+      "provider": "generic",
+      "hosts": [
+        "www.duomoediciones.com"
+      ],
+      "cover_hosts": [
+        "www.duomoediciones.com"
+      ],
+      "index_urls": [
+        "https://www.duomoediciones.com/"
+      ],
+      "product_path": "/libro/[a-z0-9-]+/",
+      "default_publisher": "Duomo Ediciones",
+      "author_link": "/autor/",
+      "cover_use_basis": "Cubierta proporcionada en la ficha oficial de la edición para su identificación bibliográfica, con atribución y enlace a la editorial. No se declara licencia abierta ni se reutiliza como imagen de Pinterest.",
+      "enabled": true
+    },
+    {
+      "id": "periferica-es",
+      "provider": "generic",
+      "hosts": [
+        "www.editorialperiferica.com"
+      ],
+      "cover_hosts": [
+        "www.editorialperiferica.com"
+      ],
+      "index_urls": [
+        "https://www.editorialperiferica.com/"
+      ],
+      "product_path": "/libros/[a-z0-9-]+/",
+      "default_publisher": "Editorial Periférica",
+      "author_link": "/autor/",
+      "default_format": "tapa-blanda",
+      "regex": {
+        "sinopsis": "id=\"description\"[^>]*>(.*?)<div class=\"text-right\""
+      },
+      "cover_use_basis": "Cubierta proporcionada en la ficha oficial de la edición para su identificación bibliográfica, con atribución y enlace a la editorial. No se declara licencia abierta ni se reutiliza como imagen de Pinterest.",
+      "enabled": true
+    },
+    {
+      "id": "amazon-novedades",
+      "provider": "todostuslibros",
+      "enabled": true,
+      "hosts": [
+        "www.todostuslibros.com"
+      ],
+      "index_urls": [],
+      "cover_use_basis": "Portada tipográfica propia generada con los datos bibliográficos; no reproduce la cubierta editorial",
+      "notes": "Novedades y próximos lanzamientos que el radar de Amazon detecta y faltan en el catálogo. De Amazon solo se usa el ISBN en la misma ejecución; la ficha (título, autoría, sello, fecha, PVP, categorías y descripción editorial) sale de todostuslibros.com (CEGAL)."
+    },
+    {
+      "id": "todostuslibros-altas",
+      "provider": "todostuslibros",
+      "enabled": true,
+      "hosts": [
+        "www.todostuslibros.com"
+      ],
+      "index_urls": [
+        "https://www.todostuslibros.com/sitemap.xml"
+      ],
+      "sitemap_files": 2,
+      "cover_use_basis": "Portada tipográfica propia generada con los datos bibliográficos; no reproduce la cubierta editorial",
+      "notes": "Altas recientes de todostuslibros.com (CEGAL) por su mapa del sitio: 1 petición al índice y 1 por hoja (las sitemap_files más nuevas) descubren miles de ISBN; cada ficha se lee una sola vez. Sin autoediciones (978-84-09). Lo que cae fuera de la ventana no se vuelve a leer hasta que entra en ella."
+    }
+  ],
+  "publisher_aliases": [
+    {
+      "slug": "salamandra",
+      "aliases": [
+        "Salamandra Infantil y Juvenil",
+        "Salamandra Bolsillo",
+        "Salamandra Graphic"
+      ]
+    },
+    {
+      "slug": "nova",
+      "aliases": [
+        "Nova",
+        "NOVA"
+      ]
+    },
+    {
+      "slug": "ediciones-b",
+      "aliases": [
+        "B",
+        "B de Bolsillo",
+        "B de Blok",
+        "B DE BLOK",
+        "B de Bolsillo Ediciones"
+      ]
+    },
+    {
+      "slug": "alfaguara",
+      "aliases": [
+        "Alfaguara IJC",
+        "Alfaguara Infantil y Juvenil",
+        "Alfaguara Juvenil"
+      ]
+    },
+    {
+      "slug": "suma-de-letras",
+      "aliases": [
+        "Suma",
+        "SUMA"
+      ]
+    }
+  ],
+  "amazon_price_refresh": {
+    "enabled": true,
+    "sweep_days": 1,
+    "page_formats_per_run": 0,
+    "real_covers_per_run": 0,
+    "notes": "page_formats_per_run y real_covers_per_run a 0: las fichas de Amazon (formatos y portadas) las audita sin cupo scripts/reading-amazon-audit.py desde el equipo local, con registro por libro en data/reading-amazon-audit.json. Solo Creators API, ISBN o ASIN verificado, EUR y compra nueva. Cada noche se revisan los libros consultados hace más tiempo, de modo que todo el catálogo se recorre cada sweep_days. El precio de cada formato se guarda en formatos_compra y sigue publicado hasta que llega uno nuevo. La búsqueda por título y autor añade las ediciones Kindle y audiolibro en español. Sin más límite que el de Amazon (8640 peticiones al día); una denegación detiene el lote."
+  },
+  "amazon_radar": {
+    "enabled": false,
+    "pages": 10,
+    "max_requests": 1500,
+    "max_depth": 3,
+    "notes": "Próximamente y novedades de Amazon (Libros, NewestArrivals) que faltan en el catálogo. Cada nodo que llena sus 10 páginas se parte en sus hijos (GetBrowseNodes) hasta 3 niveles o 1500 peticiones (~28 min a 1/s). Los ISBN españoles o en castellano pasan a la ingesta de esta misma ejecución; el informe da nodos leídos y nodos que siguen sin cubrir."
+  },
+  "ratings_refresh": {
+    "enabled": false,
+    "goodreads_requests_per_day": 100,
+    "google_books_requests_per_day": 40,
+    "hardcover_requests_per_day": 40,
+    "notes": "DESACTIVADO 19/11: la web no muestra notas (la ficha enlaza a Goodreads por ISBN, decisión 08/11) y el reto WAF de Goodreads tumbaba cada noche. Se conservan las 183 existentes. Antes: hasta 100 consultas públicas por ISBN a Goodreads y 40 por API a Google Books y Hardcover; estas dos APIs solo se consultan si tienen su secreto. Cada valoración identifica su proveedor. No se consultan reseñas ni bibliotecas personales. Un proveedor indisponible o limitado se detiene hasta la siguiente ejecución, conservando los datos y sus fechas reales."
+  },
+  "author_wikipedia": {
+    "enabled": true,
+    "requests_per_run": 10,
+    "notes": "Biografía breve de Wikipedia (es) solo para autores bibliográficos sin ficha editorial; valida título exacto, ocupación y no desambiguación."
+  },
+  "amazon_catalogo": {
+    "enabled": true,
+    "peticiones": 600,
+    "altas": 1000,
+    "notes": "Fuente de altas nocturnas: scripts/catalogo_amazon.py (semillas ISBN del sitemap de todostuslibros y novedades por sello en Creators API). Estado entre noches en la rama catalogo-estado (scripts/catalogo_estado.py), guardado solo tras poner los libros a salvo en una rama de datos. altas acota cada PR (1000: aplicar cuesta ~0,7 s por libro y el resto de la tanda, build, QA y precios, es fijo; con 200 la noche se iba en tandas casi vacías); la cadena nocturna lanza otro lote mientras entren libros. Sustituye a la ingesta editorial y al radar.",
+    "semillas_fechas": {
+      "peticiones": 1500,
+      "adelante": 183,
+      "atras": 60,
+      "notes": "Listados por fecha de todostuslibros, por rondas de cercanía a hoy (hoy y mañana antes que nada). La ventana es la de novedades (FRESH_BACK/FRESH_AHEAD de catalogo_amazon.py, −60/+183; un test lo exige): hasta el 14/12 iba a +30 con 450 peticiones y dejaba 8 listados sin terminar y sin semillas lo anunciado a más de un mes. Una vez al día, con pausa de 1 s: el tope solo acota el tiempo."
+    },
+    "semillas_autores": {
+      "paginas": 10,
+      "dias": 60,
+      "notes": "Fuente 2 (15/12): libros en Amazon de los autores con ficha (búsqueda por autor), solo papel, en castellano y con el autor como autor. Entran como semillas normales (mismas puertas y cuarentena); la ficha no crea nada. Sin tope propio de peticiones: la mitad de lo que quede de la noche (el resto resuelve lo encolado) y el 429/Retry-After lo gestiona el cliente. Hasta 10 páginas por autor (el máximo que sirve Amazon), por turnos: primero los menos cubiertos del catálogo; cada autor se repite a los 60 días."
+    }
+  }
+}

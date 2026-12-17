@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791399228496",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "El libro de familia se dirige a lectores que buscan poesía en castellano antes que una narración convencional. Sus 124 páginas permiten alternar la lectura con otras obras y dedicar tiempo a la interpretación de los textos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 124 páginas, El libro de familia cuenta con una edición en tapa blanda de extensión contenida. Su cubierta flexible resulta práctica para llevar el ejemplar durante desplazamientos o marcar los textos a los que se quiera regresar.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro de familia y 100 poemas para matar el tiempo comparten el interés por la lectura poética. La comparación permite escoger entre la escritura de Víctor Alarcón y la propuesta de Manuel Vivanco, cuyo título anuncia una colección de poemas con una cantidad determinada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "11a2c5b6d24c3ebb",
+  "origen": "chatgpt-web"
+}

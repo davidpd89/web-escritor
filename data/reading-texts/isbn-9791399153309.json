@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9791399153309",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca divulgación científica en infantil y juvenil, con una edición ilustrada de 104 páginas. No encaja con quien quiere una novela con trama ni con quien evita los libros centrados en un solo tema natural.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 104 páginas resisten mejor el uso repetido y la consulta, y la edición de Libros del Zorro Rojo queda bien para regalo. Al ser el único formato disponible, no hay alternativa en tapa blanda, Kindle o audiolibro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Academia de ingeniería. Inteligencia artificial y robots (Juegos), que aborda técnica con enfoque de juegos, Ornitología se centra en aves y mantiene el tono divulgativo. Comparado con Aprende ciencia con Mon. El cuerpo humano, ambos son de ciencia para infantil y juvenil, pero el de Giselle Clarkson trata ornitología en 104 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788468378831",
+        "isbn-9788408294825"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "9aa3b4dfbb0bde88",
+  "origen": "meta-web"
+}

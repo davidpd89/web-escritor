@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791388532832",
+  "familia": "practico",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Se dirige a lectores interesados en las memorias y el desarrollo personal que buscan una lectura de extensión reducida. Sus 120 páginas encajan menos con quienes prefieren una biografía extensa o una obra de ficción.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 120 páginas en castellano. Su extensión permite repartir la lectura en sesiones breves y llevar el ejemplar durante los desplazamientos habituales sin cargar con un volumen extenso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Renacer desde dentro II comparte con 1 de 700. Mi historia el interés por las lecturas de carácter personal. Mientras que el título de Rocío Ortega López presenta expresamente una historia propia, la obra de Fernando Santana se sitúa también en el ámbito del desarrollo personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d30433fb2769c7c9",
+  "origen": "chatgpt-web"
+}

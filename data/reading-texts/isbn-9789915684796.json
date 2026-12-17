@@ -1,0 +1,31 @@
+{
+  "id": "isbn-9789915684796",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a profesionales del ámbito legal y estudiantes que buscan información especializada sobre delitos ambientales en empresas. No apto para lectores de novela o público general sin formación jurídica previa, dado su enfoque técnico especializado.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se alinea con autores que tratan aspectos específicos de la práctica legal, como Víctor Rodríguez Alonso en Actuación conjunta en la agresión sexual. Ambos abordan conductas ilícitas desde una perspectiva técnica, a diferencia de la narrativa criminal de ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370475949"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "574c8e1b8a5bdbdb",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

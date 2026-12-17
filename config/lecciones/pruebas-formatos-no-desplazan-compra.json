@@ -1,0 +1,9 @@
+{
+  "id": "pruebas-formatos-no-desplazan-compra",
+  "clase": "contenido secundario antes del CTA de compra",
+  "invariante": "Los enlaces KU y Audible permanecen dentro de formatos sin empujar Comprar fuera de la primera pantalla de 900 px a 320, 390, 768, 1024 y 1440 px.",
+  "control": [
+    "qa/reading-catalogue-v2-browser.mjs"
+  ],
+  "estado": "automatica"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "isbn-9791388150326",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lector de aventuras en infantil y juvenil que busca libro corto de 40 páginas en tapa dura. El título lo identifica como el n.º 0 de Triceratops, inicio de serie. No encaja con quien busca novela larga o ensayo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa dura, en edición de Editorial Rimpompante, con 40 páginas. Ese cartón protege mejor en manos pequeñas y aguanta el uso repetido. Es el único formato que figura en los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "39a1e7ba14b29103",
+  "origen": "meta-web"
+}

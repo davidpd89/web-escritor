@@ -1,0 +1,32 @@
+{
+  "id": "isbn-9788467984613",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Se dirige a los seguidores del manga de fantasía que siguen la historia de Yuki Tabata. Está pensado para lectores juveniles interesados en este tipo de narrativa en formato cómic.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y universo con «Black Clover 19», de Yuki Tabata, mantener la coherencia de la serie. Además, se alinea con títulos de género fantástico como «Acero de sol y luna, vol. 10», de Daruma Matsuura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467944754",
+        "isbn-9791388495052"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "82733d148b12bb8b",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

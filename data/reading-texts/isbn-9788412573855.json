@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9788412573855",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca poesía en castellano de Adrián Viéitez y prefiere volúmenes breves. Con 80 páginas en tapa blanda, queda lejos de quien espera novela larga, ensayo o teatro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, que para 80 páginas de Editorial Dieciséis permite lectura en un rato, anotaciones al margen y transporte cómodo. Ese formato conserva el poema en página sin depender de pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con (B)andadas, de David Rejas Plazas, coincide en ser poesía en castellano en tapa blanda y se diferencia por autoría y por las 80 páginas de Adrián Viéitez. Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte volumen breve de poesía y se distingue porque Alta escuela musical es un único poemario de autor, no antología.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "autores",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "314187cc36f5625b",
+  "origen": "meta-web"
+}

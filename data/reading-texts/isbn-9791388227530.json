@@ -1,0 +1,48 @@
+{
+  "id": "isbn-9791388227530",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca un ensayo breve de 122 páginas de Salvador Fernández publicado por Libros Indie. No encaja con quien espera una novela juvenil de ficción, porque el libro se encuadra en Ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda. Con 122 páginas en tapa blanda resulta ligero para llevar y subrayar, editado por Libros Indie.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano), coincide en tratarse de ensayo en castellano de un solo autor. Un mundo sin prodigios, de Salvador Fernández, tiene 122 páginas y edición de Libros Indie en tapa blanda, mientras el otro pertenece a Obras Selectas Alejandro Llano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "da87a0ec4c659473",
+  "origen": "meta-web"
+}

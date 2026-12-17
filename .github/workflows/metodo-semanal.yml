@@ -1,0 +1,47 @@
+name: Método semanal
+
+# Medida semanal del método (ADR 0001): consumo de Actions y métricas de PR (puerta roja, relanzados, horas de main
+# en rojo) con scripts/consumo_actions.py. Antes se lanzaba a mano «cuando tocara» y no se repetía. El resultado va
+# como comentario a la issue fija «Métricas del método» (etiqueta metricas-metodo), que se crea si no existe, para
+# que la lean David y el agente sin buscar el run.
+
+on:
+  schedule:
+    - cron: '43 5 * * 1'    # lunes de madrugada (solo lee; no escribe en main)
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+  pull-requests: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Medir los últimos 7 días
+        run: python scripts/consumo_actions.py --dias 7 --jobs > "$RUNNER_TEMP/metodo.md"
+      - name: Publicar en la issue de métricas
+        run: |
+          num=$(gh api --paginate "repos/$GH_REPO/issues?labels=metricas-metodo&state=open" -q '.[].number' | head -1)
+          if [ -z "$num" ]; then
+            gh label create metricas-metodo --color 0E8A16 --description 'Medida semanal del método' 2>/dev/null || true
+            num=$(gh issue create --title 'Métricas del método' --label metricas-metodo \
+              --body 'Medida semanal automática de .github/workflows/metodo-semanal.yml (ADR 0001).' | grep -o '[0-9]*$')
+          fi
+          gh issue comment "$num" --body-file "$RUNNER_TEMP/metodo.md"

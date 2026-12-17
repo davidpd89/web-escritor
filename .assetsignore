@@ -1,0 +1,96 @@
+# GENERADO por scripts/build-public-dist.py --emit-assetsignore — no editar a mano.
+#
+# Política allowlist-first. Cloudflare Wrangler documenta `.assetsignore` con
+# formato `.gitignore`. Se ignora todo el root y se reabren únicamente los
+# namespaces/ficheros clasificados como web pública. Un fichero técnico nuevo
+# queda fuera por defecto, aunque nadie conozca todavía su nombre.
+#
+# Mantener sincronizado: python scripts/build-public-dist.py --check-assetsignore
+/*
+
+!/404.html
+!/59347d39b5684876a7ccc84382f31758.txt
+!/CNAME
+!/THIRD_PARTY_NOTICE_SILABAJS.md
+!/autor.html
+!/aviso-legal.html
+!/editoriales-sitemap.xml
+!/eventos.html
+!/favicon.ico
+!/ferias.html
+!/humans.txt
+!/index.html
+!/llms-full.txt
+!/llms.txt
+!/manifest.json
+!/offline.html
+!/premios.html
+!/prensa.html
+!/privacidad.html
+!/robots.txt
+!/samuel-entre-mundos.html
+!/script.js
+!/service-worker.js
+!/sitemap.xml
+!/styles.css
+!/sitemap-*.xml
+
+!/al-otro-lado/
+!/accesibilidad/
+!/ai/
+!/apoyar/
+!/asistente/
+!/assets/
+!/atlas-literario/
+!/clubes-de-lectura/
+!/comunidad/
+!/convocatorias-escritores/
+!/cuaderno/
+!/editoriales/
+!/empieza-aqui/
+!/fragmento/
+!/gracias-suscripcion/
+!/herramientas/
+!/las-manecillas-del-recuerdo/
+!/lectores-beta/
+!/libros/
+!/mapa-del-sitio/
+!/metodologia-editorial/
+!/pagefind/
+!/press-kit/
+!/recomendaciones/
+!/recursos/
+!/redes-sociales/
+!/universo/
+
+# Exclusiones dentro de namespaces públicos.
+/assets/manecillas/source/
+/assets/no usadas/
+/assets/manecillas-social-4x5-aviso.webp
+/assets/manecillas-social-4x5-disponible.webp
+/assets/manecillas-social-story-9x16.webp
+/press-kit/package-manifest.json
+**/wrangler*.jsonc
+**/cloudflare-worker-*.js
+**/package.json
+**/package-lock.json
+**/lighthouserc*.json
+**/*.tfstate
+**/.env
+**/.env.*
+**/*.sql
+**/*.pem
+**/*.key
+**/README.md
+
+# /apoyar/ V1: solo la página registrada, nunca otros archivos.
+/apoyar/*
+!/apoyar/index.html
+
+# /comunidad/: solo la página generada, nunca otros archivos.
+/comunidad/*
+!/comunidad/index.html
+
+# Rutas gated derivadas de data/content-registry.json.
+/donde-empieza-la-jaula/
+/recursos/herramientas-para-escritores/

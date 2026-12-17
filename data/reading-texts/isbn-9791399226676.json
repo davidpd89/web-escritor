@@ -1,0 +1,48 @@
+{
+  "id": "isbn-9791399226676",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca en castellano un volumen de historia de Federico Goded publicado por Art Literum. No encaja con quien espera otro género, porque la editorial lo incluye en historia y consta de 653 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, El siglo de la libertad reúne sus 653 páginas en un solo volumen de Art Literum. Es el único formato disponible en castellano, útil para tenerlo en estantería, subrayar y llevar de casa a la biblioteca.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), El siglo de la libertad comparte el encuadre en historia pero no se centra en embajadores entre 1350 y 1525. Comparado con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), uno aborda un siglo y el otro unas actas municipales concretas de 1428.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788413195520"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7f7543e45de69179",
+  "origen": "meta-web"
+}

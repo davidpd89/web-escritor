@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9791370604851",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca un libro visual corto de 42 páginas sobre arte y diseño firmado por CAMÍ con el título Artemis. No encaja con quien necesita una novela o un manual extenso, porque la obra está clasificada en Arte y diseño y consta de 42 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, edición de Grupo Editorial Círculo Rojo SL con 42 páginas. El formato impreso permite ver las páginas a doble vista y conservarlo como objeto breve, sin alternativa digital listada.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, que recopila casos de diseño, Artemis de CAMÍ se presenta como obra de 42 páginas centrada en una propuesta propia. Respecto a 100 fotografías que remueven la conciencia, ambos son libros visuales, pero uno trabaja fotografía documental y el otro se ubica en Arte y diseño desde autoría individual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3571952f371df97c",
+  "origen": "meta-web"
+}

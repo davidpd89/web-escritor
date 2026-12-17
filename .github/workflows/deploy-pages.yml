@@ -1,0 +1,444 @@
+name: Deploy Pages
+
+on:
+  push:
+    branches:
+      - main
+  # Cambio de día (D1, R4-4): a las 00:05 de Madrid se vuelve a publicar con la fecha nueva aunque no haya
+  # commits (novedades, próximos, ofertas). GitHub usa UTC: 22:05 en verano y 23:05 en invierno; el job «dia»
+  # descarta la que cae a las 23 de Madrid (aún el día anterior). Un retraso de GitHub no la pierde.
+  schedule:
+    - cron: '5 22 * * *'
+    - cron: '5 23 * * *'
+  workflow_dispatch:
+    inputs:
+      before_sha:
+        description: 'Previous main commit for a validated automatic merge (IndexNow)'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Un run en marcha y como mucho uno esperando por clase de disparo. Sin esto cada push a main encolaba un run entero
+# (el job «dia» no tiene grupo): el 02/12, con Actions saturado, había 5 despliegues de main en cola desde las 13:37.
+# Push/manual y cambio de día van en grupos distintos: un disparo de medianoche que «dia» descarta no sustituye a un
+# despliegue por push pendiente. El pendiente más nuevo sustituye al anterior (publica el main más reciente).
+concurrency:
+  group: deploy-pages-${{ github.event_name == 'schedule' && 'dia' || 'publicar' }}
+  cancel-in-progress: false
+
+jobs:
+  # De los dos horarios, solo publica el que corresponde a las 00:05 de Madrid (22:05 UTC en verano, 23:05 en
+  # invierno), decidido por el cron que disparó y el horario vigente, no por la hora de llegada: un retraso de
+  # GitHub no lo pierde y en verano no se publica dos veces. Push y manuales, siempre.
+  # En push y a mano siempre se publica: el job no corre y `build` calcula el día él mismo. Medido el 08/12: con
+  # Actions lleno, este job de 2 s esperaba 4,4 min en cola antes de que `build` pudiera ni pedir runner.
+  dia:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write  # solo para cancelar su propio run cuando el disparo programado se descarta
+    outputs:
+      hoy: ${{ steps.dia.outputs.hoy }}
+      seguir: ${{ steps.dia.outputs.seguir }}
+    steps:
+      - name: Día del despliegue (Madrid)
+        id: dia
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "hoy=$(TZ=Europe/Madrid date +%F)" >> "$GITHUB_OUTPUT"
+          seguir=true
+          if [ "$EVENT_NAME" = schedule ]; then
+            # +0200 verano: vale el de las 22 UTC; +0100 invierno: el de las 23 UTC.
+            if [ "$(TZ=Europe/Madrid date +%z)" = +0200 ]; then propio='5 22 * * *'; else propio='5 23 * * *'; fi
+            [ "$CRON" = "$propio" ] || seguir=false
+          fi
+          echo "seguir=$seguir" >> "$GITHUB_OUTPUT"
+      # Un disparo descartado acababa en «success» sin desplegar nada: los workflow_run de Deploy Pages con
+      # conclusion == 'success' (QA PWA en vivo, auditoría profunda) recorrían producción dos y tres veces por sha
+      # (07/12), y pulso lo contaba como despliegue. Cancelado, ninguno se dispara y pulso no se engaña.
+      - name: Disparo descartado, se cancela el run
+        if: steps.dia.outputs.seguir == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh run cancel "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY"
+          sleep 60  # la cancelación llega en segundos; sin esperar, el job acabaría antes en success
+
+  build:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+    needs: dia
+    # `dia` omitido (push o manual) = publicar; programado, solo si `dia` dijo seguir.
+    if: ${{ !cancelled() && (needs.dia.result == 'skipped' || needs.dia.outputs.seguir == 'true') }}
+    # La concurrencia va en el build, no en el workflow: un disparo descartado no cancela un despliegue por push.
+    concurrency:
+      group: pages-build
+      cancel-in-progress: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 45  # rehacer la cadena con el día (~4-8 min), construir, subir a Pages y a Workers
+    outputs:
+      primario: ${{ steps.plan.outputs.primario }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      # Lo que depende del día (portal, páginas, próximos, ofertas, descuentos caducados) se rehace con la fecha
+      # de Madrid de hoy, no con la de los datos del último commit: así el día cambia aunque una noche no haya
+      # carga. Toda la cadena (shell, sitemap, Pagefind) para que nada quede del día anterior.
+      # La misma acción la usa postdeploy-deep-audit para comparar producción con lo que de verdad se publicó.
+      # El día lo fija `dia` en el disparo programado; en push y a mano, este paso (mismo cálculo).
+      - name: Día de Madrid
+        id: hoy
+        env:
+          DIA_HOY: ${{ needs.dia.outputs.hoy }}
+        shell: bash
+        run: echo "hoy=${DIA_HOY:-$(TZ=Europe/Madrid date +%F)}" >> "$GITHUB_OUTPUT"
+
+      - name: Construir como el despliegue (día de Madrid)
+        uses: ./.github/actions/construir-como-despliegue
+        with:
+          hoy: ${{ steps.hoy.outputs.hoy }}
+
+      - name: Build public artifact (allowlist-first)
+        run: python scripts/build-public-dist.py --out .preview-dist
+
+      # R5-6: la instantánea social vive en la rama social-estado; se superpone la más reciente válida.
+      - name: Overlay social snapshot from social-estado
+        run: python scripts/social_estado.py --out .preview-dist
+
+      - name: Verify built artifact satisfies the public-artifact contract
+        run: python scripts/build-public-dist.py --check-contents --out .preview-dist
+
+      # Quién sirve el dominio lo dice config/workers-reparto.json (host = zona y bloqueante = Workers primario).
+      # Con Workers primario, Workers bloquea y Pages pasa a ser el respaldo que no frena (ni por 1 GB).
+      - name: Hosting primario según el plan de Workers
+        id: plan
+        run: |
+          primario=$(python -c "import sys;sys.path.insert(0,'scripts');import presupuesto_sitio as p;print(str(p.workers_primario()).lower())")
+          echo "primario=$primario" >> "$GITHUB_OUTPUT"
+          echo "Workers primario: $primario"
+
+      # R5-1: Pages admite 1 GB. Por encima de 900 MB no se sube; la medida la usa la carga para su cupo de altas.
+      - name: Site budget (fails over 900 MB)
+        run: python scripts/presupuesto_sitio.py medir --dist .preview-dist --out "$RUNNER_TEMP/presupuesto-sitio.json"
+
+      # Siempre: el despliegue que falla por pasar de 900 MB es la medida que la carga necesita para frenar.
+      - name: Upload site budget
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: presupuesto-sitio
+          path: ${{ runner.temp }}/presupuesto-sitio.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      # IndexNow se deriva en el job `indexnow`, a la vez que `deploy`: reconstruir la web anterior costaba ~6 min
+      # en el camino crítico del despliegue (run 47966215721, 08/12). Aquí solo se guarda el registro tal como lo
+      # deja el build: se regenera (REGENERADOS_VERSIONADOS) y el de git no vale como «después».
+      - name: Upload content registry for IndexNow
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow-registro-despues
+          path: data/content-registry.json
+          if-no-files-found: error
+          retention-days: 1
+
+      # /version.json {sha, hoy}: qué commit y qué día de Madrid están publicados (R5-13, vigilancia del día).
+      - name: Stamp exact release identity
+        env:
+          CATALOGO_HOY: ${{ steps.hoy.outputs.hoy }}
+        run: |
+          python scripts/stamp-release-identity.py --out .preview-dist --sha "$GITHUB_SHA" --hoy "$CATALOGO_HOY"
+          python scripts/stamp-release-identity.py --check --out .preview-dist --sha "$GITHUB_SHA" --hoy "$CATALOGO_HOY"
+
+      - name: Stop Pages from Jekyll-processing the artifact
+        run: touch .preview-dist/.nojekyll
+
+      - name: Configure Pages
+        # Con Workers primario Pages es respaldo: un fallo de su API no puede impedir la publicación en Workers.
+        continue-on-error: ${{ steps.plan.outputs.primario == 'true' }}
+        uses: actions/configure-pages@v6
+
+      - name: Upload artifact
+        # Sin continue-on-error ni con Workers primario: el job `deploy` reparte este mismo artefacto; si faltara,
+        # Workers no tendría qué publicar (r26 T05). La subida no usa la API de Pages, solo el almacén de artefactos.
+        # Hoy tarda 11-16 s; el límite de empaquetado de Pages es 10 min. Si se acerca, falla aquí y no a medias.
+        timeout-minutes: 8
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: .preview-dist
+
+      # Salida al tope de 1 GB de Pages (27/11): el mismo artefacto se reparte en Workers Static Assets según
+      # config/workers-reparto.json (núcleo con dominio propio + fragmentos por ruta de prefijo). Se reparte y
+      # valida siempre (avisa al acercarse al tope de ficheros por Worker); solo se despliega con el token.
+      # Mientras el plan diga bloqueante=false (host piloto, noindex), un fallo avisa y no frena Pages.
+      # Con Workers primario el despliegue va en el job `deploy` (grupo pages-deploy, no cancelable), junto a la
+      # comprobación del SHA exacto: aquí un build más nuevo podría publicar su SHA en el apex en mitad de la
+      # comprobación de otro run. Aquí solo se reparte para validar.
+      - name: Split artifact for Cloudflare Workers
+        run: python scripts/reparto_workers.py repartir --dist .preview-dist --out "$RUNNER_TEMP/workers"
+
+      - name: Deploy split artifact to Cloudflare Workers mirror
+        if: steps.plan.outputs.primario != 'true'
+        timeout-minutes: 20
+        # Espejo en staging: ni un timeout del paso tumba Pages.
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/reparto_workers.py desplegar --repartido "$RUNNER_TEMP/workers"
+
+      - name: Smoke test Workers mirror (non-blocking while staging)
+        if: steps.plan.outputs.primario != 'true'
+        continue-on-error: true
+        env:
+          CF_TOKEN_SET: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+          CANONICAL_ORIGIN: https://davidportodiaz.com
+          SMOKE_LABEL: WORKERS
+          EXPECTED_RELEASE_SHA: ${{ github.sha }}
+        run: |
+          # Host y bloqueo salen del plan: el corte del apex solo cambia config/workers-reparto.json.
+          read -r HOST BLOQUEANTE < <(python -c "import json;p=json.load(open('config/workers-reparto.json',encoding='utf-8'));print(p['host'],str(p.get('bloqueante',False)).lower())")
+          if [ "$CF_TOKEN_SET" != "true" ]; then
+            echo "Sin credenciales de Cloudflare: no hay espejo que comprobar."
+            [ "$BLOQUEANTE" = "true" ] && exit 1 || exit 0
+          fi
+          SITE_BASE_URL="https://$HOST" node tests/test-staging-smoke.mjs
+
+  # Lista de URL cambiadas para IndexNow, fuera del camino crítico: corre a la vez que `deploy` y no lo retiene.
+  # Nunca tumba el run: sin derivar, lista vacía y aviso; indexnow-after-deploy.yml la recoge al acabar.
+  # Mismo entorno que el build (Python, requisitos, Node y lockfile): el árbol «antes» se materializa igual.
+  indexnow:
+    needs: build
+    # Sin esto heredaría el «skipped» de `dia` (omitido en push) a través de `build`.
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    continue-on-error: true
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: materializar espera la caché de «Generados en main»
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Dependencias Python
+        run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
+
+      # Contrato de adoptar_materializar.py: todo job que construye la distribución materializa antes (con
+      # Pagefind: el árbol «antes» se reconstruye con materializar_generados.py, que lo lee).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: Instalar Pagefind (lockfile)
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Download built artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/pages-artifact
+
+      - name: Download content registry
+        uses: actions/download-artifact@v8
+        with:
+          name: indexnow-registro-despues
+          path: ${{ runner.temp }}/registro-despues
+
+      - name: Unpack built artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .preview-dist
+          tar -xf "$RUNNER_TEMP/pages-artifact/artifact.tar" -C .preview-dist
+
+      - name: Derive changed public URLs for IndexNow
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before || inputs.before_sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/indexnow-urls.json"
+          if [ -z "${BEFORE_SHA:-}" ] || [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            python scripts/indexnow.py empty --output "$out"
+            exit 0
+          fi
+          before_root="$RUNNER_TEMP/indexnow-before-src"
+          before_dist="$RUNNER_TEMP/indexnow-before-dist"
+          # IndexNow no puede impedir el despliegue (caso 23 de la revisión GPT, 25/11): si no se puede reconstruir
+          # la web anterior (BEFORE_SHA que no es ancestro, build antiguo roto, disco), se publica igual con la lista
+          # de cambios vacía y un aviso. El subshell conserva `set -e` (en un `if !` bash lo ignoraría).
+          set +e
+          (
+          set -euo pipefail
+          [[ "$BEFORE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$BEFORE_SHA" HEAD
+          git worktree add --detach "$before_root" "$BEFORE_SHA"
+          # Tras el corte, el árbol «antes» no trae lo generado: se materializa igual que el actual (antes del
+          # corte, --asegurar no hace nada; un commit anterior a --asegurar trae lo generado versionado).
+          if grep -q -- '--asegurar' "$before_root/scripts/materializar_generados.py" 2>/dev/null; then
+            (cd "$before_root" && GITHUB_OUTPUT=/dev/null python scripts/materializar_generados.py --asegurar)
+          fi
+          python "$before_root/scripts/build-public-dist.py" --out "$before_dist"
+          python scripts/indexnow.py derive \
+            --before-dist "$before_dist" \
+            --before-registry "$before_root/data/content-registry.json" \
+            --after-dist .preview-dist \
+            --after-registry "$RUNNER_TEMP/registro-despues/content-registry.json" \
+            --output "$out"
+          )
+          rc=$?
+          set -e
+          git worktree remove --force "$before_root" 2>/dev/null || true
+          if [ "$rc" -ne 0 ]; then
+            echo "::warning title=IndexNow sin derivar::No se pudo comparar con $BEFORE_SHA (rc $rc): se despliega sin avisar a IndexNow."
+            python scripts/indexnow.py empty --output "$out"
+          fi
+
+      - name: Upload IndexNow change set
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow-change-set
+          path: ${{ runner.temp }}/indexnow-urls.json
+          if-no-files-found: error
+          retention-days: 7
+
+  deploy:
+    needs: build
+    # Sin esto heredaría el «skipped» de `dia` (omitido en push) a través de `build`.
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false  # un despliegue a medias no se corta; el siguiente espera
+    runs-on: ubuntu-latest
+    # Holgura sobre el paso de Workers (30 min): si se agota, aún hay tiempo para reponer el DNS del apex y para el
+    # humo; con el mismo plazo en paso y job, el job moría antes de la vuelta atrás (r26 T07).
+    timeout-minutes: 50
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # La publicación y la verificación van en este job: el grupo pages-deploy solo cubre `deploy` y, en un job
+      # aparte, otro despliegue podía publicar un SHA más nuevo antes de verificar este (#1391). Vale igual para
+      # Workers cuando es el hosting primario.
+      - name: Checkout deployed SHA
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      # Workers primario: se publica el mismo artefacto que Pages (github-pages) repartido por Workers.
+      - name: Download built artifact for Workers
+        if: needs.build.outputs.primario == 'true'
+        uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/pages-artifact
+
+      - name: Split artifact for Cloudflare Workers
+        if: needs.build.outputs.primario == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/dist"
+          tar -xf "$RUNNER_TEMP/pages-artifact/artifact.tar" -C "$RUNNER_TEMP/dist"
+          python3 scripts/reparto_workers.py repartir --dist "$RUNNER_TEMP/dist" --out "$RUNNER_TEMP/workers"
+
+      - name: Deploy split artifact to Cloudflare Workers (production)
+        id: workers
+        if: needs.build.outputs.primario == 'true'
+        timeout-minutes: 30
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 scripts/reparto_workers.py desplegar --repartido "$RUNNER_TEMP/workers"
+
+      # Si el paso anterior muere o lo cancelan con el DNS del apex liberado y el núcleo sin publicar, el registro
+      # en disco (dns-liberado.json) devuelve el apex a su origen anterior. Sin registro no hace nada.
+      - name: Restore apex DNS after an interrupted Workers deploy
+        if: needs.build.outputs.primario == 'true' && (failure() || cancelled())
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 scripts/reparto_workers.py reponer --repartido "$RUNNER_TEMP/workers"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        # Con Workers primario Pages es respaldo: si pasa de 1 GB falla aquí sin frenar el humo del dominio.
+        continue-on-error: ${{ needs.build.outputs.primario == 'true' }}
+        uses: actions/deploy-pages@v5
+
+      - name: Smoke test exact public production release
+        env:
+          SITE_BASE_URL: https://davidportodiaz.com
+          CANONICAL_ORIGIN: https://davidportodiaz.com
+          SMOKE_LABEL: PRODUCTION
+          EXPECTED_RELEASE_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          # GitHub Pages/CDN propagation can take a few seconds after the
+          # deployment action returns. Retry the complete deterministic smoke
+          # a bounded number of times. The per-SHA marker path means an older
+          # but otherwise healthy release cannot satisfy this check.
+          for attempt in 1 2 3; do
+            echo "Production verification attempt ${attempt}/3 for ${EXPECTED_RELEASE_SHA}"
+            if node tests/test-staging-smoke.mjs; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep 15
+            fi
+          done
+          echo "Production verification failed after 3 attempts."
+          exit 1
+
+  # La notificación a IndexNow va en indexnow-after-deploy.yml (workflow_run): aquí retenía el grupo de concurrencia
+  # del despliegue hasta conseguir runner (CI-034, 15 min en cola el 06/12).

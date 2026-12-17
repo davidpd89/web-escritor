@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {"type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/scripts/agente/inicio.py\"", "timeout": 60}
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {"type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/scripts/agente/guarda.py\"", "timeout": 70}
+        ]
+      }
+    ]
+  }
+}

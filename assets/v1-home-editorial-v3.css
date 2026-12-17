@@ -1,0 +1,221 @@
+/* Home editorial flow v3 — shared card/event/install-block styling for the
+   Yale-style editorial home (see assets/v1-home.css for the Yale layout
+   itself; the original MUBI-banner + LRB-cluster rhythm this file was built
+   for was replaced by that redesign and its dead rules removed here). */
+
+:root{
+  --dp-home-paper:#f6f2e9;
+  --dp-home-paper-soft:#fbf9f4;
+  --dp-home-stone:#e6e1d7;
+  --dp-home-stone-deep:#d9d3c8;
+  --dp-home-rule:rgba(23,20,18,.20);
+  --dp-home-rule-soft:rgba(23,20,18,.11);
+  --dp-home-blue:#d4e8ee;
+  --dp-home-blue-ink:#254f60;
+  --dp-home-sage:#dfe6dc;
+  --dp-home-sage-ink:#3d5747;
+  --dp-home-blush:#eadedb;
+  --dp-home-ink:#1b1917;
+  --dp-home-muted:#6f6a64;
+}
+
+html.v1[data-lrb-home="true"] .editorial-home-flow{
+  display:grid;
+  background:var(--dp-home-paper);
+  color:var(--dp-home-ink);
+}
+html.v1[data-lrb-home="true"] .editorial-card__eyebrow{
+  margin:0 0 .6rem;
+  color:var(--dp-home-muted);
+  font-family:var(--font-ui);
+  font-size:.7rem;
+  font-weight:600;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+html.v1[data-lrb-home="true"] .editorial-card__meta{
+  margin:0 0 .55rem;
+  color:#77726c;
+  font-family:var(--font-reading);
+  font-size:.82rem;
+  line-height:1.35;
+}
+html.v1[data-lrb-home="true"] .editorial-mini-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.55rem;margin-top:1rem}
+html.v1[data-lrb-home="true"] .editorial-mini-form .form-input{
+  min-width:0;
+  height:38px;
+  border:1px solid rgba(23,20,18,.28);
+  border-radius:0;
+  background:rgba(255,255,255,.62);
+  color:inherit;
+  padding:0 .8rem;
+  font:500 .86rem/1 var(--font-ui);
+}
+html.v1[data-lrb-home="true"] .editorial-mini-form .install-web__button{
+  min-height:38px;
+  padding:.55rem .7rem;
+  color:inherit;
+  border-color:rgba(23,20,18,.32);
+}
+html.v1[data-lrb-home="true"] .editorial-mini-form .newsletter-status{grid-column:1/-1;margin:0;color:var(--dp-home-muted);font-size:.78rem}
+
+/* --- Events ------------------------------------------------------------ */
+html.v1[data-lrb-home="true"] .home-events{
+  padding:clamp(2.4rem,4.5vw,4.5rem) max(var(--page-gutter),calc((100vw - var(--layout-max))/2));
+}
+html.v1[data-lrb-home="true"] .home-events__head{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:1rem;
+  align-items:end;
+  margin-bottom:1.5rem;
+}
+html.v1[data-lrb-home="true"] .home-events__head h2{
+  margin:.2rem 0 0;
+  font-family:var(--font-display);
+  font-size:clamp(2rem,3.6vw,3.6rem);
+  font-weight:400;
+  line-height:.95;
+}
+html.v1[data-lrb-home="true"] .home-events__grid{
+  display:grid;
+}
+html.v1[data-lrb-home="true"] .home-event{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+}
+html.v1[data-lrb-home="true"] .home-event time{
+  display:block;
+  margin-bottom:.5rem;
+  color:var(--dp-home-muted);
+  font-family:var(--font-ui);
+  font-size:.7rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+html.v1[data-lrb-home="true"] .home-event h3{
+  margin:0 0 .4rem;
+  font-family:var(--font-display);
+  font-size:clamp(1.2rem,1.6vw,1.65rem);
+  font-weight:400;
+  line-height:1.03;
+}
+html.v1[data-lrb-home="true"] .home-event h3 a{color:inherit;text-decoration:none}
+html.v1[data-lrb-home="true"] .home-event h3 a:hover,
+html.v1[data-lrb-home="true"] .home-event h3 a:focus-visible{text-decoration:underline;text-underline-offset:.12em}
+html.v1[data-lrb-home="true"] .home-event p{margin:0;color:var(--dp-home-muted);font-family:var(--font-reading);font-size:.9rem;line-height:1.45}
+html.v1[data-lrb-home="true"] .home-event__link{
+  margin-top:auto;
+  padding-top:1rem;
+  color:inherit;
+  font:700 .76rem/1 var(--font-ui);
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  text-decoration:none;
+  align-self:flex-start;
+  opacity:.68;
+}
+html.v1[data-lrb-home="true"] .home-events__cta{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:1rem;
+  align-items:center;
+  margin-top:0;
+  padding:clamp(1.25rem,2.2vw,1.8rem);
+  background:var(--dp-home-blue);
+  color:var(--dp-home-blue-ink);
+  border:1px solid rgba(37,79,96,.26);
+  border-top:0;
+}
+html.v1[data-lrb-home="true"] .home-events__cta h3{margin:0 0 .25rem;font-family:var(--font-display);font-size:clamp(1.45rem,2vw,2rem);font-weight:400}
+html.v1[data-lrb-home="true"] .home-events__cta p{margin:0;color:#4c6873;font-family:var(--font-reading)}
+html.v1[data-lrb-home="true"] .home-events__cta a{color:inherit;font-family:var(--font-ui);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(37,79,96,.4);padding-bottom:.15rem}
+
+/* --- Install web ------------------------------------------------------- */
+html.v1[data-lrb-home="true"] .install-web{
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(18rem,.8fr);
+  gap:clamp(1.5rem,5vw,5rem);
+  align-items:center;
+  padding:clamp(2.6rem,5vw,5rem) max(var(--page-gutter),calc((100vw - var(--layout-max))/2));
+  background:#171b1d;
+  color:#f6f2e9;
+}
+html.v1[data-lrb-home="true"] .install-web h2{
+  margin:.25rem 0 .7rem;
+  font-family:var(--font-display);
+  font-weight:400;
+  font-size:clamp(2rem,3.8vw,3.8rem);
+  line-height:.94;
+}
+html.v1[data-lrb-home="true"] .install-web p{max-width:55ch;color:rgba(246,242,233,.7);font-family:var(--font-reading);line-height:1.5}
+html.v1[data-lrb-home="true"] .install-web__panel{
+  padding:clamp(1.2rem,2vw,1.8rem);
+  border-top:1px solid rgba(246,242,233,.28);
+  border-bottom:1px solid rgba(246,242,233,.16);
+}
+html.v1[data-lrb-home="true"] .install-web__button{
+  min-height:44px;
+  padding:.65rem 1rem;
+  border:1px solid rgba(246,242,233,.45);
+  border-radius:0;
+  background:transparent;
+  color:#f6f2e9;
+  font:600 .82rem/1 var(--font-ui);
+  cursor:pointer;
+}
+html.v1[data-lrb-home="true"] .install-web__button:hover,
+html.v1[data-lrb-home="true"] .install-web__button:focus-visible{background:rgba(246,242,233,.08);border-color:#f6f2e9}
+html.v1[data-lrb-home="true"] .install-web__button:disabled{cursor:default;opacity:.56}
+html.v1[data-lrb-home="true"] .install-web__status{margin:.7rem 0 0;font-size:.82rem;color:rgba(246,242,233,.62)}
+
+/* --- Back to top ------------------------------------------------------- */
+html.v1 .back-to-top{
+  position:fixed;
+  right:max(1rem,env(safe-area-inset-right));
+  /* The assistant launcher sits fixed at the same corner (50px, 16px from
+     the edge) with a higher z-index; stack this button above it instead of
+     letting the two fight over the same 44px square. */
+  bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 62px);
+  z-index:calc(var(--z-sticky) + 5);
+  width:44px;
+  height:44px;
+  display:grid;
+  place-items:center;
+  border:1px solid rgba(23,20,18,.28);
+  border-radius:50%;
+  background:rgba(255,254,250,.92);
+  color:var(--dp-home-ink);
+  box-shadow:0 5px 18px rgba(23,20,18,.09);
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(8px);
+  cursor:pointer;
+  transition:opacity var(--motion-state) var(--ease-standard),transform var(--motion-state) var(--ease-standard),visibility 0s linear var(--motion-state);
+}
+html.v1 .back-to-top.is-visible{opacity:1;visibility:visible;transform:translateY(0);transition-delay:0s}
+html.v1 .back-to-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+@media (max-width:1023px){
+  html.v1[data-lrb-home="true"] .home-events__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html.v1[data-lrb-home="true"] .install-web{grid-template-columns:minmax(0,1fr) minmax(15rem,.8fr)}
+}
+
+@media (max-width:699px){
+  html.v1[data-lrb-home="true"] .editorial-mini-form{grid-template-columns:minmax(0,1fr)}
+  html.v1[data-lrb-home="true"] .home-events__head{grid-template-columns:minmax(0,1fr)}
+  html.v1[data-lrb-home="true"] .home-events__grid{grid-template-columns:minmax(0,1fr)}
+  html.v1[data-lrb-home="true"] .home-event{min-height:175px}
+  html.v1[data-lrb-home="true"] .home-events__cta{grid-template-columns:minmax(0,1fr)}
+  html.v1[data-lrb-home="true"] .home-events__cta a{justify-self:start}
+  html.v1[data-lrb-home="true"] .install-web{grid-template-columns:minmax(0,1fr)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html.v1 .back-to-top{transition:none}
+}
+
+@media print{
+  html.v1 .back-to-top{display:none!important}
+}

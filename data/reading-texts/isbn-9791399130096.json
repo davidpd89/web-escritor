@@ -1,0 +1,32 @@
+{
+  "id": "isbn-9791399130096",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a lectores adultos interesados en la creación literaria y los cómics. El contenido combina el diseño gráfico con la escritura, por lo que no encaja con quienes buscan narrativa exclusivamente literaria o infantil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte temática autor y enfoque con «Escribir» y «¡Libros!», también de Murray McCain. A diferencia de «100 oficios para el recuerdo (volumen 2)» de Eugenio Monesma, este título se centra en la técnica creativa y el diseño, no en la historia rural española.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399205510",
+        "isbn-9791399205503",
+        "isbn-9791388220289"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "330cf37a3fce05c5",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

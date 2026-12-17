@@ -1,0 +1,55 @@
+{
+  "id": "isbn-9788419868725",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores que quieren El Principito en una edición visual y con niños que ya manejan libro ilustrado de 192 páginas. No encaja con quien busca solo texto de bolsillo, porque esta es la edición ilustrada y animada por MinaLima (Biblioteca Saint-Exupéry) de Antoine de Saint-Exupéry.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta es la edición ilustrada y animada por MinaLima de la Biblioteca Saint-Exupéry, publicada por Salamandra en tapa dura. Consta de 192 páginas y fecha editorial de 30 de abril de 2026, y se distingue por la intervención gráfica de MinaLima frente a otras ediciones del mismo texto.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En este catálogo aparece en tapa dura y en Kindle. La tapa dura de Salamandra, con 192 páginas, funciona mejor para regalo y lectura compartida con desplegables; en Kindle se lleva entera en el móvil para releer sin peso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte texto con El Principito (Calcetín), de Antoine de Saint-Exupéry, pero esta versión añade ilustración y animación de MinaLima. Frente a El Principito (edición de lujo con cantos pintados): Con las acuarelas del autor (Biblioteca Saint-Exupéry), la de MinaLima no se centra en las acuarelas del autor sino en una reinterpretación gráfica animada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491429050",
+        "isbn-9788412901177",
+        "isbn-9788418797453",
+        "isbn-9788410378810",
+        "isbn-9788419599889"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "510b941169645238",
+  "origen": "meta-web"
+}

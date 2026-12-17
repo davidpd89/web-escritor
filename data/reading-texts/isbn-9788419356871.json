@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788419356871",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien estudia Histologia volumen II de Ms. Garcia Gomez de las Heras y necesita un manual en castellano de 387 páginas. No encaja con quien busca narrativa o divulgación ligera, porque la obra se encuadra en Manuales y formación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, con 387 páginas, se maneja como manual de consulta y subrayado para clase. Es el único formato disponible en esta edición de Marban, pensado para llevar a prácticas y biblioteca.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte el carácter de manual técnico, pero cambia la materia a fiscalidad y deja la histología. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital también es formación profesional, con enfoque en habilidades y transformación digital frente al contenido biomédico de Histologia volumen II.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d76410909a41922f",
+  "origen": "meta-web"
+}

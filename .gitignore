@@ -1,0 +1,114 @@
+
+# Brevo / email setup
+brevo-mcp-setup.txt
+BREVO-OPERATIVO.md
+PROMPTS-BREVO-OPTIMIZADOS.md
+_brevo_*.py
+
+# Binarios y dependencias
+*.docx
+*.xlsx
+*.pdf
+node_modules/
+node_modules
+
+# Copia local de trabajo del ebook -- no es un asset publicado por la web
+assets/Las_manecillas_del_recuerdo_David_Porto.epub
+
+# Ficheros personales / IA
+Info otras IA.txt
+Respuestas a tus preguntas.txt
+cosas-pendientes-david.txt
+substack-articulos.txt
+web-escritor.md
+
+# Carpetas de herramientas y trabajo local (no van al repo)
+_tools/
+_reddit/
+_david/
+.env
+.local/
+.env.*
+!.env.example
+__pycache__/
+**/__pycache__/
+.preview-dist*
+.preview-dist*/**
+*.preview-dist*
+.vscode/
+
+# Claude Code: permisos, rutas y configuración específica de cada máquina.
+# La configuración compartida debe vivir en ficheros deliberadamente versionados;
+# settings.local.json nunca debe entrar al repositorio. launch.json (config del
+# servidor de previsualización local, p.ej. `python -m http.server`) es igual
+# de específico de cada máquina/sesión -- entró en main una vez (#386) sin
+# haber sido una decisión editorial de versionarlo; se ignora para que no
+# vuelva a colarse.
+.claude/settings.local.json
+.claude/launch.json
+
+# Large lossless source masters for the visual-asset pipeline (SOURCE -> MASTER
+# -> WEB OPTIMIZED per WEB DAVID PORTO nuevas ideas/26_.../section 16). Only
+# the final web-optimized outputs (assets/*.webp) are tracked; the PNG
+# sources stay local so regeneration is possible without repo bloat.
+assets/manecillas/source/*.png
+assets/*/source/*.png
+
+# Build output of scripts/build-public-dist.py — generated, never tracked.
+.preview-dist/
+.preview-dist-manifest.json
+scripts/brevo/.snapshot-local.json
+dist/
+lh.html
+
+# Ephemeral copy scripts/build-pagefind-index.py feeds to the pagefind CLI --
+# deleted again as soon as the build finishes. pagefind/ itself is ignored too
+# (see /pagefind/ below): deploy and CI build it with their own cache.
+.pagefind-src/
+.pagefind.staging-*/
+.pagefind.backup-*/
+.pagefind-build.lock
+
+# QA evidence written by the browser suites and uploaded by CI — generated,
+# never tracked.
+artifacts/
+qa-artifacts/
+.lighthouseci/
+# .ci/ son informes locales (git add -f si uno entra en una PR); solo .ci/pendientes/ se versiona: una fila = un
+# fichero (scripts/pendientes_indice.py). .ci/PENDIENTES.md es el índice generado y sigue ignorado.
+.ci/*
+!.ci/pendientes/
+
+# Preview local de /apoyar/ (generada; nunca se versiona)
+/lab/donaciones-preview/
+
+# Config local del bot de comunidad (copia de wrangler.community-bot.example.jsonc)
+/wrangler.community-bot.jsonc
+
+# Fase 5, primer paso: el índice de Pagefind no se versiona. Lo construyen el deploy (construir-como-despliegue) y la
+# acción .github/actions/materializar con `pagefind: 'true'` (con su propia caché) en los jobs que lo leen.
+/pagefind/
+
+# Corte del HTML generado (ADR 0002): fichas, editoriales, sitemaps y orden de páginas salen de la cadena única
+# (scripts/materializar_generados.py). Los construyen el deploy, la acción .github/actions/materializar en CI y
+# `python scripts/materializar_generados.py --asegurar` en local. Las tres páginas escritas a mano se versionan.
+/recomendaciones/**/*.html
+!/recomendaciones/magia-con-coste/index.html
+!/recomendaciones/politica-de-recomendaciones/index.html
+!/recomendaciones/portal-fantasy-espanol/index.html
+/editoriales/**/*.html
+/editoriales-sitemap.xml
+/sitemap*.xml
+/assets/page-order.generated.js
+/recomendaciones/page-order/
+/editoriales/editoriales-data.json
+/recomendaciones/llms.txt
+/recomendaciones/llms/
+/recomendaciones/ofertas.json
+/recomendaciones/ofertas-estado.json
+/recomendaciones/indice-catalogo.json
+/recomendaciones/bot-books.json
+/recomendaciones/bot-books/
+/recomendaciones/proximos-lanzamientos.ics
+/recomendaciones/**/*.xml
+/.local/materializado.huella

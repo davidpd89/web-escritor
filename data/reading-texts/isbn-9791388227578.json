@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9791388227578",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca ensayo en castellano y quiere un texto de 250 páginas para leer con calma. No encaja con quien espera una novela romántica o una guía práctica paso a paso.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, con 250 páginas que aguantan el subrayado y las notas al margen. Ese formato de Libros Indie sirve para biblioteca personal y para llevarlo sin depender de batería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante de ensayo con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes por tratarse de un texto de reflexión filosófica. Se diferencia porque Nos vemos en los campos, de Fernando González se presenta con 250 páginas y edición en tapa blanda, mientras el otro aborda otro objeto de estudio",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d50902cf53a4f8d4",
+  "origen": "meta-web"
+}

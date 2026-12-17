@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788412745276",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Se dirige a lectores interesados en propuestas artísticas de formato breve y en títulos que recurren al juego verbal. Sus 64 páginas encajan menos con quienes buscan tratados extensos sobre arte, formación especializada o manuales de diseño.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura reúne 64 páginas en castellano. La cubierta rígida proporciona protección adicional a un volumen artístico de escasa extensión, una característica útil para conservarlo, regalarlo o consultarlo repetidamente.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ImbécilArte comparte autoría con Humor imbécil 6 y ambos títulos recurren a un juego verbal construido alrededor del mismo término. La diferencia está en el énfasis de cada propuesta: la primera se vincula expresamente al arte y la segunda presenta el humor como elemento central de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412745283"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "0c38a6e7ab143529",
+  "origen": "chatgpt-web"
+}

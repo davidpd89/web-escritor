@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788449338779",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien sigue a Carlos López-Otín y quiere los tres títulos de ciencia reunidos en un estuche de Ediciones Paidós. Con 848 páginas, no encaja con quien busca una lectura corta o un único volumen suelto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece en Tapa blanda, con 848 páginas según la edición de Ediciones Paidós. Ese grosor ocupa en estantería y pesa para transporte, pero reúne la trilogía completa sin comprar por separado.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La vida en cuatro letras: Claves para entender la diversidad, la enfermedad y la felicidad (Divulgación), de Carlos López-Otín, comparte autor y enfoque de ciencia, pero el estuche reúne varios libros y no un título individual. Con La levedad de las libelulas, de Carlos López-Otín, mantiene autoría y sello de divulgación, pero uno es trilogía y otro obra suelta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408332930",
+        "isbn-9788408238140"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e2201ccf8cdd892f",
+  "origen": "meta-web"
+}

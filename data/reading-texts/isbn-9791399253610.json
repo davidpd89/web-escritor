@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791399253610",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue a Ana Patricia Moya y quiere Las amigas muertas en poesía en un formato corto de 80 páginas. No encaja con quien busca novela larga o ensayo extenso, porque consta de 80 páginas y se encuadra en Poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, Las amigas muertas reúne 80 páginas que se leen en una sentada y ocupan poco en la estantería. Solo aparece Tapa blanda, por lo que la opción es el papel de Lastura Editorial.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte catálogo con Pildoras de papel (Poesía), que mantiene la misma firma que Las amigas muertas y la misma línea en poesía. Frente a Fábulas urbanas, del mismo listado, conserva la obra breve y el registro poético.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494528828",
+        "isbn-9791399121742"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "aa2720d0946d3a29",
+  "origen": "meta-web"
+}
