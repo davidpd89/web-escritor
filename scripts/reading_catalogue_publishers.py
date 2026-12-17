@@ -18,7 +18,11 @@ GROUPS = {'www.penguinlibros.com': 'Penguin Random House Grupo Editorial', 'www.
 SOURCE_TITLES = {'www.todostuslibros.com': 'Ficha del libro en todostuslibros.com (CEGAL)',
                  'www.amazon.es': 'Ficha del libro en Amazon.es (datos del fabricante)'}
 # Letras de cualquier lengua (catalán, gallego, euskera: «Politècnica», «Mollà») y «/» de los sellos compartidos.
-_VALID_NAME = re.compile(r"[^\W_](?:[^\W_]|[ &.,'’·/-]){1,58}\Z")
+# Un único límite de nombre para toda la cadena (alta automática y contrato de data/reading-publishers.json); el
+# slug se trunca aparte y la colisión de dos nombres largos con el mismo inicio la rechaza catalogue_publisher.
+NOMBRE_MAX = 120
+SLUG_MAX = 60
+_VALID_NAME = re.compile(r"[^\W_](?:[^\W_]|[ &.,'’·/-]){1,%d}\Z" % (NOMBRE_MAX - 2))
 _GENERIC = {'editorial', 'varios', 'sin editorial', 'desconocida', 'n/a'}
 # Forma jurídica al final («, S.A.», «S.L.U.»). La clave de casado (catalogo_amazon.publisher_key) ya la ignora.
 LEGAL_FORM = re.compile(r'[\s,]+(?:(?i:s\.\s?[alc]\.?(?:\s?[asup]\.?)?|s\s?[alc]\.(?:\s?[asup]\.?)?|c\.\s?b\.?'
@@ -66,7 +70,7 @@ def display_name(raw: str) -> str:
 
 
 def slugify(name: str) -> str:
-    return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', normalize_text(name))).strip('-')[:60]
+    return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', normalize_text(name))).strip('-')[:SLUG_MAX].strip('-')
 
 
 class PublisherError(ValueError):
