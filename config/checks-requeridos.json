@@ -18,7 +18,7 @@
       "visual-regression-qa.yml"
     ],
     "suites_ci_plan": ["visual", "indices"],
-    "presupuesto_jobs": 21
+    "presupuesto_jobs": 22
   },
   "postmerge": {
     "_doc": "QA pesada: en main (push, coalescente: un run activo y como mucho uno pendiente, el último commit) y de noche. Un rojo en main lo recoge la autorreparación (scripts/main_verde.py) y el pulso.",

@@ -75,8 +75,8 @@ Lecturas:
 
 - `tests/test_ci_arquitectura.py`: el ruleset esperado = `pr.requeridos`; cada obligatorio lo da un workflow de
   `pr.workflows`; solo esos workflows (más los transitorios) escuchan `pull_request`; la QA pesada tiene `push` a main,
-  `schedule`, grupo `main`/`noche` y no cancela fuera de la PR; ningún obligatorio es QA pesada; presupuesto de 21 jobs
-  declarados; el SLO del pulso coincide con el fichero.
+  `schedule`, grupo `main`/`noche` y no cancela fuera de la PR; ningún obligatorio es QA pesada; presupuesto de 22 jobs
+  declarados (21 + `disparar-controlador`, ver nota); el SLO del pulso coincide con el fichero.
 - El job `previa` de la puerta ejecuta la copia de `origin/main` de ese test contra los ficheros de la PR
   (`CI_ARQ_ROOT`): una PR no puede aflojar a la vez la política y su test.
 - `config/ruleset-esperado.json` (CI08) lleva la lista nueva; `scripts/ruleset_aplicar.py` aplica exactamente ese fichero.
@@ -135,3 +135,9 @@ Consultadas el 16/12/2026. La respuesta completa de GPT High (con su búsqueda w
 - Corrección propia del análisis: el primer cómputo agrupaba los runs sin la rama de la PR (`pull_requests` llega vacío en
   los runs de PR cerradas) y daba «real» a cualquier verde posterior; el script agrupa por rama
   (`tests/test_ci_valor_checks.py::test_la_rama_separa_las_prs`).
+
+**Nota 17/12: presupuesto 21 → 22.** #2350 (ADR 0008 F1) añadió a `required-merge-gate.yml` el job
+`disparar-controlador`, que lanza `merge-controller.yml` en main con `workflow_dispatch` al cerrar la puerta en verde.
+No se pliega como paso de otro job: necesita `needs: required-merge-gate` (el controlador debe ver la puerta ya
+cerrada) y es el único job con `actions: write`, aislado a propósito (`tests/test_merge_controller.py`,
+`tests/test_workflow_secret_boundaries.py`). Cuesta un job de 2 min solo con la puerta en verde, sin checkout.
