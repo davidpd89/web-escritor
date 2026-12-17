@@ -1,0 +1,8 @@
+---
+estado: "[ ]"
+prioridad: "normal"
+tarea: "reading-failure-resilience: 37 rojos en main (#2418, .ci/actions-causas-2026-12-17.json). Problema medido: rojo continuo desde el run 12/12 04:09 (c9ed130c5, #2134 panel lateral plegable) hasta hoy; el workflow no es requerido y nadie lo veia. Causa: #2134 actualizo otros QA pero no este (precio_max quedo en seccion plegada, fill agota 8 s) y saco el buscador del fieldset disabled (sin JS quedaba activo). Arreglo permanente: buscador disabled en el HTML y habilitado en enableControls; la QA abre las secciones plegables; test tests/test_catalogo_buscador_sin_js.py + leccion buscador-fuera-del-fieldset. Informe .ci/reading-failure-resilience-2026-12-17.md. [x] cuando el run de main tras fusionar salga en verde."
+pr: "#2425"
+---
+reading-failure-resilience: 37 rojos en main (#2418, .ci/actions-causas-2026-12-17.json). Problema medido: rojo continuo desde el run 12/12 04:09 (c9ed130c5, #2134 panel lateral plegable) hasta hoy; el workflow no es requerido y nadie lo veia. Causa: #2134 actualizo otros QA pero no este (precio_max quedo en seccion plegada, fill agota 8 s) y saco el buscador del fieldset disabled (sin JS quedaba activo). Arreglo permanente: buscador disabled en el HTML y habilitado en enableControls; la QA abre las secciones plegables; test tests/test_catalogo_buscador_sin_js.py + leccion buscador-fuera-del-fieldset. Informe .ci/reading-failure-resilience-2026-12-17.md. [x] cuando el run de main tras fusionar salga en verde.
+  - Falta: el run de main 50152890396 de «Catalogue failure resilience» estaba pendiente al comprobar; los dos anteriores (50150494898, 50138826450) fallaron. [x] cuando un run completado en main sea verde.
