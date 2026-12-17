@@ -6,7 +6,7 @@ on:
       - main
     # Sin `edited`: cambiar título o cuerpo cancelaba la puerta en curso (misma concurrency) y la repetía entera
     # (~115 min). El título y el cuerpo, que acaban en el commit squash, los vigila pr-marcadores.yml en segundos.
-    # ready_for_review / converted_to_draft: ADR 0008 F2 (en borrador `previa` falla en segundos y no corre nada más).
+    # ready_for_review / converted_to_draft: ADR 0008 F2 (en borrador `construir` falla en su primer paso y no corre nada más).
     types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
   workflow_dispatch:
 
@@ -20,14 +20,21 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # Comprobaciones de segundos antes de gastar ~25 min de contratos. Ya no hay «Espera a la carga»: desde el corte
-  # (ADR 0002) la PR de datos no lleva HTML generado y la carga no choca con las PR de producto.
-  previa:
-    name: Comprobaciones previas
+  # Primer y único job del nivel 1 (17/12, .ci/puerta-jobs-cortos-2026-12-17.md): las comprobaciones previas, el
+  # orden de los contratos y la construcción de los generados eran tres jobs de 6, 25 y 49 s de p50 en dos niveles
+  # en serie (previa → construir); cada nivel volvía a la cola de runners (espera p50 3,5 min y p90 36 min en la
+  # semana del 10/12, #2418). Juntos, los pasos de segundos van delante de la construcción y fallan igual de pronto:
+  # en borrador el primer paso corta el job y no corre nada más (ADR 0008 F2); con un lock desfasado o la
+  # arquitectura de CI rota tampoco se construye. Los jobs de abajo restauran la caché `generados-v3-<huella>` que
+  # deja este (#1936: los cinco construían a la vez).
+  # corto: es el único job del nivel 1 y todos los demás lo necesitan; no hay un job anterior en el que fusionarlo.
+  construir:
+    name: Construir generados
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 40
     permissions:
       contents: read
+      actions: read
     outputs:
       catalogue_mode: ${{ steps.catalogo.outputs.catalogue_mode }}
     steps:
@@ -45,13 +52,8 @@ jobs:
           fetch-depth: 2
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /scripts/
-            /tests/test_requirements_lock.py
-            /.github/workflows/
-            /.github/dependabot.yml
-            /config/checks-requeridos.json
-            /config/ruleset-esperado.json
-            /config/pulso.json
+            /*
+            !/assets/no usadas/
 
       # ¿Toca la PR la página del catálogo? none / data / full para el job catalogo-humo (09/12).
       - name: Modo del humo del catálogo
@@ -65,6 +67,17 @@ jobs:
       - name: Check lockfile consistency
         run: python3 tests/test_requirements_lock.py
 
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install shared Python dependencies
+        run: |
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
+
       # ADR 0009: la arquitectura de CI (qué es obligatorio, qué corre en la PR, qué tras fusionar) la fija
       # config/checks-requeridos.json. Se evalúa con el test de main contra los ficheros de la PR: un cambio no puede
       # aflojar a la vez la política y su test. Mientras main no lo tenga, el contrato corre solo en los contratos Python.
@@ -72,35 +85,16 @@ jobs:
         run: |
           git fetch --no-tags --depth=1 origin main
           if git show origin/main:tests/test_ci_arquitectura.py > "$RUNNER_TEMP/test_ci_arquitectura.py"; then
-            python3 -m pip install --quiet --only-binary :all: --require-hashes --requirement scripts/requirements.txt
-            CI_ARQ_ROOT="$PWD" python3 "$RUNNER_TEMP/test_ci_arquitectura.py"
+            CI_ARQ_ROOT="$PWD" python "$RUNNER_TEMP/test_ci_arquitectura.py"
           else
             echo "main aún no tiene tests/test_ci_arquitectura.py: se omite"
           fi
 
-  # Orden de los contratos (10/12): tests/contratos-lentos.txt reparte los tres trozos y llevaba desfasado desde el
-  # 05/12 porque nadie lo regeneraba; el trozo 1/3 cargaba con los dos más lentos (~22 min frente a ~12). Este job lo
-  # rehace con los últimos runs verdes, en paralelo con construir (fuera del camino crítico), y lo pasa por artefacto:
-  # los tres trozos y sus relanzamientos usan la misma lista, así que ninguno se salta ni repite un contrato. Si la API
-  # falla, sube la lista versionada.
-  orden:
-    name: Orden de los contratos
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: read
-      actions: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /scripts/
-            /tests/
-
-      - name: Regenerar el orden con los últimos runs verdes
+      # Orden de los contratos (10/12): tests/contratos-lentos.txt reparte los tres trozos y llevaba desfasado desde
+      # el 05/12 porque nadie lo regeneraba. Se rehace con los últimos runs verdes y pasa por artefacto: los tres
+      # trozos y sus relanzamientos usan la misma lista, así que ninguno se salta ni repite un contrato. Si la API
+      # falla, sube la lista versionada.
+      - name: Regenerar el orden de los contratos con los últimos runs verdes
         env:
           GH_TOKEN: ${{ github.token }}
         run: timeout 180 python3 scripts/contratos_lentos.py --runs 3 || echo "::warning::Sin tiempos recientes; se usa la lista versionada."
@@ -112,41 +106,10 @@ jobs:
           path: tests/contratos-lentos.txt
           retention-days: 3
 
-  # Construir una vez (08/12): los cinco jobs de abajo materializaban a la vez tras `previa`; en una PR que toca fuentes
-  # (data/**, build-*.py) todos fallaban la caché en el mismo minuto y construían cada uno (~6 min x 5, PR #1936). Este
-  # job deja la caché `generados-v3-<huella>` y los cinco la restauran con su mismo paso Materializar (acierto).
-  construir:
-    name: Construir generados
-    needs: previa
-    runs-on: ubuntu-latest
-    timeout-minutes: 40
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !/assets/no usadas/
-
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: scripts/requirements.txt
-
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
           node-version: '22'
-
-      - name: Install shared Python dependencies
-        run: |
-          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
 
       - name: Materializar generados
         uses: ./.github/actions/materializar
@@ -163,7 +126,7 @@ jobs:
   # Tres jobs sueltos y no una matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
   contratos-1:
     name: Contratos Python (1/3)
-    needs: [previa, construir, orden]
+    needs: construir
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -213,7 +176,7 @@ jobs:
 
   contratos-2:
     name: Contratos Python (2/3)
-    needs: [previa, construir, orden]
+    needs: construir
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -263,7 +226,7 @@ jobs:
 
   contratos-3:
     name: Contratos Python (3/3)
-    needs: [previa, construir, orden]
+    needs: construir
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -315,7 +278,7 @@ jobs:
   # contratos, la duración era contratos + resto (51 + 25 min) y no el más lento de los tres (revisión GPT 04/12).
   comprobaciones:
     name: Comprobaciones del artefacto
-    needs: [previa, construir]
+    needs: construir
     runs-on: ubuntu-latest
     # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
     timeout-minutes: 190
@@ -453,7 +416,7 @@ jobs:
   # release-readiness repartido (scripts/release-readiness.py --parte): la parte 1 va en «comprobaciones».
   evidencia-2:
     name: Evidencia de publicación (2/3)
-    needs: [previa, construir]
+    needs: construir
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -505,9 +468,13 @@ jobs:
 
   evidencia-3:
     name: Evidencia de publicación (3/3)
-    needs: [previa, construir]
+    needs: construir
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    permissions:
+      contents: read
+      actions: read
+      checks: read
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -555,12 +522,25 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 
+      # SonarCloud no es obligatorio en el ruleset (dejaría colgada una PR en la que no analiza): con Sonar en rojo la
+      # PR quedaba UNSTABLE y se podía fusionar, también con auto-merge (#1920 y #1924, 07/12). Este paso mira el check
+      # del commit exacto; sin respuesta en 10 min pasa con aviso (ADR 0001). Era un job propio de 6 s de p50 en un
+      # nivel aparte (17/12): aquí va al final de la evidencia 3/3 (~7 min), que acaba antes que los contratos
+      # (~14 min), así que no alarga la puerta y SonarCloud suele haber terminado de analizar cuando llega.
+      - name: Exigir que SonarCloud no suspenda el commit
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 scripts/sonar_puerta.py "$SHA"
+
   # Contrato del artefacto público: antes era un workflow propio que repetía estos pasos con su propio checkout y
   # Pagefind (2-10 min de runner por PR). Mismo nombre de job = mismo check obligatorio del ruleset. Sin `needs`:
   # arranca tras las comprobaciones previas, en paralelo a los contratos.
   public-artifact-contract:
     name: public-artifact-contract
-    needs: [previa, construir]
+    needs: construir
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -619,43 +599,17 @@ jobs:
           python scripts/stamp-release-identity.py --out .preview-dist --sha "$SHA"
           python scripts/stamp-release-identity.py --check --out .preview-dist --sha "$SHA"
 
-  # SonarCloud no es obligatorio en el ruleset (dejaría colgada una PR en la que no analiza): con Sonar en rojo la PR
-  # quedaba UNSTABLE y se podía fusionar, también con auto-merge (#1920 y #1924, 07/12). Este job mira el check del
-  # commit exacto, en paralelo con los contratos; sin respuesta en 10 min pasa con aviso (ADR 0001).
-  sonar:
-    name: SonarCloud sin suspender
-    needs: previa
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: read
-      checks: read
-    steps:
-      - name: Checkout del script
-        if: github.event_name == 'pull_request'
-        uses: actions/checkout@v7
-        with:
-          sparse-checkout-cone-mode: false
-          sparse-checkout: /scripts/sonar_puerta.py
-      - name: Exigir que SonarCloud no suspenda el commit
-        if: github.event_name == 'pull_request'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          SHA: ${{ github.event.pull_request.head.sha }}
-        run: python3 scripts/sonar_puerta.py "$SHA"
-
   # Solo agrega, y con `always()`: con `!cancelled()`, cancelar a mano la puerta del commit vigente dejaba este job
   # saltado y GitHub da por aprobado un obligatorio saltado (PR fusionable sin contratos). Sin checkout y con test
   # de cada resultado, en un run cancelado sale rojo en segundos; el runner que ocupa es despreciable.
   # Humo de navegador del catálogo con los datos reales (09/12, consulta GPT 2 rondas): el QA completo corre tras
   # fusionar (ADR 0003) y una PR solo de CSS llevó a main un desbordamiento móvil (carrusel de géneros rápidos).
-  # Solo en las PR que tocan el catálogo (previa decide el modo); en paralelo con los contratos, que son la ruta
+  # Solo en las PR que tocan el catálogo (`construir` decide el modo); en paralelo con los contratos, que son la ruta
   # crítica. Sin reintentos: un desbordamiento o un error de JS a la primera es un fallo.
   catalogo-humo:
     name: Humo del catálogo
-    needs: [previa, construir]
-    if: ${{ needs.previa.outputs.catalogue_mode == 'full' || needs.previa.outputs.catalogue_mode == 'data' }}
+    needs: construir
+    if: ${{ needs.construir.outputs.catalogue_mode == 'full' || needs.construir.outputs.catalogue_mode == 'data' }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -707,7 +661,7 @@ jobs:
       # En paralelo contra el mismo servidor; se espera cada PID por separado para que un fallo no se pierda.
       - name: Humo de navegador
         env:
-          MODO: ${{ needs.previa.outputs.catalogue_mode }}
+          MODO: ${{ needs.construir.outputs.catalogue_mode }}
           RECOMMENDATIONS_ARTIFACT_DIR: artifacts/catalogo-humo
         run: |
           q='QA_ORIGIN=http://127.0.0.1:4173'
@@ -741,20 +695,21 @@ jobs:
             ${{ runner.temp }}/server.log
           if-no-files-found: ignore
 
+  # corto: es el check obligatorio del ruleset y agrega el resultado de todos los demás; no puede ir dentro de otro
+  # job sin cambiar el nombre del check requerido.
   required-merge-gate:
     name: Required merge gate
-    needs: [previa, construir, contratos-1, contratos-2, contratos-3, comprobaciones, evidencia-2, evidencia-3, public-artifact-contract, sonar, catalogo-humo]
+    needs: [construir, contratos-1, contratos-2, contratos-3, comprobaciones, evidencia-2, evidencia-3, public-artifact-contract, catalogo-humo]
     if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Exigir que las comprobaciones previas pasaran
+      - name: Exigir que las comprobaciones previas y la construcción pasaran
         env:
-          PREVIA: ${{ needs.previa.result }}
           CONSTRUIR: ${{ needs.construir.result }}
-        run: test "$PREVIA" = success && test "$CONSTRUIR" = success
+        run: test "$CONSTRUIR" = success
 
-      # Saltados (previa fallida) o cancelados no pueden dar la puerta por buena.
+      # Saltados (construir fallido) o cancelados no pueden dar la puerta por buena.
       - name: Exigir que contratos y comprobaciones pasaran
         env:
           CONTRATOS_1: ${{ needs.contratos-1.result }}
@@ -764,13 +719,12 @@ jobs:
           EVIDENCIA_2: ${{ needs.evidencia-2.result }}
           EVIDENCIA_3: ${{ needs.evidencia-3.result }}
           ARTEFACTO: ${{ needs.public-artifact-contract.result }}
-          SONAR: ${{ needs.sonar.result }}
-        run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success && test "$ARTEFACTO" = success && test "$SONAR" = success
+        run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success && test "$ARTEFACTO" = success
 
-      # Saltado solo si previa dijo none; fallido, cancelado o saltado con otro modo no da la puerta por buena.
+      # Saltado solo si construir dijo none; fallido, cancelado o saltado con otro modo no da la puerta por buena.
       - name: Exigir el humo del catálogo cuando toca
         env:
-          MODO: ${{ needs.previa.outputs.catalogue_mode }}
+          MODO: ${{ needs.construir.outputs.catalogue_mode }}
           HUMO: ${{ needs.catalogo-humo.result }}
         run: |
           test "$MODO:$HUMO" = none:skipped || test "$MODO:$HUMO" = data:success || test "$MODO:$HUMO" = full:success || { echo "::error::Humo del catálogo: modo '$MODO' con resultado '$HUMO'"; exit 1; }
@@ -780,6 +734,8 @@ jobs:
   # controlador correría con la rama de la PR; en su lugar se lanza workflow_dispatch sobre main. GITHUB_TOKEN sí
   # crea runs por workflow_dispatch (docs.github.com: «workflow_dispatch and repository_dispatch events always create
   # workflow runs») y la API pide `actions: write`, que solo tiene este job. No toca código ni la PR.
+  # corto: único job con `actions: write`, aislado a propósito y solo con la puerta ya cerrada en verde (ADR 0009,
+  # nota del 17/12; tests/test_workflow_secret_boundaries.py).
   disparar-controlador:
     name: Avisar al controlador de fusión
     needs: required-merge-gate

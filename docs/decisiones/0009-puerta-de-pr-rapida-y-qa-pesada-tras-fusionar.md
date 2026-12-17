@@ -141,3 +141,10 @@ Consultadas el 16/12/2026. La respuesta completa de GPT High (con su búsqueda w
 No se pliega como paso de otro job: necesita `needs: required-merge-gate` (el controlador debe ver la puerta ya
 cerrada) y es el único job con `actions: write`, aislado a propósito (`tests/test_merge_controller.py`,
 `tests/test_workflow_secret_boundaries.py`). Cuesta un job de 2 min solo con la puerta en verde, sin checkout.
+
+**Nota 17/12 (2): presupuesto 22 → 19 y tope de la puerta.** La espera de runner en los niveles en serie de la puerta es
+la causa nº 1 del tiempo de fusión (#2418: 1.888 min/día). `previa`, `orden` y `construir` (6, 25 y 49 s de p50) son
+ahora un solo job de nivel 1, y Sonar (6 s) un paso al final de `Evidencia de publicación (3/3)`: la puerta pasa de 14
+a 11 jobs y de 5 a 4 niveles, sin cambiar ningún check obligatorio. `pr.puerta` en `config/checks-requeridos.json` fija
+el tope de jobs y de niveles y el p50 de cada job (`scripts/puerta_jobs.py`); `tests/test_ci_arquitectura.py` exige
+un comentario `# corto: <motivo>` en todo job de menos de 90 s. Datos y cuentas: `.ci/puerta-jobs-cortos-2026-12-17.md`.

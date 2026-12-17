@@ -79,9 +79,10 @@ class Borradores(unittest.TestCase):
                                 f'{nombre}: el job {job_id} no debe saltarse en borrador')
 
     def test_puerta_falla_en_borrador(self) -> None:
-        previa = cargar('required-merge-gate.yml')['jobs']['previa']
-        self.assertTrue(falla_en_borrador(previa, 'github.event.pull_request.draft'))
-        primero = previa['steps'][0]
+        # 17/12: previa, orden y construir son un solo job (nivel 1); el paso de borrador sigue siendo el primero.
+        primero_job = cargar('required-merge-gate.yml')['jobs']['construir']
+        self.assertTrue(falla_en_borrador(primero_job, 'github.event.pull_request.draft'))
+        primero = primero_job['steps'][0]
         self.assertIn('github.event.pull_request.draft', str(primero.get('if', '')),
                       'el paso de borrador va el primero: sin checkout ni nada más')
 
