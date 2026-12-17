@@ -14,9 +14,9 @@ spec.loader.exec_module(module)
 # esperar_escritores no hacen nada (sin HTML en la PR de datos no hay StaleMerge).
 module.materializar.versionado = lambda *a, **k: True
 workflow = (ROOT/'.github/workflows/radar-clock-refresh.yml').read_text(encoding='utf-8')
-assert 'actions: write' in workflow
-assert 'python scripts/publish-radar-refresh.py --branch "$branch"' in workflow
-assert 'gh pr merge --auto' not in workflow
+# El job abre la PR con la App, activa el auto-merge y termina: ya no despacha ni espera CI (ver test_radar_abrir_pr.py).
+assert 'python scripts/radar_abrir_pr.py --branch "$branch"' in workflow
+assert 'publish-radar-refresh.py' not in workflow and 'actions: write' not in workflow
 # An expired call must not leave its lychee exception behind to fail the bot's PR:
 # the refresh prunes it, and workflow allowlist, git add and publisher all accept it.
 prune = workflow.index('python tests/test-lychee-ignore-hygiene.py --prune-unused')
