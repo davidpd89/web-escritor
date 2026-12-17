@@ -378,7 +378,7 @@ class Comprobar(unittest.TestCase):
         nombres = [c['nombre'] for c in config['comprobaciones']]
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
-            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main', 'pr_atascada', 'cupo_workers', 'disco')), 1, c)
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main', 'pr_atascada', 'cupo_workers', 'slo_ci', 'disco')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
