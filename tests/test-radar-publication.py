@@ -33,10 +33,11 @@ clock = workflow[workflow.index('name: Resolve Madrid civil date'):workflow.inde
 assert 'python scripts/check-professional-resources.py' in clock
 regen = workflow[workflow.index('name: Regenerate deterministic'):workflow.index('name: Detect whether')]
 assert 'python scripts/build-editoriales.py --data data/editoriales.json --output .' in regen
-assert '            editoriales/\n' in workflow
+git_add = workflow.split('git add --')[1].split('git commit')[0].split()  # rutas, no la indentacion del YAML
+assert 'editoriales/' in git_add
 publisher = (ROOT/'scripts/publish-radar-refresh.py').read_text(encoding='utf-8')
 assert "p.startswith('editoriales/') and p.endswith('.html')" in publisher
-assert '            .lycheeignore \\\n' in workflow
+assert '.lycheeignore' in git_add
 assert "'.lycheeignore'}" in (ROOT/'scripts/publish-radar-refresh.py').read_text(encoding='utf-8')
 
 def scenario(failure=None, skipped_job=False, plan_job=None, conflict=False, pr_runs=(), blocked=(), lagging_job=0, carga=0,

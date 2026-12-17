@@ -37,5 +37,15 @@ Tarea del jefe, dentro del ADR 0009 (menos runners ocupados). Origen: fila 49832
   o la sustituye la siguiente regeneración.
 - Las PR viejas #2397 y #2408 no se han cerrado a mano: las cerrará la próxima ejecución del radar con cambios.
 
+## Rojo real en Contratos Python (job 154141588786), arreglado
+- `tests/test-radar-publication.py:39` comparaba `'            .lycheeignore \\\n'` (texto literal con indentación); el workflow nuevo
+  pone el `git add --` en una línea. El contrato sigue vigente (el `git add` incluye `.lycheeignore`): se arregla el test, no el workflow.
+- Las dos aserciones con indentación (`editoriales/` y `.lycheeignore`) comprueban ahora la ruta entre los tokens de `git add -- ... git commit`.
+- Local: `test-radar-publication.py` PASS; pytest radar_abrir_pr + los tres de antes de empujar (54 passed); `test-radar-pr-guard.py` PASS.
+- Rama BLOCKED/MERGEABLE (no DIRTY): sin merge de main. Auto-merge intacto. CI remota del push: no comprobada.
+- Hallazgo sin fila: `.ci/pendientes/actions/` y `scripts/pendientes_indice.py` no existen en origin/main. Cuando existan:
+  `python scripts/pendientes_indice.py --nuevo actions --tarea "asserts de YAML con indentacion literal" --pr 2415`.
+  Clase: tests con texto literal de YAML con indentación se rompen con cualquier refactor; comprobar presencia de la ruta.
+
 ## Procesos
 Ninguno temporal abierto (sin navegador). Worktree `C:\GIT\we-radar-partir`, rama `ci/radar-clock-partir`.
