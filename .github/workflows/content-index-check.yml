@@ -297,7 +297,7 @@ jobs:
   # Mismo nombre de check que antes de repartir los grupos.
   content-indexes:
     needs: grupo
-    if: always()
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

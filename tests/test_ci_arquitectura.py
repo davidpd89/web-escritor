@@ -66,6 +66,17 @@ class ArquitecturaDeCI(unittest.TestCase):
     ver ADR 0009.
     """
 
+    def test_job_final_no_falla_al_cancelar(self) -> None:
+        for nombre in workflows_en_pr():
+            jobs = workflow(nombre).get('jobs') or {}
+            for job_id, job in jobs.items():
+                if not job.get('needs'):
+                    continue
+                condicion = re.sub(r'\s+', '', str(job.get('if', '')))
+                with self.subTest(workflow=nombre, job=job_id):
+                    self.assertFalse('always()' in condicion and '!cancelled()' not in condicion,
+                                     'Un agregador de PR debe omitir el run cancelado: usa !cancelled()')
+
     def test_contratos_main_conserva_el_run_activo_y_coalesce_el_pendiente(self) -> None:
         # ADR 0009 punto 2: cancelar el activo deja main sin validar durante una ráfaga de fusiones.
         datos = workflow('main-contratos.yml')

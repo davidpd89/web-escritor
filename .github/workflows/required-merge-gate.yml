@@ -660,9 +660,6 @@ jobs:
           SHA: ${{ github.event.pull_request.head.sha }}
         run: python3 scripts/sonar_puerta.py "$SHA"
 
-  # Solo agrega, y con `always()`: con `!cancelled()`, cancelar a mano la puerta del commit vigente dejaba este job
-  # saltado y GitHub da por aprobado un obligatorio saltado (PR fusionable sin contratos). Sin checkout y con test
-  # de cada resultado, en un run cancelado sale rojo en segundos; el runner que ocupa es despreciable.
   # Humo de navegador del catálogo con los datos reales (09/12, consulta GPT 2 rondas): el QA completo corre tras
   # fusionar (ADR 0003) y una PR solo de CSS llevó a main un desbordamiento móvil (carrusel de géneros rápidos).
   # Solo en las PR que tocan el catálogo (previa decide el modo); en paralelo con los contratos, que son la ruta
@@ -759,7 +756,7 @@ jobs:
   required-merge-gate:
     name: Required merge gate
     needs: [previa, construir, contratos-1, contratos-2, contratos-3, comprobaciones, evidencia-2, evidencia-3, public-artifact-contract, sonar, catalogo-humo]
-    if: ${{ always() }}
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

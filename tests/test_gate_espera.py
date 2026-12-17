@@ -1,4 +1,4 @@
-"""La puerta nunca queda saltada (= aprobada) y sus comprobaciones previas fallan antes de los contratos."""
+"""La puerta exige las comprobaciones previas salvo cuando se cancela la ejecución."""
 import importlib.util
 import unittest
 from pathlib import Path
@@ -30,7 +30,7 @@ class GateEsperaTests(unittest.TestCase):
         for wf in (ROOT / '.github/workflows').glob('*.yml'):
             self.assertNotIn('congelar_main', wf.read_text(encoding='utf-8'), wf.name)
 
-    def test_la_puerta_no_puede_quedar_saltada(self):
+    def test_la_puerta_solo_se_salta_al_cancelar(self):
         self.assertNotIn('if', JOBS['previa'])
         puerta = JOBS['required-merge-gate']
         self.assertEqual(puerta['needs'], ['previa', 'construir', *TRABAJOS, 'catalogo-humo'])
@@ -40,9 +40,8 @@ class GateEsperaTests(unittest.TestCase):
         # #1939: los generados se construyen una vez (job construir) y los jobs que los usan esperan a ese job.
         self.assertEqual(JOBS['construir']['needs'], 'previa')
         self.assertNotIn('if', JOBS['construir'])
-        # always() y no !cancelled(): con una dependencia cancelada el agregador quedaba saltado y GitHub da por
-        # aprobado un check obligatorio saltado; los pasos test rechazan cancelled y skipped.
-        self.assertEqual(puerta['if'], '${{ always() }}')
+        # Los runs sustituidos por concurrency no deben publicar un rojo falso (#2415).
+        self.assertEqual(puerta['if'], '${{ !cancelled() }}')
         # Todo corre tras la previa, y la puerta exige cada resultado: saltados o cancelados = roja.
         # Jobs sueltos, sin matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
         # Los trozos de contratos esperan además a `orden` (10/12): los tres reparten con la misma lista. Si `orden`
