@@ -97,10 +97,11 @@ try {
   await live.goto(`${base}/`);
   assert.deepEqual(await live.locator('#masthead-submenu-recommendations-hub a').allTextContents(), ['Catálogo de libros', 'Novedades de la semana', 'Géneros', 'Autores', 'Editoriales', 'Atlas literario']);
   await live.goto(`${base}/recomendaciones/libros/coraline/`);
-  // La ficha solo enlaza a Goodreads por ISBN, aunque el mercado traiga una nota (David, 08/11).
+  // La ficha solo enlaza a Goodreads por ISBN, aunque el mercado traiga una nota (David, 08/11). Desde #2334 es la
+  // búsqueda por ISBN: /book/isbn/<isbn> da 404 cuando Goodreads no tiene la edición.
   const ratingLink = live.locator('[data-rating-book] a');
   await ratingLink.waitFor();
-  assert.match(await ratingLink.getAttribute('href'), /^https:\/\/www\.goodreads\.com\/book\/isbn\/\d{13}$/);
+  assert.match(await ratingLink.getAttribute('href'), /^https:\/\/www\.goodreads\.com\/search\?q=\d{13}$/);
   assert.equal(await ratingLink.innerText(), 'Goodreads · ver opiniones');
   assert.equal(await live.locator('.catalogue-stars').count(), 0);
   const target = await ratingLink.boundingBox();

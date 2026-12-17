@@ -38,6 +38,25 @@ name: Lighthouse CI
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'assets/**/*.css'
+      - 'assets/**/*.js'
+      - 'assets/**/*.mjs'
+      - 'data/content-registry.json'
+      - 'data/navigation.json'
+      - 'scripts/build-*.py'
+      - 'scripts/site_shell.py'
+      - 'lighthouserc.json'
+      - '.lighthouserc*.json'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/lighthouse-ci.yml'
+  schedule:
+    # ADR 0009: auditoría completa de main fuera del camino de cada PR.
+    - cron: '47 3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -45,7 +64,9 @@ permissions:
 
 concurrency:
   # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  # ADR 0009: en main y de noche la QA pesada coalesce: un run activo (no se cancela) y como mucho uno pendiente,
+  # el del último commit; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'schedule' && 'noche' || 'main') }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
@@ -63,6 +84,11 @@ jobs:
     needs: plan
     if: ${{ !cancelled() && (needs.plan.outputs.run != 'false' || needs.plan.outputs.borrador == 'true') }}
     runs-on: ubuntu-24.04
+    # ADR 0009 + fase 1d: check obligatorio, así que en push a main no va en carril sino que espera en el environment
+    # sin ocupar runner (tests/test_esperar_cache_main.py, CON_ESPERA). En PR y de noche, un environment sin reglas.
+    environment:
+      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      deployment: false
     # Espera a la caché de la puerta (hasta 25 min con el constructor en marcha, scripts/esperar_cache_main.py)
     # + construir si vence + medir (~7 min). Con 15 se cancelaba a mitad de la medición (#2039, #2040):
     # tests/test_timeout_cubre_espera_cache.py exige plazo + 20.
