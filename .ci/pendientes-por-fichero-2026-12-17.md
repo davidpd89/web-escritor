@@ -1,0 +1,45 @@
+# Pendientes por fichero (17/12/2026)
+
+## Problema medido
+`.ci/PENDIENTES.md` era un fichero único (143 líneas) que casi toda PR editaba. 10 PR abiertas lo tocaban
+(#2425 #2423 #2422 #2416 #2401 #2383 #2381 #2375 #2370 #2368); cada fusión dejaba DIRTY a las demás (#2401 volvió a
+DIRTY minutos después de resolverla). `merge=union` no sirve: GitHub no ejecuta drivers de .gitattributes.
+
+## Cambios (una PR)
+- `scripts/pendientes_indice.py`: lee `.ci/pendientes/<seccion>/<AAAA-MM-DD>-<slug>.md` (frontmatter: estado `[ ]`/`[x]`/`nota`,
+  prioridad, tarea, pr) y genera `.ci/PENDIENTES.md`. Opciones: sin argumentos (regenera), `--comprobar`,
+  `--nuevo <seccion> --tarea ... [--pr N]` (crea la fila), `--migrar [--origen REF:ruta] [--forzar]`.
+- Migración hecha con `--migrar` desde origin/main: 100 filas en 11 secciones. El propio comando comprueba la ida y vuelta
+  (el índice regenerado tiene las mismas 112 líneas no vacías que el origen) y aborta si no coincide; sin edición a mano.
+- `.ci/PENDIENTES.md` ya no se versiona (`git rm --cached`; sigue ignorado). `.gitignore`: `.ci/` pasa a `.ci/*` +
+  `!.ci/pendientes/`, así las filas nuevas entran sin `git add -f` (los informes `.ci/*.md` siguen con `-f`).
+- Sección nueva `actions` («ACTIONS: registro problema → solución permanente») con la fila de este problema, `[ ]`.
+- `scripts/agente/inicio.py` lee las filas abiertas de los ficheros (antes leía el PENDIENTES.md local, que en un
+  worktree nuevo no existía).
+- Skill `causa-raiz` y norma (`C:\Users\pblac\ia\norma-corta.md`): «fichero nuevo en `.ci/pendientes/actions/`».
+- Contrato `tests/test_pendientes_por_fichero.py`: PENDIENTES.md no está versionado (ninguna PR lo edita a mano),
+  frontmatter y nombres válidos en todas las entradas y secciones, índice determinista con cada entrada una vez,
+  migración sin pérdida, rechazo de entradas mal formadas.
+
+## Comprobado
+- `pytest` de lo tocado + los tres de ANTES DE CADA PUSH (test_reparar_en_origen, test_check_reading_data_cobertura,
+  test_gh_listas) + test_clean_main_tree + test_git_estado_rutas + test_agente_guarda: todo en verde.
+- `tests/test_arbol_publicado.py::test_los_mjs_tampoco` falla solo en mi worktree (checkout parcial sin `assets/`):
+  entorno, no la PR.
+- `python scripts/agente/inicio.py` lista las filas abiertas desde los ficheros.
+
+## Pendiente
+- CI de la PR: no comprobado (lo lleva el jefe). La fila de `actions` queda `[ ]` hasta verlo en real: dos PR
+  concurrentes con filas nuevas se fusionan sin DIRTY.
+- Si otra PR toca PENDIENTES.md y se fusiona antes que esta, aparecerá conflicto modify/delete: `python
+  scripts/pendientes_indice.py --migrar --forzar` rehace los ficheros desde origin/main (determinista).
+- **PR abiertas que tocan `.ci/PENDIENTES.md`** (sus filas hay que pasarlas a ficheros tras fusionar esta; no lo
+  hice yo, algunas son PR de datos del bot): #2425 #2423 #2422 #2416 #2401 #2383 #2381 #2375 #2370 #2368.
+  Método por PR: quitar su cambio en PENDIENTES.md (`git checkout origin/main -- .ci/PENDIENTES.md` no vale: se borra
+  con `git rm --cached`) y crear sus filas con `--nuevo <seccion> --tarea ...`. #2401 además añadía la sección ACTIONS
+  y `merge=union` en .gitattributes (ya innecesario).
+
+## Prompt para continuar
+«Revisa las PR #2425 #2423 #2422 #2416 #2401 #2383 #2381 #2375 #2370 #2368 tras fusionarse la PR de pendientes por
+fichero: pasa sus cambios de .ci/PENDIENTES.md a ficheros en .ci/pendientes/ con scripts/pendientes_indice.py --nuevo.
+Informe: .ci/pendientes-por-fichero-2026-12-17.md»
