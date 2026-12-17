@@ -38,6 +38,8 @@ Análisis completo en `.ci/actions-gpt-revision-2026-12-17.md`.
   - Arreglo: protección contra la inanición de la cabeza de cola en el controlador; medir con las métricas. Sin tarea hasta que el controlador esté en modo real.
 - [ ] P2 **actionlint y zizmor** dentro de jobs ya existentes, sin workflow nuevo.
 - [ ] P2 **Las PR en conflicto (DIRTY) se quedan paradas** sin que nadie las vea. Tarea: h1 (samuel). Pendiente: convertirlo en detección automática en el pulso.
+- [ ] P2 **Una ejecución cancelada publica FAILURE** (#2415, run 49998752130, 17/12 07:13Z): la concurrency cancela la ejecución vieja, pero el job final tiene `if: always()`, corre con PREVIA=cancelled y deja un rojo falso en el rollup hasta que termina la nueva. Confunde a vigías y controlador.
+  - Arreglo: `if: !cancelled()` en los jobs agregadores y contrato `test_job_final_no_falla_al_cancelar`. Tarea: c4, en espera de c3 porque toca el mismo workflow.
 
 ## 16/12 (jefe13) — redirecciones/404 de samuel89 (PR #2352): decisiones del jefe
 - [ ] A) URL con mayúsculas → 404. NO tocar Cloudflare. (1) 404.html redirige en el navegador a la versión en minúsculas si existe (comprobar que funciona hoy); (2) contrato en la puerta de enlaces/SEO ya existente: ningún href/canonical/sitemap/og:url interno con mayúsculas en la ruta; arreglar en el builder de origen con test; (3) URL externas con mayúsculas que dan 404: impacto bajo, aceptadas. Estado: hecho en la PR jefe13 (404-redirect con minúsculas + contrato uppercase-path en check-internal-graph; 0 casos en origen). Pendiente CI/fusión.
