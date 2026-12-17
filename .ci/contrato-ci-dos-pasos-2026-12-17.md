@@ -23,3 +23,4 @@
 
 ## Pendiente
 - CI de esta PR (la sigue el jefe). #2426 no tocada: necesita update-branch tras fusionar esta.
+- DIRTY por #2428 en test_ci_arquitectura.py; resuelto conservando ambos.
