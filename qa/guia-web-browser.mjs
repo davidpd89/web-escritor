@@ -8,6 +8,7 @@
 // (para actualizar OBLIGATORIOS tras cambiar una guía a propósito).
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 
 const base = (process.env.GUIA_BASE_URL || process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173').replace(/\/+$/, '');
 const grabar = process.env.GUIA_GRABAR === '1';
@@ -73,6 +74,26 @@ const FICHAS = {
   autor: ['/recomendaciones/autores/', /^\/recomendaciones\/autores\/[^/]+\/$/],
   genero: ['/recomendaciones/generos/', /^\/recomendaciones\/generos\/[^/]+\/$/],
   sello: ['/recomendaciones/editoriales/', /^\/recomendaciones\/editoriales\/[^/]+\/$/],
+};
+// Pasos de cada zona tal como los declara assets/guia-web.js: [selector, título]. Sirven para decir QUÉ selector
+// está muerto (la guía salta el paso sin avisar y con menos de dos pasos ni pone el botón «?»).
+const PASOS_GUIA = (() => {
+  const js = readFileSync(new URL('../assets/guia-web.js', import.meta.url), 'utf8');
+  const zonas = {};
+  for (const bloque of js.slice(js.indexOf('const ZONAS = [')).split(/\r?\n    \{\r?\n      id: '/).slice(1)) {
+    zonas[bloque.slice(0, bloque.indexOf("'"))] = [...bloque.matchAll(/^\s*\['([^']+)', '([^']+)',/gm)].map(m => ({selector: m[1], titulo: m[2]}));
+  }
+  return zonas;
+})();
+// Pasos de la zona cuyo selector no casa con nada en la página abierta (solo los que no dependen de los datos:
+// los obligatorios del QA; el resto puede faltar con razón).
+const selectoresMuertos = async (page, zona, soloTitulos) => {
+  const muertos = [];
+  for (const {selector, titulo} of PASOS_GUIA[zona] || []) {
+    if (soloTitulos && !soloTitulos.includes(titulo)) continue;
+    if (await page.evaluate(s => document.querySelectorAll(s).length, selector) === 0) muertos.push(`«${selector}» (paso «${titulo}»)`);
+  }
+  return muertos;
 };
 const filtro = (process.env.GUIA_PAGINAS || '').split(',').map(s => s.trim()).filter(Boolean);
 for (const r of filtro) {
@@ -144,7 +165,12 @@ async function probar(ruta, zona, viewport) {
     const resp = await page.goto(base + ruta, {waitUntil: 'domcontentloaded'});
     assert.ok(resp && resp.ok(), `${etiqueta}: HTTP ${resp && resp.status()}`);
     const boton = page.locator('.dp-guia-boton');
-    await boton.waitFor({state: 'attached', timeout: 20000});
+    try {
+      await boton.waitFor({state: 'attached', timeout: 20000});
+    } catch {
+      const muertos = await selectoresMuertos(page, zona);
+      throw new Error(`${etiqueta}: la zona ${zona} no pone el botón «?» (con menos de dos pasos visibles la guía no se ofrece); selectores sin elemento en la página: ${muertos.join(', ') || 'ninguno'}`);
+    }
     if (await boton.isHidden()) await page.locator('.dp-guia-aviso [data-guia="ahora-no"]').click();
     assert.equal(await boton.getAttribute('aria-label'), 'Guía de esta página', `${etiqueta}: el botón «?» sin nombre accesible`);
 
@@ -186,12 +212,17 @@ async function probar(ruta, zona, viewport) {
     const reglas = OBLIGATORIOS[zona];
     assert.ok(reglas, `${etiqueta}: zona ${zona} sin pasos obligatorios en el QA`);
     const esperados = (movil && reglas.movil) || reglas.escritorio;
+    const faltan = esperados.filter(t => !titulos.includes(t));
+    const causa = async () => {
+      const muertos = await selectoresMuertos(page, zona, faltan);
+      return muertos.length ? `; selector muerto (no existe en la página): ${muertos.join(', ')}` : '';
+    };
     if (reglas.exacto) {
-      assert.deepEqual(titulos, esperados, `${etiqueta}: recorrido de ${zona} distinto del esperado`);
+      if (JSON.stringify(titulos) !== JSON.stringify(esperados)) assert.fail(`${etiqueta}: recorrido de ${zona} distinto del esperado: faltan ${JSON.stringify(faltan)}, vistos ${JSON.stringify(titulos)}${await causa()}`);
     } else {
       let j = 0;
       for (const t of titulos) if (t === esperados[j]) j++;
-      assert.equal(j, esperados.length, `${etiqueta}: faltan pasos obligatorios de ${zona}: ${JSON.stringify(esperados.slice(j))} (vistos ${JSON.stringify(titulos)})`);
+      if (j !== esperados.length) assert.fail(`${etiqueta}: faltan pasos obligatorios de ${zona}: ${JSON.stringify(esperados.slice(j))} (vistos ${JSON.stringify(titulos)})${await causa()}`);
     }
 
     // 3) Al terminar: vista, sin restos de Driver.js; al recargar (sesión nueva) no se ofrece otra vez.
@@ -210,8 +241,10 @@ async function probar(ruta, zona, viewport) {
     assert.deepEqual(errores, [], `${etiqueta}: errores de página`);
     console.log(`ok ${etiqueta}: ${zona}, ${total} pasos`);
   } catch (e) {
-    fallos.push(e.message);
-    console.error(`FALLO ${e.message}`);
+    // Siempre con la página y el ancho, también cuando el error viene de Playwright (p. ej. un timeout).
+    const mensaje = e.message.includes(etiqueta) ? e.message : `${etiqueta}: ${String(e.message).split(/\r?\n/)[0]}`;
+    fallos.push(mensaje);
+    console.error(`FALLO ${mensaje}`);
   } finally {
     await context.close();
   }

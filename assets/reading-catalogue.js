@@ -63,12 +63,14 @@
     layout.addEventListener('close', () => toggle.setAttribute('aria-expanded', 'false'), true);
     layout.addEventListener('click', e => { if (mobile.matches && e.target === panel) { const r = panel.getBoundingClientRect(); if (e.clientY < r.top) close(); } });
     layout.querySelector('[data-catalogue-fold]').addEventListener('click', () => fold(true));
-    layout.querySelector('[data-catalogue-apply]').addEventListener('click', () => {
+    // «Ver N libros» y «Aplicar filtros» hacen lo mismo en móvil: cierran el panel y dejan los resultados a la vista.
+    const showResults = () => {
       close();
-      // Los resultados quedan a la vista al cerrar.
       const head = layout.querySelector('.catalogue-results-head') || document.querySelector('.catalogue-results-head');
       setTimeout(() => head?.scrollIntoView({block: 'start', behavior: 'smooth'}), 60);
-    });
+    };
+    layout.querySelector('[data-catalogue-apply]').addEventListener('click', showResults);
+    layout.querySelector('form.catalogue-filters')?.addEventListener('submit', () => { if (mobile.matches) showResults(); });
     layout.querySelectorAll('[data-catalogue-unfold]').forEach(button => button.addEventListener('click', () => {
       fold(false);
       const key = button.dataset.catalogueUnfold;
@@ -765,8 +767,11 @@ const readingOffers = (() => {
     const holder = root.querySelector('[data-catalogue-active]'), link = root.querySelector('[data-catalogue-clear]');
     if (!holder) return;
     const active = activeFilters(v);
+    // Quitar el último chip con el teclado destruía el botón enfocado y el foco caía al <body>: se devuelve al primer chip que quede o al recuento.
+    const hadFocus = holder.contains(document.activeElement);
+    const restoreFocus = () => { if (!hadFocus) return; const next = holder.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); if (next) { next.tabIndex = next.matches('button') ? next.tabIndex : -1; next.focus({preventScroll: true}); } };
     holder.replaceChildren(); holder.hidden = !active.length; if (link) link.hidden = !active.length;
-    if (!active.length) return;
+    if (!active.length) { restoreFocus(); return; }
     const list = document.createElement('ul'); list.className = 'catalogue-active__list'; list.setAttribute('aria-label', 'Filtros aplicados');
     for (const item of active) {
       const li = document.createElement('li'), chip = document.createElement('button');
@@ -779,7 +784,7 @@ const readingOffers = (() => {
     }
     const all = document.createElement('button'); all.type = 'button'; all.className = 'catalogue-clear-link'; all.textContent = 'Eliminar todos';
     all.addEventListener('click', clearAll);
-    holder.append(list, all);
+    holder.append(list, all); restoreFocus();
   }
   function clearAll() {
     for (const f of fields) setField(f, f.dataset.filter === 'orden' ? f.value : '');
@@ -953,6 +958,13 @@ const readingOffers = (() => {
   if (!hydrated) {
 
     enableControls(true);
+    // Hasta que llega el índice las pestañas ya reflejan el hash: sin esto «Próximos» seguía marcando «Ya publicados» durante toda la carga y parecía no responder.
+    const previewView = () => {
+      const p = new URLSearchParams(location.hash.slice(1)), links = [...root.querySelectorAll('[data-catalogue-view]')], asked = p.get('estado') || (p.get('q')?.trim() ? 'todos' : 'publicados');
+      const view = links.some(l => l.dataset.catalogueView === asked) ? asked : 'publicados';
+      for (const l of links) { if (l.dataset.catalogueView === view) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); }
+    };
+    previewView(); window.addEventListener('hashchange', previewView);
 
     form?.addEventListener('submit', event => { event.preventDefault(); touched = true; });
     root.addEventListener('input', () => { touched = true; }, true);
@@ -960,7 +972,7 @@ const readingOffers = (() => {
     let resume = false;
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch {   }
     if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
-      const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label';
+      const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
 
@@ -982,7 +994,7 @@ const readingOffers = (() => {
     }
 
     const pause = () => new Promise(resolve => setTimeout(resolve, 0));
-    hydrated = true; await pause(); indexCards(); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
+    hydrated = true; window.removeEventListener('hashchange', previewView); await pause(); indexCards(); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
   }
   if (form) {
     enableControls(true);
@@ -1072,6 +1084,18 @@ const readingOffers = (() => {
     else if (e.target.matches?.('.genres-sheet')) e.target.close();
     else if (sheet && e.target.closest('a')) sheet.close();
   });
+  // Con el teclado virtual abierto solo se encoge el viewport visual: la hoja (anclada abajo) quedaba tapada.
+  // Se mide en cada resize/scroll del visualViewport y la hoja sube sobre el teclado y limita su altura al hueco visible.
+  const fit = () => {
+    const sheet = document.querySelector('.genres-sheet[open]'), vv = window.visualViewport;
+    if (!sheet) return;
+    const covered = vv ? Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)) : 0;
+    if (covered > 0) { sheet.style.setProperty('--sheet-lift', covered + 'px'); sheet.style.setProperty('--sheet-room', Math.round(vv.height) + 'px'); }
+    else { sheet.style.removeProperty('--sheet-lift'); sheet.style.removeProperty('--sheet-room'); }
+    if (covered > 0) { const input = sheet.querySelector('[data-genres-search]'); if (input && document.activeElement === input) input.scrollIntoView({block: 'nearest'}); }
+  };
+  window.visualViewport?.addEventListener('resize', fit); window.visualViewport?.addEventListener('scroll', fit);
+  document.addEventListener('focusin', e => { if (e.target.matches?.('[data-genres-search]')) { fit(); setTimeout(fit, 300); } });
   document.addEventListener('close', e => e.target.matches?.('.genres-sheet') && e.target.parentElement.querySelector('[data-genres-open]')?.setAttribute('aria-expanded', 'false'), true);
   // Los atajos de género ocupan como mucho dos líneas: los que caen en una tercera se ocultan.
   const trim = () => document.querySelectorAll('.quick-genres__chips').forEach(box => {

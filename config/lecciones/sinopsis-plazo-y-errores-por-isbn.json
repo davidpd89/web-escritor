@@ -1,0 +1,11 @@
+{
+  "id": "sinopsis-plazo-y-errores-por-isbn",
+  "clase": "carga",
+  "invariante": "Publicar datos pendientes no deja sin tiempo propio la fase de sinopsis mientras quede margen de guardado. Un error transitorio de un ISBN no detiene la cola ni cuenta como ausencia de sinopsis; el plazo y HTTP 403/429 sí detienen la fuente sin marcar los libros.",
+  "control": [
+    "tests/test_sinopsis_carga_real_smoke.py",
+    "tests/test_sinopsis_ttl.py",
+    "tests/test_sinopsis_google_books.py"
+  ],
+  "estado": "automatica"
+}

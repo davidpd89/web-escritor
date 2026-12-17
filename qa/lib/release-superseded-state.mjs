@@ -24,3 +24,21 @@ export function rememberTip(expected,tip){
   const file=stateFile(expected);
   if(file) try{fs.writeFileSync(file,cleanSha(tip))}catch{}
 }
+
+// Marcador que no apareció dentro del plazo de espera: otro fichero por SHA en RUNNER_TEMP, para que los pasos
+// siguientes del mismo job no repitan la espera de varios minutos (12 auditorías x 5 min agotarían el job).
+function unavailableFile(expected){
+  const dir=process.env.RUNNER_TEMP;
+  return dir?path.join(dir,`release-unavailable-${cleanSha(expected)}`):'';
+}
+
+export function rememberedUnavailable(expected){
+  const file=unavailableFile(expected);
+  if(!file||!fs.existsSync(file)) return '';
+  try{return fs.readFileSync(file,'utf8').slice(0,200)}catch{return ''}
+}
+
+export function rememberUnavailable(expected,detail){
+  const file=unavailableFile(expected);
+  if(file) try{fs.writeFileSync(file,String(detail||'unavailable').replace(/[^\w .:/()-]/g,'_').slice(0,200))}catch{}
+}

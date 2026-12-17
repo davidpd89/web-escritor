@@ -565,6 +565,8 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     const form = make('form', 'newsletter__form yale-signup__form');
     form.id = 'newsletter-form-home-yale';
     form.noValidate = true;
+    // Sin method un <form> envía por GET: si el script de envío no llega a atarse, el email acabaría en la URL.
+    form.method = 'post';
     form.dataset.newsletterSource = 'home';
     const label = make('label', 'sr-only', 'Email');
     label.htmlFor = 'nl-email-home-yale';
