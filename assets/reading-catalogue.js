@@ -63,12 +63,14 @@
     layout.addEventListener('close', () => toggle.setAttribute('aria-expanded', 'false'), true);
     layout.addEventListener('click', e => { if (mobile.matches && e.target === panel) { const r = panel.getBoundingClientRect(); if (e.clientY < r.top) close(); } });
     layout.querySelector('[data-catalogue-fold]').addEventListener('click', () => fold(true));
-    layout.querySelector('[data-catalogue-apply]').addEventListener('click', () => {
+    // «Ver N libros» y «Aplicar filtros» hacen lo mismo en móvil: cierran el panel y dejan los resultados a la vista.
+    const showResults = () => {
       close();
-      // Los resultados quedan a la vista al cerrar.
       const head = layout.querySelector('.catalogue-results-head') || document.querySelector('.catalogue-results-head');
       setTimeout(() => head?.scrollIntoView({block: 'start', behavior: 'smooth'}), 60);
-    });
+    };
+    layout.querySelector('[data-catalogue-apply]').addEventListener('click', showResults);
+    layout.querySelector('form.catalogue-filters')?.addEventListener('submit', () => { if (mobile.matches) showResults(); });
     layout.querySelectorAll('[data-catalogue-unfold]').forEach(button => button.addEventListener('click', () => {
       fold(false);
       const key = button.dataset.catalogueUnfold;
