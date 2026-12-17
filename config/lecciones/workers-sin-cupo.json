@@ -1,9 +1,0 @@
-{
-  "id": "workers-sin-cupo",
-  "clase": "despliegue",
-  "invariante": "La web en Workers no depende de cupo de ejecución: assets sin script.",
-  "control": [
-    "tests/test_reparto_workers.py"
-  ],
-  "estado": "automatica"
-}

@@ -1,9 +1,0 @@
-{
-  "id": "catalogo-filas-precio-reflujo",
-  "clase": "interfaz compartida",
-  "invariante": "Las filas compartidas de formato y precio permiten ajustar sus elementos y sus importes al ancho disponible con texto y espaciado ampliados, sin desbordamientos ni pérdida de información.",
-  "control": [
-    "qa/reading-catalogue-browser.mjs"
-  ],
-  "estado": "automatica"
-}

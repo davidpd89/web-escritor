@@ -1,9 +1,0 @@
-{
-  "id": "editorial-pegada-al-titulo",
-  "clase": "datos",
-  "invariante": "El título público no lleva la editorial o la colección entre paréntesis al final («… (INCIPIT EDITORES)», «… (Nova)»): 1631 libros publicados lo traían de la fuente. reading_titles.editorial_al_final es el detector único y reparar_en_origen.editorial_en_titulo lo repara en cada carga con la descripción breve; el control recorre el catálogo real tras el reparador (14/12).",
-  "control": [
-    "tests/test_reading_title_editorial.py"
-  ],
-  "estado": "automatica"
-}

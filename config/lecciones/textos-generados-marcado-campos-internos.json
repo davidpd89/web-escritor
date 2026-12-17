@@ -1,9 +1,0 @@
-{
-  "id": "textos-generados-marcado-campos-internos",
-  "clase": "contenido generado",
-  "invariante": "La prosa generada por GPT o Meta se limpia de citas y marcado del chat y de nombres internos al guardar y al materializar con main. Si no tiene arreglo seguro se aparta solo ese texto, sin detener el lote ni modificar evidencias o huellas.",
-  "control": [
-    "tests/test_reading_textos_marcado_smoke.py"
-  ],
-  "estado": "automatica"
-}

@@ -1,9 +1,0 @@
-{
-  "id": "instant-prosa-breve-terminada",
-  "clase": "detección de final de respuesta por longitud mínima",
-  "invariante": "El conductor admite prosa breve no vacía al aparecer el control Copiar de una respuesta nueva, con estabilidad y sin generación activa; no exige 1500 caracteres.",
-  "control": [
-    "tests/test_gpt_respuesta.py"
-  ],
-  "estado": "automatica"
-}

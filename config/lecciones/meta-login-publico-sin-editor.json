@@ -1,9 +1,0 @@
-{
-  "id": "meta-login-publico-sin-editor",
-  "clase": "sesion web no reconocida",
-  "invariante": "Una portada de Meta con acceso visible al login pero sin compositor se trata como falta de sesion aunque get_by_role no encuentre el acceso; conserva la pestana y no reinicia Edge por fallos del libro.",
-  "control": [
-    "tests/test_meta_web.py"
-  ],
-  "estado": "automatica"
-}

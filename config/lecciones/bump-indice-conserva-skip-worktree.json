@@ -1,9 +1,0 @@
-{
-  "id": "bump-indice-conserva-skip-worktree",
-  "clase": "ci",
-  "invariante": "Reescribir en el índice un fichero fuera del sparse checkout (bump-asset-version.patch_index_only) vuelve a marcarlo skip-worktree: `git update-index --cacheinfo` quita ese bit, el fichero ausente del disco pasa a verse borrado y el siguiente `git add -A` commitea el borrado. Caso 15/12, PR #2314 (commit 4e1fad29113): el bump de v1-shell.js a ?v=48 en el worktree ligero de samuel58 borró recomendaciones/magia-con-coste, portal-fantasy-espanol y politica-de-recomendaciones, y cayeron 11 checks por missing-source.",
-  "control": [
-    "tests/test_bump_asset_version_ligero.py"
-  ],
-  "estado": "automatica"
-}

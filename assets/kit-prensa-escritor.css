@@ -1,7 +1,0 @@
-/* V1 editorial system — bespoke pieces for the press-kit ZIP builder.
-   Structural chrome (fieldsets/fields) lives in v1-tools.css; this file
-   only styles the summary box kit-prensa-escritor.js fills in after the
-   ZIP is built, via its [data-kit-summary] hook. */
-html.v1 .press-kit-summary{display:grid;gap:.3rem;border-top:1px solid var(--color-border);padding-top:1rem;margin-top:1rem}
-html.v1 .press-kit-summary span{color:var(--color-muted);font:400 .85rem/1.5 var(--font-ui)}
-html.v1 .tool-status[data-state="error"]{color:var(--color-accent-strong);font-weight:600}

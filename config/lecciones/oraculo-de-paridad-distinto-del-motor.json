@@ -1,9 +1,0 @@
-{
-  "id": "oraculo-de-paridad-distinto-del-motor",
-  "clase": "QA",
-  "invariante": "El oráculo de paridad del catálogo (qa/catalogue-filter-reference.mjs) desempata igual que el motor del navegador. #2238 cambió el motor y no el oráculo; la paridad solo corre en el carril de datos y no se vio hasta que la carga nocturna abrió su PR (20 de 160 consultas, 14/12). El control compara los criterios de desempate de ambos.",
-  "control": [
-    "tests/test_catalogue_oracle_desempate.py"
-  ],
-  "estado": "automatica"
-}

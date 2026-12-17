@@ -1,9 +1,0 @@
-{
-  "id": "numero-de-coleccion-no-separa-ediciones",
-  "clase": "relacionados",
-  "invariante": "Una ficha no recomienda otra edición de sí misma: frente al libro propio, el número entre paréntesis separa obras solo si los dos títulos lo llevan («(Game Changers 1)», «(13/20)», «(Books4pocket narrativa)» son colección). Con varias entradas de una saga con la misma clave, la posición se elige por el paréntesis. Caso 16/12 (samuel91): 15 fichas.",
-  "control": [
-    "tests/test_reading_related_books.py"
-  ],
-  "estado": "automatica"
-}

@@ -1,9 +1,0 @@
-{
-  "id": "foto-de-autor-sin-fichero",
-  "clase": "datos",
-  "invariante": "Ninguna ficha ni página de autor enlaza una foto que no exista en assets/reading-covers ni en el manifiesto del almacén. build-reading-catalogue.author_records omite la foto sin fichero (la ficha cae a las iniciales y se avisa) y enrich-reading-authors.soltar_fotos_sin_fichero la quita del dato y borra la marca de búsqueda para que la pasada la vuelva a pedir. Caso 15/12, run 49441665706 (lote 3, PR #2285): cinco fotos (ai-yazawa, miguel-hernandez, khalil-gibran, ludwig-wittgenstein, william-blake) llegaron a data/reading-authors.json por la recuperación del punto de guardado sin su fichero ni su alta en el manifiesto, ni están en los almacenes portadas ni portadas-2 (404), y check-local-assets tumbó el lote con 10 referencias rotas.",
-  "control": [
-    "tests/test_foto_autor_sin_fichero.py"
-  ],
-  "estado": "automatica"
-}

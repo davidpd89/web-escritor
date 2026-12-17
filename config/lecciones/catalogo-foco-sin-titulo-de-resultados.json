@@ -1,9 +1,0 @@
-{
-  "id": "catalogo-foco-sin-titulo-de-resultados",
-  "clase": "interfaz compartida",
-  "invariante": "Restablecer filtros devuelve el foco a un elemento estable del resultado aunque se retire un encabezado visual del catálogo.",
-  "control": [
-    "qa/reading-catalogue-v2-browser.mjs"
-  ],
-  "estado": "automatica"
-}

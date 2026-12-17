@@ -1,9 +1,0 @@
-{
-  "id": "textos-reencolado-valida-la-prosa-limpia",
-  "clase": "reintentos sin progreso",
-  "invariante": "La cola valida los bloques tras la misma limpieza segura que el guardado; una reparación completa elimina descartes previos aunque conserve el número de bloques, sin sustituir una ficha por una reparación peor.",
-  "control": [
-    "tests/test_reading_texts_reencolado.py"
-  ],
-  "estado": "automatica"
-}

@@ -1,9 +1,0 @@
-{
-  "id": "autorreparacion-sin-pr-duplicadas",
-  "clase": "integración",
-  "invariante": "La autorreparación no abre una PR cuyo arreglo ya trae otra PR abierta (de quien sea): compara las líneas de código añadidas antes de publicar y, si coinciden, espera a esa PR sin cerrarla nunca. Ver la lista de PR en el prompt no bastaba: #2058 repitió #2050 y la noche del 09/12 cuatro PR repetían #2049 y #2054.",
-  "control": [
-    "tests/test_night_autorepair.py"
-  ],
-  "estado": "automatica"
-}
