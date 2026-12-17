@@ -1,0 +1,8 @@
+---
+estado: "nota"
+prioridad: "normal"
+tarea: "Regla de David (17/12): cada problema detectado se apunta aquí con cifras, causa y **arre…"
+pr: ""
+---
+Regla de David (17/12): cada problema detectado se apunta aquí con cifras, causa y **arreglo permanente** (contrato, test, workflow o método automático), no con un parche. Una fila se marca `[x]` solo cuando ese arreglo está **en main** y se ha **verificado** en una ejecución real. Los parches temporales se anotan como tales, junto a la tarea que los sustituye. Cada informe en `.ci/` con un hallazgo de CI añade o actualiza su fila.
+Síntoma global: un cambio mínimo tarda unas 3 h en fusionar. Objetivos (SLO, revisión GPT del 17/12):
