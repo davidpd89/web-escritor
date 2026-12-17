@@ -1,0 +1,9 @@
+{
+  "id": "gemini-pausa-observada-durante-cdp",
+  "clase": "429 recibido durante operaciones del navegador",
+  "invariante": "Una pausa HTTP 429 observada durante navegación, preparación o escritura se propaga como SinCupo con segundos antes de enviar Enter o devolver un error de UI. Sin pausa se conserva el error original y siempre se cierra la pestaña del lote.",
+  "control": [
+    "tests/test_gemini_web_429.py"
+  ],
+  "estado": "automatica"
+}

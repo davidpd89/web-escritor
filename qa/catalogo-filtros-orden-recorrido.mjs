@@ -14,14 +14,13 @@
 import path from 'node:path';
 import fs from 'node:fs';
 import { chromium } from 'playwright';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseKey = process.argv[2] || 'local';
 if (!Object.hasOwn(BASES, baseKey)) { console.error('Base desconocida: usa «publicada» o «local».'); process.exit(2); }
 const origin = BASES[baseKey];
-const reportName = process.argv[3] ? path.basename(process.argv[3]) : '';
-if (process.argv[3] && (['', '.', '..'].includes(reportName))) { console.error('Nombre de informe no válido.'); process.exit(2); }
-const reportPath = reportName ? path.join('qa-artifacts', reportName) : '';
+const reportPath = process.argv[3] ? rutaInforme(process.argv[3]) : '';
 const SHOTS = path.join('qa-artifacts', 'catalogo-filtros-orden');
 const SEED = Number(process.env.QA_FILTROS_SEED || 95);
 const SCENARIOS = Number(process.env.QA_FILTROS_ESCENARIOS || 40);
@@ -392,5 +391,5 @@ try {
 const errores = [...new Set(consola)];
 console.log(`\nFallos: ${fallos.length}; errores de consola/HTTP: ${errores.length}`);
 for (const e of errores.slice(0, 20)) console.log(' ', e);
-if (reportPath) { fs.mkdirSync('qa-artifacts', { recursive: true }); fs.writeFileSync(reportPath, JSON.stringify({ base: baseKey, fallos, errores }, null, 1)); }
+if (reportPath) { fs.writeFileSync(reportPath, JSON.stringify({ base: baseKey, fallos, errores }, null, 1)); }
 process.exit(fallos.length ? 1 : 0);

@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""config/lecciones.json y docs/decisiones/: el método se comprueba solo (docs/decisiones/0001-metodo-de-trabajo.md).
+"""config/lecciones/ (una lección por fichero) y docs/decisiones/: el método se comprueba solo (docs/decisiones/0001-metodo-de-trabajo.md).
 
 - Cada lección tiene los campos del registro; una 'automatica' solo vale si todos sus controles existen en el repo
   (si alguien borra o renombra el control, esta prueba lo dice) y una 'revision-manual' explica qué falta.
 - Cada ADR numerado tiene las secciones de la plantilla y un estado válido.
 - AGENTS.md, CLAUDE.md y las skills no mandan hacer nada de prohibido_en_instrucciones.
 """
-import json
 import re
+import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
-datos = json.loads((RAIZ / 'config' / 'lecciones.json').read_text(encoding='utf-8'))
+sys.path.insert(0, str(RAIZ / 'scripts' / 'agente'))
+from lecciones_loader import cargar  # noqa: E402
+
+datos = cargar(RAIZ)
 
 CAMPOS = {'id', 'clase', 'invariante', 'control', 'estado'}
 ESTADOS = {'automatica', 'revision-manual'}
