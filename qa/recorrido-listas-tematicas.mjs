@@ -6,15 +6,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { DIR_QA, rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseKey = process.argv[2] || 'publicada';
 if (!Object.hasOwn(BASES, baseKey)) throw new Error('base desconocida: usa publicada o local');
 const base = BASES[baseKey];
-const reportName = path.basename(process.argv[3] || 'recorrido-listas-tematicas.json');
-if (['', '.', '..'].includes(reportName)) throw new Error('nombre de informe no válido');
-const outDir = 'qa-artifacts';
-fs.mkdirSync(outDir, { recursive: true });
+const informe = rutaInforme(process.argv[3], 'recorrido-listas-tematicas.json');
+const outDir = DIR_QA;
 
 const CATALOGUE_PAGES = [2, 30, 90, 150, 220, 253, 273];
 const findings = [];
@@ -72,7 +71,7 @@ try {
     await visit(u, n === 1 ? 'listas-genero.png' : undefined);
     n += 1;
   }
-  fs.writeFileSync(path.join(outDir, reportName), JSON.stringify({ base: baseKey, paginas: urls.length, hallazgos: findings }, null, 1));
+  fs.writeFileSync(informe, JSON.stringify({ base: baseKey, paginas: urls.length, hallazgos: findings }, null, 1));
   console.log(`${urls.length} páginas, ${findings.length} hallazgos`);
   for (const f of findings) console.log(` - ${f.url} [${f.kind}] ${f.detail}`);
   process.exitCode = findings.length ? 1 : 0;

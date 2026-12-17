@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const ORIGEN_SITEMAP = 'https://davidportodiaz.com';
@@ -13,13 +14,7 @@ if (!Object.hasOwn(BASES, baseNombre)) {
   process.exit(2);
 }
 const BASE = BASES[baseNombre];
-const informeArg = process.argv[3] || 'compartir-metadatos.json';
-const informeNombre = path.basename(informeArg);
-if (['', '.', '..'].includes(informeNombre)) {
-  console.error('Nombre de informe no válido');
-  process.exit(2);
-}
-const INFORME = path.join('qa-artifacts', informeNombre);
+const INFORME = rutaInforme(process.argv[3], 'compartir-metadatos.json');
 
 const N_FICHAS = 60;
 const N_OTRAS = 80;
@@ -240,7 +235,6 @@ try {
 } finally {
   await navegador.close();
 }
-fs.mkdirSync('qa-artifacts', { recursive: true });
 fs.writeFileSync(INFORME, JSON.stringify({ base: BASE, paginas: otras.length + fichas.length + 1, feeds: [...feeds], hallazgos }, null, 2));
 const porRegla = {};
 for (const h of hallazgos) porRegla[h.regla] = (porRegla[h.regla] || 0) + 1;
