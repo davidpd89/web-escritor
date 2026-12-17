@@ -141,3 +141,13 @@ Consultadas el 16/12/2026. La respuesta completa de GPT High (con su búsqueda w
 No se pliega como paso de otro job: necesita `needs: required-merge-gate` (el controlador debe ver la puerta ya
 cerrada) y es el único job con `actions: write`, aislado a propósito (`tests/test_merge_controller.py`,
 `tests/test_workflow_secret_boundaries.py`). Cuesta un job de 2 min solo con la puerta en verde, sin checkout.
+
+## Cambio de política de CI en dos PR (17/12)
+
+Regla: cambio de política de CI en dos PR: 1) el test acepta antiguo y nuevo, 2) el cambio de workflow; ver ADR 0009.
+
+La puerta ejecuta `tests/test_ci_arquitectura.py` de `origin/main` contra los ficheros de la PR, así que una PR no puede
+cambiar a la vez la política y su test (medido: #2426, run 50007986294, falló «Comprobaciones previas» al quitar
+`pull_request` de la QA pesada). Patrón expandir/contraer: la primera PR amplía el contrato para aceptar el estado
+actual y el nuevo; cuando está en main, la segunda cambia los workflows; opcionalmente una tercera retira el estado viejo
+del contrato.
