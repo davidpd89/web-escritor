@@ -70,7 +70,8 @@ class WorkflowsQuePublican(unittest.TestCase):
                 minutos = int(re.search(r'\+ (\d+) \* 60', pasos[fija[0]]['run']).group(1))
                 self.assertEqual(minutos, int(job['timeout-minutes']) - MARGEN,
                                  f'{wf.name}:{nombre}: PUBLICAR_HASTA debe ser timeout-minutes - {MARGEN}')
-        self.assertGreaterEqual(len(vistos), 3, vistos)
+        # El radar salió de la lista (17/12): abre la PR, activa el auto-merge y termina, sin esperas que recortar.
+        self.assertGreaterEqual(len(vistos), 2, vistos)
 
 
 if __name__ == '__main__':

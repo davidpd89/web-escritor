@@ -14,9 +14,9 @@ spec.loader.exec_module(module)
 # esperar_escritores no hacen nada (sin HTML en la PR de datos no hay StaleMerge).
 module.materializar.versionado = lambda *a, **k: True
 workflow = (ROOT/'.github/workflows/radar-clock-refresh.yml').read_text(encoding='utf-8')
-assert 'actions: write' in workflow
-assert 'python scripts/publish-radar-refresh.py --branch "$branch"' in workflow
-assert 'gh pr merge --auto' not in workflow
+# El job abre la PR con la App, activa el auto-merge y termina: ya no despacha ni espera CI (ver test_radar_abrir_pr.py).
+assert 'python scripts/radar_abrir_pr.py --branch "$branch"' in workflow
+assert 'publish-radar-refresh.py' not in workflow and 'actions: write' not in workflow
 # An expired call must not leave its lychee exception behind to fail the bot's PR:
 # the refresh prunes it, and workflow allowlist, git add and publisher all accept it.
 prune = workflow.index('python tests/test-lychee-ignore-hygiene.py --prune-unused')
@@ -33,10 +33,11 @@ clock = workflow[workflow.index('name: Resolve Madrid civil date'):workflow.inde
 assert 'python scripts/check-professional-resources.py' in clock
 regen = workflow[workflow.index('name: Regenerate deterministic'):workflow.index('name: Detect whether')]
 assert 'python scripts/build-editoriales.py --data data/editoriales.json --output .' in regen
-assert '            editoriales/\n' in workflow
+git_add = workflow.split('git add --')[1].split('git commit')[0].split()  # rutas, no la indentacion del YAML
+assert 'editoriales/' in git_add
 publisher = (ROOT/'scripts/publish-radar-refresh.py').read_text(encoding='utf-8')
 assert "p.startswith('editoriales/') and p.endswith('.html')" in publisher
-assert '            .lycheeignore \\\n' in workflow
+assert '.lycheeignore' in git_add
 assert "'.lycheeignore'}" in (ROOT/'scripts/publish-radar-refresh.py').read_text(encoding='utf-8')
 
 def scenario(failure=None, skipped_job=False, plan_job=None, conflict=False, pr_runs=(), blocked=(), lagging_job=0, carga=0,
