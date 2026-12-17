@@ -82,6 +82,7 @@ jobs:
           sparse-checkout: |
             config/pulso.json
             scripts/pulso.py
+            scripts/ci_valor_checks.py
             scripts/gh_listas.py
       - name: Estado del pulso (para no repetir avisos)
         uses: actions/cache@v6

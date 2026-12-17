@@ -938,6 +938,8 @@ const readingOffers = (() => {
     if (!form) return;
     form.querySelector('fieldset').disabled = !on; form.querySelector('[type="reset"]').disabled = !on;
     for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
+    // El buscador está fuera del fieldset (form="…"): se habilita y deshabilita aparte.
+    for (const search of fields) if (search.dataset.filter === 'q') search.disabled = !on;
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;
