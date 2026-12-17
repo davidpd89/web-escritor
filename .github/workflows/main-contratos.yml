@@ -26,9 +26,10 @@ permissions:
   contents: read
 
 concurrency:
-  # Solo importa el main más reciente: una fusión nueva cancela la comprobación de la anterior.
+  # ADR 0009: conservar el run activo y como mucho un pendiente, sustituido por el main más reciente.
+  # Cancelar el activo en cada fusión deja main sin validar durante las ráfagas (seis cancelados el 17/12).
   group: main-contratos
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   contratos:
