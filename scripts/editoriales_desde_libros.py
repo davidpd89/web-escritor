@@ -13,6 +13,12 @@ La carga no crea fichas (decisión 06/11): un sello desconocido sale en texto y 
 
 Lo que no se confirma se queda en texto, como hoy; el lote nunca cae por un sello.
 
+Cola automática (16/12): la cola de sellos por crear no la consumía nadie (este lote se lanzaba a mano) y 6.8 mil libros
+seguían sin ficha de sello. Ahora la carga nocturna llama a `procesar` (refresh-reading-catalogue.sellos_refresh), que
+recorre las claves por nº de libros, recuerda en `.local/catalogo/intentos-sellos.json` lo que ya probó (sin confirmar:
+no se vuelve a pedir hasta pasados REINTENTO_DIAS) y así cada noche avanza por la cola en vez de repetir los mismos
+nombres de arriba (Lulu, Legare Street…) que nunca se confirman.
+
 Uso: python scripts/editoriales_desde_libros.py [--raiz .] [--minimo 3] [--max-sellos N] [--sin-red] [--escribir]
 """
 from __future__ import annotations
@@ -36,6 +42,8 @@ from reading_ttl_source import ttl_canonical, ttl_publisher  # noqa: E402
 
 SPANISH_ISBN = ('97884', '97913')  # todostuslibros solo recoge el registro español
 TRIES_PER_PUBLISHER = 3
+REINTENTO_DIAS = 30  # un sello que la fuente no confirmó no se vuelve a pedir antes (el ISBN o la fuente pueden cambiar)
+INTENTOS = '.local/catalogo/intentos-sellos.json'
 
 
 def linked(book) -> bool:
@@ -89,9 +97,18 @@ def confirm(key, books, consulta):
     return None
 
 
-def asignar(books, store, directory, directory_names, directory_slugs, consulta, minimo, today, max_sellos=None):
+def pendiente_de_probar(intentos, key, today):
+    """False si la clave se probó hace menos de REINTENTO_DIAS sin confirmarse."""
+    last = (intentos or {}).get(key, {}).get('fecha')
+    return not last or (date.fromisoformat(today) - date.fromisoformat(last)).days >= REINTENTO_DIAS
+
+
+def asignar(books, store, directory, directory_names, directory_slugs, consulta, minimo, today, max_sellos=None,
+            intentos=None, stop=None):
     """Enlaza y crea sobre `books` y `store` en memoria. `directory`: sellos del directorio {nombre, slug, alias}.
-    `consulta`: isbn -> HTML de todostuslibros ('' si no existe, None si falla), o None para no usar la red."""
+    `consulta`: isbn -> HTML de todostuslibros ('' si no existe, None si falla), o None para no usar la red.
+    `intentos` (dict clave -> {fecha, resultado}, se rellena aquí): salta las claves ya probadas sin éxito y anota las
+    de esta pasada, de modo que `max_sellos` avanza por la cola. `stop()`: True para cortar (plazo del job)."""
     names = {p['slug']: p['nombre'] for p in directory}
     stats = collections.Counter()
     index = publisher_key_index(directory, store['editoriales'])
@@ -114,8 +131,15 @@ def asignar(books, store, directory, directory_names, directory_slugs, consulta,
     stats['claves_candidatas'] = len(candidates)
     if consulta is None:
         return stats
+    if intentos is not None:
+        waiting = [k for k in candidates if pendiente_de_probar(intentos, k, today)]
+        stats['claves_ya_probadas'] = len(candidates) - len(waiting)
+        candidates = waiting
     created = []
     for key in candidates[:max_sellos]:
+        if stop and stop():
+            stats['cortado_por_plazo'] += 1
+            break
         try:
             found = confirm(key, pending[key], consulta)
         except HTTPError as exc:  # 403/429: la cuota o el acceso son de la fuente entera; se guarda lo hecho
@@ -123,6 +147,8 @@ def asignar(books, store, directory, directory_names, directory_slugs, consulta,
             break
         if not found:
             stats['sin_confirmar'] += 1
+            if intentos is not None:
+                intentos[key] = {'fecha': today, 'resultado': 'sin_confirmar', 'libros': len(pending[key])}
             continue
         publisher, group, page = found
         before = {p['slug'] for p in store['editoriales']}
@@ -131,6 +157,8 @@ def asignar(books, store, directory, directory_names, directory_slugs, consulta,
                                        directory_slugs=directory_slugs, group=group)
         except PublisherError as exc:
             stats['rechazado: ' + str(exc)] += 1
+            if intentos is not None:
+                intentos[key] = {'fecha': today, 'resultado': 'rechazado', 'libros': len(pending[key])}
             continue
         if item['slug'] not in before:
             created.append(item['slug'])
@@ -155,6 +183,44 @@ def directory_entries(root):
     return entries, names, slugs
 
 
+def procesar(root, *, minimo=3, max_sellos=None, consulta=None, today=None, escribir=False, stop=None):
+    """Una pasada completa sobre los datos de `root`: enlaza, crea los sellos confirmados y, si `escribir`, guarda
+    catálogo, fichas de sello y memoria de intentos (validando antes; si el catálogo no valida, deshace las fichas).
+    `consulta=None` solo enlaza con fichas existentes. Devuelve (stats, cambió_algo)."""
+    root = Path(root).resolve()
+    import reading_catalogue_store as catalogue_store
+    catalogue_path = root / 'data/reading-catalogue.json'
+    publishers_path = root / 'data/reading-publishers.json'
+    attempts_path = root / INTENTOS
+    catalogue = catalogue_store.load(catalogue_path)
+    original_store = publishers_path.read_text(encoding='utf-8')
+    store = json.loads(original_store)
+    directory, names, slugs = directory_entries(root)
+    attempts = json.loads(attempts_path.read_text(encoding='utf-8')) if attempts_path.exists() else {}
+    today = today or date.today().isoformat()
+    stats = asignar(catalogue['libros'], store, directory, names, slugs, consulta, minimo, today, max_sellos,
+                    intentos=attempts if consulta is not None else None, stop=stop)
+    stats['grupos_reparados'] = reparar_grupos(store)
+    stats['libros_sin_enlace_despues'] = sum(1 for b in catalogue['libros'] if not linked(b))
+    stats['intentos_anotados'] = len(attempts)
+    changed = bool(stats['enlazados_ficha_existente'] or stats['enlazados_ficha_nueva'] or stats['grupos_reparados'])
+    if escribir:
+        new_store = json.dumps(store, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
+        if changed:
+            publishers_path.write_text(new_store, encoding='utf-8', newline='\n')
+            from reading_intake_pipeline import builder
+            try:
+                builder.validate(catalogue, root)
+            except Exception:
+                publishers_path.write_text(original_store, encoding='utf-8', newline='\n')
+                raise
+            catalogue_store.save(catalogue_path, catalogue, sort_keys=True)
+        attempts_path.parent.mkdir(parents=True, exist_ok=True)
+        attempts_path.write_text(json.dumps(attempts, ensure_ascii=False, indent=1, sort_keys=True) + '\n',
+                                 encoding='utf-8', newline='\n')
+    return stats, changed
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     parser.add_argument('--raiz', type=Path, default=ROOT)
@@ -163,34 +229,13 @@ def main(argv=None):
     parser.add_argument('--sin-red', action='store_true', help='solo enlaza con fichas existentes')
     parser.add_argument('--escribir', action='store_true')
     args = parser.parse_args(argv)
-    root = args.raiz.resolve()
-    import reading_catalogue_store as catalogue_store
-    catalogue_path = root / 'data/reading-catalogue.json'
-    publishers_path = root / 'data/reading-publishers.json'
-    catalogue = catalogue_store.load(catalogue_path)
-    original_store = publishers_path.read_text(encoding='utf-8')
-    store = json.loads(original_store)
-    directory, names, slugs = directory_entries(root)
     consulta = None
     if not args.sin_red:
         from reading_ttl_source import consulta_ttl
         consulta = consulta_ttl()
-    stats = asignar(catalogue['libros'], store, directory, names, slugs, consulta, args.minimo,
-                    date.today().isoformat(), args.max_sellos)
-    stats['grupos_reparados'] = reparar_grupos(store)
-    stats['libros_sin_enlace_despues'] = sum(1 for b in catalogue['libros'] if not linked(b))
+    stats, _ = procesar(args.raiz, minimo=args.minimo, max_sellos=args.max_sellos, consulta=consulta,
+                        escribir=args.escribir)
     print(json.dumps(dict(stats), ensure_ascii=False, indent=1))
-    if not args.escribir:
-        return 0
-    publishers_path.write_text(json.dumps(store, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8',
-                               newline='\n')
-    from reading_intake_pipeline import builder
-    try:
-        builder.validate(catalogue, root)
-    except Exception:
-        publishers_path.write_text(original_store, encoding='utf-8', newline='\n')
-        raise
-    catalogue_store.save(catalogue_path, catalogue, sort_keys=True)
     return 0
 
 

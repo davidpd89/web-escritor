@@ -13,7 +13,10 @@ const VIEWPORT_HEIGHT = 844;
 const browser = await chromium.launch({ headless: true });
 
 async function open(width, options = {}) {
-  const context = await browser.newContext({ viewport: { width, height: VIEWPORT_HEIGHT }, reducedMotion: 'reduce', ...options });
+  // Móvil de verdad (isMobile + hasTouch): barras de desplazamiento superpuestas, como en un teléfono. En el Chromium de
+  // escritorio sin barras, `html:has(dialog:modal){scrollbar-gutter:stable}` reserva 15 px fantasma al abrir Filtros, la
+  // cabecera (336 px de contenido en 335 disponibles a 390) pasa a dos líneas y la búsqueda baja 21 px: 261 → 282 (17/12).
+  const context = await browser.newContext({ viewport: { width, height: VIEWPORT_HEIGHT }, reducedMotion: 'reduce', isMobile: true, hasTouch: true, ...options });
   await context.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
   const page = await context.newPage();
   await page.goto(options.hash ? url + options.hash : url, { waitUntil: 'load' });

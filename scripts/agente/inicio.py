@@ -46,13 +46,16 @@ def lecciones_manuales():
 
 
 def pendientes():
-    """Primeras tareas abiertas de .ci/PENDIENTES.md (fichero local, ignorado por git)."""
-    p = RAIZ / '.ci' / 'PENDIENTES.md'
-    if not p.exists():
+    """Primeras tareas abiertas de .ci/pendientes/ (un fichero por fila; PENDIENTES.md es un índice generado)."""
+    sys.path.insert(0, str(RAIZ / 'scripts'))
+    try:
+        import pendientes_indice
+        todas = pendientes_indice.abiertas(RAIZ / '.ci' / 'pendientes')
+    except (ImportError, OSError, ValueError):
         return []
-    abiertas = [l.strip() for l in p.read_text(encoding='utf-8').splitlines() if l.lstrip().startswith('- [ ]')]
-    extra = [f'- … y {len(abiertas) - MAX_PENDIENTES} más en .ci/PENDIENTES.md'] if len(abiertas) > MAX_PENDIENTES else []
-    return abiertas[:MAX_PENDIENTES] + extra
+    lineas = [f"- [ ] {e['campos']['tarea']} ({seccion})" for seccion, e in todas]
+    extra = [f'- … y {len(lineas) - MAX_PENDIENTES} más: python scripts/pendientes_indice.py'] if len(lineas) > MAX_PENDIENTES else []
+    return lineas[:MAX_PENDIENTES] + extra
 
 
 def skills():

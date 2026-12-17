@@ -211,7 +211,7 @@
       "id": "monitorizacion",
       "nombre": "Monitorización de producción",
       "mision": "Enterarse antes que los lectores de que la web publicada falla.",
-      "workflows": ["production-smoke-monitor", "live-production-pwa-qa", "postdeploy-deep-audit", "staging-smoke-test", "weekly-full-audit"],
+      "workflows": ["production-smoke-monitor", "live-production-pwa-qa", "postdeploy-deep-audit", "staging-smoke-test", "weekly-full-audit", "bugs-web-nocturno"],
       "descartados": [
         {"herramienta": "Upptime", "motivo": "Hace un commit cada pocos minutos y consume la cola de Actions; production-smoke-monitor ya mira cada 6 horas."},
         {"herramienta": "Uptime Kuma", "motivo": "Necesita un servidor propio encendido siempre."},
