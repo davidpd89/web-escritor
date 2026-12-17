@@ -5,16 +5,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
+import { DIR_QA, rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const modo = process.argv[2] ?? 'local';
 if (!Object.hasOwn(BASES, modo)) throw new Error('Base no permitida: usa local o publicada');
 const BASE = BASES[modo];
-const nombreInforme = path.basename(process.argv[3] ?? `pwa-formularios-${modo}.json`);
-if (['', '.', '..'].includes(nombreInforme)) throw new Error('Nombre de informe no valido');
-fs.mkdirSync('qa-artifacts', { recursive: true });
-const informe = path.join('qa-artifacts', nombreInforme);
+const informe = rutaInforme(process.argv[3], `pwa-formularios-${modo}.json`);
 
 const fallos = [];
 const nota = (zona, msg) => { fallos.push({ zona, msg }); console.log(`FALLO [${zona}] ${msg}`); };
@@ -77,7 +75,7 @@ try {
     await page.goto(BASE + destinoOffline, { waitUntil: 'domcontentloaded', timeout: 8000 });
     const texto = (await page.locator('body').innerText()).slice(0, 300);
     if (!/sin conexi|offline|no hay conexi/i.test(texto)) nota('offline', `sin red la pagina no muestra aviso de conexion: ${JSON.stringify(texto.slice(0, 120))}`);
-    await page.screenshot({ path: path.join('qa-artifacts', `offline-${modo}.png`) });
+    await page.screenshot({ path: path.join(DIR_QA, `offline-${modo}.png`) });
   } catch (e) { nota('offline', `navegar sin red falla: ${String(e).slice(0, 160)}`); }
   await ctx.setOffline(false);
 
