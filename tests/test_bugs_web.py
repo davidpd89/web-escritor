@@ -95,6 +95,23 @@ class Decidir(unittest.TestCase):
         self.assertTrue(all('bug-web' in a for a in llamadas))
 
 
+class Escritorio(unittest.TestCase):
+    """Fuente `escritorio` (qa/recorrido-clics-escritorio.mjs): {base, hallazgos:[{tipo, detalle, ruta}]}."""
+
+    def test_un_hallazgo_pasa_al_formato_comun(self):
+        datos = {'base': 'publicada', 'hallazgos': [
+            {'tipo': 'casilla', 'detalle': 'género 3 no marca', 'ruta': '/recomendaciones/'}]}
+        (g,) = bw.agrupar('escritorio', datos)
+        self.assertEqual((g['fuente'], g['clase'], g['total'], g['donde']),
+                         ('escritorio', 'casilla', 1, ['/recomendaciones/']))
+        self.assertFalse(g['diseno'])
+        self.assertIn('recorrido-clics-escritorio', bw.cuerpo(g))
+
+    def test_salida_vacia_no_da_causas(self):
+        self.assertEqual(bw.agrupar('escritorio', {'base': 'publicada', 'hallazgos': []}), [])
+        self.assertEqual(bw.agrupar('escritorio', {}), [])
+
+
 class Metricas(unittest.TestCase):
     def test_abiertos_cerrados_y_edad_media(self):
         ahora = datetime(2026, 12, 16, tzinfo=timezone.utc)
