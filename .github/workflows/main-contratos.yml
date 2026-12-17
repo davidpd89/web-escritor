@@ -76,3 +76,37 @@ jobs:
       - name: Run contracts
         shell: bash
         run: ${{ matrix.orden }}
+  reintentar-carga:
+    # Hueco 1 del 17/12 (.ci/cargas-2407-2399-2026-12-17.md): una PR de datos roja por un rojo de main esperaba a la
+    # carga de la noche siguiente aunque main volviera a verde por la mañana. Tras un verde que sigue a un rojo,
+    # scripts/reintento_main_verde.py despacha UNA carga motivo=reintento si hay PR de lote propio con obligatorios
+    # en rojo y ninguna carga en cola o en curso (el libro de la noche evita repetir con la misma cabeza y main).
+    # Un verde sin rojo previo no despacha nada: el script sale en segundos.
+    needs: contratos
+    if: success() && github.ref == 'refs/heads/main' && vars.READING_INTAKE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write       # libro de la noche (rama catalogo-estado, scripts/noche.py)
+      actions: write        # despachar reading-catalogue-sync.yml
+      pull-requests: read
+      statuses: read
+      checks: read
+    concurrency:
+      group: reintento-main-verde
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+          filter: blob:none
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Reanudar la PR de datos roja si main volvió a verde
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
+        run: python scripts/reintento_main_verde.py
