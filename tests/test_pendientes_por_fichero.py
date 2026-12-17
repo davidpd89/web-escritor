@@ -153,3 +153,27 @@ def test_migrar_no_pisa_lo_existente_sin_forzar(monkeypatch, capsys):
     origen.write_text(ORIGEN, encoding='utf-8', newline='\n')
     assert pi.migrar(str(origen), forzar=False, carpeta=base) == 1
     assert 'una sola vez' in capsys.readouterr().out
+
+
+def test_leer_origen_rechaza_ruta_fuera_del_repo():
+    fuera = Path(tempfile.mkdtemp(prefix='fuera-')) / 'PENDIENTES.md'
+    fuera.write_text('# x\n', encoding='utf-8')
+    with pytest.raises(SystemExit, match='fuera de la raíz'):
+        pi.leer_origen(str(fuera))
+
+
+def test_leer_origen_rechaza_argumento_que_empieza_por_guion():
+    for malo in ('--output=/tmp/x', '-p', '--exec=algo'):
+        with pytest.raises(SystemExit, match='origen no válido'):
+            pi.leer_origen(malo)
+
+
+def test_leer_origen_rechaza_ref_con_caracteres_peligrosos():
+    for malo in ('HEAD:a; rm -rf x', 'HEAD:../../x', 'a b'):
+        with pytest.raises(SystemExit, match='ref de git no válida'):
+            pi.leer_origen(malo)
+
+
+def test_leer_origen_lee_fichero_del_repo_y_objeto_de_git():
+    assert 'def leer_origen' in pi.leer_origen('scripts/pendientes_indice.py')
+    assert 'def leer_origen' in pi.leer_origen('HEAD:scripts/pendientes_indice.py')

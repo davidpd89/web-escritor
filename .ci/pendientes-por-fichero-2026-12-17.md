@@ -39,6 +39,17 @@ DIRTY minutos después de resolverla). `merge=union` no sirve: GitHub no ejecuta
   con `git rm --cached`) y crear sus filas con `--nuevo <seccion> --tarea ...`. #2401 además añadía la sección ACTIONS
   y `merge=union` en .gitattributes (ya innecesario).
 
+## Hallazgo: SonarCloud tumba la PR (17/12)
+- **Clase**: scripts CLI nuevos sin validar rutas/args. SonarCloud marcó 2 vulnerabilidades en `leer_origen()` de
+  `scripts/pendientes_indice.py` (Path Traversal y Command Argument Injection vía argumentos CLI;
+  `new_security_rating` 3, umbral 1). Aparece al final de la cola de CI, tarde y con la PR ya lista.
+- **Arreglo en esta PR (de raíz, sin NOSONAR)**: la ruta se resuelve con `Path.resolve()` y debe quedar dentro de la
+  raíz del repo (si no, `SystemExit` claro); el ref para git se valida con `RE_REF_SEGURA`, se rechaza lo que empieza
+  por `-` y se pasa tras `--end-of-options`. Tests nuevos en `tests/test_pendientes_por_fichero.py`.
+- **Arreglo permanente propuesto**: helper común en `scripts/` (p. ej. `scripts/_validar.py` con `ruta_en_repo()` y
+  `ref_git_seguro()`) y un test que exija que todo script CLI con `argparse` que abra rutas o llame a `git` pase por él.
+  Sin fila `[x]` hasta verlo en main.
+
 ## Prompt para continuar
 «Revisa las PR #2425 #2423 #2422 #2416 #2401 #2383 #2381 #2375 #2370 #2368 tras fusionarse la PR de pendientes por
 fichero: pasa sus cambios de .ci/PENDIENTES.md a ficheros en .ci/pendientes/ con scripts/pendientes_indice.py --nuevo.
