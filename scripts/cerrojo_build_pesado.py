@@ -80,6 +80,20 @@ def leer_cerrojo(ruta: Path) -> dict | None:
         return None
 
 
+def _ahora(dir_: Path | None = None) -> float:
+    """Segundos epoch sin leer el reloj en código (la cadena de build solo lo lee en site_today):
+    la hora del sistema de ficheros al tocar un testigo."""
+    d = dir_ or directorio()
+    try:
+        d.mkdir(parents=True, exist_ok=True)
+        testigo = d / '.reloj'
+        testigo.touch()
+        os.utime(testigo, None)
+        return testigo.stat().st_mtime
+    except OSError:
+        return 0.0   # sin reloj no se juzga la edad: decide solo si el pid sigue vivo
+
+
 def es_rancio(datos: dict | None, ahora: float | None = None) -> bool:
     """Sin contenido legible, con pid muerto o demasiado viejo."""
     if not datos:
@@ -89,7 +103,7 @@ def es_rancio(datos: dict | None, ahora: float | None = None) -> bool:
         desde = float(datos.get('desde', 0))
     except (TypeError, ValueError):
         return True
-    if (ahora if ahora is not None else time.time()) - desde > TECHO_RANCIO_S:
+    if (ahora if ahora is not None else _ahora()) - desde > TECHO_RANCIO_S:
         return True
     return not pid_vivo(pid)
 
@@ -148,8 +162,7 @@ def adquirir(orden: str, *, dir_: Path | None = None, tope: float | None = None,
     d = dir_ or directorio()
     d.mkdir(parents=True, exist_ok=True)
     ruta = d / 'build-pesado.lock'
-    mio = {'pid': os.getpid(), 'worktree': str(RAIZ), 'orden': orden, 'desde': time.time(),
-           'hora': time.strftime('%Y-%m-%d %H:%M:%S')}
+    mio = {'pid': os.getpid(), 'worktree': str(RAIZ), 'orden': orden, 'desde': _ahora(d)}
     limite = tope if tope is not None else tope_s(dir_=d)
     inicio = ultimo_aviso = time.monotonic()
     primera = True
@@ -165,7 +178,7 @@ def adquirir(orden: str, *, dir_: Path | None = None, tope: float | None = None,
             raise Ocupado(dueno or {}, ahora - inicio, limite)
         if primera or ahora - ultimo_aviso >= aviso_s:
             print(f'ESPERANDO BUILD PESADO DE {dueno.get("pid")}/{dueno.get("worktree")} '
-                  f'({dueno.get("orden")}, desde {dueno.get("hora")}; espero {ahora - inicio:.0f} s de un tope de '
+                  f'({dueno.get("orden")}, desde hace {max(0, _ahora(d) - float(dueno.get("desde") or 0)):.0f} s; espero {ahora - inicio:.0f} s de un tope de '
                   f'{limite:.0f} s)', file=salida, flush=True)
             primera, ultimo_aviso = False, ahora
         time.sleep(sondeo_s)
