@@ -2241,7 +2241,9 @@ def filter_panel(search, facets, controls, quick=''):
     """Un panel para libros, autores y sellos; los motores conservan sus propios filtros."""
     form_id = 'catalogue-search-form'
     attributes = 'data-catalogue-filters'
-    search = search.replace('<input ', f'<input form="{form_id}" ')
+    # El buscador vive fuera del <fieldset disabled>: sin JavaScript tiene que declararse deshabilitado él mismo
+    # (reading-catalogue.js lo habilita con el resto en enableControls) o aparenta buscar y solo recarga la página.
+    search = search.replace('<input ', f'<input form="{form_id}" disabled ')
     rail = ''.join(f'<button type="button" data-catalogue-unfold="{key}" aria-label="Abrir {label}" title="{label}">{icon}</button>'
                    for key, label, icon in [('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato', '▣'), ('precio', 'Precio', '€'), ('paginas', 'Páginas', '≡')]
                    if f'data-facet-group="{key}"' in facets or f'data-panel-section="{key}"' in facets + controls)

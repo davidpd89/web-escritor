@@ -1,0 +1,10 @@
+{
+  "id": "buscador-fuera-del-fieldset",
+  "clase": "ci",
+  "invariante": "Un control del catálogo que el panel saca del <fieldset disabled> (el buscador, desde #2134) nace deshabilitado en el HTML estático y reading-catalogue.js lo habilita con enableControls; y toda PR que mueve o pliega controles del panel actualiza TODOS los QA que los usan (la QA de resiliencia siguió con precio_max en una sección plegada y q activo sin JS). Caso 12/12-17/12: reading-failure-resilience estuvo 37 ejecuciones seguidas en rojo en main desde #2134 y nadie lo vio porque no es requerido; la causa era el test sin actualizar más un fallo real (buscador activo sin JS).",
+  "control": [
+    "tests/test_catalogo_buscador_sin_js.py",
+    "qa/reading-failure-resilience-browser.mjs"
+  ],
+  "estado": "automatica"
+}
