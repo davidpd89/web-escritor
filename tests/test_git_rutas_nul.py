@@ -171,7 +171,8 @@ def _llamadas_sin_nul(rel: str, fuente: str):
 
 class TrinqueteTest(unittest.TestCase):
     def test_ninguna_lista_de_rutas_de_git_sin_nul(self):
-        ficheros = arbol_publicado.listar(ROOT, 'scripts/*.py', 'scripts/**/*.py', 'qa/*.py')
+        # Solo inspecciona código versionado; no necesita construir HTML ni Pagefind.
+        ficheros = arbol_publicado.versionados(ROOT, 'scripts/*.py', 'scripts/**/*.py', 'qa/*.py')
         malos = []
         for rel in ficheros:
             fuente = (ROOT / rel).read_text(encoding='utf-8')
