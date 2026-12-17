@@ -7,6 +7,7 @@ y lo que ya está en commit sigue en la rama aunque no esté descargado.
 
   python scripts/worktrees.py nuevo <nombre> <rama> [--desde origin/main]   # worktree en checkout parcial
   python scripts/worktrees.py ligero <nombre>                                # pasar uno existente a parcial
+  python scripts/worktrees.py node <nombre|ruta>      # node_modules compartido (no hagas `npm ci` en un worktree)
   python scripts/worktrees.py limpiar [--borrar] [--presion] [--repo RUTA ...]  # PR MERGED/CLOSED y limpio = fuera
 
 `limpiar` recorre todos los worktrees de cada repo (este y los `--repo`, estén en .worktrees/ o fuera, p. ej.
@@ -21,16 +22,24 @@ Con `--presion` (la tarea lo pasa cuando quedan menos de LIMPIEZA_MINIMO_GB libr
 si está limpio, sin uso, su punta es la cabeza de la PR (todo está en origin) y nadie lo toca hace INACTIVO_HORAS:
 se recrea con `nuevo <nombre> <rama>`. El 04/12/2026 había 32 worktrees de PR abiertas, casi todos completos, y la
 limpieza no quitaba ninguno (22 GB libres).
+
+node_modules (16/12/2026): uno por worktree eran 0,24 GB y ~2 min cada vez. Se instala una sola vez por huella de
+package.json + lock en `<principal>/.local/node-modules/<huella>/` y cada worktree recibe una unión de directorio
+(`git worktree remove` y `rmtree` quitan la unión sin tocar el destino). `limpiar` quita las instalaciones que
+ningún worktree enlaza y llevan NODE_ALMACEN_DIAS (3) sin tocar. Un `npm ci` dentro de un worktree enlazado vacía
+y rehace la instalación compartida: usa `node` en su lugar.
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
 import os
 import re
 import shutil
 import stat
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -51,6 +60,9 @@ BASE = REPO / '.worktrees'
 # borradas (#2314). `assets/reading-covers/` (104 MB, 2.752 ficheros versionados) tampoco: build-reading-catalogue exige
 # la portada local. Solo se excluye lo que NO está en git; tests/test_worktrees_ligero.py lo impide al revés.
 EXCLUIR = ['/*', '!/pagefind/']
+# node_modules compartidos por huella de package.json + lock (ver node_modules()); relativo al checkout principal.
+ALMACEN_NODE = Path('.local') / 'node-modules'
+ALMACEN_DIAS = float(os.environ.get('NODE_ALMACEN_DIAS', 3))
 
 
 def git(*args: str, cwd: Path = REPO, check: bool = True) -> subprocess.CompletedProcess:
@@ -71,7 +83,97 @@ def nuevo(nombre: str, rama: str, desde: str) -> Path:
     # Con --no-checkout el índice está vacío y sparse-checkout no descarga nada: reset rellena índice y árbol
     # respetando los patrones (worktree recién creado, no hay nada que perder).
     git('reset', '--hard', '-q', cwd=path)
+    print(f'node_modules: {node_modules(path, instalar=False)}')
     return path
+
+
+def enlazar(destino: Path, origen: Path) -> None:
+    """Unión de directorio en Windows (no pide privilegios); enlace simbólico en el resto."""
+    if os.name == 'nt':
+        subprocess.run(['cmd', '/c', 'mklink', '/J', str(destino), str(origen)], check=True,
+                       stdout=subprocess.DEVNULL, **SIN_VENTANA)
+    else:
+        destino.symlink_to(origen, target_is_directory=True)
+
+
+def huella_node(path: Path) -> str:
+    """Huella de package.json + package-lock.json: dos worktrees con la misma huella instalan lo mismo."""
+    h = hashlib.sha256()
+    for nombre in ('package.json', 'package-lock.json'):
+        f = path / nombre
+        h.update(f.read_bytes() if f.is_file() else b'')
+    return h.hexdigest()[:12]
+
+
+def node_modules(path: Path, instalar: bool = True) -> str:
+    """Enlaza `path/node_modules` a una instalación compartida en vez de instalar una por worktree.
+
+    16/12/2026: el disco bajaba ~2 GB/h. El checkout principal llevaba 609 commits de retraso, su lock nunca
+    coincidía con el de los worktrees y `local-ci` hacía `npm ci` en cada uno (0,24 GB y ~2 min por worktree;
+    12 copias reales). Ahora se instala una vez por huella en `<principal>/.local/node-modules/<huella>/` y cada
+    worktree recibe una unión. Con `instalar=False` solo enlaza si ya existe (lo usa `nuevo`, que debe ser rápido).
+    """
+    destino = path / 'node_modules'
+    if os.path.lexists(destino) or not (path / 'package-lock.json').is_file():
+        return 'ya estaba' if os.path.lexists(destino) else 'sin package-lock.json'
+    comun = git('rev-parse', '--path-format=absolute', '--git-common-dir', cwd=path).stdout.strip()
+    principal = Path(comun).parent
+    huella = huella_node(path)
+    if (principal / 'node_modules').is_dir() and huella_node(principal) == huella:
+        origen = principal / 'node_modules'
+    else:
+        almacen = principal / ALMACEN_NODE / huella
+        origen = almacen / 'node_modules'
+        if not origen.is_dir():
+            if not instalar:
+                return 'sin instalación compartida aún (se crea en la primera puerta local)'
+            origen = instalar_almacen(path, almacen)
+    enlazar(destino, origen)
+    return f'enlazado a {origen}'
+
+
+def instalar_almacen(path: Path, almacen: Path) -> Path:
+    """`npm ci` en una carpeta temporal junto al almacén y renombrado al final: dos trabajadores a la vez nunca ven
+    una instalación a medias (el que llega segundo usa la del primero y borra la suya)."""
+    tmp = almacen.with_name(f'{almacen.name}.tmp-{os.getpid()}')
+    tmp.mkdir(parents=True, exist_ok=True)
+    for nombre in ('package.json', 'package-lock.json'):
+        shutil.copy2(path / nombre, tmp / nombre)
+    print(f'Instalando node_modules compartido ({almacen.name}, una vez por versión del lock)…', flush=True)
+    try:
+        subprocess.run('npm ci --no-audit --no-fund', cwd=tmp, shell=True, check=True, **SIN_VENTANA)
+        tmp.rename(almacen)
+    except (OSError, subprocess.CalledProcessError):
+        if not (almacen / 'node_modules').is_dir():
+            rmtree(tmp)
+            raise
+        rmtree(tmp)  # otro proceso terminó antes: se usa el suyo
+    return almacen / 'node_modules'
+
+
+def destino_union(path: Path) -> str:
+    try:
+        return os.path.normcase(os.path.abspath(os.readlink(path)).removeprefix('\\\\?\\'))
+    except (OSError, ValueError):
+        return ''
+
+
+def limpiar_almacenes(repo: Path, borrar: bool, procesos: str | None) -> int:
+    """Instalaciones compartidas que ya no enlaza ningún worktree y llevan ALMACEN_DIAS sin tocar (locks viejos)."""
+    base = repo / ALMACEN_NODE
+    if not base.is_dir():
+        return 0
+    usados = {destino_union(Path(w['worktree']) / 'node_modules') for w in worktrees(repo)}
+    quitados = 0
+    for almacen in base.iterdir():
+        nm = os.path.normcase(str((almacen / 'node_modules').absolute()))
+        viejo = time.time() - almacen.stat().st_mtime > ALMACEN_DIAS * 86400
+        if nm in usados or not viejo or en_uso(almacen, procesos):
+            continue
+        print(f'fuera  node-modules/{almacen.name} (ningún worktree lo enlaza)')
+        if borrar and rmtree(almacen):
+            quitados += 1
+    return quitados
 
 
 # Junto a los worktrees del repo principal, no junto al script: si el script corre desde un worktree que
@@ -145,6 +247,11 @@ def punta_a_salvo(path: Path, cabeza_pr: str) -> bool:
     punta = git('rev-parse', 'HEAD', cwd=path, check=False).stdout.strip()
     if punta and punta == cabeza_pr:
         return True
+    return git('merge-base', '--is-ancestor', 'HEAD', 'origin/main', cwd=path, check=False).returncode == 0
+
+
+def en_main(path: Path) -> bool:
+    """La punta de HEAD ya está en origin/main: la rama está fusionada y borrar el worktree no pierde ningún commit."""
     return git('merge-base', '--is-ancestor', 'HEAD', 'origin/main', cwd=path, check=False).returncode == 0
 
 
@@ -226,10 +333,14 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
             en_origin = (presion and estado == 'OPEN' and bool(cabeza)
                          and git('rev-parse', 'HEAD', cwd=path, check=False).stdout.strip() == cabeza
                          and horas_sin_tocar(path) >= INACTIVO_HORAS)
-            apto = (cerrada and not nuevo_commit or en_origin) and not sucio and not usado
+            # Sin PR (ci0xx, s19-*, autorepair-*, cabezas sueltas): el 16/12 eran ~60 y nunca salían. Solo si su
+            # punta ya está en origin/main (rama fusionada sin PR) e inactiva; una rama solo empujada puede ser
+            # trabajo en curso de otro y queda.
+            huerfana = (estado in ('SIN-PR', 'SIN-RAMA') and en_main(path) and horas_sin_tocar(path) >= INACTIVO_HORAS)
+            apto = (cerrada and not nuevo_commit or en_origin or huerfana) and not sucio and not usado
             nota = (' (cambios sin commit)' if sucio else ' (en uso)' if usado
                     else ' (commits tras la PR)' if nuevo_commit else ' (abierta, ya en origin)' if apto and en_origin
-                    else '')
+                    else ' (sin PR, ya en main)' if apto and huerfana else '')
             print(f"{'fuera ' if apto else 'queda '} {path.name:24} {rama:42} {estado}{nota}")
             if apto and borrar:
                 r = git('worktree', 'remove', '--force', str(path), cwd=repo, check=False)
@@ -238,7 +349,8 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
                     continue
                 if path.exists():
                     restos.append(path)
-                git('branch', '-D', rama, cwd=repo, check=False)
+                if rama:
+                    git('branch', '-D', rama, cwd=repo, check=False)
                 quitados += 1
             elif borrar and repo == REPO and not sucio and not usado and not es_ligero(path):
                 # Lo generado (fichas, Pagefind, portadas) sale del disco; lo commiteado sigue en la rama.
@@ -247,6 +359,7 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
                     aligerados += 1
         git('worktree', 'prune', cwd=repo, check=False)
     limpiar_restos(restos, borrar, procesos)
+    limpiar_almacenes(REPO, borrar, procesos)
     print(f'{quitados} worktree(s) quitado(s), {aligerados} pasado(s) a parcial' if borrar else '(informe; --borrar para quitar los marcados «fuera»)')
     return 0
 
@@ -302,6 +415,7 @@ def main(argv: list[str] | None = None) -> int:
     n.add_argument('rama')
     n.add_argument('--desde', default='origin/main')
     sub.add_parser('ligero').add_argument('nombre')
+    sub.add_parser('node', help='enlaza node_modules compartido (lo instala una vez por lock)').add_argument('ruta')
     lim = sub.add_parser('limpiar')
     lim.add_argument('--borrar', action='store_true')
     lim.add_argument('--presion', action='store_true', help='disco justo: también PR abiertas ya en origin e inactivas')
@@ -313,6 +427,10 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if a.orden == 'ligero':
         ligero(BASE / a.nombre)
+        return 0
+    if a.orden == 'node':
+        ruta = Path(a.ruta) if Path(a.ruta).is_absolute() or Path(a.ruta).exists() else BASE / a.ruta
+        print(node_modules(ruta.resolve()))
         return 0
     return limpiar(a.borrar, a.repo, a.presion)
 

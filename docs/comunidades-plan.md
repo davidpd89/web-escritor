@@ -673,7 +673,7 @@ Banner horizontal 960×540 para el servidor de Discord «Club de lectura · Davi
 
 Código listo y probado en local; **no desplegado** (GitHub Actions está parado, así que se despliega a mano desde el PC de David).
 
-- `scripts/build-bot-index.py` genera `data/bot-books.json` desde el catálogo de /lecturas/ (título, autores, sinopsis, categorías, edad, fecha, formatos con precio y enlace de Amazon con afiliado). Se publica con la web; el bot lo lee cada 10 min, así que **siempre está sincronizado con la web** sin redesplegar.
+- `scripts/build-bot-index.py` genera `recomendaciones/bot-books.json` (manifiesto) y `recomendaciones/bot-books/NN.json` (16 trozos por hash del id; 11,9 MB en total frente a los 25 MB de un solo fichero que además `data/` no publica) desde el catálogo de /lecturas/ (título, autores, sinopsis, categorías, edad, fecha, formatos con precio y enlace de Amazon con afiliado). Se publica con la web; el bot lo lee cada 10 min, así que **siempre está sincronizado con la web** sin redesplegar.
 - `bots/book-finder.mjs` interpreta frases libres («fantasía para mi hijo de 11 años», «thriller de menos de 10 €», «algo de Neil Gaiman», «audiolibro de terror») y devuelve 3 libros variados con enlace de afiliado y enlace a la ficha.
 - `bots/community-bot-worker.mjs` (Cloudflare Worker gratuito): `POST /discord` (verifica firma Ed25519, comando `/libro busco:`) y `POST /telegram` (privado, `/buscar` en grupos y modo inline `@bot texto` en cualquier chat).
 - IA opcional: con `BOT_AI=true`, Workers AI (Llama 3.1 8B, cuota gratuita) solo reescribe la petición en palabras clave cuando la búsqueda directa no encuentra nada. Los libros siempre salen del catálogo real (sin inventar).
