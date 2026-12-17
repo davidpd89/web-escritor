@@ -117,9 +117,10 @@ INDICES_WF = '.github/workflows/content-index-check.yml'
 INDICES_ACCION = '.github/actions/materializar/action.yml'
 INDICES_SIEMPRE = ('general',)
 # 16/12: también qa/*.py (QA en Python que ningún paso del grupo ejecuta), .claude/, .agents/ y la config de las
-# herramientas de los agentes (config/lecciones.json la toca toda PR que sigue la skill causa-raiz).
+# herramientas de los agentes (config/lecciones/ la toca toda PR que sigue la skill causa-raiz).
 INDICES_NO_PUBLICADO = re.compile(
     r'^\.ci/|^docs/|^tests/|^[^/]+\.md$|^\.claude/|^\.agents/|^qa/[^/]+\.py$'
+    r'|^config/lecciones/[^/]+\.json$'
     r'|^config/(?:lecciones|agente|gpt-modos|pulso|ruleset-esperado|workers-reparto)\.json$'
     r'|^\.github/(?!workflows/content-index-check\.yml$|actions/)')
 _GRUPO_PASO = re.compile(r"matrix\.grupo == '(\w+)'")
@@ -131,7 +132,10 @@ def git(*args: str) -> str:
 
 def changed_files(base: str, head: str) -> list[str]:
     # -z y --no-renames (CI-027): una página publicada renombrada a docs/ trae sus dos extremos, no solo docs/.
-    return git_estado.nombres(ROOT, 'diff', '--name-only', base, head or 'HEAD')
+    # Tres puntos (16/12): BASE_SHA es la punta de main al llegar el evento y HEAD_SHA la cabeza de la PR. Con dos
+    # puntos, lo que main avanzó desde que se abrió la rama (cargas del catálogo, CSS de otras PR) contaba como cambio
+    # de la PR: una PR de solo .ci/*.md lanzaba reflow, Pa11y y Lighthouse completos (#2309, #2312, #2313).
+    return git_estado.nombres(ROOT, 'diff', '--name-only', f"{base}...{head or 'HEAD'}")
 
 
 def tracked(head: str):

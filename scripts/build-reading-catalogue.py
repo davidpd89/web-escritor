@@ -3826,9 +3826,11 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
     upcoming = sorted((b for b in selected if b.get('fecha_publicacion', '') > anchor), key=lambda b: (b['fecha_publicacion'], b['titulo'].casefold(), b['id']))
     released = _newest_first([b for b in selected if is_released(b, anchor)])
     recent = [b for b in released if badge(b, anchor) == 'novedad']
-    shown_upcoming = upcoming[:GENRE_HUB_UPCOMING]
-    shown_recent = recent[:GENRE_HUB_UPCOMING]
     picks, pick_notes = genre_picks(c, selected)
+    # Un libro de «Por dónde empezar» no se repite en novedades ni en próximos (tampoco en el ItemList de la página).
+    picked = {b['id'] for b in picks}
+    shown_upcoming = [b for b in upcoming if b['id'] not in picked][:GENRE_HUB_UPCOMING]
+    shown_recent = [b for b in recent if b['id'] not in picked][:GENRE_HUB_UPCOMING]
     seen = {b['id'] for b in shown_upcoming + shown_recent + picks}
     latest = [b for b in released if b['id'] not in seen][:GENRE_HUB_LIST]
     count = len(selected)
@@ -3857,8 +3859,11 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
         return ('<section aria-labelledby="genre-' + key + '"><h2 id="genre-' + key + '">' + esc(title) + '</h2><p>' + esc(intro)
                 + '</p><ul class="catalogue-author-books">' + _book_items(items, notes, anchor) + '</ul></section>') if items else ''
 
+    # Los libros con solo mes o año futuro no son publicados ni próximos con día: la cabecera los cuenta aparte para que sume.
+    undated = count - len(released) - len(upcoming)
+    undated_clause = ' y ' + str(undated) + ' sin día de salida confirmado' if undated > 0 else ''
     summary = (c['nombre'] + ': ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo'
-               + (' (' + str(len(released)) + ' ya publicados y ' + str(len(upcoming)) + (' próximo lanzamiento' if len(upcoming) == 1 else ' próximos lanzamientos') + ')' if upcoming else '')
+               + (' (' + str(len(released)) + ' ya publicados' + (', ' if undated > 0 else ' y ') + str(len(upcoming)) + (' próximo lanzamiento' if len(upcoming) == 1 else ' próximos lanzamientos') + undated_clause + ')' if upcoming else '')
                + ', con fecha de salida, editorial y edición de cada uno.')
     facts = []
     if upcoming:
