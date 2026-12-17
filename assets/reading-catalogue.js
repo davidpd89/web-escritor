@@ -956,6 +956,13 @@ const readingOffers = (() => {
   if (!hydrated) {
 
     enableControls(true);
+    // Hasta que llega el índice las pestañas ya reflejan el hash: sin esto «Próximos» seguía marcando «Ya publicados» durante toda la carga y parecía no responder.
+    const previewView = () => {
+      const p = new URLSearchParams(location.hash.slice(1)), links = [...root.querySelectorAll('[data-catalogue-view]')], asked = p.get('estado') || (p.get('q')?.trim() ? 'todos' : 'publicados');
+      const view = links.some(l => l.dataset.catalogueView === asked) ? asked : 'publicados';
+      for (const l of links) { if (l.dataset.catalogueView === view) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); }
+    };
+    previewView(); window.addEventListener('hashchange', previewView);
 
     form?.addEventListener('submit', event => { event.preventDefault(); touched = true; });
     root.addEventListener('input', () => { touched = true; }, true);
@@ -963,7 +970,7 @@ const readingOffers = (() => {
     let resume = false;
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch {   }
     if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
-      const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label';
+      const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
 
@@ -985,7 +992,7 @@ const readingOffers = (() => {
     }
 
     const pause = () => new Promise(resolve => setTimeout(resolve, 0));
-    hydrated = true; await pause(); indexCards(); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
+    hydrated = true; window.removeEventListener('hashchange', previewView); await pause(); indexCards(); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
   }
   if (form) {
     enableControls(true);
@@ -1075,6 +1082,18 @@ const readingOffers = (() => {
     else if (e.target.matches?.('.genres-sheet')) e.target.close();
     else if (sheet && e.target.closest('a')) sheet.close();
   });
+  // Con el teclado virtual abierto solo se encoge el viewport visual: la hoja (anclada abajo) quedaba tapada.
+  // Se mide en cada resize/scroll del visualViewport y la hoja sube sobre el teclado y limita su altura al hueco visible.
+  const fit = () => {
+    const sheet = document.querySelector('.genres-sheet[open]'), vv = window.visualViewport;
+    if (!sheet) return;
+    const covered = vv ? Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)) : 0;
+    if (covered > 0) { sheet.style.setProperty('--sheet-lift', covered + 'px'); sheet.style.setProperty('--sheet-room', Math.round(vv.height) + 'px'); }
+    else { sheet.style.removeProperty('--sheet-lift'); sheet.style.removeProperty('--sheet-room'); }
+    if (covered > 0) { const input = sheet.querySelector('[data-genres-search]'); if (input && document.activeElement === input) input.scrollIntoView({block: 'nearest'}); }
+  };
+  window.visualViewport?.addEventListener('resize', fit); window.visualViewport?.addEventListener('scroll', fit);
+  document.addEventListener('focusin', e => { if (e.target.matches?.('[data-genres-search]')) { fit(); setTimeout(fit, 300); } });
   document.addEventListener('close', e => e.target.matches?.('.genres-sheet') && e.target.parentElement.querySelector('[data-genres-open]')?.setAttribute('aria-expanded', 'false'), true);
   // Los atajos de género ocupan como mucho dos líneas: los que caen en una tercera se ocultan.
   const trim = () => document.querySelectorAll('.quick-genres__chips').forEach(box => {
