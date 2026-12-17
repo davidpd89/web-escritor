@@ -37,6 +37,7 @@ name: Lighthouse CI
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
   workflow_dispatch:
 
 permissions:
@@ -60,7 +61,7 @@ jobs:
       contents: read
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     needs: plan
-    if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}
+    if: ${{ !cancelled() && (needs.plan.outputs.run != 'false' || needs.plan.outputs.borrador == 'true') }}
     runs-on: ubuntu-24.04
     # Espera a la caché de la puerta (hasta 25 min con el constructor en marcha, scripts/esperar_cache_main.py)
     # + construir si vence + medir (~7 min). Con 15 se cancelaba a mitad de la medición (#2039, #2040):
@@ -68,6 +69,12 @@ jobs:
     timeout-minutes: 45
 
     steps:
+      - name: Borrador sin CI pesada
+        if: needs.plan.outputs.borrador == 'true'
+        run: |
+          echo 'PR en borrador: la CI pesada espera a `gh pr ready` (ADR 0008 F2). Este check falla a propósito para que nada se fusione sin ella.'
+          exit 1
+
       - name: Checkout
         uses: actions/checkout@v7
         with:

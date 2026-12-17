@@ -218,7 +218,17 @@ def tidy_title(title, proper=None):
         if key(rest.split(' ')[0]) not in proper:
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
+    title = SUBTITULO_NULO.sub('', title).rstrip() or title
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
+
+
+# La fuente a veces trae el subtítulo vacío como el texto «null»: «Sin Prestar Atención: null» (15/12/2026).
+SUBTITULO_NULO = re.compile(r'\s*:\s*(?:null|none|undefined|nan)\s*$', re.I)
+
+
+def etiqueta_paginas(n):
+    """«1 página», «480 páginas»: el recuento de la ficha concuerda en número."""
+    return f'{n} página' if str(n) == '1' else f'{n} páginas'
 
 
 # Detector del contrato test_titulo_dos_puntos y de la regla `dos_puntos` de reparar_en_origen (misma expresión).
@@ -256,3 +266,32 @@ def sin_editorial_en_titulo(titulo, editorial):
     while editorial_al_final(titulo, editorial):
         titulo = GRUPO_FINAL.sub('', titulo)
     return re.sub(r'\s*:\s*(?=\()', ' ', titulo).strip()
+
+
+# Valores vacíos o errores de hoja de cálculo que la fuente vuelca como texto (15/12/2026, 5 fichas publicadas):
+# «Sin Prestar Atención: null», «Seguros de responsabilidad Civil: #¡REF! (Estudios…)», autora «Bach NULL». No son del
+# título ni del autor: un lector ve «null» en el h1, en el <title> y en el nombre del autor. Un detector, dos usos: el
+# contrato (tests/test_basura_fuente_smoke.py) y el reparador de entrada (reparar_en_origen.basura_fuente).
+ERROR_DE_HOJA = re.compile(r'\s*:?\s*#\s*[¡?�]?\s*(?:REF|N/A|VALUE|NAME|DIV/0|NUM|NULL)\s*[!?]?')
+VALOR_NULO_FINAL = re.compile(r'\s*:\s*(?:null|NULL|undefined|NaN)\s*$')
+AUTOR_NULO_FINAL = re.compile(r'(?<=\S)\s+(?:null|NULL|undefined|NaN)\s*$')
+
+
+def basura_de_fuente(texto, autor=False):
+    """El fragmento basura de la fuente («: null», «#¡REF!», « NULL» tras un autor) o None. Solo el valor nulo FINAL
+    cuenta: «Todo o nada» o un título que contiene «null» en medio no se tocan."""
+    if not isinstance(texto, str):
+        return None
+    hallado = (AUTOR_NULO_FINAL if autor else VALOR_NULO_FINAL).search(texto) or (None if autor else ERROR_DE_HOJA.search(texto))
+    return hallado.group(0).strip() if hallado else None
+
+
+def sin_basura_de_fuente(texto, autor=False):
+    """El texto sin el fragmento basura; si quedara vacío, el original (nunca se deja un título o autor en blanco)."""
+    if not basura_de_fuente(texto, autor):
+        return texto
+    limpio = (AUTOR_NULO_FINAL if autor else VALOR_NULO_FINAL).sub('', texto)
+    if not autor:
+        limpio = ERROR_DE_HOJA.sub('', limpio)
+    limpio = re.sub(r'\s{2,}', ' ', limpio).strip(' :')
+    return limpio or texto

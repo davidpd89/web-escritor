@@ -83,11 +83,58 @@ def normalizar_autores(book):
     return _set(book, 'autores', limpios) if limpios else 0
 
 
+# Amazon deja el subtítulo vacío como «Vol. 4: .», «tomo I:» o «Título: . (Colección)», y a veces un espacio antes de la
+# coma o del punto final («La gotita , la esencia», «Las alas invisibles .»). Visto en 25 fichas el 16/12/2026.
+# Sin regex de espacios opcionales alrededor de «:» (SonarCloud: backtracking): se recorre el texto una vez.
+ESPACIO_ANTES_COMA = re.compile(r'(?<=\S)\s+(?=[,;](?:\s|$))')
+COMA_DE = re.compile(r',\s+de\s')
+
+
+def _sin_subtitulo_vacio(texto):
+    """Quita «: .» delante de «(», «, de » o del final, y los «:» finales, con los espacios que los rodean."""
+    trozos, i = [], 0
+    while (j := texto.find(':', i)) >= 0:
+        k = j + 1
+        while k < len(texto) and texto[k].isspace():
+            k += 1
+        hasta = None
+        if k == len(texto):
+            hasta = k
+        elif texto[k] == '.':
+            tras = texto[k + 1:]
+            if tras.lstrip()[:1] in ('', '(') or COMA_DE.match(tras):
+                hasta = k + 1
+        if hasta is None:
+            trozos.append(texto[i:j + 1])
+        else:
+            trozos.append(texto[i:j].rstrip())
+        i = j + 1 if hasta is None else hasta
+    trozos.append(texto[i:])
+    return ''.join(trozos)
+
+
+def _sin_punto_suelto_final(texto):
+    """«Las alas invisibles .» -> «Las alas invisibles»."""
+    recortado = texto.rstrip()
+    if not recortado.endswith('.'):
+        return texto
+    cuerpo = recortado[:-1]
+    sin = cuerpo.rstrip()
+    return sin if sin and sin != cuerpo else texto
+
+
+def signos_sueltos(texto):
+    """Quita el subtítulo vacío y el espacio antes de «,» «;» o del punto final. Idempotente."""
+    texto = _sin_subtitulo_vacio(texto)
+    texto = ESPACIO_ANTES_COMA.sub('', texto)
+    return _sin_punto_suelto_final(texto).strip() or texto
+
+
 def normalizar_titulo(book):
     titulo = book.get('titulo')
     if not isinstance(titulo, str) or not titulo.strip():
         return 0
-    limpio = texto_plano(titulo)
+    limpio = signos_sueltos(texto_plano(titulo))
     if len(limpio) > 200:  # el contrato admite hasta 200
         # Primero se quita el subtítulo; si aun así no cabe, corte por palabra.
         principal = re.split(r'\s[:\-–—]\s|:\s', limpio, maxsplit=1)[0].strip()
@@ -137,6 +184,11 @@ def normalizar_urls(book):
     return cambios
 
 
+# «La editorial la incluye en . Publicación…»: la frase de plantilla sin su dato (materia retirada o vacía).
+FRASE_VACIA = re.compile(r' ?La editorial la incluye en\s*[.,;]+(?= |$)')
+UNA_PAGINAS = re.compile(r'(?<![\d.,])1 páginas')  # «Consta de 1 páginas»: el singular concuerda
+
+
 def normalizar_sinopsis(book):
     cambios = 0
     for key, limite in (('descripcion_breve', DESCRIPCION_MAX), ('sinopsis_breve', 700), ('sinopsis_completa', 4500)):
@@ -146,7 +198,10 @@ def normalizar_sinopsis(book):
             letras = [c for c in limpio if c.isalpha()]
             if letras and sum(c.isupper() for c in letras) / len(letras) > 0.6:  # gritada entera: solo entonces
                 limpio = strip_shouting(limpio)
-            limpio = recortar(limpio, limite)
+            limpio = FRASE_VACIA.sub('', limpio)
+            if key == 'descripcion_breve':  # empieza por el título, con sus mismos signos sueltos
+                limpio = signos_sueltos(limpio)
+            limpio = UNA_PAGINAS.sub('1 página', recortar(limpio, limite))
             cambios += _set(book, key, limpio)
     return cambios
 

@@ -57,12 +57,31 @@ class AuthorVariantsTest(unittest.TestCase):
         self.assertEqual(unify_spellings(sigs), {"Equipo SAN PABLO": "Equipo San Pablo"})
         self.assertEqual(unify_spellings([["Ana Perez"], ["Ana Pérez"]], pinned=["Ana Perez"]), {"Ana Pérez": "Ana Perez"})
 
+    def test_surname_first_rotation_unifies_towards_given_name_first(self):
+        """Pendiente samuel74 (15/12): «Doyle Arthur Conan», «Banfi Cristina», «Darío Rubén» eran otra persona."""
+        others = [["Cristina Peri Rossi"], ["Cristina Morales"], ["Rubén Blades"], ["Rubén Pérez"], ["Arthur Miller"],
+                  ["Mario Castro"], ["Ana Castro"]]
+        sigs = others + [["Arthur Conan Doyle"]] * 3 + [["Doyle Arthur Conan"], ["Banfi Cristina"], ["Cristina Banfi"],
+                                                        ["Darío Rubén"], ["Rubén Darío"], ["Castro Juana"]]
+        mapping = unify_spellings(sigs, records=["Banfi Cristina", "Darío Rubén"])
+        self.assertEqual(mapping, {"Doyle Arthur Conan": "Arthur Conan Doyle", "Banfi Cristina": "Cristina Banfi",
+                                   "Darío Rubén": "Rubén Darío"})
+        again = [[mapping.get(n, n) for n in s] for s in sigs]
+        self.assertEqual(unify_spellings(again, records=["Banfi Cristina", "Darío Rubén"]), {})
+        # Una ficha escrita a mano manda; un cambio de orden que no es rotación, nombres repetidos y entidades no se tocan.
+        self.assertEqual(unify_spellings(others + [["Banfi Cristina"], ["Cristina Banfi"]], pinned=["Banfi Cristina"]),
+                         {"Cristina Banfi": "Banfi Cristina"})
+        self.assertEqual(unify_spellings([["Juan García Martín"], ["Juan Martín García"], ["Asato Asato"],
+                                          ["Susaeta Ediciones"]] * 2 + [["Ediciones Susaeta"]]), {})
+
     def test_published_catalogue_has_one_spelling_per_person(self):
         """Contrato de datos: salvo dos ediciones que quedarían con título y autores idénticos (las reúne la carga)."""
         catalogue = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         authors = json.loads((ROOT / "data/reading-authors.json").read_text(encoding="utf-8"))["autores"]
         published = [b for b in catalogue["libros"] if b["estado"] == "publicado"]
-        mapping = unify_spellings([b["autores"] for b in published], [a["nombre"] for a in authors])
+        # Las mismas fichas fijas que pasa el normalizador: con otras, el orden de una rotación podría salir distinto.
+        mapping = unify_spellings([b["autores"] for b in published], [a["nombre"] for a in authors],
+                                  [a["nombre"] for a in authors if a.get("tipo") != "bibliografico"])
         pending = []
         for b in published:
             fixed = [mapping.get(n, n) for n in b["autores"]]
@@ -104,6 +123,21 @@ class AuthorSplitTest(unittest.TestCase):
         self.assertEqual(split_authors(["Pablo R. Coca (@occimorons)"]), ["Pablo R. Coca"])
         self.assertEqual(split_authors(["Hyūga Natsu Hyuganatsu / Touko Shino"]), ["Hyūga Natsu", "Touko Shino"])
         self.assertEqual(split_authors(["Ana López", "ANA LÓPEZ"]), ["Ana López"])
+
+    def test_barra_sin_espacios_separa_personas_y_los_anios_de_vida_no_son_del_nombre(self):
+        # 15/12/2026, lector real: «Cyril Lieron/Benoît Dahan» era una sola autora en la ficha y «José María 1860-1933
+        # Vargas Vila» no coincidía con la ficha «José María Vargas Vila».
+        for raw, esperado in (("Cyril Lieron/Benoît Dahan", ["Cyril Lieron", "Benoît Dahan"]),
+                              ("Delitte/ Baiguera", ["Delitte", "Baiguera"]),
+                              ("Juan Díaz Canales/ Rubén Pellejero", ["Juan Díaz Canales", "Rubén Pellejero"]),
+                              ("José María 1860-1933 Vargas Vila", ["José María Vargas Vila"]),
+                              ("Ramón de 1817-1901 Campoamor", ["Ramón de Campoamor"]),
+                              ("Ana López (1950-2001)", ["Ana López"])):
+            self.assertEqual(split_authors([raw]), esperado, raw)
+            self.assertEqual(split_authors(esperado), esperado)  # idempotente
+        # Un solo año o un número que es del nombre no se toca.
+        for raw in ("72 Kilos", "Animalize21", "Hà Nội 1988"):
+            self.assertEqual(split_authors([raw]), [raw])
 
     def test_roles_are_not_part_of_the_name(self):
         self.assertEqual(split_authors(["(Ed.) Jose Rico Paves"]), ["Jose Rico Paves"])
@@ -177,6 +211,16 @@ class AuthorSplitTest(unittest.TestCase):
                                  {"url": "/c/", "sustituidaPor": ["/d/", "/y/"]}]}
         module.resolve_heir_chains(payload)
         self.assertEqual([r["sustituidaPor"] for r in payload["retiradas"]], [["/d/", "/x/", "/y/"], ["/d/", "/y/"], ["/d/", "/y/"]])
+
+    def test_description_follows_the_unified_spelling(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("normalize_authors", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        catalogue = {"libros": [{"id": "a", "autores": ["Lina Lim"], "descripcion_breve": "Unholy Blood 01, de Lim Lina."},
+                                {"id": "b", "autores": ["A", "B"], "descripcion_breve": "X, de A/B."}]}
+        module.rename_in_descriptions(catalogue, [("a", ["Lim Lina"], ["Lina Lim"]), ("b", ["A/B"], ["A", "B"])])
+        self.assertEqual([b["descripcion_breve"] for b in catalogue["libros"]], ["Unholy Blood 01, de Lina Lim.", "X, de A/B."])
 
     def test_retired_page_is_removed_only_when_the_retirement_is_recorded(self):
         import importlib.util

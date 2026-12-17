@@ -129,4 +129,16 @@ function ok(cond, msg) { if (!cond) throw new Error(msg); }
   ok(api.RULES.every(r => r.id && r.label), 'cada regla debe tener id y label');
 }
 
+// Rachas largas de espacios (relleno de ancho fijo): sin coste cuadrático y mismo resultado.
+{
+  const t0 = Date.now();
+  const a = api.clean('a' + ' '.repeat(60000) + 'b', ['trailingSpaces', 'spaceBeforePunct']);
+  const b = api.clean('a' + ' '.repeat(60000) + '\n', ['trailingSpaces', 'spaceBeforePunct']);
+  ok(Date.now() - t0 < 1500, `rachas de espacios tardaron ${Date.now() - t0} ms`);
+  ok(a.totalChanges === 0 && a.text.length === 60002, 'espacios entre palabras sin tocar');
+  ok(b.totalChanges === 1 && b.text === 'a\n', 'espacios antes del salto de línea se quitan');
+  ok(api.clean('hola \r\nque  \t\nbien ,   ', ['trailingSpaces']).text === 'hola\r\nque\nbien ,', 'CRLF y tabulaciones al final');
+  ok(api.clean('hola ,  mundo \t. ok', ['spaceBeforePunct']).text === 'hola,  mundo. ok', 'espacio antes de puntuación');
+}
+
 console.log('tests/test-limpiador-manuscritos: OK');

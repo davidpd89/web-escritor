@@ -257,7 +257,7 @@
 
   /* Pie «Anterior · Índice · Siguiente» al final de las fichas hermanas
      (editoriales, libros, autores, herramientas, Cuaderno, Atlas). El orden
-     sale de assets/page-order.generated.js (scripts/build-page-order.py); si la
+     sale de recomendaciones/page-order/NNN.js (scripts/build-page-order.py; un trozo por ficha); si la
      ficha aún no figura allí o el script falla, simplemente no se pinta. Va al
      final de <main>, fuera de la primera pantalla, así que no mueve el diseño. */
   function buildSiblingPager() {
@@ -266,47 +266,50 @@
     const here = currentPath;
     if (!/^\/(editoriales|recomendaciones|herramientas|cuaderno|atlas-literario)\/./.test(here)) return;
     const render = () => {
-      const data = window.DP_PAGE_ORDER;
-      if (!data || !Array.isArray(data.families) || main.querySelector('.sibling-pager')) return;
-      const family = data.families.find((item) => here.startsWith(item.prefix));
-      if (!family) return;
-      const position = family.items.findIndex((item) => item[0] === here);
-      if (position === -1) return;
-      const total = family.items.length;
+      const part = window.DP_PAGE_ORDER_PART;
+      const entry = part && part.e && part.e[here];
+      if (!entry || main.querySelector('.sibling-pager')) return;
+      const family = part.f[entry[0]];
+      if (!family || !here.startsWith(family[0])) return;
       const nav = document.createElement('nav');
       nav.className = 'sibling-pager';
-      nav.setAttribute('aria-label', `Seguir navegando: ${family.hub.label}`);
-      const cell = (neighbour, rel, caption) => {
-        const holder = document.createElement(neighbour ? 'a' : 'span');
+      nav.setAttribute('aria-label', `Seguir navegando: ${family[2]}`);
+      const cell = (href, title, rel, caption) => {
+        const holder = document.createElement(href ? 'a' : 'span');
         holder.className = `sibling-pager__link sibling-pager__link--${rel}`;
-        if (!neighbour) return holder;
-        holder.href = neighbour[0];
+        if (!href) return holder;
+        holder.href = href;
         holder.rel = rel;
         const small = document.createElement('small');
         small.textContent = caption;
         const strong = document.createElement('strong');
-        strong.textContent = neighbour[1];
+        strong.textContent = title;
         holder.append(small, strong);
         return holder;
       };
       const hub = document.createElement('a');
       hub.className = 'sibling-pager__hub';
-      hub.href = family.hub.href;
+      hub.href = family[1];
       const hubLabel = document.createElement('strong');
-      hubLabel.textContent = family.hub.label;
+      hubLabel.textContent = family[2];
       const count = document.createElement('small');
-      count.textContent = `${position + 1} de ${total}`;
+      // Miles con punto, como el resto del sitio («8.370 de 26.125», no «8370 de 26125»).
+      const miles = (n) => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join('');
+      count.textContent = `${miles(entry[1] + 1)} de ${miles(family[3])}`;
       hub.append(hubLabel, count);
       nav.append(
-        cell(family.items[position - 1], 'prev', '← Anterior'),
+        cell(entry[2], entry[3], 'prev', '← Anterior'),
         hub,
-        cell(family.items[position + 1], 'next', 'Siguiente →')
+        cell(entry[4], entry[5], 'next', 'Siguiente →')
       );
       main.append(nav);
     };
-    if (window.DP_PAGE_ORDER) return render();
+    /* Cada ficha descarga solo su trozo (1 de 512, por hash de la ruta: FNV-1a sobre unidades UTF-16,
+       igual que bucket_of() en scripts/build-page-order.py). */
+    let hash = 2166136261;
+    for (let i = 0; i < here.length; i += 1) hash = Math.imul(hash ^ here.charCodeAt(i), 16777619) >>> 0;
     const script = document.createElement('script');
-    script.src = '/assets/page-order.generated.js';
+    script.src = `/recomendaciones/page-order/${String(hash % 512).padStart(3, '0')}.js`;
     script.async = true;
     script.addEventListener('load', render, { once: true });
     document.head.append(script);

@@ -46,8 +46,13 @@ function updateCounter() {
   if (counter) counter.textContent = `${words.toLocaleString('es-ES')} ${words === 1 ? 'palabra' : 'palabras'}`;
 }
 
+// Decimales a la española (92,5, no 92.5), igual que el resto de herramientas.
+function num(value) {
+  return value === null || value === undefined ? '—' : Number(value).toLocaleString('es-ES', { maximumFractionDigits: 2 });
+}
+
 function metricCard(title, value, label, note, featured = false) {
-  const display = value === null || value === undefined ? '—' : value;
+  const display = num(value);
   return `<article class="readability-metric${featured ? ' readability-metric--main' : ''}">
     <p class="readability-metric__name">${escapeHTML(title)}</p>
     <p class="readability-metric__score">${escapeHTML(display)}</p>
@@ -68,7 +73,7 @@ function renderStrip(rows) {
     return `<div class="density-row">
       <span class="density-row__label">Párrafo ${row.index}</span>
       <span class="density-row__track" aria-hidden="true"><span class="density-row__bar" style="--density:${density}%"></span></span>
-      <span class="density-row__value">${row.score}</span>
+      <span class="density-row__value">${num(row.score)}</span>
     </div>`;
   }).join('');
 }
@@ -81,7 +86,7 @@ function renderFindings(list, rows, kind) {
   }
   list.innerHTML = rows.map((row) => {
     const meta = kind === 'paragraph'
-      ? `Párrafo ${row.index} · ${row.words} palabras · Inflesz ${row.score} (${row.label})`
+      ? `Párrafo ${row.index} · ${row.words} palabras · Inflesz ${num(row.score)} (${row.label})`
       : `Frase ${row.index} · ${row.words} palabras`;
     return `<li><p class="finding-meta">${escapeHTML(meta)}</p><p>${escapeHTML(excerpt(row.text))}</p></li>`;
   }).join('');
@@ -91,12 +96,12 @@ function render(data) {
   results.hidden = false;
   const denseFirst = data.densestParagraphs[0];
   let summaryText = data.reliableSample
-    ? `En conjunto, Inflesz sitúa este fragmento en «${data.inflesz.label.toLowerCase()}» (${data.inflesz.score}).`
+    ? `En conjunto, Inflesz sitúa este fragmento en «${data.inflesz.label.toLowerCase()}» (${num(data.inflesz.score)}).`
     : 'Necesito al menos 20 palabras con una frase real (con punto, exclamación o interrogación) para estimar la legibilidad.';
   if (denseFirst) summaryText += ` El párrafo ${denseFirst.index} es el bloque formalmente más denso de la muestra.`;
   const frasesLabel = data.sentenceCount === 1 ? 'frase' : 'frases';
   const parrafosLabel = data.paragraphCount === 1 ? 'párrafo' : 'párrafos';
-  summary.innerHTML = `<p class="readability-summary__eyebrow">Lectura rápida</p><h2>${escapeHTML(summaryText)}</h2><p>${data.wordCount.toLocaleString('es-ES')} palabras · ${data.sentenceCount} ${frasesLabel} · ${data.paragraphCount} ${parrafosLabel} · media de ${data.avgWordsPerSentence} palabras por frase.</p>`;
+  summary.innerHTML = `<p class="readability-summary__eyebrow">Lectura rápida</p><h2>${escapeHTML(summaryText)}</h2><p>${data.wordCount.toLocaleString('es-ES')} palabras · ${data.sentenceCount} ${frasesLabel} · ${data.paragraphCount} ${parrafosLabel} · media de ${num(data.avgWordsPerSentence)} palabras por frase.</p>`;
 
   metrics.innerHTML = [
     metricCard('Inflesz', data.inflesz.score, data.inflesz.label, 'La referencia principal de esta herramienta. Describe facilidad formal; no calidad.', true),

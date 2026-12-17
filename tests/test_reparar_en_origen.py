@@ -55,8 +55,9 @@ class ClasificacionDelContrato(unittest.TestCase):
         for contrato, regla in {**origen.CONTRATOS, **origen.FAMILIAS, **origen.FAMILIAS_ESPECIFICAS}.items():
             if regla is None:
                 continue
-            self.assertIn(regla, origen.REGLAS, contrato)
-            self.assertIsNotNone(origen.REGLAS[regla].repara, f'{contrato}: regla reparable sin reparador')
+            self.assertTrue(regla in origen.REGLAS or regla in origen.REGLAS_DE_LOTE, contrato)
+            if regla in origen.REGLAS:
+                self.assertIsNotNone(origen.REGLAS[regla].repara, f'{contrato}: regla reparable sin reparador')
 
     def test_toda_regla_sin_reparador_dice_por_que(self):
         for regla in origen.REGLAS.values():
@@ -119,6 +120,27 @@ class CasosRealesDeCuarentena(unittest.TestCase):
         self.assertEqual([o.get('precio_centimos') for o in libro['formatos_compra'] if o['formato'] != 'ebook'], [1515, 503])
         self.assertIsNone(origen.detecta_precios(libro))
 
+    def test_precio_de_vendedor_externo_se_retira_y_un_libro_caro_de_verdad_no(self):
+        # 15/12/2026: «Culpa la tienes tú» a 531,00 € y «Magritte» (tapa blanda) a 1000,00 € en la ficha; los 700 € de
+        # un fotolibro en tapa dura son reales.
+        def libro(formato, precio):
+            return {'id': 'x', 'precios_amazon_revision': '2026-12-13',
+                    'formatos_compra': [{'formato': formato, 'fecha_verificacion': '2026-12-13', 'precio_centimos': precio,
+                                         'precio_referencia_centimos': precio + 100}]}
+        for formato, precio in (('tapa-blanda', 53100), ('tapa-blanda', 100000), ('ebook', 60000), ('tapa-dura', 120000)):
+            malo = libro(formato, precio)
+            self.assertIn('precio sospechoso', origen.detecta_precios(malo, date(2026, 12, 15)), (formato, precio))
+            self.assertEqual(origen.reparar([malo]).get('precios'), 1)
+            self.assertNotIn('precio_centimos', malo['formatos_compra'][0])
+            self.assertNotIn('precio_referencia_centimos', malo['formatos_compra'][0])
+            self.assertIsNone(origen.detecta_precios(malo))
+        for formato, precio in (('tapa-blanda', 49499), ('tapa-dura', 70000), ('ebook', 24898)):
+            bueno = libro(formato, precio)
+            copia = json.loads(json.dumps(bueno))
+            self.assertIsNone(origen.detecta_precios(bueno, date(2026, 12, 15)), (formato, precio))
+            self.assertEqual(origen.reparar([bueno]), {})
+            self.assertEqual(bueno, copia)
+
     def test_fechas_de_precio_se_acotan_y_un_precio_no_entero_se_retira(self):
         libro = {'id': 'x', 'precios_amazon_revision': '2099-01-01',
                  'formatos_compra': [{'formato': 'ebook', 'fecha_verificacion': '2099-02-01', 'precio_centimos': '5,99'},
@@ -178,6 +200,25 @@ class CasosReales(unittest.TestCase):
         origen.reparar([otro], recuperadores=[lambda b: {'titulo': 'Mar', 'autores': ['Luis Gil']}])
         self.assertEqual(otro['titulo'], 'Mar')
 
+    def test_la_cuarentena_pasa_la_fuente_por_isbn_al_reparador(self):
+        """16/12: isbn-9781329655430 («A», autor «a») volvía a cuarentena cada noche porque repair_normalizar no pasaba
+        ningún recuperador a reparar(): la fuente por ISBN existía pero nadie la usaba."""
+        llamadas = []
+
+        def fuente(book):
+            llamadas.append(book['isbn13'])
+            return {'titulo': 'Aire de otoño', 'autores': ['Ana Pérez']}
+        libro = _libro_vacio()
+        anterior = reading_quarantine.RECUPERADORES
+        reading_quarantine.RECUPERADORES = (fuente,)
+        try:
+            reading_quarantine.repair_normalizar([libro], ROOT, '2026-12-16')
+        finally:
+            reading_quarantine.RECUPERADORES = anterior
+        self.assertEqual(llamadas, ['9781329655430'])
+        self.assertEqual((libro['titulo'], libro['autores']), ('Aire de otoño', ['Ana Pérez']))
+        self.assertEqual(origen.sin_reparar(libro), [])
+
     def test_titulo_vacio_sin_fuente_sigue_a_cuarentena_y_la_fuente_caida_no_tumba(self):
         def caida(book):
             raise OSError('sin red')
@@ -186,7 +227,9 @@ class CasosReales(unittest.TestCase):
         self.assertEqual([r for r, _ in origen.sin_reparar(libro)], ['titulo_vacio'])
 
     def test_lecciones_de_datos_gritos_titulos(self):
-        leccion = json.loads((ROOT / 'config/lecciones/gritos-titulos.json').read_text(encoding='utf-8'))
+        lecciones = json.loads((ROOT / 'config/lecciones/gritos-titulos.json').read_text(encoding='utf-8'))
+        lecciones = [lecciones]
+        leccion = next(l for l in lecciones if l['id'] == 'gritos-titulos')
         self.assertIn('tests/test_reparar_en_origen.py', leccion['control'])
         for crudo in ('dERMATOLOGÍA GENERAL BÁSICA', 'DERMATOLOGÍA GENERAL BÁSICA', 'hISTORIA DE LA FILOSOFÍA'):
             libro = {'titulo': crudo, 'descripcion_breve': f'{crudo}, de Juan Ferrando Barberá. Edición de Grupo Aula Médica.'}
@@ -262,6 +305,106 @@ class FechaImposible(unittest.TestCase):
         copia = json.loads(json.dumps(bueno))
         self.assertEqual(origen.reparar([bueno]), {})
         self.assertEqual(bueno, copia)
+
+
+class BasuraDeLaFuente(unittest.TestCase):
+    """15/12/2026, lector real: «Sin Prestar Atención: null» (h1 y <title>), «Seguros de responsabilidad Civil:
+    #¡REF! (Estudios…)» y autoras «Bach NULL» / «María del Rosario Acosta López NULL»."""
+    CASOS = (
+        ({'titulo': 'Sin Prestar Atención: null', 'autores': ['Rick Arellano'],
+          'descripcion_breve': 'Sin Prestar Atención: null, de Rick Arellano. Edición de X.'},
+         'Sin Prestar Atención', ['Rick Arellano'], 'Sin Prestar Atención, de Rick Arellano. Edición de X.'),
+        ({'titulo': 'Seguros de responsabilidad Civil: #¡REF! (Estudios y Comentario)', 'autores': ['Abel B. Veiga Copo'],
+          'descripcion_breve': 'Seguros de responsabilidad Civil: #¡REF! (Estudios y Comentario), de Abel B. Veiga Copo. Edición de X.'},
+         'Seguros de responsabilidad Civil (Estudios y Comentario)', ['Abel B. Veiga Copo'],
+         'Seguros de responsabilidad Civil (Estudios y Comentario), de Abel B. Veiga Copo. Edición de X.'),
+        ({'titulo': 'Cerrar sesión (La otra h)', 'autores': ['Bach NULL'],
+          'descripcion_breve': 'Cerrar sesión (La otra h), de Bach NULL. Edición de La Otra H.'},
+         'Cerrar sesión (La otra h)', ['Bach'], 'Cerrar sesión (La otra h), de Bach. Edición de La Otra H.'),
+    )
+
+    def test_se_quita_la_basura_con_el_mismo_detector_del_contrato(self):
+        for libro, titulo, autores, breve in self.CASOS:
+            self.assertTrue(origen.detecta_basura_fuente(libro), libro['titulo'])
+            self.assertEqual(origen.reparar([libro]).get('basura_fuente'), 1)
+            self.assertEqual((libro['titulo'], libro['autores'], libro['descripcion_breve']), (titulo, autores, breve))
+            self.assertIsNone(origen.detecta_basura_fuente(libro))
+            self.assertNotIn('basura_fuente', origen.reparar([libro]))  # idempotente
+
+    def test_lo_que_parece_basura_pero_es_del_libro_no_se_toca(self):
+        for titulo, autor in (('Nulo y vacío: la nada', 'Dr. Null'), ('El número null en medio', 'Ana Pérez')):
+            libro = {'titulo': titulo, 'autores': [autor], 'descripcion_breve': f'{titulo}, de {autor}. Edición de X.'}
+            copia = json.loads(json.dumps(libro))
+            self.assertIsNone(origen.detecta_basura_fuente(libro), titulo)
+            origen.reparar([libro])
+            self.assertEqual(libro, copia)
+
+    def test_nunca_deja_un_titulo_en_blanco(self):
+        self.assertEqual(origen.sin_basura_de_fuente('#REF!'), '#REF!')
+
+
+class SinopsisRepetidaEntreAutores(unittest.TestCase):
+    """Regla de lote (16/12/2026): la fuente sirvió la sinopsis de otra obra bajo el ISBN de un libro."""
+    HIRAYASUMI = ('Hiroto es un hombre de unos treinta años y Natsumi, estudiante de Bellas Artes, es su prima. La vida en la casa '
+                  'unifamiliar entra en un invierno de decisiones. Hiroto anuncia que antes de que termine el año encontrará aquello '
+                  'que realmente quiere hacer. Sin embargo, llega noviembre y sigue sin dar ningún paso. Décimo tomo en el que, '
+                  'mientras luchan contra el frío del invierno, cada uno va encontrando su respuesta. SEINEN')
+    PERSONA = ('Los Ladrones fantasma de corazones son una banda envuelta en misterio que se dedica a despertar a los adultos malvados '
+               'y que llama la atención de toda la capital. ¿Quiénes serán en realidad?... Pues alumnos de instituto normales y '
+               'corrientes que van acompañados por un gato negro, ni más ni menos! El líder de los Ladrones fantasma, Ren Amamiya, '
+               'recurre al detective de instituto Goro Akechi y forman una alianza para esclarecer la verdad tras el caso.')
+    PROPIA = ('Una novela larga y distinta sobre un faro, su guardián y la tormenta que lo cambia todo para siempre. ' * 3).strip()
+
+    @staticmethod
+    def libro(isbn, titulo, autores, texto, fuente, estado='publicado'):
+        return {'id': f'isbn-{isbn}', 'isbn13': isbn, 'estado': estado, 'titulo': titulo, 'autores': autores,
+                'sinopsis_completa': texto, 'sinopsis_breve': texto[:130] + '…', 'sinopsis_tipo': 'extracto_editorial',
+                'sinopsis_fuente_url': f'https://www.todostuslibros.com/libros/{fuente}_979-13-88495-38-0'}
+
+    def lote_real(self):
+        return [self.libro('9791388495380', 'La nobleza de las flores, vol. 21', ['Saka Mikami'], self.HIRAYASUMI, 'hirayasumi-vol-10'),
+                self.libro('9791388495304', 'Hirayasumi, vol.10', ['Keigo Shinzo'], self.HIRAYASUMI, 'hirayasumi-vol-10'),
+                self.libro('9791387593391', 'Old knight, new post: la nueva espada de la reina vol.01',
+                           ['Akemi Mikoto', 'Han2go Hisago', 'AMAZAKE-NO'], self.PERSONA, 'old-knight-new-post-la-nueva-espada-de-la-reina-vol-01'),
+                self.libro('9791387593414', 'Persona 5 - mementos mission. vol.02', ['Atlus Rokuro Saito'], self.PERSONA,
+                           'persona-5-mementos-mission-02')]
+
+    def test_el_detector_acusa_al_que_no_es_dueno_y_a_ambos_si_no_hay_dueno_demostrable(self):
+        acusados = origen.sinopsis_repetida_entre_autores(self.lote_real())
+        # Hirayasumi firma su sinopsis (su URL nombra el título): se acusa solo a «La nobleza de las flores».
+        self.assertNotIn('isbn-9791388495304', acusados)
+        self.assertIn('isbn-9791388495380', acusados)
+        self.assertIn('isbn-9791388495304', acusados['isbn-9791388495380'])
+        # Old knight y Persona 5 llevan una URL coherente con su título: ningún dueño demostrable, van las dos.
+        self.assertEqual({'isbn-9791387593391', 'isbn-9791387593414'} & set(acusados), {'isbn-9791387593391', 'isbn-9791387593414'})
+
+    def test_el_reparador_retira_los_cuatro_campos_de_los_acusados_y_deja_el_resto_del_lote(self):
+        libros = self.lote_real() + [self.libro('9780000000001', 'El faro', ['Ana Faro'], self.PROPIA, 'el-faro')]
+        propio = json.loads(json.dumps(libros[1]))
+        cuenta = origen.reparar(libros)
+        self.assertEqual(cuenta.get('sinopsis_repetida'), 3)
+        for i in (0, 2, 3):
+            self.assertFalse(set(origen.CAMPOS_DE_SINOPSIS) & set(libros[i]), libros[i]['id'])
+            self.assertEqual(libros[i]['estado'], 'publicado')  # nunca tumba el lote ni al libro: sale sin sinopsis
+        self.assertEqual(libros[1], propio)  # el dueño conserva su texto
+        self.assertIn('sinopsis_completa', libros[4])
+        self.assertEqual(origen.sinopsis_repetida_entre_autores(libros), {})  # el contrato ya no acusa a nadie
+        self.assertEqual(origen.reparar(libros).get('sinopsis_repetida'), None)  # idempotente
+
+    def test_lo_legitimo_no_se_toca(self):
+        mismo_autor = [self.libro('9780000000010', 'El faro 1', ['Ana Faro'], self.PROPIA, 'el-faro-1'),
+                       self.libro('9780000000027', 'El faro 2', ['Ana Faro'], self.PROPIA, 'el-faro-1')]   # edición o serie
+        firmas_con_variantes = [self.libro('9780000000034', 'Fuego', ['Nekokurage Hyuganatsu'], self.PROPIA, 'fuego'),
+                                self.libro('9780000000041', 'Fuego 2', ['Hyuganatsu'], self.PROPIA, 'fuego-2')]
+        corta = [self.libro('9780000000058', 'A', ['Uno Dos'], 'Novela breve.', 'a'),
+                 self.libro('9780000000065', 'B', ['Tres Cuatro'], 'Novela breve.', 'b')]   # rótulo corto: no prueba nada
+        borrador = [self.libro('9780000000072', 'C', ['Uno Dos'], self.PROPIA, 'c'),
+                    self.libro('9780000000089', 'D', ['Tres Cuatro'], self.PROPIA, 'd', estado='borrador')]
+        for lote in (mismo_autor, firmas_con_variantes, corta, borrador):
+            copia = json.loads(json.dumps(lote))
+            self.assertEqual(origen.sinopsis_repetida_entre_autores(lote), {})
+            self.assertEqual(origen.reparar(lote).get('sinopsis_repetida'), None)
+            self.assertEqual(lote, copia)
 
 
 class Aprendizaje(unittest.TestCase):

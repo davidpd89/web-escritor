@@ -1,11 +1,12 @@
 import assert from "node:assert/strict";
-import fs from "node:fs";
 import worker, { firmaDiscordValida } from "../bots/community-bot-worker.mjs";
+import { manifiesto, trozos } from "./fixtures/bot-index-fixture.mjs";
 
-const indice = fs.readFileSync(new URL("../data/bot-books.json", import.meta.url), "utf8");
 const enviados = [];
 globalThis.fetch = async (url, opts = {}) => {
-  if (String(url).includes("bot-books.json")) return new Response(indice, { status: 200 });
+  if (String(url).endsWith("/recomendaciones/bot-books.json")) return new Response(JSON.stringify(manifiesto), { status: 200 });
+  const trozo = String(url).match(/\/bot-books\/(\d+)\.json\?v=abc123$/);
+  if (trozo) return new Response(JSON.stringify(trozos[Number(trozo[1])]), { status: 200 });
   if (String(url).startsWith("https://api.telegram.org/")) { enviados.push({ metodo: String(url).split("/").pop(), cuerpo: JSON.parse(opts.body) }); return new Response("{}"); }
   throw new Error("fetch inesperado " + url);
 };

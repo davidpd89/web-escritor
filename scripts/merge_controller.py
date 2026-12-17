@@ -1,0 +1,201 @@
+"""Controlador de fusión en serie (ADR 0008, fase F1): una sola autoridad de fusión.
+
+Cada ejecución vuelve a leer el estado real en GitHub (nada recordado), elige la PR candidata más antigua (la de la
+carga nocturna primero), y da UNA acción para ella:
+
+  actualizar  la rama va por detrás de main: update-branch con merge (no rebase: no reescribe commits del bot)
+  esperar     faltan checks obligatorios de la cabeza actual
+  fusionar    verde, al día, CLEAN: `gh pr merge --squash --match-head-commit <sha>` (nunca saltándose el ruleset)
+  apartar     roja o con conflicto: se quita la etiqueta y se pasa a la siguiente
+
+Candidatas: PR no borrador con la etiqueta `ready-to-merge`. En modo sombra cuentan también las que tienen el
+auto-merge nativo puesto, para comparar la decisión del controlador con lo que hace GitHub mientras conviven.
+
+Modos (variable de repo MERGE_CONTROLLER_MODO):
+  sombra (por defecto)  decide y lo escribe en el resumen del job y en stdout (una línea JSON); no toca nada
+  real                  ejecuta la acción. Necesita un token de App: lo que fusiona GITHUB_TOKEN no dispara los
+                        workflows de push a main (despliegue).
+
+Se detiene sin fusionar si los checks obligatorios del ruleset no son los de config/ruleset-esperado.json (CI08):
+alguien cambió las reglas y la cola no sabe ya qué significa «verde». Un fallo de la API nunca cuenta como verde.
+
+  python scripts/merge_controller.py              # una pasada, modo según MERGE_CONTROLLER_MODO
+  python scripts/merge_controller.py --real       # forzar modo real
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import importlib.util
+import json
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+REPO = os.environ.get('GITHUB_REPOSITORY', 'davidpd89/web-escritor')
+ETIQUETA = 'ready-to-merge'
+ESPERADO = ROOT / 'config' / 'ruleset-esperado.json'
+PREFIJO_NOCTURNA = 'automation/reading-catalogue-'
+
+_spec = importlib.util.spec_from_file_location('cola_fusiones', ROOT / 'scripts' / 'cola_fusiones.py')
+cola = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(cola)
+estado_checks = cola.estado_checks
+sys.path.insert(0, str(ROOT / 'scripts'))
+import gh_listas  # noqa: E402
+
+
+# ---------------------------------------------------------------- decisión (pura, sin red)
+
+def es_candidata(pr: dict, sombra: bool) -> str | None:
+    """Origen de la petición de fusión ('etiqueta' / 'auto-merge') o None."""
+    if pr.get('isDraft') or (pr.get('state') or 'OPEN') != 'OPEN':
+        return None
+    if ETIQUETA in {l.get('name') for l in pr.get('labels') or []}:
+        return 'etiqueta'
+    if sombra and pr.get('autoMergeRequest'):
+        return 'auto-merge'
+    return None
+
+
+def orden(pr: dict) -> tuple:
+    """Nocturna primero; después la más antigua."""
+    return (0 if (pr.get('headRefName') or '').startswith(PREFIJO_NOCTURNA) else 1, pr.get('createdAt') or '',
+            pr.get('number') or 0)
+
+
+def decidir_pr(pr: dict, requeridos: set[str]) -> dict:
+    """Acción para una PR candidata. `pr` trae además `behind` (commits por detrás de main; None = desconocido)."""
+    n, cabeza = pr['number'], pr.get('headRefOid') or ''
+    estado = (pr.get('mergeStateStatus') or '').upper()
+    if estado == 'DIRTY':
+        return {'accion': 'apartar', 'pr': n, 'motivo': 'conflicto con main'}
+    checks = estado_checks(pr.get('statusCheckRollup') or [], requeridos)
+    if checks.startswith('roja'):
+        # Antes que actualizar: un rojo en su cabeza lo arregla el autor (y eso ya trae commit nuevo); actualizarla
+        # solo gastaría otra CI completa en algo que va a seguir rojo.
+        return {'accion': 'apartar', 'pr': n, 'motivo': checks}
+    behind = pr.get('behind')
+    if behind is None or estado in ('', 'UNKNOWN'):
+        return {'accion': 'esperar', 'pr': n, 'motivo': f'estado sin calcular ({estado or "?"}, atrás {behind})'}
+    if behind > 0:
+        # Antes que esperar checks pendientes: los de una cabeza vieja no valen y no tiene sentido esperarlos.
+        return {'accion': 'actualizar', 'pr': n, 'motivo': f'{behind} commits por detrás de main', 'sha': cabeza}
+    if checks.startswith('pendiente'):
+        return {'accion': 'esperar', 'pr': n, 'motivo': checks}
+    if estado != 'CLEAN':
+        return {'accion': 'esperar', 'pr': n, 'motivo': f'verde pero mergeStateStatus={estado}'}
+    return {'accion': 'fusionar', 'pr': n, 'motivo': 'verde, al día y CLEAN', 'sha': cabeza}
+
+
+def diferencia_ruleset(real: dict, esperado: dict) -> str:
+    """'' si el ruleset efectivo es el esperado; si no, qué cambió (CI08)."""
+    cambios = []
+    sobran, faltan = real['checks'] - esperado['checks'], esperado['checks'] - real['checks']
+    if sobran:
+        cambios.append(f'checks nuevos {sorted(sobran)}')
+    if faltan:
+        cambios.append(f'checks quitados {sorted(faltan)}')
+    if bool(real['strict']) != bool(esperado['strict']):
+        cambios.append(f'strict {esperado["strict"]} -> {real["strict"]}')
+    return '; '.join(cambios)
+
+
+def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool) -> list[dict]:
+    """Acciones de esta pasada: las `apartar` de las candidatas rojas por delante y UNA acción de avance (en serie:
+    nunca se actualiza ni fusiona más de una PR por pasada)."""
+    cambio = diferencia_ruleset(ruleset, esperado)
+    if cambio:
+        return [{'accion': 'detenido', 'motivo': f'el ruleset no es el de config/ruleset-esperado.json: {cambio}'}]
+    requeridos = ruleset['checks']
+    acciones = []
+    for pr in sorted((p for p in prs if es_candidata(p, sombra)), key=orden):
+        a = decidir_pr(pr, requeridos)
+        a['origen'] = es_candidata(pr, sombra)
+        acciones.append(a)
+        if a['accion'] != 'apartar':
+            break
+    return acciones or [{'accion': 'nada', 'motivo': 'sin PR candidatas'}]
+
+
+# ---------------------------------------------------------------- GitHub
+
+CAMPOS = 'number,title,isDraft,state,labels,createdAt,headRefName,headRefOid,mergeStateStatus,autoMergeRequest,' \
+         'statusCheckRollup,baseRefName'
+
+
+def leer_prs() -> list[dict]:
+    # Lista completa o error (gh_listas.Truncada es RuntimeError): una PR que no se ve no puede ir por delante.
+    prs = gh_listas.lista(lambda *a: cola.gh(*a).stdout, 'pr', 'list', '--repo', REPO, '--state', 'open', '--base',
+                          'main', '--json', CAMPOS)
+    main = cola.gh('api', f'repos/{REPO}/commits/main', '-q', '.sha').stdout.strip()
+    for pr in prs:
+        pr['behind'] = None
+        if es_candidata(pr, sombra=True):
+            atras = cola.gh('api', f'repos/{REPO}/compare/{main}...{pr["headRefOid"]}', '-q', '.behind_by',
+                            check=False).stdout.strip()
+            pr['behind'] = int(atras) if atras.isdigit() else None
+    return prs
+
+
+def leer_esperado() -> dict:
+    d = json.loads(ESPERADO.read_text(encoding='utf-8'))
+    return {'checks': set(d['required_status_checks']), 'strict': d['strict_required_status_checks_policy']}
+
+
+def leer_ruleset() -> dict:
+    """Unión de los checks obligatorios de todos los rulesets y si alguno exige rama al día (strict)."""
+    checks, strict = set(), False
+    for rs in json.loads(cola.gh('api', f'repos/{REPO}/rulesets').stdout):
+        for regla in json.loads(cola.gh('api', f'repos/{REPO}/rulesets/{rs["id"]}').stdout).get('rules', []):
+            if regla['type'] == 'required_status_checks':
+                checks |= {c['context'] for c in regla['parameters']['required_status_checks']}
+                strict = strict or bool(regla['parameters'].get('strict_required_status_checks_policy'))
+    return {'checks': checks, 'strict': strict}
+
+
+def ejecutar(a: dict) -> str:
+    n = str(a.get('pr', ''))
+    if a['accion'] == 'actualizar':
+        r = cola.gh('api', '-X', 'PUT', f'repos/{REPO}/pulls/{n}/update-branch', '-f',
+                    f'expected_head_sha={a["sha"]}', check=False)
+        return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
+    if a['accion'] == 'fusionar':
+        r = cola.gh('pr', 'merge', n, '--repo', REPO, '--squash', '--match-head-commit', a['sha'], check=False)
+        return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
+    if a['accion'] == 'apartar' and a.get('origen') == 'etiqueta':
+        cola.gh('pr', 'edit', n, '--repo', REPO, '--remove-label', ETIQUETA, check=False)
+        r = cola.gh('pr', 'comment', n, '--repo', REPO, '--body',
+                    f'Controlador de fusión: apartada ({a["motivo"]}). Arreglar y volver a poner `{ETIQUETA}`.',
+                    check=False)
+        return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
+    return 'sin acción'
+
+
+def main() -> int:
+    p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    p.add_argument('--real', action='store_true', help='ejecutar las acciones (por defecto, según la variable)')
+    args = p.parse_args()
+    sombra = not (args.real or os.environ.get('MERGE_CONTROLLER_MODO', 'sombra') == 'real')
+    try:
+        acciones = decidir(leer_prs(), leer_ruleset(), leer_esperado(), sombra)
+    except (RuntimeError, ValueError, KeyError) as err:  # la API falló: nunca se decide con datos a medias
+        acciones = [{'accion': 'error', 'motivo': str(err)[:300]}]
+    ahora = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    resumen = [f'## Controlador de fusión ({"sombra" if sombra else "real"}) {ahora}', '']
+    for a in acciones:
+        if not sombra:
+            a['resultado'] = ejecutar(a)
+        a.update(modo='sombra' if sombra else 'real', hora=ahora)
+        print(json.dumps(a, ensure_ascii=False))
+        resumen.append(f'- **{a["accion"]}** #{a.get("pr", "-")}: {a["motivo"]}'
+                       + (f' → {a["resultado"]}' if 'resultado' in a else ''))
+    if os.environ.get('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+            f.write('\n'.join(resumen) + '\n')
+    return 1 if acciones[0]['accion'] in ('error', 'detenido') else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

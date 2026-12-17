@@ -104,6 +104,17 @@ class IndicesComponenteComunTests(unittest.TestCase):
         self.assertRegex(enlace, r'alt="[^"]+"')
         self.assertNotIn('alt=""', enlace)
 
+    def test_el_recuento_estatico_de_la_primera_pagina_es_el_que_pinta_el_js(self):
+        # Clase de fallo (CLS 0,10 medido en /recomendaciones/editoriales/, 15/12/2026): el HTML decía «Mostrando 1–866 de 866 sellos»
+        # y el JS lo cambiaba a «863 sellos»; el texto largo no cabía junto al enlace de próximos lanzamientos y el bloque
+        # saltaba 28 px. Todo texto estático que el JS sustituye debe tener su misma forma.
+        rows = [{'latest': '2020-01-01'}] * 1500 + [{'latest': ''}] * 3
+        self.assertEqual(BRC.hub_static_count(rows, 'sello', 'sellos', True, 0, 96), '1.500 sellos')
+        self.assertEqual(BRC.hub_static_count(rows[:1], 'sello', 'sellos', True, 0, 1), '1 sello')
+        self.assertEqual(BRC.hub_static_count(rows, 'sello', 'sellos', False, 96, 96), 'Mostrando 97–192 de 1.503 sellos')  # miles con punto como «1.500 sellos» (ronda 88)
+        self.assertIn('hub_static_count(rows, noun1, nounn, first, offset, len(visible))', body('render_hub_index'))
+        self.assertNotIn('Mostrando', body('render_hub_index'))
+
     def test_el_indice_de_editoriales_no_crea_urls_de_paginacion_nuevas(self):
         # Clase de fallo (CI de #2262): recomendaciones/editoriales/pagina/N/ no está en los globs de los workflows congelados
         # y tests/test-ci-content-lane.py lo rechaza. Con la caja actual (y con 10 veces más sellos) cabe en una página.

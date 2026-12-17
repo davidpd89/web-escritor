@@ -6,7 +6,8 @@ on:
       - main
     # Sin `edited`: cambiar título o cuerpo cancelaba la puerta en curso (misma concurrency) y la repetía entera
     # (~115 min). El título y el cuerpo, que acaban en el commit squash, los vigila pr-marcadores.yml en segundos.
-    types: [opened, synchronize, reopened]
+    # ready_for_review / converted_to_draft: ADR 0008 F2 (en borrador `previa` falla en segundos y no corre nada más).
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
   workflow_dispatch:
 
 permissions:
@@ -30,6 +31,12 @@ jobs:
     outputs:
       catalogue_mode: ${{ steps.catalogo.outputs.catalogue_mode }}
     steps:
+      - name: Borrador sin CI pesada
+        if: github.event_name == 'pull_request' && github.event.pull_request.draft
+        run: |
+          echo 'PR en borrador: la CI pesada espera a `gh pr ready` (ADR 0008 F2). Este check falla a propósito para que nada se fusione sin ella.'
+          exit 1
+
       - name: Checkout
         uses: actions/checkout@v7
         with:
@@ -751,3 +758,22 @@ jobs:
           HUMO: ${{ needs.catalogo-humo.result }}
         run: |
           test "$MODO:$HUMO" = none:skipped || test "$MODO:$HUMO" = data:success || test "$MODO:$HUMO" = full:success || { echo "::error::Humo del catálogo: modo '$MODO' con resultado '$HUMO'"; exit 1; }
+
+  # ADR 0008 F1: con la puerta en verde la PR puede fusionarse, así que se avisa al controlador sin esperar al cron
+  # (GitHub descarta los cron con Actions cargado). `workflow_run` está vetado sin `branches: [main]`, y con él el
+  # controlador correría con la rama de la PR; en su lugar se lanza workflow_dispatch sobre main. GITHUB_TOKEN sí
+  # crea runs por workflow_dispatch (docs.github.com: «workflow_dispatch and repository_dispatch events always create
+  # workflow runs») y la API pide `actions: write`, que solo tiene este job. No toca código ni la PR.
+  disparar-controlador:
+    name: Avisar al controlador de fusión
+    needs: required-merge-gate
+    if: ${{ needs.required-merge-gate.result == 'success' && github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - name: Disparar merge-controller.yml en main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run merge-controller.yml --ref main --repo "$GITHUB_REPOSITORY"

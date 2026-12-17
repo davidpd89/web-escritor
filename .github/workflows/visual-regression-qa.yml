@@ -15,6 +15,7 @@ name: Visual regression
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
   workflow_dispatch:
     inputs:
       capture_baseline:
@@ -41,11 +42,17 @@ jobs:
 
   compare:
     needs: plan
-    if: ${{ !cancelled() && (github.event_name == 'pull_request' || github.event.inputs.capture_baseline != 'true') && needs.plan.outputs.run != 'false' }}
+    if: ${{ !cancelled() && (github.event_name == 'pull_request' || github.event.inputs.capture_baseline != 'true') && (needs.plan.outputs.run != 'false' || needs.plan.outputs.borrador == 'true') }}
     name: Compare against committed baselines
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
+      - name: Borrador sin CI pesada
+        if: needs.plan.outputs.borrador == 'true'
+        run: |
+          echo 'PR en borrador: la CI pesada espera a `gh pr ready` (ADR 0008 F2). Este check falla a propósito para que nada se fusione sin ella.'
+          exit 1
+
       - name: Checkout
         uses: actions/checkout@v7
         with:

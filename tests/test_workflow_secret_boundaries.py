@@ -22,7 +22,11 @@ MODEL_USES = re.compile(r"(anthropics/claude-code|anthropics/claude-code-action|
 MODEL_SECRET = re.compile(r"(ANTHROPIC|CLAUDE|OPENAI)", re.I)
 # Escrituras permitidas en pull_request, con motivo. Sin entradas muertas (test_allowlist_has_no_dead_entries).
 # codeql.yml ya no corre en pull_request (ADR 0005), así que no hace falta ninguna excepción.
-WRITE_ALLOWED: dict = {}
+WRITE_ALLOWED: dict = {
+    # ADR 0008 F1: con la puerta en verde, este job (sin checkout ni código de la PR, solo `gh workflow run` sobre main)
+    # lanza el controlador por workflow_dispatch; la API lo exige con `actions: write`. workflow_run está vetado.
+    ("required-merge-gate.yml", "disparar-controlador:actions"): "dispara merge-controller.yml en main",
+}
 
 
 def load(path):

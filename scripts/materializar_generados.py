@@ -7,6 +7,7 @@ las fichas nuevas antes de los builders que leen `git ls-files` (site-shell, Pag
     python scripts/materializar_generados.py --check    # solo comprueba que lo versionado está al día
     python scripts/materializar_generados.py --solo-construir   # CI (.github/actions/materializar): sin comprobar
     python scripts/materializar_generados.py --asegurar   # antes de una suite: construye solo si hace falta
+    python scripts/materializar_generados.py --asegurar-dia   # refresco social: como mucho una vez por día de Madrid
 """
 from __future__ import annotations
 
@@ -24,12 +25,13 @@ ROOT = Path(__file__).resolve().parents[1]
 # Salidas de los builders. Los datos (data/**, assets/reading-covers/**) NO están aquí: un conflicto en ellos es real.
 GENERADOS = (
     'pagefind/*', 'recomendaciones/*.html', 'editoriales/*.html', 'editoriales-sitemap.xml', 'sitemap*.xml',
-    'assets/page-order.generated.js', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt', 'recomendaciones/llms/*',
-    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
+    'assets/page-order.generated.js', 'recomendaciones/page-order/*', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt', 'recomendaciones/llms/*',
+    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/bot-books.json', 'recomendaciones/bot-books/*', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
 )
 # Hasta aquí se crean rutas nuevas; los siguientes leen `git ls-files` y necesitan verlas registradas.
 CREAN_RUTAS = (
     ('build-reading-catalogue.py',),
+    ('build-bot-index.py',),
     ('build-editoriales.py', '--data', 'data/editoriales.json', '--output', '.'),
     ('build-page-order.py',),
 )
@@ -39,7 +41,7 @@ INDEXAN = (
     ('build-pagefind-index.py',),
 )
 BUILDERS = CREAN_RUTAS + INDEXAN
-CHECKS = ('build-reading-catalogue.py', 'build-page-order.py', 'build-site-shell.py', 'build-sitemap.py',
+CHECKS = ('build-reading-catalogue.py', 'build-bot-index.py', 'build-page-order.py', 'build-site-shell.py', 'build-sitemap.py',
           'build-pagefind-index.py')
 RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 # Entradas de los builders: la misma lista que la clave de caché de .github/actions/materializar (lo comprueba un test).
@@ -49,12 +51,13 @@ RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py', 'scripts/check-copy-tildes.py',
            'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/portada_provisional.py', 'scripts/huella_assets.py', 'scripts/reading_author_links.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
-           'scripts/author_names.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
+           'scripts/author_names.py', 'scripts/fecha_es.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
            'scripts/editoriales_wikidata.py', 'scripts/reading_taxonomy.py', 'scripts/reading_titles.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
            'scripts/templates/**',
            '**/*.html.tmpl', '**/*.html')
 TESTIGO = 'assets/page-order.generated.js'   # si está versionado, lo generado sigue en git (antes del corte)
 HUELLA = Path('.local') / 'materializado.huella'
+HUELLA_DIA = Path('.local') / 'materializado.dia'   # --asegurar-dia: día de Madrid de la última materialización
 
 
 # Páginas escritas a mano dentro de carpetas generadas: son fuente y se versionan (.gitignore las niega con `!`).
@@ -185,6 +188,30 @@ def asegurar(root: Path = ROOT) -> bool:
     return True
 
 
+def asegurar_del_dia(root: Path = ROOT) -> bool:
+    """Como asegurar(), pero construye como mucho una vez por día de Madrid; devuelve si construyó.
+
+    Para consumidores que solo necesitan que las fichas existan en disco, no que reflejen el último commit de main:
+    el refresco social (cada 6 h, `reset --hard origin/main` antes) solo materializa para que los pines de RRSS
+    encuentren `recomendaciones/libros/*/index.html`. Con la huella completa, cualquier cambio en data/** de main
+    (varios al día) disparaba la cadena entera: ~3,2 GB de RAM y ~20 min por refresco. Su commit es un clon aparte que
+    solo toca redes-sociales/social-metrics.json y no pasa por ninguna puerta de generados.
+    """
+    if versionado(root):
+        return False
+    import site_clock
+    hoy, marca = site_clock.site_today().isoformat(), root / HUELLA_DIA
+    if (root / TESTIGO).exists() and marca.exists() and marca.read_text(encoding='utf-8').strip() == hoy:
+        return False
+    try:
+        return asegurar(root)   # misma huella que la última construcción: tampoco repite el primer refresco del día
+    finally:
+        # También si la cadena falla: el 15-16/12 fallaba en un paso posterior a las fichas (que sí quedaban en disco)
+        # y, sin marca, cada refresco volvía a pagar ~20 min y 3,2 GB para fallar igual. El fallo sigue saliendo (rc≠0).
+        marca.parent.mkdir(parents=True, exist_ok=True)
+        marca.write_text(hoy, encoding='utf-8')
+
+
 def comprobar(root: Path = ROOT, assets: bool = True) -> None:
     for script in CHECKS:
         _py(root, script, '--check')
@@ -208,6 +235,9 @@ def main(argv: list[str]) -> int:
         if salida:
             with open(salida, 'a', encoding='utf-8') as f:
                 f.write(f'huella={h}' + chr(10))
+        return 0
+    if '--asegurar-dia' in argv:
+        asegurar_del_dia()
         return 0
     if '--asegurar' in argv:
         _a_github_output('construido', asegurar())   # la acción solo guarda caché si de verdad construyó

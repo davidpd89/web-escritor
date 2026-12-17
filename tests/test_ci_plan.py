@@ -30,6 +30,21 @@ class Plan(unittest.TestCase):
             r = plan(suite, ['docs/x.md', 'scripts/reading_algo.py', 'tests/test_x.py'])
             self.assertFalse(r['run'], suite)
 
+    def test_herramientas_de_agentes_y_qa_python_no_arrancan_ninguna_suite(self):
+        # Medido el 16/12: 4 de las últimas 30 PR de trabajadores solo tocaban esto y arrancaban reflow y contenidos.
+        for files in (['config/lecciones/x.json'], ['qa/seo_tecnico_recorrido.py'], ['.claude/skills/x/SKILL.md'],
+                      ['config/lecciones/x.json', 'qa/a.py', 'tests/test_a.py', 'docs/x.md']):
+            for suite in ('reflow', 'pa11y', 'lighthouse', 'visual'):
+                self.assertFalse(plan(suite, files)['run'], (suite, files))
+            r = indices(files)
+            self.assertEqual((r['grupos'], sorted(r['omitidos'])), (['general'], ['catalogo', 'paginas']), files)
+
+    def test_config_que_alimenta_al_sitio_sigue_ejecutando(self):
+        self.assertTrue(plan('reflow', ['config/reading-moods.json'])['run'])
+        self.assertTrue(plan('reflow', ['config/lecciones/x.json', 'assets/styles.css'])['run'])
+        self.assertIn('catalogo', indices(['config/reading-moods.json'])['grupos'])
+        self.assertIn('catalogo', indices(['config/lecciones/x.json', 'data/content-registry.json'])['grupos'])
+
     def test_el_propio_plan_ejecuta_todo(self):
         for suite in ('reflow', 'pa11y', 'lighthouse', 'visual'):
             self.assertTrue(plan(suite, ['scripts/ci_plan.py'])['run'], suite)
@@ -270,13 +285,13 @@ class Workflows(unittest.TestCase):
 
     def test_el_plan_solo_descarga_scripts_y_usa_la_copia_de_la_base(self):
         plan_wf = yaml.safe_load((ROOT / '.github/workflows/ci-plan.yml').read_text(encoding='utf-8'))
-        pasos = plan_wf['jobs']['plan']['steps']
+        pasos = [p for p in plan_wf['jobs']['plan']['steps'] if p.get('id') != 'borrador']  # ADR 0008 F2
         checkout = pasos[0]['with']
         self.assertEqual((checkout['filter'], checkout['sparse-checkout'], checkout['fetch-depth']), ('blob:none', 'scripts', 0))
         self.assertIn('git archive "${BASE_SHA:-origin/main}" scripts', pasos[1]['run'])
         salidas = set(plan_wf[True]['workflow_call']['outputs'])  # yaml lee la clave `on` como True
         self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget', 'force', 'routes', 'grupos',
-                                   'omitidos'})
+                                   'omitidos', 'borrador'})
         # La PR que estrena una suite se planifica con la base, que aún no la conoce (rc 2): suite completa, no rojo.
         self.assertIn('[ "$rc" -eq 2 ] || exit "$rc"', pasos[1]['run'])
 
