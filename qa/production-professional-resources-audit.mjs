@@ -28,7 +28,7 @@ async function retry(route){let last,e;for(let i=0;i<4;i++){try{last=await get(r
 async function exact(route,file,isJson=false){const r=await retry(route);assert.equal(r.status,200,route);if(isJson)assert.deepEqual(JSON.parse(r.body),JSON.parse(expectedPublished(read(file))),route);else assert.equal(norm(r.body),norm(expectedPublished(read(file),{html:/\.html$/.test(file)})),route);return r}
 async function pool(xs,n,fn){let i=0;await Promise.all(Array.from({length:n},async()=>{while(i<xs.length){const x=xs[i++];await fn(x)}}))}
 
-if(SHA)await assertProductionRelease({origin:ORIGIN,sha:SHA,label:'professional-resources',attempts:8,delayMs:3000});
+if(SHA)await assertProductionRelease({origin:ORIGIN,sha:SHA,label:'professional-resources'});
 
 // Press-media contract: production must serve the exact prensa source from the
 // audited release, and every high-resolution media request must use the single

@@ -2,11 +2,13 @@
 
 Usa datos y plantillas reales. No abre el navegador ni consulta ChatGPT.
 """
+import collections
 import copy
 import os
 import importlib.util
 import itertools
 import json
+import shutil
 import tempfile
 import unittest
 from unittest import mock
@@ -32,6 +34,8 @@ builder = texts.catalogue
 
 
 class ReadingTextsTest(unittest.TestCase):
+    _sweep = None
+
     @classmethod
     def setUpClass(cls):
         cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
@@ -40,6 +44,7 @@ class ReadingTextsTest(unittest.TestCase):
         # (pending() y tres tests): 32 min de puerta. Es determinista para los mismos datos: se calcula una vez por
         # libro y se entrega una copia, para que ningún test cambie lo que ve el siguiente.
         real, memo = texts.payload, {}
+        cls.real_payload = real
 
         def payload(data, b):
             if data is not cls.data:
@@ -51,6 +56,10 @@ class ReadingTextsTest(unittest.TestCase):
         patcher = mock.patch.object(texts, 'payload', payload)
         patcher.start()
         cls.addClassCleanup(patcher.stop)
+        # Muestra fija y repartida (~400 libros, por id): donde la regla es por libro y no del catálogo entero, basta
+        # esta muestra con los afines reales (lección qa-no-escala: recorrer los ~26.000 costaba minutos y crecía con cada carga).
+        by_id = sorted(texts.published(cls.data), key=lambda b: b['id'])
+        cls.sample = by_id[::max(1, len(by_id) // 400)]
         cls.book = next(b for b in texts.published(cls.data)
                         if {'encaje_documentado', 'lecturas_afines'} <= {m['modulo'] for m in texts.payload(cls.data, b)['modulos_permitidos']})
         cls.payload = texts.payload(cls.data, cls.book)
@@ -67,6 +76,19 @@ class ReadingTextsTest(unittest.TestCase):
         ]
         cls.good = {'id': cls.book['id'], 'bloques': [cls.block, *cls.others]}
 
+    @classmethod
+    def sweep(cls):
+        """(libro, payload) de TODO el catálogo publicado, sin afines, calculado una vez para los tests que lo recorren.
+
+        Los afines son lo caro del payload (~14 ms por libro, ~6 min con 26.000 libros) y salen del resto del catálogo, no
+        del libro: lo que se comprueba aquí (familia, módulos que dependen del propio libro) no los usa. Con afines se
+        comprueba la muestra fija (cls.sample) y su contrato lo cubre el test de afines. Se llama a la función real, no a
+        la memoizada: así este payload sin afines no se cuela en los tests que sí los necesitan."""
+        if cls._sweep is None:
+            with mock.patch.object(texts, 'affine_books', return_value=[]):
+                cls._sweep = [(b, cls.real_payload(cls.data, b)) for b in texts.published(cls.data)]
+        return cls._sweep
+
     def check(self, **changes):
         block = copy.deepcopy(self.block)
         block.update(changes)
@@ -77,7 +99,10 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(texts.family({'infantil', 'cocina'}, 'x' * 300), 'infantil')
         self.assertEqual(texts.family({'fantasia'}, 'x' * 300), 'narrativa')
         self.assertEqual(texts.family({'fantasia'}, 'breve'), 'residual')
-        for b in texts.published(self.data):
+        for b, p in self.sweep():
+            for m in p['modulos_permitidos']:
+                self.assertIn(p['familia'], texts.MODULES[m['modulo']][0], b['id'])
+        for b in self.sample:  # con afines reales (incluye «lecturas_afines»)
             p = texts.payload(self.data, b)
             for m in p['modulos_permitidos']:
                 self.assertIn(p['familia'], texts.MODULES[m['modulo']][0], b['id'])
@@ -86,8 +111,8 @@ class ReadingTextsTest(unittest.TestCase):
         # Solo lo que depende del libro: «lecturas_afines» sale del resto del catálogo y aparece o desaparece cuando
         # crece (una etiqueta deja de ser rara). Exigir 2 módulos contándolo paraba cargas enteras por un libro que no
         # había cambiado; el generador ya escribe min(MIN_BLOCKS, módulos) bloques.
-        for b in texts.published(self.data):
-            mods = {m['modulo'] for m in texts.payload(self.data, b)['modulos_permitidos']}
+        for b, p in self.sweep():
+            mods = {m['modulo'] for m in p['modulos_permitidos']}
             self.assertIn('para_quien', mods, b['id'])
 
     def test_a_book_left_with_only_its_own_module_keeps_its_published_text(self):
@@ -106,12 +131,17 @@ class ReadingTextsTest(unittest.TestCase):
         class Stop(Exception):
             pass
 
+        # El catálogo (~70 MB) se serializa una vez y cada llamada a publish() lo copia: serializarlo dos veces era la mitad del test.
+        shared = tempfile.TemporaryDirectory()
+        self.addCleanup(shared.cleanup)
+        texts.write_json(Path(shared.name, 'reading-catalogue.json'), self.data)
+
         def publish(p):
             with tempfile.TemporaryDirectory() as tmp:
                 out, tree = Path(tmp, 'out'), Path(tmp, 'tree')
                 (tree / 'data').mkdir(parents=True)
                 out.mkdir()
-                texts.write_json(tree / 'data/reading-catalogue.json', self.data)
+                shutil.copyfile(Path(shared.name, 'reading-catalogue.json'), tree / 'data/reading-catalogue.json')
                 texts.write_json(out / (self.book['id'] + '.json'), record)
                 publisher = mock.Mock()
                 publisher.publication.gh.return_value = '[]'
@@ -517,10 +547,9 @@ class ReadingTextsTest(unittest.TestCase):
     def test_affines_share_audience_and_are_described_by_content_not_labels(self):
         """Afines del mismo público y descritos por su sinopsis: así el texto compara libros, no etiquetas del menú."""
         compared = 0
-        # Muestra fija y repartida (~400 libros): recorrer el catálogo entero tardaba 65 s y crecía con cada carga
-        # (lección qa-no-escala); la regla es por libro, así que la muestra la cubre igual.
-        published = sorted(texts.published(self.data), key=lambda b: b['id'])
-        for b in published[::max(1, len(published) // 400)]:
+        # Muestra fija y repartida (~400 libros, cls.sample): recorrer el catálogo entero tardaba 65 s y crecía con cada
+        # carga (lección qa-no-escala); la regla es por libro, así que la muestra la cubre igual.
+        for b in self.sample:
             cats = {c['id'] for c in builder.categories(self.data, b)}
             for x, _ in texts.affine_books(self.data, b, cats):
                 if set(x['autores']) & set(b['autores']):
@@ -549,11 +578,16 @@ class ReadingTextsTest(unittest.TestCase):
         builder.OWN_TEXTS[self.book['id']] = {'id': self.book['id'], 'bloques': self.check()[0]}
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         affine = next(b for b in self.data['libros'] if b['id'] == self.payload['afines_ids'][self.affine])
+        # El carrusel «También te puede interesar» y el «Si te gusta…» salen de related_reciprocal, que recalcula los
+        # relacionados de los ~26.000 libros (700 s la primera vez, solo para una ficha). Esta prueba es del orden de los
+        # módulos propios y de los enlaces a afines, no de los relacionados: su contrato está en test_reading_related_books.py.
+        sin_relacionados = collections.defaultdict(lambda: ([], (frozenset(), {}, set())))
         try:
-            page = builder.render_book(self.data, self.book, template)
-            gone = copy.deepcopy(self.data)
-            next(b for b in gone['libros'] if b['id'] == affine['id'])['estado'] = 'retirado'
-            without = builder.render_book(gone, self.book, template)
+            with mock.patch.object(builder, 'related_reciprocal', return_value=sin_relacionados):
+                page = builder.render_book(self.data, self.book, template)
+                gone = copy.deepcopy(self.data)
+                next(b for b in gone['libros'] if b['id'] == affine['id'])['estado'] = 'retirado'
+                without = builder.render_book(gone, self.book, template)
         finally:
             builder.OWN_TEXTS.clear()
         self.assertLess(page.index('Antes de elegir este libro'), page.index('Sinopsis de la editorial'))

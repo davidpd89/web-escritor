@@ -118,6 +118,21 @@ def unify_variants(catalogue, authors):
     return changed
 
 
+def rename_in_descriptions(catalogue, changed):
+    """La descripción breve generada repite la firma («Unholy Blood 01, de Lim Lina»): al cambiar la grafía de una
+    persona, cambia también ahí. Solo cuando la firma se sustituye una a una (no al partir «A / B» en dos)."""
+    books = {b['id']: b for b in catalogue['libros']}
+    for ident, old, new in changed:
+        book = books[ident]
+        text = book.get('descripcion_breve')
+        if not text or len(old) != len(new):
+            continue
+        for before, after in zip(old, new):
+            if before != after:
+                text = text.replace(before, after)
+        book['descripcion_breve'] = text
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
@@ -151,6 +166,7 @@ def main():
     if not changed:
         print('Nada que normalizar')
         return 0
+    rename_in_descriptions(catalogue, changed)
     used = {name for book in catalogue['libros'] for name in book['autores']}
     # Solo se retiran las fichas que este cambio deja sin libros; una huérfana por otra causa (libros en cuarentena)
     # no se toca: su ficha vuelve a servir cuando el libro se libera.

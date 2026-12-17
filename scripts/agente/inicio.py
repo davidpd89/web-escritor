@@ -7,9 +7,11 @@ no una memoria. ADR: docs/decisiones/0001-metodo-de-trabajo.md.
 
     python scripts/agente/inicio.py            # lo mismo que ve el agente al empezar
 """
-import json
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lecciones_loader import cargar  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[2]
 MAX_PENDIENTES = 12
@@ -37,9 +39,9 @@ def decisiones():
 
 def lecciones_manuales():
     try:
-        datos = json.loads((RAIZ / 'config' / 'lecciones.json').read_text(encoding='utf-8'))
+        datos = cargar(RAIZ)
     except (OSError, ValueError):
-        return ['- (config/lecciones.json no se pudo leer)']
+        return ['- (config/lecciones/ no se pudo leer)']
     return [f"- {l['id']}: {l['invariante']}" for l in datos['lecciones'] if l['estado'] == 'revision-manual']
 
 
@@ -62,7 +64,7 @@ def informe():
     partes = ['## Método (docs/decisiones/0001-metodo-de-trabajo.md)',
               'Antes de arreglar: skill /causa-raiz. Antes de cambiar arquitectura: /cambio-arquitectura (rondas GPT + ADR).',
               'Para juntar PR: /integrar-lote. Una lección solo está cerrada si un control automático la detecta '
-              '(config/lecciones.json); guarda.py bloquea las órdenes ya registradas.']
+              '(config/lecciones/); guarda.py bloquea las órdenes ya registradas.']
     for cabecera, filas in (('Decisiones (ADR)', decisiones()), ('Lecciones sin control automático', lecciones_manuales()),
                             ('Pendientes abiertos', pendientes()), ('Skills del repo', [', '.join(skills())])):
         if filas and any(filas):

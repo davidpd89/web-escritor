@@ -25,10 +25,12 @@ from __future__ import annotations
 import json
 import re
 import sys
+import unicodedata
 from datetime import date, timedelta
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable, Optional
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
@@ -375,6 +377,84 @@ def titulos_repetidos(titulos):
     return {i: f'título repetido: {t}' for i, t in titulos.items() if veces[t] > 1}
 
 
+# --- sinopsis larga repetida en libros de autores distintos (16/12/2026) -------------------------------------------
+# La fuente (todostuslibros) sirvió el texto de OTRA obra bajo el ISBN de un libro: «La nobleza de las flores 21»
+# (isbn-9791388495380) con la sinopsis de «Hirayasumi 10», «Old knight, new post 1» (isbn-9791387593391) con la de
+# «Persona 5 vol. 2». Ediciones y series del mismo autor repiten sinopsis con razón; autores distintos, no.
+SINOPSIS_REPETIDA_MINIMO = 200   # caracteres: una sinopsis larga; un rótulo genérico corto no prueba nada
+CAMPOS_DE_SINOPSIS = ('sinopsis_completa', 'sinopsis_breve', 'sinopsis_fuente_url', 'sinopsis_tipo')
+_SIN_VALOR = frozenset('del los las con por para una que the and von van der den vol volumen tomo'.split())
+
+
+def _palabras(texto):
+    """Palabras de 3+ letras o cifras, sin tildes ni mayúsculas, sin partículas (apellidos y títulos comparables)."""
+    plano = unicodedata.normalize('NFKD', str(texto or '')).encode('ascii', 'ignore').decode().lower()
+    return {p for p in re.findall(r'[a-z0-9]+', plano) if len(p) >= 3 and not p.isdigit() and p not in _SIN_VALOR}
+
+
+def _fuente_coherente(book):
+    """True si la URL de la sinopsis nombra la obra del libro (≥ la mitad de las palabras de su título): quien la
+    firma es su dueño. «hirayasumi-vol-10» bajo «La nobleza de las flores» no lo es."""
+    titulo = _palabras(book.get('titulo'))
+    ruta = urlsplit(book.get('sinopsis_fuente_url') or '').path
+    return bool(titulo) and len(titulo & _palabras(ruta)) * 2 >= len(titulo)
+
+
+def _por_autoria(libros):
+    """Agrupa libros en obras de un mismo autor: dos libros son del mismo autor si comparten una palabra de firma."""
+    padres = list(range(len(libros)))
+
+    def raiz(i):
+        while padres[i] != i:
+            padres[i] = padres[padres[i]]
+            i = padres[i]
+        return i
+    dueno = {}
+    for i, libro in enumerate(libros):
+        for palabra in set().union(*(_palabras(a) for a in libro.get('autores') or [''])):
+            padres[raiz(i)] = raiz(dueno.setdefault(palabra, i))
+    grupos = {}
+    for i, libro in enumerate(libros):
+        grupos.setdefault(raiz(i), []).append(libro)
+    return list(grupos.values())
+
+
+def sinopsis_repetida_entre_autores(libros):
+    """{id: motivo} de los libros publicados cuya sinopsis larga es la de otra obra de otro autor y no es suya.
+    Si una sola autoría firma la sinopsis (su URL nombra su título) conserva el texto y se acusa a las demás; si
+    ninguna lo prueba (o varias) no hay dueño demostrable y se acusa a todas. Mismo detector que el contrato."""
+    por_texto = {}
+    for libro in libros:
+        texto = ' '.join(str(libro.get('sinopsis_completa') or '').split()).casefold()
+        if libro.get('estado') == 'publicado' and len(texto) >= SINOPSIS_REPETIDA_MINIMO and _palabras(' '.join(libro.get('autores') or [])):
+            por_texto.setdefault(texto, []).append(libro)
+    acusados = {}
+    for grupo in por_texto.values():
+        obras = _por_autoria(grupo) if len(grupo) > 1 else []
+        if len(obras) < 2:
+            continue
+        duenas = [o for o in obras if any(_fuente_coherente(b) for b in o)]
+        for obra in obras:
+            if len(duenas) == 1 and obra is duenas[0]:
+                continue
+            for libro in obra:
+                otros = sorted(b['id'] for b in grupo if all(b is not x for x in obra))
+                acusados[libro['id']] = f'sinopsis repetida en otra obra de otro autor ({", ".join(otros)})'
+    return acusados
+
+
+def repara_sinopsis_repetida(libros, ctx=None):
+    """Retira del libro acusado la sinopsis que no es suya (los cuatro campos van juntos: procedencia incluida) y lo
+    publica sin ella; la auditoría de Amazon vuelve a pedirla. Devuelve los libros reparados."""
+    acusados = sinopsis_repetida_entre_autores(libros)
+    reparados = 0
+    for libro in libros:
+        if libro.get('id') in acusados and libro.get('estado') == 'publicado':
+            quitados = [libro.pop(campo, None) for campo in CAMPOS_DE_SINOPSIS]
+            reparados += any(q is not None for q in quitados)
+    return reparados
+
+
 REGLAS = {
     'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'precios': Regla('precios', detecta_precios, repara_precios),
@@ -404,10 +484,13 @@ REGLAS = {
 REGLAS_DE_LOTE = {
     'titulo_unico': 'scripts/build-reading-catalogue.py: book_title/title_siblings (cola «Autor y otros» común a firmas '
                     'distintas con el mismo primer autor); detector: titulos_repetidos',
+    'sinopsis_repetida': 'scripts/reparar_en_origen.py: sinopsis_repetida_entre_autores (detector, el mismo del contrato '
+                         'tests/test_sinopsis_repetida_smoke.py) y repara_sinopsis_repetida (retira la sinopsis que no es suya)',
 }
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
 FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
-                        'test_basura_fuente_smoke': 'basura_fuente'}
+                        'test_basura_fuente_smoke': 'basura_fuente',
+                        'test_sinopsis_repetida_smoke': 'sinopsis_repetida'}
 
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.
@@ -466,6 +549,8 @@ def reparar(libros, previos=None, recuperadores=()):
         for regla in REGLAS.values():
             if regla.repara and regla.detecta(libro) and regla.repara(libro, contexto):
                 cuenta[regla.id] = cuenta.get(regla.id, 0) + 1
+    if reparados := repara_sinopsis_repetida(libros):   # regla de lote: mira la sinopsis frente a las de todo el catálogo
+        cuenta['sinopsis_repetida'] = reparados
     return cuenta
 
 
