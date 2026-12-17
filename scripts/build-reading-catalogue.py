@@ -25,6 +25,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
+from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX
 from reading_intake_core import strip_shouting, decode_text_entities
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
@@ -1476,7 +1477,7 @@ def load_publisher_records(path):
     for p in payload['editoriales']:
         require(set(p) == {'slug', 'nombre', 'grupo', 'fuentes', 'fecha_verificacion'}, 'Campos de sello inválidos')
         require(SLUG.fullmatch(p['slug']) and p['slug'] not in slugs and p['nombre'].casefold() not in names, 'Sello duplicado o slug inválido')
-        require(2 <= len(p['nombre']) <= 60 and 2 <= len(p['grupo']) <= 80, 'Nombre o grupo de sello inválido')
+        require(2 <= len(p['nombre']) <= PUBLISHER_NAME_MAX and 2 <= len(p['grupo']) <= 80, 'Nombre o grupo de sello inválido')
         day(p['fecha_verificacion'], 'sello verificado')
         require(p['fuentes'] and all(set(s) == {'titulo', 'url'} and s['titulo'] and https(s['url']) for s in p['fuentes']), 'Sello sin fuentes')
         slugs.add(p['slug']); names.add(p['nombre'].casefold())
