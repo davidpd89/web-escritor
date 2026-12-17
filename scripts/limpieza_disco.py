@@ -12,8 +12,12 @@ Norma: nadie borra a mano. Esta orden corre sola (tarea de Windows, `--instalar`
    está MERGED/CLOSED, sin cambios sin commit ni proceso que los use, y los restos que `worktree remove` deja;
 2. borra en `%TEMP%` lo temporal con más de `--horas` sin tocar y que ningún proceso vivo menciona en su línea
    de órdenes (un perfil de navegador en uso nunca se toca, sea cual sea su edad);
-3. avisa (código 2) si el disco queda por debajo de `--minimo-gb` libres.
+3. quita versiones viejas de cachés regenerables (`~/.cache/puppeteer`, `~/.cache/codex-runtimes`: todas menos la
+   más reciente, con más de `--horas-cache` sin tocar y sin proceso que las use) y, con el disco justo, vacía la caché
+   de npm. `C:/tmp` solo se lista (`revisar`): es un cajón compartido y no hay forma de saber qué es regenerable;
+4. avisa (código 2) si el disco queda por debajo de `--minimo-gb` libres.
 
+  python scripts/limpieza_disco.py --simulacro     # lista lo que borraría (también sin --borrar), no borra nada
   python scripts/limpieza_disco.py                 # informe, no borra nada
   python scripts/limpieza_disco.py --borrar        # limpia
   python scripts/limpieza_disco.py --instalar      # crea/actualiza la tarea programada (cada 3 h)
@@ -41,6 +45,11 @@ TAREA = 'web-escritor limpieza disco'
 # Solo lo que crean herramientas de forma desechable. Nunca perfiles con nombre propio (edge-mini-9263, .qa-edge-*)
 # ni la carpeta de la sesión de Claude en curso (va por proceso vivo y por edad).
 PATRONES = ('scoped_dir*', 'tmp*', 'ph-*', 'pt[0-9]*', 'playwright*', '*.tmp', 'pytest-of-*', 'chrome_*')
+# Cachés regenerables bajo el HOME: cada hijo es una herramienta y dentro, una carpeta por versión (puppeteer/chrome/win64-X).
+# Se conserva siempre la más reciente de cada carpeta.
+CACHES_VERSIONADAS = ('.cache/puppeteer/chrome', '.cache/puppeteer/chrome-headless-shell', '.cache/codex-runtimes')
+HORAS_CACHE = 24 * 14
+AVISO_GB = 10  # el pulso (config/pulso.json, comprobación `disco`) avisa al móvil por debajo de esto
 PATRONES_CLAUDE = ('*',)  # dentro de %TEMP%/claude/<proyecto>/: carpetas de sesión
 
 
@@ -98,6 +107,44 @@ def candidatos(temp: Path, horas: float, procesos: str | None, ahora: float | No
     return res
 
 
+def caches_viejas(home: Path, horas: float, procesos: str | None, ahora: float | None = None) -> list[Path]:
+    """Versiones de caché sin tocar en `horas`, salvo la más reciente de cada carpeta y las que un proceso menciona."""
+    limite = (ahora or time.time()) - horas * 3600
+    res = []
+    if not procesos:
+        return res  # sin lista de procesos no se sabe qué está en uso
+    for rel in CACHES_VERSIONADAS:
+        base = home / rel
+        if not base.is_dir():
+            continue
+        hijos = sorted((d for d in base.iterdir() if d.is_dir()), key=ultima_escritura, reverse=True)
+        for d in hijos[1:]:  # la más reciente queda siempre
+            if str(d).lower().replace(os.sep, '/') in procesos.replace(os.sep, '/'):
+                continue
+            if ultima_escritura(d) <= limite:
+                res.append(d)
+    return res
+
+
+def cache_npm() -> Path | None:
+    base = os.environ.get('LOCALAPPDATA')
+    ruta = Path(base) / 'npm-cache' / '_cacache' if base else None
+    return ruta if ruta and ruta.is_dir() else None
+
+
+def a_revisar_en_tmp(tmp: Path, dias: float = 30, minimo: int = 100_000_000) -> list[tuple[Path, int]]:
+    """Entradas grandes y viejas de C:/tmp: solo se informan, nunca se borran."""
+    limite = time.time() - dias * 86400
+    res = []
+    for p in (tmp.iterdir() if tmp.is_dir() else []):
+        try:
+            if p.stat().st_mtime <= limite and (n := tamano(p)) >= minimo:
+                res.append((p, n))
+        except OSError:
+            continue
+    return res
+
+
 def tamano(path: Path) -> int:
     if path.is_file():
         return path.stat().st_size
@@ -136,7 +183,7 @@ def ruta_de_log(valor: str) -> Path | None:
 def instalar() -> int:
     """Copia los dos scripts fuera del repo (un worktree se borra al fusionar) y programa la tarea cada 3 h."""
     COPIA.mkdir(parents=True, exist_ok=True)
-    for name in ('limpieza_disco.py', 'worktrees.py'):
+    for name in ('limpieza_disco.py', 'worktrees.py', 'gh_listas.py'):
         shutil.copy2(Path(__file__).with_name(name), COPIA / name)
     repo = Path(subprocess.run(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'], cwd=ROOT,
                                capture_output=True, text=True, check=True, **SIN_VENTANA).stdout.strip()).parent
@@ -155,11 +202,15 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('--borrar', action='store_true')
     p.add_argument('--instalar', action='store_true')
+    p.add_argument('--simulacro', action='store_true', help='lista lo que borraría y no borra nada')
     p.add_argument('--horas', type=float, default=float(os.environ.get('LIMPIEZA_HORAS', 24)))
     p.add_argument('--minimo-gb', type=float, default=float(os.environ.get('LIMPIEZA_MINIMO_GB', 25)))
+    p.add_argument('--horas-cache', type=float, default=HORAS_CACHE)
     p.add_argument('--sin-worktrees', action='store_true')
     p.add_argument('--log', help='añadir la salida a este fichero (la tarea corre con pythonw, sin consola)')
     a = p.parse_args(argv)
+    if a.simulacro and a.borrar:
+        p.error('--simulacro y --borrar son excluyentes')
     if a.log:
         log = ruta_de_log(a.log)
         if log is None:
@@ -179,9 +230,23 @@ def main(argv: list[str] | None = None) -> int:
         cmd += [x for d in hermanos for x in ('--repo', str(d))]
         subprocess.run(cmd, cwd=ROOT, env={**os.environ, 'WEB_ESCRITOR_REPO': str(ROOT), 'PYTHONIOENCODING': 'utf-8'},
                        stdout=sys.stdout, stderr=sys.stderr, **SIN_VENTANA)
+    procesos = lineas_de_procesos()
+    cachelib = 0
+    for path in caches_viejas(Path.home(), a.horas_cache, procesos):
+        size = tamano(path)
+        print(f"{'borro' if a.borrar else 'borraría'} caché {path} ({size / 1e9:.1f} GB)")
+        if not a.borrar or borrar(path):
+            cachelib += size
+    if shutil.disk_usage(ROOT).free / 1e9 < a.minimo_gb and (npm := cache_npm()):
+        size = tamano(npm)
+        print(f"{'borro' if a.borrar else 'borraría'} caché npm {npm} ({size / 1e9:.1f} GB)")
+        if not a.borrar or borrar(npm):
+            cachelib += size
+    for path, size in a_revisar_en_tmp(Path(os.environ.get('LIMPIEZA_TMP_REVISAR', 'C:/tmp'))):
+        print(f'revisar a mano (no se borra) {path} ({size / 1e9:.1f} GB)')
     temp = Path(tempfile.gettempdir())  # la Temp del usuario (TEMP/TMPDIR), no una ruta fija compartida
     liberado = 0
-    for path in candidatos(temp, a.horas, lineas_de_procesos()):
+    for path in candidatos(temp, a.horas, procesos):
         size = tamano(path)
         if a.borrar and not borrar(path):
             continue
@@ -189,7 +254,7 @@ def main(argv: list[str] | None = None) -> int:
     libre = shutil.disk_usage(ROOT).free / 1e9
     verbo = 'liberados' if a.borrar else 'liberables (--borrar)'
     print(time.strftime('%Y-%m-%d %H:%M'), end=' ')
-    print(f'%TEMP%: {liberado / 1e9:.1f} GB {verbo}; libres en disco: {libre:.1f} GB')
+    print(f'cachés: {cachelib / 1e9:.1f} GB {verbo}; %TEMP%: {liberado / 1e9:.1f} GB {verbo}; libres en disco: {libre:.1f} GB')
     if libre < a.minimo_gb:
         print(f'AVISO: menos de {a.minimo_gb:.0f} GB libres')
         return 2

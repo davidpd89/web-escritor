@@ -55,8 +55,9 @@ class ClasificacionDelContrato(unittest.TestCase):
         for contrato, regla in {**origen.CONTRATOS, **origen.FAMILIAS, **origen.FAMILIAS_ESPECIFICAS}.items():
             if regla is None:
                 continue
-            self.assertIn(regla, origen.REGLAS, contrato)
-            self.assertIsNotNone(origen.REGLAS[regla].repara, f'{contrato}: regla reparable sin reparador')
+            self.assertTrue(regla in origen.REGLAS or regla in origen.REGLAS_DE_LOTE, contrato)
+            if regla in origen.REGLAS:
+                self.assertIsNotNone(origen.REGLAS[regla].repara, f'{contrato}: regla reparable sin reparador')
 
     def test_toda_regla_sin_reparador_dice_por_que(self):
         for regla in origen.REGLAS.values():
@@ -321,6 +322,70 @@ class BasuraDeLaFuente(unittest.TestCase):
 
     def test_nunca_deja_un_titulo_en_blanco(self):
         self.assertEqual(origen.sin_basura_de_fuente('#REF!'), '#REF!')
+
+
+class SinopsisRepetidaEntreAutores(unittest.TestCase):
+    """Regla de lote (16/12/2026): la fuente sirvió la sinopsis de otra obra bajo el ISBN de un libro."""
+    HIRAYASUMI = ('Hiroto es un hombre de unos treinta años y Natsumi, estudiante de Bellas Artes, es su prima. La vida en la casa '
+                  'unifamiliar entra en un invierno de decisiones. Hiroto anuncia que antes de que termine el año encontrará aquello '
+                  'que realmente quiere hacer. Sin embargo, llega noviembre y sigue sin dar ningún paso. Décimo tomo en el que, '
+                  'mientras luchan contra el frío del invierno, cada uno va encontrando su respuesta. SEINEN')
+    PERSONA = ('Los Ladrones fantasma de corazones son una banda envuelta en misterio que se dedica a despertar a los adultos malvados '
+               'y que llama la atención de toda la capital. ¿Quiénes serán en realidad?... Pues alumnos de instituto normales y '
+               'corrientes que van acompañados por un gato negro, ni más ni menos! El líder de los Ladrones fantasma, Ren Amamiya, '
+               'recurre al detective de instituto Goro Akechi y forman una alianza para esclarecer la verdad tras el caso.')
+    PROPIA = ('Una novela larga y distinta sobre un faro, su guardián y la tormenta que lo cambia todo para siempre. ' * 3).strip()
+
+    @staticmethod
+    def libro(isbn, titulo, autores, texto, fuente, estado='publicado'):
+        return {'id': f'isbn-{isbn}', 'isbn13': isbn, 'estado': estado, 'titulo': titulo, 'autores': autores,
+                'sinopsis_completa': texto, 'sinopsis_breve': texto[:130] + '…', 'sinopsis_tipo': 'extracto_editorial',
+                'sinopsis_fuente_url': f'https://www.todostuslibros.com/libros/{fuente}_979-13-88495-38-0'}
+
+    def lote_real(self):
+        return [self.libro('9791388495380', 'La nobleza de las flores, vol. 21', ['Saka Mikami'], self.HIRAYASUMI, 'hirayasumi-vol-10'),
+                self.libro('9791388495304', 'Hirayasumi, vol.10', ['Keigo Shinzo'], self.HIRAYASUMI, 'hirayasumi-vol-10'),
+                self.libro('9791387593391', 'Old knight, new post: la nueva espada de la reina vol.01',
+                           ['Akemi Mikoto', 'Han2go Hisago', 'AMAZAKE-NO'], self.PERSONA, 'old-knight-new-post-la-nueva-espada-de-la-reina-vol-01'),
+                self.libro('9791387593414', 'Persona 5 - mementos mission. vol.02', ['Atlus Rokuro Saito'], self.PERSONA,
+                           'persona-5-mementos-mission-02')]
+
+    def test_el_detector_acusa_al_que_no_es_dueno_y_a_ambos_si_no_hay_dueno_demostrable(self):
+        acusados = origen.sinopsis_repetida_entre_autores(self.lote_real())
+        # Hirayasumi firma su sinopsis (su URL nombra el título): se acusa solo a «La nobleza de las flores».
+        self.assertNotIn('isbn-9791388495304', acusados)
+        self.assertIn('isbn-9791388495380', acusados)
+        self.assertIn('isbn-9791388495304', acusados['isbn-9791388495380'])
+        # Old knight y Persona 5 llevan una URL coherente con su título: ningún dueño demostrable, van las dos.
+        self.assertEqual({'isbn-9791387593391', 'isbn-9791387593414'} & set(acusados), {'isbn-9791387593391', 'isbn-9791387593414'})
+
+    def test_el_reparador_retira_los_cuatro_campos_de_los_acusados_y_deja_el_resto_del_lote(self):
+        libros = self.lote_real() + [self.libro('9780000000001', 'El faro', ['Ana Faro'], self.PROPIA, 'el-faro')]
+        propio = json.loads(json.dumps(libros[1]))
+        cuenta = origen.reparar(libros)
+        self.assertEqual(cuenta.get('sinopsis_repetida'), 3)
+        for i in (0, 2, 3):
+            self.assertFalse(set(origen.CAMPOS_DE_SINOPSIS) & set(libros[i]), libros[i]['id'])
+            self.assertEqual(libros[i]['estado'], 'publicado')  # nunca tumba el lote ni al libro: sale sin sinopsis
+        self.assertEqual(libros[1], propio)  # el dueño conserva su texto
+        self.assertIn('sinopsis_completa', libros[4])
+        self.assertEqual(origen.sinopsis_repetida_entre_autores(libros), {})  # el contrato ya no acusa a nadie
+        self.assertEqual(origen.reparar(libros).get('sinopsis_repetida'), None)  # idempotente
+
+    def test_lo_legitimo_no_se_toca(self):
+        mismo_autor = [self.libro('9780000000010', 'El faro 1', ['Ana Faro'], self.PROPIA, 'el-faro-1'),
+                       self.libro('9780000000027', 'El faro 2', ['Ana Faro'], self.PROPIA, 'el-faro-1')]   # edición o serie
+        firmas_con_variantes = [self.libro('9780000000034', 'Fuego', ['Nekokurage Hyuganatsu'], self.PROPIA, 'fuego'),
+                                self.libro('9780000000041', 'Fuego 2', ['Hyuganatsu'], self.PROPIA, 'fuego-2')]
+        corta = [self.libro('9780000000058', 'A', ['Uno Dos'], 'Novela breve.', 'a'),
+                 self.libro('9780000000065', 'B', ['Tres Cuatro'], 'Novela breve.', 'b')]   # rótulo corto: no prueba nada
+        borrador = [self.libro('9780000000072', 'C', ['Uno Dos'], self.PROPIA, 'c'),
+                    self.libro('9780000000089', 'D', ['Tres Cuatro'], self.PROPIA, 'd', estado='borrador')]
+        for lote in (mismo_autor, firmas_con_variantes, corta, borrador):
+            copia = json.loads(json.dumps(lote))
+            self.assertEqual(origen.sinopsis_repetida_entre_autores(lote), {})
+            self.assertEqual(origen.reparar(lote).get('sinopsis_repetida'), None)
+            self.assertEqual(lote, copia)
 
 
 class Aprendizaje(unittest.TestCase):
