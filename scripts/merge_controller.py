@@ -7,6 +7,8 @@ carga nocturna primero), y da UNA acción para ella:
   esperar     faltan checks obligatorios de la cabeza actual
   fusionar    verde, al día, CLEAN: `gh pr merge --squash --match-head-commit <sha>` (nunca saltándose el ruleset)
   apartar     roja o con conflicto: se quita la etiqueta y se pasa a la siguiente
+  ceder       la cabeza lleva más que el plazo de la CI (p90) sin avanzar: cede el turno a la siguiente que pueda
+              avanzar y lo deja escrito; recupera el turno en cuanto cambia su SHA o su estado (no toca la PR)
 
 Candidatas: PR no borrador con la etiqueta `ready-to-merge`. En modo sombra cuentan también las que tienen el
 auto-merge nativo puesto, para comparar la decisión del controlador con lo que hace GitHub mientras conviven.
@@ -103,20 +105,88 @@ def diferencia_ruleset(real: dict, esperado: dict) -> str:
     return '; '.join(cambios)
 
 
-def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool) -> list[dict]:
+def _fecha(texto) -> dt.datetime | None:
+    try:
+        return dt.datetime.fromisoformat(str(texto).replace('Z', '+00:00')) if texto else None
+    except ValueError:
+        return None
+
+
+def plazo_ci(prs: list[dict], requeridos: set[str]) -> dt.timedelta | None:
+    """Plazo de la CI = p90 de lo que ha tardado en las PR abiertas cuyos obligatorios terminaron en verde (primer
+    inicio a última terminación). Sale de lo que GitHub ya dice, sin tope inventado; sin muestras, None (no hay
+    plazo que vencer y nadie cede el turno)."""
+    duraciones = []
+    for p in prs:
+        roll = [c for c in p.get('statusCheckRollup') or [] if (c.get('name') or c.get('context')) in requeridos]
+        if estado_checks(p.get('statusCheckRollup') or [], requeridos) != 'verde':
+            continue
+        ini = [_fecha(c.get('startedAt')) for c in roll]
+        fin = [_fecha(c.get('completedAt')) for c in roll]
+        if ini and None not in ini and None not in fin:
+            duraciones.append((max(fin) - min(ini)).total_seconds())
+    if not duraciones:
+        return None
+    duraciones.sort()
+    return dt.timedelta(seconds=duraciones[min(len(duraciones) - 1, round(0.9 * (len(duraciones) - 1)))])
+
+
+def ultima_actividad(pr: dict) -> dt.datetime | None:
+    """Último cambio visible de la cabeza: su commit (`commitFecha`: un SHA nuevo) o el último check que empezó o
+    terminó (un estado nuevo). None si no hay ninguna fecha: sin datos no se prueba que esté parada."""
+    fechas = [_fecha(pr.get('commitFecha'))]
+    for c in pr.get('statusCheckRollup') or []:
+        fechas += [_fecha(c.get('startedAt')), _fecha(c.get('completedAt'))]
+    fechas = [f for f in fechas if f]
+    return max(fechas) if fechas else None
+
+
+def estancada(pr: dict, plazo: dt.timedelta | None, ahora: dt.datetime) -> dt.timedelta | None:
+    """Tiempo sin avanzar si la cabeza lleva más que el plazo de la CI sin commit nuevo ni check que cambie; si no, None."""
+    ultima = ultima_actividad(pr)
+    if plazo is None or ultima is None or ahora - ultima <= plazo:
+        return None
+    return ahora - ultima
+
+
+def _min(td: dt.timedelta) -> int:
+    return round(td.total_seconds() / 60)
+
+
+def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool, ahora: dt.datetime | None = None) -> list[dict]:
     """Acciones de esta pasada: las `apartar` de las candidatas rojas por delante y UNA acción de avance (en serie:
-    nunca se actualiza ni fusiona más de una PR por pasada)."""
+    nunca se actualiza ni fusiona más de una PR por pasada).
+
+    Contra la inanición (ADR 0008): una cabeza que solo espera o se actualiza sin efecto, y que lleva más que el plazo
+    de la CI (p90, `plazo_ci`) sin SHA nuevo ni check que cambie, `cede` el turno a la siguiente que SÍ puede avanzar
+    (actualizar o fusionar). Vuelve a ir la primera en cuanto cambia su SHA o su estado, porque la actividad se lee de
+    nuevo en cada pasada. Sin ninguna que pueda avanzar, o con una sola PR, la decisión es la de siempre."""
     cambio = diferencia_ruleset(ruleset, esperado)
     if cambio:
         return [{'accion': 'detenido', 'motivo': f'el ruleset no es el de config/ruleset-esperado.json: {cambio}'}]
     requeridos = ruleset['checks']
-    acciones = []
+    ahora = ahora or dt.datetime.now(dt.timezone.utc)
+    plazo = plazo_ci(prs, requeridos)
+    acciones, paradas = [], []  # paradas: (decisión original, minutos sin avanzar) de las cabezas que esperan
     for pr in sorted((p for p in prs if es_candidata(p, sombra)), key=orden):
         a = decidir_pr(pr, requeridos)
         a['origen'] = es_candidata(pr, sombra)
-        acciones.append(a)
-        if a['accion'] != 'apartar':
-            break
+        if a['accion'] == 'apartar':
+            acciones.append(a)
+            continue
+        parada = estancada(pr, plazo, ahora) if a['accion'] in ('esperar', 'actualizar') else None
+        if parada:
+            paradas.append((a, parada))
+            continue
+        if paradas and a['accion'] in ('actualizar', 'fusionar'):
+            acciones += [{'accion': 'ceder', 'pr': p['pr'], 'origen': p['origen'],
+                          'motivo': f'sin avanzar desde hace {_min(t)} min (plazo de la CI, p90: {_min(plazo)} min; '
+                                    f'{p["accion"]}: {p["motivo"]}): cede el turno a #{a["pr"]}'} for p, t in paradas]
+        acciones.append(paradas[0][0] if paradas and a['accion'] == 'esperar' else a)
+        break
+    else:
+        if paradas:  # nadie más puede avanzar: la cabeza sigue como estaba
+            acciones.append(paradas[0][0])
     return acciones or [{'accion': 'nada', 'motivo': 'sin PR candidatas'}]
 
 
@@ -134,6 +204,8 @@ def leer_prs() -> list[dict]:
     for pr in prs:
         pr['behind'] = None
         if es_candidata(pr, sombra=True):
+            pr['commitFecha'] = cola.gh('api', f'repos/{REPO}/commits/{pr["headRefOid"]}', '-q',
+                                        '.commit.committer.date', check=False).stdout.strip() or None
             atras = cola.gh('api', f'repos/{REPO}/compare/{main}...{pr["headRefOid"]}', '-q', '.behind_by',
                             check=False).stdout.strip()
             pr['behind'] = int(atras) if atras.isdigit() else None
