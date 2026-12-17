@@ -21,9 +21,7 @@ on:
       - 'package-lock.json'
   workflow_dispatch:
 
-permissions:
-  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
-  contents: read
+permissions: {}
 
 concurrency:
   # ADR 0009: conservar el run activo y como mucho un pendiente, sustituido por el main más reciente.
@@ -35,6 +33,9 @@ jobs:
   contratos:
     name: Contratos en main (${{ matrix.orden }})
     runs-on: ubuntu-latest
+    permissions:
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+      contents: read
     # ADR 0003 fase 1d: en push a main el environment hace esperar al job sin ocupar runner (wait timer), y el
     # productor «Generados en main» arranca primero. En PR y a mano, un environment sin reglas.
     environment:
