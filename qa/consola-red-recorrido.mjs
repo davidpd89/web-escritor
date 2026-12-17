@@ -6,6 +6,7 @@
 import { chromium } from "playwright";
 import fs from "node:fs/promises";
 import path from "node:path";
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: "https://davidportodiaz.com", local: "http://127.0.0.1:4173" };
 const SITEMAPS = "https://davidportodiaz.com";
@@ -15,13 +16,7 @@ if (!Object.hasOwn(BASES, baseKey)) {
   process.exit(2);
 }
 const base = BASES[baseKey];
-const nombre = path.basename(process.argv[3] || "consola-red.json");
-if (["", ".", ".."].includes(nombre)) {
-  console.error("Nombre de informe no válido.");
-  process.exit(2);
-}
-const outDir = "qa-artifacts";
-await fs.mkdir(outDir, { recursive: true });
+const salidaInforme = rutaInforme(process.argv[3], "consola-red.json");
 
 let seed = 94 + (process.env.QA_SEMILLA ? Number(process.env.QA_SEMILLA) % 1000 : 0);
 const rnd = () => ((seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296);
@@ -189,7 +184,7 @@ try {
 }
 
 const informe = { base: baseKey, paginas: urls.length, causas: [...causas.values()].sort((a, b) => b.total - a.total) };
-await fs.writeFile(path.join(outDir, nombre), JSON.stringify(informe, null, 2));
-console.log(`${urls.length} páginas, ${informe.causas.length} causas -> ${path.join(outDir, nombre)}`);
+await fs.writeFile(salidaInforme, JSON.stringify(informe, null, 2));
+console.log(`${urls.length} páginas, ${informe.causas.length} causas -> ${salidaInforme}`);
 for (const c of informe.causas) console.log(`[${c.tipo}] x${c.total} ${c.causa}\n    ej: ${c.paginas.slice(0, 3).join(" ")}`);
 process.exit(informe.causas.some((c) => c.propio !== false && c.tipo !== "http-404" ) ? 1 : 0);

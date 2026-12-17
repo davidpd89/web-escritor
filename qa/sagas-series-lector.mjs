@@ -10,6 +10,7 @@
 import { chromium } from "playwright";
 import fs from "node:fs/promises";
 import path from "node:path";
+import { directorioInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: "https://davidportodiaz.com", local: "http://127.0.0.1:4173" };
 const modo = process.argv[2];
@@ -18,13 +19,7 @@ if (!Object.hasOwn(BASES, modo)) {
   process.exit(2);
 }
 const base = BASES[modo];
-const nombre = path.basename(process.argv[3] || "sagas-series-lector");
-if (["", ".", ".."].includes(nombre)) {
-  console.error("Nombre de informe no válido");
-  process.exit(2);
-}
-const salida = path.join("qa-artifacts", nombre);
-await fs.mkdir(salida, { recursive: true });
+const salida = directorioInforme(process.argv[3], "sagas-series-lector");
 
 const SAGAS = Number(process.env.QA_SAGAS || 40);
 const FICHAS = Number(process.env.QA_FICHAS || 60);

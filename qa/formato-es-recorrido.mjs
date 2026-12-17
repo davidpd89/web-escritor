@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const base = BASES[process.argv[2]];
@@ -12,11 +13,7 @@ if (!base) {
   console.error('Base: publicada | local');
   process.exit(2);
 }
-const nombre = path.basename(process.argv[3] || 'formato-es-recorrido.json');
-if (['', '.', '..'].includes(nombre)) {
-  console.error('Nombre de informe no válido');
-  process.exit(2);
-}
+const salidaInforme = rutaInforme(process.argv[3], 'formato-es-recorrido.json');
 const N_FICHAS = Number(process.env.FORMATO_ES_FICHAS || 60);
 const N_OTRAS = Number(process.env.FORMATO_ES_OTRAS || 25);
 
@@ -131,8 +128,7 @@ try {
 } finally {
   await browser.close();
 }
-fs.mkdirSync('qa-artifacts', { recursive: true });
-fs.writeFileSync(path.join('qa-artifacts', nombre), JSON.stringify({ base, paginas: rutas.length, informe }, null, 1));
+fs.writeFileSync(salidaInforme, JSON.stringify({ base, paginas: rutas.length, informe }, null, 1));
 console.log(`${rutas.length} páginas, ${informe.length} con hallazgos`);
 for (const { ruta, fallos } of informe) console.log(ruta, '\n  ' + fallos.join('\n  '));
 process.exit(informe.length ? 1 : 0);
