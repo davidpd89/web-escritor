@@ -2,18 +2,13 @@
 // Uso: node qa/herramientas-recorrido.mjs [publicada|local] [informe.json]
 import { chromium } from 'playwright';
 import fs from 'node:fs';
-import path from 'node:path';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseKey = process.argv[2] || 'local';
 if (!Object.hasOwn(BASES, baseKey)) { console.error('Base: publicada o local'); process.exit(2); }
 const BASE = BASES[baseKey];
-let informe = null;
-if (process.argv[3]) {
-  const nombre = path.basename(process.argv[3]);
-  if (['', '.', '..'].includes(nombre)) { console.error('Nombre de informe no válido'); process.exit(2); }
-  informe = path.join('qa-artifacts', nombre);
-}
+const informe = process.argv[3] ? rutaInforme(process.argv[3]) : null;
 
 const PAGINAS = ['contador-palabras', 'legibilidad', 'repeticiones', 'dialogo', 'limpiador-manuscritos',
   'nombres-personajes', 'metadatos-libro', 'json-ld-escritores', 'eventos-ics', 'que-tipo-de-lector-eres',
@@ -44,6 +39,6 @@ try {
     await pg.close();
   }
 } finally { await browser.close(); }
-if (informe) { fs.mkdirSync('qa-artifacts', { recursive: true }); fs.writeFileSync(informe, JSON.stringify({ base: baseKey, fallos }, null, 2)); }
+if (informe) { fs.writeFileSync(informe, JSON.stringify({ base: baseKey, fallos }, null, 2)); }
 console.log(fallos.length ? fallos.join('\n') : 'herramientas: sin fallos');
 process.exit(fallos.length ? 1 : 0);
