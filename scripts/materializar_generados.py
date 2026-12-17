@@ -26,11 +26,12 @@ ROOT = Path(__file__).resolve().parents[1]
 GENERADOS = (
     'pagefind/*', 'recomendaciones/*.html', 'editoriales/*.html', 'editoriales-sitemap.xml', 'sitemap*.xml',
     'assets/page-order.generated.js', 'recomendaciones/page-order/*', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt', 'recomendaciones/llms/*',
-    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
+    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/bot-books.json', 'recomendaciones/bot-books/*', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
 )
 # Hasta aquí se crean rutas nuevas; los siguientes leen `git ls-files` y necesitan verlas registradas.
 CREAN_RUTAS = (
     ('build-reading-catalogue.py',),
+    ('build-bot-index.py',),
     ('build-editoriales.py', '--data', 'data/editoriales.json', '--output', '.'),
     ('build-page-order.py',),
 )
@@ -40,7 +41,7 @@ INDEXAN = (
     ('build-pagefind-index.py',),
 )
 BUILDERS = CREAN_RUTAS + INDEXAN
-CHECKS = ('build-reading-catalogue.py', 'build-page-order.py', 'build-site-shell.py', 'build-sitemap.py',
+CHECKS = ('build-reading-catalogue.py', 'build-bot-index.py', 'build-page-order.py', 'build-site-shell.py', 'build-sitemap.py',
           'build-pagefind-index.py')
 RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 # Entradas de los builders: la misma lista que la clave de caché de .github/actions/materializar (lo comprueba un test).
@@ -50,7 +51,7 @@ RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py', 'scripts/check-copy-tildes.py',
            'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/portada_provisional.py', 'scripts/huella_assets.py', 'scripts/reading_author_links.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
-           'scripts/author_names.py', 'scripts/fecha_es.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
+           'scripts/reading_catalogue_publishers.py', 'scripts/author_names.py', 'scripts/fecha_es.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
            'scripts/editoriales_wikidata.py', 'scripts/reading_taxonomy.py', 'scripts/reading_titles.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
            'scripts/templates/**',
            '**/*.html.tmpl', '**/*.html')
@@ -87,9 +88,21 @@ def entrada(path: str) -> bool:
                                  for patron in FUENTES)
 
 
+def _stderr_propio():
+    """stderr de este proceso, explícito. Con el heredado por defecto, en Windows el error del builder se perdía cuando
+    quien nos lanzó captura stderr (el refresco social: 17/12, tres días de «materializar falló» sin causa). Sin fileno()
+    (pytest con captura en memoria) se hereda como antes."""
+    try:
+        sys.stderr.fileno()
+    except (AttributeError, ValueError, OSError):
+        return None
+    return sys.stderr
+
+
 def _py(root: Path, script: str, *args: str) -> None:
     print('  ' + ' '.join((script, *args)), flush=True)
-    subprocess.run([sys.executable, 'scripts/' + script, *args], cwd=root, check=True)
+    sys.stderr.flush()
+    subprocess.run([sys.executable, 'scripts/' + script, *args], cwd=root, check=True, stderr=_stderr_propio())
 
 
 def registrar_rutas_nuevas(root: Path = ROOT) -> list[str]:
@@ -248,5 +261,19 @@ def main(argv: list[str]) -> int:
     return 0
 
 
+def cli(argv: list[str]) -> int:
+    """main() para la línea de órdenes: un subproceso que falla acaba en UNA línea («FALLO build-x.py rc=N»), sin el
+    traceback de este script. Quien captura stderr y se queda con la cola (refresh.log guarda 400 caracteres) vería
+    solo ese traceback («.run(...check=True)») y no el error del builder, que va justo antes (17/12: tres días sin causa).
+    """
+    try:
+        return main(argv)
+    except subprocess.CalledProcessError as exc:
+        cmd = [str(c) for c in exc.cmd] if isinstance(exc.cmd, (list, tuple)) else [str(exc.cmd)]
+        paso = Path(cmd[1]).name if len(cmd) > 1 and cmd[1].endswith('.py') else ' '.join(cmd[:2])
+        print(f'FALLO {paso} rc={exc.returncode}', file=sys.stderr, flush=True)
+        return exc.returncode or 1
+
+
 if __name__ == '__main__':
-    sys.exit(main(sys.argv[1:]))
+    sys.exit(cli(sys.argv[1:]))

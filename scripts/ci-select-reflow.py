@@ -151,7 +151,8 @@ def scope_routes(files: list[str], exists=os.path.exists) -> list[str]:
 
 
 def changed_files(base: str, head: str) -> list[str]:
-    return git_estado.nombres(None, "diff", "--name-only", base, head)
+    # Tres puntos: lo que aporta la PR, no lo que avanzó main desde que se abrió (mismo criterio que ci_plan).
+    return git_estado.nombres(None, "diff", "--name-only", f"{base}...{head}")
 
 
 def main() -> int:

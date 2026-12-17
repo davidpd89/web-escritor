@@ -1,0 +1,10 @@
+{
+  "id": "qa-filtros-escritorio-solo-por-url",
+  "clase": "qa",
+  "invariante": "Los filtros del catálogo en escritorio se verificaban casi solo por URL (hash): casilla marcada ⇔ listado filtrado, valores sin libros desactivados y «Ordenar» al inicio de resultados no se comprobaban con clics reales. qa/recorrido-clics-escritorio.mjs los afirma con clics y se autocomprueba con mutaciones (QA_MUTAR) que deben ponerlo rojo. Caso 16/12 (jefe19): la publicada pasa limpia; el recorrido se demostró rojo con dos mutaciones de reading-catalogue.js.",
+  "control": [
+    "tests/test_qa_clics_escritorio.py",
+    "qa/recorrido-clics-escritorio.mjs"
+  ],
+  "estado": "automatica"
+}

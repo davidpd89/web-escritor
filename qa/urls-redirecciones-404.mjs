@@ -5,7 +5,7 @@
 //   - informe: solo el nombre del fichero; se escribe en qa-artifacts/.
 //   - muestra: número entero (URLs de sitemap por cada sitemap hijo; 0 = todas). Por defecto 40.
 import fs from 'node:fs';
-import path from 'node:path';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const [baseArg, informeArg, muestraArg] = process.argv.slice(2);
@@ -13,11 +13,7 @@ if (!Object.hasOwn(BASES, baseArg ?? '')) {
   console.error('base: publicada | local');
   process.exit(2);
 }
-const informeNombre = path.basename(informeArg ?? '');
-if (['', '.', '..'].includes(informeNombre)) {
-  console.error('informe: nombre de fichero válido');
-  process.exit(2);
-}
+const salidaInforme = rutaInforme(informeArg);
 const muestra = muestraArg === undefined ? 40 : Number.parseInt(muestraArg, 10);
 if (!Number.isInteger(muestra) || muestra < 0) {
   console.error('muestra: entero >= 0');
@@ -143,8 +139,7 @@ if (html404) {
 }
 
 // 4. Informe
-fs.mkdirSync('qa-artifacts', { recursive: true });
-fs.writeFileSync(path.join('qa-artifacts', informeNombre), JSON.stringify({ base: baseArg, urls: rutas.length, fallos }, null, 1));
+fs.writeFileSync(salidaInforme, JSON.stringify({ base: baseArg, urls: rutas.length, fallos }, null, 1));
 const porTipo = {};
 for (const f of fallos) porTipo[f.tipo] = (porTipo[f.tipo] ?? 0) + 1;
 console.log(JSON.stringify(porTipo, null, 1));

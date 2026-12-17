@@ -274,12 +274,17 @@ class Comprobar(unittest.TestCase):
         nombres = [c['nombre'] for c in config['comprobaciones']]
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
-            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers')), 1, c)
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers',
+                                                'bugs_web', 'slo_ci', 'disco')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
             if 'ruta' in c:
                 self.assertNotIn('\\', c['ruta'], 'rutas con / (un heredoc se comió las barras invertidas)')
+
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers',
+                                                'bugs_web', 'slo_ci', 'disco')), 1, c)
+
 
 class CupoWorkers(unittest.TestCase):
     C = {'nombre': 'cupo', 'cupo_workers': 100000, 'umbral': 0.8}

@@ -1,4 +1,6 @@
-"""StaleMerge del radar: el publicador sale con 75 y el workflow se relanza desde main sin esperar al siguiente cron.
+"""StaleMerge del radar: el publicador (que usa la carga de libros) sale con 75 ante un main que avanzó.
+
+El workflow del radar ya no lo usa (17/12: abre la PR, activa el auto-merge y termina); antes se relanzaba con 75.
 
 04/12: la cola fusionó durante la CI del radar (run 47272756287), cayó en StaleMerge y entre crons pasaban horas; las
 cuatro cargas de la noche fallaron por «radar public output is stale»."""
@@ -7,8 +9,6 @@ import sys
 import unittest
 import unittest.mock
 from pathlib import Path
-
-import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / 'scripts/publish-radar-refresh.py'
@@ -32,16 +32,13 @@ class StaleRelanzaTest(unittest.TestCase):
                 exec(compile(bloque, str(SCRIPT), 'exec'), mod.__dict__)
         self.assertEqual(salida.exception.code, 75)
 
-    def test_el_workflow_relanza_con_75_y_tiene_tope(self):
-        wf = yaml.safe_load((ROOT / '.github/workflows/radar-clock-refresh.yml').read_text(encoding='utf-8'))
-        self.assertIn('workflow_dispatch', wf[True] if True in wf else wf['on'])
-        paso = next(s['run'] for s in wf['jobs']['refresh']['steps']
-                    if 'publish-radar-refresh.py' in (s.get('run') or ''))
-        self.assertIn('|| rc=$?', paso)
-        self.assertIn('"$rc" -eq 75', paso)
-        self.assertIn('gh workflow run radar-clock-refresh.yml', paso)
-        self.assertIn('-lt 4', paso)
-        self.assertTrue(paso.rstrip().endswith('exit "$rc"'))
+    def test_el_workflow_ya_no_espera_la_ci_asi_que_no_hay_stale_que_relanzar(self):
+        # Sin espera de CI no hay StaleMerge dentro del job: si main avanza, la PR abierta la actualiza el controlador
+        # de fusión y, si no, la sustituye la siguiente regeneración (radar_pr_guard). Ver test_radar_abrir_pr.py.
+        texto = (ROOT / '.github/workflows/radar-clock-refresh.yml').read_text(encoding='utf-8')
+        self.assertNotIn('publish-radar-refresh.py', texto)
+        self.assertNotIn('rc=$?', texto)
+        self.assertNotIn('gh workflow run radar-clock-refresh.yml', texto)
 
 
 if __name__ == '__main__':
