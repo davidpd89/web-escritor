@@ -49,9 +49,24 @@ def raiz_actual() -> Path:
 PATRON_CONTRATO = re.compile(r'^tests/test[-_][^/]*\.py$')
 # Un contrato que recorre la carpeta de workflows la nombra así: '.github/workflows' o ROOT / '.github' / 'workflows'.
 RECORRE_WORKFLOWS = re.compile(r"\.github/workflows|['\"]workflows['\"]")
-# Un fichero nuevo en scripts/ o tests/ lo ven los contratos que recorren la carpeta entera (registros, imports).
-RECORRE_CARPETA = {c: re.compile(rf"['\"/]{c}['\"]?\s*\)?\s*\.(?:r?glob|iterdir|walk)\(|{c}/\*|{c}/\*\*")
-                   for c in ('scripts', 'tests')}
+# Un fichero nuevo (o, fuera de scripts/ y tests/, tocado) en una carpeta de primer nivel lo ven los contratos que la
+# recorren entera (registros, imports, qa/*.mjs: #2381 17/12 perdio una vuelta por test_salida_qa_js.py).
+def carpetas_versionadas() -> list[str]:
+    r = subprocess.run(['git', 'ls-tree', '-d', '--name-only', 'HEAD'], cwd=RAIZ, capture_output=True, text=True,
+                       check=False)
+    nombres = [n for n in r.stdout.split() if re.fullmatch(r'[A-Za-z][\w-]*', n)]
+    return sorted(set(nombres) | {'scripts', 'tests', 'qa', 'assets', 'data', 'config'})
+
+
+def patron_recorre(c: str) -> re.Pattern:
+    e = re.escape(c)
+    return re.compile(rf"['\"/]{e}['\"]?\s*\)?\s*\.(?:r?glob|iterdir|walk)\(|(?<![\w.-]){e}/\*")
+
+
+RECORRE_CARPETA = {c: patron_recorre(c) for c in carpetas_versionadas()}
+# Un fichero tocado cuenta si es .py (cualquier carpeta) o cualquiera en estas (qa/*.mjs, assets/x.js). No docs/ ni
+# el resto: tocar un .md elegiria cientos de contratos que solo listan docs/.
+CUALQUIER_FICHERO = ('qa', 'assets', 'data', 'config')
 # Verificador (orden con sus argumentos) -> ficheros que lo pueden romper. Son los pasos de
 # carcasa-publica-qa.yml que leen todo el repo y que en la PR solo corren si cambia su propio workflow.
 _JS_PUBLICO = r'assets/[^/]+\.js|script\.js'
@@ -139,7 +154,8 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
     """{contrato: motivo} de los contratos que pueden romperse con estos cambios (`nuevos`: los ficheros añadidos)."""
     nuevos_en = sorted({n.split('/', 1)[0] for n in nuevos} & set(RECORRE_CARPETA))
     # Los trinquetes barren toda la carpeta: un .py modificado también puede romperlos (#2000, `git ls-files` suelto).
-    py_en = sorted({r.split('/', 1)[0] for r in rutas if r.endswith('.py')} & set(RECORRE_CARPETA) - set(nuevos_en))
+    py_en = sorted({r.split('/', 1)[0] for r in rutas if r.endswith('.py') or r.split('/', 1)[0] in CUALQUIER_FICHERO}
+                   & set(RECORRE_CARPETA) - set(nuevos_en))
     contratos = {f'tests/{f.name}': f.read_text(encoding='utf-8', errors='replace')
                  for f in sorted((raiz / 'tests').glob('test[-_]*.py'))}
     scripts = {f'scripts/{f.name}': f.read_text(encoding='utf-8', errors='replace')
@@ -192,7 +208,7 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
             motivo = next((f'recorre {c}/ y hay ficheros nuevos' for c in nuevos_en
                            if RECORRE_CARPETA[c].search(texto)), None)
         if motivo is None:
-            motivo = next((f'recorre {c}/ y cambia un .py suyo' for c in py_en
+            motivo = next((f'recorre {c}/ y cambia un fichero suyo' for c in py_en
                            if RECORRE_CARPETA[c].search(texto)), None)
         if motivo is None:
             motivo = next((f'importa {m}' for s, m in intermedios.items() if _nombra(texto, s)), None)
