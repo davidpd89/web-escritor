@@ -34,6 +34,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import os
+import re
 import shutil
 import stat
 import subprocess
@@ -53,7 +54,12 @@ REPO = Path(subprocess.run(['git', 'rev-parse', '--path-format=absolute', '--git
 BASE = REPO / '.worktrees'
 # Patrones sin cono, anclados a la raíz. Se pasan como lista a subprocess: en Git Bash un '/x' en la línea de
 # órdenes se convertiría en una ruta de Windows ('C:/Program Files/Git/x').
-EXCLUIR = ['/*', '!/recomendaciones/', '!/pagefind/', '!/assets/reading-covers/']
+# `recomendaciones/` ya NO se excluye (16/12): lo generado salió de git y solo quedan 3 páginas escritas a mano
+# (A_MANO de materializar_generados). Excluirlas dejaba huella() sin ficheros que leer (check-asset-versions y los
+# tests de sitemaps caían en todo worktree ligero, 18 informes del 15-16/12) y `bump-asset-version` las daba por
+# borradas (#2314). `assets/reading-covers/` (104 MB, 2.752 ficheros versionados) tampoco: build-reading-catalogue exige
+# la portada local. Solo se excluye lo que NO está en git; tests/test_worktrees_ligero.py lo impide al revés.
+EXCLUIR = ['/*', '!/pagefind/']
 # node_modules compartidos por huella de package.json + lock (ver node_modules()); relativo al checkout principal.
 ALMACEN_NODE = Path('.local') / 'node-modules'
 ALMACEN_DIAS = float(os.environ.get('NODE_ALMACEN_DIAS', 3))
@@ -358,7 +364,50 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
     return 0
 
 
+ARG_REENVIO = re.compile(r'[\w./\\:=,@ ~+-]+')
+
+
+def autoactualizar(argv: list[str]) -> int | None:
+    """Si este script no es el de origin/main, vuelve a lanzarse con el de origin/main (devuelve su código de salida).
+
+    El main local de los trabajadores queda semanas atrás (16/12: 597 commits, sin worktrees.py) y lo copiaban a mano
+    cada vez que creaban un worktree. WT_AUTOACTUALIZADO evita el bucle; sin red o sin la rama, sigue con la copia local.
+    """
+    if os.environ.get('WT_AUTOACTUALIZADO') or os.environ.get('WT_SIN_AUTOACTUALIZAR'):
+        return None
+    # Sonar S8705: solo se reenvían argumentos de aspecto normal; con otro, se sigue con la copia local.
+    seguros = [m.group() for a in argv if (m := ARG_REENVIO.fullmatch(a))]
+    if len(seguros) != len(argv):
+        return None
+    git('fetch', '-q', 'origin', 'main', check=False)
+    nuevo_txt = git('show', 'origin/main:scripts/worktrees.py', check=False)
+    if nuevo_txt.returncode or nuevo_txt.stdout.splitlines() == Path(__file__).read_text(encoding='utf-8').splitlines():
+        return None
+    import io
+    import tarfile
+    import tempfile
+    tar = subprocess.run(['git', 'archive', '--format=tar', 'origin/main', 'scripts'], cwd=REPO, capture_output=True,
+                         check=False, **SIN_VENTANA)
+    if tar.returncode:
+        return None
+    with tempfile.TemporaryDirectory(prefix='worktrees-origin-') as tmp:
+        with tarfile.open(fileobj=io.BytesIO(tar.stdout)) as f:
+            f.extractall(tmp, filter='data') if sys.version_info >= (3, 12) else f.extractall(tmp)
+        env = {**os.environ, 'WT_AUTOACTUALIZADO': '1', 'WEB_ESCRITOR_REPO': str(REPO), 'PYTHONIOENCODING': 'utf-8'}
+        # Se recoge y se reenvía la salida: con el flujo heredado un trabajador lanzado con -p no veía nada (16/12).
+        r = subprocess.run([sys.executable, str(Path(tmp) / 'scripts' / 'worktrees.py'), *seguros], env=env,
+                           capture_output=True, text=True, encoding='utf-8', errors='replace', check=False)
+        sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+        sys.stderr.reconfigure(encoding='utf-8', errors='replace')
+        sys.stdout.write(r.stdout)
+        sys.stderr.write(r.stderr)
+        return r.returncode
+
+
 def main(argv: list[str] | None = None) -> int:
+    reenviado = autoactualizar(sys.argv[1:]) if argv is None else None   # solo desde la línea de órdenes
+    if reenviado is not None:
+        return reenviado
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest='orden', required=True)
     n = sub.add_parser('nuevo')

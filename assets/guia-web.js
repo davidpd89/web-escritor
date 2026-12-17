@@ -38,7 +38,6 @@
       ruta: /^\/(index\.html)?$/,
       pasos: [
         ['nav.masthead-nav', 'Todo empieza aquí', 'Desde este menú llegas a cada parte de la web: obras, autor, libros recomendados, herramientas, prensa y lectores beta.'],
-        ['nav.home-paths', 'Elige por dónde empezar', 'Cada botón lleva a una parte: leer las obras, buscar tu próximo libro, escribir o unirte a la comunidad.'],
         ['section.yale-home-issue', 'La obra actual', 'El libro más reciente: de qué va, dónde comprarlo y cómo leer el principio.'],
         ['section.yale-home-section--tools', 'Herramientas gratuitas', 'Utilidades para escribir y revisar un manuscrito, sin registro.'],
         ['section.home-events', 'Agenda', 'Presentaciones, firmas y encuentros, con fecha y lugar.'],
@@ -168,26 +167,6 @@
         ['section[aria-labelledby="week-genres"]', 'Géneros de la semana', 'Elige un género para ver sus novedades y lo que está por salir.'],
         ['section[aria-labelledby^="week-20"]', 'Día a día', 'Qué libros salen cada día y cuántos hay previstos.'],
         ['section[aria-labelledby="week-ahead"]', 'Lo que viene', 'Los lanzamientos anunciados para las próximas semanas.'],
-      ],
-    },
-    {
-      id: 'emociones',
-      ruta: /^\/recomendaciones\/emociones\/?$/,
-      pasos: [
-        ['header.catalogue-author-hero', 'Libros por emoción', 'Busca lecturas por la experiencia que te apetece, más allá del género.'],
-        ['section[aria-labelledby="moods-list"]', '¿Qué te apetece sentir?', 'Elige una emoción para ver una selección de libros y sus novedades.'],
-        ['section[aria-labelledby="mood-method"]', 'Cómo los elegimos', 'Qué criterios usamos para relacionar cada libro con una emoción.'],
-      ],
-    },
-    {
-      id: 'emocion',
-      ruta: /^\/recomendaciones\/emociones\/[^/]+\/?$/,
-      pasos: [
-        ['header.catalogue-author-hero', 'Esta emoción', 'Qué tienen en común estas lecturas y cuántas recoge el catálogo.'],
-        ['section[aria-labelledby="mood-start"]', 'Por dónde empezar', 'Una selección corta para empezar sin recorrer todo el catálogo.'],
-        ['section[aria-labelledby="mood-recent"]', 'Novedades', 'Publicaciones recientes relacionadas con esta emoción.'],
-        ['section[aria-labelledby="mood-genres"]', 'Géneros relacionados', 'Los géneros con más libros asociados a esta emoción.'],
-        ['section[aria-labelledby="mood-authors"]', 'Autores', 'Quién tiene más libros asociados a esta emoción en el catálogo.'],
       ],
     },
     {

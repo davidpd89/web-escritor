@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { rutaSalidaSegura } from './lib/salida-qa.mjs';
 
 const DEFAULT_INPUT = 'artifacts/sitewide-reflow/sitewide-reflow-report.json';
 const DEFAULT_OUTPUT = 'artifacts/sitewide-reflow/text-resilience-gate-report.json';
@@ -126,7 +127,8 @@ export function runGate({ input = DEFAULT_INPUT, output = DEFAULT_OUTPUT, mode =
 const isCli = process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
 if (isCli) {
   const input = process.env.TEXT_RESILIENCE_REPORT || process.argv[2] || DEFAULT_INPUT;
-  const output = process.env.TEXT_RESILIENCE_GATE_OUT || process.argv[3] || DEFAULT_OUTPUT;
+  // La salida llega por argumento o entorno: solo vale dentro del repo (qa/lib/salida-qa.mjs, Sonar path traversal).
+  const output = rutaSalidaSegura(process.env.TEXT_RESILIENCE_GATE_OUT || process.argv[3] || DEFAULT_OUTPUT);
   const mode = process.env.TEXT_RESILIENCE_GATE_MODE || 'report';
   runGate({ input, output, mode });
 }
