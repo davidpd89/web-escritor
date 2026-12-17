@@ -39,6 +39,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ESTADO_DIR = Path(os.environ.get('AUTOREPAIR_ESTADO_DIR') or
                   Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'web-escritor-autorepair')
 RECORDATORIO_H = 24
+DEDUP_H = 3  # conserva la causa aunque se recupere entre dos pasadas
 _JUNTO = Path(__file__).resolve().with_name('pulso.json')
 CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
 # Get-ScheduledTaskInfo: 0 bien, 267009 en marcha, 267011 aún no ha corrido, 267014 parada por el usuario.
@@ -444,11 +445,16 @@ def decidir_avisos(resultados, estado, t, silenciosos=()):
             nuevo[nombre] = prev
             continue
         e = {**prev, 'bien': bien, 'texto': texto}
+        if prev.get('avisado'):
+            e.setdefault('ultimo_aviso', prev['avisado'])
         if not bien:
             ultimo = _fecha(prev.get('avisado'))
-            if nombre not in silenciosos and (prev.get('bien', True) or not ultimo or horas(ultimo, t) >= RECORDATORIO_H):
+            ultimo_envio = _fecha(prev.get('ultimo_aviso') or prev.get('avisado'))
+            repetido = ultimo_envio is not None and horas(ultimo_envio, t) < DEDUP_H
+            if nombre not in silenciosos and not repetido and (prev.get('bien', True) or not ultimo or horas(ultimo, t) >= RECORDATORIO_H):
                 caidos.append((nombre, texto))
                 e['avisado'] = t.isoformat()
+                e['ultimo_aviso'] = t.isoformat()
             e.setdefault('caido_desde', t.isoformat())
         else:
             if nombre not in silenciosos and prev.get('bien') is False:
@@ -516,6 +522,10 @@ def main(argv=None):
         enviado = ntfy(f'Pulso: {len(caidos)} proceso(s) parados', '\n'.join(f'• {n}: {x}' for n, x in caidos))
         if enviado is False:  # no dar por entregado un fallo de red: reintentar en la siguiente pasada
             for nombre, _ in caidos:
+                if estado.get(nombre, {}).get('ultimo_aviso'):
+                    nuevo[nombre]['ultimo_aviso'] = estado[nombre]['ultimo_aviso']
+                else:
+                    nuevo[nombre].pop('ultimo_aviso', None)
                 if estado.get(nombre, {}).get('avisado'):
                     nuevo[nombre]['avisado'] = estado[nombre]['avisado']
                 else:

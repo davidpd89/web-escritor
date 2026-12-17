@@ -113,6 +113,8 @@
   },
   {
    "nombre": "cola bug-web",
+   "avisar": false,
+   "_motivo": "La atienden los trabajadores; seguimiento en log, sin requerir a David.",
    "bugs_web": true,
    "dias": 3
   },
@@ -123,6 +125,8 @@
   },
   {
    "nombre": "cupo workers",
+   "avisar": false,
+   "_motivo": "Cupo diario que se restablece solo; conservar estado y registro.",
    "cupo_workers": 100000,
    "umbral": 0.8
   },
@@ -141,6 +145,7 @@
   },
   {
    "nombre": "SLO de CI: PR pequeña de creación a fusión",
+   "avisar": false,
    "slo_ci": true,
    "p50_min": 30,
    "p90_min": 60,
