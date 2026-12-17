@@ -25,8 +25,7 @@ no empieza por número.
   construido (se cortó y se cerraron los procesos). Lo comprobado es el test de unidad y la lectura de qué genera la
   ficha. Tras `total`, `reading-upcoming-browser` aún tiene aserciones (24 libros, orden, página 2, recarga, última
   página) que el CI no llegó a mostrar porque la primera ya fallaba: si alguna falla, saldrá en el run de la PR.
-- Contratos en main tras fusionar del último main (`e2d8715`) seguía `in_progress` (el anterior, `ad6d854`, en
-  failure): no se ha hecho `gh pr ready` ni auto-merge. La PR #2412 queda en borrador.
+- «Contratos en main tras fusionar» de `e2d8715` (main actual) acabó en **success** (comprobado tras el primer push): PR #2412 pasada a lista y con auto-merge (squash).
 
 ## Pendiente / no tocado
 - `catalogue-mobile-discovery.mjs` y `catalogue-facet-count-parity.mjs` los lleva otra tarea; mientras sigan rojos, el
