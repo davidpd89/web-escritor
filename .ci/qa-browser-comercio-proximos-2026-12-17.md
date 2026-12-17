@@ -20,7 +20,13 @@ no empieza por número.
 
 ## Verificado
 - `python -m pytest tests/test_qa_comercio_proximos.py tests/test_reparar_en_origen.py tests/test_check_reading_data_cobertura.py tests/test_gh_listas.py tests/test_enlace_goodreads_ficha.py tests/test_salida_qa_js.py` → 53 passed.
-- Ejecución real de los dos scripts de navegador: ver apartado siguiente.
+- **NO comprobado de extremo a extremo**: los HTML generados (`recomendaciones/index.html`) no se versionan y
+  `materializar_generados.py` tardó más de 9 min sin acabar, así que no se ejecutaron los dos `.mjs` contra un sitio
+  construido (se cortó y se cerraron los procesos). Lo comprobado es el test de unidad y la lectura de qué genera la
+  ficha. Tras `total`, `reading-upcoming-browser` aún tiene aserciones (24 libros, orden, página 2, recarga, última
+  página) que el CI no llegó a mostrar porque la primera ya fallaba: si alguna falla, saldrá en el run de la PR.
+- Contratos en main tras fusionar del último main (`e2d8715`) seguía `in_progress` (el anterior, `ad6d854`, en
+  failure): no se ha hecho `gh pr ready` ni auto-merge. La PR #2412 queda en borrador.
 
 ## Pendiente / no tocado
 - `catalogue-mobile-discovery.mjs` y `catalogue-facet-count-parity.mjs` los lleva otra tarea; mientras sigan rojos, el
