@@ -1,0 +1,10 @@
+{
+  "id": "worktree-ligero-esconde-fuentes-versionadas",
+  "clase": "entorno local distinto de CI",
+  "invariante": "El checkout parcial de un worktree nunca excluye un directorio con ficheros versionados: recomendaciones/ (3 paginas a mano, fuentes de huella() y de los tests de sitemaps) y assets/reading-covers/ (build-reading-catalogue exige la portada local) se excluian y check-asset-versions, los tests de sitemaps y build-*.py --check caian en todo worktree ligero (18 informes 15-16/12). El worktrees.py del main local de los trabajadores, desfasado 597 commits, se copiaba a mano: ahora se relanza solo desde origin/main.",
+  "control": [
+    "scripts/worktrees.py",
+    "tests/test_worktrees_ligero.py"
+  ],
+  "estado": "automatica"
+}
