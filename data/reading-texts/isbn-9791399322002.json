@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corresponde a quien busca narrativa contemporánea y misterio con serie, aquí Serie del inspector Paco López, en castellano y con 410 páginas. No encaja con quien quiere otro idioma o rechaza la estructura de serie policial.",
+      "texto": "Caso: El novato: Serie del inspector Paco López encaja con lectores de misterio interesados en las investigaciones policiales y los personajes recurrentes. Sus 410 páginas responden a quienes buscan una lectura extensa, frente a quienes prefieren relatos policiales independientes y breves.",
       "evidencias": [
         "titulo",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda de Salamanquesa Ediciones, con 410 páginas que permiten una lectura seguida de una novela larga. Al ser tapa blanda, se transporta con facilidad y no requiere lector electrónico.",
+      "texto": "La tapa blanda contiene las 410 páginas de esta entrega de la serie policial. El soporte físico facilita marcar pasajes y volver a fragmentos anteriores durante la lectura de la investigación.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a (In) esperado (Colección Titania NOVELA), CASO: EL NOVATO: Serie del inspector Paco López declara abiertamente su condición de serie con inspector, lo que marca otra continuidad. Con 25 días hasta Navidad coincide en misterio, pero el de José Hernández Mondéjar suma 410 páginas y sello de Salamanquesa Ediciones.",
+      "texto": "Caso: El novato: Serie del inspector Paco López comparte con 25 días hasta Navidad el interés por el misterio y el suspense. La obra de José Hernández Mondéjar pertenece a una serie policial centrada en un inspector, mientras que Per Jacobsen plantea un thriller vinculado al calendario de adviento.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388058615",
         "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e075f09ef9dc040",
-  "origen": "meta-web"
+  "fuente_hash": "492727266d5f8895",
+  "origen": "chatgpt-web"
 }

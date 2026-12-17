@@ -4,32 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa contemporánea y Clásicos que siguen a Miren Uruburu en Nadar a contracorriente: …en la vida como en el deporte. No encaja con quien busca manual técnico, porque es narrativa de 298 páginas.",
+      "texto": "Encaja con quien lee narrativa contemporánea en castellano y le interesa el paralelismo entre la vida y el deporte que sugiere el título. Sus 298 páginas piden una lectura de novela, no la de un manual breve o un libro de relatos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Circula en Tapa blanda, con 298 páginas, de Grupo Editorial Círculo Rojo SL. Nadar a contracorriente: …en la vida como en el deporte, con casi trescientas páginas, se sostiene bien en tapa blanda para lectura seguida. El formato blando deja doblar ligeramente la cubierta sin dañar el lomo.",
+      "texto": "Solo está disponible en tapa blanda, en la edición de Grupo Editorial Círculo Rojo. Con 298 páginas es un volumen de novela para leer en casa o llevar en el bolso sin que resulte pesado.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede leerse junto a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, con la que comparte narrativa actual en castellano. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, se distingue por ser ficción contemporánea de Miren Uruburu y no memoria, aunque ambos estén en tapa blanda.",
+      "texto": "Se acerca a 25 últimos veranos (Memorias), de Stephan Schäfer, por su mirada retrospectiva sobre la vida, aunque Nadar a contracorriente: …en la vida como en el deporte se inscribe en narrativa contemporánea. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, es obra de una sola autora, Miren Uruburu.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "categorias",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791399148749",
@@ -39,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9df65efe2aef186",
+  "fuente_hash": "038d9c72a03c3c9b",
   "origen": "meta-web"
 }

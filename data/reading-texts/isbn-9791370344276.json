@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de juego con caña magnética y zona de puzle en cada página; Cinco traviesos tiburones, de Susaeta Ediciones, está en Infantil y juvenil y consta de 10 páginas. No encaja con quien quiere una historia seguida para leer sin manipular.",
+      "texto": "Encaja con peques que disfrutan de libros juego con caña magnética y puzles, con Cinco traviesos tiburones de Susaeta Ediciones en 10 páginas de tapa dura. No encaja si buscas una historia larga para leer sin manipular o un libro sin piezas para encajar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa dura, con 10 páginas de cartón grueso pensadas para pescar y encajar. La tapa dura aguanta mejor el uso repetido de la caña magnética y el encaje en la zona de puzle que un formato blando.",
+      "texto": "Solo está en Tapa dura, con 10 páginas pensadas para manos pequeñas y uso repetido con caña magnética y zona de puzle. La tapa dura de Susaeta Ediciones aguanta mejor el juego, el encaje y el regalo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
+        "editorial",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A dormir (Abrazalibro), de Susaeta Ediciones, que propone rutina de sueño, Cinco traviesos tiburones, de Susaeta Ediciones, centra la interacción en pescar y adivinar el tiburón correcto. Con Aprende a contar animales comparte el formato de maletín y manipulación, pero este lo orienta al conteo y aquel al encaje de tiburones.",
+      "texto": "Comparte editorial y franja con A dormir (Abrazalibro) y A rodar, ambos de Susaeta Ediciones, pensados para manipular y mirar en 10 páginas de tapa dura. Se diferencia porque Cinco traviesos tiburones propone pescar tiburones con imán y colocarlos en un hueco troquelado, mientras los otros trabajan la hora de dormir y el juego con luces.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370340629",
-        "isbn-9791370341589",
-        "isbn-9791370341176"
+        "isbn-9791370344283"
       ]
     }
   ],

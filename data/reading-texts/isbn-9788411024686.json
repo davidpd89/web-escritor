@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788411024686",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos que estudian telecomunicaciones o necesitan familiarizarse con sus componentes de transmisión y recepción. Por su materia técnica, encaja menos con quienes buscan una panorámica de la ciencia destinada al público general.",
+      "texto": "Encaja con estudiantes de telecomunicaciones que buscan base sobre transmisores y receptores, por su inclusión en ciencia como Manuales y formación. No encaja con quien busca divulgación general, porque Transmisores y receptores de telecomunicaciones de José Rafael Fermin Sánchez, Patricia Soledad Morantes Ventura, Rónald Sael Rivas Suárez es un texto formativo de 144 páginas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura contiene 144 páginas en castellano y está publicada por Fundación Universitaria Iberoamericana. Su encuadernación rígida resulta apropiada para conservar el volumen en una biblioteca de estudio y consultarlo de manera recurrente.",
+      "texto": "Solo en Tapa dura, con 144 páginas en edición de Fundación Universitaria Iberoamericana. La tapa dura resiste mejor el uso en aula y biblioteca, y el volumen compacto se consulta sin peso extra.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas y (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, que tratan transformación digital y talento, este libro de José Rafael Fermin Sánchez, Patricia Soledad Morantes Ventura, Rónald Sael Rivas Suárez se centra en el hardware de telecomunicaciones. Comparte con ellos el carácter de Manuales y formación, pero cambia sector y público técnico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5321500eb3ebe865",
-  "origen": "chatgpt-web"
+  "fuente_hash": "84deab3060beac10",
+  "origen": "meta-web"
 }

@@ -4,24 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro se dirige a lectores adultos interesados en estudiar la poesía desde una perspectiva literaria y autobiográfica. Su enfoque corresponde al análisis de los poemas, frente a la lectura recreativa de una colección de versos.",
+      "texto": "El ensayo de Ciro García Fernández encaja con lectores interesados en la interpretación de la poesía y su relación con la experiencia vital del poeta. Su enfoque crítico y autobiográfico responde a intereses distintos de los de quien busca exclusivamente un poemario para disfrutar de sus versos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 62 páginas, la edición en tapa blanda presenta una extensión reducida para la lectura y la consulta literaria. El soporte impreso permite marcar fragmentos y añadir observaciones durante el estudio.",
+      "texto": "Las 62 páginas de la edición en tapa blanda permiten abordar el estudio literario en pocas sesiones. El soporte impreso facilita el subrayado de argumentos críticos y la incorporación de notas sobre la dimensión autobiográfica de los poemas.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) el carácter ensayístico y el interés por el lenguaje desde perspectivas distintas. Ciro García Fernández estudia la dimensión literaria y autobiográfica de los poemas, mientras que Alejandro Llano Cifuentes aborda cuestiones filosóficas y metafísicas.",
+      "texto": "El ensayo de Ciro García Fernández comparte con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia) el análisis de textos literarios. Mientras el primero estudia la dimensión literaria y autobiográfica de los poemas, el segundo aborda la relación entre el lenguaje y el territorio en la escritura colonial.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,12 +32,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9788491925422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d33d19cf79dfd41",
+  "fuente_hash": "e26ff46dfca03f34",
   "origen": "chatgpt-web"
 }

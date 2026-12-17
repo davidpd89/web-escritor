@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles interesados en los bosques y el conocimiento de la naturaleza. Su temática encaja con la curiosidad por el entorno natural, frente a las preferencias de quienes buscan historias de fantasía o libros de juegos.",
+      "texto": "Encaja con niños que quieran conocer los bosques en Nuestros bosques: 2 (Nuestras maravillas), de Yuval Zommer. No encaja con lectores que busquen una novela larga, porque la editorial lo incluye en infantil y tiene 48 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 48 páginas y una cubierta rígida que protege el interior durante las consultas repetidas. Su extensión permite organizar la lectura compartida en casa o utilizar el libro en actividades escolares relacionadas con la naturaleza.",
+      "texto": "Nuestros bosques: 2 (Nuestras maravillas), de Yuval Zommer, se ofrece en tapa dura, con 48 páginas en castellano. La cubierta rígida aguanta la lectura repetida en casa o en clase y protege las páginas con el uso de niños. Sirve para leer en voz alta, para mirar las páginas con calma y para regalar.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte público infantil y orientación hacia el conocimiento del mundo con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil). La diferencia está en la materia abordada: los acontecimientos históricos en aquel volumen y los bosques en el libro de Yuval Zommer.",
+      "texto": "Comparte con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, el carácter divulgativo para niños. Nuestros bosques: 2 (Nuestras maravillas) se centra en los bosques, mientras el otro recorre momentos de la historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788427218062"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf722df95f2657ef",
-  "origen": "chatgpt-web"
+  "fuente_hash": "208dea690953e0bf",
+  "origen": "meta-web"
 }

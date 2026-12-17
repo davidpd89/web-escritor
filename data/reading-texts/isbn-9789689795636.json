@@ -1,32 +1,38 @@
 {
   "id": "isbn-9789689795636",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere convertir su talento en negocio sin perder su identidad y busca una guía de economía y empresa. Con 198 páginas de Ximena Ugalde en castellano, es lectura de gestión personal y profesional; quien busque ficción o manual técnico no encaja.",
+      "texto": "Encaja con quien quiere pasar de talento a negocio manteniendo el enfoque personal, dentro de Desarrollo personal y Economía y empresa. No encaja con quien busca solo teoría económica sin aplicación a proyecto propio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Emprendedora con alas: Cómo convertir tu talento en negocio sin perderte a ti misma tiene 198 páginas de WAS Editorial y se subraya y transporta con comodidad. En Kindle se lleva entero en el móvil para consultas rápidas entre reuniones. Ambos mantienen el mismo texto en castellano.",
+      "texto": "En Tapa blanda, sus 198 páginas sirven para subrayar ejercicios y llevarlo a reuniones. En Kindle se consulta rápido en el móvil y se tiene a mano para repasar notas fuera de casa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el eje de liderazgo con ACTIVA desde tu liderazgo consciente: Método DAS - El método que ha acompañado a miles de líderes a impulsar el cambio evolutivo en sus vidas y empresas., de Nona Martín Falcon. Se diferencia de AQ: Agilidad mental, una nueva inteligencia para un mundo en constante cambio, de Liz Tran, que pone el foco en la agilidad mental más que en montar negocio.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409907786",
+        "isbn-9788410121508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e848883591bab641",
+  "fuente_hash": "5b4fb88e2e9972ce",
   "origen": "meta-web"
 }

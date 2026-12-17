@@ -1,28 +1,49 @@
 {
   "id": "isbn-9791399207347",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro está dirigido a lectores interesados en los protocolos de terapia visual y en su fundamentación científica. La obra de David Pablo Piñero Llorens aborda una materia especializada, por lo que se aleja de las lecturas de divulgación científica general y de los contenidos sobre bienestar sin orientación técnica.",
+      "texto": "Encaja con quien busca en castellano un manual de ciencia publicado por Grupo ICM de Comunicación dentro de Manuales y formación, con 192 páginas en tapa blanda. No encaja con quien busca ficción o narrativa, porque este libro de 192 páginas se centra en terapia visual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y consultar en papel las 192 páginas dedicadas a los protocolos de terapia visual. Es una opción para quienes prefieren subrayar conceptos, escribir anotaciones en los márgenes y volver a determinados apartados durante el estudio.",
+      "texto": "En este catálogo figura solo en Tapa blanda, con 192 páginas en castellano de Grupo ICM de Comunicación. Ese formato de tapa blanda permite llevarlo a consulta y anotar, sin edición en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) y con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital por ser títulos de Manuales y formación en tapa blanda y en castellano. Se diferencia porque este título cuenta con 192 páginas de Grupo ICM de Comunicación sobre terapia visual, mientras los otros tratan fiscalidad y transformación digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e10a7d171da9d1f5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dc8a9d5360c0d159",
+  "origen": "meta-web"
 }

@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Turismo rural: 1 (Bolchiro teatro), de Jordi Galcerán, es una pieza de 83 páginas en castellano. Encaja con quien busca teatro breve editado por Bolchiro el 27 de noviembre de 2026. Quien busca novela larga o manual no lo encontrará aquí.",
+      "texto": "Turismo rural: 1 (Bolchiro teatro), de Jordi Galcerán, encaja con quien busca teatro en castellano dentro de arte y diseño. Quien no busca una pieza de 83 páginas para leer en una tarde puede no encontrar aquí una novela larga.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Turismo rural: 1 (Bolchiro teatro), de Jordi Galcerán, solo está en tapa blanda, con 83 páginas en castellano en edición de Bolchiro del 27 de noviembre de 2026. El formato en tapa blanda de 83 páginas cabe en bolsillo y sirve para marcar réplicas y acotaciones de Bolchiro teatro. Al ser breve, se lee de una sentada y se guarda junto a otros textos de la misma colección.",
+      "texto": "Está disponible en Tapa blanda, con 83 páginas en la edición de Bolchiro. Esa tapa blanda de Turismo rural: 1 (Bolchiro teatro) permite llevarlo a ensayos, marcar texto y guardarlo sin volumen extra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte colección teatral con Del teatro y otros males que acechan en los corrales: 26 (Pigmalión Candilejas), que también aborda el hecho teatral desde otra mirada. Frente a El manual de la buena esposa: 142 (VdB Teatro S.XXI), Turismo rural: 1 (Bolchiro teatro) mantiene la autoría única de Jordi Galcerán y la extensión breve de 83 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419370396",
+        "isbn-9791387644901"
       ]
     }
   ],

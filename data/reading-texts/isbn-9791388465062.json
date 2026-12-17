@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388465062",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la esgrima y en las publicaciones deportivas vinculadas a la historia y el tiempo libre. Sus 81 páginas y su enfoque en una disciplina concreta lo distinguen de las historias generales del deporte y de los libros centrados en competiciones de otras especialidades.",
+      "texto": "Para quien busca una introducción breve a la esgrima con Manual del Sport: (Esgrima): 10 (Minor) de Antonio Viada Viladesau. Encaja con lectores de Ocio y aficiones interesados en deporte histórico; no encaja con quien espere una novela o un tratado extenso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manual del Sport: (Esgrima): 10 (Minor) está disponible en tapa blanda, con 81 páginas en castellano. Su extensión permite transportarlo con facilidad y consultar el texto en sesiones breves, además de marcar los pasajes relacionados con la esgrima que se quieran recuperar.",
+      "texto": "Manual del Sport: (Esgrima): 10 (Minor) de Antonio Viada Viladesau solo consta en Tapa blanda y suma 81 páginas en la edición de Agea Editora. Con publicación de 2026-09-29 en castellano, el volumen ligero cabe en la bolsa de deporte y se consulta entre asaltos sin ocupar.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se alinea por temática deportiva con 100 motivos para que te guste el rugby: 38 (Cien x 100) de Fernando Castán y con 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION) de Foro De Opinión El Caballo Español. Mientras esos títulos se centran en rugby y equitación, este se centra en esgrima dentro de la colección Minor.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788493189631",
+        "isbn-9788418735837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77176e1115443533",
-  "origen": "chatgpt-web"
+  "fuente_hash": "07808289e6575558",
+  "origen": "meta-web"
 }

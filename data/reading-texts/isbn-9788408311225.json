@@ -1,39 +1,49 @@
 {
   "id": "isbn-9788408311225",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a viajeros que desean organizar una estancia en México y preparar sus propios itinerarios. Su orientación práctica responde a necesidades distintas de las de quienes buscan una novela ambientada en el país.",
+      "texto": "Encaja con quien organiza itinerarios por México y necesita rutas detalladas, las mejores experiencias, mapas y consejos de expertos reunidos en un tomo. No encaja con quien busca relato literario o monografía histórica, porque el enfoque es de guía práctica de país.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata México como destino con rutas detalladas, mejores experiencias, mapas y consejos de expertos, según indica el propio título. Es obra coral de John Hecht, Nellie Huang, Anna Kaminski y otros autores, editada como guía de país Lonely Planet.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar los mapas y las rutas sobre papel durante la planificación. Sus 712 páginas hacen que resulte más manejable como referencia en el alojamiento que durante desplazamientos con equipaje reducido.",
+      "texto": "En Tapa blanda, sus 712 páginas ofrecen espacio para mapas y rutas sin hacer el volumen inmanejable en mochila. Al ser el único formato disponible, es la opción para consulta en ruta y planificación previa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Argentina y Uruguay 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) la estructura de guía turística nacional y la participación de Anna Kaminski. La diferencia fundamental está en los destinos que abarca cada publicación.",
+      "texto": "Costa Rica 10: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte estructura y propósito, cambia país y equipo autoral. Japón 6 (Guías de País Lonely Planet) mantiene el sello Lonely Planet y el formato de guía extensa, pero con contexto cultural y logístico distinto al mexicano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408266532"
+        "isbn-9788408311812",
+        "isbn-9788408175230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fb8215ced6cc8d2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4fc2d71d79ea789b",
+  "origen": "meta-web"
 }

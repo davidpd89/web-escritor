@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes de disciplinas sanitarias y profesionales interesados en relacionar los microorganismos con las respuestas del sistema inmunitario. El planteamiento mediante casos clínicos lo diferencia de los libros de divulgación sobre inmunología destinados al público general.",
+      "texto": "Encaja con personal de laboratorio y estudiantes que trabajan casos de microbiología e inmunología desde el microorganismo a la respuesta inmunitaria. No encaja con quien busque divulgación para público general, porque es un manual de 50 páginas incluido en ciencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura técnica de carácter formativo basada en situaciones clínicas. Su eje temático conecta la microbiología con los mecanismos de respuesta inmunitaria, desde una perspectiva aplicada que permite relacionar ambas disciplinas durante el estudio.",
+      "texto": "Propone una lectura de formación basada en casos clínicos, Parte I, centrada en el paso del microorganismo a la respuesta inmunitaria. Por estructura y extensión, funciona como cuaderno de trabajo y no como ensayo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra el contenido formativo en 50 páginas. Su extensión permite utilizarla como material complementario durante sesiones de estudio de microbiología e inmunología, transportarla junto a otros manuales y realizar anotaciones sobre los casos clínicos.",
+      "texto": "Solo aparece en Tapa blanda, con 50 páginas que se consultan rápido en prácticas. Ese formato permite llevarlo junto a otros manuales breves del mismo equipo autoral.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casos clínicos de Microbiología e Inmunología. Del microorganismo a la respuesta inmunitaria. Parte II comparte temática y equipo de autores con este volumen, identificado en su título como Parte I. Bioestadística aplicada al laboratorio clínico, firmado por los mismos autores, desplaza el foco hacia la aplicación de métodos estadísticos en el laboratorio.",
+      "texto": "Con Casos clínicos de Microbiología e Inmunología. Del microorganismo a la respuesta inmunitaria. Parte II continúa la misma materia y enfoque por casos, mientras esta entrega es la Parte I. Frente a Bioestadística aplicada al laboratorio clínico, coincide en autores y en el área de laboratorio, pero uno trata bioestadística y el otro microbiología e inmunología.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "afines_catalogo",
         "autores"
       ],
       "enlaces": [
@@ -44,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2abfad69bf68e461",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b0883e4dbd76e030",
+  "origen": "meta-web"
 }

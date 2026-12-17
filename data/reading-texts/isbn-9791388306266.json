@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer las trayectorias personales de escritores mediante biografías breves acompañadas de ilustraciones. Su estructura de retratos individuales responde menos a quienes buscan una investigación extensa sobre la vida de un único autor.",
+      "texto": "Encaja con quien lee Biografías y memorias de escritoras y escritores y quiere retratos breves con ilustración. No encaja con quien busca novela o ensayo académico extenso, porque reúne piezas cortas ya publicadas esta década.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Nórdica Libros reúne en un volumen de 352 páginas las diez biografías elaboradas durante una década por Jesús Marchamalo y Antonio Santos. La edición en tapa blanda incorpora los grabados de Antonio Santos y un prólogo firmado por Luis Landero.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Retratos literarios aborda las vidas de escritores mediante semblanzas biográficas que combinan texto e imagen. Jesús Marchamalo selecciona episodios de sus trayectorias, mientras que los grabados de Antonio Santos aportan una dimensión visual a cada retrato.",
-      "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición es Tapa blanda · Nórdica Libros, en castellano, de Nórdica Libros. Consta de 352 páginas y su publicación editorial es 2026-09-28, volumen que reúne lo creado por Marchamalo y Santos.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda diez biografías antológicas de escritoras y escritores, escritas por Jesús Marchamalo e ilustradas por Antonio Santos, editadas por Diego Moreno. Añade prólogo de Luis Landero y explica cómo cada librito condensa vida y obra con grabados.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar los textos y grabados en un volumen físico de 352 páginas. Kindle facilita llevar la recopilación completa en un dispositivo compatible y distribuir la lectura entre sesiones dedicadas a distintas figuras literarias.",
+      "texto": "En Tapa blanda, las 352 páginas con ilustración de Santos se disfrutan mejor en papel para ver los grabados. En Kindle, el mismo volumen viaja entero en el móvil para consulta rápida de cada retrato.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -39,19 +43,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por las experiencias personales. Mientras ese título plantea su contenido alrededor de aprendizajes vitales, Retratos literarios reúne semblanzas de distintos escritores e incorpora grabados a su tratamiento biográfico.",
+      "texto": "Se acerca a \"Saben que lo sé todo\": Mi vida en \"Françafrique\" por compartir enfoque de memoria personal, pero Retratos literarios no es testimonio político sino biografías literarias ilustradas. Frente a 1 de 700. Mi historia, ambos son Biografías y memorias, pero este reúne varias vidas de autores y no una historia única.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9782315023707",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "621bc58c166b6d39",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida que encontré, de Yessi Morel, se dirige a lectores interesados en las experiencias personales, el desarrollo personal y las cuestiones familiares. Por su orientación hacia las memorias y la autoayuda, se distancia de los manuales técnicos y de quienes buscan una novela de ficción.",
+      "texto": "Encaja con lectores de biografías y memorias y desarrollo personal que quieran una historia personal en primera persona como La vida que encontré, de Yessi Morel. No encaja con quien busca novela de misterio o ensayo académico, por el enfoque autobiográfico que señala la editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 204 páginas de La vida que encontré en un volumen físico que permite marcar pasajes y conservarlo en papel. Kindle ofrece la misma extensión de lectura en formato digital, con la comodidad de llevarlo en el móvil o en un lector electrónico.",
+      "texto": "La edición en tapa blanda de Editorial Letra Minúscula, con 204 páginas, funciona para lectura seguida y para anotar. En Kindle esas 204 páginas se llevan en el móvil y permiten consultar el relato en cualquier momento.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 1 de 700. Mi historia, de Rocío Ortega López, comparte el formato de biografías y memorias en primera persona, aunque La vida que encontré, de Yessi Morel, está además incluida en autoayuda y familia y crianza. Frente a Abrazando cada desafío: Después de 690 noches sin dormir, de María del Carmen Zamora Z., coincide en el testimonio personal de superación, con una experiencia central diferente.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9789993929697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f3ea89fe9a1718c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "306100d49776f705",
+  "origen": "meta-web"
 }

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un texto corto sobre derecho urbanístico y tenencia en Colombia; el título La Tierra Que Se Habita Y Necesita Para La Vida Digna lo acota a asentamientos y sostenibilidad. No encaja con quien quiere ficción o manual técnico de otra rama, porque la edición de Editorial Academica Espanola se incluye en derecho y consta de 76 páginas.",
+      "texto": "Para quien necesita derecho urbanístico centrado en Colombia y asentamientos, con un texto de 76 páginas de Wilson Alonso Restrepo Florez. La Tierra Que Se Habita Y Necesita Para La Vida Digna aborda tenencia, legalización y sostenibilidad según su propio título. No es para quien busca narrativa o guía general de derecho español.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 76 páginas de Editorial Academica Espanola se llevan a clase o reunión y permiten subrayar normativa. Al figurar solo tapa blanda, no hay opción en tapa dura, Kindle o audiolibro aquí.",
+      "texto": "Figura en Tapa blanda y en la edición Tapa blanda · Editorial Academica Espanola. Con 76 páginas, es un cuadernillo manejable para consulta puntual y transporte. Es la única opción listada.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, La Tierra Que Se Habita Y Necesita Para La Vida Digna trata también de asuntos legales, pero centrado en tenencia, legalización y sostenibilidad de los asentamientos en Colombia y con 76 páginas de Wilson Alonso Restrepo Florez. Con Actas de derecho industrial y derecho de autor, de Anxo Tato Plaza, Julio Costas Comesaña, comparte el lector que busca textos jurídicos y se separa por tema específico y por autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388078644",
+        "isbn-9791388286506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b22361644b8112d",
+  "fuente_hash": "c4ddaeb50bc4025d",
   "origen": "meta-web"
 }

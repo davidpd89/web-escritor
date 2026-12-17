@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con prelectores que disfrutan de álbumes sin texto o con poco texto para interpretar con imágenes. No encaja con quien busca novela infantil con capítulos, porque Ladrón de gallinas, de Béatrice Rodriguez, consta de 24 páginas en libro de cartón.",
+      "texto": "Encaja con primeros lectores que entran por la imagen y con mediadores que buscan un álbum de 24 páginas para leer juntos. No encaja con quien necesita texto largo o capítulos para lectura autónoma extensa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza mirando y contando la historia a partir de las ilustraciones, pasando páginas de cartón resistentes. Ladrón de gallinas, de Béatrice Rodriguez, editado por Libros del Zorro Rojo en libro de cartón, se presta a la lectura compartida y a volver atrás para seguir detalles.",
+      "texto": "Se usa pasando páginas y siguiendo la narración visual, sin texto corrido. Al ser libro de cartón editado por Libros del Zorro Rojo, aguanta la manipulación repetida y la lectura en voz alta a corta distancia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formato_edicion",
         "editorial",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura de cartón aguanta el uso de manos pequeñas y la relectura frecuente. Entre los formatos disponibles figura Tapa dura y su edición es Libro de cartón · Libros del Zorro Rojo.",
+      "texto": "Está solo en tapa dura como libro de cartón, con 24 páginas, editado por Libros del Zorro Rojo en castellano. El cartón resiste la manipulación repetida y el formato de 24 páginas permite una lectura seguida en pocos minutos. Queda como pieza visible en la estantería de infantil.",
       "evidencias": [
         "formatos_disponibles",
         "formato_edicion",
-        "edicion"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, que repasa una revista, Ladrón de gallinas propone narración visual sin aparato histórico. 100 juegos divertidos - el fútbol, de BALLON, es libro de actividades con reglas, mientras este es álbum para interpretar.",
+      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), que expone datos históricos, Ladrón de gallinas se apoya en imagen sin texto explicativo. Frente a 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), que es informativo, este es un álbum para interpretar con la vista.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402425171",
-        "isbn-9789403239484"
+        "isbn-9788427218062",
+        "isbn-9788427215023"
       ]
     }
   ],

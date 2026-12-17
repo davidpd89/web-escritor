@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791399120660",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca Historia en formato extenso, con 504 páginas y firma de Emma Southon. No encaja con quien quiere novela, porque SERVUS: Cómo la esclavitud creó el imperio romano (HISTORIA) consta en Editorial Pasado y Presente como obra de historia.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa blanda entre los formatos disponibles. Sus 504 páginas piden lectura asentada y soporte cómodo para capítulos largos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), de José Antonio Munita Loinaz, Agurtzane Paz Moro, Ismael García Gómez, José Rodríguez Fernández, Ana Galdós Monfort: \"Libros de Cámara del Concejo\". coincide en el trabajo con fuentes de archivo y se diferencia en escala local y en autoría respecto a Emma Southon.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413195520"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "18008568b5a59c9a",
+  "origen": "meta-web"
+}

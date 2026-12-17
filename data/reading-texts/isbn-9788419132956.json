@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta antología encaja con lectores interesados en la poesía de Andrés Trapiello y en su trayectoria personal. La combinación de versos y comentarios en prosa responde a quienes buscan conocer al autor a través de su producción poética, frente a quienes prefieren una narración de argumento continuo.",
+      "texto": "Encaja con lectores que leen poesía y quieren conocer la trayectoria de Andrés Trapiello en verso y prosa. No encaja con quien busque novela o un poemario breve de un solo periodo.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -13,29 +14,33 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El volumen reúne más de noventa poemas que Andrés Trapiello ha seleccionado entre sus diez libros publicados. Las composiciones aparecen acompañadas de textos en prosa que aportan una dimensión autobiográfica. La recopilación abarca casi medio siglo de dedicación a la poesía.",
+      "texto": "Este libro propone una lectura poética en forma de antología comentada de Andrés Trapiello, en edición corregida y aumentada. Mezcla verso y prosa para trazar un autorretrato íntimo, tras casi medio siglo de trabajo en el género. Con 368 páginas en rústica con solapas, se presta a la lectura pausada y a volver sobre poemas concretos.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 368 páginas y presenta una encuadernación rústica con solapas. El papel facilita alternar entre los poemas y sus comentarios, además de marcar composiciones concretas. Kindle permite consultar la antología desde un lector electrónico o un móvil.",
+      "texto": "En tapa blanda, sus 368 páginas se prestan a la lectura pausada y a volver sobre poemas concretos. En Kindle, la misma antología se lleva entera en el móvil y permite leer un poema en cualquier momento.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El buen suceso (La Cruz del Sur) y A las mil maravillas comparten autoría con esta antología de Andrés Trapiello. La recopilación ofrece una perspectiva autobiográfica de su producción poética, mientras que A las mil maravillas aborda la colaboración entre escritores e ilustradores en la prensa.",
+      "texto": "Frente a El buen suceso (La Cruz del Sur), de Andrés Trapiello, comparte autor y poemas que buscan sencillez y naturalidad, pero esta antología recorre casi medio siglo de trabajo en lugar de un solo libro. Frente a A las mil maravillas, de Andrés Trapiello, comparte autor, pero gira en torno al trabajo conjunto en prensa entre escritor e ilustrador en lugar de la antología poética.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388054549",
@@ -45,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1562781693cbe3b8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d701a0d1e571108",
+  "origen": "meta-web"
 }

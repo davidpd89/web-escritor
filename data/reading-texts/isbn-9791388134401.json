@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lejos del corazón encaja con lectores que buscan ficción ambientada en el pasado y disponen de tiempo para una lectura de 430 páginas. Su planteamiento como novela histórica responde a un interés distinto del de quienes buscan documentación histórica de carácter académico.",
+      "texto": "Lejos del corazón, de David Arboledas, encaja con quien busca novela histórica y aventuras en castellano. Con 430 páginas, pide lectores habituados a tramas largas de fondo histórico; quien evite la novela histórica no encontrará aquí misterio contemporáneo ni ciencia ficción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Distrito 93 publica Lejos del corazón en tapa blanda, con 430 páginas en castellano. La encuadernación flexible permite disponer de un ejemplar físico para repartir la lectura entre sesiones y señalar el punto de continuación con un marcapáginas.",
+      "texto": "Solo está en Tapa blanda y edición Tapa blanda · Distrito 93. Sus 430 páginas en tapa blanda permiten subrayado y transporte en mochila; al no haber Kindle ni audiolibro, no hay opción de lectura en el móvil o escucha.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, que también es novela histórica de campaña, Lejos del corazón, de David Arboledas, cambia de periodo y de autoría. Amazonas: Las reinas guereras (Narrativas Históricas), de Javier Pellicer, comparte la etiqueta de Narrativas Históricas pero desde protagonistas guerreras y no desde el mismo enfoque.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786287897090",
+        "isbn-9788435065429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bbf80820a711fd7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "150afc106cc72190",
+  "origen": "meta-web"
 }

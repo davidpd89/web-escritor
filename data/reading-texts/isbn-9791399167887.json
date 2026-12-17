@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura breve de Juan Ángel Castaño que conecta con el Cid y la Celestina desde Arte y diseño. Con 134 páginas y filiación en Narrativa contemporánea, no encaja con quien quiere una novela extensa o centrada en trama contemporánea ajena a clásicos.",
+      "texto": "Encaja con quien sigue a Juan Ángel Castaño y le interesa el puente entre el Cid y la Celestina; Seis pasos desdeb el Cid a la Celestina: 12 (Frutos Secos Narrativa) se mueve entre narrativa contemporánea y arte y diseño. No encaja con quien busca una novela histórica al uso o un manual académico extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, edición de Ediciones Frutos del Tiempo con 134 páginas. Ese acabado permite subrayar, prestar y conservar el ejemplar, frente a una lectura solo en pantalla.",
+      "texto": "En tapa blanda, sus 134 páginas de Ediciones Frutos del Tiempo resultan manejables para lectura en casa o transporte. Al figurar solo Tapa blanda, esa es la edición en castellano disponible para este libro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cómo se filma un unicornio (Las Hespérides), de Emilio Belmonte y a El alma de mi tierra, de Francisco José Ruiz Molina, comparte el foco en arte y creación. Seis pasos desdeb el Cid a la Celestina: 12 (Frutos Secos Narrativa) parte del Cid a la Celestina según su título, mientras los otros exploran cine y territorio desde miradas personales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418657863",
+        "isbn-9788460670360"
       ]
     }
   ],

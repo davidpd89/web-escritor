@@ -4,61 +4,65 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles y familias interesadas en los clásicos de aventuras con elementos visuales desplegables. Su combinación de imágenes y texto íntegro responde a intereses distintos de los de quienes buscan una lectura exclusivamente textual.",
+      "texto": "Para hogares que quieren El Principito con lectura manipulativa y texto íntegro. Encaja con lectores desde primeras lecturas que disfrutan de pop-up y clásicos ilustrados. No encaja con quien busque edición de bolsillo ligera o solo texto sin desplegables.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Salamandra reside en combinar los desplegables con la versión completa del texto de Antoine de Saint-Exupéry. El volumen tiene 64 páginas en castellano y encuadernación en tapa dura.",
+      "texto": "Edición Pop-up Edition de Salamandra en tapa dura con ilustraciones desplegables y texto íntegro. Consta de 64 páginas y pertenece a Biblioteca Saint-Exupéry. Publicación editorial: 2015-10-08, en castellano.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "editorial",
-        "autores",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "formato_edicion",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La apertura de las páginas permite explorar las ilustraciones desplegables durante la lectura. Los niños pueden alternar la observación de las imágenes con la lectura del relato completo, solos o acompañados por un adulto.",
+      "texto": "Se abre como libro pop-up en tapa dura: cada doble página despliega ilustraciones que acompañan el texto íntegro. Con 64 páginas, permite lectura compartida en voz alta y exploración de los desplegables. Requiere manejo cuidadoso por los mecanismos de papel.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aporta rigidez al volumen y permite conservar sus elementos desplegables dentro de una encuadernación física. Sus 64 páginas pueden utilizarse tanto para la lectura compartida como para un regalo infantil.",
+      "texto": "Solo consta en Tapa dura en los formatos disponibles. La tapa dura protege los desplegables y facilita que el libro quede de pie al abrirse. Con 64 páginas, resulta manejable para mesa y estantería infantil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El principito: Incluye las acuarelas del autor (Austral Intrépida) comparte la obra original de Antoine de Saint-Exupéry. La diferencia entre ambas ediciones está en su propuesta visual: una incorpora las acuarelas del escritor y la otra integra ilustraciones desplegables.",
+      "texto": "Frente a El Principito (Calcetín), de Antoine de Saint-Exupéry, que mantiene el diálogo del aviador en el desierto y el niño del asteroide en formato estándar, esta Pop-up Edition añade ilustraciones desplegables. Frente a El Principito (edición de lujo con cantos pintados): Con las acuarelas del autor (Biblioteca Saint-Exupéry), de Antoine de Saint-Exupéry, que destaca por cantos pintados y acuarelas, la edición pop-up prioriza el juego visual tridimensional.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408317449",
         "isbn-9788491429050",
         "isbn-9788412901177",
         "isbn-9788418797453",
-        "isbn-9788419868725"
+        "isbn-9788419868725",
+        "isbn-9788498381498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d388f02e891e61c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9a4ffddff2049dad",
+  "origen": "meta-web"
 }

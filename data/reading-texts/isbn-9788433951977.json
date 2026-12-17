@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los enigmas literarios, la identidad cultural y las consecuencias del colonialismo. Se aleja de las preferencias de quienes buscan una investigación criminal convencional centrada exclusivamente en resolver un delito.",
+      "texto": "Es para quien disfruta de thrillers literarios sobre la búsqueda de un autor y un libro perdido. No es para quien quiere una intriga policial rápida sin capas sobre colonialismo y escritura.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un thriller literario que convierte la investigación de una desaparición en una reflexión sobre la escritura. Combina acontecimientos de 1938 y 2018 mediante una estructura de historias entrelazadas que aborda también la identidad del escritor.",
+      "texto": "Propone una lectura de iniciación y búsqueda en torno a T. C. Elimane y su novela El laberinto de lo inhumano. La premisa combina libro maldito, acusación de plagio en 1938 y, en 2018, la indagación de Diégane Latyr Faye desde París.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 456 páginas permite abordar una novela extensa en papel. Su encuadernación facilita el transporte durante una lectura repartida en varias sesiones y permite volver a los pasajes que conectan las distintas épocas narrativas.",
+      "texto": "En tapa blanda, las 456 páginas de La más recóndita memoria de los hombres (Compactos) se leen cómodas en tramos largos. En Kindle permite llevar la novela y sus cambios de tiempo y lugar sin peso extra.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el planteamiento de thriller. Mientras este último vincula el suspense al periodo de adviento, la novela de Mohamed Mbougar Sarr desarrolla una investigación literaria que atraviesa distintas generaciones y aborda las consecuencias del colonialismo.",
+      "texto": "Comparado con 25 días hasta Navidad, de Per Jacobsen, ambos se presentan como thriller, pero este se centra en la memoria literaria y no en el formato de adviento. Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, la diferencia está en que aquí prima la indagación intelectual sobre el escritor maldito.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791388058615",
         "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba39a8c74006a675",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2cfcdca801bccd27",
+  "origen": "meta-web"
 }

@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emma encaja con lectores adultos interesados en novelas que combinan las relaciones sentimentales y el humor. Su extensión de 560 páginas puede resultar menos adecuada para quienes buscan una lectura romántica breve.",
+      "texto": "Encaja con quien quiera leer Emma de Jane Austen en castellano en una edición extensa de 560 páginas. No encaja con quien busque una lectura breve o una edición de bolsillo, porque esta propuesta apuesta por el texto completo en un volumen amplio.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar en la biblioteca personal una novela de 560 páginas o entregarla como regalo. Kindle permite leer la obra completa en dispositivos compatibles y ajustar el tamaño de la letra.",
+      "texto": "En tapa dura, sus 560 páginas quedan bien protegidas para la relectura y para tener el libro en la estantería. En Kindle, ese mismo texto se lleva entero en el móvil y resulta más manejable para leer fuera de casa.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma (Biblioteca Jane Austen) y Emma: Edición especial con cantos tintados (Alianza Clásicos) presentan la misma obra de Jane Austen. La segunda incorpora cantos tintados, un elemento ornamental que permite distinguirla de esta edición de 560 páginas en tapa dura.",
+      "texto": "Emma: 3 (Nueva), de Jane Austen, presenta la misma obra de la misma autora, así que la diferencia está en la edición y no en la historia. Emma (Biblioteca Jane Austen), también de Jane Austen, comparte autora y título, y sirve para comparar ediciones antes de decidir cuál conviene tener.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408304982",
-        "isbn-9791370094430"
+        "isbn-9791387877347",
+        "isbn-9788408304982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80f2afa54336efc7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "459efd06cd46909a",
+  "origen": "meta-web"
 }

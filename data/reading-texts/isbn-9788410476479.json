@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las locas que no lo eran: 131 (Ensayo) se dirige a lectores interesados en historia, ensayo y divulgación científica. Carmen V. Valiña firma un volumen de 128 páginas, alejado de la extensión habitual de un tratado amplio o una novela larga.",
+      "texto": "Se dirige a lectores adultos interesados en el ensayo y en cuestiones relacionadas con la historia y la ciencia. Su naturaleza de no ficción y sus 128 páginas encajan con quienes buscan una lectura de reflexión, frente a quienes prefieren una trama novelesca.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las locas que no lo eran: 131 (Ensayo) está editado en tapa blanda y contiene 128 páginas. La edición en castellano de Pepitas de calabaza reúne el texto en un volumen de papel relativamente breve, apropiado para transportarlo y consultar sus páginas.",
+      "texto": "La tapa blanda ofrece una edición física de 128 páginas con cubierta flexible. Su extensión permite transportar el volumen con facilidad, realizar anotaciones durante la lectura y señalar fragmentos para consultarlos posteriormente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1927: La revolución de la cultura (Historia), de José-Carlos Mainer, comparte con el ensayo de Carmen V. Valiña el interés por cuestiones históricas. El primero delimita su asunto mediante un año y una transformación cultural, mientras que el segundo incorpora también una dimensión científica.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "489f894be3376fde",
+  "fuente_hash": "0c0d356149aff29f",
   "origen": "chatgpt-web"
 }

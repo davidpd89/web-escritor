@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que buscan historias donde el terror sobrenatural convive con la persecución de criminales. Resulta menos afín a quienes prefieren una fantasía sin amenazas violentas o una trama completamente independiente, puesto que recupera acontecimientos de la entrega anterior.",
+      "texto": "Encaja con lectores de cómic que buscan terror y fantasía con un asesino en serie en Nueva Orleans. AJ Ampadu y Sergio Montes ponen a Shadowman frente a esa amenaza en el Lado Muerto. No encaja con lectores que eviten los relatos de asesinos ni con quien busque una historia infantil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Valiant Beyond: Relatos de Shadowman vol. 2 combina una amenaza criminal con elementos fantásticos y sobrenaturales. El conflicto sitúa a Shadowman frente a un asesino cuya actividad afecta tanto a Nueva Orleans como al Lado Muerto, ampliando el peligro más allá del entorno urbano convencional.",
+      "texto": "Propone una lectura de cómic de terror y fantasía en 80 páginas, con fantasmas del bayou. El planteamiento presenta a un criminal que amenaza Nueva Orleans y el Lado Muerto. Solo Shadowman se interpone en su camino.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 80 páginas, una extensión reducida que permite abordar esta entrega en pocas sesiones. Su encuadernación flexible ocupa poco espacio y facilita conservar el volumen junto a las demás entregas de la colección sin recurrir a una edición física más voluminosa.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda, un formato cómodo para un volumen de 80 páginas. Se lee de una sentada y se guarda junto a otros volúmenes de la serie. Para quien colecciona la colección, el papel mantiene juntas las entregas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "After God 7 (Shônen) comparte con Valiant Beyond: Relatos de Shadowman vol. 2 la presencia de amenazas que ponen en peligro a los habitantes de una ciudad. La obra de Sumi Eno desarrolla la supervivencia humana en un escenario apocalíptico, mientras que Shadowman afronta una amenaza criminal que alcanza también un ámbito sobrenatural.",
+      "texto": "After God 7 (Shônen) comparte el clima oscuro y la lucha por sobrevivir en un mundo hostil, aunque con otra amenaza y otros personajes. Chainsaw man 21 ofrece también acción y elementos fantásticos, pero con un tono y un universo distintos al de Shadowman. Valiant Beyond: Relatos de Shadowman vol. 2 se distingue por situar su amenaza en Nueva Orleans y el Lado Muerto.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962388"
+        "isbn-9791387962388",
+        "isbn-9788467982114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd64828db8116583",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e04ea3af06f4b0d0",
+  "origen": "meta-web"
 }

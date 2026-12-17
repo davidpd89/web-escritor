@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes buscan material de estudio para Administrativos de la Comunidad de Madrid, especialmente en el ámbito de la preparación administrativa. Por su carácter de temario y sus 634 páginas, no responde a la búsqueda de una novela ni de una lectura breve de entretenimiento.",
+      "texto": "Es para quien prepara oposiciones y necesita el temario de administrativos de la Comunidad de Madrid. No encaja con quien busca narrativa o ensayo divulgativo, porque Temario 3 Administrativos de la Comunidad de Madrid figura en Manuales y formación y consta de 634 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Temario 3 Administrativos de la Comunidad de Madrid se presenta en tapa blanda, con 634 páginas en castellano. Esta edición física permite consultar apartados y volver a ellos durante el estudio, aunque su extensión supone manejar un volumen considerable de papel.",
+      "texto": "Solo consta en Tapa blanda, con 634 páginas para estudio continuado. El contenido de Temario 3 Administrativos de la Comunidad de Madrid admite subrayado y traslado diario entre casa y academia.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en finalidad de estudio con Temario 1 Escala Auxiliar Administrativa Universidad Carlos III, de Varios autores, que también aborda temario administrativo. Frente a Aplicaciones informáticas de tratamiento de textos: 1 (CERTIFICADOS DE PROFESIONALIDAD), de Varios autores, uno es temario jurídico-administrativo y el otro es contenido ofimático, aunque ambos figuran como manuales de Varios autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788416745173",
+        "isbn-9788410779402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37abc044f6e6c020",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0f7c92b3fb0bf244",
+  "origen": "meta-web"
 }

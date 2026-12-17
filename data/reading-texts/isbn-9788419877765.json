@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788419877765",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Está pensado para lectores adultos de ensayo, con interés por lo romántico según anuncia el subtítulo. No es la opción de quien busque una novela al uso ni una lectura corta, porque alcanza las 436 páginas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda, de Ediciones Espuela de Plata. Con 436 páginas, conviene tratarla como libro de lectura en casa o de transporte ocasional, más que como volumen de bolsillo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es La biblia de los idiotas: 11 (Marelle), también de Lorenzo Luengo. La diferencia visible está en el planteamiento: El don tenebroso: Un ensayo romántico: 52 (Otros títulos) se presenta como ensayo, mientras que el otro título no anuncia ese género.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498891607"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "08a4984a2bf90908",
+  "origen": "meta-web"
+}

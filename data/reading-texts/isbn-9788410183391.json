@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia y el ensayo, especialmente en la relación entre la alimentación y el pasado. Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor), de Andreas Viestad, no responde a la búsqueda de una novela de ficción ni de un recetario práctico.",
+      "texto": "Encaja con lectores de ensayo e historia que quieran Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor), de Andreas Viestad, en 208 páginas. No encaja con quien busca ficción o un manual de cocina práctico, porque su encuadre es Historia y Ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 208 páginas de Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor). Publicada en castellano por Ediciones Siruela, permite consultar el ensayo en papel y transportarlo sin el peso habitual de una encuadernación rígida.",
+      "texto": "En tapa blanda, las 208 páginas de Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor) se abren con comodidad para consulta y notas al margen. Es el formato listado y sirve para lectura en mesa y para subrayar.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), de Carlos Brito Díaz, Antonio Cano Ginés, María del Cristo Rodríguez Gómez comparte con Una cena en Roma: La historia del mundo en un menú: 146 (Biblioteca de Ensayo / Serie mayor), de Andreas Viestad, el enfoque de ensayo, pero trabaja textos coloniales frente al menú como hilo histórico. 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, coincide en historia, aunque se centra en mitos nacionales y no en una cena como estructura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491925422",
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6f4d52d2437e355",
-  "origen": "chatgpt-web"
+  "fuente_hash": "290eaed5823fe6f2",
+  "origen": "meta-web"
 }

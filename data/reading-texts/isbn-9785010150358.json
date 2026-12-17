@@ -1,26 +1,47 @@
 {
   "id": "isbn-9785010150358",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el pensamiento económico y la crítica de la economía política. Su planteamiento teórico responde a intereses distintos de los de quienes buscan instrucciones prácticas para gestionar empresas o finanzas personales.",
+      "texto": "Encaja con lectores de filosofía y economía que quieren leer a Carlos Marx en castellano en edición de tapa blanda. No encaja con quien busca ficción o un manual práctico actual de finanzas. Contribución a la crítica de la economía política: Con una introducción crítica consta de 264 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 264 páginas y permite trabajar sobre el texto mediante anotaciones manuscritas y marcadores. Kindle facilita la búsqueda de términos, el subrayado digital y la consulta desde dispositivos compatibles.",
+      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda, con 264 páginas, sirve para anotar; el Kindle permite llevar el texto en el móvil y buscar pasajes. Edición de Editorial Progreso en castellano.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), ambos tratan raíces económicas y políticas, pero desde tradiciones opuestas. Respecto a Dinerosofía: Conoce y cuida la Economía con Filosofía, comparten el cruce de economía y filosofía, con distinta autoría y enfoque.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388182457",
+        "isbn-9791388613098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2574d546b0400c3b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7bd804d9484c7209",
+  "origen": "meta-web"
 }

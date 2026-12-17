@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público infantil interesado en los libros ilustrados y en el baile como propuesta temática. Sus 48 páginas permiten plantear sesiones de lectura compartida, frente a las lecturas narrativas extensas que buscan otros lectores.",
+      "texto": "Encaja con niños que disfruten moverse y jugar con el baile en Baila (ILUSTRADOS), de Pato Mena. No encaja con lectores que busquen una novela con trama, porque la editorial lo incluye en infantil y tiene 48 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 48 páginas del volumen durante su manipulación habitual. Es una encuadernación que facilita el uso repetido del libro en sesiones de lectura compartida y su conservación en una biblioteca infantil.",
+      "texto": "Baila (ILUSTRADOS), de Pato Mena, se ofrece en tapa dura, con 48 páginas en castellano. La cubierta rígida aguanta la lectura repetida en casa o en clase y protege las páginas con el uso de niños. Sirve para leer en voz alta, para seguir el movimiento y para regalar.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Baila (ILUSTRADOS) comparte público infantil con 100 juegos divertidos - el fútbol y el interés temático por actividades relacionadas con el movimiento. La diferencia está en la propuesta de cada título: el baile en el primero y los juegos vinculados al fútbol en el segundo.",
+      "texto": "Comparte con 100 juegos divertidos - el fútbol, de BALLON, el enfoque lúdico para niños. Baila (ILUSTRADOS) gira en torno al baile, mientras el otro propone juegos en torno al fútbol.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9789403239484"
@@ -35,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a180328f54671196",
-  "origen": "chatgpt-web"
+  "fuente_hash": "682899e138d2b822",
+  "origen": "meta-web"
 }

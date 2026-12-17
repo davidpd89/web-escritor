@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de Junichiro Tanizaki en castellano y con edición en tapa blanda. No encaja con quien evita novelas clasificadas por la editorial en narrativa contemporánea o quiere otro idioma distinto al español.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El libro se presenta en tapa blanda, con 304 páginas, en edición de Satori Ediciones C.b. Ese soporte en papel facilita subrayar y guardar en estantería la edición de Junichiro Tanizaki.",
+      "texto": "Encaja con quien lee narrativa de Junichiro Tanizaki y busca una novela en castellano de 304 páginas. Quien prefiera relatos breves o lecturas actuales de otro ámbito puede no encontrar aquí lo que busca.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer en casa o llevar en el bolso. Sus 304 páginas se manejan bien en una edición de Satori Ediciones pensada para la lectura continuada.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Crónica de una cocina (Maestros de la literatura japonesa), de Junichiro Tanizaki comparte autor y colección Maestros de la literatura japonesa, pero cambia de título y enfoque dentro del mismo sello Satori Ediciones C.b. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, la diferencia está en autoría y en que El amor de un idiota (NE) (Maestros de la literatura japonesa) se presenta como narrativa contemporánea de un solo autor japonés.",
+      "texto": "Comparte autor con Crónica de una cocina (Maestros de la literatura japonesa), de Junichiro Tanizaki, así que quien disfrute de la voz de Tanizaki encontrará un terreno cercano. Se diferencia de (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, por la autoría y el punto de partida, más ligado a una sola firma literaria.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410404267",
@@ -41,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a998856c484641e5",
+  "fuente_hash": "8202829af3587f82",
   "origen": "meta-web"
 }

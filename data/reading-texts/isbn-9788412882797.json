@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los enemigos de la mujer, de Vicente Blasco Ibáñez, va con lectores que buscan clásicos largos en castellano de narrativa contemporánea. No cuadra con quien evite la tapa blanda de Editorial Balduque S.l. o prefiera libros por debajo de 544 páginas.",
+      "texto": "Los enemigos de la mujer encaja con quienes desean profundizar en la narrativa clásica de Vicente Blasco Ibáñez mediante una lectura extensa. Con 544 páginas, se aleja de las preferencias de quienes buscan obras cortas para leer en pocas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda entre los formatos disponibles, con 544 páginas en la edición de Editorial Balduque S.l. En ese formato pesa menos que un cartoné y sigue permitiendo lectura en transporte, aunque ocupa sitio en estantería.",
+      "texto": "Kindle facilita la lectura de Los enemigos de la mujer durante los desplazamientos sin transportar un volumen de 544 páginas. La tapa blanda responde a quienes prefieren conservar el ejemplar físico, marcar pasajes o regalar una edición en papel.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mare Nostrum comparte con Los enemigos de la mujer la autoría de Vicente Blasco Ibáñez y la inclusión en clásicos y narrativa contemporánea; El paraíso de las mujeres, de Vicente Blasco Ibáñez, mantiene la misma autoría y la misma línea de catálogo, con otro planteamiento dentro de los clásicos.",
+      "texto": "El paraíso de las mujeres comparte con Los enemigos de la mujer la autoría de Vicente Blasco Ibáñez y una referencia expresa a la mujer desde el título. 1+1 Clásicos POP ofrece un contraste de autoría, pues reúne la participación de Varios autores frente a una obra de un único escritor.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399337600",
-        "isbn-9791399337617"
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e05b6661693824b",
-  "origen": "meta-web"
+  "fuente_hash": "0e0f051e0a32d984",
+  "origen": "chatgpt-web"
 }

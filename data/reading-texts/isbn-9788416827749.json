@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Busca a quien disfruta de las investigaciones deductivas de Doyle Arthur Conan. Lo mejor de Sherlock Holmes: 12 (UNIVERSO) se mueve en Misterio y thriller, con casos cerrados y pistas encadenadas, y no encaja con quien evita las antologías extensas de relatos detectivescos.",
+      "texto": "Encaja con lectores adultos que quieren leer a Sherlock Holmes en una selección amplia de Arthur Conan Doyle. No encaja con quien busque una única novela corta, porque esta edición consta de 5000 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 5000 páginas, esa edición en tapa blanda se sostiene mejor en mesa que en bolsillo y sirve para lectura fragmentada.",
+      "texto": "En tapa blanda, sus 5000 páginas piden un lugar fijo de lectura y no se prestan a llevar el volumen entero en la mano. Sirve como ejemplar de consulta y relectura en casa para quien quiere tener reunido lo mejor de Sherlock Holmes.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 días hasta Navidad, Lo mejor de Sherlock Holmes: 12 (UNIVERSO) coincide en ser edición en castellano y difiere en autoría de Doyle Arthur Conan y en pertenecer a Misterio y thriller. Con (In) esperado (Colección Titania NOVELA) comparte el formato libro en tapa blanda, pero cambia el género y la firma, al ser uno antología detectivesca y el otro obra de Asier Olaizola Bermejo.",
+      "texto": "Frente a A Study in Scarlet: 1 (Universales), de Arthur Conan Doyle, este volumen ofrece una selección amplia en lugar de una sola entrega. Frente a El sabueso de los Baskerville (Clásicos de la literatura), de Arthur Conan Doyle, comparte autor y personaje, pero aquí el lector encuentra varios casos reunidos y no una única investigación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388058615",
-        "isbn-9788427055063"
+        "isbn-9791370198619",
+        "isbn-9791370310059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8980aba8199ee31a",
+  "fuente_hash": "812e75cdb56de91f",
   "origen": "meta-web"
 }

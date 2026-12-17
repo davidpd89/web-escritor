@@ -4,47 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la narrativa romántica contemporánea y las publicaciones de autoría colectiva. Resulta menos afín a quienes prefieren obras centradas en géneros distintos del romance o buscan seguir exclusivamente la escritura de un único autor.",
+      "texto": "Encaja con quien lee romance contemporáneo en antología y disfruta del tropo There was only one bed y de historias vinculadas a fandom. No encaja con quien busque un ensayo o una novela de autoría única.",
       "evidencias": [
-        "categorias",
-        "autores"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura romántica contemporánea vinculada al público juvenil. El título alude al recurso narrativo de compartir una única cama, mientras que la autoría colectiva distingue esta publicación de las novelas firmadas individualmente.",
+      "texto": "Propone lectura de relatos románticos en castellano, con diez autorías reunidas en 362 páginas. Fandom of our own: There was only one bed se presenta como antología en tapa blanda dentro de romance y relatos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 362 páginas en castellano, una extensión que permite distribuir la lectura durante varias jornadas. El formato físico facilita señalar pasajes y conservar el volumen junto con otras publicaciones de sus autores.",
+      "texto": "Solo consta en tapa blanda, edición de Independently Published de 362 páginas. Ese formato permite pasar de un relato a otro y prestar el volumen, propio de las antologías de romance.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El perdedor: Nueva edición con contenido exclusivo (Romántica) comparte el ámbito romántico y la participación de Myriam M. Lejardi. El novio ideal (Ediciones B) establece otra conexión mediante Irene Morales. Ambos títulos presentan una autoría individual frente al carácter colectivo de este volumen.",
+      "texto": "El perdedor: Nueva edición con contenido exclusivo (Romántica), de Myriam M. Lejardi comparte autora y territorio del romance, pero como novela extensa y no como antología coral. No hay brujas buenas mantiene la lógica de antología con varias firmas, cambiando el romance por lo fantástico.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419831576",
-        "isbn-9788466685696"
+        "isbn-9788494515989",
+        "isbn-9788419831576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bceafe33d264823",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3301c6cbd0d96b3f",
+  "origen": "meta-web"
 }

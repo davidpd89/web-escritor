@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia de la esgrima y en las figuras vinculadas a su evolución. La perspectiva biográfica centrada en Adelardo Sanz lo diferencia de los libros orientados exclusivamente al aprendizaje de técnicas deportivas.",
+      "texto": "Encaja con quien busca Biografías y memorias vinculadas a Historia y a Ocio y tiempo libre, como Los últimos caballeros: Adelardo Sanz y la Escuela Española de Esgrima Moderna: 5 (manuais) de Leonardo Bacarreza. No encaja con quien quiere ficción o un manual de esgrima sin recorrido biográfico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 312 páginas destinadas a una lectura de extensión media. El soporte físico permite alternar la lectura continuada con consultas sobre la trayectoria de Adelardo Sanz y la historia de la esgrima.",
+      "texto": "Está en Tapa blanda, con 312 páginas en la edición de Agea Editora. El tamaño intermedio permite consulta y lectura seguida sin un volumen pesado.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cercano a El secuestro de Di Stéfano: Cuando la guerrilla venezolana capturó a la Saeta Rubia: 91 (NoFicción), que también es NoFicción centrada en una figura y su contexto, pero en clave de suceso deportivo y no de esgrima. Frente a Memorias olímpicas: Historia de los Juegos Olímpicos narrada por el hombre que los inventó (Clásicos), comparte el fondo de Historia, aunque este último aborda los Juegos Olímpicos y no la Escuela Española de Esgrima Moderna.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410476462",
+        "isbn-9791387955540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "496102b52587f8ab",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

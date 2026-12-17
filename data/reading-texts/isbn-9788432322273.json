@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una lectura orientada a quienes prefieren los relatos frente a las novelas de argumento continuado. Sus 376 páginas ofrecen una extensión considerable para lectores que buscan un volumen narrativo que puedan abordar en distintas sesiones.",
+      "texto": "Espejos: 1 (Biblioteca Eduardo Galeano), de Eduardo Galeano, encaja con quien busca relatos breves y variados para leer a saltos. No encaja con quien espera una novela lineal con un único protagonista y trama continua.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 376 páginas y permite disponer de la obra en un ejemplar físico. Este tipo de encuadernación facilita transportarlo y alternar sesiones de lectura en casa con otras fuera de ella.",
+      "texto": "Está en Tapa blanda, con 376 páginas según la edición de Siglo XXI de España Editores. Ese volumen permite marcar cuentos y retomarlo, y resulta cómodo para lectura en mesa y para regalo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Espejos: 1 (Biblioteca Eduardo Galeano) comparte con Cuentos y Reflexión... por la radio el interés por las formas narrativas breves. El primero pertenece a la biblioteca dedicada a Eduardo Galeano, mientras que el segundo vincula los cuentos y la reflexión con el medio radiofónico.",
+      "texto": "Junto a Cuentos y Reflexión... por la radio, de José Ricardo Lucks, comparte el formato de piezas cortas, pero Espejos: 1 (Biblioteca Eduardo Galeano) firma de Eduardo Galeano y se mueve entre relatos y tiempo libre. Respecto a El otro Melville (Colección Clásicos de la Naturaleza), de Herman Melville, difiere en autoría y época, aunque ambos aparecen en el catálogo como libros de lecturas fragmentarias.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789870539223"
+        "isbn-9789870539223",
+        "isbn-9791399115901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9624a1096c1006b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cb2581f1581d0477",
+  "origen": "meta-web"
 }

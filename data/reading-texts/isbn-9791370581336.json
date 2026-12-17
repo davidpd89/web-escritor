@@ -4,17 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic de superhéroes interesados en personajes de moralidad compleja, ciencia ficción y elementos fantásticos. Su planteamiento alrededor del terrorismo y de Victor Von Muerte no responde a quien busca una aventura infantil o una historia de superhéroes de tono ligero.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La obra combina ciencia, hechicería y conflicto político alrededor de Victor Von Muerte. El punto de partida incluye un acto terrorista de consecuencias devastadoras y sitúa al protagonista ante una encrucijada, con una historia construida sobre la figura de un personaje vinculado tanto al conocimiento científico como al poder sobrenatural.",
+      "texto": "Encaja con quien sigue a Victor Von Muerte y quiere verlo ante una encrucijada, entre la ciencia y la hechicería. Quien busque un relato coral de héroes o una historia sin un villano como protagonista encontrará otra propuesta en este catálogo.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
@@ -22,32 +12,38 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite disfrutar de las 248 páginas del cómic en papel y consultar las ilustraciones sin recurrir a una pantalla. Su presentación Bunko facilita el manejo del volumen durante la lectura y su colocación junto a otros ejemplares de la colección.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de cómic centrada en un solo protagonista, descrito como científico y hechicero. El tomo reúne diez entregas de su serie junto con un complemento de War Scrolls, con el personaje ante una encrucijada.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 248 páginas resultan manejables para leer el arco completo sin el peso de un tomo de gran formato. Es la única presentación recogida para este título, pensada para la lectura continuada en casa o fuera de ella.",
+      "evidencias": [
         "formatos_disponibles",
-        "categorias",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aventuras de batman 05, de John Byrne, Paul Dini, Klaus Janson, Rick Burchett y Bruce Timm, comparte el protagonismo de un personaje del universo de los superhéroes y el formato de cómic. La diferencia está en sus figuras centrales: aquí el conflicto gira alrededor de Victor Von Muerte, mientras que el otro volumen se centra en Batman.",
+      "texto": "Frente a Aventuras de batman 05, que reúne aventuras de otro héroe, este tomo se concentra en la trayectoria de un antagonista. Comparte con Dc finest. wonder woman: la leyenda de wonder woman la estructura de recopilación extensa, aunque allí la protagonista es una heroína y el enfoque es la aventura.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370135607"
+        "isbn-9791370135607",
+        "isbn-9791370581343"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7e699b0b4057bf0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "07fc455651a2503c",
+  "origen": "meta-web"
 }

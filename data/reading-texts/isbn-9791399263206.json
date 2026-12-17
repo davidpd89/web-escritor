@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la historia natural y cultural del burro, contada desde la divulgación con mirada de arte y diseño. No encaja con quien busca un manual veterinario o una guía de cuidados prácticos. Pertenece a la colección NATURALEZAS.",
+      "texto": "Para lectores curiosos por la historia natural y cultural del burro, con interés en arte y diseño y ciencia. No es para quien busque una novela con personajes o un manual de cuidados prácticos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,11 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y tiene 180 páginas. Esa extensión permite desarrollar contexto histórico y científico sin convertirse en tomo pesado. Para llevar a biblioteca, parque o viaje resulta cómodo y fácil de anotar.",
+      "texto": "Solo se ofrece en tapa blanda, con 180 páginas. Ese formato, editado por Adriana Hidalgo Editora, facilita la lectura seguida y la consulta de imágenes, con un tamaño que cabe en la mochila.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en colección de naturaleza y ciencia con Archivo de nubes (Atlas inesperados), de José Alejandro Adamuz, que también observa fenómenos naturales. Burros (NATURALEZAS), de Jutta Person, se diferencia porque toma como objeto al burro y se inscribe en arte y diseño y ciencia, mientras Archivo de nubes se centra en nubes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399167719"
       ]
     }
   ],

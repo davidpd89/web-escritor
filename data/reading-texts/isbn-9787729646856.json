@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia en castellano en formato manejable, ya que El 4%, de Roger Sangenis Bermejo, consta de 260 páginas en tapa blanda y la editorial la incluye en ciencia. No encaja con quien quiere ficción o manual técnico.",
+      "texto": "El 4% se orienta hacia lectores interesados en ampliar sus conocimientos mediante publicaciones de temática científica. Su ámbito de lectura es distinto del que buscan quienes prefieren una historia de ficción o una obra centrada en el entretenimiento narrativo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 260 páginas de El 4% permiten subrayar y llevarlo en mochila para consulta. Al ser el único formato disponible, es la opción para lectura pausada y préstamo.",
+      "texto": "La edición en tapa blanda contiene 260 páginas en castellano. Su extensión permite organizar la lectura en varias sesiones, mientras que el soporte físico facilita subrayar conceptos, incorporar anotaciones y regresar a pasajes concretos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, por explicar el mundo con números, pero El 4%, de Roger Sangenis Bermejo, lo hace desde ciencia. Frente a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, comparte el fondo de divulgación y se diferencia en tema y autoría.",
+      "texto": "El 4% comparte el ámbito de la divulgación científica con 50 cosas que hay que saber sobre IA, de Keith Mansfield. Este último delimita su contenido al conocimiento de la inteligencia artificial y plantea una lectura centrada en esa especialidad, mientras que El 4% pertenece al ámbito general de las publicaciones científicas.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466368216",
-        "isbn-9791388038129"
+        "isbn-9788434441309"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "708be9138d8d8c29",
-  "origen": "meta-web"
+  "fuente_hash": "91c927c36b11da2c",
+  "origen": "chatgpt-web"
 }

@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hombre que confundió a su mujer con un sombrero (Argumentos), de Oliver Sacks, se dirige a lectores interesados en la psicología, la ciencia y el ensayo. Sus 328 páginas corresponden a una obra de divulgación científica que puede encajar con quienes buscan comprender cuestiones relacionadas con la mente humana. No pertenece a la narrativa de ficción ni a los manuales de ejercicios psicológicos.",
+      "texto": "Encaja con quien busca en Psicología y Divulgación científica casos clínicos narrados por Oliver Sacks en El hombre que confundió a su mujer con un sombrero (Argumentos). No encaja con quien espera ficción o manual práctico, porque son 328 páginas en tapa blanda de Editorial Anagrama centradas en ciencia y psicología.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El hombre que confundió a su mujer con un sombrero (Argumentos) está disponible en tapa blanda y tiene 328 páginas. Publicada por Editorial Anagrama en castellano, permite leer el ensayo en papel, marcar pasajes y regresar a ellos durante la consulta. Su formato flexible facilita llevarlo en una bolsa o mochila.",
+      "texto": "La única opción listada es Tapa blanda. Para El hombre que confundió a su mujer con un sombrero (Argumentos), con 328 páginas, ese soporte deja un volumen ligero para llevar y para anotar a lápiz.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), este libro de Oliver Sacks no organiza el día, sino casos neurológicos puntuales. Con \" Las victimas del ángel exterminador el contraste es de enfoque: uno parte de historias clínicas, el otro de otro marco temático, aunque ambos se mueven entre psicología y divulgación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9780557238149",
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2119c70a0f96e49b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3343245b382aadf",
+  "origen": "meta-web"
 }

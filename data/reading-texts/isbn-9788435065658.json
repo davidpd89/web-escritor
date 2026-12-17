@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de novela histórica interesados en las campañas militares medievales y las búsquedas de reliquias religiosas. Los enfrentamientos armados y la persecución por herejía tienen más peso que los conflictos propios de una novela sentimental.",
+      "texto": "Encaja con quien sigue novelas históricas de guerra medieval y quiere cerrar una trilogía con asedios y búsqueda de reliquias. No encaja con quien evita las novelas de batallas o los episodios de condena por herejía. Lo firma Bernard Cornwell.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina aventuras militares ambientadas en la guerra de los Cien Años con una búsqueda de carácter religioso. La acción transcurre durante el sitio de Calais (1346-1347) y la novela cierra la trilogía Arqueros del rey, por lo que su lectura continúa los acontecimientos de las entregas anteriores.",
+      "texto": "Es una novela histórica de 456 páginas que sitúa la acción en el sitio de Calais (1346-1347). El protagonista Thomas de Hookton vuelve a Francia, recibe mando sobre hombres y combina la campaña militar con la búsqueda del Santo Grial y el rescate de una joven acusada de hereje.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 456 páginas. Se trata de un volumen de extensión considerable cuya cubierta flexible facilita su manejo durante sesiones prolongadas de lectura en papel.",
+      "texto": "Solo consta en tapa blanda, en edición de Editora y Distribuidora Hispano Americana. Con 456 páginas, la tapa blanda aligera el peso para lectura continuada.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La batalla del grial (II): 2 (Narrativas Históricas) pertenece a la misma trilogía de Bernard Cornwell y precede a esta novela. Ambas forman parte de la búsqueda del Santo Grial, pero la presente entrega desarrolla el conflicto durante el sitio de Calais y pone fin a la trilogía.",
+      "texto": "Frente a La batalla del grial (II): 2 (Narrativas Históricas), de Bernard Cornwell, comparte autor, protagonista Thomas de Hookton y búsqueda del Santo Grial, pero El sitio de Calais: 3 (Narrativas Históricas) se sitúa en el asedio de 1346-1347 y cierra la trilogía. Frente a El trono vacante (VIII) - (Bolsillo): Sajones, vinkingos y normandos: 514 (Pocket Edhasa), de Bernard Cornwell, coincide en autor y novela histórica de batallas y se diferencia por llevar la acción a Francia en torno a Calais.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788435021685",
         "isbn-9788435065603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45f5263cfc2a5e1f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e0785de220f3bf43",
+  "origen": "meta-web"
 }

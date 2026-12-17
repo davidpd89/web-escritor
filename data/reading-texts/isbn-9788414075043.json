@@ -4,32 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una enciclopedia corta sobre vampiros desde literatura, historia y mitología, con 63 páginas en tapa dura de Sébastien Perez. No encaja con quien busca novela de vampiros o un manual extenso, porque la editorial lo incluye en fantasía, infantil.",
+      "texto": "Los Vampiros (Enciclopedia de seres mágicos) encaja con lectores infantiles interesados en las criaturas sobrenaturales y el origen de sus leyendas. Su enfoque examina el mito desde distintas perspectivas, por lo que responde mejor a la curiosidad mitológica que a la búsqueda de una aventura protagonizada por vampiros.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 63 páginas en Editorial Luis Vives (edelvives). La tapa dura protege el uso repetido y las ilustraciones, y el volumen fino cabe en estantería infantil sin ocupar mucho.",
+      "texto": "La tapa dura protege las 63 páginas de esta enciclopedia durante las consultas repetidas. La encuadernación rígida favorece su conservación en una biblioteca infantil y permite utilizar el volumen como libro de consulta sobre vampiros.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Gatlock 5: El chantaje de los Gattuccini: 7 (El detective Gatlock), de Sébastien Perez, comparte autor Sébastien Perez pero cambia de detective a enciclopedia de seres mágicos. Frente a Las Brujas de Venecia : La Elegida (Contempla), de Sébastien Perez, ambos tratan criaturas legendarias, aunque Los Vampiros (Enciclopedia de seres mágicos) se centra en deidades, animales y criminales reales como espejo de miedos humanos.",
+      "texto": "Los Vampiros (Enciclopedia de seres mágicos) comparte autoría con Las Brujas de Venecia: La Elegida (Contempla) y Gatlock 5: El chantaje de los Gattuccini: 7 (El detective Gatlock). Frente a los títulos centrados en brujas y detectives, este volumen de Sébastien Perez estudia la figura del vampiro y su relación con los temores humanos.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788414074299",
@@ -39,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed80cdc22c8457f2",
-  "origen": "meta-web"
+  "fuente_hash": "925485df084b1368",
+  "origen": "chatgpt-web"
 }

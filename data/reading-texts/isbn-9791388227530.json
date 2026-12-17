@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo breve de 122 páginas de Salvador Fernández publicado por Libros Indie. No encaja con quien espera una novela juvenil de ficción, porque el libro se encuadra en Ensayo.",
+      "texto": "Es para quien busca un ensayo en castellano de Salvador Fernández, de 122 páginas, editado por Libros Indie en tapa blanda y publicado el 2026-10-15. La editorial lo incluye en ensayo y consta de 122 páginas, por lo que no encaja con quien espera novela juvenil larga o ficción narrativa, aunque un registro lo sitúe en novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 122 páginas en tapa blanda resulta ligero para llevar y subrayar, editado por Libros Indie.",
+      "texto": "Un mundo sin prodigios circula solo en tapa blanda de Libros Indie, con 122 páginas que se abren completas para trabajar citas. Al ser tapa blanda, pesa poco para llevarlo en mochila y permite marcar páginas con pestañas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano), coincide en tratarse de ensayo en castellano de un solo autor. Un mundo sin prodigios, de Salvador Fernández, tiene 122 páginas y edición de Libros Indie en tapa blanda, mientras el otro pertenece a Obras Selectas Alejandro Llano.",
+      "texto": "Con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno coincide en la etiqueta de ensayo, pero aquel aborda historia de México y Un mundo sin prodigios no. Con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), de Carlos Brito Díaz, Antonio Cano Ginés, María del Cristo Rodríguez Gómez comparte el marco de ensayo, pero aquel se centra en textos coloniales y este no.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9788491925422",
+        "isbn-9786073848442"
       ]
     }
   ],

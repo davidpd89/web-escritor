@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles que disfrutan de las aventuras relacionadas con piratas, mapas secretos y búsquedas de tesoros. Sus 196 páginas responden mejor a ese interés que a la búsqueda de una historia centrada en las relaciones románticas.",
+      "texto": "Encaja con lectores jóvenes que disfrutan de las aventuras de piratas y de la búsqueda de un tesoro. No encaja con quien busque una novela contemporánea o un relato sin persecuciones ni mapas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 196 páginas en castellano y permite repartir la aventura en varias sesiones de lectura. El formato físico facilita señalar fragmentos y retomar la historia sin depender de un dispositivo electrónico.",
+      "texto": "La única opción es la tapa blanda de Olmak Trade, con 196 páginas en castellano, así que no hay que elegir entre tapa dura, Kindle o audiolibro. Ese formato ligero pesa menos en la mochila y se maneja con comodidad en casa, en clase o de viaje. Quien busque una edición más resistente para regalo o relectura frecuente echará en falta una tapa dura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "edicion",
         "idioma",
-        "categorias"
+        "categorias",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Isla del Tesoro (cómic) (Austral Cómic) traslada la misma aventura al lenguaje de las viñetas. La isla del tesoro (Platino Clásicos Ilustrados) ofrece otra presentación de la obra de Robert Louis Stevenson, con el componente visual propio de una edición ilustrada.",
+      "texto": "La Isla Del Tesoro, de Robert Louis Stevenson, cuenta la misma historia de Robert Louis Stevenson en formato narrativo, mientras que esta edición de la colección NUEVA FONTANA presenta el texto en 196 páginas. La isla del tesoro (cómic) (Austral Cómic), de Robert Louis Stevenson, aborda la misma aventura con dibujos, así que quien prefiera leerla dibujada tiene ahí otra vía.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9789361904639",
@@ -41,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de5b9455e8cfad28",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c8b4086f0bd7ce47",
+  "origen": "meta-web"
 }

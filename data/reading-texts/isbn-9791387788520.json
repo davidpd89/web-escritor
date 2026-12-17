@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791387788520",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca novela histórica de Wendy Holden y una lectura de extensión media. Con 384 páginas, no encaja con quien busque un relato corto o una novela histórica muy extensa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, así que la decisión pasa por ese formato. Sus 384 páginas lo hacen manejable para leer en casa y para llevar en el bolso o la mochila.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora con Audrey íntima: La biografía autorizada (Biografía ilustrada), de Sean Hepburn Ferrer, Wendy Holden. El profesor de Auschwitz (KING) se diferencia porque la editorial lo incluye en novela histórica, mientras el otro se presenta como biografía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387761783"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "08a015fd64170480",
+  "origen": "meta-web"
+}

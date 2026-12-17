@@ -4,50 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las historias de Marvel que exploran posibilidades alternativas dentro del Multiverso. Por sus 624 páginas, se ajusta mejor a quienes buscan desarrollar una lectura extensa que a quienes prefieren aventuras breves o cuentos independientes.",
+      "texto": "Encaja con lectores desde los 14 años que siguen a Marvel y disfrutan de historias sobre el Doctor Doom y realidades alternativas. Queda fuera quien busque una novela ajena a los superhéroes o a los universos enfrentados.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "categorias"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Está dirigido a lectores a partir de 14 años interesados en la fantasía, las aventuras y la ciencia ficción. Sus 624 páginas plantean una lectura extensa para adolescentes familiarizados con historias sobre universos alternativos y conflictos relacionados con el poder.",
+      "texto": "La editorial lo sitúa a partir de 14 años. Su planteamiento gira en torno a que el Doctor Doom domine el Multiverso, con el conflicto y la tensión propios de una aventura juvenil de Marvel.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edad_recomendada",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 624 páginas en castellano y cuenta con solapas. Estas permiten señalar temporalmente el punto de lectura, mientras que la considerable extensión del volumen favorece una lectura repartida en varias sesiones.",
+      "texto": "La única presentación es la tapa blanda de Libros Disney, en rústica con solapas y en castellano. Sus 624 páginas lo convierten en un ejemplar voluminoso, más cómodo para leer en casa y dejar en la estantería que para llevarlo a diario en un bolso. Quien prefiera leer en el móvil o escuchar el texto no tiene aquí otra presentación entre la que elegir.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "edicion",
         "idioma",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Vengadores. La hora del Doctor Doom: Cuento (Marvel. Los Vengadores) comparte con este libro la presencia del Doctor Doom. El primero presenta un enfrentamiento entre el personaje y Los Vengadores en formato de cuento, mientras que el segundo explora su posible dominio del Multiverso mediante una narración juvenil de 624 páginas.",
+      "texto": "Pequeña Biblioteca Disney. Iron Man construye un robot comparte personaje y universo Marvel, pero está pensado para lectores mucho más pequeños. El libro de Marvel, en cambio, desarrolla una hipótesis sobre el Multiverso para lectores desde los 14 años.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788410362666"
+        "isbn-9788410362574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a23a94f5c0c13485",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3a925be4685f203f",
+  "origen": "meta-web"
 }

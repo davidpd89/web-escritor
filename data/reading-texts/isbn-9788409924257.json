@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Ensayo y Filosofía y quiere diálogo entre humano y máquina como Salón de Tertulia: Conversaciones entre una mujer y una inteligencia artificial de María Dolores Gil Toledo. Quien no busque conversaciones sobre inteligencia artificial encontrará otros ensayos más históricos.",
+      "texto": "Encaja con quien quiere leer filosofía y ensayo en forma de diálogo entre persona e inteligencia artificial. No encaja con quien busque novela o manual práctico, porque Salón de Tertulia: Conversaciones entre una mujer y una inteligencia artificial de María Dolores Gil Toledo se encuadra en ensayo.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 189 páginas permiten llevar el texto de María Dolores Gil Toledo y anotar al margen. Al estar solo en Tapa blanda, no hay edición en tapa dura ni audiolibro para escucharlo.",
+      "texto": "Solo está en tapa blanda, con 189 páginas que se prestan a lectura por conversaciones y anotaciones al margen. Al ser una edición en castellano en tapa blanda, sirve para tenerlo a mano y releer fragmentos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "autores"
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), ambos son ensayo y filosofía, pero aquel aborda teoría y este recoge conversaciones entre una mujer y una inteligencia artificial. Frente a Almas sin cuerpo, cuerpos sin alma: Obra ganadora de la X Edición del Premio Diderot de Ensayo 2026, los dos son ensayo, aunque Salón de Tertulia lo hace desde el diálogo y el otro desde la relación entre razón y locura.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791399308396"
       ]
     }
   ],

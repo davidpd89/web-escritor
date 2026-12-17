@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una escapada al Delta del Ebro y busca una guía de tiempo libre de 159 páginas firmada por Marc Ripol y May Borraz. No encaja con quien quiere novela o un tratado extenso de historia natural.",
+      "texto": "Encaja con lectores interesados en conocer el Delta del Ebro como destino de ocio y viaje. Su alcance geográfico concreto lo diferencia de las publicaciones destinadas a comparar numerosos destinos o explorar regiones más extensas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El Delta del Ebro presenta 159 páginas editadas por Editorial Calipso L&z, fáciles de meter en la mochila para consulta en ruta. El tamaño ligero invita a llevarlo al campo y consultarlo sobre el terreno.",
+      "texto": "La edición en tapa blanda tiene 159 páginas y está escrita en castellano. Su extensión contenida favorece tanto la lectura antes de una escapada como el transporte del ejemplar durante el desplazamiento.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA) y 35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos) el interés por destinos geográficos delimitados. Frente al ocio urbano del primero y las ascensiones del segundo, centra su atención en el Delta del Ebro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388015724",
+        "isbn-9788482169699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "443aa83278e1616d",
-  "origen": "meta-web"
+  "fuente_hash": "d9638c3ef03fce93",
+  "origen": "chatgpt-web"
 }

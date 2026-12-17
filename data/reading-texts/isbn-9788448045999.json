@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788448045999",
+  "familia": "practico",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para quien cocina en casa y busca ideas de bikinis y sándwiches, como anuncia el subtítulo Los mejores sándwiches del mundo. No encaja con quien quiera recetas de otro tipo de platos ni con quien busque una novela.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, con 144 páginas para consultar en la cocina y guardar junto a otros libros de recetas. Es la opción en papel para tenerlo a mano mientras se prepara un sándwich.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 101 recetas de pasta (SABORES), de Jeni Wright, porque ambos se centran en un tipo concreto de plato. Se diferencia en el objeto: aquí son bikinis y sándwiches de Joan Gurguí, allí pasta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425342738"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "9dd265b431b37fd5",
+  "origen": "meta-web"
+}

@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Feliz Navidad, Zorrito! se dirige al público infantil y a quienes buscan una lectura relacionada con la Navidad. Sus 12 páginas y su encuadernación de cartón permiten compartirlo en sesiones breves; no responde a la búsqueda de una historia extensa.",
+      "texto": "Encaja con quien busca en castellano un cuento navideño muy corto de Sophie de Mullenheim dentro de Infantil y juvenil. Con 12 páginas en libro de cartón, se dirige a primera infancia que escucha historias con un zorrito como protagonista. No encaja con quien necesita trama extensa o lectura autónoma larga.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
         "edicion"
@@ -14,19 +15,18 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "¡Feliz Navidad, Zorrito! puede leerse acompañado de un adulto, pasando sus 12 páginas durante una sesión breve. El libro de cartón permite manipular las páginas mientras se comparte la lectura, sin necesidad de materiales adicionales para seguir el texto.",
+      "texto": "Se utiliza como libro de cartón de Editorial Luis Vives, de 12 páginas y edición en tapa dura. Se abre en brazos, se pasa página con el dedo y se nombra lo navideño que aparece. Su brevedad invita a releerlo varias veces seguidas en la misma sesión.",
       "evidencias": [
-        "titulo",
         "edicion",
         "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Feliz Navidad, Zorrito! se presenta en tapa dura, con páginas de cartón y una extensión de 12 páginas. Esta edición física permite pasar las hojas durante la lectura compartida y conservar el ejemplar para volver a utilizarlo en Navidad.",
+      "texto": "Está disponible en Tapa dura como libro de cartón de Editorial Luis Vives. Sus 12 páginas resisten tirones y uso en alfombra o cuna de viaje. Es el formato que se espera para manipular sin romper y para regalo de temporada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas"
@@ -34,21 +34,23 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Feliz Navidad, Zorrito! y 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años se sitúan en el ámbito de los libros infantiles. El primero se centra en la Navidad y consta de 12 páginas de cartón; el segundo plantea preguntas para explorar el mundo y desarrollar habilidades en edades preescolares.",
+      "texto": "Frente a 100 juegos divertidos- princesas y unicornios, de BALLON, que propone juegos temáticos, ¡Feliz Navidad, Zorrito! de Sophie de Mullenheim es un álbum ilustrado narrativo de 12 páginas con protagonista animal. Con 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta comparte el público Infantil y juvenil, pero aquel compila preguntas y este cuenta una escena navideña cerrada.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788353755235"
+        "isbn-9791370342135",
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b14a1f9d4589a49",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6076b3883cfc129d",
+  "origen": "meta-web"
 }

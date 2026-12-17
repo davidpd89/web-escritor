@@ -3,27 +3,33 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Encaja con quien busca Manual de supervivencia: una novela: 5 (Papelillo) de Jordi Dausà y lee narrativa contemporánea con componente de misterio. No encaja con quien quiere guía práctica de supervivencia, porque consta como novela de 242 páginas en tapa blanda.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece en Tapa blanda, con 242 páginas de Papelillo Editorial que facilitan llevarla y anotar. No hay en esta ficha edición en tapa dura, Kindle o audiolibro para comparar usos distintos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 242 páginas hacen cómoda la lectura seguida de una novela y el préstamo. Al figurar solo tapa blanda, no hay versión en Kindle o audiolibro para elegir en esta edición.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), ambos son novelas en castellano, pero Manual de supervivencia: una novela: 5 (Papelillo) está catalogado en misterio y tiene 242 páginas en tapa blanda. Con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, comparte el formato narrativo extenso, aunque uno se sitúa en supervivencia contemporánea y el otro en náufragos históricos.",
       "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formato_edicion",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1b7906ec1f849a7",
+  "fuente_hash": "a0cf88916b0272b9",
   "origen": "meta-web"
 }

@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de 9 a 12 años interesados en el manga, las aventuras fantásticas y los grupos musicales. Su combinación de música y acontecimientos sobrenaturales encaja menos con quienes prefieren historias infantiles de carácter realista.",
+      "texto": "Encaja con lectores de 9 a 12 años que disfrutan de las aventuras con música, fama y misterios por descubrir. No encaja con quien busque una novela sin dibujos, porque esta es una edición manga de Roberto Santiago.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como una historia de aventuras en formato manga, siguiendo el relato a través de las viñetas. La narración gráfica permite relacionar las intervenciones de los personajes con sus expresiones y acciones.",
+      "texto": "Se lee como un manga, siguiendo las viñetas y los dibujos a lo largo de sus 368 páginas. La historia arranca con Kasandra, que al cumplir once años empieza a notar cosas muy extrañas detrás del éxito del Escuadrón K.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada abarca de los 9 a los 12 años, una franja próxima a la de Kasandra, que cumple once años al comienzo de la historia. Las 368 páginas en formato manga permiten afrontar una aventura extensa mediante la lectura de viñetas, en lugar de recurrir exclusivamente al texto narrativo. Destino Infantil & Juvenil presenta esta edición en castellano, con encuadernación flexible y solapas.",
+      "texto": "La editorial lo sitúa de 9 a 12 años, dentro de su línea de Destino Infantil & Juvenil. Tiene 368 páginas en rústica con solapas, en edición manga de Roberto Santiago, un formato manejable para llevarlo al colegio y leerlo por entregas.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "titulo",
-        "categorias",
         "editorial",
-        "idioma",
-        "edicion"
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas permite manejar las 368 páginas durante sesiones de lectura en casa o fuera de ella. El soporte impreso facilita volver a las viñetas anteriores para seguir los acontecimientos y reconocer a los personajes.",
+      "texto": "Se ofrece en tapa blanda, en rústica con solapas, así que sus 368 páginas pesan poco y se llevan bien en la mochila. El dibujo de la edición manga se lee mejor en papel que en una pantalla pequeña.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
@@ -46,12 +45,10 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Gamers Piratas 1. Destino: Mítica Infinite (Superhéroes Roberto Santiago) comparte autoría y se orienta hacia las aventuras relacionadas con los videojuegos. En cambio, esta edición manga sitúa el origen de los acontecimientos fantásticos en un grupo musical.",
+      "texto": "Los Gamers Piratas 1. Destino: Mítica Infinite (Superhéroes Roberto Santiago), de Roberto Santiago, Estíbaliz Burgaleta, comparte autor y gusto por la aventura en equipo, aunque con otros personajes y otro mundo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "sinopsis_editorial"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788408260226"
@@ -60,6 +57,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4411f3e24e68f60b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5b2a173e33691312",
+  "origen": "meta-web"
 }

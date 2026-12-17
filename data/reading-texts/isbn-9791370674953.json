@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No te pierdas, no te vayas, de Nadia, encaja con quien busca biografías y memorias en castellano y prefiere relatos breves. No encaja con quien quiere novela extensa o manual práctico, porque son 100 páginas centradas en memoria personal.",
+      "texto": "Se orienta a lectores de biografías y memorias que prefieren obras de extensión reducida, con una longitud de 100 páginas. Por su adscripción a la literatura biográfica, encaja menos con quienes buscan específicamente una historia de ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, así que no hay que elegir entre formatos. Con 100 páginas, No te pierdas, no te vayas se lee en pocas sesiones y ocupa poco en la estantería.",
+      "texto": "La tapa blanda contiene 100 páginas, una extensión que permite transportar el volumen con facilidad y distribuir su lectura en sesiones cortas. El formato físico también permite incorporar anotaciones o señalar pasajes mediante marcadores.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, ambos son biografías y memorias, pero este se sitúa en política internacional y el de Nadia es de corte más íntimo. Con 1 de 700. Mi historia, de Rocío Ortega López, comparte el formato de memoria en primera persona y difiere en extensión y enfoque.",
+      "texto": "No te pierdas, no te vayas puede compararse con 1 de 700. Mi historia, de Rocío Ortega López, desde el interés por la literatura biográfica y las experiencias personales. La diferencia comprobable reside en la autoría y la presentación de ambas obras: el título de Rocío Ortega López anuncia expresamente una historia propia, mientras que el de Nadia adopta la forma de una petición.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9782315023707",
         "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3af8c634cca488ee",
-  "origen": "meta-web"
+  "fuente_hash": "19201377e0b60f26",
+  "origen": "chatgpt-web"
 }

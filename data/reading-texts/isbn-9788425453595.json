@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788425453595",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la psicología aplicada, la terapia familiar y las intervenciones breves con adolescentes que presentan problemas. Su enfoque terapéutico lo diferencia de los libros de crianza general y de las narraciones juveniles protagonizadas por adolescentes.",
+      "texto": "Encaja con profesionales y estudiantes que trabajan con adolescentes y buscan soluciones de terapia breve; sus 208 páginas y su encuadre en psicología y manuales lo orientan a uso de consulta. No encaja con quien busque poesía, narrativa o una lectura de ocio breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 208 páginas sobre terapia breve y atención a adolescentes, en una edición de Herder Editorial. Su presentación física permite consultar el texto durante el estudio y señalar los apartados relacionados con las intervenciones terapéuticas.",
+      "texto": "Está en Tapa blanda, con 208 páginas, en edición de Herder Editorial en castellano. Para Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar), de Matthew D. Selekman, ese formato permite subrayar, abrirlo en consulta y transportarlo entre sesiones, con una extensión manejable para estudio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "idioma",
+        "titulo",
+        "autores",
+        "formato_edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia, de Emmanuel Isaías Sarmiento Hernández, Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) se centra en terapia familiar breve y no solo en diagnóstico. Comparado con A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), de Raúl Lizana Zamudio, coincide en público adolescente pero desde la intervención manualizada de Matthew D. Selekman.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388501142",
+        "isbn-9788425455070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ac306b7a7800f02",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d4d9be98425285ca",
+  "origen": "meta-web"
 }

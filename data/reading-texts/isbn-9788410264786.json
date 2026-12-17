@@ -4,25 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ciencia ficción narrada mediante imágenes y texto. Sus 140 páginas ofrecen una extensión contenida frente a las novelas largas del género, aunque responde menos a quienes prefieren una narración exclusivamente en prosa.",
+      "texto": "Encaja con lectores de novela gráfica que disfrutan de la ciencia ficción en viñetas. Anabel Colazo firma una historia contada con imagen y texto para quien prefiere ese formato. No encaja con quien busca una novela solo con texto o un cómic infantil.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 140 páginas en castellano y permite seguir la narración gráfica directamente sobre el papel. Su extensión facilita el transporte y la lectura fuera de casa, además de permitir volver a páginas anteriores para observar los detalles visuales.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en tapa blanda, un formato habitual para leer novela gráfica en casa o llevarla en la mochila. Sus 140 páginas permiten una lectura completa en una o dos sesiones. Quien busque tapa dura, edición digital o audiolibro no lo encontrará entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Encuentros cercanos (Anabel Colazo) permite continuar con otra obra de la misma autora. Nimio fantasía final (Novela grafica delirio grafico) comparte la participación de Anabel Colazo, pero se diferencia por su autoría colectiva, frente a la firma individual de Noche eterna. (NOVELA GRAFICA).",
+      "texto": "Encuentros cercanos (Anabel Colazo) comparte autora y terreno de ciencia ficción, por lo que sirve para seguir su forma de narrar en viñetas. El Cristal Imposible (La mansión en llamas) también es de Anabel Colazo y mantiene esa autoría, pero su título apunta a otro escenario y a otra historia. Quien ya conoce a la autora puede comparar cómo cambia el mundo en cada obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +30,12 @@
       "enlaces": [
         "isbn-9788418809002",
         "isbn-9788416400799",
-        "isbn-9788416400645"
+        "isbn-9788494323270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc996b213b693360",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9088c23fa8688937",
+  "origen": "meta-web"
 }

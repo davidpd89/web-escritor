@@ -1,0 +1,33 @@
+{
+  "id": "isbn-9791388051081",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 200 páginas se llevan con facilidad en bolso y permiten lectura en trayectos. Es el único formato y corresponde a la edición de Narrativa en tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que también es narrativa contemporánea de autoría actual pero con dos autoras. Se diferencia de 25 últimos veranos (Memorias), de Stephan Schäfer, que es memoria y no novela de Franco Félix.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "bec1ffde484a90db",
+  "origen": "meta-web"
+}

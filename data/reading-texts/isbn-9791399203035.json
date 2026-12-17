@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a quien busca en castellano La Ilíada o el poema de la fuerza: Seguido de No empecemos otra vez la guerra de Troya (ENSAYO), de Simone Weil, dentro de Ensayo y Filosofía. No encaja con quien quiere la Ilíada completa en verso ni con quien espera narrativa de ficción.",
+      "texto": "Encaja con lectores de ensayo y de filosofía interesados en el pensamiento griego a través de La Ilíada o el poema de la fuerza: Seguido de No empecemos otra vez la guerra de Troya (ENSAYO). Son 128 páginas de Simone Weil, por lo que pide lectura atenta. No encaja con quien busca novela histórica o una versión narrativa de la Ilíada.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es la tapa blanda de Página Indómita para La Ilíada o el poema de la fuerza: Seguido de No empecemos otra vez la guerra de Troya (ENSAYO), de Simone Weil, con 128 páginas. Ese grosor breve en castellano cabe en mochila, permite subrayar y abrirlo plano para consulta.",
+      "texto": "Este título circula en Tapa blanda según los formatos disponibles. Con 128 páginas, resulta manejable para subrayar y llevar en bolsa. Es el formato de Página Indómita para esta edición.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "autores",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El genio griego: Ilíada o el poema de la fuerza y otros textos (Contemporánea | Narrativa), de Simone Weil comparte autora y foco en el núcleo del pensamiento griego. El genio griego amplía el recorrido con otros textos, mientras este volumen se centra en La Ilíada o el poema de la fuerza y añade No empecemos otra vez la guerra de Troya. Con Esenciales, de Simone Weil, la diferencia es de alcance: Esenciales propone lectura panorámica de la obra, este es un ensayo concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466394604",
+        "isbn-9788430629138"
       ]
     }
   ],

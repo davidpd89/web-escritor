@@ -4,35 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado al público juvenil interesado en las aventuras contadas mediante viñetas. Sus 336 páginas ofrecen una lectura gráfica de extensión considerable, menos acorde con quienes buscan un cómic breve o prefieren la narrativa exclusivamente textual.",
+      "texto": "Starter Pack Mighty Morphin de Ryan Parrott, Dan Mora, Marco Renna encaja con lectores juveniles que buscan Cómic y novela gráfica de Aventuras. Si no se disfruta de las historias de equipo con origen superheroico, este punto de entrada no resulta afín.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida para proteger las 336 páginas del volumen. Esta encuadernación favorece su conservación en una colección de cómics y resiste mejor la manipulación repetida que una cubierta flexible.",
+      "texto": "Starter Pack Mighty Morphin solo se ofrece en Tapa dura, con 336 páginas en la edición de Moztros Producciones SL. La cubierta rígida protege mejor ese grosor y funciona como ejemplar de inicio para guardar.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Starter Pack Mighty Morphin comparte con Transformers vol. 5 la participación de Dan Mora. Ambos cuentan con equipos creativos distintos: en el primero intervienen Ryan Parrott y Marco Renna, mientras que en el segundo participan Robert Kirkman y Jorge Corona.",
+      "texto": "Transformers vol. 5 coincide en ser Cómic y novela gráfica de Aventuras y en contar con Dan Mora entre los autores, aunque su foco son los robots y no el equipo Mighty Morphin. 100% Marvel masacre-gwen. completamente nueva, completamente mortífera también es cómic superheroico, pero con otro universo y protagonistas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387953850"
+        "isbn-9791387953850",
+        "isbn-9791370134945"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cbbef0f6dda9322",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a673e4a0eadf872d",
+  "origen": "meta-web"
 }

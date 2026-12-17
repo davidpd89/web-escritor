@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La isla de los longevos 2, de Hiro Tomono, se dirige a lectores de cómic y novela gráfica que prefieren obras de extensión breve. Sus 176 páginas encajan con quienes buscan una lectura visual contenida, pero menos con quienes quieren una novela extensa en prosa.",
+      "texto": "La isla de los longevos 2 es para quien ya lee a Hiro Tomono y sigue cómics de misterio y ciencia ficción. El título lo identifica como el n.º 2, así que no es punto de entrada si no se conoce lo anterior.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La isla de los longevos 2 se presenta en tapa blanda, con 176 páginas en castellano. Esta edición de Editorial Hidra permite conservar el volumen en papel y transportarlo sin el peso habitual de una obra de mayor extensión.",
+      "texto": "La isla de los longevos 2 está en Tapa blanda, con 176 páginas, de Editorial Hidra en castellano. Esa extensión corta propia de cómic y novela gráfica permite leerlo de una sentada y llevarlo en mano. Al ser tapa blanda, mantiene la colección de Hiro Tomono uniforme en estantería.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "editorial"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Anna en la cueva: Anna Dédalus detective: 4, de Miguel Ángel Giner Bou, coincide en cómic y novela gráfica y en misterio y thriller, con distinta autoría. Con El barco de teseo 02, de Toshiya Higashimoto, comparte ser entrega numerada en tapa blanda y estar en cómic y novela gráfica, cambiando de autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788419605528",
+        "isbn-9788467979503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4807f716019f8cb9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "802c933ad5d9cfd5",
+  "origen": "meta-web"
 }

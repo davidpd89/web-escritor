@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las publicaciones sobre arte y diseño. Sus 124 páginas ofrecen una extensión contenida para quienes prefieren acercarse a la cultura artística antes que leer una obra de ficción.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El Instante es semilla viva permite manejar cómodamente sus 124 páginas. Su extensión facilita el transporte y la incorporación a una colección personal de publicaciones artísticas.",
+      "texto": "El Instante es semilla viva, de María García Marqués encaja con lectores adultos interesados en el arte y el diseño. Con 124 páginas, no encaja con quien busque una novela ni un manual extenso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El Instante es semilla viva comparte el ámbito de las artes visuales con 100 fotografías que remueven la conciencia. Mientras este último se centra en imágenes representativas de la historia contemporánea, el volumen de María García Marqués ofrece otra publicación artística de autoría individual.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa blanda, un formato manejable para hojear sus 124 páginas en casa o en el estudio. Esa extensión lo hace cómodo para una lectura seguida y para volver a páginas concretas.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias breves sobre diseño, de Cristóbal Páez comparte con El Instante es semilla viva el interés por el diseño, aunque se organiza en cien historias breves. 100 fotografías que remueven la conciencia, de Varios autores también mira al mundo visual, pero desde la fotografía y con autoría colectiva.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4350e4e199d7c024",
-  "origen": "chatgpt-web"
+  "fuente_hash": "beaeabce0770c761",
+  "origen": "meta-web"
 }

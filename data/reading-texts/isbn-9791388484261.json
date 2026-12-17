@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lunatic Lovers se dirige a lectores adultos de cómic que buscan obras vinculadas al terror. La combinación de terror y relatos lo sitúa fuera de las lecturas infantiles y de quienes prefieren historias ajenas a este género.",
+      "texto": "Lunatic Lovers, de Suehiro Maruo, encaja con quien busca cómic y novela gráfica de terror en 206 páginas. No encaja con quien evita los relatos de tono inquietante en formato de cómic.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lunatic Lovers se publica en tapa blanda, con 206 páginas en castellano y edición de Moztros Producciones SL. El soporte impreso permite recorrer sus páginas de cómic y conservar el volumen en una colección física de obras de Suehiro Maruo.",
+      "texto": "Está en tapa blanda, con 206 páginas que permiten pasar las ilustraciones con rapidez y llevar el volumen con facilidad. Ese acabado de Moztros Producciones resulta manejable para lectura en mesa y para guardar.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con New National Kid (Suehiro Maruo), de Suehiro Maruo, comparte autoría y adscripción al cómic de terror, aunque con distinto título y planteamiento. Frente a Carne desgarrada, de Taro Bonten, coincide en el género de terror en viñetas, con diferente autor y enfoque de relatos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388484254",
+        "isbn-9791387995416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ea166789704cdd1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d160d0702d03f577",
+  "origen": "meta-web"
 }

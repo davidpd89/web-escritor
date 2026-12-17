@@ -4,45 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales sanitarios interesados en la aplicación de métodos estadísticos al trabajo de laboratorio. Su especialización lo aleja de las lecturas de divulgación científica general y de los manuales de estadística sin orientación clínica.",
+      "texto": "Encaja con estudiantes y profesionales de laboratorio clínico que necesitan bioestadística aplicada. No encaja con quien busca narrativa o divulgación general, porque es un manual de 50 páginas de Monsalvez2007 S.l.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una lectura técnica que vincula el análisis estadístico con el ámbito del laboratorio clínico. Su extensión de 50 páginas delimita una obra formativa breve centrada en una aplicación concreta de la bioestadística.",
+      "texto": "Propone lectura técnica y directa sobre Bioestadística aplicada al laboratorio clínico. Con 50 páginas en Tapa blanda, presenta conceptos para uso en laboratorio, incluida en ciencia por la editorial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 50 páginas en tapa blanda permiten disponer de un ejemplar ligero para llevar a clase o consultar durante el estudio. El soporte impreso también facilita incorporar anotaciones personales relacionadas con la materia.",
+      "texto": "Solo figura en Tapa blanda, en edición Tapa blanda · Monsalvez2007 S.l., con 50 páginas. Es Bioestadística aplicada al laboratorio clínico, de Monsalvez2007. Con esa extensión funciona como cuaderno de consulta junto al puesto de trabajo, fácil de guardar en cajón y de abrir para revisar una fórmula.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte equipo de autores y ámbito profesional con ISO 15189:2022 en la práctica: manual para el facultativo de laboratorio hospitalario. Mientras este último se centra en la aplicación de una norma al trabajo hospitalario, Bioestadística aplicada al laboratorio clínico aborda la vertiente estadística de la actividad de laboratorio.",
+      "texto": "En el catálogo comparte equipo autoral y enfoque con ISO 15189:2022 en la práctica: manual para el facultativo de laboratorio hospitalario y con Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I. Este título aborda bioestadística, mientras los afines tratan norma de calidad y casos microbiológicos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788410544765",
         "isbn-9788410545014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a19785f05be8d17",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4b90869a2fbcc6d6",
+  "origen": "meta-web"
 }

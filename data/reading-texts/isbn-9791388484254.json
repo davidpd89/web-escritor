@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores de cómic y novela gráfica de terror que conocen a Suehiro Maruo, autor de New National Kid (Suehiro Maruo). No encaja con quien evite el horror gráfico o busque novela escrita, porque es una edición en tapa blanda de 216 páginas.",
+      "texto": "Encaja con lectores adultos que disfrutan del cómic de terror y de la obra de Suehiro Maruo. No encaja con quien busque un cómic infantil ni una lectura suave, porque el libro se incluye en terror.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formato_edicion",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, New National Kid (Suehiro Maruo) mantiene la lectura de viñeta y el traslado fácil por sus 216 páginas. Es el formato que ofrece Moztros Producciones SL para este libro.",
+      "texto": "Solo existe en tapa blanda, en castellano, con 216 páginas y edición de Moztros Producciones. El tamaño da espacio a las páginas dibujadas de Suehiro Maruo sin convertir el volumen en un tomo pesado. Funciona para leerlo seguido en casa y para guardarlo en la estantería junto a otros cómics de terror.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lunatic Lovers, de Suehiro Maruo comparte autoría y registro de terror dibujado, aunque es otro título independiente. After God 7 (Shônen), de Sumi Eno coincide en terror y cómic, pero ambienta la amenaza en un Tokio apocalíptico y no en el universo de Suehiro Maruo.",
+      "texto": "Frente a Lunatic Lovers, de Suehiro Maruo, New National Kid (Suehiro Maruo) comparte autor y terreno del terror en cómic. Quien ya conozca al autor encontrará aquí otra obra suya, con su propio título y su propio volumen.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388484261",
-        "isbn-9791387962388"
+        "isbn-9791388484261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ca6b101c066e902",
+  "fuente_hash": "3eaba290d5ca15d5",
   "origen": "meta-web"
 }

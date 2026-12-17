@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LAKSA: 65 reconfortantes sopas de fideos al estilo asiático. (COCINA) se dirige a quienes buscan recetas de sopas de fideos de inspiración asiática. Sus 65 propuestas se centran en una preparación concreta, por lo que encaja menos con quienes prefieren un recetario de cocina general o de platos variados.",
+      "texto": "Encaja con quien disfruta preparando en casa sopas de fideos al estilo asiático y quiere variar con 65 propuestas reconfortantes. LAKSA: 65 reconfortantes sopas de fideos al estilo asiático. (COCINA), de COLECTIVO, con 144 páginas, no encaja con quien evita los recetarios centrados en un solo plato.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 144 páginas y permite consultar las recetas sobre un soporte físico. Es una opción para conservar el recetario en la cocina, volver a preparaciones anteriores o regalar un libro dedicado a las sopas de fideos asiáticas.",
+      "texto": "En Tapa dura, las 144 páginas aguantan el uso en cocina y se mantiene abierto mejor sobre la encimera. Es el formato listado para la edición de Librero IBP.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a 101 platos de pescado y marisco (SABORES), de Jeni Wright, y a 101 recetas de pasta (SABORES), de Jeni Wright, por tema y tono práctico de recetario para casa. Los tres comparten público aficionado que busca instrucciones directas, pero LAKSA se centra en 65 sopas de fideos asiáticas, mientras los otros dos se centran en pescado y marisco y en pasta, con autoría de Jeni Wright frente a COLECTIVO.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425342295",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "980eae1297bc04e8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6ce1dceb0aca790d",
+  "origen": "meta-web"
 }

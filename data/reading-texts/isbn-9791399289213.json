@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tácticas de ajedrez para niños (2ª ED.), de Murray Chandler, encaja con lectores que empiezan con tácticas y que buscan Ocio y aficiones en formato corto. No encaja con quien quiera una obra fuera de Infantil y juvenil o de tiempo libre.",
+      "texto": "Encaja con niños que juegan al ajedrez y quieren practicar tácticas en su tiempo libre. No encaja con quien busque una historia de ficción, porque es un libro de tiempo libre sobre ajedrez.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 136 páginas se manejan con una mano sobre el tablero y pesan poco en la mochila. Solo consta Tapa blanda, pensado para uso práctico junto al tablero.",
+      "texto": "Solo existe en tapa blanda, así que no hay que elegir entre tapa dura, Kindle o audiolibro. Sus 136 páginas en castellano caben junto al tablero y se consultan mientras se practica la táctica. La edición es la 2ª ED. de La Casa de Ajedrez, publicada el 2026-10-22.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cómo ganar a tu papá al ajedrez (2ª ED.), del mismo Murray Chandler, ambos trabajan el ajedrez para niños, pero este se centra en tácticas y el otro en partidas contra el padre. Con Problemas de ajedrez para niños (2ª ED.), también de Murray Chandler, comparte público y colección, uno propone tácticas explicadas y el otro ejercicios para resolver.",
+      "texto": "Comparte autor y enfoque práctico con Cómo ganar a tu papá al ajedrez (2ª ED.), de Murray Chandler, aunque aquí el trabajo se centra en las tácticas. Frente a Problemas de ajedrez para niños (2ª ED.), de Murray Chandler, la diferencia está en practicar tácticas en lugar de resolver problemas.",
       "evidencias": [
+        "autores",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399289206",
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "100c4566c8ece2d1",
+  "fuente_hash": "f1ffc55c58d938c0",
   "origen": "meta-web"
 }

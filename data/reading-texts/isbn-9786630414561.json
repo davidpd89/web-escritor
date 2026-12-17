@@ -1,27 +1,40 @@
 {
   "id": "isbn-9786630414561",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para estudiantes que necesitan pensamiento algebraico e introducción a geometría plana dentro de manuales y formación. No encaja con quien busca divulgación general sin ejercicios, porque el título anuncia contenido curricular de pensamiento matemático.",
+      "texto": "Encaja con estudiantes que necesitan Pensamiento Matemático III: Pensamiento algebraico e introducción a geometría plana como apoyo de curso, por su enfoque de manual. No encaja con quien busca divulgación general sin ejercicios, porque la editorial lo incluye en ciencia y en manuales y formación.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 244 páginas de Leonardi Hernández-Sánchez y Noribeth Fuentes-González permiten trabajar con papel y anotar. Es el único formato disponible y corresponde al uso de estudio continuado.",
+      "texto": "En tapa blanda, sus 244 páginas de Pensamiento Matemático III: Pensamiento algebraico e introducción a geometría plana resultan manejables para llevar a clase y subrayar. Al ser el único formato disponible, funciona como libro de trabajo sin necesidad de pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se empareja directamente con Temas Selectos de Matemáticas II: Pensamiento geométrico avanzado, de Leonardi Hernández-Sánchez, Noribeth Fuentes-González, del mismo equipo autoral y misma línea didáctica. La diferencia está en el contenido: uno aborda pensamiento algebraico e introducción a geometría plana y el otro profundiza en pensamiento geométrico avanzado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9786630417128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a67dc10ea868061",
+  "fuente_hash": "b0a703eaac649029",
   "origen": "meta-web"
 }

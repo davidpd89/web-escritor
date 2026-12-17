@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Weapons se dirige a lectores de ciencia ficción que prefieren el lenguaje narrativo del cómic. Sus 466 páginas ofrecen una extensión considerable para quienes buscan una lectura gráfica prolongada, frente a quienes prefieren relatos breves o novelas exclusivamente en prosa.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 466 páginas en castellano. Por su extensión, resulta más apropiada para sesiones de lectura en casa que para llevar habitualmente en un bolso pequeño, y permite consultar las páginas sin recurrir a una pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Weapons comparte el formato narrativo gráfico con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic). La diferencia está en la autoría: el primero pertenece a Jun Miura, mientras que el segundo parte de una obra literaria de George Orwell.",
+      "texto": "Encaja con quien lee cómic y novela gráfica y busca ciencia ficción en castellano con una historia larga. No encaja con quien espera ensayo o narrativa solo textual, porque Weapons de Jun Miura es edición en tapa blanda de 466 páginas incluida por la editorial en cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda, con 466 páginas en castellano en edición de Moztros Producciones SL. Ese tamaño, con 466 páginas incluidas por la editorial en cómic y novela gráfica, facilita seguir las viñetas, marcar páginas y releer arcos de ciencia ficción sin depender de batería. Como formato único, es el que permite abrirlo en mesa y avanzar por capítulos largos de Weapons de Jun Miura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "titulo",
+        "autores",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) comparte el formato de cómic y novela gráfica y el fondo de ciencia ficción distópica, pero adapta un clásico y no una obra original de Jun Miura. Akira color 01 (Nuevo pvp): 1 coincide en ciencia ficción en viñetas con tono de futuro y conflicto, pero viene de una saga manga distinta y no del planteamiento de Weapons.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411615327"
+        "isbn-9788411615327",
+        "isbn-9788467968248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6732a5588613ec39",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9e5f43b1e432aaca",
+  "origen": "meta-web"
 }

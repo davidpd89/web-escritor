@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la literatura dramática y en la obra de Fernando de Rojas. Quienes prefieren una novela convencional encontrarán una experiencia de lectura centrada en los intercambios verbales entre personajes.",
+      "texto": "Encaja con lectores adultos interesados en el teatro clásico español y en la obra de Fernando de Rojas. No encaja con quien busque una novela actual, porque es un texto dramático de 256 páginas en castellano, pensado para leer o estudiar como obra de teatro.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 256 páginas de literatura dramática en castellano. El soporte físico permite señalar intervenciones de los personajes, preparar lecturas en voz alta y conservar anotaciones para el estudio del texto.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer en casa o en clase. Sus 256 páginas permiten seguir los actos y las intervenciones sin el peso de una edición de gran formato.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Celestina comparte autor y obra con esta edición, por lo que constituye una alternativa editorial para leer el mismo título. Abre el ojo: 312 (Teatro) permite continuar explorando la literatura dramática mediante una obra de Francisco de Rojas Zorrilla.",
+      "texto": "Frente a La Celestina, de Fernando de Rojas, La celestina: 91 (NUEVA FONTANA) comparte obra y autor, pero se presenta en la edición de Olmak Trade de la colección NUEVA FONTANA. Quien busque esta obra en otra edición tiene en el catálogo la versión de Fernando de Rojas; quien prefiera esta colección encontrará aquí su edición en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789361904400",
-        "isbn-9788498162158"
+        "isbn-9789361904400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "534269ce3e97e694",
-  "origen": "chatgpt-web"
+  "fuente_hash": "81169652782984e8",
+  "origen": "meta-web"
 }

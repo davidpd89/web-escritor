@@ -1,29 +1,41 @@
 {
   "id": "isbn-9798905935466",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la libertad religiosa, los derechos individuales y la relación entre cristianismo y poder público. Su enfoque en encarcelamientos, conflictos familiares y confiscaciones dentro de sociedades democráticas lo distancia de las obras de espiritualidad devocional.",
+      "texto": "Padeciendo Injustamente: Encarcelamiento, destrucción de la Familia, confiscación de bienes o riquezas que afectan a los cristianos en la actualidad en sociedades democráticas, de John Macarewich Cobin, encaja con quien sigue debates sobre derecho, política y religión en sociedades democráticas. Quien busque una novela o un texto devocional no encontrará ese enfoque aquí.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Alertness Books está disponible en tapa blanda, con 212 páginas en castellano. El formato impreso permite consultar por separado las cuestiones jurídicas, familiares y patrimoniales que recoge el título, además de conservar el volumen para futuras referencias.",
+      "texto": "Solo está disponible en tapa blanda, en una edición de Alertness Books de 212 páginas. Ese formato se presta a la lectura pausada y a subrayar pasajes sobre encarcelamiento, familia y confiscación de bienes.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asalto final a la justicia: Crónica de un juez en las trincheras, de Jesús M. Villegas, comparte la mirada sobre el funcionamiento de la justicia, aunque desde una crónica de un juez y no desde la situación de los cristianos. Un mundo en crisis: La doctrina católica en plena tormenta geopolítica: 8 (Colección Seguridad y Defensa), de Josep Baqués Quesada, se acerca más a la doctrina católica en un contexto geopolítico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388084348",
+        "isbn-9788410944688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7cdbd5f2948ba3e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e938f50f26f795e6",
+  "origen": "meta-web"
 }

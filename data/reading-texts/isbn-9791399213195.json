@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791399213195",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere aprender elaboración de quesos con ejercicios prácticos resueltos y apoyo de Inteligencia Artificial. No encaja con quien busca recetario breve o historia gastronómica, porque el contenido es técnico y formativo.",
+      "texto": "Elaboración de quesos: Con ejercicios prácticos resueltos y con la ayuda de la Inteligencia Artificial, de Antonio Madrid Vicente, encaja con quien quiere aprender el proceso quesero con ejercicios resueltos y con apoyo de la Inteligencia Artificial. No encaja con quien busca recetas rápidas sin base técnica, porque es un manual de 312 páginas que la editorial incluye en ciencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elaboración de quesos: Con ejercicios prácticos resueltos y con la ayuda de la Inteligencia Artificial solo está en Tapa blanda y son 312 páginas. En obrador o aula se puede dejar abierto sobre la mesa, consultar a la vez la explicación y los ejercicios resueltos y anotar ajustes de receta con bolígrafo.",
+      "texto": "Solo consta en Tapa blanda en la edición de Antonio Madrid Vicente, Editor, con 312 páginas. Ese formato permite tenerlo abierto en el obrador, anotar y consultar tablas mientras se trabaja, sin depender de pantalla.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la misma autoría, se complementa con Bioquímica de los alimentos (ALIMENTACION), de Antonio Madrid Vicente, que aporta la base química, mientras Elaboración de quesos: Con ejercicios prácticos resueltos y con la ayuda de la Inteligencia Artificial se centra en el procedimiento. Frente a Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION), de Antonio Madrid Vicente, cambia la materia prima, pero mantiene el formato de curso con ejercicios resueltos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412447453",
+        "isbn-9788412374889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35d8a8c54a008d39",
+  "fuente_hash": "b9d6a7d875f65e90",
   "origen": "meta-web"
 }

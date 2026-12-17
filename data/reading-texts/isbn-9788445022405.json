@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788445022405",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ghiblipedia (Series y Películas) se orienta a lectores interesados en el cine, las series y las publicaciones relacionadas con el arte y el diseño. Por su temática, queda fuera de la búsqueda de una novela de ficción o de un manual práctico sobre técnicas artísticas.",
+      "texto": "El libro de Jake Cunningham, Michael Leader titulado Ghiblipedia (Series y Películas) encaja con quien busca una obra de consulta de 208 páginas en tapa dura. Minotauro lo sitúa en guías y referencia y arte y diseño, así que no encaja con quien quiere novela larga o poesía.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ghiblipedia (Series y Películas) se publica en tapa dura, con 208 páginas en castellano. Esta edición de Minotauro permite conservar el volumen como libro físico de consulta y colocarlo en una biblioteca dedicada al cine y al diseño.",
+      "texto": "Solo consta en Tapa dura, edición de Minotauro con 208 páginas. La tapa dura protege mejor el uso como libro de consulta y el regalo; no hay en esta ficha edición en tapa blanda, Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía de películas anime de Ghiblioteca (Series y Películas), de Jake Cunningham, Michael Leader, comparte autoría con Ghiblipedia (Series y Películas) y el mismo tema de series y películas en tono de guía para público general. Ghiblioteca (NE) (Series y Películas), de Jake Cunningham, Michael Leader, mantiene la autoría y el enfoque de obra de referencia sobre series y películas, con distinto recorte de edición.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445013090",
+        "isbn-9788445018200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53e1181fae20bd31",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2c91bdae4504c714",
+  "origen": "meta-web"
 }

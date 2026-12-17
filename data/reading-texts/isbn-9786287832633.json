@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el cuidado de la espalda y el bienestar físico. Su ámbito temático es más específico que el de los libros dedicados a la alimentación o al cuidado general del cuerpo.",
+      "texto": "Encaja con lectores adultos interesados en el cuidado de la espalda dentro del ámbito de autoayuda y salud que indica la editorial para Método espalda sana / The Healthy Back Method, de Margarita Orellana. No encaja con quien busque una novela o un libro de cocina, porque su marco es el bienestar y la salud.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar el contenido en papel y conservar anotaciones personales. El texto está publicado en castellano y puede utilizarse como material de consulta doméstica sobre el cuidado de la espalda.",
+      "texto": "En tapa blanda, la edición de Grijalbo en castellano presenta Método espalda sana / The Healthy Back Method, de Margarita Orellana, con el título en español y en inglés, lo que ayuda a identificarlo en estanterías y catálogos. La editorial lo sitúa en autoayuda y salud, dentro de Nutrición y bienestar, así que se consulta junto a otros libros de bienestar y se guarda con facilidad en casa. Es el único formato disponible para este título.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "idioma",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 30 días para un vientre firme (Ejercicios cuerpo y mente) el interés por el cuidado corporal. La diferencia reside en la zona del cuerpo que aborda cada obra: el abdomen en el libro de Céline Roy y Virginie Parée, y la espalda en el de Margarita Orellana.",
+      "texto": "30 días para un vientre firme (Ejercicios cuerpo y mente), de Céline Roy, Virginie Parée, comparte el enfoque corporal y práctico por días, aunque se centra en el vientre y no en la espalda. 5 semanas para desinflamarte (edición limitada), de Blanca García-Orea Haro, también propone un programa de bienestar por semanas, mientras Método espalda sana / The Healthy Back Method, de Margarita Orellana, se presenta como un método centrado en la espalda.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788491182801"
+        "isbn-9788491182801",
+        "isbn-9788466394390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "316f5d66821ea352",
-  "origen": "chatgpt-web"
+  "fuente_hash": "166681c4d1b7c33f",
+  "origen": "meta-web"
 }

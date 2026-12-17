@@ -1,31 +1,35 @@
 {
   "id": "isbn-9791370273187",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas que necesitan formación técnica sobre los riesgos asociados al empleo de productos fitosanitarios. Su especialización en la composición química y el funcionamiento de estas sustancias lo aleja de las lecturas generales sobre ciencia o jardinería recreativa.",
+      "texto": "Va dirigido a quien prepara el certificado AGA_A_0479_06 y necesita reconocer los riesgos de productos químicos fitosanitarios por composición y mecanismos de acción. AGA_A_0479_06. Reconocimiento de los riesgos derivados de la utilización de productos químicos fitosanitarios en función de su composición y mecanismos de acción. AGA_C_008_4B, de Luna Cerón Torres, no encaja con quien busque divulgación general o narrativa.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite estudiar las 90 páginas del manual sobre papel, realizar anotaciones y señalar conceptos relacionados con los riesgos fitosanitarios. La versión Kindle facilita llevar el contenido en un dispositivo compatible y consultarlo durante desplazamientos o sesiones de formación.",
+      "texto": "En tapa blanda, sus 90 páginas de IC Editorial sirven para estudio lineal y subrayado en aula. En Kindle, el mismo contenido se consulta rápido en campo o transporte y permite búsquedas de términos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Complementa a AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B, también de Luna Cerón Torres. Ambos textos se ocupan de sustancias fitosanitarias, pero este volumen estudia los riesgos vinculados a su composición y funcionamiento, mientras que el otro aborda su conservación y manejo.",
+      "texto": "Frente a AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B, comparte editorial, serie y planteamiento en 90 páginas en tapa blanda, pero aquel trata almacenamiento y manipulación y este trata reconocimiento de riesgos por composición y mecanismos de acción. Los dos pertenecen a Manuales y formación y funcionan como piezas complementarias del mismo certificado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791370273538"
@@ -34,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a69f1ab3216df2f6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8dbaaf01dc6e629b",
+  "origen": "meta-web"
 }

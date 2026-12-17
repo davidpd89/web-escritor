@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA) encaja con estudiantes universitarios que necesitan apoyo visual para asignaturas de historia y geografía. No encaja con quien busca lectura narrativa seguida, pues es una unidad didáctica de 426 páginas de consulta.",
+      "texto": "Para estudiantes que necesitan un atlas universitario de consulta histórica y geográfica. No encaja con quien busque lectura narrativa seguida, porque Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA) es una unidad didáctica con enfoque de manual.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Reúne cartografía histórica y geográfica con enfoque universitario. Lo presentan Blanca Azcárate Luxán, M.ª Victoria Azcárate Luxán y José Sánchez Sánchez como material de guías y referencia para trabajo de aula.",
+      "texto": "Aborda historia y geografía en formato atlas para uso universitario. El planteamiento es didáctico, con 426 páginas elaboradas por Blanca Azcárate Luxán, M.ª Victoria Azcárate Luxán y José Sánchez Sánchez, editadas por Uned.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA) está en Tapa blanda, con 426 páginas editadas por Uned en castellano. La tapa blanda pesa menos que la dura y permite abrirlo en mesa para comparar mapas históricos y geográficos. Para uso universitario de consulta continua resulta manejable para llevar a clase y subrayar.",
+      "texto": "Solo figura Tapa blanda. Con 426 páginas, es un volumen de mesa para consultar mapas y trabajar con él, más que para lectura en movilidad.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Diccionario de historia medieval ibérica: 385 (Universitaria), de George Martin, Francisco López Martín, Àlex Tarradellas Gordo, que es diccionario especializado, este atlas combina lo histórico y lo geográfico en un mismo soporte visual. Con 321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados), de Mathilda Masters, comparte materia histórica, pero el segundo es divulgación breve y este es unidad didáctica extensa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788446050858",
+        "isbn-9788408324775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a51672fa194e7a4e",
+  "fuente_hash": "27f6cadcffda60d1",
   "origen": "meta-web"
 }

@@ -1,29 +1,34 @@
 {
   "id": "isbn-9791387675264",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Granada la bella (CIUDADES) encaja con lectores interesados en los clásicos relacionados con ciudades y viajes. Su orientación hacia una ciudad concreta lo aleja de las obras que recorren varios países y de quienes buscan una novela de fantasía o aventuras.",
+      "texto": "Para quien quiere Granada la bella (CIUDADES) de Ángel Ganivet y busca un texto breve de 120 páginas encuadrado en clásicos y viajes. Quien no busque ensayo sobre una ciudad andaluza no conecta con este volumen.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Granada la bella (CIUDADES) se publica en tapa blanda y tiene 120 páginas. La edición en castellano de Casimiro Libros ofrece una extensión relativamente breve y una cubierta flexible, dos características prácticas para llevar el libro durante un desplazamiento.",
+      "texto": "Granada la bella (CIUDADES) de Ángel Ganivet está en Tapa blanda, 120 páginas, edición Tapa blanda · Casimiro Libros en castellano. Con 120 páginas se lee en ratos cortos y pesa poco en la mochila. Publicación editorial: 2026-09-21.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dac4b6fb4cba61db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eaf060a7e385c20b",
+  "origen": "meta-web"
 }

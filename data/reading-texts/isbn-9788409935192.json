@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Despertar encaja con lectores juveniles interesados en las novelas de misterio. Por su género y sus 349 páginas, se aleja de lo que buscan quienes prefieren cuentos infantiles breves o lecturas de carácter informativo.",
+      "texto": "Encaja con quien sigue misterio y novela juvenil y busca a Raúl Pablos Pastor; El Despertar, con 349 páginas y edición de Job Estudios en castellano, se incluye en misterio, novela juvenil. No encaja con quien quiere un género alejado de Juvenil o de Misterio y thriller.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita el transporte de una novela de 349 páginas y resulta práctica para leer fuera de casa. La tapa dura ofrece mayor protección exterior para conservar el ejemplar o entregarlo como regalo.",
+      "texto": "Está en tapa dura y tapa blanda; la tapa dura protege mejor las 349 páginas para préstamo y estantería, la tapa blanda pesa menos para llevar. Ambas ediciones son de Job Estudios.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en misterio juvenil con Asesinato en el huerto de pepinos (Cozy Mystery Juvenil): Misterios de Flavia de Luce / Mysteries of Flavia de Luce Volume 1, de Alan Bradley, aunque aquel es cozy con protagonista investigadora y El Despertar se presenta como novela juvenil de misterio de Raúl Pablos Pastor. Frente a Cuatro Cristales Rotos: Los secretos pesan más que la nieve, de Diego Molina, comparte el peso de los secretos, pero uno es de Diego Molina y el otro de Raúl Pablos Pastor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419599537",
+        "isbn-9789564238357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b83745787bb27bca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

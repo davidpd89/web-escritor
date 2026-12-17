@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788445022696",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dungeons & Dragons. Compendio de monstruos & criaturas (D&D Ilustrados), de Jim Zub, se dirige a lectores interesados en la fantasía y las aventuras. Su clasificación también incluye relatos, por lo que se sitúa en la ficción fantástica y no en la narrativa romántica o en los libros de carácter histórico y divulgativo.",
+      "texto": "Encaja con quien juega a Dungeons & Dragons y quiere consultar Dungeons & Dragons. Compendio de monstruos & criaturas (D&D Ilustrados) de Jim Zub. No encaja con quien espera una novela al uso, porque es un compendio ilustrado incluido en aventuras, fantasía y relatos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 256 páginas en una edición física de Minotauro. Es el formato disponible para este compendio ilustrado, adecuado para quien quiera conservar el volumen en papel y consultar su contenido sin recurrir a una pantalla.",
+      "texto": "En Tapa dura, sus 256 páginas aguantan la consulta repetida y el uso en mesa de Dungeons & Dragons. Compendio de monstruos & criaturas (D&D Ilustrados). Es el formato recogido para este título.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Predator: blanco, negro y sangre, de Joe Kelly, Raffaele Ienco, Alvaro Lopez, Brian Level, Jim Zub, comparte autoría de Jim Zub y el enfoque en criaturas de universo fantástico. Se diferencia en que Predator: blanco, negro y sangre pertenece a otro universo y no es un compendio de referencia de Dungeons & Dragons.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370581664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bd64ba0b35cce18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "71cc03d1570db9e9",
+  "origen": "meta-web"
 }

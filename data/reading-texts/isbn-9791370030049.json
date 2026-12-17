@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370030049",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de medicina y profesionales sanitarios interesados en adquirir o revisar conocimientos sobre diagnóstico radiológico. Sus 1025 páginas y su orientación formativa responden a necesidades de estudio especializado, no a las de un lector que busca divulgación médica general.",
+      "texto": "Encaja con profesionales y estudiantes que necesitan fundamentos del diagnóstico en radiología en un manual de 1025 páginas. No encaja con quien busca una introducción breve ni con público infantil o juvenil.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,16 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 1025 páginas y permite mantener un ejemplar físico para el estudio y las consultas de escritorio. La versión Kindle evita transportar un volumen de esa extensión y permite localizar términos radiológicos mediante la búsqueda digital.",
+      "texto": "En tapa dura, sus 1025 páginas quedan en un volumen de consulta para mesa de estudio. En Kindle se lleva el manual entero en el móvil o en un lector, sin cargar el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores. Ambos son obras de formación especializada; este título trata diagnóstico en radiología y el otro, sistema fiscal español.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c423be17903024f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a39d42a8800072e2",
+  "origen": "meta-web"
 }

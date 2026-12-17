@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Carlo Rovelli y busca un ensayo que entrecruza filosofía y divulgación científica. No encaja con quien espera una novela o un tratado especializado solo de física.",
+      "texto": "Para quien busca ensayo breve sobre ciencia y filosofía con la firma de Carlo Rovelli. Sobre la igualdad de todas las cosas: Lecciones americanas (Argumentos) entra en ensayo, filosofía y divulgación científica y pide interés por ideas más que por trama. No encaja con quien espera relato o manual técnico.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Sobre la igualdad de todas las cosas: Lecciones americanas (Argumentos) tiene 208 páginas que se prestan al subrayado y al margen. En Kindle, esas mismas 208 páginas se llevan completas en el móvil para leer en trayectos.",
+      "texto": "En tapa blanda, sus 208 páginas se manejan como volumen de Argumentos para subrayar y prestar. En Kindle, esas mismas 208 páginas se llevan completas en el móvil y permiten buscar pasajes. Tapa blanda y Kindle son los formatos disponibles para este título.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si compara con Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo), comparte la pregunta sobre mente y ciencia desde el ensayo, pero con autor y enfoque antropológico distinto al de Carlo Rovelli. Frente a Caos y Orden, coincide en la reflexión sobre orden y desorden, aunque Caos y Orden parte de otra tradición ensayística y no de la física de Rovelli.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388054129",
+        "isbn-9781730958878"
       ]
     }
   ],

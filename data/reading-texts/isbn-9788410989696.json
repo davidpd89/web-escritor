@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788410989696",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien quiere un libro breve sobre Gucci firmado por Varios autores. Tiene 128 páginas, así que funciona como acercamiento general y no como estudio extenso. No encaja con quien busca una novela o unas memorias personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa dura, sus 128 páginas se prestan a hojearlo en casa y a regalarlo. En Kindle se lleva en el móvil o en un lector y ocupa menos espacio. La elección depende de si se va a consultar en papel o en pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El paralelo claro es Chanel (Divulgación), también de Varios autores y centrado en otra casa de moda. Frente a Marilyn Monroe 100: El libro oficial del centenario (Cine), Gucci (Divulgación) no trata de cine sino de Gucci.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410989672",
+        "isbn-9788448045593"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "71fadf316b08470e",
+  "origen": "meta-web"
+}

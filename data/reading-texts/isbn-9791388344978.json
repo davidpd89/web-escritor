@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9791388344978",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve de 80 páginas de Elena Helsinki. No encaja con quien busque una novela o un ensayo, porque Lengua de nadie pertenece a poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, en la edición de Talón de Aquiles. Sus 80 páginas lo hacen fácil de llevar y de leer en sesiones cortas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 poemas para matar el tiempo, de Manuel Vivanco, por compartir la lectura de poemas breves en castellano. Se diferencia de (B)andadas, de David Rejas Plazas, por la autoría de Elena Helsinki y por su título propio dentro de Talón de Aquiles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "91f450e63ae57976",
+  "origen": "meta-web"
+}

@@ -4,37 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde primaria que quieren La isla del tesoro de Robert Louis Stevenson en novela gráfica, con Jim Hawkins y Long John Silver y mapas de piratas. No encaja con quien busca el texto íntegro original, porque esta es una versión en 160 páginas adaptada al cómic.",
+      "texto": "Se dirige a lectores infantiles aficionados a las aventuras marítimas, los mapas misteriosos y las búsquedas de tesoros. El enfrentamiento con piratas peligrosos introduce situaciones de amenaza que pueden inquietar a quienes buscan historias tranquilas y sin conflictos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La isla del tesoro (Novela gráfica): 2 (Obras maestras en novela gráfica) solo está en tapa dura, con 160 páginas, en edición de Editorial Base (es). El cartoné protege mejor las ilustraciones de mapas, barcos y piratas, resiste el uso repetido y funciona como ejemplar de estantería y de regalo.",
+      "texto": "La tapa dura contiene 160 páginas en castellano y presenta la aventura mediante el lenguaje de la novela gráfica. Las cubiertas rígidas facilitan la conservación del ejemplar durante las relecturas infantiles y su incorporación a una colección de clásicos adaptados.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial",
+        "idioma",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La misma historia circula como La Isla del Tesoro Comic: 3 (Cómic Clásico), de Robert Louis Stevenson, y como La Isla del Tesoro (cómic) (Austral Cómic), de Robert Louis Stevenson. La edición 2 de Obras maestras en novela gráfica se distingue por su sello Editorial Base (es) y su presentación en tapa dura.",
+      "texto": "La Isla del Tesoro (cómic) (Austral Cómic) comparte autor, aventura de origen y medio narrativo, pero pertenece a una colección editorial distinta. La isla del tesoro (Platino Clásicos Ilustrados) permite acercarse al mismo relato mediante una edición ilustrada, frente a la presentación en novela gráfica de este volumen.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466243223",
         "isbn-9788408270898",
         "isbn-9789361904639",
         "isbn-9791387952853",
@@ -44,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eb01e0bef6e6e33",
-  "origen": "meta-web"
+  "fuente_hash": "8077a981febc89c8",
+  "origen": "chatgpt-web"
 }

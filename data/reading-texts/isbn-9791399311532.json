@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre cultura, estética e ideología política. Encaja menos con quienes buscan una introducción al arte desvinculada del debate electoral.",
+      "texto": "Para quien sigue temas de poder y política y quiere una lectura breve sobre estética electoral entre izquierda y derecha. Encaja con lectores de ensayo político; no encaja con quien busque ficción o manual práctico.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 140 páginas del ensayo en papel. Su extensión resulta manejable para repartir la lectura en varias sesiones y realizar anotaciones durante el análisis de los temas políticos.",
+      "texto": "Solo está en tapa blanda, con 140 páginas. Ese formato permite subrayar y llevarlo en la mochila para consulta rápida sin depender del móvil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 99 fraudes: Así nos engañan, de Rubén Sánchez, comparte el análisis de engaños en el debate público, pero Cultura, pastiches y neofascismo: Una guía estético-electoral: izquierda Vs. derecha de Antonio Miranda Regojo-Borges se centra en cultura y estética. Frente a Algoritmos de resistencia (Ensayo), de Emiliano Treré, Tiziano Bonini, coincide en el enfoque ensayístico sobre política actual y se diferencia en el objeto: guía electoral frente a algoritmos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929818",
+        "isbn-9788483813218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "605081c52164fa7a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

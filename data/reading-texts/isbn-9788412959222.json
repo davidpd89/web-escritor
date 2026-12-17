@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escriba: Juego de rol en solitario se dirige a quienes practican juegos de rol sin necesidad de formar un grupo de jugadores. Sus 36 páginas lo sitúan entre las publicaciones breves de ocio; no responde a quien busca una novela extensa o un juego planteado expresamente para varios participantes.",
+      "texto": "Es para quien busca un juego de rol en solitario y dispone de poco tiempo, con 36 páginas. No encaja con quien quiere novela o manual extenso, porque Escriba: Juego de rol en solitario figura en Ocio y tiempo libre y consta de 36 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Escriba: Juego de rol en solitario está disponible en tapa blanda y reúne 36 páginas en castellano. Su extensión permite llevar el volumen en papel y consultarlo durante una partida individual, sin depender de un dispositivo de lectura.",
+      "texto": "La opción registrada es Tapa blanda, con 36 páginas. Escriba: Juego de rol en solitario lo publica Asociación de Juegos de Rol Rat Dice, y su formato breve cabe en una carpeta y deja anotar reglas al margen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca en temática lúdica a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, que también trata juegos. Frente a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, uno propone jugar en solitario y el otro recopila historias, aunque ambos aparecen en ocio y tiempo libre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418735479",
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cc4de0a350a7395",
-  "origen": "chatgpt-web"
+  "fuente_hash": "57237b47c47ff928",
+  "origen": "meta-web"
 }

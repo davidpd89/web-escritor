@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los vecinos de enfrente (SUMA) se dirige a quienes buscan ficción de misterio y thriller con elementos de aventura. Sus 312 páginas ofrecen una extensión intermedia para seguir una historia de intriga, pero encaja menos con lectores que prefieren romances o ensayos históricos.",
+      "texto": "Los vecinos de enfrente (SUMA) encaja con lectores que disfrutan de las novelas de misterio y buscan una lectura centrada en la intriga. Su orientación hacia el suspense responde a preferencias distintas de las de quienes buscan principalmente una historia romántica o una narración de carácter histórico.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los vecinos de enfrente (SUMA), de Nicole Trope, cuenta con una edición en tapa blanda publicada por Suma de Letras. Sus 312 páginas en castellano permiten una lectura en papel de extensión intermedia, adecuada para llevar en el bolso o la mochila sin recurrir a un volumen especialmente largo.",
+      "texto": "Kindle permite llevar las 312 páginas de la novela en un dispositivo electrónico y continuar la lectura en distintos lugares. La tapa blanda ofrece una alternativa para quienes prefieren leer sin pantalla, conservar el ejemplar en su biblioteca o regalarlo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los vecinos de enfrente (SUMA) comparte con 25 días hasta Navidad el género de misterio y suspense. La diferencia más concreta es el planteamiento navideño del segundo, concebido como thriller de adviento, frente a la referencia al entorno vecinal que identifica el título de la novela de Nicole Trope.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "469a1838533b827e",
+  "fuente_hash": "069d0e6a653b57ce",
   "origen": "chatgpt-web"
 }

@@ -4,53 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las novelas románticas contemporáneas de La Vecina Rubia. Por sus 432 páginas y su género, se aleja de lo que buscan quienes prefieren historias amorosas breves o colecciones de relatos independientes.",
+      "texto": "Encaja con lectores que siguen a La Vecina Rubia y buscan romance en castellano. No encaja con quien prefiere no ficción o thrillers sin componente sentimental.",
       "evidencias": [
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada forma parte de una colección especial publicada por Booket en julio de 2026. Reúne 432 páginas en castellano bajo una encuadernación de bolsillo en tapa blanda, que distingue su presentación física.",
+      "texto": "Es la edición limitada a precio especial dentro de la Colección Especial, en libro de bolsillo de Booket. Consta de 432 páginas y fecha de publicación 2026-07-01. Se distingue por ese etiquetado de edición limitada.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
         "edicion",
-        "formato_edicion"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda de bolsillo está orientada a la lectura en papel fuera de casa. Sus 432 páginas permiten repartir la novela entre varias sesiones de lectura sin recurrir a una edición física de mayor tamaño.",
+      "texto": "Solo aparece en Tapa blanda en los formatos disponibles. Con 432 páginas, el formato de bolsillo facilita llevarlo en bolso y lectura a ratos. Es edición de Booket en castellano.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi querida Lucía: Edición limitada a precio especial (Colección Especial) comparte autora y tipo de edición con esta novela de La Vecina Rubia. Frente a ambas, 24 historias para enamorarte en navidad: Relatos navideños reúne historias amorosas vinculadas a las fiestas en lugar de presentar una única novela.",
+      "texto": "Con Mi querida Lucía: Edición limitada a precio especial (Colección Especial), de La Vecina Rubia, comparte autora, editorial y tipo de edición limitada, cambiando protagonista y trama. Frente a El hombre ideal, de La Vecina Rubia, mantiene autora y registro romance contemporáneo, pero aquel título no indica edición limitada en su denominación.",
       "evidencias": [
-        "autores",
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788448049638",
-        "isbn-9788409929177"
+        "isbn-9788448049591",
+        "isbn-9788448049638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e2e1aa25a5192708",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

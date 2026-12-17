@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores habituales de poesía que buscan dedicar tiempo a la obra de Charles Wright. Sus 816 páginas responden mejor a una lectura prolongada y discontinua que a quien prefiere un poemario breve o una narración con una trama sostenida.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura protege un volumen poético de 816 páginas en castellano. Su extensión favorece la lectura en casa, donde puede consultarse de manera intermitente y recuperarse poemas concretos sin necesidad de transportar el ejemplar a diario.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Charles Wright Prosa - 4 (ESENCIALES) permite acercarse al mismo autor mediante una forma literaria distinta, la prosa. Por otro lado, 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el género poético, pero ofrece la escritura de otro autor frente a la de Charles Wright.",
+      "texto": "Encaja con lectores de poesía que siguen la obra de Charles Wright y buscan Charles Wright Poesía -3 (ESENCIALES) en edición completa. Con 816 páginas en tapa dura, no encaja con quien busque una antología breve o una introducción ligera.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 816 páginas resisten mejor el uso continuado y la consulta de un volumen de la editorial Vaso Roto Ediciones. Es el formato disponible para esta entrega y ocupa bastante, así que pide sitio en la estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Forma serie directa con Charles Wright Poesía- 2: 22 (Esenciales) y con Charles Wright- Poesía 1 (Esenciales), ambos de Charles Wright. Los tres pertenecen a la misma colección ESENCIALES, pero este volumen reúne la tercera entrega con 816 páginas frente a las otras entregas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387604462",
-        "isbn-9789560116741"
+        "isbn-9791387604448",
+        "isbn-9791387604431"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "23337d76be86b5e0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro de desarrollo personal y salud contado desde la experiencia de Jesse Itzler entrenando con David Goggins. No encaja con quien quiere ficción, porque Tenos lo incluye en biografías y memorias, autoayuda y salud y consta de 280 páginas.",
+      "texto": "Para quien sigue el entrenamiento asociado a David Goggins y quiere el relato de Jesse Itzler sobre un mes conviviendo con él. El libro está en autoayuda, biografías y memorias y salud según la editorial, y no encaja con quien busca un programa de tablas cerradas o una novela.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Un mes entrenando con David Goggins (Fitness) ofrece sus 280 páginas de Tenos para subrayar y llevar al gimnasio. En Kindle, esas mismas 280 páginas se llevan en el móvil para consulta rápida entre series.",
+      "texto": "En tapa blanda tiene 280 páginas y se lee bien marcando rutinas y notas al margen. En Kindle esas 280 páginas se llevan completas en el móvil para consultar en el gimnasio o fuera de casa, sin cargar peso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito, de Liz Moody, ambos tocan salud y cambio personal, pero Un mes entrenando con David Goggins (Fitness) parte de una experiencia concreta con Jesse Itzler y David Goggins. Con A la mierda la dieta: Una guía sobre cómo sanar tu relación con la comida y tu cuerpo (Sin límites), de Julia Fernández-Renau, comparte el área de salud, aunque con autor y tema diferentes.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798890981776",
+        "isbn-9791387949624"
       ]
     }
   ],

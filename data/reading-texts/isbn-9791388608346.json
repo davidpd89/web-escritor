@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a profesionales y estudiantes de enfermería interesados en seguridad asistencial dentro de los servicios de cuidados intensivos. Por su especialización hospitalaria, responde a intereses distintos de los de quien busca información sanitaria básica para pacientes.",
+      "texto": "Encaja con quien trabaja en enfermería en unidades de cuidados intensivos y busca material sobre prevención de infecciones y liderazgo. No encaja con quien busca ficción o manuales de fisiología general, porque su objeto es la bacteriemia zero en unidades de cuidados intensivos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El enfoque es técnico y aborda la prevención de infecciones en el entorno hospitalario. La participación de enfermería se estudia desde su capacidad de liderazgo y su contribución a la innovación asistencial dentro de los cuidados intensivos.",
+      "texto": "Propone una lectura profesional dentro de Manuales y formación, organizada alrededor de la prevención de infecciones. Bacteriemia Zero: innovación y liderazgo de la enfermería en la prevención de infecciones en unidades de cuidados intensivos. trata innovación y liderazgo enfermero en ese contexto.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -21,28 +22,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 64 páginas conforman una publicación especializada de extensión reducida. El formato físico permite incorporarla a materiales de formación sobre seguridad hospitalaria y realizar anotaciones durante el estudio de la prevención de infecciones.",
+      "texto": "Se publica en Tapa blanda dentro de Palmito Books, S.l., con 64 páginas en castellano y fecha de edición 2026-11-20. Ese volumen corto se guarda en el cajón de la unidad, se subraya y se fotocopia para sesiones de equipo sin depender de pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte equipo de autoría y orientación hospitalaria con Intervenciones de enfermería en el paciente adulto en urgencias: cetoacidosis diabética. Esta publicación se distingue por estudiar la prevención de infecciones y el liderazgo profesional en cuidados intensivos, frente a la atención de una complicación metabólica concreta en urgencias.",
+      "texto": "Con Intervenciones de enfermería en el paciente adulto en urgencias: cetoacidosis diabética. comparte autoría y estructura de manual enfermero, pero cambia el escenario de urgencias a cuidados intensivos y de un cuadro metabólico a bacteriemia. Respecto a Intervenciones de enfermería en técnicas de aplicación de plasma rico en plaquetas (PRP), mantiene el enfoque en técnicas, se diferencia en que aquí el eje es prevención de infecciones y liderazgo.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791388608322"
+        "isbn-9791388608322",
+        "isbn-9791388608353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f16286c5bc0e770",
-  "origen": "chatgpt-web"
+  "fuente_hash": "095ba698d092e221",
+  "origen": "meta-web"
 }

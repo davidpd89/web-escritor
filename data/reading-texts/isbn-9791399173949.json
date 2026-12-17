@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La actividad recaudatoria en las Entidades locales se orienta a lectores que estudian o trabajan con cuestiones jurídicas relacionadas con la recaudación municipal. Por su materia, resulta más pertinente para consultas sobre derecho y administración local que para quienes buscan narrativa o divulgación jurídica de carácter general.",
+      "texto": "Encaja con quien trabaja en entidades locales y necesita derecho aplicado a recaudación, tema de La actividad recaudatoria en las Entidades locales de Beatriz Moreno Serrano. No encaja con quien busca novela, pues la editorial lo incluye en derecho.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La actividad recaudatoria en las Entidades locales cuenta con una edición en tapa blanda de 316 páginas, publicada por El Consultor de los Ayuntamientos. El soporte impreso permite marcar apartados y volver a ellos durante el estudio o la consulta de cuestiones jurídicas relacionadas con la recaudación local.",
+      "texto": "La actividad recaudatoria en las Entidades locales está en Tapa blanda · El Consultor de los Ayuntamientos, con 316 páginas, publicación 2026-09-28 en es. Con 316 páginas es volumen de consulta que en tapa blanda pesa menos para llevar a ayuntamiento o despacho. La edición de El Consultor de los Ayuntamientos está pensada para manejo diario, no para vitrina.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "formato_edicion",
         "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, que también es de derecho, La actividad recaudatoria en las Entidades locales se centra en recaudación local y firma Beatriz Moreno Serrano. Frente a Acoso en el trabajo: Guía práctica para trabajadores, mandos y empresas: reconocerlo, prevenirlo y actuar. Laboral, sexual, por razón de sexo y LGTBI. Con 50 casos y sentencias, test y protocolos, de José Luis Efraín Zeballos, ambos son guías prácticas, pero cambia la materia y el destinatario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388078644",
+        "isbn-9791399320732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13aa6377790067e8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5f8ead8eedc3ad2b",
+  "origen": "meta-web"
 }

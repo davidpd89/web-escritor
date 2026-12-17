@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en La teoria del bosque oscuro de internet de Bogna Konior un ensayo breve de 120 páginas sobre internet. No encaja con quien busca ficción o manual técnico extenso, porque la obra se edita en tapa blanda dentro de Ensayo y Filosofía.",
+      "texto": "Encaja con quien sigue a Bogna Konior y busca ensayo filosófico sobre internet en formato breve. No encaja con quien espera novela o guía práctica, porque La teoria del bosque oscuro de internet se incluye en Ensayo y Filosofía y consta de 120 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La teoria del bosque oscuro de internet de Bogna Konior se presenta en Tapa blanda con 120 páginas, manejable para lectura seguida y anotación. Al figurar solo Tapa blanda, es una edición de bolsillo sin alternativa en tapa dura o audiolibro en esta ficha.",
+      "texto": "Para La teoria del bosque oscuro de internet consta Tapa blanda en la edición de Caja Negra. Con 120 páginas en tapa blanda resulta manejable para subrayar y llevar en mochila, y funciona como regalo físico.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) comparte el encuadre de ensayo y teoría filosófica, pero La teoria del bosque oscuro de internet de Bogna Konior se centra en internet desde Caja Negra. Frente a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), el segundo trabaja filosofía trascendental en Kant, mientras el primero aborda un fenómeno contemporáneo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9791399263213"
       ]
     }
   ],

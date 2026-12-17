@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender la relación entre la radiactividad y la medicina desde la divulgación científica. Su enfoque temático responde a una búsqueda de conocimientos sobre ciencia aplicada al ámbito médico, más que a la de consejos de bienestar o instrucciones para seguir un tratamiento.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 136 páginas en castellano, la edición en tapa blanda permite abordar este tema científico en un volumen de extensión reducida. El soporte impreso facilita marcar conceptos relacionados con la radiactividad y recuperarlos durante posteriores consultas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara) comparte con este libro el interés por conocimientos científicos relacionados con la salud. Fernando Herranz y Juan Pellico centran su obra en la radiactividad aplicada a la medicina, mientras que el otro volumen aborda el funcionamiento cerebral en la vida cotidiana.",
+      "texto": "Encaja con quien busca en La radiactividad en medicina (QUE SABEMOS DE?), de Fernando Herranz, Juan Pellico, una explicación breve de ciencia sobre uso médico de la radiactividad. No encaja con quien espera manual clínico extenso o ficción, porque la editorial la incluye en ciencia y son 136 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La radiactividad en medicina (QUE SABEMOS DE?) está disponible en tapa blanda y en Kindle. La tapa blanda, con 136 páginas de Los Libros de la Catarata, sirve para subrayar; en Kindle se lleva entero en el móvil y permite buscar términos.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque divulgativo con 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, aunque uno trata números y el otro radiactividad en medicina. Frente a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, ambos explican ciencia al lector general, pero el de Fernando Herranz, Juan Pellico se centra en aplicaciones médicas concretas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9788466368216",
         "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d729b4484cdc0070",
-  "origen": "chatgpt-web"
+  "fuente_hash": "376097db47b84b3e",
+  "origen": "meta-web"
 }

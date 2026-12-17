@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores de romance y manga shôjo que buscan historias narradas mediante viñetas. Kare Kano 5 (Shôjo), de Masami Tsuda, pertenece al ámbito del cómic y la novela gráfica, por lo que no responde a las expectativas de quien prefiere una novela romántica escrita únicamente en prosa.",
+      "texto": "Encaja con lectores juveniles interesados en el manga romántico y en las historias desarrolladas mediante narrativa gráfica. El título lo identifica como el n.º 5, por lo que quienes buscan comenzar una colección desde su primer volumen deben tener en cuenta esta numeración.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 428 páginas de Kare Kano 5 (Shôjo) en una edición física de Distrito Manga. Kindle ofrece una alternativa digital para consultar el volumen en dispositivos compatibles, sin ocupar espacio en la estantería.",
+      "texto": "La tapa blanda ofrece un volumen físico de 428 páginas que puede incorporarse a una colección de manga. La edición Kindle reduce el espacio necesario para guardarlo y permite consultar las viñetas desde un dispositivo con pantalla.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kare Kano 4 (Shôjo) y Kare Kano 6 (Shôjo) comparten colección, orientación romántica y autoría con este volumen de Masami Tsuda. La diferencia entre los tres títulos reside en su numeración, que permite distinguir el tomo anterior, el presente y el posterior.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419819567",
+        "isbn-9788410305533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f828175c9afd0622",
+  "fuente_hash": "187d7df8adbab65f",
   "origen": "chatgpt-web"
 }

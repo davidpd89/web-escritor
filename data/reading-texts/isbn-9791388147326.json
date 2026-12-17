@@ -4,50 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Loba Negra (Antonia Scott 2) (edición especial serie Amazon Prime) (Best Seller | Ficción), de Juan Gómez-Jurado, encaja con quien sigue thriller con protagonista recurrente. Quien no haya leído serie o busque libro autoconclusivo infantil no encontrará aquí ese encaje.",
+      "texto": "Está dirigida a lectores de novelas de misterio que disfrutan siguiendo series narrativas. El título lo identifica como el n.º 2, por lo que su posición dentro de la serie importa a quienes prefieren comenzar las historias por su primera entrega.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la edición especial serie Amazon Prime en tapa blanda de Penguin Bolsillo, con 552 páginas, publicada el 2026-10-01. El título la identifica como Antonia Scott 2, lo que la sitúa como segunda entrega y no como inicio.",
+      "texto": "Esta edición especial está vinculada a la serie Amazon Prime, tal como indica su denominación comercial. Penguin Bolsillo la publica en castellano, con 552 páginas y encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 552 páginas, es un volumen extenso que se lleva mejor en bolso grande que en bolsillo de chaqueta. Al ser la única presentación disponible, sirve tanto para lectura en casa como para regalo vinculado a la serie.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "idioma",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes, aunque este último está planteado con Bárbara Montes y para otro lector. Frente a Amanda Black - Escape Book: El secreto de la mansión Black: Un libro lleno de enigmas y acertijos (Juan Gómez-Jurado y Bárbara Montes), de Juan Gómez-Jurado, Bárbara Montes, Loba Negra propone thriller seriado y no libro de acertijos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 552 páginas se presentan en tapa blanda, una encuadernación que evita el peso adicional de las cubiertas rígidas. La extensión del volumen permite plantear la lectura en varias sesiones sin recurrir a dispositivos electrónicos.",
       "evidencias": [
-        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 15 - El laberinto del minotauro (Juan Gómez-Jurado y Bárbara Montes) comparte con esta novela la participación de Juan Gómez-Jurado y su pertenencia a una serie narrativa. Mientras aquella obra desarrolla una aventura juvenil escrita en colaboración, esta se inscribe en la narrativa de misterio de autoría individual.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410269064",
-        "isbn-9788419048172",
-        "isbn-9788417921378"
+        "isbn-9788417921378",
+        "isbn-9791387994426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7abf296318f30729",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

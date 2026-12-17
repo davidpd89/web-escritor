@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando no queden más estrellas que contar. Edición especial con cantos decorados se dirige a lectores de romance interesados en las decisiones personales y las relaciones afectivas. La trayectoria de Maya en el ballet y las consecuencias de una mentira sostienen el conflicto; no responde a quien busca una historia centrada en la acción.",
+      "texto": "Encaja con quien busca una novela romántica sobre una joven que ha entregado su vida al ballet y debe enfrentarse a una mentira que cambió su rumbo. No encaja con quien prefiera un romance adulto sin peso de la adolescencia ni del mundo de la danza.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela romántica que relaciona los sentimientos con la reconstrucción de una trayectoria personal. Maya ha dedicado su vida al ballet, mientras una mentira pone en cuestión el rumbo que había seguido. La historia aborda el conflicto entre los compromisos adquiridos y los deseos propios.",
+      "texto": "Cuando no queden más estrellas que contar. Edición especial con cantos decorados, de María Martínez, propone una lectura romántica sobre lo que late en el interior de Maya. La trama parte de una vida trazada por una mentira y de la necesidad de recuperar el rumbo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Booket incorpora capítulos adicionales narrados desde la perspectiva de Lucas. Se presenta en tapa dura, con cantos decorados y 512 páginas, y está publicada en castellano. La ampliación del contenido permite acceder a otra perspectiva de la historia.",
+      "texto": "Esta edición de Booket, publicada el 2026-10-14, se presenta en castellano con cubierta de cartoné sin sobrecubierta y tiene 512 páginas. Los cantos decorados la distinguen a simple vista de la edición corriente del mismo título. Además, incluye capítulos adicionales narrados por Lucas, que no forman parte de la edición básica.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "titulo",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
         "sinopsis_editorial"
@@ -33,28 +38,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite consultar y releer físicamente las 512 páginas de Cuando no queden más estrellas que contar. Edición especial con cantos decorados, además de conservar el volumen en una estantería. El audiolibro ofrece la alternativa de escuchar la obra durante desplazamientos o mientras se realizan otras actividades.",
+      "texto": "En tapa dura, el volumen de 512 páginas con cantos decorados se conserva mejor en la estantería y sirve como regalo. El audiolibro permite seguir la historia de Maya, marcada por el ballet y por una mentira que cambió su rumbo, y de Lucas, en trayectos o mientras se hacen otras tareas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mensajes en tazas de café (Ficción) permite continuar la lectura de obras de María Martínez. Ambos títulos comparten autora, aunque la novela protagonizada por Maya presenta un conflicto personal ligado a su dedicación al ballet y al descubrimiento de una mentira.",
+      "texto": "Frente a Lo que la nieve susurra al caer: Edición limitada a precio especial (Colección Especial), de María Martínez, comparte autora y romance, pero aquí el centro es el ballet y una vida marcada por una mentira. Frente a Yo, tú y un quizás: Serie tú y yo, 2 (Novela), de María Martínez, comparte el ámbito juvenil de la autora, aunque esta edición añade capítulos desde el punto de vista de Lucas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326519"
+        "isbn-9788408323570",
+        "isbn-9788408278672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac15b7e8a29dd115",
-  "origen": "chatgpt-web"
+  "fuente_hash": "90e2f57a373c3479",
+  "origen": "meta-web"
 }

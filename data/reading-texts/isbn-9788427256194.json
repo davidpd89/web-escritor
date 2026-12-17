@@ -4,26 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Drácula (edición coleccionista) se dirige a lectores de terror gótico interesados en vampiros, amenazas sobrenaturales y persecuciones. Su ambientación inquietante, los ataques misteriosos y la presencia de una enfermedad que provoca miedo lo alejan de las aventuras juveniles sin elementos terroríficos.",
+      "texto": "Encaja con lectores desde los 12 años que buscan terror con vampiros, ataques inexplicables y una cacería liderada por el profesor Van Helsing. Quien prefiera historias sin enfermedad misteriosa ni presencia que acecha en la noche encontrará aquí justo ese conflicto.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Molino recomienda Drácula (edición coleccionista) a partir de 12 años. La historia contiene ataques inexplicables, una enfermedad que aterroriza a la población y una persecución contra una amenaza nocturna, por lo que incluye situaciones de miedo y peligro.",
+      "texto": "La recomendación es a partir de 12 años. El contenido sensible viene de los ataques en Inglaterra, la enfermedad misteriosa y el terror ante una fuerza antigua, elementos que pueden inquietar a lectores sensibles a lo sobrenatural.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de terror que combina una amenaza sobrenatural con la investigación y persecución de una figura vinculada a Transilvania. El conflicto se extiende hasta Inglaterra, donde los ataques y una enfermedad misteriosa desencadenan la intervención de un grupo encabezado por Van Helsing.",
+      "texto": "Es terror clásico organizado como persecución colectiva frente a una amenaza sobrenatural. Primero se cierra un acuerdo en Transilvania y después los ataques en Inglaterra obligan al grupo de Van Helsing a actuar contra esa presencia nocturna.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -31,46 +29,40 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Drácula (edición coleccionista), de Bram Stoker, incorpora ilustraciones de Adara Sánchez y cantos tintados. Molino la publica en castellano, en tapa dura y con 472 páginas; estos elementos materiales y gráficos distinguen esta presentación de otras ediciones de la obra.",
+      "texto": "Es la edición coleccionista de Molino en tapa dura, con 472 páginas. Se distingue por las ilustraciones de Adara Sánchez y los cantos tintados, dos rasgos pensados para conservar y regalar el volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
         "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 472 páginas con las ilustraciones de Adara Sánchez y los cantos tintados de esta edición coleccionista, elementos vinculados al ejemplar físico. Kindle permite leer Drácula (edición coleccionista) en formato digital desde un móvil o lector electrónico, sin ocupar espacio en la estantería.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura conviene para leer sus 472 páginas en casa y conservar el volumen tras varias lecturas. El Kindle reduce ese grosor a la pantalla del móvil o del lector, útil para avanzar por capítulos fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Drácula (Biblioteca Austral de Terror) y Drácula (VINTAGE) comparten título y autor, Bram Stoker, con Drácula (edición coleccionista). La diferencia identificable está en la edición: la de Molino incorpora ilustraciones de Adara Sánchez y cantos tintados, mientras las otras aparecen bajo denominaciones editoriales distintas.",
+      "texto": "Se compara con Drácula, de Bram Stoker, porque comparten autor y figura central; esta edición coleccionista añade ilustraciones de Adara Sánchez y cantos tintados. También se acerca a Cuentos góticos (Álbumes ilustrados), donde Bram Stoker aparece junto a otros autores, aunque allí la lectura es en forma de cuentos y no una sola novela.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408326816",
-        "isbn-9791387788438"
+        "isbn-9788414073575",
+        "isbn-9788408326816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "502201cb31a39564",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

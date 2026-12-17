@@ -4,25 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en examinar el amor desde la psicología y la reflexión filosófica. Pese a lo que podría sugerir su título, pertenece al ensayo y responde a intereses distintos de los de una novela romántica.",
+      "texto": "Historias de amor: 1 (Biblioteca clásica siglo XXI) encaja con lectores interesados en estudiar el amor desde el pensamiento filosófico y psicológico. Se dirige a quienes buscan una lectura de reflexión antes que una historia romántica de ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 352 páginas en tapa blanda permiten trabajar con el texto mediante anotaciones y marcas de lectura. La edición física resulta funcional para quienes acostumbran a regresar a determinados pasajes de un ensayo.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda permite abordar sus 352 páginas mediante sesiones de lectura repartidas. El formato físico facilita el subrayado, las anotaciones y la recuperación de pasajes para posteriores consultas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Tiene en común con Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) la autoría de Julia Kristeva y el interés por el amor. El segundo título delimita expresamente su enfoque hacia la relación entre el psicoanálisis y la fe.",
+      "texto": "Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) comparte autora y temática amorosa, con un enfoque expresamente vinculado al psicoanálisis y la fe. Elogio de la renuncia: Un ensayo sobre lo que dejamos ir para vivir ofrece otra aproximación ensayística a la experiencia emocional, centrada en la renuncia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +28,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425454462"
+        "isbn-9788425454462",
+        "isbn-9788410358409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef5d280ba8ea82d5",
+  "fuente_hash": "5d750068017735fe",
   "origen": "chatgpt-web"
 }

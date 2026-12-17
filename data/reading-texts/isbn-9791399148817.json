@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica de ciencia ficción en formato breve y contundente. No encaja con quien quiere novela larga sin viñetas, porque son 96 páginas en tapa dura centradas en la imagen.",
+      "texto": "Encaja con lectores de Cómic y novela gráfica que disfrutan de la Ciencia ficción en formato breve, como propone Solo. pisar sin levantar polvo de Oscar Martín. No encaja con quien busca una novela solo de texto largo sin componente gráfico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 96 páginas de la edición de Ominiky. El cartoné protege el dibujo de Oscar Martín y facilita regalarlo o tenerlo a mano; por su extensión cabe en cualquier bolso pese a ser dura.",
+      "texto": "Está disponible en Tapa dura, con 96 páginas en la edición de Ominiky. Ese formato sostiene mejor la lectura visual y el regalo que una edición más blanda.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic), que también adapta Ciencia ficción en cómic, aunque parte de George Orwell y no de Oscar Martín. Frente a Akira color 01 (Nuevo pvp): 1, ambos son cómic de Ciencia ficción, pero Solo. pisar sin levantar polvo es una obra en un único volumen de 96 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias",
         "autores",
-        "editorial"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411615327",
+        "isbn-9788467968248"
       ]
     }
   ],

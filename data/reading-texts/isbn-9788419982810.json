@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte en el internado (Serie Infinita), de César Mallorquí, encaja con lectores interesados en el misterio y las aventuras ambientadas, según su título, en un internado. Sus 264 páginas ofrecen una extensión intermedia; por su orientación al suspense, se aleja de las lecturas centradas exclusivamente en el romance.",
+      "texto": "Encaja con lectores juveniles que disfrutan de los misterios con tensión y de las historias situadas en un colegio. Sus 264 páginas piden seguir pistas y sospechas, así que no encaja con quien prefiera relatos breves sin intriga.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Muerte en el internado (Serie Infinita) se presenta en tapa blanda y reúne 264 páginas. Publicada por Alfaguara en castellano, permite leer la historia en papel y llevarla en una mochila o bolso durante los desplazamientos.",
+      "texto": "Solo está disponible en tapa blanda, cómoda para leer sus 264 páginas en casa o llevarla al colegio. El formato ligero acompaña una lectura continuada sin el peso de una edición más voluminosa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colegio de poderes secretos 8 - En busca de Trece (Jóvenes lectores) comparte autor, César Mallorquí, y el entorno escolar, aunque su planteamiento se orienta a poderes secretos. (In) esperado se aleja de ese mundo escolar y ofrece otra novela distinta para lectores juveniles.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387741297",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ea3ab7f6cd3c883",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0bf38e63773c7f12",
+  "origen": "meta-web"
 }

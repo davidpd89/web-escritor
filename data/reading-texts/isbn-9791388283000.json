@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vital alsar: Una vida de aventuras, de Andrea Ballesteros, se dirige a quienes buscan lecturas de aventuras en castellano y de extensión breve. Sus 44 páginas encajan con quien prefiere un libro corto, pero no con quien busca una narración extensa.",
+      "texto": "Vital alsar: Una vida de aventuras de Andrea Ballesteros encaja con lectores de biografías y memorias en formato corto, con 44 páginas en tapa dura. Quien busque novela extensa para adultos no lo encuentra aquí, porque la propuesta es de perfil infantil y juvenil y de recorrido vital.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vital alsar: Una vida de aventuras está disponible en tapa dura, con 44 páginas. Esta edición de Editorial Gusanillo permite tener un volumen físico de extensión breve, tanto para conservarlo como para regalarlo.",
+      "texto": "En tapa dura, Vital alsar: Una vida de aventuras suma 44 páginas con cubierta rígida que resiste el uso infantil y el regalo. El formato permite lectura compartida y manejo repetido sin doblar puntas.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) de Sandra Elmert, Vital alsar: Una vida de aventuras coincide en biografía para público joven, pero pasa de recopilación de cien perfiles a vida única de aventuras. Respecto a Andersen: una vida de cuentos (Tiralíneas) de Fran Nuño, ambos narran una vida, con foco en aventura en uno y en cuentos en el otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427215023",
+        "isbn-9791387702274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16b857d4f9131f01",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d142172e66868e9",
+  "origen": "meta-web"
 }

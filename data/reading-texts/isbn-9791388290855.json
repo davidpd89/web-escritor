@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que busquen una novela corta de 158 páginas firmada por Jorge de Leonardo. No encaja si espera una historia larga o un enfoque alejado de lo que propone Escarcha.",
+      "texto": "Escarcha se dirige a quienes buscan una lectura de misterio de extensión reducida. Sus 158 páginas encajan menos con lectores que prefieren novelas extensas o desean explorar otros géneros literarios.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Escarcha se ofrece en Tapa blanda, con 158 páginas en la edición de Platero Ediciones firmada por Jorge de Leonardo. Ese formato concentra el misterio en un volumen ligero para subrayar y llevar en la mochila. Al estar disponible solo en Tapa blanda, la lectura de 158 páginas queda ligada al ejemplar físico de Platero Ediciones.",
+      "texto": "La tapa blanda de Escarcha contiene 158 páginas en castellano. La combinación de una extensión reducida y una cubierta flexible facilita su transporte y permite distribuir la lectura en sesiones breves.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, Escarcha coincide en misterio y en extensión contenida, pero deja el calendario de adviento por la propuesta de Jorge de Leonardo. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo comparte la etiqueta de thriller, aunque aquel se mueve en novela romántica y este se presenta como misterio puro de 158 páginas.",
+      "texto": "Escarcha y 25 días hasta Navidad pertenecen al ámbito de la ficción de misterio y suspense. El libro de Jorge de Leonardo tiene 158 páginas, mientras que la propuesta de Per Jacobsen se distingue por su planteamiento como thriller de adviento.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,13 +32,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388058615",
         "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d2a6f396935f927",
-  "origen": "meta-web"
+  "fuente_hash": "9f6d67b2fe0825ed",
+  "origen": "chatgpt-web"
 }

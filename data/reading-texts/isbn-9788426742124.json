@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788426742124",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Introduccion a la robotica inteligente con ros 2 y python (Electronica) está dirigido a quienes buscan contenidos sobre robótica y programación con ROS 2 y Python. Su orientación tecnológica lo diferencia de las lecturas de divulgación científica general y de los libros que tratan la inteligencia artificial sin centrarse en robótica.",
+      "texto": "Encaja con quien necesita Introduccion a la robotica inteligente con ros 2 y python (Electronica) de Ignacio Diaz Cano para iniciarse en robótica con ROS 2 y Python. No encaja con quien busca narrativa o ensayo generalista, porque es un manual incluido en ciencia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Introduccion a la robotica inteligente con ros 2 y python (Electronica) se publica en tapa blanda y tiene 256 páginas. Esta edición permite trabajar con el contenido en papel y volver a consultar apartados relacionados con robótica, ROS 2 y Python durante el estudio.",
+      "texto": "Se publica en tapa blanda, con 256 páginas, en edición Tapa blanda · Marcombo de Marcombo del 2026-08-01. Introduccion a la robotica inteligente con ros 2 y python (Electronica), de Ignacio Diaz Cano, figura en ciencia como manual y la tapa blanda permite tenerlo abierto junto al teclado. Para practicar con ROS 2 y Python resulta más manejable que un volumen rígido sobre la mesa de trabajo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el carácter de manual y formación con estructura didáctica, pero Introduccion a la robotica inteligente con ros 2 y python (Electronica) aborda electrónica y programación. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, coincide en ser formación técnica, con materia y público distintos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "403c4704bd97aa7e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ae320ab299025840",
+  "origen": "meta-web"
 }

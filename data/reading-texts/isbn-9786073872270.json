@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Superintestino se dirige a lectores interesados en la nutrición, el bienestar digestivo y los hábitos relacionados con el microbioma intestinal. Su planteamiento práctico sobre salud y alimentación se aleja de los recetarios centrados exclusivamente en preparar platos.",
+      "texto": "Encaja con quien sigue temas de Nutrición y bienestar y quiere un texto de Dr Williams Davis sobre microbioma y salud intestinal. No encaja con quien busca una novela o un recetario sin base en microbioma.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Superintestino está disponible en tapa blanda, con 392 páginas en castellano. Este formato permite consultar distintas partes del libro y volver a ellas durante la aplicación de las pautas relacionadas con la alimentación y el microbioma.",
+      "texto": "Está en Tapa blanda, con 392 páginas en edición de Grijalbo en castellano. Ese volumen de 392 páginas se presta a consulta con marcapáginas y a tenerlo a mano para el plan de cuatro semanas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 alimentos para mantenerse joven: 100 remedios para detener la edad (VIVIR MEJOR), comparte enfoque en alimentación y salud, pero Superintestino / Super Gut: A Four-Week Plan to Reprogram Your Microbiome, Restore Health, and Lose Weight propone un plan de cuatro semanas centrado en intestino. Respecto a 30 días para un vientre firme (Ejercicios cuerpo y mente), ambos plantean programas temporales, con objeto distinto: microbioma frente a ejercicios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425340796",
+        "isbn-9788491182801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67554d5d6ccd4c37",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f33f2177e1d1b9f2",
+  "origen": "meta-web"
 }

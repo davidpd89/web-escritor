@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil y aventuras que buscan misterios en pandilla, con humor y leyendas sobre brujas. No encaja con quien quiere ensayo o manual, porque es una historia de 112 páginas donde Sekú pone patas arriba al grupo y se habla de valor, respeto y amistad.",
+      "texto": "Encaja con lectores infantiles interesados en los misterios protagonizados por pandillas y las leyendas sobre brujas. El humor y la reflexión sobre los prejuicios y la amistad tienen más peso en su planteamiento que el terror, por lo que responde a gustos distintos de quienes buscan historias destinadas a provocar miedo.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 112 páginas, es manejable para mochila escolar y lectura por capítulos. Al estar solo en este formato, permite llevarlo a clase y compartirlo sin depender de dispositivos.",
+      "texto": "La edición en tapa blanda tiene 112 páginas en castellano, una extensión que permite repartir la aventura en sesiones breves de lectura. Su encuadernación flexible facilita llevar el ejemplar en la mochila y continuar la historia fuera de casa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena) comparte el humor, las aventuras infantiles y el interés por la magia, aunque aquí el misterio parte de las creencias sobre las brujas. 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril) coincide en el protagonismo de la amistad, pero utiliza el formato de cómic.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468377667",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59ac45b6ebd8a304",
-  "origen": "meta-web"
+  "fuente_hash": "e69355cfeb0a4140",
+  "origen": "chatgpt-web"
 }

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea y relatos que quieren la obra de Álvaro Cepeda Samudio reunida en edición conmemorativa. No encaja con quien busca manual o ensayo, porque es literatura en castellano de 392 páginas.",
+      "texto": "Se dirige a lectores adultos interesados en la narrativa contemporánea y los relatos de Álvaro Cepeda Samudio. Su carácter conmemorativo responde mejor al interés por la producción literaria de un autor que a la búsqueda de una novela independiente.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 392 páginas permiten una lectura seguida y el ejemplar queda bien como regalo de fondo editorial. Al ser el único formato disponible, es la versión para tener en estantería y llevar en bolsa.",
+      "texto": "La edición en tapa blanda reúne 392 páginas en un volumen físico adecuado para alternar sesiones de lectura y relectura. Su carácter conmemorativo también le da sentido como regalo para lectores interesados en conservar la obra del autor.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la narrativa de autor con Al otro lado: 10 (Centellas), de Can Xue, y Anfitrión cero: 17 (Quasar), de Antonio Arteaga. La diferencia está en el carácter conmemorativo de la edición de Álvaro Cepeda Samudio, frente a los títulos individuales de los otros autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419550132",
+        "isbn-9788412985993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a09063145ce3758",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

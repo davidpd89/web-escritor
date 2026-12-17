@@ -4,58 +4,66 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en la memoria familiar, los comienzos profesionales y los vínculos entre literatura y cine. Su punto de partida se encuentra en la experiencia personal de un traductor, más que en las aventuras propias del género cinematográfico asociado al rodaje de su abuelo.",
+      "texto": "Un puñado de luz (La noche polar) encaja con lectores que disfrutan de la narrativa contemporánea centrada en la memoria familiar y en reconstruir un pasado. No encaja con quien busque una trama de acción o un relato de viaje ligero.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de narrativa contemporánea en la que el presente laboral del protagonista convive con un antecedente familiar relacionado con el cine. La llegada del traductor a la ciudad donde falleció su abuelo conecta su primer encargo remunerado con un lugar marcado por el pasado.",
+      "texto": "Un puñado de luz (La noche polar) propone una novela contemporánea sobre memoria familiar y búsqueda. El protagonista trabaja como traductor y viaja a una ciudad del sur para indagar en la muerte de su abuelo, ocurrida cerca de tres décadas antes durante el rodaje de un western.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Un puñado de luz (La noche polar), de Ginés Torres Salinas, se publica en castellano en una edición de Sloper, S.l. El volumen tiene 160 páginas, encuadernación en tapa blanda y fecha de publicación del 18 de enero de 2027.",
+      "texto": "Esta edición de Sloper, S.l presenta Un puñado de luz (La noche polar), de Ginés Torres Salinas, en tapa blanda y en castellano. Consta de 160 páginas, así que es una novela breve dentro de la narrativa contemporánea del catálogo. Su publicación editorial es del 18 de enero de 2027, con el subtítulo La noche polar en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "idioma",
-        "numero_paginas",
         "edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 160 páginas, adecuada para quienes prefieren llevar consigo narrativa de extensión contenida. Su número de páginas permite distribuir la lectura en sesiones relativamente cortas sin recurrir a dispositivos electrónicos.",
-      "evidencias": [
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa contemporánea, puede compararse con (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez. Frente a esa obra de autoría compartida, Ginés Torres Salinas desarrolla una historia alrededor de un joven traductor, sus comienzos laborales y la muerte de su abuelo durante un rodaje cinematográfico.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 160 páginas hacen de Un puñado de luz (La noche polar) una lectura manejable para llevar y terminar en pocos días. Es la única opción disponible en los datos de esta ficha.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, que se mueve en el recuerdo autobiográfico, Un puñado de luz (La noche polar) reconstruye el pasado a través de un personaje de ficción. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte la narrativa contemporánea pero con un hilo distinto, la muerte del abuelo durante un rodaje.",
+      "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "142f31bbc2ecc7ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b6950b3ec6265b46",
+  "origen": "meta-web"
 }

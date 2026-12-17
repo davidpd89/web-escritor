@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de desarrollo personal interesados en el autoconocimiento y la idea de abundancia. Ismael Cala plantea un manifiesto sobre esta cuestión, por lo que su propuesta se diferencia de los manuales especializados en contabilidad, inversión o gestión financiera empresarial.",
+      "texto": "Para quien sigue a Ismael Cala y busca un libro de autoconocimiento dentro de desarrollo personal y economía. No encaja con quien espera una guía técnica de empresa, porque el enfoque que indica la editorial es de autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 320 páginas y permite conservar una edición física para consultar o subrayar. Kindle facilita la lectura en dispositivos electrónicos, mientras que el audiolibro ofrece la posibilidad de escuchar la obra durante desplazamientos o actividades cotidianas.",
+      "texto": "La edición listada es en tapa blanda, con 320 páginas, manejable para subrayar y llevar. En Kindle se lee completo en el móvil sin cargar el volumen; el audiolibro permite escucharlo cuando no se puede leer.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Acierta (Best Seller | No Ficción), que también está planteado desde el desarrollo personal pero centrado en la toma de decisiones. Con AQ: Agilidad mental, una nueva inteligencia para un mundo en constante cambio comparte el marco de cambio constante, aunque este último pone el foco en la agilidad mental.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466379427",
+        "isbn-9788410121508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "504ba05102e7804b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e8210d772f3546e2",
+  "origen": "meta-web"
 }

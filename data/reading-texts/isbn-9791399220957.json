@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los siete ecos de la Navidad: 1 (Si) encaja con lectores de narrativa contemporánea interesados en la temática navideña y las aventuras. Sus 524 páginas se ajustan a quienes buscan una lectura extensa, frente a quienes prefieren textos breves para las fiestas.",
+      "texto": "Los siete ecos de la Navidad: 1 (Si), de Vasileios Papatheocharis, encaja con quien busca narrativa contemporánea de 524 páginas con estructura de relatos y fondo de aventuras. Quien prefiera no ficción o rechace la temática navideña no encontrará aquí su lectura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de un ejemplar físico de 524 páginas, tanto para lectura personal como para regalo navideño. La versión Kindle evita transportar ese volumen de papel y permite ajustar el tamaño de letra durante la lectura en dispositivos compatibles.",
+      "texto": "Los siete ecos de la Navidad: 1 (Si), de Vasileios Papatheocharis, está en Tapa blanda y en Kindle con 524 páginas en castellano. La tapa blanda de Editorial Mágica Narrativa aguanta la lectura larga en casa; en Kindle, esas 524 páginas se llevan enteras en el móvil y permiten buscar un eco o un personaje sin pasar páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si lo comparas con Las aventuras de pinocho —cuento original de Carlo Collodi—: Clásico ilustrado, de Carlo Collodi, ambos se presentan como aventuras, pero Los siete ecos de la Navidad: 1 (Si) es narrativa contemporánea en castellano de 524 páginas y no un clásico ilustrado. Respecto a Ecos del mañana, de Nayara Miranda Rodríguez, comparte el motivo del eco en el título y el terreno de relatos, aunque uno parte de la Navidad y el otro no.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798358148888",
+        "isbn-9791388477041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "00611b0440f439ad",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

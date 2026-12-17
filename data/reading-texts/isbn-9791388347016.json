@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los diarios de la boticaria (la novela original) 3 encaja con lectores juveniles interesados en intrigas palaciegas, secretos políticos y personajes que resuelven situaciones mediante su ingenio. La combinación de un embarazo oculto, exigencias diplomáticas y peligros fuera de la corte lo aleja de quienes buscan una historia cotidiana sin amenazas.",
+      "texto": "Encaja con quien sigue a Hyuganatsu y Touko Shino y disfruta de misterios en la corte con Maomao y Jinshi. No encaja con quien busca una novela independiente sin conocer el Palacio Interior ni el embarazo de Gyokuyou.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La tercera entrega combina misterio cortesano y conflictos relacionados con el poder imperial. Maomao debe proteger la confidencialidad del embarazo de Gyokuyou, mientras Jinshi afronta una petición diplomática y ambos terminan expuestos a riesgos durante una cacería. La investigación y las obligaciones de palacio articulan los conflictos.",
+      "texto": "Propone una lectura de Novela histórica y Misterio y thriller situada en el Palacio Interior, con un embarazo que debe mantenerse en secreto y una delegación extranjera que busca a una cortesana legendaria. El título lo identifica como el n.º 3 y continúa con una cacería fuera del palacio que pone a Maomao y Jinshi en peligro.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
@@ -22,20 +23,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 392 páginas de esta entrega en un único volumen físico en castellano. Permite continuar la serie en papel y conservar el ejemplar junto a los anteriores, sin necesidad de un lector electrónico o una aplicación.",
+      "texto": "En Tapa blanda, con 392 páginas, es una entrega larga que conviene tener a mano junto a los volúmenes previos para seguir la trama cortesana. Al figurar solo Tapa blanda, es el soporte previsto para la lectura continuada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de la boticaria (la novela original) 1 presenta la llegada de Maomao al palacio imperial, mientras Los diarios de la boticaria (la novela original) 2 sitúa su regreso al servicio de Jinshi. Los diarios de la boticaria (la novela original) 3 mantiene a ambos personajes en la corte, pero desplaza parte del conflicto hacia una visita extranjera y una cacería peligrosa. Comparten personajes y escenario, aunque cambian las circunstancias que deben afrontar.",
+      "texto": "Con Los diarios de la boticaria (la novela original) 1, comparte autoría de Hyuganatsu y Touko Shino y el escenario del palacio imperial, pero aquí la acción gira en torno a un embarazo que debe ocultarse. Con Los diarios de la boticaria (la novela original) 2, mantiene el misterio y el servicio en la corte, mientras este volumen añade la llegada de una delegación extranjera y una cacería fuera de palacio.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -46,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1acb72cccaf873f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f08a46432bd733b2",
+  "origen": "meta-web"
 }

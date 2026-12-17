@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un libro breve de Carlos Pardos en castellano. Otoños dorados tiene 176 páginas en tapa blanda de Pregunta Ediciones; no encaja si se busca una novela extensa con un único hilo argumental.",
+      "texto": "Para quien busca relatos en castellano de Carlos Pardos en una edición breve de 176 páginas. Otoños dorados entra en arte y diseño, ensayo, narrativa contemporánea según su ficha editorial, por lo que encaja con lectores de formas cortas y referencias artísticas. No es para quien quiere una novela larga y continuada.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 176 páginas, la tapa blanda de Pregunta Ediciones se guarda fácil y se lee en trayectos cortos sin peso extra.",
+      "texto": "Está en Tapa blanda, que es el único recogido y en la edición Tapa blanda · Pregunta Ediciones. Con 176 páginas, es manejable para llevar y para anotaciones a mano. No hay otros formatos listados para elegir.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Cuentos de Chéjov, de Antón Chéjov, Otoños dorados comparte la forma de relatos breves pero con autor contemporáneo, Carlos Pardos, y una edición de 2026 de Pregunta Ediciones. Con Atelier OF Witch hat special stories, de Kamome Shirahama, coincide en el interés por arte y diseño y se separa por autoría, idioma original y tradición del relato.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388495236",
+        "isbn-9789361904899"
       ]
     }
   ],

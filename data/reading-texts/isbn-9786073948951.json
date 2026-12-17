@@ -4,51 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madame Borges (Novela Autobiográfica / An Autobiographical Novel) encaja con lectores adultos interesados en las relaciones entre literatura, memoria, amor y responsabilidad personal. También puede interesar a quienes conocen la figura de Jorge Luis Borges y quieren acercarse a la historia de María Kodama; no es una biografía documental ni una novela de acción.",
+      "texto": "Encaja con lectores de narrativa contemporánea interesados en la figura de María Kodama y en la custodia del legado de Borges. Madame Borges (Novela Autobiográfica / An Autobiographical Novel), de Florencia Etcheves, es una novela de 248 páginas sobre libros, amor y una promesa de lealtad mantenida durante décadas. No encaja con quien espere un estudio documental o un análisis filológico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela reconstruye la trayectoria de María Kodama a través de sus recuerdos y de su vínculo con Jorge Luis Borges. El relato combina una historia sentimental con los conflictos que rodearon su compromiso de proteger la obra del escritor, desde las polémicas públicas hasta las disputas sobre su legado.",
+      "texto": "Propone una lectura de novela autobiográfica imaginada, con estructura de último viaje y memoria. La protagonista repasa una vida marcada por los libros y por el compromiso de proteger la obra de Borges, acompañada por alguien inesperado mientras su cuerpo se apaga. Son 248 páginas que reconstruyen amor, literatura y perseverancia a partir de recuerdos.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 248 páginas en un volumen físico manejable para conservar y releer. Es la opción disponible para quienes prefieren leer en papel y mantener esta novela junto a otros libros de narrativa contemporánea.",
+      "texto": "En tapa blanda, sus 248 páginas resultan manejables para lectura seguida y para anotar. En Kindle se lleva completo en el móvil y permite ajustar letra para lectura nocturna. En audiolibro sirve para escucharlo en trayectos, con la historia dividida en capítulos de memoria.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madame Borges (Autores Españoles e Iberoamericanos), de Florencia Etcheves, permite comparar otra edición catalogada de la misma obra y autora, centrada igualmente en María Kodama y su relación con Jorge Luis Borges. La diferencia está en la referencia editorial de cada ficha, mientras que el núcleo narrativo compartido gira alrededor de la memoria, el amor y la protección del legado literario.",
+      "texto": "Coincide con Madame Borges (Autores Españoles e Iberoamericanos), de Florencia Etcheves, en que narra el mismo viaje imaginario de María Kodama como viuda y heredera de Borges. La diferencia está en la edición: Madame Borges (Novela Autobiográfica / An Autobiographical Novel) pertenece a Editorial Planeta Mexicana y se presenta en esa colección. Frente a títulos de memorias como 25 últimos veranos (Memorias), este es ficción basada en una figura real.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
+        "titulo",
+        "editorial",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408328636"
+        "isbn-9788408328636",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61d05a6fec3e8eb0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f93b553af257d2b7",
+  "origen": "meta-web"
 }

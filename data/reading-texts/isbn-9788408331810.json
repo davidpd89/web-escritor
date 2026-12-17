@@ -4,52 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos sobre la Guerra Civil española contados por Manuel Chaves Nogales desde el periodismo. No encaja con quien espera novela histórica con protagonista único, porque A sangre y fuego reúne piezas breves que evitan la demagogia y el maniqueísmo.",
+      "texto": "Encaja con lectores que buscan relatos sobre la Guerra Civil española escritos por Manuel Chaves Nogales. Quien prefiera una novela larga o una lectura ligera encontrará aquí una serie de relatos con un enfrentamiento como fondo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone lectura de relatos, testimonio literario directo del enfrentamiento. A sangre y fuego presenta casos diversos de la guerra, escritos por Manuel Chaves Nogales entre 1897 y 1944, con voluntad de crónica comprometida con su tiempo.",
+      "texto": "A sangre y fuego, de Manuel Chaves Nogales, reúne una serie de relatos sobre la Guerra Civil española, con el enfrentamiento como materia central. Su lectura funciona relato a relato, en 304 páginas, y se apoya en la mirada de un autor que vivió entre 1897 y 1944. La edición de Austral Editorial en rústica sin solapas lo presenta como relatos, no como una novela larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, rústica sin solapas de Austral Editorial, las 304 páginas facilitan lectura por relatos y transporte. En Kindle se lleva completo en el móvil y permite búsqueda de nombres y lugares. En audiolibro, de 304 páginas, se escucha por entregas. Para subrayar y prestar, la tapa blanda.",
+      "texto": "En tapa blanda, sus 304 páginas se prestan a la lectura pausada, relato a relato. En Kindle se lleva entero en el móvil, y en audiolibro se escucha sin necesidad de seguir el texto.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A sangre y fuego (Clásicos ilustrados), de Manuel Chaves Nogales, comparte título y autor, pero esta edición es rústica sin solapas de Austral Editorial sin aparato ilustrado. Frente a A sangre y fuego: Héroes, bestias y mártires de España (Best Seller | Ficción), de Manuel Chaves Nogales, misma serie de Manuel Chaves Nogales, difiere en sello y formato editorial, manteniendo el enfoque de relatos sobre la guerra.",
+      "texto": "Frente a A sangre y fuego (Clásicos ilustrados), de Manuel Chaves Nogales, comparte obra y autor, pero cambia la edición. Frente a El maestro Juan Martínez que estaba allí, de Manuel Chaves Nogales, coincide en autor y en la mirada sobre la historia, aunque se trata de otra obra distinta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387752590",
-        "isbn-9788466390736"
+        "isbn-9788466390736",
+        "isbn-9781291817645",
+        "isbn-9788466394147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15695ea4032fb229",
+  "fuente_hash": "0ee596439506c900",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a profesionales sanitarios y estudiantes interesados en el manejo del asma. Su planteamiento como guía especializada responde a necesidades de consulta y formación, distintas de las de quien busca una lectura narrativa o una introducción general a las enfermedades respiratorias.",
+      "texto": "Se dirige a profesionales sanitarios y lectores interesados en el estudio del manejo del asma. Su orientación técnica responde a necesidades de formación y consulta, más que a la búsqueda de una lectura divulgativa sobre salud general.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,38 +12,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una publicación técnica centrada en el manejo del asma, con una finalidad formativa y de consulta. Sus 108 páginas y su autoría colectiva configuran una obra especializada de extensión reducida.",
+      "texto": "Propone una lectura especializada centrada en el manejo del asma. Su estructura de guía, la autoría colectiva y sus 108 páginas permiten abordar la obra como material de consulta sobre una cuestión sanitaria concreta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra el contenido de la guía en 108 páginas. Su extensión facilita el transporte del ejemplar físico y permite utilizarlo como material de consulta durante sesiones de estudio o formación sanitaria.",
+      "texto": "La edición en tapa blanda reúne 108 páginas en un volumen de extensión reducida. Este formato facilita su transporte y permite realizar anotaciones durante las sesiones de estudio o consulta profesional.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital la orientación hacia un ámbito especializado de conocimiento. La diferencia es disciplinar: aquella publicación aborda la transformación digital, mientras que esta guía se concentra en el manejo del asma dentro del ámbito sanitario.",
+      "texto": "Comparte con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) y (ADGD349PO) Programa avanzado en transformación digital la orientación hacia conocimientos especializados. La diferencia reside en su ámbito de aplicación: el manejo del asma frente a la fiscalidad y la transformación digital, respectivamente.",
       "evidencias": [
         "titulo",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788434440869",
         "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7896ebabe6f53ca",
+  "fuente_hash": "1011efef6f3c94e6",
   "origen": "chatgpt-web"
 }

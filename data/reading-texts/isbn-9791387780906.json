@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragon Quest: The Adventure OF Dai n? 10/25 (Manga Shonen) se dirige a lectores de manga shonen que siguen una colección identificada por números. El título lo identifica como el n.º 10 de 25, por lo que se diferencia de un tomo único pensado para una lectura independiente.",
+      "texto": "Encaja con quien sigue a Koji Inada en fantasía y aventuras en formato cómic y novela gráfica. El título lo identifica como el n.º 10/25, así que no encaja con quien busca un inicio autoconclusivo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dragon Quest: The Adventure OF Dai n? 10/25 (Manga Shonen) se publica en tapa blanda, con 408 páginas en castellano. La edición de Planeta Cómic permite incorporarlo físicamente a una colección numerada y consultar sus páginas sin depender de una pantalla.",
+      "texto": "En formatos disponibles solo está Tapa blanda de Planeta Cómic, la misma que indica la edición en castellano. Con 408 páginas, Dragon Quest: The Adventure OF Dai n? 10/25 (Manga Shonen) ocupa espacio en estantería y el título lo identifica como el n.º 10/25, pensado para coleccionar en papel y leer viñetas sin pantalla. Al ser tapa blanda, resulta más manejable que una edición coleccionista en tapa dura para la lectura continuada de manga shonen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "titulo",
         "idioma",
-        "editorial"
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Quest: The Adventure OF Dai n? 10/25 (Manga Shonen) puede compararse directamente con Dragon Quest: The Adventure of Dai nº 11/25 (Manga Shonen), ambos de Koji Inada. Los títulos los identifican como los números 10 y 11 de una colección de 25, respectivamente. La diferencia para el lector es su posición dentro de la misma serie, no un cambio de autoría.",
+      "texto": "Comparado con Dragon Quest The Adventure of Dai nº 09/25: 9 (Manga Shonen), de Koji Inada, es la entrega siguiente de la misma serie y autor. Con Dragon Quest The Adventure of Dai nº 06/25: Los discípulos de Aván I: 6 (Manga Shonen), comparte universo y colección Manga Shonen, pero cambia el punto de la saga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788491747116",
+        "isbn-9788411613286",
         "isbn-9791387920838",
         "isbn-9791387920852"
       ]
@@ -37,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63761ac01f3e6061",
-  "origen": "chatgpt-web"
+  "fuente_hash": "600494b60d486dc8",
+  "origen": "meta-web"
 }

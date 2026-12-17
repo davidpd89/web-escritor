@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nosotras (Narrativa) se dirige a lectores de narrativa contemporánea que también se interesan por el misterio y el thriller. Sus 216 páginas ofrecen una extensión relativamente contenida; no responde tanto a la búsqueda de fantasía romántica o de una novela centrada exclusivamente en el romance.",
+      "texto": "Encaja con quien busca narrativa contemporánea de Vicente Luis Mora con toques de misterio y ensayo en 216 páginas. No encaja con quien busca fantasía o aventuras en cómic y novela gráfica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nosotras (Narrativa), de Vicente Luis Mora, puede leerse en tapa blanda o en Kindle. La edición en papel reúne 216 páginas y permite conservar el ejemplar en la biblioteca, mientras que Kindle facilita llevar la lectura en un dispositivo electrónico y retomarla sin transportar el libro físico.",
+      "texto": "En Tapa blanda de Galaxia Gutenberg, las 216 páginas se leen en pocas sentadas y se guardan fácil. En Kindle, el mismo texto de Nosotras (Narrativa) se lleva entero en el móvil para leer en trayectos.",
       "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Centroeuropa- rústica (Narrativa), de Vicente Luis Mora, comparte autor y sello de narrativa contemporánea, pero Nosotras (Narrativa) tiene 216 páginas y otro enfoque temático. Con El libro blanco: Alfabeto de silencios: 8 (bastardilla), de Vicente Luis Mora, coincide en autoría y tono ensayístico, y se diferencia por estructura y colección.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388456343",
+        "isbn-9791387713096"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37c485e740e63114",
-  "origen": "chatgpt-web"
+  "fuente_hash": "41076d7fca9e3bc2",
+  "origen": "meta-web"
 }

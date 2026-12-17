@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jardín de las mujeres Verelli (Novela) encaja con lectores de narrativa contemporánea y novela histórica que buscan una lectura extensa. Sus 544 páginas lo alejan de las novelas breves y de quienes prefieren géneros como la fantasía o la poesía.",
+      "texto": "Encaja con quien busca novela histórica de largo aliento, como El jardín de las mujeres Verelli (Novela), de Carla Montero. No encaja con quien quiere relato breve o ajeno a trama histórica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda permite leer las 544 páginas de El jardín de las mujeres Verelli (Novela) en papel, con un formato pensado para transportar. Kindle ofrece una alternativa digital para llevar la novela en el móvil o en un lector electrónico compatible, sin cargar con el libro físico.",
+      "texto": "El jardín de las mujeres Verelli (Novela), de Carla Montero, está en Tapa blanda y en Kindle como libro de bolsillo de Booket en castellano. Son 544 páginas, edición extensa de novela histórica publicada el 30 de septiembre de 2026. La tapa blanda sirve para lectura prolongada y regalo; en Kindle aligera el peso y permite llevar las 544 páginas en el móvil.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La dama de la niebla (Novela), de Carla Montero, comparte autora y novela histórica, pero El jardín de las mujeres Verelli (Novela) es otro título independiente. Respecto a Una dama en juego (Best Seller | Ficción), de Carla Montero, mantiene la misma autoría y línea histórica, con trama y personajes diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423370696",
+        "isbn-9788499089119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f45c899255394406",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f3a8112139079abf",
+  "origen": "meta-web"
 }

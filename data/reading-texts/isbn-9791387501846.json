@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quiero ser papá Noel, de José Carlos Román, encaja con lector infantil que busca historia navideña en castellano con pocas páginas. No encaja con quien necesita novela juvenil larga o ensayo, porque consta de 40 páginas y la editorial lo incluye en infantil.",
+      "texto": "Encaja con niños pequeños y con familias que buscan un cuento navideño corto, porque Quiero ser papá Noel, de José Carlos Román, tiene 40 páginas. No encaja con quien busque una novela juvenil extensa o una lectura para adultos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,22 +14,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 40 páginas de Triqueta Verde, SLU. Ese cartoné aguanta mejor el uso infantil, el regalo y la lectura repetida en casa.",
+      "texto": "Solo está disponible en tapa dura, que aguanta mejor el uso repetido y la lectura compartida de un libro infantil de 40 páginas. Esa encuadernación también lo hace más adecuado como regalo que una edición de bolsillo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Piel de cocodrilo (INFANTIL), del mismo autor José Carlos Román, comparte sello infantil y autoría, pero Quiero ser papá Noel se centra en figura navideña y formato de 40 páginas en tapa dura. La coincidencia de autor permite comparar tono y extensión dentro del mismo catálogo infantil.",
+      "texto": "Piel de cocodrilo (INFANTIL) comparte con Quiero ser papá Noel la autoría de José Carlos Román y el destino infantil de ambos libros. Ambos se dirigen a lectores infantiles, aunque el primero parte de una leyenda africana sobre cocodrilos. Quiero ser papá Noel se centra en su propio protagonista y en su propio tema, sin repetir esa historia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791387884307"
@@ -38,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fd5d451fc1454a4",
+  "fuente_hash": "e77e9f3c318e6453",
   "origen": "meta-web"
 }

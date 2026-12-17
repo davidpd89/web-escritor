@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes leen fantasía juvenil con romance, dragones y conflictos ligados al poder y la herencia. Lazos de fuego (Academia Bloodwing 2) Edición especial con cantos tintados se sitúa en una academia donde sobrevivir tiene consecuencias; no responde a la búsqueda de una historia realista sin elementos sobrenaturales.",
+      "texto": "Encaja con lectores desde los 16 años que disfrutan de la fantasía con dragones, academias y legados de sangre en juego. No encaja con quien busque una historia cerrada, porque el título lo identifica como el n.º 2 de Academia Bloodwing.",
       "evidencias": [
         "titulo",
+        "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad editorial indicada es a partir de 16 años. Entre los elementos que pueden generar inquietud figuran el peligro de muerte, las amenazas asociadas al poder de los dragones y la presión que ejerce el linaje sobre quienes estudian en la academia.",
+      "texto": "La editorial lo sitúa a partir de 16 años. El relato gira en torno a un legado de dragón que puede dar mucho poder y, a la vez, condenar a quien lo porta. El primer curso ya rozaba lo imposible para seguir con vida.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,49 +22,35 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina fantasía académica y romance con conflictos de poder hereditario. El despertar de un dragón altera la relación entre el linaje, la supervivencia y la estabilidad de una dinastía.",
+      "texto": "Propone una lectura de fantasía romántica en una academia donde la sangre lo es todo. El conflicto central es sobrevivir al segundo año mientras el legado de un dragón amenaza con cambiar el destino de la dinastía.",
       "evidencias": [
         "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de Editorial Planeta incorpora cantos tintados, guardas con acabados metalizados y un mapa desplegable. Se presenta en tapa dura con sobrecubierta, reúne 640 páginas en castellano y tiene fecha editorial de publicación del 28 de octubre de 2026.",
+      "texto": "Esta edición especial se presenta en tapa dura con sobrecubierta y cantos tintados. Añade guardas con acabados metalizados y un mapa desplegable, además de sus 640 páginas.",
       "evidencias": [
+        "titulo",
         "edicion",
-        "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 640 páginas en un volumen físico con sobrecubierta y los elementos especiales de esta edición, incluidos los cantos tintados y el mapa desplegable. Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el volumen impreso.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Sangre de dragón (Academia Bloodwing 1) Edición limitada con cantos tintados (Planeta Internacional) comparte autoría con esta obra y pertenece a la misma serie numerada. Sus títulos identifican entregas distintas: la primera lleva el número 1 y Lazos de fuego (Academia Bloodwing 2) Edición especial con cantos tintados lleva el 2.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 640 páginas y el mapa desplegable se disfrutan mejor en casa y se conservan para la relectura. En Kindle se lleva entero en el móvil para leer fuera sin cargar con el volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788408316459"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14fc4df928ebb874",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c867c4796dcac7a1",
+  "origen": "meta-web"
 }

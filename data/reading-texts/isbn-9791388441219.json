@@ -4,48 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al cómic que disfrutan alternando historias de diferentes autores, géneros y estilos gráficos. Su estructura de revista se distancia de las lecturas centradas en seguir una única trama o acompañar a los mismos personajes durante todo el volumen.",
+      "texto": "Encaja con quien quiere probar novela gráfica en varios tonos y estilos sin comprometerse con una sola serie. No encaja con quien busca una única historia larga con los mismos protagonistas. Reúne relatos dibujados de autores y autoras de primera línea del panorama nacional e internacional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Revista novela gráfica 3 propone una lectura antológica mediante historietas de procedencia nacional e internacional. La diversidad de estilos visuales y enfoques narrativos permite pasar de una historia a otra y apreciar distintas maneras de contar mediante imágenes.",
+      "texto": "Propone una lectura de cómic y novela gráfica presentada como revista. Reúne historias cortas dibujadas con enfoques distintos y firmas reconocidas del panorama nacional e internacional, con variedad de tonos. El título lo identifica como el n.º 3.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas de narrativa gráfica. El soporte impreso permite apreciar la composición de las viñetas y detenerse en los detalles del dibujo, mientras que la estructura antológica facilita repartir la lectura en sesiones dedicadas a distintas historias.",
+      "texto": "En este catálogo está en Tapa blanda. Con 256 páginas, resulta manejable para llevar y hojear por relatos sueltos. La tapa blanda facilita abrir el volumen y saltar entre historias sin añadir peso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Revista novela gráfica 3 y Creepy nº 09/29: 9 (Terror) comparten la autoría colectiva y el medio narrativo de la historieta. Creepy nº 09/29: 9 (Terror) presenta una orientación temática hacia el miedo, mientras que Revista novela gráfica 3 reúne historias pertenecientes a diferentes géneros y tradiciones gráficas.",
+      "texto": "Se parece a As Old as Time nº 01: 1 (Disney Manga), de Varios autores en que ambos son recopilaciones de varios autores bajo la etiqueta cómic y novela gráfica, pero Revista novela gráfica 3 no parte de una franquicia concreta y apuesta por la variedad de géneros. Frente a Creepy nº 09/29: 9 (Terror), de Varios autores, comparte el formato revista, aunque aquí el abanico incluye aventura y otras sensibilidades además del terror.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791387920753",
         "isbn-9788411406116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "471e45efe8196a36",
-  "origen": "chatgpt-web"
+  "fuente_hash": "30bf1f73460c9a50",
+  "origen": "meta-web"
 }

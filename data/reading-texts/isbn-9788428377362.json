@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788428377362",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Energía y Agua se dirige a lectores que buscan contenidos de prevención laboral vinculados al ámbito de la energía y el agua. Su enfoque sectorial lo diferencia de las publicaciones de divulgación científica general y de los manuales centrados en otras actividades profesionales.",
+      "texto": "Encaja con quien cursa el módulo MP1782 en la familia de Energía y Agua y necesita el manual de Javier Rodrigo Agulló. No encaja con quien busca novela o divulgación general, porque es un título de Manuales y formación de 148 páginas publicado por Ediciones Paraninfo.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "afines_catalogo"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de MP1782. Nivel básico de Prevención de riesgos laborales - Energía y Agua es de tapa blanda y tiene 148 páginas. Su formato impreso permite consultar los contenidos del nivel básico, realizar anotaciones y localizar apartados durante el estudio.",
+      "texto": "Solo está disponible en Tapa blanda, con 148 páginas manejables para subrayar, llevar a clase y consultar en el puesto. MP1782. Nivel básico de Prevención de riesgos laborales - Energía y Agua en este formato se abre con facilidad y soporta el uso diario del curso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a MP 1724. Prevención de riesgos laborales en construcción (Edificación y Obra Civil), del mismo Javier Rodrigo Agulló, este volumen se centra en Energía y Agua y no en obra civil. Respecto a MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica), comparte código MP 1782 pero cambia el sector de aplicación.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428377270",
+        "isbn-9788428377379",
+        "isbn-9788428377355",
+        "isbn-9788428377348",
+        "isbn-9788428377416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62029f9e0d5c9f83",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2ceb174123faa784",
+  "origen": "meta-web"
 }

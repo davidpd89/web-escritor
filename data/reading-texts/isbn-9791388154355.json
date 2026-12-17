@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición) (Blackie Little Books) está dirigido a lectores infantiles interesados en el cómic y la novela gráfica. Sus 48 páginas plantean una lectura de extensión reducida, distinta de una novela juvenil larga o de un libro compuesto principalmente por prosa.",
+      "texto": "Pensado para público de cómic y novela gráfica infantil que sigue series cortas de humor, con 48 páginas en castellano. No encaja con quien busca novela sin imágenes o historias largas de más de cien páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 48 páginas, una extensión que facilita transportar el libro y leerlo en sesiones breves. Al tratarse de un cómic infantil, el soporte impreso permite recorrer las páginas y consultar las viñetas sin utilizar una pantalla.",
+      "texto": "En Tapa blanda, sus 48 páginas de Blackie Books pesan poco y se abren bien para lectura compartida. Al ser el único de los formatos disponibles, resulta práctico para llevar y regalar.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9b3ed545e2942e3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0d8c778a8bfd837a",
+  "origen": "meta-web"
 }

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de teatro interesados en obras de un solo acto y en textos relacionados con el poder y la política. Por su naturaleza dramática, se diferencia de una novela extensa y de los ensayos que estudian el arte o las instituciones políticas desde una perspectiva expositiva.",
+      "texto": "Encaja con quien lee teatro breve y busca una obra en un acto de Fernando Arrabal de 142 páginas. No encaja con quien espera una novela histórica larga, porque es texto dramático incluido en Teatro y Arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La marcha real: Obra teatral en un acto: 11 (Biblioteca del Exilio, Serie Menor) se presenta en tapa blanda, con 142 páginas. Esta extensión permite trabajar el texto en sesiones de lectura teatral y consultar los pasajes durante el estudio o la preparación de una lectura dramatizada.",
+      "texto": "Solo está en tapa blanda, con 142 páginas de Editorial Renacimiento, cómoda para lectura en una tarde y para llevar al ensayo. La tapa blanda de esta Biblioteca del Exilio permite marcar réplicas con facilidad.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dueño de las estrellas: 342 (Teatro) comparte la etiqueta de Teatro con La marcha real: Obra teatral en un acto: 11 (Biblioteca del Exilio, Serie Menor), con formato de colección numerada y distinta época dramática. El duque de Aquitania: 367 (Teatro) también es teatro numerado de la misma línea, frente a una pieza en un acto de 142 páginas de Editorial Renacimiento.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788498162943",
+        "isbn-9788498160581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e6affc48751e866",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f67084503c7040e9",
+  "origen": "meta-web"
 }

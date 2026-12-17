@@ -4,27 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pesadilla antes de Navidad: Mirror Moon (manga) encaja con lectores juveniles de fantasía oscura y aventuras ambientadas en mundos festivos. La presencia de Jack Skellington, Sally y la Ciudad de Halloween orienta la lectura hacia quienes disfrutan de personajes fantásticos y conflictos relacionados con el terror. Se aleja de quienes buscan una historia realista.",
+      "texto": "Encaja con lectores que ya conocen a Jack Skellington y disfrutan de las historias de Halloween en formato manga. No encaja con quien busque una novela extensa ni con quien no quiera encontrarse con sustos y ambientes oscuros propios de la Ciudad de Halloween.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Pesadilla antes de Navidad: Mirror Moon (manga) plantea una aventura fantástica que parte de un sueño de Jack Skellington sobre otros mundos festivos. Sally asume nuevas responsabilidades en la organización de Halloween mientras Jack trabaja en un invento. El relato combina cambios de funciones entre personajes y una ambientación de fantasía oscura.",
+      "texto": "Pesadilla antes de Navidad: Mirror Moon (manga) propone una aventura en cómic de 128 páginas situada en la Ciudad de Halloween. El arranque es un extraño sueño de Jack Skellington, que nombra a Sally planificadora oficial de Halloween para concentrarse en su nuevo invento.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pesadilla antes de Navidad: Mirror Moon (manga) está disponible en tapa blanda, con 128 páginas y encuadernación rústica con solapas. Su extensión facilita llevar el ejemplar durante los desplazamientos y leer las viñetas en papel sin depender de un dispositivo electrónico.",
+      "texto": "Solo está disponible en tapa blanda, en rústica con solapas, un formato que facilita seguir las viñetas y conservar el ejemplar. Sus 128 páginas lo hacen manejable para leerlo en una sentada o llevarlo en la mochila.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "edicion"
@@ -32,22 +33,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, comparte con Pesadilla antes de Navidad: Mirror Moon (manga) su relación con lo fantástico, aunque pertenece a otra obra y autoría. After God 7 (Shônen), de Sumi Eno, ofrece otra referencia de lectura juvenil vinculada al manga. La obra de Kiyoshi Arai y Kei Ishiyama se distingue por situar su aventura en la Ciudad de Halloween y centrarse en Jack Skellington y Sally.",
+      "texto": "Frente a After God 7 (Shônen), ambientado en un Tokio apocalíptico donde los humanos luchan por sobrevivir, este manga se queda en un mundo festivo y fantástico ligado a Halloween. Ambos comparten el formato de serie en viñetas, pero difieren en escenario, tono y conflicto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399305517",
         "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82d5f53b5c5e4aeb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "170bd77fa1003288",
+  "origen": "meta-web"
 }

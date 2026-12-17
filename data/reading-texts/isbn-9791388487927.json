@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en los mundos virtuales, el humor y los personajes atrapados en situaciones extraordinarias. Se aleja de los gustos de quienes prefieren historias realistas o narrativa exclusivamente en prosa.",
+      "texto": "Encaja con lectores jóvenes que disfrutan del humor, la ciencia ficción y las historias dentro de un juego virtual. No encaja con quien busque una novela en prosa, porque es un cómic con 200 páginas.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "The amazing digital circus vol.02 combina ciencia ficción y humor mediante el lenguaje del cómic. El conflicto parte de la imposibilidad de abandonar un entorno virtual compartido por varios personajes.",
+      "texto": "The amazing digital circus vol.02, de Sakura Glitch, Productions Gooseworx, sitúa la acción dentro de un circo digital del que no resulta fácil salir. El título lo identifica como el n.º 02, y la persona protagonista adopta la forma de Pomni para moverse por ese mundo.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The amazing digital circus vol.02 se presenta en tapa blanda, en una edición bunko de Ivrea con 200 páginas en castellano. El formato compacto favorece la lectura fuera de casa y ocupa poco espacio en la estantería. Para quienes coleccionan cómics en papel, permite conservar el volumen y releer las viñetas sin depender de una pantalla.",
+      "texto": "La única edición disponible es en tapa blanda (bunko), de Ivrea, con 200 páginas en castellano. El formato bunko, más compacto que un tomo grande, facilita leer el volumen 02 de una sentada y guardarlo en la mochila o el bolso. Conviene a quien sigue la colección por entregas y quiere un tomo ligero para releer las escenas del circo digital.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "titulo",
+        "autores",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dai Dark 02: 2 comparte con este cómic la combinación de humor y situaciones extraordinarias. Mientras aquel incorpora acción y elementos oscuros, aquí el conflicto nace del encierro dentro de un juego virtual.",
+      "texto": "Frente a Dai Dark 02: 2, de Q-HAYASHIDA, comparte el formato de manga, la acción y el humor con un fondo oscuro. Se diferencia en que aquí el conflicto central es quedar atrapado en un juego virtual, no la reunión de los Cuatro Males.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -47,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "144de361a768047c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9bf9d87e8f5032db",
+  "origen": "meta-web"
 }

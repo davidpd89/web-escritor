@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic romántico interesados en las relaciones personales vinculadas a actividades cotidianas como cocinar y comer en compañía. El título lo identifica como el n.º 6, por lo que responde a quienes buscan esa entrega concreta y no el comienzo de la serie.",
+      "texto": "Cocinando juntas, comiendo juntas, vol. 6, de Sakaomi Yuzaki, encaja con quien busca romance en formato cómic y novela gráfica y sigue una serie larga por entregas. El título lo identifica como el n.º 6, así que no encaja con quien quiere una historia autoconclusiva o sin lectura previa de volúmenes.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 168 páginas y permite incorporar este volumen a una colección física. El soporte impreso conserva la distribución de las viñetas y permite leer el cómic sin utilizar una pantalla.",
+      "texto": "Está en tapa blanda en Tomodomo, con 168 páginas. Ese formato aligera el tomo para llevarlo en la mochila y pasar páginas con ilustración, y se guarda fácil junto a los otros volúmenes.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y numeración con Pack limitado Cocinando juntas, comiendo juntas, vol. 6. La diferencia entre ambas presentaciones es que una corresponde al volumen individual en tapa blanda y la otra se comercializa como pack limitado de la misma entrega.",
+      "texto": "Frente a Pack limitado Cocinando juntas, comiendo juntas, vol. 6, de Sakaomi Yuzaki, comparte título, autora y número; uno es el tomo estándar y el otro su edición en pack. Respecto a A Business Proposal nº 08: 8 (Manhwa), ambos son romance en viñeta, pero Cocinando juntas gira en torno a cocina compartida y vida diaria, no a oficina.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399277760"
+        "isbn-9791399277760",
+        "isbn-9791387781552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a3fd3792ac6674f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be28d7222051741f",
+  "origen": "meta-web"
 }

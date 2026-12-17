@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en orientar su trayectoria profesional y reflexionar sobre el trabajo que desean desarrollar. Por su enfoque de desarrollo personal y economía, se distancia de los libros centrados exclusivamente en normativa laboral, contabilidad o procedimientos empresariales.",
+      "texto": "Encaja con lectores que empiezan a pensar en el trabajo de su vida y buscan un texto breve de desarrollo personal y economía y empresa. No encaja con quien quiere una novela extensa o un manual técnico, porque tiene 112 páginas y enfoque práctico.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómo empezar: Descubriendo el trabajo de tu vida (NO FICCIÓN) se publica en tapa blanda y tiene 112 páginas. Su extensión permite organizar la lectura en pocas sesiones, mientras que la encuadernación facilita llevar el ejemplar y volver a consultar sus páginas durante una reflexión profesional.",
+      "texto": "Solo está en tapa blanda, con 112 páginas de Libros del Ko, SLL, fácil de llevar en mochila y de leer de una sentada. La edición en tapa blanda permite subrayar sin preocuparse por la conservación de una edición de colección.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acierta (Best Seller | No Ficción) comparte la temática de desarrollo personal con Cómo empezar: Descubriendo el trabajo de tu vida (NO FICCIÓN), pero enfocado en el acierto frente al descubrimiento del trabajo. Aprendiendo de los mejores 5: Tu desarrollo personal es tu destino (Alienta) también trata desarrollo personal desde referentes, mientras el libro de Jodi Kantor se centra en iniciar la búsqueda del trabajo de tu vida.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466379427",
+        "isbn-9788413444819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9eade73870a87693",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5b361109a13806c",
+  "origen": "meta-web"
 }

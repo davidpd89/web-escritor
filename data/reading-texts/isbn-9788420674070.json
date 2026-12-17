@@ -4,17 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en profundizar en el pensamiento filosófico de Arthur Schopenhauer. Su extensión de 880 páginas y su temática conceptual encajan menos con quienes buscan una introducción breve a la filosofía o consejos prácticos para la vida cotidiana.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Arthur Schopenhauer plantea una reflexión filosófica sobre el mundo a partir de los conceptos de voluntad y representación. El enfoque es teórico y pertenece al ámbito del pensamiento filosófico, con ambos conceptos como ejes del planteamiento.",
+      "texto": "Para lectores que quieren afrontar El mundo como voluntad y representación, 1 (El libro de bolsillo - Bibliotecas de autor - Biblioteca Schopenhauer) de Arthur Schopenhauer en su versión extensa. Es lectura de filosofía para quien dispone de tiempo; no encaja con quien busque síntesis o introducción breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,29 +12,42 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura aporta rigidez y protección a un volumen de 880 páginas. Es un formato pensado para conservar el ejemplar y consultarlo repetidamente, aunque su considerable extensión favorece la lectura en casa frente al transporte diario.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección) pertenece también a la producción filosófica de Arthur Schopenhauer. Frente a la orientación práctica de sus reglas para la vida, este volumen desarrolla una reflexión conceptual sobre la voluntad y la representación.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El mundo como voluntad y representación, 1 (El libro de bolsillo - Bibliotecas de autor - Biblioteca Schopenhauer) de Arthur Schopenhauer plantea las cuestiones de la filosofía tal como las encuadra Alianza Editorial en filosofía y ensayo. Su enfoque es sistemático desde el título y la pertenencia a Biblioteca Schopenhauer.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Figura en Tapa dura con 880 páginas, edición de Alianza Editorial en castellano publicada el 2013-02-19. La tapa dura sostiene mejor un volumen de 880 páginas para consulta prolongada y relectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer comparte autor, Arthur Schopenhauer, pero el primero es el sistema en 880 páginas y el segundo se presenta como reglas para la vida. Con El arte de envejecer (El libro de bolsillo - Bibliotecas de autor - Biblioteca Schopenhauer), de Arthur Schopenhauer coincide en colección y autor, con foco más acotado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788425438929"
+        "isbn-9788425438929",
+        "isbn-9788420674094"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea98414dcd9cfd42",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0c1207dc3a651bdd",
+  "origen": "meta-web"
 }

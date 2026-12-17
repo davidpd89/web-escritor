@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El iglú (Salamandra Graphic) se dirige a lectores de cómic y novela gráfica que prefieren la narración mediante imágenes y texto. La obra de Guillermo Corral y Laura Pérez pertenece a este formato narrativo, distinto de una novela escrita únicamente en prosa, por lo que responde a una experiencia de lectura diferente.",
+      "texto": "Encaja con lectores adultos interesados en la narrativa contemporánea desarrollada mediante el lenguaje del cómic. Sus 264 páginas ofrecen una lectura gráfica de cierta extensión, diferente de la experiencia de una novela escrita exclusivamente en prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El iglú (Salamandra Graphic) puede leerse en tapa dura o Kindle. La edición de Salamandra tiene 264 páginas y permite recorrer las ilustraciones sobre papel, mientras que Kindle facilita llevar la novela gráfica en formato digital; para apreciar sus páginas, conviene tener en cuenta el tamaño de pantalla del dispositivo.",
+      "texto": "La tapa dura proporciona una encuadernación resistente para conservar y releer sus 264 páginas. La edición Kindle permite llevar la obra en un dispositivo electrónico, aunque una pantalla amplia facilita la lectura de las imágenes y los textos de una novela gráfica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1 comparte con este libro el empleo de la narrativa gráfica. La obra de Crystal S Chan pertenece a una colección de clásicos adaptados al manga, mientras que la de Guillermo Corral y Laura Pérez se sitúa en la narrativa contemporánea.",
+      "evidencias": [
+        "autores",
         "categorias",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467983074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84061982db976cf9",
+  "fuente_hash": "4174390f1829255d",
   "origen": "chatgpt-web"
 }

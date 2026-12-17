@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucha y huida se dirige a quienes disfrutan de la expresión literaria mediante la poesía. Es una lectura distinta de la novela convencional, especialmente para quienes prefieren detenerse en el lenguaje antes que seguir una trama narrativa.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 158 páginas en tapa blanda permiten alternar sesiones breves de lectura con la relectura de pasajes concretos. El soporte físico facilita marcar las páginas y realizar anotaciones personales.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Lucha y huida puede compararse con 100 poemas para matar el tiempo, de Manuel Vivanco, por su vinculación con la poesía. El título de Aiora Arrese Ayerbe plantea una oposición entre enfrentamiento y retirada, mientras que Manuel Vivanco presenta expresamente su obra como una colección de poemas.",
+      "texto": "Encaja con lectores que disfrutan de la poesía contemporánea en castellano y de libros breves para leer poco a poco. No encaja con quien busque una novela con trama seguida, porque Lucha y huida se publica como poesía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 158 páginas y para releer poemas sueltos. Funciona bien como libro de mesilla o para llevar en el bolso y leer en ratos cortos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte forma poética con 100 poemas para matar el tiempo, aunque cada libro reúne poemas de un autor distinto y con su propio tono. Frente a 12 sones para 12 poetas, que reúne a varios autores, Lucha y huida es una obra de una sola autora, Aiora Arrese Ayerbe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9225358f89ed069d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "13d485075e0583ce",
+  "origen": "meta-web"
 }

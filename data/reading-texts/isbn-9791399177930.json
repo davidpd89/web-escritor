@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno Bunik: 65 (Comba), de Celso Castro, se dirige a quienes buscan poesía en castellano en un volumen breve. Sus 112 páginas lo distinguen de las recopilaciones extensas; no responde a quien busca una novela con una trama narrativa.",
+      "texto": "Cuaderno Bunik: 65 (Comba) de Celso Castro encaja con lectores de poesía que buscan textos breves, con 112 páginas en tapa blanda. No encaja con quien busca narrativa con trama o novela larga, porque la editorial lo incluye en poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuaderno Bunik: 65 (Comba) se presenta en tapa blanda, con 112 páginas publicadas por Editorial Comba. Es una edición física de extensión reducida, que permite llevar el volumen en el bolso y consultar sus páginas sin depender de un dispositivo.",
+      "texto": "Está disponible en Tapa blanda, edición de Editorial Comba con 112 páginas. Ese formato conserva el cuaderno como objeto de lectura breve y de colección; no consta en esta ficha edición en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran ensueño, de Celso Castro, comparte autoría con Cuaderno Bunik: 65 (Comba) y el trabajo en poesía, pero es un título distinto dentro del catálogo. 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el género poesía y en la brevedad, aunque cambia de autor y de propuesta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410234130",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73907d824ee90f91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "429c2ef9b2633bcc",
+  "origen": "meta-web"
 }

@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de las biografías contadas en viñetas y quiere acercarse a vidas reales en formato gráfico. No encaja con quien espera un ensayo solo de texto o una ficción dibujada, porque Pack biografias en viñetas se presenta como biografías y memorias en cómic.",
+      "texto": "Encaja con lectores que prefieren conocer vidas reales a través de viñetas en lugar de biografías extensas en prosa. Quien busque una sola biografía detallada o un ensayo sin ilustraciones no encontrará aquí ese formato.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 256 páginas que sostienen bien la lectura visual y el color. Ese acabado protege el dibujo en estantería, facilita el préstamo y permite abrir el libro en mesa para ver las páginas completas.",
+      "texto": "En tapa dura, sus 256 páginas aguantan mejor la relectura y el regalo que una edición más ligera. El formato encaja con un pack para tener en la estantería y hojear por biografías.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Pack heroes de leyenda, comparte autoría de Varios autores y el formato de recopilación en viñetas, pero Pack biografias en viñetas se centra en biografías y memorias. Frente a Chanel (Divulgación), coincide en retratar vidas reales en cómic, aunque aquí el foco no es una sola figura de la moda.",
+      "texto": "Frente a Pack heroes de leyenda, de Varios autores, este pack se centra en biografías en viñetas y no en héroes de leyenda. Frente a Chanel (Divulgación), de Varios autores, la diferencia está en que aquí se reúnen varias vidas en un conjunto, en lugar de centrarse en una sola figura.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791399295221",
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84f4480de201f8dd",
+  "fuente_hash": "8b3c5b716f0a8215",
   "origen": "meta-web"
 }

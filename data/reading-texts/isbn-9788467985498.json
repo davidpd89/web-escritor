@@ -4,47 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en las aventuras de piratas, la acción de ambientación histórica y las búsquedas de tesoros condicionadas por rivalidades personales. Encaja menos con quienes prefieren relatos históricos centrados en hechos documentados o historias en las que la violencia tiene escasa presencia.",
+      "texto": "Encaja con lectores que siguen la serie Assassin's creed. Forgotten temple y disfrutan de piratas, encargos y enfrentamientos con shinobi en viñetas. No encaja con quien evita historias de encargos de muerte y batallas, porque el planteamiento gira en torno a recuperar un cuaderno de bitácora.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una aventura gráfica que combina actividad marítima, encargos de asesinato y disputas por objetos vinculados a una búsqueda. El conflicto enfrenta los intereses comerciales del protagonista con sus objetivos personales. La recuperación de un cuaderno de bitácora convierte el enfrentamiento con un rival en una oportunidad para avanzar en la búsqueda del tesoro.",
+      "texto": "Propone lectura de cómic de aventuras en continuidad de saga. El título lo identifica como el n.º 5 y plantea que Edward Kenway consigue su empresa con transporte marítimo para Union Zhang Wei y debe asesinar a Saito Shimazu mientras intenta recuperar un cuaderno de bitácora.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 200 páginas de cómic en castellano. El soporte físico permite examinar las secuencias de acción y retroceder para recuperar detalles relacionados con la búsqueda del tesoro. Su extensión facilita alternar sesiones breves de lectura con la lectura continuada de los enfrentamientos.",
+      "texto": "En tapa blanda, sus 200 páginas resultan manejables para leer en serie y transportar. Al estar solo en ese formato, el uso es lectura visual seguida sin alternativa Kindle o tapa dura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Héroe Fugitivo nº 17 el protagonismo de los enfrentamientos armados en una ambientación histórica. Mientras la obra de Yusei Matsui concede importancia a las estrategias militares y las dificultades de un ejército ante fuerzas superiores, la de TABII, SHYATAN y ARC centra su acción en las aventuras de un pirata que intenta recuperar un cuaderno de bitácora.",
+      "texto": "Coincide con Assassin's creed. Forgotten temple 04: 4, de TABII, SHYATAN, ARC, por compartir autores, protagonista Edward Kenway y formato de cómic de aventuras. Se diferencia de Assassin's creed. Forgotten temple 01: 1, de TABII, SHYATAN, ARC, porque este entrega es el n.º 5 y centra la trama en un contrato marítimo para Union Zhang Wei y en un nuevo encargo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388103599"
+        "isbn-9788467975130",
+        "isbn-9788467975109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f1aa3e70734cfef",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

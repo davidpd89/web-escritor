@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario bizantino: Poesía 1945-1977: 117 (El Árbol del Paraíso) se dirige a lectores de poesía interesados en la obra de Cristina Campo. Sus 184 páginas reúnen una propuesta poética identificada en el título con el periodo 1945-1977, por lo que no responde a quien busca una novela de argumento continuo.",
+      "texto": "Encaja con lectores de Poesía que buscan Diario bizantino: Poesía 1945-1977: 117 (El Árbol del Paraíso) de Cristina Campo en castellano, con arco temporal 1945-1977. No encaja con quien busca narrativa o con quien evita la poesía reunida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Diario bizantino: Poesía 1945-1977: 117 (El Árbol del Paraíso) contiene 184 páginas publicadas por Ediciones Siruela. Su extensión permite llevar el volumen en papel y volver a poemas concretos durante distintas sesiones de lectura.",
+      "texto": "En Tapa blanda, sus 184 páginas de Ediciones Siruela resultan ligeras para llevar y subrayar, según la edición Tapa blanda · Ediciones Siruela. Es el único formato, con manejo sencillo en 184 páginas.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, comparte el foco en Poesía, pero Diario bizantino: Poesía 1945-1977: 117 (El Árbol del Paraíso) reúne obra de Cristina Campo entre 1945 y 1977. Respecto a 12 sones para 12 poetas, ambos son poesía en castellano, con autoría y planteamiento distintos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "449393723709046d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "abe851904995c271",
+  "origen": "meta-web"
 }

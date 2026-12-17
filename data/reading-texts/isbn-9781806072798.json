@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a bebés y niños pequeños que comparten un cuento con un adulto antes de acostarse. Combina versos, animales y elementos luminosos, por lo que responde menos a los intereses de quienes buscan historias extensas para leer de manera autónoma.",
+      "texto": "Encaja con familias que buscan un cuento para la hora de dormir con texto rimado al estilo canción de cuna, protagonizado por un conejito soñoliento. No encaja con quien busque una historia larga o con trama para lectores autónomos mayores.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura se realiza con poca iluminación ambiental para apreciar la luz que aparece a través de las aberturas de las páginas. El adulto puede recitar los versos mientras el pequeño observa los animales y los cambios luminosos. La última página muestra una luna iluminada que cierra la secuencia nocturna.",
+      "texto": "Se utiliza bajando la luz para que se perciba el brillo que asoma por los troqueles de cada página y que cierra con la luna. El texto rimado lleva a despedir a ratoncitos acurrucados, pájaros arropados y ranita adormilada antes de dejar al conejito en su hamaca bajo la luna y las estrellas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física de cartón y tapa dura contiene 10 páginas con aberturas que intervienen en el efecto luminoso del cuento. Su construcción permite compartir la lectura con bebés y niños pequeños, combinando la manipulación de las páginas con la observación de la luz.",
+      "texto": "Con 10 páginas en libro de cartón y edición en tapa dura, Buenas noches, Conejito (Llena de luz tus sueños) resiste el manejo de bebés y niños pequeños. El cartón con troqueles facilita el juego de luz previsto para conciliar el sueño.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y temática nocturna con Ratoncito se va a dormir (Ratoncito y su día a día). Ambos títulos de Anna MILBOURNE presentan el momento de acostarse mediante personajes animales, aunque Buenas noches, Conejito (Llena de luz tus sueños) incorpora versos y efectos luminosos vinculados a la lectura antes de dormir.",
+      "texto": "Con A orillas del mar (A ver, a ver), de Anna MILBOURNE comparte autora y formato breve para primera infancia, pero cambia de escena: playa frente a ritual de buenas noches con luna. Con Los abrazos de la abuela (¡Me encantan los abrazos!), de Anna MILBOURNE coincide en el tono reconfortante para calmar, aunque aquel se centra en abrazos y este en luz y troqueles.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781806072750"
+        "isbn-9781474996495",
+        "isbn-9781836068334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f8b5d032c8232aff",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

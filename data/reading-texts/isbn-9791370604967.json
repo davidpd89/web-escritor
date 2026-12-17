@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía breve y de relatos que buscan la voz de María Jesús Bravo Pino en formato corto. No encaja con quien espera novela larga o manual, porque Lo que aprendí del vuelo suma 86 páginas y la editorial lo sitúa en Poesía y Relatos.",
+      "texto": "Encaja con lectores que buscan poesía breve en castellano de María Jesús Bravo Pino, con un texto de 86 páginas que se lee en pocas sesiones. No encaja con quien busque una novela larga o relatos extensos, porque la obra se sitúa en poesía y relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 86 páginas pesan poco y se lee de una sentada, útil para llevar en bolso y prestar. Es el formato listado para la edición de Grupo Editorial Círculo Rojo SL.",
+      "texto": "La única opción es la tapa blanda en castellano, en edición de Grupo Editorial Círculo Rojo, con fecha de publicación 2026-10-19. Sus 86 páginas permiten leer completo Lo que aprendí del vuelo, de María Jesús Bravo Pino, en una o dos sesiones, sin un volumen pesado. Al ser poesía y relatos, la tapa blanda sirve para subrayar, llevarlo en el bolso y regalarlo sin buscar una edición de consulta.",
       "evidencias": [
         "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A toda luz comparte con Lo que aprendí del vuelo la poesía en castellano y la autoría contemporánea, aunque cada libro tiene su propia voz y selección de textos. Clasicos rimas y leyendas, de Gustavo Adolfo Bécquer, también reúne poesía, pero desde una tradición clásica distinta a la de María Jesús Bravo Pino.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781105459863",
+        "isbn-9788420468792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41bffd253a26a3a7",
+  "fuente_hash": "d325f61391550d28",
   "origen": "meta-web"
 }

@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tristán o el pesimismo se dirige a lectores adultos interesados en recuperar obras clásicas y explorar asuntos como el pesimismo desde la literatura. Sus 360 páginas se ajustan menos a quienes prefieren relatos breves o buscan una lectura específicamente infantil.",
+      "texto": "Encaja con quien busca Tristán o el pesimismo, de Armando Palacio Valdés, en castellano y dentro de clásicos y narrativa contemporánea. Con 360 páginas en tapa blanda de Editorial Balduque, encaja menos si no se lee clásicos en este formato o no se quiere edición extensa.",
       "evidencias": [
         "titulo",
+        "autores",
+        "idioma",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 360 páginas en una encuadernación flexible. Por su extensión, admite una lectura repartida en varias sesiones sin recurrir a un dispositivo electrónico.",
+      "texto": "Solo está en tapa blanda. Con 360 páginas y edición de Editorial Balduque, se maneja bien para lectura seguida en casa y para llevar en mochila sin añadir peso de tapa dura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tristán o el pesimismo y 1+1 Clásicos POP comparten su vinculación con la literatura clásica. La diferencia está en la autoría: el primero permite conocer la escritura de Armando Palacio Valdés, mientras que el segundo reúne a distintos autores.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Tristán o el pesimismo comparte estante de narrativa contemporánea pero cambia autoría actual por Armando Palacio Valdés. Frente a 1+1 Clásicos POP, de Varios autores, coincide en la etiqueta de clásicos y se separa al ser una sola novela de 360 páginas de un único autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9791399148749",
         "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36ea14d9c9cae81b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d15b83b938299bb",
+  "origen": "meta-web"
 }

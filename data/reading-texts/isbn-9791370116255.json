@@ -1,27 +1,52 @@
 {
   "id": "isbn-9791370116255",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a profesionales del derecho, estudiantes y lectores que necesitan consultar legislación mercantil acompañada de comentarios jurídicos. Su estructura de código comentado responde a necesidades de estudio y consulta especializada, más que a una introducción divulgativa al comercio.",
+      "texto": "Encaja con quien ejerce o estudia derecho mercantil y necesita el Código de comercio y leyes mercantiles - Comentado (15.ª edición 2026) con jurisprudencia y comentarios. No encaja con quien busca una introducción breve al comercio, porque es una edición de 1886 páginas en tapa blanda orientada a consulta.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 1886 páginas de contenido jurídico, una extensión que favorece su utilización como volumen de sobremesa. El formato físico permite señalar artículos, incorporar marcadores y consultar los índices durante el trabajo con la legislación mercantil.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata el Código de comercio y las leyes mercantiles desde un enfoque de código comentado. Incluye comentarios, concordancias, jurisprudencia e índices analíticos, según indica el propio título y la edición de Colex.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece únicamente en Tapa blanda, con 1886 páginas y la 15.ª edición 2026 de Colex que anuncia comentarios, concordancias, jurisprudencia e índices analíticos en el propio título. El volumen firmado por José Manuel Suárez Robledano, Miguel Ángel Gómez Lucas y otros es de despacho, pensado para tenerlo abierto sobre mesa y consultar jurisprudencia con el índice. La tapa blanda permite subrayar y manejar solapas, pero su extensión no es de bolsillo para llevar en el móvil.",
+      "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "autores",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), este título se centra en materia mercantil y añade comentarios y jurisprudencia. Frente a Estatuto del Trabajo Autónomo y Legislación complementaria: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), ambos son textos legales básicos de Colex, pero uno aborda trabajo autónomo y el otro comercio.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370116071",
+        "isbn-9791370115685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dad54c42020d788",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3b54a7efb9ad10c7",
+  "origen": "meta-web"
 }

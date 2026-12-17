@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lupin III: Las mejores historias está orientado a lectores de cómic que buscan aventuras con elementos de humor. Su propuesta se aparta de las obras centradas en el drama realista o el terror, y sus 288 páginas permiten abordar una lectura de extensión intermedia.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Lupin III: Las mejores historias consta de 288 páginas en tapa blanda y está publicada en castellano por Moztros Producciones SL. Permite leer las historias de Monkey Punch en un volumen físico de cubierta flexible, adecuado para guardarlo junto a otros cómics de aventuras y humor.",
+      "texto": "Encaja con quien busca Aventuras con Humor en formato Cómic y novela gráfica y sigue a Monkey Punch en Lupin III: Las mejores historias. No encaja con quien evita el cómic de robos y persecuciones o prefiere novela sin viñetas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Boni vs. Mono 9. Boni Bonanza, de Jamie Smart, comparte con Lupin III: Las mejores historias su vinculación al humor, aunque pertenece a una serie diferente y tiene otra autoría. Capitán Patata 2 - Quietecito o te dejo frito, de Neil Coslett, también combina humor y aventuras, pero se presenta como una colección de miniaventuras disparatadas, frente al volumen de 288 páginas firmado por Monkey Punch.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, con 288 páginas que se abren planas para leer viñetas seguidas y guardar en estantería sin ocupar mucho. Ese formato pesa menos para llevar y no requiere dispositivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "formatos_disponibles",
         "numero_paginas",
-        "afines_catalogo"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Capitán Patata 2 - Quietecito o te dejo frito por el humor en viñetas y las miniaventuras enlazadas. Se diferencia porque Lupin III: Las mejores historias sigue a un ladrón de guante blanco y no a un superhéroe disparatado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408331131",
         "isbn-9788427254985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a984323d8269119f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c602c811efcaecd6",
+  "origen": "meta-web"
 }

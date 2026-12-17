@@ -4,8 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de 9 a 12 años interesados en las aventuras fantásticas, los animales y los misterios relacionados con la naturaleza. La presencia de vegetación anómala, animales heridos y una misión colectiva lo aleja de los cuentos realistas sobre la vida cotidiana.",
+      "texto": "Encaja con lectores desde los 9 años que disfrutan de las aventuras con animales y de las misiones en grupo. Yuna, Abi, Éric, Cloe y Nico afrontan un problema en un valle lejano, con animales heridos y vegetación descontrolada. Quien busque una historia sin grupo protagonista o sin elementos fantásticos encontrará aquí otra cosa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -13,27 +15,26 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La franja recomendada es de 9 a 12 años y la edición física consta de 192 páginas en tapa dura. Su extensión permite plantear una lectura autónoma repartida en varias sesiones, mientras que la encuadernación de cartoné aporta resistencia al manejo habitual.",
+      "texto": "La editorial lo sitúa de 9 a 12 años y lo edita en tapa dura. Tiene 192 páginas, una extensión manejable para lectores de esa franja que ya leen capítulos con soltura. El formato cartoné lo hace resistente al uso en casa o en el colegio.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
+        "formato_edicion",
         "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un ejemplar de 192 páginas con encuadernación de cartoné, apropiado para conservar la colección o regalar. La edición Kindle permite llevar esta aventura en un dispositivo electrónico sin añadir otro volumen físico al equipaje.",
+      "texto": "En tapa dura, sus 192 páginas se manejan bien y el libro aguanta la relectura y el préstamo entre hermanos. En Kindle se lleva entero en el móvil para leer en viajes o fuera de casa. El título lo identifica como el n.º 2 de Misiones especiales.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "categorias",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magic Animals 1. El poder del amuleto comparte universo y autoría con esta aventura, pero pertenece a la numeración principal de la colección. Estuche Magic Animals. Misiones especiales 1 y 2 reúne las entregas de esta línea de misiones, frente a la edición individual centrada en la búsqueda del Templo Escondido.",
+      "texto": "Magic Animals 1. El poder del amuleto comparte autores y universo y sirve para empezar antes de esta segunda entrega de Misiones especiales. Este volumen se centra en la búsqueda del Templo Escondido en el valle de Narúa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -41,13 +42,12 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408327332",
         "isbn-9788408271833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9cc7fcca049cd32",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cccc42078a373eec",
+  "origen": "meta-web"
 }

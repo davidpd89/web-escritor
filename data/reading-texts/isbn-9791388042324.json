@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388042324",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maldita agencia de detectives. El caso de la estatua decapitada está dirigido a lectores infantiles que disfrutan investigando pistas y resolviendo actividades dentro de una historia. La presencia de una maldición y bosques inquietantes introduce un misterio de ambiente oscuro; no es una narración pensada para leer sin participar.",
+      "texto": "Encaja con niñas y niños a los que les gustan los misterios, las pistas y los juegos dentro del libro, con la historia de Pol L. Grau y Federica Cafaro. No encaja con quien busca una novela larga sin participación del lector ni con quien prefiere historias sin sobresaltos.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maldita agencia de detectives. El caso de la estatua decapitada está disponible en tapa blanda, con 144 páginas. El formato impreso permite consultar el mapa de Malasombras, revisar las pistas y trabajar sobre los laberintos y cuestionarios que forman parte de la investigación.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 144 páginas y para resolver los pasatiempos entre sus páginas. El mapa, el listado de sospechosos y los laberintos se siguen mejor en papel que en una pantalla.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abre el misterio 1 - El robo de las croquetas, Maldita agencia de detectives. El caso de la estatua decapitada comparte el misterio por resolver y la invitación a investigar. Se diferencia porque sitúa el caso en Malasombras, con la estatua decapitada del fundador del pueblo y una agencia de detectives como marco.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427256644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e398baf5a6249b9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7dd346b01c3d4b89",
+  "origen": "meta-web"
 }

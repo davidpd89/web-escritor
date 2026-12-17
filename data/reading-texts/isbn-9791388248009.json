@@ -1,27 +1,38 @@
 {
   "id": "isbn-9791388248009",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en trabajar aspectos del trauma mediante ejercicios y recursos vinculados a la psicología. Su planteamiento práctico encaja menos con quien busca una exposición exclusivamente teórica sobre salud mental.",
+      "texto": "Encaja con lectores adultos que buscan actividades, ejercicios y recursos para avanzar en el proceso terapéutico sobre el trauma. No encaja con quien busque una novela o una lectura de divulgación general sin trabajo práctico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y transportar las 256 páginas de Trauma: 101 estrategias para sanar: Actividades, ejercicios y recursos para avanzar en el proceso terapéutico. Es una presentación física apropiada para volver a los ejercicios y utilizar el volumen como material de consulta durante la lectura.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para trabajar con sus 256 páginas, subrayar ejercicios y consultarlo durante el proceso terapéutico. Su extensión lo hace adecuado para tenerlo a mano en casa o en consulta.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Aceptar, sostener y cuidar. Manual de intervención con cuidadores informales desde la Terapia de Aceptación y Compromiso (Manuales humanidades y ciencias sociales) el enfoque práctico y orientado a la intervención. Se diferencia porque Trauma: 101 estrategias para sanar: Actividades, ejercicios y recursos para avanzar en el proceso terapéutico. se centra en el trauma y en recursos para el proceso terapéutico, no en cuidadores informales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370384241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c0d6ddc86c40de3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b7b22d5c23ad23dd",
+  "origen": "meta-web"
 }

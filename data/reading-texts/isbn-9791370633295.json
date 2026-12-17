@@ -4,17 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía siempre tiene la palabra: 01 se dirige a lectores que disfrutan de la expresión poética en castellano. Sus 336 páginas permiten distribuir la lectura en distintas sesiones y encajan menos con quienes buscan una historia desarrollada mediante capítulos narrativos.",
+      "texto": "Está orientado a quienes disfrutan de la poesía y prefieren alternar la lectura con momentos de reflexión. Sus 336 páginas ofrecen una extensión considerable para lectores de este género, frente a quienes buscan una narración argumental continua.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 336 páginas y permite alternar la lectura continuada con consultas puntuales. El soporte físico facilita marcar pasajes, incorporar anotaciones personales y recuperar fragmentos durante la relectura.",
+      "texto": "La tapa blanda permite manejar con una cubierta flexible un volumen de 336 páginas. Es un formato que facilita la lectura pausada, el uso de marcapáginas y la anotación de pasajes durante sucesivas sesiones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -23,21 +21,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La poesía siempre tiene la palabra: 01 y 100 poemas para matar el tiempo comparten el interés por la expresión poética. El segundo título anuncia una selección de 100 poemas, mientras que la obra de J. Excelino Salcedo Salazar se presenta en un volumen de 336 páginas.",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el interés por la expresión poética y presenta desde su título una cantidad concreta de composiciones. 12 sones para 12 poetas, de Anthony Geist y Paco Díez, introduce una relación explícita entre los sones y la poesía, frente al planteamiento centrado en la palabra de La poesía siempre tiene la palabra: 01.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd882468637a88df",
+  "fuente_hash": "5dbe17012dcbad76",
   "origen": "chatgpt-web"
 }

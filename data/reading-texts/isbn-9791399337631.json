@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de clásicos en castellano recuperados por Editorial Balduque S.l. y de narrativa contemporánea con firma histórica; Quiero vivir mi vida de Carmen de Burgos ofrece 296 páginas. No encaja con quien busca ensayo actual o manual práctico.",
+      "texto": "Quiero vivir mi vida, de Carmen de Burgos, encaja con lectores de clásicos y de narrativa contemporánea que siguen a la autora. No encaja con quien busque ensayo actual o no ficción, porque es una obra de ficción de 296 páginas incluida en clásicos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda entre los formatos disponibles, con 296 páginas que se leen cómodas en papel y se prestan bien. La edición de Editorial Balduque S.l. en tapa blanda ocupa poco en estantería y aguanta el subrayado.",
+      "texto": "Solo figura en Tapa blanda, en edición de Editorial Balduque S.l. en tapa blanda. Sus 296 páginas lo hacen manejable para llevar y para anotar al margen.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con La malcasada, de Carmen de Burgos, repite autora y época, pero Quiero vivir mi vida de Carmen de Burgos es un título distinto dentro del mismo fondo. Frente a La rampa: Mujeres en busca de independencia, de Carmen de Burgos, mantiene la autoría y el interés por la independencia femenina con otra trama.",
+      "texto": "Con La malcasada, de Carmen de Burgos comparte autora y un tema de mujeres que reclaman autonomía dentro del matrimonio. Con La rampa: Mujeres en busca de independencia, de Carmen de Burgos coincide en autora y en tono de ficción centrada en protagonistas femeninas, cambiando la trama y el entorno.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399337655",
@@ -40,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57050984530850f1",
+  "fuente_hash": "db582ba81cbc9749",
   "origen": "meta-web"
 }

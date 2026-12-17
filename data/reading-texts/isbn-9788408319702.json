@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bolonia De cerca 2 (Guías De cerca Lonely Planet), de Adriana Malandrino, está pensado para lectores interesados en los viajes y en las guías de destinos concretos. No corresponde a quien busca una novela ambientada en una ciudad o un ensayo sobre historia y cultura sin orientación viajera.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Bolonia De cerca 2 (Guías De cerca Lonely Planet), de Adriana Malandrino, está disponible en tapa blanda y tiene 176 páginas. Este formato permite llevar la guía en papel y consultarla durante la preparación de una visita o al organizar las actividades del viaje.",
+      "texto": "Encaja con quien prepara una escapada a Bolonia y quiere una guía manejable de 176 páginas firmada por Adriana Malandrino. No encaja con quien busca narrativa de viajes o historia urbana extensa, porque es una guía De cerca Lonely Planet de Geoplaneta.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Bolonia De cerca 2 (Guías De cerca Lonely Planet) se ofrece en Tapa blanda, con 176 páginas que facilitan llevarlo en mano y consultar mapas sobre el terreno. Es el formato habitual de la colección para uso en la calle.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, en el planteamiento de guía práctica de ciudad. Frente a 33 islas: Un periplo mediterráneo. De Marettimo a Venecia., de Lucio Bellomo, que propone un itinerario marítimo entre islas, Bolonia De cerca 2 (Guías De cerca Lonely Planet) se concentra en una sola ciudad del interior.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388015946",
+        "isbn-9791387873127",
+        "isbn-9791387873103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d00c114edb91b85d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "003c221df5524b92",
+  "origen": "meta-web"
 }

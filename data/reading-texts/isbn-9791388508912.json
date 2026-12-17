@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias de un bombero con vértigo encaja con lectores interesados en los testimonios personales relacionados con el ejercicio de una profesión. La perspectiva autobiográfica lo distingue de los manuales destinados a aprender técnicas de intervención y extinción de incendios.",
+      "texto": "Encaja con lectores que quieren conocer la vida profesional de un bombero contada por Juan José Palomo Fernández. No encaja con quien busque una novela inventada, porque la editorial lo incluye en biografías y memorias.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 112 páginas de la edición en tapa blanda conforman un volumen de extensión reducida. El soporte impreso facilita una lectura repartida en sesiones breves y permite señalar los pasajes que se quieran recuperar posteriormente.",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer las 112 páginas de Memorias de un bombero con vértigo de una sentada. La edición es de Diversidad Literaria en castellano.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memorias de un bombero con vértigo y 1 de 700. Mi historia, de Rocío Ortega López, coinciden en su planteamiento testimonial, aunque el primero identifica expresamente una profesión. Por su parte, 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) orienta la experiencia personal hacia las enseñanzas vitales.",
+      "texto": "Comparte el relato en primera persona de una vida con 1 de 700. Mi historia, de Rocío Ortega López, aunque cada libro cuenta una experiencia distinta. Frente a Saben que lo sé todo: Mi vida en Françafrique, de Robert Bourgi, Frédéric Lejeal, el foco aquí es el oficio de bombero y no la vida política.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388202933",
-        "isbn-9791370092962"
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b724869998dc6e55",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d651e9786d4c5224",
+  "origen": "meta-web"
 }

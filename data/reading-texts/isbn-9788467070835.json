@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance clásico interesados en las convenciones sociales, las relaciones familiares y los conflictos sentimentales nacidos de interpretaciones equivocadas. Se distancia de las novelas románticas centradas en la acción o en elementos sobrenaturales, pues concede protagonismo a la conducta y los prejuicios de los personajes.",
+      "texto": "Encaja con lectores de narrativa romántica clásica interesados en las relaciones familiares y las diferencias sociales. Se aleja de las historias sentimentales ambientadas en la sociedad contemporánea, pues el conflicto gira alrededor de una familia inglesa cuya situación cambia con la llegada de un hombre adinerado.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina el desarrollo de las relaciones sentimentales con la observación de las jerarquías sociales. Los conflictos surgen de las diferencias de posición económica, las apariencias y las conclusiones precipitadas que condicionan el trato entre los personajes.",
+      "texto": "Propone una lectura romántica en la que la posición económica y las relaciones familiares condicionan el conflicto sentimental. La llegada del señor Darcy altera la convivencia y las expectativas de los Bennet, situando el entorno social en el centro de la narración.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,34 +20,36 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Austral Editorial presenta la novela de Jane Austen en una edición ilustrada de 384 páginas en castellano. La encuadernación en cartoné prescinde de la sobrecubierta, de modo que las tapas rígidas constituyen el acabado exterior del volumen.",
+      "texto": "Esta edición ilustrada de Jane Austen, publicada por Austral Editorial, presenta la novela en castellano y encuadernada en cartoné sin sobrecubierta. Sus 384 páginas combinan el texto literario con ilustraciones, un elemento que distingue esta presentación de una edición exclusivamente textual.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una presentación ilustrada de 384 páginas orientada a la conservación en biblioteca y al regalo. El formato Kindle permite acceder a la novela desde dispositivos compatibles sin transportar el volumen físico, una diferencia práctica para quienes leen durante sus desplazamientos.",
+      "texto": "La tapa dura ofrece un volumen ilustrado de 384 páginas, con cubiertas rígidas para conservarlo en la biblioteca personal o regalarlo. La versión Kindle permite leer la novela en dispositivos compatibles, ajustar el tamaño de letra y evitar transportar el ejemplar físico.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Emma: 16 (Club Victoria) la autoría de Jane Austen y el interés por la posición social de sus personajes. Mientras Orgullo y prejuicio. Edición ilustrada aborda los malentendidos entre personas de distinta posición económica, Emma: 16 (Club Victoria) parte de una protagonista acomodada que ha crecido sin afrontar grandes adversidades.",
+      "texto": "Comparte autoría y temática sentimental con Emma: 16 (Club Victoria), también de Jane Austen. Mientras esta última presenta a una protagonista acomodada que ha crecido sin grandes dificultades, Orgullo y prejuicio. Edición ilustrada sitúa el conflicto alrededor de una familia cuya vida cambia con la llegada de un hombre rico.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399290813",
@@ -57,6 +59,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "442fcc17617405bc",
+  "fuente_hash": "90cf9e289e7a6046",
   "origen": "chatgpt-web"
 }

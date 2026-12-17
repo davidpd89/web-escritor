@@ -4,38 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recuerdos encaja con lectores interesados en las memorias y su relación con el ámbito artístico. Su planteamiento biográfico ofrece una aproximación diferente de la que buscan quienes prefieren manuales de técnicas creativas o historias de ficción ambientadas en el mundo del arte.",
+      "texto": "Recuerdos, de Manuel Iborra, encaja con quien lee biografías y memorias y quiere seguir el recuerdo de una vida contada por su autor. No encaja con quien busque una novela ni con quien espere un manual, porque el libro se sitúa en el relato de recuerdos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 300 páginas y facilita una lectura continuada en distintos lugares. Su soporte físico permite señalar pasajes biográficos o referencias artísticas para volver a consultarlos sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Recuerdos comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por la experiencia vital dentro de una lectura biográfica. El libro de Kent Nagano e Inge Kloepfer plantea esa experiencia desde el aprendizaje personal, mientras que el de Manuel Iborra se sitúa en el terreno de las memorias vinculadas al arte.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, en la edición de Ediciones Ocho y Medio. Con 300 páginas, es un volumen de extensión media para leer en casa, marcar pasajes y retomar por capítulos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370092962"
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "341e5e32cfc7df57",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c4c07691ee82fa0d",
+  "origen": "meta-web"
 }

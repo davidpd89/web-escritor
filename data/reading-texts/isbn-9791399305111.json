@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un ensayo breve de filosofía en castellano. El temple y las armas, de Toño Ruiz, consta de 62 páginas y se encuadra en filosofía, historia y ensayo; no encaja con quien busque una novela o un manual extenso.",
+      "texto": "El temple y las armas encaja con lectores interesados en el ensayo breve y la reflexión filosófica. Sus 62 páginas ofrecen una lectura de extensión reducida, alejada de lo que busca quien prefiere tratados filosóficos extensos o novelas de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. El temple y las armas, de Toño Ruiz, consta de 62 páginas, así que pesa poco, se lee de una sentada y se guarda en cualquier mochila. La edición de Castellón Digital SL en castellano deja margen para subrayar y anotar.",
+      "texto": "La edición en tapa blanda de El temple y las armas permite llevar el ensayo durante los desplazamientos gracias a sus 62 páginas. Su extensión también facilita completar la lectura en pocas sesiones y volver sobre determinados pasajes.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El temple y las armas comparte el ámbito del ensayo filosófico con Almas sin cuerpo, cuerpos sin alma: Obra ganadora de la X Edición del Premio Diderot de Ensayo 2026. Mientras Eduardo Abril Acero plantea la relación entre la razón y la locura, el libro de Toño Ruiz se presenta como un ensayo breve vinculado también a la historia.",
+      "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399308396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36879ec4ba66f2dd",
-  "origen": "meta-web"
+  "fuente_hash": "3771ded883b8ba49",
+  "origen": "chatgpt-web"
 }

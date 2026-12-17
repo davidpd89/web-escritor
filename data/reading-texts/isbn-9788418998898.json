@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los muertos no se tocan, nene: 69 (Ficción), de Rafael Azcona, encaja con lectores de narrativa contemporánea que buscan una obra de extensión reducida. Con 164 páginas, se aparta de las novelas extensas y resulta menos adecuado para quien busca específicamente fantasía o aventuras.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una obra de Rafael Azcona en un formato breve, de 164 páginas. No encaja con quien quiera una novela extensa o un libro infantil, porque el título lo identifica como el n.º 69 dentro de Ficción.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Los muertos no se tocan, nene: 69 (Ficción) se presenta en tapa blanda y contiene 164 páginas. Publicada por Pepitas de calabaza en castellano, ofrece una lectura en papel de extensión contenida que puede transportarse y guardarse con facilidad.",
+      "texto": "La tapa blanda encaja si se quiere llevar Los muertos no se tocan, nene: 69 (Ficción) en un bolso o leerlo fuera de casa, porque son 164 páginas y el volumen resulta manejable para sesiones cortas. En casa se guarda fácil junto a otros títulos de Rafael Azcona en Pepitas de calabaza, ocupando poco en la estantería. Quien lo quiera para releer y prestar debe contar con que la cubierta flexible se marca antes en esquinas y lomo con el uso diario.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "autores",
         "editorial",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los muertos no se tocan, nene: 69 (Ficción) puede compararse con El pisito: 70 (Ficción) y El repelente niño Vicente: 67 (Ficción), ambos de Rafael Azcona. Los tres comparten autor y aparecen identificados con números distintos dentro de Ficción; la diferencia explícita entre ellos es el título y su numeración editorial.",
+      "texto": "Se compara con El pisito: 70 (Ficción), de Rafael Azcona, porque comparten autoría y numeración seguida en Ficción. También se acerca a El repelente niño Vicente: 67 (Ficción), de Rafael Azcona, aunque este volumen es el n.º 69 y tiene 164 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788418998904",
@@ -39,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6768d2e9541e2af1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0752b5a1f40b983e",
+  "origen": "meta-web"
 }

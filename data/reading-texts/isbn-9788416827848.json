@@ -4,43 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes desean leer teatro de Federico García Lorca y conocer dos de sus obras en una misma edición. La presencia de una tragedia vinculada a una pasión imposible encaja con lectores interesados en los conflictos sentimentales dramáticos, más que con quienes buscan una historia romántica ligera.",
+      "texto": "Encaja con lectores interesados en el teatro de Federico García Lorca que desean acercarse a varias piezas del autor en una misma lectura. Responde menos a quienes prefieren la narrativa en prosa o buscan exclusivamente una recopilación poética.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene ambas obras teatrales en 160 páginas y facilita su transporte para sesiones de lectura o estudio. El ejemplar físico permite subrayar diálogos, señalar escenas y comparar fragmentos de las dos piezas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Bodas de sangre. Edición ilustrada (Austral Ilustrados) ofrece una presentación visual de una de las tragedias incluidas en este volumen, que reúne dos piezas. El maleficio de la mariposa (Contemporánea | Narrativa) permite ampliar la lectura de Federico García Lorca con otro título de su producción literaria.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene ambas obras teatrales en 160 páginas. Permite alternar la lectura individual de cada pieza con la consulta de los textos durante actividades académicas o lecturas dramatizadas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788466337878",
-        "isbn-9788408328148",
-        "isbn-9791399165524",
-        "isbn-9791370093549",
-        "isbn-9788466348263"
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "548c17cd2738fdf7",
+  "fuente_hash": "fa4c806173cd05be",
   "origen": "chatgpt-web"
 }

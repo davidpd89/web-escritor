@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Relatos breves sobre Sumer y Akkad y sigue a Miguel Gil León y María del Carmen Pernas Martínez en La perfumera de UR: Cuentos de sumer y akkad. Quien no quiera relatos cortos de ambientación histórica antigua no lo encontrará aquí.",
+      "texto": "La perfumera de UR: Cuentos de sumer y akkad, de Miguel Gil León, María del Carmen Pernas Martínez, encaja con quien disfruta de Relatos breves de 116 páginas ambientados en Sumer y Akkad. No encaja con quien busca una novela larga o un ensayo sobre Arte y diseño.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 116 páginas que se leen en ratos cortos y se prestan a consulta por relatos. Ese volumen cabe en bolso y deja espacio para notas al margen.",
+      "texto": "Solo aparece en Tapa blanda, con 116 páginas según Sonámbulos Ediciones S.l. Ese formato hace cómoda la lectura por cuentos sueltos y permite llevarlo sin añadir peso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuentos de Chéjov, de Antón Chéjov, comparte la forma breve del relato, pero La perfumera de UR se centra en Sumer y Akkad y tiene dos autores. Con Clasicos rimas y leyendas, de Gustavo Adolfo Bécquer, coincide en recuperar imaginarios antiguos en formato breve, aunque aquel combina rima y leyenda y este se presenta como cuentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788420468792",
+        "isbn-9789361904899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3397b237a280d3c2",
+  "fuente_hash": "1dcf32aaa69e1336",
   "origen": "meta-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Venezuela en clave maritima. encaja con lectores interesados en el ámbito jurídico y las cuestiones marítimas relacionadas con Venezuela. Su orientación hacia el derecho lo diferencia de las publicaciones destinadas al turismo, la navegación recreativa o la ficción de temática naval.",
+      "texto": "La obra de Ricardo Alberto Garcia Brito encaja con lectores interesados en el derecho y en la dimensión marítima de Venezuela. Su orientación jurídica la diferencia de las lecturas destinadas al entretenimiento literario o al turismo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Comares publica Venezuela en clave maritima. en tapa blanda, con 144 páginas. El formato físico permite incorporar anotaciones y marcadores durante la lectura, especialmente cuando el volumen se utiliza como material de consulta jurídica.",
+      "texto": "La edición en tapa blanda contiene 144 páginas en castellano. Su extensión reducida facilita el transporte para sesiones de estudio y permite manejar el ejemplar físico durante la consulta o la toma de apuntes.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La obra de Ricardo Alberto Garcia Brito comparte el ámbito jurídico con Ausencias y absentismo laboral. Claves jurídicas, preventivas y de gestión empresarial. La diferencia reside en sus respectivos campos de interés: la dimensión marítima de Venezuela frente al absentismo y la gestión laboral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388510045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad16d6bac0d325f4",
+  "fuente_hash": "326f41c787e093a8",
   "origen": "chatgpt-web"
 }

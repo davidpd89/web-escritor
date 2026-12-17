@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Metáforas urbanas: City Metaphors (ENSAYO) se dirige a quienes buscan lecturas sobre la ciudad desde el ensayo y el diseño. Su temática urbana lo distingue de los manuales de viaje y de las obras centradas en una narración de ficción.",
+      "texto": "Para quien busca Metáforas urbanas: City Metaphors (ENSAYO) de Oswald Mathias Ungers y le interesa el cruce de ensayo con arte y diseño. Quien no quiera un texto de 132 páginas sobre ciudad no encaja aquí.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Metáforas urbanas: City Metaphors (ENSAYO) es de tapa blanda y contiene 132 páginas. Puente Editores la publica en castellano, en un volumen de cubierta flexible que permite transportarlo y consultar sus contenidos en papel.",
+      "texto": "Metáforas urbanas: City Metaphors (ENSAYO) de Oswald Mathias Ungers está en Tapa blanda, 132 páginas, edición Tapa blanda · Puente Editores en castellano. El formato blanda facilita manejar un ensayo breve de arte y diseño y marcar referencias. Publicación editorial: 2026-09-21.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "idioma"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) comparte la etiqueta de ensayo y teoría, pero se orienta a otro objeto de estudio que las metáforas de ciudad. Abrazar al monstruo. (Blow Up) también está en el entorno de arte y ensayo, con un enfoque distinto al urbano de Ungers.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387960407",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86f08d2abbf1fc93",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4df3c1047703849",
+  "origen": "meta-web"
 }

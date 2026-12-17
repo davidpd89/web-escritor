@@ -1,31 +1,31 @@
 {
   "id": "isbn-9791387596538",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La noche en el corazón (AdN Editorial Grupo Anaya), de Nathacha Appanah, se dirige a lectores interesados en narrativa contemporánea. Sus 248 páginas ofrecen una extensión intermedia para quienes buscan una novela de este ámbito, mientras que quienes prefieren mundos fantásticos o aventuras de género encontrarán una orientación diferente.",
+      "texto": "Para quien busca una lectura breve de 248 páginas en narrativa contemporánea firmada por Nathacha Appanah. No encaja con quien espera una guía práctica o un relato de fantasía, porque su encuadre editorial es otro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Adn Editorial Grupo Anaya tiene 248 páginas, una extensión manejable para leer en papel y transportar. Kindle ofrece una alternativa digital para llevar La noche en el corazón (AdN Editorial Grupo Anaya) en el móvil o en un lector electrónico compatible, sin cargar con el ejemplar físico.",
+      "texto": "En tapa blanda, con 248 páginas, resulta manejable para subrayar y guardar en estantería. En Kindle, de Adn Editorial Grupo Anaya, se lleva entero en el móvil y permite ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formato_edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c94f40bde872cde2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5f7a57ee918d68ce",
+  "origen": "meta-web"
 }

@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Paul Valéry que buscan un ensayo de 172 páginas dentro de Ensayo y Filosofía, en castellano. No encaja con quien espera narrativa, poesía o un manual práctico, porque el texto se mueve en reflexión política del espíritu.",
+      "texto": "Para quien busca un ensayo breve de Paul Valéry en castellano, con 172 páginas. Entra en el ensayo y la filosofía, no en una narración ni en un manual práctico, y por densidad no encaja con quien quiere lectura ligera o juvenil.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
         "categorias",
@@ -14,12 +15,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Política del espíritu: 25 (seriecero) suma 172 páginas y resulta manejable para lectura anotada. los formatos disponibles solo incluye Tapa blanda, por lo que no hay alternativa en tapa dura, Kindle o audio para decidir.",
+      "texto": "Solo está en tapa blanda según los formatos disponibles, con 172 páginas. Esa edición de Bauplan se maneja fácil en mano y ocupa poco en la mochila, y al ser tapa blanda resulta cómoda para subrayar y llevar de un sitio a otro.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si lo pones al lado de (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, ambos parten de la filosofía pero Política del espíritu: 25 (seriecero) es de Paul Valéry y mucho más corto, con 172 páginas. Con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el encuadre de ensayo, aunque el de Gianera viene de otro autor y otro proyecto editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9791399263213"
       ]
     }
   ],

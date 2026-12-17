@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9791388074899",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Juez anderson: El fin de la infancia encaja con lectores de cómic y novela gráfica de ciencia ficción que siguen a Alan Grant. No encaja con quien busca una novela sin ilustraciones o una historia sin vínculo con el personaje del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Juez anderson: El fin de la infancia solo está en tapa dura de Albion. Con 152 páginas en castellano, el cartoné resiste mejor el paso de páginas con viñeta y el almacenamiento en vertical. Al ser un tomo corto, no existe versión Kindle ni audiolibro que aporte ventaja para este título.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Batman/Juez Dredd, ambos de Alan Grant y vinculados al mismo universo. Se diferencia de Juez Dredd. Mega-City Masters, centrado en Dredd, mientras este volumen de 152 páginas se centra en Anderson.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418225925",
+        "isbn-9788492534548",
+        "isbn-9788410390218",
+        "isbn-9791388074851"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "c6005b82f2917814",
+  "origen": "meta-web"
+}

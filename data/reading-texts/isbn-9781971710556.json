@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales interesados en coordinar la estrategia empresarial con la innovación y la gestión de suministros. Su enfoque metodológico encaja menos con quienes buscan una introducción general a la economía ajena a la dirección de organizaciones.",
+      "texto": "Encaja con quien gestiona una organización y busca un marco que una innovación, finanzas, liderazgo, marketing y digitalización. No encaja con quien busque una novela o una introducción ligera a la empresa, porque el texto propone una metodología para aplicar en la cadena de suministro.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
@@ -13,35 +13,38 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de formación empresarial orientada a la aplicación del MENI. El modelo relaciona decisiones financieras, comerciales y tecnológicas con la cultura de la organización, en lugar de estudiar cada área por separado.",
+      "texto": "Innovación y competitividad en la empresa, de Dr Guillermo Benítez López, propone el Modelo Estratégico de Negocio Integral (MENI) como forma de ordenar la gestión. El enfoque une innovación, gestión financiera sostenible, liderazgo cultural, marketing estratégico y digitalización en una visión holística.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne el modelo empresarial en 190 páginas. El soporte físico permite alternar la lectura continuada con consultas puntuales y anotaciones durante el estudio de la metodología.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa el interés por incorporar la digitalización a las organizaciones. La diferencia está en la amplitud del MENI, que también contempla las finanzas, el liderazgo y la estrategia comercial.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda, con 190 páginas. Ese formato resulta manejable para consultarla en el trabajo y para subrayar el modelo mientras se aplica a la cadena de suministro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD352PO) Transformación digital de la empresa, de María José Rivas, este libro no se centra solo en lo digital, sino que integra digitalización con finanzas, liderazgo y marketing dentro del MENI. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, el foco aquí está en el modelo estratégico de negocio, no en las habilidades del equipo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388334726",
         "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb391bc6216fa0dd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fce044dcbf6e823d",
+  "origen": "meta-web"
 }

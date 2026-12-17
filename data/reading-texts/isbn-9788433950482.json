@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El adversario (Panorama de narrativas), de Emmanuel Carrère, se dirige a lectores de narrativa contemporánea que buscan una obra breve. Sus 176 páginas encajan con quien prefiere una extensión contenida, pero no con quien busca una novela de aventuras extensa.",
+      "texto": "Encaja con lectores de Misterio y thriller que siguen a Emmanuel Carrère en El adversario (Panorama de narrativas) y buscan un caso real contado en 176 páginas. No encaja con quien espera una novela policial con investigación, pistas y resolución tradicional.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y consultar las 176 páginas en papel sin recurrir a una edición de cubierta rígida. Kindle facilita llevar el texto en un lector electrónico o en el móvil, mientras que el audiolibro permite escucharlo durante desplazamientos o actividades cotidianas.",
+      "texto": "En tapa blanda, El adversario (Panorama de narrativas) ofrece 176 páginas de Editorial Anagrama fáciles de subrayar y prestar. En Kindle se lleva entero en el móvil para consultas rápidas y el audiolibro permite escuchar el texto de Emmanuel Carrère sin depender de páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, que se presenta como novela romántica, El adversario (Panorama de narrativas) de Emmanuel Carrère trabaja un hecho criminal desde la no ficción. Con 25 días hasta Navidad, de Per Jacobsen comparte la etiqueta de thriller, pero este último propone un caso de adviento mientras El adversario mantiene el enfoque documental en 176 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0f2147c3922df18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7c0450da3b05816d",
+  "origen": "meta-web"
 }

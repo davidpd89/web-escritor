@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Fantasía que siguen Las brujas de Lychford. No es una entrada independiente para quien no conozca la serie, porque el título lo identifica como Las brujas de Lychford 2.",
+      "texto": "Encaja con quien sigue la fantasía breve en castellano y quiere continuar con Paul Cornell tras el primer volumen. No encaja con quien busca ensayo o biografía, porque es ficción de 190 páginas encuadrada en fantasía.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 190 páginas en castellano de Duermevela Ediciones, del 16 de noviembre de 2026. Al ser breve entra en bolsillo grande, se lee en dos tardes y deja espacio para anotar la continuidad como segunda entrega de Las brujas de Lychford.",
+      "texto": "En tapa blanda de Duermevela Ediciones, sus 190 páginas se llevan fácil y permiten lectura en trayectos. Al ser el único formato disponible, es la opción directa para completar la colección física.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Las brujas de Lychford (Fantasía Breve), de Paul Cornell, el título lo identifica como el n.º 2 de la misma serie y mantiene autoría de Paul Cornell. Comparte tono y ámbito de fantasía, pero este volumen avanza la trama con 190 páginas centradas en el niño perdido, según indica su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399190267"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cd5e9706ef81211",
+  "fuente_hash": "e8817bc605a9e353",
   "origen": "meta-web"
 }

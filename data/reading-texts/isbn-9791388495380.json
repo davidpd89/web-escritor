@@ -4,46 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga juvenil interesados en las relaciones personales, la convivencia y las decisiones que condicionan el futuro. Se aparta de las historias de acción y de los romances construidos exclusivamente alrededor de la conquista amorosa.",
+      "texto": "Encaja con quien sigue series de cómic juvenil con romance y ya conoce a Saka Mikami. El título lo identifica como el n.º 21, así que no es punto de entrada para quien busca un tomo autoconclusivo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura centrada en las relaciones cotidianas y la incertidumbre ante las decisiones personales. Las aspiraciones profesionales, las responsabilidades académicas y las dudas sentimentales forman parte de los conflictos que atraviesan los personajes.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Milky Way Ediciones tiene 192 páginas. Su extensión y encuadernación favorecen la lectura fuera de casa y permiten incorporar el volumen a una colección de manga sin el peso adicional de las cubiertas rígidas.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La nobleza de las flores, vol 20 comparte autoría con este volumen, firmado por Saka Mikami. La numeración de ambos títulos permite distinguirlos dentro de la colección, mientras que esta entrega presenta conflictos relacionados con las expectativas profesionales y las decisiones académicas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda, en una edición de 192 páginas de Milky Way Ediciones. Ese formato ligero se guarda fácil en la estantería junto a los volúmenes anteriores y se lee en cualquier sitio.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La nobleza de las flores, vol 20 continúa la misma serie de Saka Mikami, así que sirve para ponerse al día antes de este volumen. La nobleza de las flores, vol. 19 queda dos entregas atrás y ayuda a recuperar el hilo si se ha perdido algún tomo.",
+      "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388495175"
+        "isbn-9791388495175",
+        "isbn-9791388055980"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8082be0a78e21e17",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9f0901cf1e008cbe",
+  "origen": "meta-web"
 }

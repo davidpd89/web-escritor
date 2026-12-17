@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788419461360",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientada a lectores adultos que buscan recomendaciones prácticas de enfermería relacionadas con la disfagia. Su planteamiento como guía sanitaria especializada la diferencia de los libros de divulgación general y de las lecturas centradas en experiencias personales de pacientes.",
+      "texto": "Se dirige principalmente a profesionales y estudiantes de enfermería interesados en la atención relacionada con las dificultades para tragar. Su orientación hacia la práctica sanitaria lo distingue de los libros generales sobre alimentación y bienestar dirigidos a pacientes.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 72 páginas, la versión en tapa blanda resulta manejable como material de consulta profesional. El ejemplar en papel permite señalar recomendaciones sobre disfagia y localizar posteriormente los apartados de interés para la práctica de enfermería.",
+      "texto": "La edición en tapa blanda concentra en 72 páginas las recomendaciones prácticas de enfermería relacionadas con la disfagia. Su extensión permite llevarla durante las jornadas formativas, marcar apartados de interés y recurrir al ejemplar físico para consultas concretas.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital y (ADGD349PO) Programa avanzado en transformación digital comparten con esta guía su orientación hacia el aprendizaje profesional. La afinidad es formativa, no temática: ambos títulos abordan competencias laborales y digitales, mientras que esta obra se dedica a la práctica de enfermería relacionada con la disfagia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68738354a2d58428",
+  "fuente_hash": "cc578dbebcc6c9b5",
   "origen": "chatgpt-web"
 }

@@ -4,54 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El enigmático míster Quin, de Agatha Christie, encaja con lectores de misterio que prefieren historias breves y conflictos relacionados con los secretos personales. Sus doce relatos presentan situaciones inquietantes, celos, culpa y engaños. Quien busque una única investigación desarrollada a lo largo de toda una novela encontrará aquí una estructura diferente.",
+      "texto": "Encaja con quien disfruta de los relatos de misterio con situaciones extrañas e inquietantes y con un observador que descifra la naturaleza humana. No encaja con quien busca una novela larga con un único caso, porque aquí el formato es el cuento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El enigmático míster Quin reúne doce relatos de misterio vinculados por la presencia del señor Satterthwaite, un observador de la conducta humana. Las historias parten de encuentros y acontecimientos extraños en los que intervienen los celos, la culpa y el engaño. La lectura avanza mediante episodios diferenciados, en lugar de seguir una sola trama detectivesca continua.",
+      "texto": "El enigmático míster Quin reúne doce piezas breves protagonizadas por míster Quin y por el señor Satterthwaite. Cada pieza presenta un enredo extraño que Satterthwaite observa y ayuda a aclarar, así que se puede leer una cada vez.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El enigmático míster Quin se ofrece en tapa blanda, con 304 páginas distribuidas en doce relatos. La encuadernación rústica sin solapas de Booket facilita transportar el volumen y leer una historia en cada sesión. La edición está publicada en castellano.",
+      "texto": "En tapa blanda, sus 304 páginas se prestan a leer un relato cada vez, en casa o fuera de ella. El formato rústico lo hace manejable para llevarlo y retomarlo sin perder el hilo entre cuentos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigmático míster Quin comparte autora y estructura de relatos con Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie). La diferencia principal está en sus personajes: el primero presenta al señor Satterthwaite y situaciones marcadas por los secretos humanos, mientras que el segundo reúne historias protagonizadas por Poirot. Frente a ambos, El asesinato de Roger Ackroyd (Edición especial con cantos tintados) desarrolla una investigación detectivesca en forma de novela.",
+      "texto": "Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) comparte la estructura de doce relatos de Agatha Christie, pero cambia de protagonista y de detective. Parker Pyne investiga (Biblioteca Agatha Christie) también reúne investigaciones breves de la misma autora, con otro personaje al frente de los casos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467083934",
-        "isbn-9788408325680"
+        "isbn-9788408325680",
+        "isbn-9788408318132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcc25b859a076629",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a44cf436c908a84",
+  "origen": "meta-web"
 }

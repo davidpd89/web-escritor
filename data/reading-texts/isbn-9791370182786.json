@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un volumen breve para leer de manera pausada o retomar en distintos momentos. Sus 86 páginas responden a un formato literario diferente del que busca quien prefiere novelas extensas con una trama continuada.",
+      "texto": "Encaja con quien busca poesía breve en castellano, de 86 páginas, en tapa blanda. Después de atardecer: 1 (Poesía), de Ángel Cornago Sánchez, se incluye en poesía. No encaja con quien quiere novela histórica o narrativa larga, porque es un poemario corto.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 86 páginas en tapa blanda, el volumen tiene una extensión reducida que facilita llevarlo durante los desplazamientos. El soporte impreso permite marcar pasajes, realizar anotaciones y regresar a determinadas composiciones durante la relectura.",
+      "texto": "Solo figura en Tapa blanda, con 86 páginas. Ese formato de Editorial Verbum, S.l. hace cómodo llevar el poemario y leerlo en ratos cortos. Al no haber tapa dura listada, no ofrece la protección extra para colección, y no constan Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 100 poemas para matar el tiempo por su pertenencia al ámbito de la poesía. La diferencia comprobable está en la autoría y en la presentación: Manuel Vivanco anuncia una cantidad concreta de poemas en su título, mientras que Ángel Cornago Sánchez presenta un volumen de 86 páginas.",
+      "texto": "Se acerca a 100 poemas para matar el tiempo, de Manuel Vivanco por pertenecer también a poesía y formato breve para lectura fragmentada. Se diferencia de (B)andadas, de David Rejas Plazas, que no comparte el encuadre de poemario numerado como serie. Después de atardecer: 1 (Poesía), de Ángel Cornago Sánchez, mantiene el número 1 que el título identifica.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fefd495a525a160",
-  "origen": "chatgpt-web"
+  "fuente_hash": "67c117e224ec0f9a",
+  "origen": "meta-web"
 }

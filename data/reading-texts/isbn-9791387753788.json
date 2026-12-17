@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791387753788",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de poesía que buscan un libro corto, de 46 páginas, como Animalia: (A la rueda, rueda) (Eria), de Cecilia Domínguez Luis. No encaja con quien busca una novela o un ensayo extenso, porque la obra está clasificada en Poesía.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa blanda, en la edición de Eolas Ediciones. Con 46 páginas, es un volumen ligero para leer de una sentada, releer poemas sueltos o llevar en el bolsillo de una chaqueta amplia.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 100 poemas para matar el tiempo, de Manuel Vivanco, porque ambos títulos se presentan como libros de poesía. Se diferencia en la extensión anunciada: Animalia: (A la rueda, rueda) (Eria) tiene 46 páginas, mientras que el otro título anuncia 100 poemas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "49f00c38a858eac1",
+  "origen": "meta-web"
+}

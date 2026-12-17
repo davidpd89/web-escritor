@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la mitología, la interpretación de símbolos y las prácticas de introspección mediante cartas ilustradas. Responde menos a quienes buscan una recopilación narrativa de leyendas o un estudio exclusivamente histórico del folclore.",
+      "texto": "Es para quien busca una herramienta visual de espiritualidad y cultura basada en mitos. Los arcanos del folclore (CARTOMANCIA Y TAROT) de Azzurra D' Agostino trabaja con 50 cartas que van de Deméter al dragón Simurg. No encaja con quien quiera solo un libro de ensayo sin cartas ni ejercicios.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura práctica e intermitente, vinculada al uso de cartas inspiradas en figuras mitológicas. Las tiradas y los ejercicios meditativos permiten dedicar cada sesión a interpretar símbolos y reflexionar sobre preocupaciones, deseos o expectativas personales.",
+      "texto": "Formato en caja con cincuenta piezas y un libro de 112 páginas centrado en folklore universal. Cada lámina remite a figuras como Deméter o Simurg e incluye prácticas para la reflexión, combinaciones triples y una propuesta diaria para conectar con la intuición.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El conjunto incluye una caja con 50 cartas y una guía de 112 páginas en castellano. Las ilustraciones pertenecen a Marta Orlowska y el material incorpora distintas formas de utilizar las cartas, tanto individualmente como en tiradas.",
+      "texto": "Esta edición es de Ediciones Obelisco S.l. en tapa blanda, con 112 páginas, publicada el 2026-11-23. Se presenta como Los arcanos del folclore (CARTOMANCIA Y TAROT) e incluye las ilustraciones de Marta Orlowska.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La guía en tapa blanda funciona como complemento físico de las 50 cartas incluidas en la caja. Sus 112 páginas pueden consultarse durante las tiradas o los ejercicios de meditación, manteniendo el material ilustrado al alcance mientras se lee.",
+      "texto": "Solo está en tapa blanda. Las 112 páginas del libro guía acompañan a las 50 cartas, por lo que el conjunto está pensado para uso sobre mesa y transporte en caja. El formato blando facilita tener el libro abierto junto a las cartas durante la tirada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -38,19 +42,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Biblos Arquitectura Simbólica el interés por las relaciones entre símbolos, cultura y espiritualidad. Los arcanos del folclore (CARTOMANCIA Y TAROT) utiliza imágenes mitológicas para la reflexión personal, mientras que Diego Kurilo estudia la relación histórica entre arquitectura, rituales y concepciones del cosmos.",
+      "texto": "Frente a Apokalupsis de Mariano Carabias, que aborda temática apocalíptica como relato, Los arcanos del folclore de Azzurra D' Agostino es un oráculo ilustrado para uso diario. Respecto a Arte y fiesta en la celebración de la Semana Santa, centrado en arte y patrimonio religioso cristiano, este título trabaja folclore universal y práctica intuitiva.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786310174969"
+        "isbn-9788494942143",
+        "isbn-9788484654650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f60664c884452dda",
-  "origen": "chatgpt-web"
+  "fuente_hash": "123c784028588ddf",
+  "origen": "meta-web"
 }

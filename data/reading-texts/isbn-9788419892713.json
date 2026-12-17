@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta afín a los intereses de estudiantes de comunicación, periodistas y lectores preocupados por la función social de los medios informativos. Su planteamiento ensayístico se distingue de una lectura narrativa o de entretenimiento.",
+      "texto": "Encaja con quien sigue a María Luengo Cruz, Luis Zaragoza Fernández y Adriana Amado Suárez y quiere una propuesta sobre periodismo y sociedad. No encaja con quien busca un manual técnico de redacción o un libro de historia general sin foco en periodismo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La cuestión central es la relación entre la actividad periodística y la ciudadanía. El libro plantea una reflexión sobre la identidad social de esta profesión y la posibilidad de recuperar su vínculo con la sociedad.",
+      "texto": "Aborda el periodismo con identidad social como propuesta para el reencuentro entre el periodismo y la sociedad, dentro de la colección Confluencias. Trata cuestiones de rol social del periodismo y su vínculo con la comunidad, desde una perspectiva que la editorial sitúa en ensayo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 226 páginas en tapa blanda permiten combinar la lectura continuada con la consulta puntual. El ejemplar físico facilita el subrayado y las anotaciones para el estudio de cuestiones relacionadas con el periodismo.",
+      "texto": "Se publica en Tapa blanda, con 226 páginas que permiten una lectura seguida y subrayado para trabajo académico o profesional. El formato en tapa blanda lo hace portable para seminarios y reuniones de redacción.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), que recoge diálogos sobre el siglo, este propone un marco específico para el periodismo. Respecto a 99 fraudes: Así nos engañan, ambos tratan información y sociedad, pero aquel se centra en desinformación y engaños y este en identidad social del periodismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419132697",
+        "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1709a062aa4f3e0e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d76b129091daa0ca",
+  "origen": "meta-web"
 }

@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788412991338",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en la psicología, la organización del self y su relación con la salud mental y la psicopatología. Su vocabulario conceptual lo sitúa lejos de los manuales de bienestar cotidiano y de las lecturas narrativas sobre experiencias personales.",
+      "texto": "Encaja con lectores interesados en psicología y manuales y formación que sigan a Francesc Sainz Bermejo y su Estructuras basales y multiplicidad del self en la salud y la psicopatología: 13 (Pensamiento Relacional). No encaja con quien busque autoayuda breve o ficción clínica, porque propone un marco teórico sobre estructuras basales y multiplicidad del self.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 356 páginas de contenido sobre psicología, una extensión que permite trabajar el texto por apartados y volver a sus conceptos durante el estudio. La edición física facilita las anotaciones y la consulta de pasajes relacionados.",
+      "texto": "Está disponible únicamente en Tapa blanda, con 356 páginas en la edición de Agora Relacional, S.l. Ese desarrollo extenso pide una lectura con notas y marca páginas, más cómoda en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia, ambos pertenecen al ámbito clínico, pero Estructuras basales y multiplicidad del self en la salud y la psicopatología: 13 (Pensamiento Relacional) aborda teoría del self, no un trastorno concreto. Frente a A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), el segundo se centra en violencia vicaria, mientras el primero es más estructural y transversal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388501142",
+        "isbn-9788425455070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f09e0a9d06029622",
-  "origen": "chatgpt-web"
+  "fuente_hash": "947f0db2f1fe9975",
+  "origen": "meta-web"
 }

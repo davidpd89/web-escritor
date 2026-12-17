@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788431341657",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sistemas normativos de prensa: Valores y modelos mediáticos: de la imprenta al algoritmo (Apuntes) se dirige a lectores adultos interesados en el estudio de los medios de comunicación. Su enfoque sobre normas, valores y modelos de prensa encaja con una lectura académica. No responde a la búsqueda de una narración de ficción ni de una historia personal.",
+      "texto": "Para quien estudia Sistemas normativos de prensa: Valores y modelos mediáticos: de la imprenta al algoritmo (Apuntes), de Marta Martín Llaguno, Manuel Martín Algarra, Esteban López-Escobar Fernández. Con 148 páginas en tapa blanda, encaja con trabajo de clase sobre prensa; no con quien busca reportaje periodístico o manual técnico de otra área.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sistemas normativos de prensa: Valores y modelos mediáticos: de la imprenta al algoritmo (Apuntes) está editado en tapa blanda. Sus 148 páginas permiten trabajar con un ejemplar físico, consultar apartados y realizar anotaciones durante el estudio. La edición en castellano pertenece a Ediciones Universidad de Navarra, S.a.",
+      "texto": "Solo se ofrece en Tapa blanda. Son 148 páginas editadas por Ediciones Universidad de Navarra, S.a. el 2026-08-28, un formato manejable para tomar apuntes y anotar en márgenes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si se compara con (ADGD352PO) Transformación digital de la empresa, ambos tratan la transformación digital pero este libro la enfoca desde la prensa y los valores mediáticos. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), coincide en ser material de estudio en castellano y se separa por ámbito: modelos mediáticos frente a sistema fiscal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a751a97fa4e6b28",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c0567ef2b85c6ba1",
+  "origen": "meta-web"
 }

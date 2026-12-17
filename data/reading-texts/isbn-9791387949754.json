@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los cazamisterios 11 - El caso de la fiesta de disfraces (Jóvenes lectores) encaja con el público infantil y juvenil que busca aventuras y misterios. Sus 128 páginas presentan una extensión relativamente breve para lectores que prefieren historias de este género. No está orientado a quienes buscan una novela adulta o una lectura de divulgación.",
+      "texto": "Para lectores de Alfaguara que siguen a Patricia García-Rojo y la serie Los cazamisterios, en este caso el n.º 11 con fiesta de disfraces. No encaja con quien busca misterio adulto, porque la editorial lo incluye en infantil y juvenil y tiene 128 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Alfaguara en castellano. Sus 128 páginas permiten llevar el libro en una mochila y leerlo en papel durante los desplazamientos o en casa. Es una opción física para quienes prefieren pasar páginas y conservar los libros de sus colecciones infantiles.",
+      "texto": "Los cazamisterios 11 - El caso de la fiesta de disfraces (Jóvenes lectores), de Patricia García-Rojo, en tapa blanda de Alfaguara, consta de 128 páginas y resulta ligero para mochila y lectura en el colegio. Al ser edición corta dentro de infantil y juvenil, el papel facilita pasar páginas, compartirlo y releer el caso sin depender de batería.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formato_edicion",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Cazamisterios de leyendas 3 - Los vampiros de Transilvania (Jóvenes lectores) comparte autora y colección de misterio, pero cambia leyendas por fiesta. Frente a Los cazamisterios 12 - El caso de la misión en la Luna mantiene hermanos Misterio y estructura de caso, variando solo el escenario de la investigación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387741334",
+        "isbn-9791387949617",
+        "isbn-9791387949778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "749f0236399e2863",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be009d4fcc0402ce",
+  "origen": "meta-web"
 }

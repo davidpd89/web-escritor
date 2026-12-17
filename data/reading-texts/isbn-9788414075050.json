@@ -4,32 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una enciclopedia de seres mágicos sobre sirenas, quimeras, grifo y Esfinge, con el foco en híbridos y metamorfosis. No encaja con quien busca una novela seguida, porque consta de 63 páginas y la editorial la incluye en fantasía, infantil como guía de consulta mitológica.",
+      "texto": "Las sirenas y otras quimeras (Enciclopedia de seres mágicos) se dirige a lectores infantiles interesados en la mitología y las criaturas que combinan rasgos de distintos seres. Su carácter enciclopédico responde a la curiosidad por los seres fantásticos antes que a la búsqueda de una novela de aventuras.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura con 63 páginas de Las sirenas y otras quimeras (Enciclopedia de seres mágicos) de Cécile Roumiguière. La tapa dura protege mejor el uso repetido y la lectura compartida, y sostiene las páginas ilustradas de la enciclopedia.",
+      "texto": "Sus 63 páginas en tapa dura forman un volumen de consulta breve con una cubierta resistente al uso repetido. Esta encuadernación favorece la conservación del libro cuando se utiliza para volver a consultar las distintas criaturas mitológicas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Agua (Todo lo que me rodea), de Cécile Roumiguière y con Tierra (Todo lo que me rodea), de Cécile Roumiguière, las tres firmadas por Cécile Roumiguière. Mientras Las sirenas y otras quimeras se centra en seres híbridos de la mitología antigua, Agua y Tierra abordan elementos del entorno como guía, manteniendo el formato de divulgación breve.",
+      "texto": "Agua (Todo lo que me rodea) y Tierra (Todo lo que me rodea) comparten autora con Las sirenas y otras quimeras (Enciclopedia de seres mágicos). Mientras aquellos títulos se centran en elementos del entorno natural, este volumen de Cécile Roumiguière aborda criaturas imaginarias vinculadas a la tradición mitológica.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399153347",
@@ -39,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c3071173f06189a",
-  "origen": "meta-web"
+  "fuente_hash": "7bceee386ec154d9",
+  "origen": "chatgpt-web"
 }

@@ -1,51 +1,54 @@
 {
   "id": "isbn-9791370384142",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes, estudiantes de educación y lectores interesados en la inclusión de personas en situaciones de vulnerabilidad. Su orientación hacia los problemas sociales y las respuestas educativas se distancia de una lectura recreativa o de una obra de ficción juvenil.",
+      "texto": "Encaja con quien estudia o trabaja en educación e inclusión en contextos de vulnerabilidad y busca desafíos sociales y estrategias transformadoras; quien busca una novela o una lectura ligera no encuentra aquí esa propuesta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la relación entre las circunstancias de vulnerabilidad social y la inclusión educativa. La autoría colectiva enmarca una reflexión sobre los obstáculos sociales que afectan a la educación y las estrategias orientadas a transformar esas situaciones.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura formativa sobre educación e inclusión en contextos de vulnerabilidad, centrada en desafíos sociales y estrategias transformadoras. Por título y autoría colectiva de Remedios Aguilar-Moya, Juan Antonio Giménez-Beut y otros autores, avanza con enfoque de trabajo aplicado y reflexión compartida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tirant Humanidades publica este ensayo en tapa blanda y con 232 páginas. El formato físico permite subrayar conceptos sobre inclusión educativa, incorporar notas marginales y recuperar fragmentos para preparar trabajos académicos o reflexiones profesionales.",
+      "texto": "Solo está en Tapa blanda, con 232 páginas en edición de Tirant Humanidades publicada el 25 de noviembre de 2026. Con ese volumen en castellano se subraya, se abre en mesa y se traslada a clase o a reuniones sin peso extra; al haber un único formato, la decisión es de uso, no de contenido.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) el planteamiento reflexivo propio del ensayo. La diferencia reside en su objeto de estudio: frente a las cuestiones filosóficas de Alejandro Llano Cifuentes, esta obra colectiva aborda la educación y la inclusión ante situaciones de vulnerabilidad.",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) y #Sistema fiscal español II_2026: Impuesto sobre Sociedades. Tributación de no residentes. Imposición indirecta. Otros impuestos (ECONOMIA Y EMPRESA), dedicados a fiscalidad, este libro de Remedios Aguilar-Moya, Juan Antonio Giménez-Beut y otros autores cambia de ámbito hacia educación e inclusión; coincide en formato de manual, difiere en tema y lector al que se dirige.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9788434440869",
+        "isbn-9788434440845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be8dbc5cbbefc096",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bb334bfc8cedc25a",
+  "origen": "meta-web"
 }

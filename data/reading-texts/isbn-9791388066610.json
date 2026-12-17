@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía y relatos en castellano y quiere un libro breve de José Iglesias Benitez; El libro de los retablos. 2ª Edición tiene 170 páginas. No encaja con quien busca novela histórica, misterio o ciencia ficción, porque la editorial lo incluye en poesía y relatos.",
+      "texto": "Está destinado a lectores interesados en la poesía y las formas literarias breves. Su planteamiento se diferencia del de una novela convencional para quienes prefieren seguir una trama narrativa prolongada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda tiene 170 páginas y permite alternar sesiones de lectura con consultas puntuales. El soporte impreso facilita señalar pasajes y regresar a determinados textos durante la relectura.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, que es la edición de Liber Factory de El libro de los retablos. 2ª Edición con 170 páginas. Ese formato resulta manejable para leer y anotar poemas y relatos breves y funciona como regalo sin ocupar mucho espacio.",
+      "modulo": "lecturas_afines",
+      "texto": "El libro de los retablos. 2ª Edición comparte el interés por la expresión poética con 100 poemas para matar el tiempo y 12 sones para 12 poetas. La obra de José Iglesias Benitez también se vincula con los relatos, mientras que los otros títulos presentan propuestas centradas expresamente en la poesía.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14346bf662e9ccc7",
-  "origen": "meta-web"
+  "fuente_hash": "98123e5a7b60764f",
+  "origen": "chatgpt-web"
 }

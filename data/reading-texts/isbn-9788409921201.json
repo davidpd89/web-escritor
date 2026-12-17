@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788409921201",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AFASIA: Fundamentos históricos, neurobiológicos y evolución clínica del lenguaje se dirige a lectores interesados en la relación entre cerebro, lenguaje y psicología desde una perspectiva científica. Su enfoque histórico y clínico lo diferencia de los libros de divulgación general sobre bienestar o desarrollo personal.",
+      "texto": "Encaja con quien necesita fundamentos históricos, neurobiológicos y evolución clínica del lenguaje para estudio o trabajo clínico. AFASIA: Fundamentos históricos, neurobiológicos y evolución clínica del lenguaje, de Ernesto Luis García y García, con 309 páginas en tapa blanda, resulta denso para quien busca una lectura breve sin base técnica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "AFASIA: Fundamentos históricos, neurobiológicos y evolución clínica del lenguaje está publicado en tapa blanda, con 309 páginas en castellano. La edición impresa permite consultar apartados sobre los fundamentos históricos, la neurobiología y la evolución clínica del lenguaje, así como regresar a ellos durante el estudio.",
+      "texto": "En Tapa blanda, las 309 páginas se manejan bien para subrayar y llevar a clase. En Kindle, el mismo contenido de Elbg@editores se lleva entero en el móvil para consultas rápidas fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se complementa directamente con AFASIA .VOLUMEN II: Dimensión psicológica, familiar, social y rehabilitadora, de Ernesto Luis García y García, del mismo autor. Este primer volumen cubre fundamentos históricos, neurobiológicos y evolución clínica; el segundo amplía la dimensión psicológica, familiar, social y rehabilitadora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409921904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0e970600d8c4425",
-  "origen": "chatgpt-web"
+  "fuente_hash": "772ee03ae68d662c",
+  "origen": "meta-web"
 }

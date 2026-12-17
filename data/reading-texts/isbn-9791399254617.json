@@ -4,46 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia política y su representación mediante el cómic. Su tratamiento de la violencia ideológica y los movimientos de resistencia se aleja de las historias juveniles centradas en conflictos personales o aventuras ficticias.",
+      "texto": "Encaja con lectores jóvenes curiosos por el pasado político del siglo pasado y por las protestas callejeras contra la extrema derecha. El contenido trata violencia, marchas y represión, así que puede resultar duro para quien busque ficción ligera. Tampoco encaja con quien espere una novela juvenil de aventuras.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una crónica dibujada sobre dos fuerzas enfrentadas: el fascismo y la resistencia antifascista. El recorrido va de Italia tras la Gran Guerra a Alemania, España y Estados Unidos, con paradas en distintos momentos del siglo pasado. El foco está en cómo se organizó cada bando y en qué dejó cada choque.",
       "evidencias": [
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Gord Hill utiliza las viñetas para abordar la evolución histórica del fascismo y la oposición antifascista. La lectura combina acontecimientos políticos y movimientos sociales dentro de una estructura gráfica de carácter documental.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 168 páginas de contenido gráfico e histórico. Incorpora 36 páginas adicionales respecto a la edición anterior, por lo que resulta relevante para quienes buscan la versión ampliada de la obra.",
+      "texto": "La edición en tapa blanda se maneja bien para 168 páginas con dibujos, tanto en casa como fuera. El tamaño invita a leer por tramos y a volver atrás para revisar una viñeta. El papel aguanta la relectura sin complicar el transporte.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La escritora invisible comparte espacio entre las lecturas juveniles con 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya. Frente al aprendizaje personal anunciado en ese título, Gord Hill aborda acontecimientos históricos y formas de resistencia política mediante viñetas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9788408246176"
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d6b9d9cf1f73885",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2a30f473daac8bca",
+  "origen": "meta-web"
 }

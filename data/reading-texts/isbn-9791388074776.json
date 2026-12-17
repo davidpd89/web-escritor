@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ESTHER Y SU MUNDO vol. 10 Serie Turquesa está dirigido a lectores de cómic que buscan historias vinculadas al romance. Su identificación como volumen 10 puede resultar menos adecuada para quien prefiera comenzar una colección por el primer número o busque una novela escrita únicamente en prosa.",
+      "texto": "Encaja con lectores juveniles que siguen el cómic romántico de Esther y quieren continuar la Serie Turquesa. No encaja con quien busque empezar desde cero sin conocer los volúmenes anteriores ni con quien busque prosa narrativa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ESTHER Y SU MUNDO vol. 10 Serie Turquesa se presenta en tapa dura, con 192 páginas en castellano. Es una edición física pensada para conservar el volumen en una colección, consultar sus páginas y mantenerlo junto a otros tomos; la encuadernación rígida también resulta práctica para regalar.",
+      "texto": "Solo está disponible en tapa dura, un formato que protege sus 192 páginas de cómic y se conserva bien en colección. La encuadernación rígida facilita la lectura de las páginas ilustradas y el regalo a quien colecciona la serie.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Continúa directamente a ESTHER Y SU MUNDO vol. 9: Serie Turquesa, del mismo autor, Philip Douglas, por lo que conviene leer ese volumen antes para seguir la historia. Frente a A Business Proposal nº 08: 8 (Manhwa), comparte el romance en formato de cómic, pero pertenece a otra serie, con otros personajes y otra tradición gráfica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388074127",
+        "isbn-9791387781552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c05fe4d2049a8574",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8e1c5443641c0d3b",
+  "origen": "meta-web"
 }

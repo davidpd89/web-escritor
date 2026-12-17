@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el aprovechamiento de plantas silvestres, la alimentación estacional y las tradiciones relacionadas con el bienestar. Su combinación de botánica, recetas y creencias populares lo diferencia de un recetario exclusivamente culinario o un manual de tratamiento médico.",
+      "texto": "Está dirigido a lectores adultos interesados en las plantas medicinales, la alimentación estacional y las costumbres relacionadas con el bienestar. Encaja menos con quienes buscan exclusivamente un recetario de cocina o un manual de farmacología clínica.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne remedios tradicionales, recetas estacionales, curiosidades sobre las plantas y relatos vinculados a sus usos históricos. La organización por estaciones permite relacionar los recursos naturales de cada época del año con las prácticas de autocuidado. Combina conocimientos populares con explicaciones de carácter científico.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "contenido_y_uso",
-      "texto": "El contenido se organiza según las estaciones del año e incluye recetas de temporada, remedios tradicionales y curiosidades botánicas. Begoña Imaz Fernández de Trocóniz aborda plantas como el abedul, el hipérico y la malva, relacionando sus usos populares con el conocimiento científico sobre sus propiedades.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Arcopress consta de 272 páginas en tapa blanda. Su presentación en papel permite conservar el volumen como libro de consulta y recuperar las recetas o los contenidos botánicos correspondientes a cada estación.",
+      "texto": "La edición en tapa blanda contiene 272 páginas y permite alternar la lectura continuada con consultas puntuales. El soporte físico facilita marcar recetas y recuperar los apartados correspondientes a cada estación.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con 365 desayunos o meriendas saludables, de Inma Clemente Alarcón, en el interés por la alimentación vinculada al bienestar. El título de Inma Clemente Alarcón delimita su contenido a determinadas comidas, mientras que Begoña Imaz Fernández de Trocóniz incorpora también botánica, tradiciones y remedios naturales.",
+      "texto": "Comparte con 100 alimentos para mantenerse joven: 100 remedios para detener la edad (VIVIR MEJOR) el interés por la relación entre alimentación y bienestar, aunque incorpora también tradiciones botánicas y una organización estacional. Frente a 365 desayunos o meriendas saludables, amplía el enfoque más allá de la preparación de comidas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788425340796",
         "isbn-9788409945016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7bf14c78870cbe7",
+  "fuente_hash": "65dd9a7c6837ee8f",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer la historia local de Hondarribia a través de imágenes y memoria de lugares desaparecidos. No encaja con quien busca una novela o una guía de viaje actual.",
+      "texto": "Para quien sigue la colección de memoria local y quiere ver Hondarribia desaparecida, de Pedro Barruso Barés, con enfoque en tiempo libre e historia. No encaja con quien busque novela o guía de viaje actual.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 181 páginas de Hondarribia desaparecida resisten bien la consulta repetida y lucen como regalo de sobremesa. Al ser el único formato disponible, es la opción para lectura pausada de fotografías y textos históricos.",
+      "texto": "Hondarribia desaparecida, de Pedro Barruso Barés, solo está en Tapa dura · Editorial Efadós, con 181 páginas en castellano. La tapa dura protege mejor las páginas con fotos antiguas y aguanta la consulta en mesa y el préstamo entre familiares. Es el formato que usa la colección para archivo local.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Eibar desaparecida, de Josean Blanco comparte la misma colección y el mismo planteamiento de memoria local, pero cambia la ciudad, Hondarribia frente a Eibar. Respecto a Historia de la moda: Desde Egipto hasta nuestros días (SIN COLECCION), de Bronwyn Cosgrave, ambos trabajan desde historia y arte, uno desde un municipio y otro desde la evolución del vestir.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9791388489006",
+        "isbn-9788425220647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ef4c0f8c41b7a6b",
+  "fuente_hash": "0b8599f83ca784b2",
   "origen": "meta-web"
 }

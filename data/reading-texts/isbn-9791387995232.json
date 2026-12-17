@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9791387995232",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca un libro sobre ilustradores firmado por Guillem Medina y Nuria Simon. Sus 304 páginas lo alejan de una consulta breve o de una lectura infantil centrada en una historia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa dura, con 304 páginas. Ese formato conviene para conservarlo y consultarlo en casa; no consta una opción en tapa blanda, Kindle o audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Abrazar al monstruo. (Blow Up), de Alberto Barreiro, por su proximidad en el catálogo, aunque este libro se anuncia desde su título como una selección de ilustradores. También se diferencia de Al modo de Narciso. Especulaciones estéticas, de Jorge Brioso, cuyo título apunta a la especulación estética y no a un repertorio de ilustradores.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387960407",
+        "isbn-9781961722149"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "faf361bd8823333d",
+  "origen": "meta-web"
+}

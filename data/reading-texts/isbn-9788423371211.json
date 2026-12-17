@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La jardinera se dirige a lectores adultos de novela negra interesados en el suspense, las desapariciones y los conflictos relacionados con la violencia contra las mujeres. Minyoung Kang parte de una tienda de plantas en Seúl y de una protagonista vinculada a la justicia por sus propios medios. Su temática se aleja del misterio ligero y de las investigaciones planteadas como simples acertijos.",
+      "texto": "Encaja con lectores de novela negra que disfrutan del suspense con protagonistas femeninas y secretos en un barrio. No encaja con quien busca una historia ligera o un relato costumbrista, porque La jardinera gira en torno a mujeres heridas y hombres que desaparecen.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,40 +14,41 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La jardinera combina suspense y novela negra mediante una protagonista que regenta un establecimiento de plantas en un barrio de Seúl. La historia relaciona a mujeres que han sufrido daños con desapariciones masculinas y una forma de justicia ejercida fuera de los cauces habituales. La aparente tranquilidad del negocio contrasta con el conflicto criminal.",
+      "texto": "La jardinera propone una lectura de misterio y thriller con suspense coreano, centrada en Yoohee y en su comercio de plantas en un barrio pequeño de Seúl. El contraste entre ese espacio ordenado y apacible y lo que oculta sostiene la intriga.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La jardinera se ofrece en tapa blanda y Kindle. La edición de Ediciones Destino reúne 232 páginas en rústica con solapas, un volumen manejable para leer y conservar en papel. La versión Kindle permite llevar la novela en el móvil o en un lector electrónico, sin depender del ejemplar físico.",
+      "texto": "En tapa blanda, sus 232 páginas se llevan con facilidad y se leen bien de una tirada o por capítulos. En Kindle, el mismo texto se lleva entero en el móvil, una opción práctica para avanzar en la intriga en trayectos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La jardinera y El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparten el interés por los hechos criminales y el misterio. Minyoung Kang sitúa el conflicto en torno a una jardinera justiciera y varias desapariciones, mientras que Agatha Christie plantea una investigación detectivesca centrada en resolver un enigma. La diferencia está en el tipo de conflicto y en la forma de abordar el crimen.",
+      "texto": "Frente a El asesinato de Roger Ackroyd, de Agatha Christie, que se centra en la investigación detectivesca clásica, La jardinera es un suspense contemporáneo de Minyoung Kang ambientado en Seúl. Frente a El enigmático míster Quin, de Agatha Christie, que reúne doce relatos, la novela de Kang desarrolla una sola trama con Yoohee y su tienda de plantas.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788467083934"
+        "isbn-9788467083934",
+        "isbn-9788408331520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b73f50a8feae85c7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "37cc08c11b1fd53f",
+  "origen": "meta-web"
 }

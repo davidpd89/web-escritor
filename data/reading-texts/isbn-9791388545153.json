@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles de manga que disfrutan de las aventuras ninja, las rivalidades y los conflictos de lealtad. La presencia de enfrentamientos anteriores y relaciones ya establecidas entre los personajes lo aleja de quienes buscan una historia independiente.",
+      "texto": "Encaja con lectores que siguen a Masashi Kishimoto y a Boruto: Two Blue Vortex nº 07: 7 (Manga Shonen) y quieren saber qué pasa tras derrotar a Matsuri y Ryû. No encaja con quien busca una historia autoconclusiva sin ninjas ni Villa de la Hoja, porque todo gira en torno a la caza de aliados de Boruto y a la misión que Koji Kashin propone a Inojin.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una entrega de manga fantástico que combina acción ninja, persecución y conflictos entre aliados; el título lo identifica como el n.º 07. La tensión narrativa depende tanto de las misiones de los personajes como de sus decisiones ante las sospechas que se extienden por la Villa de la Hoja.",
+      "texto": "Es un manga shonen de 176 páginas editado por Planeta Cómic en tapa blanda, con aire de aventuras y fantasía juvenil. El relato alterna el regreso de Konohamaru y sus compañeros a la Villa con el fortalecimiento de la relación entre Sarada y Sumire, y con el intento de Koji Kashin de contactar con Inojin mientras crecen las sospechas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 176 páginas de manga en castellano. Su extensión facilita transportarla y leerla en distintas sesiones, mientras que el formato físico permite incorporarla a una colección de volúmenes numerados.",
+      "texto": "Solo está en Tapa blanda en los datos manejados. Con 176 páginas, es un tomo manejable para llevar y leer seguido, de Planeta Cómic, con el formato habitual del manga shonen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Boruto: Two Blue Vortex nº 06: 6 (Manga Shonen) pertenece a la misma serie numerada y comparte autoría con esta entrega. También guarda relación con Naruto Jump Remix nº 17/24 (Manga Shonen), aunque aquel volumen aborda la amenaza de una organización criminal y este se centra en la persecución de los aliados de Boruto.",
+      "texto": "Frente a Naruto Jump Remix nº 13/24 (Manga Shonen), que comparte autor Masashi Kishimoto, este volumen avanza la serie Boruto: Two Blue Vortex nº 07: 7 (Manga Shonen) en lugar de recapitular Naruto. Con Naruto Jump Remix nº 16/24 (Manga Shonen), ambos trabajan con Konoha en crisis, pero aquí el foco es la caza de aliados y la misión de Koji Kashin.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -40,13 +42,13 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411614627",
-        "isbn-9791388101892"
+        "isbn-9788411614559",
+        "isbn-9788411614610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "196f9fbf965b51dc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,52 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa romántica contemporánea que buscan una novela extensa, de 448 páginas. Su propuesta se dirige al público interesado en la ficción sentimental antes que a quienes prefieren aventuras fantásticas o investigaciones criminales.",
+      "texto": "Encaja con lectores de Romance que siguen a María Martínez y buscan narrativa contemporánea en castellano, como propone Lo que la nieve susurra al caer: Edición limitada a precio especial (Colección Especial). Con 448 páginas de historia sentimental, no encaja con quien busca no ficción histórica o manual práctico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, con encuadernación de bolsillo en tapa blanda. La edición de julio de 2026 contiene 448 páginas en castellano y se distingue por presentar la novela en un formato físico compacto.",
+      "texto": "Es la edición limitada a precio especial dentro de la Colección Especial, en libro de bolsillo de Booket. Consta de 448 páginas con fecha de publicación 2026-07-01. El propio título la identifica como edición limitada.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "formato_edicion",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato de bolsillo en tapa blanda facilita el transporte de una novela de 448 páginas. Está orientado a quienes prefieren continuar la lectura en papel durante los desplazamientos o repartirla entre distintas sesiones fuera de casa.",
+      "texto": "Consta solo en Tapa blanda entre los formatos disponibles. Con 448 páginas, el bolsillo permite lectura en transporte y préstamo. La edición es de Booket en castellano.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Cuando no queden más estrellas que contar. Edición especial con cantos decorados, aunque esta última incorpora un acabado ornamental frente al formato de bolsillo. También se diferencia de 24 historias para enamorarte en navidad: Relatos navideños por desarrollar su propuesta romántica en una novela en lugar de una colección de relatos.",
+      "texto": "Con Cuando no queden más estrellas que contar. Edición especial con cantos decorados, de María Martínez, comparte autora y tono romántico, aunque aquella edición destaca por los cantos decorados y esta por la Colección Especial. Frente a Mensajes en tazas de café (Ficción), de María Martínez, mantiene autora y registro contemporáneo, pero varía escenario y planteamiento.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "edicion",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788408327042",
-        "isbn-9788409929177"
+        "isbn-9788408326519"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "57f6b644ee5e9edc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

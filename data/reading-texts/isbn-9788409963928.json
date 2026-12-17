@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en profundizar en la semiología mediante una obra de carácter ensayístico. Por su temática y sus 415 páginas, se aparta de la lectura recreativa de ficción y de los textos infantiles.",
+      "texto": "Encaja con quien quiere un ensayo extenso sobre semiología firmado por Dr. Salvatore Giardullo. No encaja con quien busca ficción ligera, porque consta de 415 páginas y la editorial lo incluye en ensayo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda reúne 415 páginas en castellano. Esta presentación permite utilizar marcadores, incorporar anotaciones en los márgenes y consultar distintos pasajes durante sesiones de lectura o estudio.",
+      "texto": "Solo consta en tapa blanda en Salvatore Giardullo Ediciones, con 415 páginas que piden lectura con marca y notas al margen. Al ser el único formato disponible, es el que sostiene la consulta continuada de La Semiología.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) el carácter especializado de su materia. La Semiología centra su atención en una disciplina distinta de la metafísica y la filosofía del lenguaje que identifican al otro título.",
+      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, ambos constan como ensayo en castellano según editorial. La Semiología aporta 415 páginas en tapa blanda de Salvatore Giardullo Ediciones y el otro aborda historia de México, con distinta autoría y objeto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo",
+        "editorial",
+        "formato_edicion",
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aba4e1da323d63b1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

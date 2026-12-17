@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Planeta forajido (Runas), de M. R. Carey, encaja con lectores de narrativa contemporánea y relatos que buscan una novela en tapa blanda de 464 páginas. No encaja con quien busque un manual práctico o un ensayo breve, por extensión y por el sello Runas.",
+      "texto": "Encaja con quien busca aventuras y ciencia ficción firmada por M. R. Carey. No encaja con quien quiere solo narrativa contemporánea o ensayo sin elementos de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es tapa blanda de Alianza Editorial, con 464 páginas dentro del sello Runas, cómoda para anotar y retomar. En Kindle las mismas 464 páginas pesan poco y se llevan completas en el móvil, lo que ayuda si lees narrativa contemporánea y relatos fuera de casa.",
+      "texto": "Planeta forajido (Runas) está en Tapa blanda y Kindle. Con 464 páginas, la blanda de Alianza Editorial funciona para lectura seguida en casa y el Kindle para llevar las 464 páginas en el móvil y retomar en trayectos.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics) comparte la aventura de exploración en entornos hostiles, pero desde el clásico de Jules Verne y sin el marco de ciencia ficción actual de M. R. Carey. Adria y la esfera en el espejo (La trilogía de las esferas) también propone aventura con esferas y mundos, en formato de trilogía juvenil, mientras Planeta forajido (Runas) es una novela autoconclusiva de 464 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "afines_catalogo",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "categorias",
-        "edicion"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "638c1db24cd655fe",
+  "fuente_hash": "bd154e4b11a6a2a9",
   "origen": "meta-web"
 }

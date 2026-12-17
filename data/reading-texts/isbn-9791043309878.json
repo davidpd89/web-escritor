@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Capitán Tsubasa, 3 (Shônen - Captain Tsubasa), de Yoichi Takahashi, se dirige al público infantil y juvenil interesado en el cómic y la novela gráfica. Sus 192 páginas se ajustan menos a quienes buscan narrativa escrita exclusivamente en prosa o lecturas para adultos.",
+      "texto": "Encaja con lectores de cómic y novela gráfica infantil que siguen series de deporte; el título lo identifica como el n.º 3 y Capitán Tsubasa, 3 (Shônen - Captain Tsubasa), de Yoichi Takahashi, tiene 192 páginas. No encaja con quien busca novela sin imágenes o evita el fútbol como tema central.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Capitán Tsubasa, 3 (Shônen - Captain Tsubasa) tiene una edición en tapa blanda de 192 páginas, publicada en castellano por Pika Ediciones. La cubierta flexible facilita transportarlo y guardarlo junto a otros tomos de una colección de cómics.",
+      "texto": "Solo consta en Tapa blanda; Capitán Tsubasa, 3 (Shônen - Captain Tsubasa) tiene 192 páginas y la blanda pesa poco y resulta manejable para lectura continuada. No hay versión en dura, Kindle o audiolibro para esta entrega.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capitán Tsubasa, 3 (Shônen - Captain Tsubasa) se compara directamente con Capitán Tsubasa, 4 (Shônen - Captain Tsubasa), también de Yoichi Takahashi. Comparten autor y denominación de colección, pero el título identifica al primero con el número 3 y al segundo con el 4.",
+      "texto": "Dentro del catálogo se compara con Capitán Tsubasa, 4 (Shônen - Captain Tsubasa) y con Capitán Tsubasa, 1 (Shônen - Captain Tsubasa), ambos de Yoichi Takahashi. Capitán Tsubasa, 3 (Shônen - Captain Tsubasa), de Yoichi Takahashi, comparte con ellos autoría, tema de fútbol y tono shonen, con 192 páginas en tapa blanda para público infantil, y cambia solo en el punto de la serie que ocupa.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791043309885"
+        "isbn-9791043309885",
+        "isbn-9791043309731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e33ff952c1210eb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b16d5495dd1466b7",
+  "origen": "meta-web"
 }

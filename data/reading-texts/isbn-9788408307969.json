@@ -4,43 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Andrea Longarela y busca romance contemporáneo en edición de bolsillo de 448 páginas. No encaja con quien quiere novela histórica, thriller o un relato corto sin trama sentimental central.",
+      "texto": "Encaja con lectores de Romance que siguen a Andrea Longarela y buscan novela contemporánea en formato de bolsillo. No encaja con quien espere ensayo histórico o manual, porque la obra se inscribe en narrativa romántica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición limitada a precio especial de la Colección Especial, en libro de bolsillo de Booket, publicada el 2025-08-27. Consta de 448 páginas, formato habitual de Booket para llevar y releer, distinto de otras ediciones en tapa dura o cartoné que pueda tener la autora.",
+      "texto": "Esta edición es de Booket, en libro de bolsillo, presentada como Edición limitada a precio especial dentro de Colección Especial. Consta de 448 páginas y fecha de publicación editorial de 27 de agosto de 2025.",
       "evidencias": [
-        "titulo",
         "edicion",
         "editorial",
+        "numero_paginas",
         "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Juliette y las canciones perdidas: Edición limitada a precio especial (Colección Especial) está en Tapa blanda como libro de bolsillo de Booket. Con 448 páginas, cabe en bolso y deja subrayar sin miedo, y al ser de bolsillo ocupa menos que una tapa dura para lectura en trayectos.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda dentro de la Colección Especial, libro de bolsillo de Booket con 448 páginas para Juliette y las canciones perdidas: Edición limitada a precio especial (Colección Especial) de Andrea Longarela, publicada el 2025-08-27. Ese bolsillo ocupa poco en bolso y resiste el traqueteo del transporte público, con lomo flexible para lectura prolongada. Al ser edición limitada de Booket, mantiene el texto completo de 448 páginas sin el volumen de una cartoné.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y registro con El color de las cosas invisibles (Novela) y con El faro de los amores dormidos (Novela), ambos de Andrea Longarela. Mantiene el mismo universo romántico contemporáneo, con distinta historia y personajes que Juliette y las canciones perdidas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408305996",
+        "isbn-9788408287599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1168dff16f76c4e",
+  "fuente_hash": "f796f274f58e52d9",
   "origen": "meta-web"
 }

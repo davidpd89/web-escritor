@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La estación de la calle Perdido (Bas-Lag 1) (Nova) se dirige a lectores de fantasía y aventuras que buscan una novela extensa. Sus 824 páginas requieren más tiempo de lectura que una obra breve, por lo que encaja menos con quienes prefieren historias cortas o géneros alejados de la fantasía.",
+      "texto": "La estación de la calle Perdido (Bas-Lag 1) (Nova), de China Miéville, encaja con lectores que buscan fantasía y ciencia ficción de mundo denso y extenso. No encaja con quien quiere una lectura corta o autoconclusiva ligera, porque son 824 páginas que la editorial sitúa en aventuras, ensayo y fantasía.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La estación de la calle Perdido (Bas-Lag 1) (Nova) está disponible en tapa blanda, con 824 páginas en castellano. Es una edición física que permite avanzar por una lectura extensa y conservar el volumen en papel, aunque su tamaño puede resultar menos práctico para transportarlo a diario.",
+      "texto": "Está en Tapa blanda y en Kindle. En Tapa blanda sus 824 páginas de Nova sostienen mejor la relectura y el marcado; en Kindle se lleva entero en el móvil y facilita continuar una novela larga sin cargar peso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación natural es La cicatriz (Bas-Lag 2) (Nova), de China Miéville, segundo volumen de la misma trilogía Bas-Lag, que continúa el mundo iniciado en La estación de la calle Perdido (Bas-Lag 1) (Nova) con otro arco. Frente a Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., la diferencia está en la autoría y el punto de entrada: una trilogía ajena frente a la trilogía Bas-Lag de China Miéville.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419260741",
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4de1ed7baf80e2f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4c30f321bd6c2db",
+  "origen": "meta-web"
 }

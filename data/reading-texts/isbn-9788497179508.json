@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788497179508",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre encuentros y desencuentros: Un acercamiento sociocrítico a El canto del gallo. Poelectrones de Jesús Arellano (Monografías) se orienta a lectores de crítica literaria interesados en el análisis sociocrítico. Su carácter monográfico y académico lo diferencia de una recopilación poética destinada a la lectura recreativa.",
+      "texto": "Encaja con lectores de ensayo literario que investigan a Jesús Arellano y su libro El canto del gallo, desde una mirada sociocrítica firmada por Blanca Aurora Mondragón Espinoza e Ignacio Ballester Pardo. No encaja si busca novela, biografía o manual práctico de otra disciplina.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre encuentros y desencuentros: Un acercamiento sociocrítico a El canto del gallo. Poelectrones de Jesús Arellano (Monografías) se publica en tapa blanda, con 188 páginas. La edición física permite marcar pasajes y volver a ellos durante el estudio de la obra literaria; está editada por Publicaciones de la Universidad de Alicante.",
+      "texto": "Figura solo en Tapa blanda, con 188 páginas editadas por Publicaciones de la Universidad de Alicante. Esa extensión en rústica permite subrayado y trabajo académico continuado, sin alternativa en tapa dura o digital recogida aquí.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, que aborda gestión empresarial, Entre encuentros y desencuentros: Un acercamiento sociocrítico a El canto del gallo. Poelectrones de Jesús Arellano (Monografías) de Blanca Aurora Mondragón Espinoza, Ignacio Ballester Pardo propone análisis literario de Jesús Arellano. Con (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, la diferencia se mantiene: transformación digital en la empresa frente a lectura sociocrítica de El canto del gallo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6bc02ab29eda084",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a3fc3c6ba4375685",
+  "origen": "meta-web"
 }

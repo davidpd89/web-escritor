@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La medicina a través de los siglos: Las peores enfermedades y los tratamientos más espantosos. (ARTE Y CULTURA) se orienta a lectores interesados en la historia de la medicina, las enfermedades y sus tratamientos. Su temática histórica y científica se aleja de los manuales de medicina clínica actual y de la narrativa de ficción.",
+      "texto": "Es para quien quiere historia de la medicina centrada en enfermedades y tratamientos del pasado. No encaja con quien busca manual clínico actual, porque La medicina a través de los siglos: Las peores enfermedades y los tratamientos más espantosos. (ARTE Y CULTURA) figura en Historia y consta de 256 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de La medicina a través de los siglos: Las peores enfermedades y los tratamientos más espantosos. (ARTE Y CULTURA) contiene 256 páginas en castellano. La encuadernación rígida favorece su conservación en una biblioteca y resulta apropiada para consultar el volumen en papel o regalarlo.",
+      "texto": "La opción registrada es Tapa dura, con 256 páginas en edición de Librero IBP. Ese formato de La medicina a través de los siglos: Las peores enfermedades y los tratamientos más espantosos. (ARTE Y CULTURA) resiste el uso con imágenes y la consulta repetida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque histórico con Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años, de Jared Diamond, que también recorre historia y ciencia. Frente a Breve Historia de la alquimia: Desde el fuego sagrado a la ciencia moderna, de Luis Claret, uno trata medicina y el otro alquimia, pero ambos se encuadran en historia de la ciencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388387692",
+        "isbn-9788413055473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b0a07b76dbc9679",
-  "origen": "chatgpt-web"
+  "fuente_hash": "98a8d851c963cf03",
+  "origen": "meta-web"
 }

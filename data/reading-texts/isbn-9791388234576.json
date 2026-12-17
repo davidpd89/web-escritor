@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las personas que construyeron mi camino, de Agustín Torres Bas, encaja con lectores interesados en trayectorias personales vinculadas a la economía y la empresa. No encaja con quien busque una novela o un manual técnico, porque es un relato en primera persona de 116 páginas.",
+      "texto": "Encaja con quien quiere conocer el camino de Agustín Torres Bas a través de las personas que lo marcaron, con lectura de recuerdos y trayectoria vital. No encaja con quien busque un tratado de economía, porque el peso del libro está en lo biográfico aunque la editorial lo sitúe también en economía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 116 páginas que lo hacen ligero para llevar y leer fuera de casa. Ese formato facilita el préstamo y la anotación al ser un libro de uso personal.",
+      "texto": "La edición en tapa blanda de Las personas que construyeron mi camino, de Agustín Torres Bas, tiene 116 páginas en castellano de NPQ Editores, un volumen corto que se completa en pocas sesiones y se guarda en cualquier bolso o mochila. Ese tamaño encaja con una lectura seguida del relato biográfico, sin interrupciones por el peso o el volumen del libro. Al ser el único formato disponible, no hay que elegir entre tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Atrevi2: Emprendedores en primera persona, de Manuel Fernández, coincide en presentar experiencias emprendedoras contadas por sus protagonistas. Frente a Abrazo agricultor, de Yonathan Schaffer Almuna, este título pone el acento en las personas que han marcado un camino empresarial y no en el sector agrícola.",
+      "texto": "Se acerca a Atrevi2: Emprendedores en primera persona por narrar trayectorias en primera persona, aunque Las personas que construyeron mi camino pone el foco en quienes acompañaron al autor. Frente a Buffett: La construcción de un capitalista (IMPULSA), que reconstruye la vida de un inversor, este libro es más breve y más personal.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "titulo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788410908017",
-        "isbn-9789569986949"
+        "isbn-9789569986949",
+        "isbn-9788411005630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1408f81053ba1fb9",
+  "fuente_hash": "640b67b68533df06",
   "origen": "meta-web"
 }

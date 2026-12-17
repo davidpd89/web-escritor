@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras en novela juvenil que buscan a Andrea Serra en castellano con 464 páginas. No encaja con quien evita la fantasía juvenil o prefiere ensayo sin trama.",
+      "texto": "Encaja con lectores de Juvenil que siguen Romance y Ciencia ficción con desarrollo de 464 páginas. No encaja con quien busca relato infantil breve ni con quien quiere ensayo.",
       "evidencias": [
         "categorias",
-        "autores",
         "numero_paginas",
-        "titulo",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 464 páginas de Libellum Editorial de De este beso no beberás de Andrea Serra dan cuerpo para lectura continuada. En Kindle, las mismas 464 páginas en castellano se transportan sin peso y facilitan retomar la novela de fantasía y aventuras en cualquier momento.",
+      "texto": "Consta en Tapa blanda y Kindle, con 464 páginas en edición de Libellum Editorial en tapa blanda. La tapa blanda sirve para anotar y prestar; Kindle permite llevar las 464 páginas en el móvil y retomar la lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Al despertar, rompe el cascarón (Runas) comparte elemento de Ciencia ficción y destinatario juvenil, pero De este beso no beberás mantiene foco en Romance con autoría de Andrea Serra. Frente a Aunque se acabe el mundo, que parte de cúpula sobre la Tierra, difiere en planteamiento y tono dentro del mismo paraguas de fantasía juvenil.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "idioma",
-        "categorias"
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370093488",
+        "isbn-9788427255968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61ec7801173c0285",
+  "fuente_hash": "79e831d922c3615d",
   "origen": "meta-web"
 }

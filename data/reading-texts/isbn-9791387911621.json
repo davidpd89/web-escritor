@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan poesía de extensión reducida y sienten interés por la memoria como motivo literario. Se aleja de las preferencias de quienes buscan una narración extensa articulada mediante acontecimientos y personajes.",
+      "texto": "El jardín de la memoria: 100 (Daraxa), de Mercedes Maroto Márquez, encaja con quien lee poesía y prefiere un libro breve, de 67 páginas. No encaja con quien busque narrativa o un libro extenso para varias semanas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 67 páginas, la edición en tapa blanda ocupa poco espacio y facilita su transporte. Su extensión permite dedicar sesiones breves a la lectura poética y regresar al volumen con comodidad.",
-      "evidencias": [
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda. Con 67 páginas, es un formato ligero para llevar el libro y leerlo en sesiones cortas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la expresión poética con 100 poemas para matar el tiempo, de Manuel Vivanco. El título de este último anuncia una selección de cien composiciones vinculadas al paso del tiempo, mientras que Mercedes Maroto Márquez presenta la memoria como referencia temática de un volumen de 67 páginas.",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el género poético y la extensión contenida. Se diferencia en la autoría y en el enfoque de cada poemario, mientras El jardín de la memoria: 100 (Daraxa) se presenta dentro de la colección Daraxa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1128478fbdebf18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "25ce7abdbe6b8386",
+  "origen": "meta-web"
 }

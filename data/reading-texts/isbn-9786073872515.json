@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El dentista de Auschwitz / The Dentist of Auschwitz: a Memoir, de Benjamin Jacobs, se dirige a lectores interesados en las biografías, las memorias y la historia. Su propio título identifica un relato autobiográfico vinculado a Auschwitz y a la profesión de dentista. Sus 288 páginas corresponden a una edición histórica de carácter memorialístico, no a una novela de ficción.",
+      "texto": "Está dirigido a lectores interesados en las memorias personales y en el conocimiento de la historia a través de experiencias individuales. Su vinculación con Auschwitz exige cierta disposición hacia asuntos históricos dolorosos y responde a intereses distintos de los propios de la ficción de entretenimiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 288 páginas de El dentista de Auschwitz / The Dentist of Auschwitz: a Memoir, de Benjamin Jacobs, en una edición física. Permite conservar el libro en papel y consultarlo sin depender de un dispositivo electrónico. Es el formato disponible para esta edición de Penguin Random House Grupo Editorial.",
+      "texto": "La edición en tapa blanda contiene 288 páginas y está publicada en castellano. El formato permite realizar una lectura por sesiones, señalar pasajes del testimonio personal y recuperar fragmentos durante consultas históricas posteriores.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) en la aproximación a la historia mediante una experiencia individual. James Shapiro estudia un periodo concreto de la vida de una figura histórica, mientras que Benjamin Jacobs presenta sus propias memorias vinculadas a Auschwitz.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69316deb817acc36",
+  "fuente_hash": "fbe552c9654b811c",
   "origen": "chatgpt-web"
 }

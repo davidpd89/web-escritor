@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Metropolis. El libro del centenario (Coleccion aniversarios) se dirige a lectores adultos interesados en publicaciones conmemorativas sobre cine. Su pertenencia a una colección de aniversarios y su clasificación en arte y diseño lo diferencian de una novela de ficción o de una guía práctica de creación artística.",
+      "texto": "Encaja con quien busca Metropolis. El libro del centenario (Coleccion aniversarios) de Quim Casas, Antonio José Navarro, Joaquín Vallet, un volumen de 176 páginas incluido en arte y diseño. No encaja con quien busque novela o memorias, porque es un título de la Coleccion aniversarios centrado en arte y diseño.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Metropolis. El libro del centenario (Coleccion aniversarios) se presenta en tapa dura, con 176 páginas en castellano. La encuadernación rígida favorece su conservación y consulta en una estantería, especialmente para quien reúne volúmenes de la misma colección o busca un libro físico para regalar.",
+      "texto": "Solo está en Tapa dura, edición tapa dura de Notorious Ediciones S.l con 176 páginas. La tapa dura sostiene mejor las imágenes y el regalo, y evita el desgaste de la consulta repetida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Metropolis. El libro del centenario (Coleccion aniversarios) comparte colección y carácter conmemorativo con El maquinista de la general. El libro del centenario (Coleccion aniversarios). Quim Casas participa en ambos volúmenes, que se diferencian por la obra a la que dedican el centenario y por los demás autores que intervienen.",
+      "texto": "Se parece a El maquinista de la general. El libro del centenario (Coleccion aniversarios), de Quim Casas, Jaime Iglesias, Ernesto Perez Moran, por pertenecer a la misma Coleccion aniversarios y compartir autores y enfoque centenario. Se diferencia de 100 historias breves sobre diseño, de Cristóbal Páez, que es divulgación de diseño en formato breve, no un libro monográfico de cine en tapa dura.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788410247581"
+        "isbn-9788410247581",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99287199f3b56c58",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ab819b3e01c2f4fb",
+  "origen": "meta-web"
 }

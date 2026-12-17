@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la memoria histórica, la responsabilidad familiar y las consecuencias sociales del genocidio. La perspectiva de los familiares de genocidas delimita su interés frente a quienes buscan una introducción general a la historia política.",
+      "texto": "Encaja con quien sigue a Verónica Estay Stange y le interesan memoria, verdad y justicia desde testimonios familiares; Desobedientes: Familiares de genocidas por la Memoria, la Verdad y la Justi (HISTORIA URGENTE) se sitúa en biografías y memorias e historia. No encaja con quien busca ficción o un manual técnico de derecho.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 248 páginas de la edición impresa para leer y realizar anotaciones sobre el papel. El formato Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra.",
+      "texto": "En tapa blanda, sus 248 páginas de Marea se manejan bien para lectura y subrayado; en Kindle se lleva entero en el móvil y permite búsquedas. Tener Tapa blanda y Kindle deja elegir entre papel y lectura digital según uso.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes y a Antonio Gramsci: Vidas Rebeldes (Rebel Lives), de Nestor Kohan, comparte el enfoque en biografías y memoria política. Desobedientes: Familiares de genocidas por la Memoria, la Verdad y la Justi (HISTORIA URGENTE) aborda familiares de genocidas por la memoria, mientras los otros se centran en trayectorias individuales de Suárez y Gramsci.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430628537",
+        "isbn-9781920888596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "68d41679b4040d98",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

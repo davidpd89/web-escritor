@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles interesados en las criaturas sobrenaturales, los hechizos y las tradiciones mitológicas. La muerte de un familiar ocupa un lugar central en la historia, un aspecto que conviene considerar cuando se busca una lectura exclusivamente festiva.",
+      "texto": "Encaja con lectores infantiles que disfrutan de la aventura, el misterio y las criaturas mágicas en novela gráfica. No encaja con quien busque una historia realista, porque Eevi se encuentra con espíritus protectores de los cereales y entra en un mundo de hechizos y objetos extraordinarios.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 120 páginas de la edición impresa durante las relecturas. Kindle permite acceder a la novela gráfica desde dispositivos compatibles, aunque una pantalla pequeña puede dificultar la apreciación de los detalles de las viñetas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte la presencia de seres sobrenaturales con Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic). Frente a las aventuras protagonizadas por una pandilla de animales, la obra de Miila Westin relaciona la magia de la tradición finlandesa con la pérdida de un ser querido.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 120 páginas resisten la relectura y el uso en casa o en la biblioteca; el encuadernado protege las ilustraciones de la novela gráfica. En Kindle se lleva entero en el móvil o la tableta para leer fuera de casa.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic), de Steve Smallman, presenta animales y seres mágicos en formato de cómic. Se diferencia porque Criaturas míticas 1. Un invierno interminable: 6 (La Sonrisa del Gato), de Miila Westin, se apoya en la mitología finlandesa y en la búsqueda de Eevi tras el funeral de su abuelo.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788448875381"
@@ -34,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "356eb01cf819b7f4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "47368309391efcf7",
+  "origen": "meta-web"
 }

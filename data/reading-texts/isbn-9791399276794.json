@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue poesía en castellano y busca en Bosque sin frontera: 133 (PALABRAS MAYORES), de Miguel Rosales Jaldo, un libro de 100 páginas en tapa blanda. No encaja con quien quiere novela con trama continuada.",
+      "texto": "Encaja con lectores que disfrutan de la poesía y conceden importancia a la expresión literaria por encima del desarrollo de una trama. Responde a un interés diferente del de quienes buscan una novela articulada mediante personajes, acontecimientos y conflictos narrativos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 100 páginas de Bosque sin frontera: 133 (PALABRAS MAYORES) permiten llevarlo en mano y marcar poemas. Al ser un volumen manejable, funciona para relectura breve y para tener a la vista.",
+      "texto": "Las 100 páginas de esta edición en tapa blanda permiten llevar el poemario fuera de casa sin cargar con un volumen extenso. Su encuadernación flexible facilita una lectura que puede repartirse entre sesiones breves y posteriores relecturas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a 100 poemas para matar el tiempo, de Manuel Vivanco, por reunir poemas en un volumen corto en castellano, pero Bosque sin frontera: 133 (PALABRAS MAYORES), de Miguel Rosales Jaldo, pertenece a la colección PALABRAS MAYORES. Frente a (B)andadas, de David Rejas Plazas, comparte la edición en tapa blanda y difiere en voz poética y autoría.",
+      "texto": "100 poemas para matar el tiempo comparte con Bosque sin frontera: 133 (PALABRAS MAYORES) el interés por la expresión poética, aunque corresponde a la escritura de Manuel Vivanco frente a la de Miguel Rosales Jaldo. 12 sones para 12 poetas ofrece otro acercamiento a la poesía, con una autoría compartida entre Anthony Geist y Paco Díez.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b93429b7a490900f",
-  "origen": "meta-web"
+  "fuente_hash": "dd8d1ed4b80f54ff",
+  "origen": "chatgpt-web"
 }

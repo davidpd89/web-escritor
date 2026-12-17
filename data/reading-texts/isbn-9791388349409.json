@@ -1,34 +1,32 @@
 {
   "id": "isbn-9791388349409",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la atención de enfermería a pacientes críticos intubados en cuidados intensivos. Su temática sanitaria especializada y sus 56 páginas responden a una consulta centrada en ese contexto clínico, no a una lectura general sobre bienestar o cuidados cotidianos.",
+      "texto": "Encaja con quien estudia o ejerce enfermería y necesita pautas sobre Actuacion de la enfermeria ante el paciente critico intubado en la unidad de cuidados intensivos. No encaja con quien busca narrativa o divulgación general, porque es un manual de Montserrat Martinez Ranilla, Juana Ranilla Martin y Maria Africa Salvador Abad centrado en paciente crítico intubado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta las 56 páginas en un volumen físico breve, manejable para consultas sobre el tema sanitario tratado. Está publicada en castellano por Liberlibro.com A.c. y puede guardarse junto a otros materiales de estudio de enfermería.",
+      "texto": "Solo está en Tapa blanda y son 56 páginas, por lo que se lee en una tarde y se subraya fácil en prácticas. Al ser tapa blanda pesa poco para llevar a la unidad y guardar en la taquilla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Papel de la enfermeria en la atencion al paciente hemodinamicamente inestable en la unidad de cuidados intensivos comparte el ámbito clínico y parte de la autoría con Actuacion de la enfermeria ante el paciente critico intubado en la unidad de cuidados intensivos. La diferencia es el problema asistencial: el primero se centra en la inestabilidad hemodinámica y el segundo en el paciente crítico intubado.",
+      "texto": "Se compara con Papel de la enfermeria en la atencion al paciente hemodinamicamente inestable en la unidad de cuidados intensivos, de Montserrat Martinez Ranilla, Natalia Ruiz del Portal Vega, Juana Ranilla Martin. Ambos comparten autoría y foco en cuidados intensivos, pero este título se centra en el paciente intubado y el otro en el inestable hemodinámicamente.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388349553"
@@ -37,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50bf845b47ad7592",
-  "origen": "chatgpt-web"
+  "fuente_hash": "292db55347b450c6",
+  "origen": "meta-web"
 }

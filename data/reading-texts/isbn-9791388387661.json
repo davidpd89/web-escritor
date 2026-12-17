@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libres bajo la gracia: Reflexiones sobre la tradición espiritual que me formó se dirige a lectores interesados en el pensamiento religioso y la reflexión sobre la espiritualidad. Su planteamiento pertenece al ensayo, por lo que no encaja con quien busca una novela o una narración de ficción.",
+      "texto": "Para lectores interesados en religión y espiritualidad que quieran un ensayo extenso de Robert F. Prevost (Papa León XIV). No es un texto breve de divulgación ligera: son 552 páginas de reflexión sobre tradición espiritual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 552 páginas en un volumen físico, pensado para quien prefiere conservar los libros en papel y consultarlos fuera de una pantalla. Es el formato de esta edición de Libres bajo la gracia: Reflexiones sobre la tradición espiritual que me formó, de Robert F. Prevost (Papa León XIV).",
+      "texto": "Libres bajo la gracia: Reflexiones sobre la tradición espiritual que me formó (Ensayo y Pensamiento), de Robert F. Prevost (Papa León XIV), en tapa dura de Debate, con 552 páginas, aguanta mejor la relectura, el subrayado y la consulta continuada de un ensayo de religión y espiritualidad. En Kindle, el mismo texto se lleva en el móvil y permite buscar pasajes y guardar notas sin añadir peso ni ocupar estante.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formato_edicion",
+        "categorias",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Al servicio de la dignidad humana: Claves de lectura de 'Magnifica humanitas': 508 (El Pozo de Siquén), ambos tratan lectura teológica, pero este se centra en la tradición que formó al autor. Respecto a Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), se distancia por objeto: aquí tradición espiritual cristiana, allí historia de una ciencia secreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788429333343",
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55fd656c1a4666a2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "68f7a79b8490a8ad",
+  "origen": "meta-web"
 }

@@ -4,51 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Minino y el pastel + peluche encaja con lectores de primera infancia que empiezan con fantasía y álbumes de 16 páginas para mirar y nombrar. No encaja con quien busque capítulos largos, cómic juvenil o lectura autónoma sin apoyo adulto.",
+      "texto": "Encaja con familias que buscan un libro de cartón de 16 páginas con peluche incluido, que la editorial incluye en fantasía e infantil. No encaja con quien busca novela o libro sin objeto añadido, porque el pack está pensado como conjunto de lectura y juego.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como libro de cartón de Combel Editorial para mirar y nombrar, con el peluche a mano para acompañar la escena del pastel. Con 16 páginas, permite sesiones cortas y el formato resiste el uso repetido.",
+      "evidencias": [
+        "titulo",
+        "edicion",
         "numero_paginas",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "Es un libro de cartón de 16 páginas de Combel Editorial, pensado para manos pequeñas, con el peluche que anuncia el propio título. Se utiliza en regazo, pasando páginas gruesas, señalando el pastel y jugando después con el muñeco.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa dura como libro de cartón y llega como pack con peluche, según el título Pack Minino y el pastel + peluche. Las 16 páginas en cartón hacen que sea manejable y duradero para lectura en regazo.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formato_edicion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa dura como libro de cartón, con 16 páginas de Combel Editorial que aguantan golpes, babas y lectura repetida. Al incluir peluche, el pack funciona como regalo completo y como material para la mesita baja sin miedo a que se rompa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Ticniks 3 Vampi: Volume 3, de Meritxell Martí Orriols, comparte autora y público infantil, pero este es libro de cartón con peluche y aquel es serie. Con A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, coincide en fantasía infantil, aunque aquel tiene más texto narrativo.",
+      "texto": "Con Ticniks 3 Vampi: Volume 3, de Meritxell Martí Orriols, comparte autoría de Meritxell Martí Orriols y el público infantil, pero se diferencia en formato: aquel es volume 3 y este es un pack de cartón con peluche. Ambos están en infantil, pero este añade el componente de objeto para jugar mientras se lee.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788411583251",
-        "isbn-9788410558595"
+        "isbn-9788411583251"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d1cf4d3a4c1acc2",
+  "fuente_hash": "cd3afa2677d9f0f7",
   "origen": "meta-web"
 }

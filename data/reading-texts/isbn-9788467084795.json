@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas interesadas en comprender la relación entre la alimentación, las bacterias intestinales y el rendimiento deportivo. Utiliza una media maratón para explicar procesos fisiológicos y hábitos relacionados con el intestino, por lo que su enfoque es divulgativo y no el de un manual especializado en planificación deportiva.",
+      "texto": "Encaja con quien quiere entender la relación intestino-músculo a través de La fuerza de tu microbiota: Cómo los microorganismos del intestino mejoran tu rendimiento y tu salud (Espasa Bienestar y Salud) de Borja Martínez-Téllez. No encaja con quien busca solo recetas o un plan de entrenamiento sin explicación de la microbiota.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 240 páginas para abordar la relación entre microbiota, alimentación y ejercicio. El soporte impreso permite marcar explicaciones fisiológicas y recuperar los apartados dedicados a los hábitos alimentarios y la actividad física durante consultas posteriores.",
+      "texto": "Solo está en Tapa blanda con 240 páginas en la edición de Editorial Espasa. Con ese tamaño se lee en dos tardes y se subraya para llevar pautas de alimentación y actividad a la carrera.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Activa tus mitocondrias: El secreto para una vida más longeva (Alienta), ambos tratan salud y rendimiento, pero La fuerza de tu microbiota: Cómo los microorganismos del intestino mejoran tu rendimiento y tu salud (Espasa Bienestar y Salud) centra el foco en la microbiota intestinal y el ejemplo de una media maratón. Comparado con Alimenta tu cerebro / Brain Maker, comparte el eje intestino-cuerpo, con autoría distinta y enfoque en fuerza muscular en La fuerza de tu microbiota.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413442747",
+        "isbn-9786073868433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5fea36fafb66941f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

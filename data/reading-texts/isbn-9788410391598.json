@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jardín de algún día (Titania fresh) se dirige a lectores de romance que buscan una novela de Ashley Poston en castellano. Sus 384 páginas encajan con quien prefiere una lectura de extensión media, pero no con quien busca principalmente historia o ensayo.",
+      "texto": "Está orientado a lectores adultos interesados en novelas donde las relaciones sentimentales ocupan un lugar central. Encaja menos con quienes prefieren historias en las que el componente amoroso queda subordinado a la investigación criminal o la aventura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El jardín de algún día (Titania fresh) está disponible en tapa blanda, con 384 páginas en castellano. Esta edición de Titania permite leer en papel y llevar el volumen de un sitio a otro, además de conservarlo en la estantería después de terminarlo.",
+      "texto": "Sus 384 páginas en tapa blanda permiten repartir la lectura entre varias sesiones sin recurrir a una edición de cubierta rígida. Es un formato práctico para alternar la lectura en casa con los desplazamientos habituales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A siete años de ti (Titania fresh) y El sonido del amor (Titania fresh) permiten continuar leyendo a Ashley Poston dentro de la misma colección editorial. Sus títulos presentan motivos distintos: el paso del tiempo, el sonido y, en El jardín de algún día (Titania fresh), un espacio asociado al futuro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566402756",
+        "isbn-9788410391154",
+        "isbn-9791388001284",
+        "isbn-9788410391246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f22938efd2f447c",
+  "fuente_hash": "10e304443ec1f581",
   "origen": "chatgpt-web"
 }

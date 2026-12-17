@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ocaso de idillium encaja con lectores interesados en la ciencia ficción y los relatos, las dos modalidades asociadas a esta obra de Carlos Rubio Palao. Sus 478 páginas ofrecen una lectura extensa; resulta menos adecuado para quien busca un libro breve de narrativa realista.",
+      "texto": "Encaja con lectores juveniles que disfrutan de la ciencia ficción y de novelas largas de Carlos Rubio Palao. Quien busque un ensayo o un libro de relatos breves no encontrará aquí ese formato, aunque la editorial lo relacione también con esas materias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ocaso de idillium se presenta en tapa blanda, con 478 páginas en castellano. La edición de Numak Ediciones reúne una extensión considerable en un volumen físico flexible, apropiado para leer por etapas y conservar en una biblioteca personal.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para seguir sus 478 páginas a lo largo de varias sesiones. Esa edición de Numak Ediciones se presta a la lectura en casa y al transporte en mochila, sin opciones de Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los hijos de Titán: TETRALOGÍA DE TITÁN II, también de Carlos Rubio Palao, comparte autor y ciencia ficción, y continúa la Tetralogía de Titán. El ocaso de idillium se distingue por su título propio y por sus 478 páginas, dentro de la misma trayectoria del autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412639063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bb3bcfe8e2fd47e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "91b1e1503ec89f42",
+  "origen": "meta-web"
 }

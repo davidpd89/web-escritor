@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de autoayuda que siguen la serie iniciada con 01 y buscan una lectura breve de desarrollo personal. No encaja con quien espera un manual clínico o un ensayo académico extenso, porque El mejor vino se sirve al final: 01 (Autoayuda) de María Teresa Gómez Fayad tiene 128 páginas y está incluido en autoayuda.",
+      "texto": "Encaja con lectores adultos que buscan un libro de autoayuda breve, en castellano, para leer con calma y reflexionar sobre su momento vital. No encaja con quien busque un manual técnico o una novela, porque su propuesta es de desarrollo personal en 128 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 128 páginas se leen en una tarde y funciona como libro para subrayar y prestar. En Kindle se lleva entero en el móvil y permite retomar la lectura breve en trayectos.",
+      "texto": "En tapa blanda, sus 128 páginas se leen con comodidad en casa o en un viaje corto y se prestan al subrayado. En Kindle se lleva entero en el móvil y permite retomar la lectura en cualquier hueco sin cargar con el ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El mejor vino se sirve al final, de María Teresa Gómez Fayad, comparte autora y planteamiento, siendo este el volumen identificado como 01. Frente a #Quiérete Mucho: Y otros clichés, de Daniela Ginestar, ambos están en autoayuda, pero el de María Teresa Gómez Fayad inicia una serie numerada y el otro aborda los clichés del autocuidado.",
+      "texto": "Su título casi idéntico lo emparenta con El mejor vino se sirve al final, de María Teresa Gómez Fayad, del que comparte autora y planteamiento de autoayuda. Frente a ese otro título, esta edición numerada como 01 se presenta como una entrega concreta dentro de la serie.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370633684",
-        "isbn-9789561238459"
+        "isbn-9791370633684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f40b52b09d92ff4",
+  "fuente_hash": "c13525f688e690fd",
   "origen": "meta-web"
 }

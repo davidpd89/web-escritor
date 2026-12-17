@@ -4,47 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja con fondos bibliográficos antiguos, como Obras impresas del siglo XVII de la Biblioteca del seminario San Atón de Badajoz de Agustín Vivas Moreno, Guadalupe Pérez Ortiz, Sonia López Ortiz. No encaja con quien busca historia narrativa del siglo XVII, porque el objeto son las obras impresas conservadas en una biblioteca concreta.",
+      "texto": "Encaja con quien investiga las obras impresas del siglo XVII de la Biblioteca del seminario San Atón de Badajoz. No encaja con quien busca una historia general del libro moderno o manuales actuales de catalogación.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata las obras impresas del siglo XVII de la Biblioteca del seminario San Atón de Badajoz. El enfoque es de inventario y estudio de fondo histórico, editado por Editorial Dykinson, S.l. y encuadrado en historia.",
+      "texto": "Aborda las obras impresas del siglo XVII conservadas en la Biblioteca del seminario San Atón de Badajoz. Lo hace desde la descripción bibliográfica y archivística, con trabajo de Agustín Vivas Moreno, Guadalupe Pérez Ortiz y Sonia López Ortiz.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 336 páginas. Las 336 páginas en tapa blanda lo hacen consultable en archivo y biblioteca, con buen soporte para listados y descripciones. Solo figura Tapa blanda.",
+      "texto": "Está en Tapa blanda, con 336 páginas en la edición de Editorial Dykinson, S.l. del 21 de noviembre de 2025. Ese volumen en rústica sobre impresos del XVII de la biblioteca del seminario San Atón permite abrirlo en mesa de archivo y llevarlo entre depósitos para cotejar fondos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Contenidos y líneas de investigación en archivos eclesiásticos: El ejemplo de los archivos de los Seminarios, de Francisco González Lozano, Guadalupe Pérez Ortiz, Agustín Vivas Moreno, que propone líneas de trabajo en archivos de seminarios, este libro cataloga impresos del siglo XVII de la Biblioteca del seminario San Atón de Badajoz. Con El Archivo de la Catedral de Badajoz: Clasificación y descripción del fondo capitular (Ciencias y técnicas de la cultura), de Jesús Blázquez Ruiz, Agustín Vivas Moreno, Guadalupe Pérez Ortiz, comparte ámbito pacense y tarea descriptiva, pero aquel se centra en el fondo capitular catedralicio.",
+      "texto": "Continúa la línea de Contenidos y líneas de investigación en archivos eclesiásticos: El ejemplo de los archivos de los Seminarios, del mismo núcleo de autores, dedicado a archivos de seminarios. Se diferencia de La cultura escrita en Extremadura a finales del siglo XVIII a través de un interrogatorio de la Real Audiencia (Biblioteconomía y Administración cultural), centrada en el XVIII extremeño y no en impresos del XVII de San Atón.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "autores"
       ],
       "enlaces": [
         "isbn-9783659068898",
-        "isbn-9788410263505"
+        "isbn-9788417140373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a355f94b5acb3964",
+  "fuente_hash": "d8f9da7e84dc47b2",
   "origen": "meta-web"
 }

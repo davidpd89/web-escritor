@@ -1,28 +1,31 @@
 {
   "id": "isbn-9788419550378",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el terror y en la narrativa contemporánea, especialmente en obras vinculadas al universo de Lovecraft y Cthulhu. Por su temática, se aleja de las lecturas que buscan aventuras infantiles o relatos ajenos al género de terror.",
+      "texto": "Busca a quien en castellano quiere leer sobre Lovecraft desde el ensayo y la memoria, con el sello de Aristas Martínez. No encaja con quien quiere novela de terror al uso y evita las 448 páginas de no ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La sombra de Lovecraft: Vivir en tiempos de Cthulhu (libros singulares) está disponible en tapa blanda, con 448 páginas en castellano. Es un volumen físico que permite consultar distintos pasajes y volver a ellos durante la lectura, sin depender de un dispositivo electrónico.",
+      "texto": "Solo está en Tapa blanda dentro de los formatos disponibles, con 448 páginas de Aristas Martínez. Ese volumen de La sombra de Lovecraft: Vivir en tiempos de Cthulhu (libros singulares) se sostiene para anotar y releer.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b11e994525ee4a64",
-  "origen": "chatgpt-web"
+  "fuente_hash": "238471666c220a0d",
+  "origen": "meta-web"
 }

@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en el pensamiento crítico y la revisión de creencias compartidas. Su estructura epistolar y su propósito argumentativo se apartan de las obras que buscan entretener mediante una trama de ficción.",
+      "texto": "Está dirigido a lectores interesados en el pensamiento crítico y la discusión de creencias establecidas mediante textos eruditos. Encaja menos con quienes buscan una narración de ficción o una introducción breve a la filosofía.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Benito Jerónimo Feijoo examina opiniones extendidas para discutir su validez o poner en cuestión su certeza. El enfoque prolonga el propósito crítico del Teatro Critico Universal mediante la exposición de argumentos en forma de cartas.",
+      "texto": "El cuestionamiento de las opiniones comúnmente aceptadas constituye el eje de la obra. Benito Jerónimo Feijoo desarrolla esta labor mediante cartas que prolongan el propósito crítico de su Teatro Critico Universal, sometiendo distintas creencias a discusión.",
       "evidencias": [
         "titulo",
         "autores"
@@ -20,21 +21,21 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda comprende 478 páginas en castellano. El soporte impreso permite marcar argumentos y regresar a cartas concretas durante una lectura distribuida en varias sesiones.",
+      "texto": "La edición en tapa blanda reúne 478 páginas en un volumen físico destinado a la lectura prolongada. Su soporte permite incorporar anotaciones y señalar argumentos para recuperarlos durante el estudio de las cartas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y propósito crítico con Colección Feijoo. Teatro crítico universal: Tomo III, de Benito Jerónimo Feijoo. La diferencia reside en que este volumen desarrolla su reflexión mediante cartas que prolongan el proyecto intelectual de aquella obra.",
+      "texto": "Mantiene una relación intelectual directa con Colección Feijoo. Teatro crítico universal: Tomo III, también de Benito Jerónimo Feijoo. Ambos títulos comparten autor y propósito crítico, aunque el presente volumen desarrolla sus reflexiones mediante cartas y el otro pertenece a la colección de ensayos que estas continúan.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9781978071186",
@@ -45,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d649b55cda4b31b",
+  "fuente_hash": "cb4f8f7f50ac8779",
   "origen": "chatgpt-web"
 }

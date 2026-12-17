@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que prefieren alternar distintas historias de un mismo escritor. Su composición en varios relatos responde menos a quienes buscan una novela extensa con una única trama.",
+      "texto": "Encaja con lectores adultos que disfrutan de los relatos de terror de H. P. Lovecraft y de las atmósferas inquietantes. No encaja con quien busque una novela ligera o una lectura para niños, porque reúne relatos de terror en 192 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas en castellano y permite llevar el volumen durante desplazamientos. Su organización en relatos facilita repartir la lectura en sesiones independientes.",
+      "texto": "Solo está disponible en tapa blanda, un formato práctico para leer en casa o llevar de viaje. Con 192 páginas, se presta a leer un relato cada vez sin cargar con un volumen pesado.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y género con Cuentos de Terror / Horror Stories. También guarda relación con El Sabueso y otros relatos (Novela gráfica), cuya diferencia más significativa para el lector es la presentación de las historias mediante el lenguaje del cómic.",
+      "texto": "Frente a Cuentos de H. P. Lovecraft (Austral Cuentos), este volumen comparte autor y clima de terror, pero se centra en El caso de Charles Dexter Ward y otros relatos. Quien ya tenga la antología general encontrará aquí una selección distinta, y quien empiece por este título tendrá una entrada más acotada a Lovecraft.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073878524",
-        "isbn-9791387919139"
+        "isbn-9788445020616",
+        "isbn-9788412932782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "527036af4178ef56",
-  "origen": "chatgpt-web"
+  "fuente_hash": "01fae6bd2239cb4d",
+  "origen": "meta-web"
 }

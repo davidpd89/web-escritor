@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791388080067",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales y lectores interesados en la relación entre la inteligencia artificial y el ámbito empresarial. Su planteamiento encaja menos con quienes buscan una introducción a la tecnología desvinculada del mundo de los negocios.",
+      "texto": "Encaja con lectores adultos de empresa interesados en la IA y en cómo se escribe a cuatro manos entre humano y máquina. Albert Esplugas lo plantea como guía empresarial de 280 páginas, no como manual técnico de programación ni como novela.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 280 páginas en papel, incorporar anotaciones manuscritas y marcar pasajes relacionados con el trabajo. Kindle facilita la búsqueda de términos, el subrayado digital y la consulta desde dispositivos móviles durante desplazamientos o jornadas laborales.",
+      "texto": "La tapa blanda de Plataforma Editorial encaja si se va a leer ¿Quién ha escrito este libro?: La primera guía empresarial sobre IA escrita a cuatro manos: humano + máquina con lápiz en la mano, marcando ideas para aplicarlas en la empresa. Sus 280 páginas se manejan bien en una mesa de trabajo y permiten hojear hacia atrás sin depender de una pantalla. El Kindle conviene para llevar la guía de Albert Esplugas en el móvil y consultarla en desplazamientos o entre reuniones.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona con (ADGD352PO) Transformación digital de la empresa, de María José Rivas, por el interés en la transformación digital empresarial. Se diferencia en el planteamiento: ¿Quién ha escrito este libro?: La primera guía empresarial sobre IA escrita a cuatro manos: humano + máquina se centra en la autoría con IA, frente a un título centrado en la transformación digital de la empresa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43d8ac56fa7d2454",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4681a88fb6396bc2",
+  "origen": "meta-web"
 }

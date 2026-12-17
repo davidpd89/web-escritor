@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Busca y encuentra: Monstruos está dirigido a niños a partir de 3 años que disfrutan buscando figuras y detalles en ilustraciones. Los fantasmas, las brujas y otras criaturas de aspecto inquietante forman parte del juego visual, algo que conviene tener presente con los pequeños más sensibles a los monstruos.",
+      "texto": "Encaja con niños desde los 3 años que disfrutan buscando detalles ocultos entre monstruos, criaturas y seres mágicos. No encaja con quien busca un cuento con argumento seguido ni con lectores que ya leen solos textos largos.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en observar las escenas ilustradas y localizar los elementos escondidos entre los personajes y objetos. Busca y encuentra: Monstruos contiene diez escenas con criaturas fantásticas que permiten repetir la búsqueda y fijarse en detalles distintos en cada recorrido.",
+      "texto": "Se juega buscando detalles ocultos en diez escenas llenas de color y sorpresas, con fantasmas, brujas y duendes. Cada página propone una escena nueva y el juego consiste en explorar las ilustraciones hasta descubrir lo oculto.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -20,29 +22,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Busca y encuentra: Monstruos se presenta en tapa dura, con 12 páginas y un diseño de cartón de gran formato. Esta presentación permite mantener el libro abierto mientras los niños examinan las ilustraciones y señalan las figuras que van encontrando.",
+      "texto": "En tapa dura, sus 12 páginas aguantan el uso repetido y la exploración de las escenas con manos pequeñas. Al ser el único formato disponible, no hay versión para llevar en el móvil ni para escuchar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atrápame si puedes (Libro interactivo) comparte con Busca y encuentra: Monstruos la propuesta de participar activamente en la lectura. Este último concreta esa participación en la búsqueda visual de criaturas y detalles ocultos, mediante escenas ilustradas dirigidas a niños desde los 3 años.",
+      "texto": "Frente a Atrápame si puedes (Libro interactivo), de Varios autores, que propone seguir pistas, descartar sospechosos y atrapar al culpable, Busca y encuentra: Monstruos propone buscar detalles en escenas sin un culpable. Frente a Cuéntame un cuento espeluznante (que me dé un poquito de miedo), de Varios autores, que cuenta cuentos, el de White Star se juega con las ilustraciones.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388220500"
+        "isbn-9791388220500",
+        "isbn-9786313075041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3960017d441edfda",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c879b5c332cb875c",
+  "origen": "meta-web"
 }

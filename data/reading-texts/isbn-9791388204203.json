@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vástago (FICCIÓN), de James Islington, se dirige a lectores de ciencia ficción que buscan una novela de extensión moderada. Sus 288 páginas la sitúan lejos de las obras especialmente extensas; por su género, no responde a quien prefiera narrativa realista.",
+      "texto": "Encaja con lectores de Ciencia ficción y Misterio y thriller que buscan una novela de 288 páginas en castellano. No encaja con quien busca ensayo o biografía, porque Vástago (FICCIÓN) se presenta como ficción de la editorial Editorial Hidra.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vástago (FICCIÓN) está disponible en tapa dura, con 288 páginas en castellano. Esta edición de Editorial Hidra permite conservar el volumen en una encuadernación rígida, tanto para la biblioteca personal como para regalar un ejemplar físico.",
+      "texto": "Está en Tapa dura, lo que para 288 páginas da resistencia en estantería y lectura continuada. Ese formato de Editorial Hidra funciona bien si se quiere conservar la edición en tapa dura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante con Aberración, ya que ambas figuran en Misterio y thriller y Ciencia ficción. Se diferencia de Animal colonial (Hispánica) por enfoque y por formato, pues Vástago (FICCIÓN) consta de 288 páginas en Tapa dura de Editorial Hidra.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399297508",
+        "isbn-9791387846251"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93b37ba5d24daded",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d0931447a27b546",
+  "origen": "meta-web"
 }

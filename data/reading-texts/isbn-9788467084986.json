@@ -4,48 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela negra interesados en los secretos del pasado, las ambientaciones históricas y las conexiones entre literatura y crimen. Resulta menos afín a quienes prefieren thrillers exclusivamente contemporáneos o buscan una biografía en lugar de una obra de ficción.",
+      "texto": "Encaja con quien disfruta de la novela negra con secretos enterrados y con la Barcelona de otra época como escenario. No encaja con quien busque un thriller ambientado solo en el presente o sin trasfondo histórico.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La memoria velada combina misterio criminal, ambientación histórica y referencias a la literatura popular. La acción sitúa a Francisco González Ledesma en la Barcelona de 1963, donde ejerce como abogado. El planteamiento relaciona la recuperación de secretos antiguos con los riesgos de investigar un crimen.",
+      "texto": "La memoria velada, de Luis García Jambrina, parte de secretos enterrados y evoca la literatura popular y la Barcelona vinculada a Francisco González Ledesma. La trama se sitúa en Barcelona durante el verano de 1963 y gira en torno a aclarar un crimen real, una tarea que se presenta más arriesgada que narrarla.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en rústica con solapas contiene 392 páginas y permite utilizar marcadores físicos para volver sobre posibles pistas. Kindle ofrece la posibilidad de localizar nombres y pasajes anteriores mediante búsquedas de texto, una función útil durante la lectura de un misterio.",
+      "texto": "En tapa blanda, sus 392 páginas se adaptan bien a una lectura prolongada en casa. En Kindle, el texto completo cabe en el móvil y permite avanzar por capítulos sin cargar con el ejemplar.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparte con La memoria velada el componente de investigación criminal. La diferencia está en el enfoque: Agatha Christie plantea un enigma detectivesco, mientras Luis García Jambrina vincula el misterio con la memoria histórica y la literatura popular.",
+      "texto": "El primer caso de Unamuno (Best Seller | Ficción), de Luis García Jambrina, comparte autor y gusto por la investigación con fondo histórico, aunque cambia época y protagonista. El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparte la investigación detectivesca y el enigma, pero pertenece a otra tradición y a otro escenario.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9788466379847",
         "isbn-9788467083934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "465683859997d796",
-  "origen": "chatgpt-web"
+  "fuente_hash": "80c41945e4d555bb",
+  "origen": "meta-web"
 }

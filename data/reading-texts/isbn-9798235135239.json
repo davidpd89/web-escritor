@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ensayo y Psicología que siguen a Ever Daniel y buscan un texto en castellano de 210 páginas. No encaja con quien espera novela o manual práctico extenso, porque Resistencia Sensible se presenta como ensayo breve.",
+      "texto": "Responde a quien busca un ensayo breve sobre sensibilidad y resistencia firmado por Ever Daniel como Resistencia Sensible. Su encuadre en Ensayo y Psicología no encaja si se espera relato de ficción o manual técnico con ejercicios pautados.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Resistencia Sensible reúne sus 210 páginas en una edición de Ever Daniel Martinez fácil de anotar y transportar. Al figurar solo Tapa blanda, esta edición no ofrece tapa dura, Kindle o audiolibro.",
+      "texto": "Se publica en Tapa blanda con 210 páginas, formato cómodo para lectura lineal y subrayado. Al figurar como único formato disponible, no ofrece en esta edición alternativa en tapa dura, Kindle o audiolibro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte reflexión sobre soledad y vida interior con A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento), aunque Resistencia Sensible se centra en resistencia sensible y aquel en soledad. Con Confía en tu mente: Abraza los matices en un mundo diseñado para que calles tu verdad coincide en tono ensayístico psicológico, pero difiere en autoría y enfoque temático.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "formato_edicion"
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418967931",
+        "isbn-9791387974145"
       ]
     }
   ],

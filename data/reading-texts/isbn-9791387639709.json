@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9791387639709",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles que leen con acompañamiento, por su extensión breve y su inclusión en la oferta infantil de la editorial. No encaja con quien busque una lectura larga o un texto extenso, porque tiene 40 páginas.",
+      "evidencias": [
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa dura, un formato que protege sus 40 páginas en la lectura compartida y en la estantería. Esa encuadernación aguanta mejor el uso repetido que una edición en rústica.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) comparte el destino infantil y el carácter informativo. Frente a ese repaso amplio de momentos, Palestina a pesar de todo (Serie General Universitaria) se centra en un único tema en 40 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d3d42e7c74b4ee45",
+  "origen": "meta-web"
+}

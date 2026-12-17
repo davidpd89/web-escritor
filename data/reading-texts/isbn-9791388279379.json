@@ -4,57 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa detectivesca que disfrutan de los enigmas criminales y prefieren alternar historias escritas por distintos autores. Se aleja de quienes buscan una novela extensa que desarrolle una única investigación de principio a fin.",
+      "texto": "Encaja con quien disfruta del misterio breve y quiere leer a diez autores distintos alrededor de Sherlock Holmes. Quien busque una sola novela larga con un único caso encontrará aquí diez relatos diferentes.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sherlock propone una lectura fragmentada en diez misterios inéditos que recuperan la figura de Sherlock Holmes mediante distintas voces narrativas. El formato de antología permite abordar los relatos en sesiones separadas y alternar diferentes aproximaciones al crimen y la investigación detectivesca.",
+      "texto": "Sherlock propone diez misterios inéditos en forma de antología, con introducción de Stephen Fry. Cada relato rinde homenaje a Sherlock Holmes desde la mirada de un autor actual del thriller.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El volumen de Temas de Hoy reúne 416 páginas en castellano, encuadernadas en cartoné sin sobrecubierta. Incluye una introducción escrita por Stephen Fry que precede a la colección de relatos concebidos como homenaje a Sherlock Holmes.",
+      "texto": "Esta edición es la tapa dura sin sobrecubierta de Temas de Hoy, en castellano y con 416 páginas. El cartoné la hace resistente para leer los relatos por orden o saltando entre ellos.",
       "evidencias": [
+        "edicion",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "edicion",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para conservar las 416 páginas de la antología o entregar el volumen como regalo. Kindle facilita alternar los relatos durante desplazamientos y retomar la lectura desde un dispositivo compatible sin cargar con el ejemplar impreso.",
+      "texto": "En tapa dura, sus 416 páginas se consultan bien y aguantan la lectura por entregas. En Kindle, los diez relatos se llevan juntos en el móvil y se lee uno en cada rato libre.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Merry Murdle comparte con Sherlock la participación de G. T. Karber y el interés por los crímenes y las investigaciones detectivescas. Mientras Merry Murdle parte de unos asesinatos que alteran las celebraciones del Detective Lógico, Sherlock reúne historias de distintos escritores alrededor de Sherlock Holmes.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9791388279324"
-      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa65a2a3e036192b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac8ca0cb017790a0",
+  "origen": "meta-web"
 }

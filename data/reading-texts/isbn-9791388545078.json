@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de cómic de ciencia ficción que disfrutan de las aventuras espaciales con conflictos familiares y consecuencias emocionales. Encaja menos con quienes buscan una historia autoconclusiva o quieren iniciarse en la serie, pues reúne los números 55 a 72.",
+      "texto": "Encaja con quien sigue Saga Integral nº 04: 4 (Ciencia ficción), de Brian K. Vaughan, Fiona Staples, y quiere el siguiente capítulo de Hazel y su familia tras una tragedia. No encaja con quien no quiera cómic de ciencia ficción con 18 números recopilados y galería de ilustraciones.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Combina la aventura espacial con una historia familiar marcada por las consecuencias de una tragedia. El desplazamiento por distintos lugares del universo sirve de marco para explorar cómo afrontan Hazel y su familia una experiencia dolorosa.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "El volumen reúne 18 entregas de la serie, correspondientes a los números 55 a 72, en 488 páginas. Incorpora una cubierta original realizada por Fiona Staples y material adicional, entre el que figura una galería de ilustraciones inéditas.",
-      "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone cómic y novela gráfica de ciencia ficción en edición de lujo. Reúne un arco amplio de la serie, con cubierta original de Fiona Staples y galería de ilustraciones, continuando la historia familiar tras una tragedia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición es Tapa dura · Planeta Cómic, de Planeta Cómic, en castellano, con 488 páginas y fecha 2027-02-03. Incluye ilustración de cubierta original de Fiona Staples y extras como galería nunca vista, y el título lo identifica como el n.º 04.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formato_edicion",
+        "idioma",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar y consultar una recopilación de 488 páginas. Su presentación física permite disfrutar tanto de las entregas consecutivas del cómic como del material gráfico adicional, con un volumen más orientado a la biblioteca que al transporte cotidiano.",
+      "texto": "En Tapa dura, sus 488 páginas con cubierta de Fiona Staples aguantan mejor la relectura y conservan los extras. Al ser el único formato disponible, es la opción para completar la integral en estantería.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -38,19 +46,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) comparte el uso de la narración gráfica para desarrollar una historia de ficción. La diferencia está en que adapta una obra literaria previa, mientras que el volumen de Brian K. Vaughan y Fiona Staples continúa una serie de aventuras espaciales centrada en una familia.",
+      "texto": "Frente a Saga Integral nº 01: 1 (Ciencia ficción), de Brian K. Vaughan, Fiona Staples, esta entrega pertenece a la misma línea integral con los mismos autores, pero corresponde a un volumen posterior. Con Saga nº 06: 6 (Ciencia ficción), de Brian K. Vaughan, Fiona Staples, comparte equipo creativo y universo, pero cambia de formato integral a numeración regular.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411615327"
+        "isbn-9788413411446",
+        "isbn-9788468478920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "20417d7a063b33d1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

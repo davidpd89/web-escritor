@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Halloween: La muerte sale de fiesta: 21 (Es Pop Ensayo) se dirige a lectores interesados en la historia y el ensayo con temática de terror. Es una obra de David J. Skal orientada a la lectura de no ficción, por lo que encaja menos con quien busca una novela de miedo.",
+      "texto": "Encaja con quien quiere entender Halloween desde la historia y el ensayo, en la mirada de David J. Skal. No encaja con quien espera una novela de terror con trama, porque Es Pop Ediciones lo incluye en ensayo, historia y terror como estudio.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Halloween: La muerte sale de fiesta: 21 (Es Pop Ensayo) está disponible en tapa blanda, con 320 páginas en castellano. Este formato permite consultar y releer apartados del ensayo en papel, además de incorporarlo a una colección de libros sobre historia y terror.",
+      "texto": "Está en tapa blanda, con 320 páginas en edición de Es Pop Ediciones. Ese formato aguanta el subrayado y las notas al margen, útil para una lectura de consulta sobre el origen de la fiesta.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1927: La revolución de la cultura (Historia), de José-Carlos Mainer comparte la perspectiva histórica sobre fenómenos culturales, pero se centra en 1927 y no en Halloween. 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno también revisa historia desde el ensayo, aunque aborda mitos nacionales mexicanos y no la evolución de una festividad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073848442",
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b79a8dd690efbb6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "544506447ed0c8fa",
+  "origen": "meta-web"
 }

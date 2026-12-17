@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410907683",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Liderazgo cuántico, de Enrique García Martínez, encaja con lectores interesados en cuestiones de liderazgo, empresa y desarrollo personal desde una obra clasificada también como narrativa contemporánea. Su enfoque temático queda lejos de una lectura centrada exclusivamente en historia económica o análisis financiero.",
+      "texto": "Encaja con lectores de Desarrollo personal y de Economía y empresa interesados en liderazgo y que busquen un texto breve de Enrique García Martínez. No encaja con quien espera una novela o una guía técnica ajena a liderazgo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y consultar físicamente las 152 páginas de Liderazgo cuántico, mientras que Kindle facilita llevar el texto en un dispositivo electrónico. La extensión resulta manejable en ambos soportes; la elección depende de si se prefiere conservar el ejemplar impreso o leer desde una pantalla.",
+      "texto": "En Tapa blanda, sus 152 páginas se leen en ratos cortos y se prestan al préstamo y al subrayado. En Kindle, esas 152 páginas ocupan poco y se llevan en el móvil para releer conceptos de Liderazgo cuántico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con ACTIVA desde tu liderazgo consciente: Método DAS - El método que ha acompañado a miles de líderes a impulsar el cambio evolutivo en sus vidas y empresas., coincide en liderazgo, pero Liderazgo cuántico es de Enrique García Martínez y tiene 152 páginas en edición de Editorial Letra Minúscula. Frente a AQ: Agilidad mental, una nueva inteligencia para un mundo en constante cambio, ambos tratan habilidades para entornos cambiantes, con enfoque distinto: uno desde liderazgo, otro desde agilidad mental.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409907786",
+        "isbn-9788410121508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba42cd3f8b697609",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7969dd26031edec1",
+  "origen": "meta-web"
 }

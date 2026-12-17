@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa breve que disfrutan interpretando situaciones ambiguas y aceptan que algunas preguntas permanezcan abiertas. Resulta menos afín a quienes prefieren una historia continua con explicaciones completas y conflictos resueltos.",
+      "texto": "Encaja con quien disfruta relatos breves donde cada ventana muestra fragmentos del mundo y deja dudas, con desasosiego como hilo común según Editorial Samarcanda. No encaja con quien espere novela con trama cerrada o respuestas, ya que Estación de Francia de Rafael Maya Muñoz propone piezas autónomas e incompletas de 78 páginas.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Estación de Francia propone una lectura fragmentaria mediante relatos independientes unidos por una inquietud común. La tensión surge de observar entornos desconocidos sin disponer de referencias suficientes para comprenderlos, dejando espacio a la interpretación del lector.",
+      "texto": "Propone lectura de relatos autónomos unidos por visión incompleta del mundo. Son ventanas abiertas a diferentes rincones del mundo, 78 páginas que no ofrecen respuestas sino convivencia con piezas en blanco.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen breve de 78 páginas para quienes prefieren leer en papel. Kindle facilita la lectura en el móvil o en un dispositivo electrónico, especialmente en sesiones separadas aprovechando la independencia de los relatos.",
+      "texto": "En Tapa blanda, sus 78 páginas se leen en una sentada y caben en bolsillo. En Kindle se lleva entero en el móvil para lectura en trayectos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños y Estación de Francia comparten la estructura de colección de relatos. El primero delimita su temática mediante el amor y la Navidad, mientras que el segundo reúne historias conectadas por la incertidumbre y el desasosiego.",
+      "texto": "Frente a 13 Elefantes Rosados, de Gaba Agudo Adriani, que sugiere otra colección de relatos, Estación de Francia de Rafael Maya Muñoz explicita el desasosiego como hilo. Comparte con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet la forma breve, pero aquí sin temática festiva ni romántica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9789801883333",
         "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4d4f8e021732552",
-  "origen": "chatgpt-web"
+  "fuente_hash": "345ec9050248fadf",
+  "origen": "meta-web"
 }

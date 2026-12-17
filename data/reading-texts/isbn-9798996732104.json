@@ -1,29 +1,44 @@
 {
   "id": "isbn-9798996732104",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a emprendedores, profesionales independientes y personas interesadas en hacer crecer una marca. Aunque combina intereses empresariales y de desarrollo personal, su objetivo declarado lo distingue de los libros de autoayuda centrados exclusivamente en el bienestar emocional.",
+      "texto": "Es un libro de economía y empresa que explica el Método Magda para escalar marca, de Magda Sotolongo. Encaja con lectores que buscan un texto breve de 161 páginas sobre marca. No encaja con quien espera novela o un manual fiscal general.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 161 páginas y permite alternar la lectura con anotaciones sobre el desarrollo de una marca. Su extensión facilita distribuir el contenido en varias sesiones de trabajo y conservar el ejemplar para posteriores consultas relacionadas con un proyecto empresarial.",
+      "texto": "Está disponible en Tapa blanda, que es el formato de la edición de Magda Editorial. Con 161 páginas, se lee como cuaderno de trabajo que se puede subrayar. No hay otros formatos listados para este título.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Amelia: 32 Secretos Revelados y el Misterio de la Luna, de Magda Sotolongo comparte autora, pero cambia el terreno: Amelia se presenta como misterio y este es economía y empresa sobre marca. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas coincide en empresa y transformación, pero uno trata talento y metodologías y el otro el método para escalar marca.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798996732111",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0757e4b1e87df466",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f789af3379fe5765",
+  "origen": "meta-web"
 }

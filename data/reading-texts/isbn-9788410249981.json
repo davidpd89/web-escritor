@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El compromiso (NARRATIVA SEXTO PISO), de Audrey Magee, se orienta a lectores de narrativa contemporánea interesados en obras vinculadas también a los clásicos. Sus 312 páginas ofrecen una extensión intermedia y se alejan de los formatos de lectura muy breve o de los libros prácticos de consulta.",
+      "texto": "Encaja con lectores adultos que disfrutan de la narrativa con trasfondo histórico y familiar. Quien busque un relato breve o una lectura infantil encontrará una novela de 312 páginas de Audrey Magee.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El compromiso (NARRATIVA SEXTO PISO) cuenta con una edición en tapa blanda de 312 páginas, publicada en castellano. Este formato reúne la obra de Audrey Magee en un volumen de papel que puede transportarse y guardarse junto a otras novelas.",
+      "texto": "Solo está disponible en tapa blanda, en una edición de Narrativa de 312 páginas. Ese formato resulta cómodo para una lectura continuada y para llevar la novela en el bolso o la mochila.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, este libro comparte el peso de la historia y la familia, pero con otra época y otra voz narrativa. Frente a 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, El compromiso se mantiene en la narrativa histórica, sin el planteamiento de camino hacia la inmortalidad que indica el otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62ecd18975cd5d91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bb5c4aacbfcc0463",
+  "origen": "meta-web"
 }

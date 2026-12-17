@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las narraciones de carácter autobiográfico y en las cuestiones de identidad cultural. Su presentación bilingüe también puede interesar a quienes disfrutan del contacto entre lenguas, más que a quienes buscan una biografía histórica convencional.",
+      "texto": "Encaja con quien busca en español la autobiografía de Dante Medina titulada Esta gringa que ves: nació en México y no habla inglés. ... en femenino, contada al femenino y en edición bilingüe. No encaja con quien espera una novela histórica o un manual de familia y crianza al uso, aunque la editorial la sitúe también ahí.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La identidad femenina, el lugar de nacimiento y la lengua constituyen los ejes temáticos que plantea la obra de Dante Medina. La denominación de gringa aplicada a una mujer nacida en México que desconoce el inglés introduce una contradicción entre identidad atribuida y pertenencia cultural.",
+      "texto": "Trata la identidad de una gringa nacida en México que no habla inglés, desde una mirada autobiográfica femenina. El volumen de Dante Medina, de 166 páginas, se encuadra en Biografías y memorias y presenta esa experiencia en formato bilingüe.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición bilingüe en tapa blanda consta de 166 páginas. El formato físico permite volver sobre pasajes concretos y realizar consultas entre las versiones lingüísticas durante la lectura.",
+      "texto": "Solo está en Tapa blanda entre los formatos disponibles, con 166 páginas en edición de Ronca Editore. Ese cartón blando se lleva en bolsa, permite subrayar y funciona para lectura seguida, sin versión en Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el planteamiento de una narración centrada en la experiencia individual. La obra de Dante Medina pone el acento en la identidad femenina y lingüística, mientras que la de Kent Nagano e Inge Kloepfer organiza su propuesta alrededor de las enseñanzas vitales.",
+      "texto": "Comparte con (Historias) Bajo cero: De Barcelona a la Costa Brava: 28 (Narrativa) el encuadre en relatos de vida incluidos en Biografías y memorias. Se diferencia porque el libro de Dante Medina centra su foco en una gringa nacida en México y en su condición bilingüe y femenina.",
       "evidencias": [
+        "autores",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9788482169446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cbad094d1584ae6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

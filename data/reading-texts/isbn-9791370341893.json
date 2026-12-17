@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños interesados en el océano y en conocer sus zonas más profundas. Su temática marina encaja con la curiosidad por el medio natural, frente a quienes prefieren cuentos protagonizados por personajes de ficción.",
+      "texto": "Encaja con lectores de Infantil y juvenil que buscan Divulgación científica sobre el mar en un volumen corto de 48 páginas en Tapa dura de Susaeta Ediciones, de Rena Ortega. No encaja con quien quiere novela con personajes y trama seguida, porque es un libro de consulta por temas marinos y no una historia continuada.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 48 páginas del volumen durante las consultas repetidas y la manipulación infantil. Su extensión permite organizar la lectura compartida con un adulto en sesiones breves dedicadas al entorno marino.",
+      "texto": "En Tapa dura, sus 48 páginas aguantan el uso frecuente y la lectura compartida en mesa. Ese acabado protege las ilustraciones y funciona mejor para consulta y regalo que un formato blando.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gravedad cero: Libro + puzle de 200 piezas comparte la autoría de Rena Ortega y el interés por explorar entornos alejados de la experiencia cotidiana. El libro sobre las profundidades marinas centra la atención en el océano, mientras que el otro aborda la temática espacial e incorpora un puzle.",
+      "texto": "Comparte autora y enfoque de divulgación con Gravedad cero: Libro + puzle de 200 piezas, de Rena Ortega, ambos de Rena Ortega dentro de Infantil y juvenil. Se diferencia de Academia de ingeniería. Inteligencia artificial y robots (Juegos), de Max Wainewright, que cambia de autoría y pasa del mar a la inteligencia artificial y los robots.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788482898308"
+        "isbn-9788482898308",
+        "isbn-9788468378831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "944b18c22feed1ee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf1a50ba99ff57af",
+  "origen": "meta-web"
 }

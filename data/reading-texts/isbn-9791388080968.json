@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer El código bushido: La filosofía de los samuráis / Edición comentada por Marcos Cartagena desde la filosofía y el ensayo. Pide interés por el desarrollo personal con poso histórico y no encaja con quien busca una guía de autoayuda ligera de aplicación inmediata.",
+      "texto": "Se dirige a lectores interesados en el pensamiento de los samuráis y su contexto histórico desde una perspectiva filosófica. Por su carácter ensayístico y su edición comentada, se distancia de las novelas de guerreros y los manuales de artes marciales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas permiten subrayar y volver a pasajes concretos como libro de consulta. En Kindle, esas 240 páginas viajan completas en el móvil para retomar la lectura en trayectos cortos sin cargar el volumen físico.",
+      "texto": "La tapa blanda ofrece una edición de 240 páginas adecuada para consultar pasajes y tomar anotaciones manuscritas. Kindle facilita la lectura en dispositivos electrónicos y permite conservar el texto sin ocupar espacio físico.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto) el interés por la reflexión filosófica. La obra de Frédéric Lenoir aborda la incertidumbre y el aprendizaje vital, mientras que Inazo Nitobe centra su texto en el pensamiento de los samuráis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "993e8f752b45149c",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

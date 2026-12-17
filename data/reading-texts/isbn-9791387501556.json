@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan buscando personajes y explorando imágenes con motivos musicales. Su planteamiento participativo encaja menos con quienes prefieren escuchar un cuento de principio a fin sin detenerse a resolver búsquedas.",
+      "texto": "Encaja con niños que disfrutan buscando detalles en ilustraciones llenas de música y color. Quien busque texto corrido para leer solo o un libro sin interacción visual no encaja tanto con esta propuesta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en observar las páginas y localizar a los integrantes de la banda que busca el protagonista. Sus 48 páginas permiten repartir la actividad en sesiones cortas, repetir las búsquedas o compartir el juego con un adulto.",
+      "texto": "Se usa como libro de busca y encuentra: hay que localizar a Mr. Bongo y a su banda entre escenas cargadas de instrumentos. MR. Bongo busca a su banda: Un divertido libro de busca y encuentra lleno de música y color, de Jim Stoten, propone recorrer sus 48 páginas observando y señalando.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 48 páginas durante las sesiones de búsqueda y observación. La encuadernación rígida resulta práctica para apoyar el libro sobre una mesa, compartirlo entre varios niños y conservarlo tras sucesivos usos.",
+      "texto": "Solo está en tapa dura, en edición de Triqueta Verde, con 48 páginas en castellano. La tapa dura protege las ilustraciones a color de MR. Bongo busca a su banda: Un divertido libro de busca y encuentra lleno de música y color, de Jim Stoten, y aguanta el paso de página repetido y el uso compartido.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 juegos divertidos - el fútbol y 100 juegos divertidos- princesas y unicornios el componente lúdico de la lectura infantil. Frente a las actividades centradas en el deporte o los personajes fantásticos, el libro de Jim Stoten propone búsquedas visuales relacionadas con una banda musical.",
+      "texto": "Frente a 100 juegos divertidos - el fútbol, de BALLON, que propone pasatiempos variados sobre un tema, este libro concentra el juego en buscar personajes musicales. Con 100 juegos divertidos- princesas y unicornios, de BALLON, comparte formato de juego infantil, pero cambia el universo visual: aquí música y color en lugar de princesas y unicornios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9789403239484",
@@ -45,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e435b21a28f9230",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a77ebc6fe24bae5e",
+  "origen": "meta-web"
 }

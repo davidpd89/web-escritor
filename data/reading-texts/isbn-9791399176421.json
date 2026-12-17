@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en reflexionar sobre el lenguaje y su presencia en la sociedad contemporánea desde una perspectiva ensayística. Su planteamiento se diferencia del de quienes buscan ejercicios de gramática, materiales para aprender idiomas o una historia de ficción.",
+      "texto": "Encaja con quien busca Ensayo y Filosofía sobre el lenguaje hoy de Carmen Amores en formato breve de 138 páginas. Es un texto de Editorial Manos de Pan pensado para lectura pausada de ideas, no para trama. No encaja con quien espere novela juvenil, aunque la editorial lo incluya en esa etiqueta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ensayo se presenta en tapa blanda, con 138 páginas en castellano. La edición física permite repartir la lectura de las reflexiones sobre el lenguaje entre varias sesiones, subrayar pasajes y recuperar fragmentos para comentarlos posteriormente.",
+      "texto": "Solo está en Tapa blanda, con 138 páginas de Editorial Manos de Pan publicadas el 25 de noviembre de 2026. Ese formato corto se guarda y presta con facilidad y aguanta el subrayado.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) comparte el interés por el lenguaje, pero Una patria pequeña en la garganta: Pensamientos sobre el lenguaje hoy es un ensayo de 138 páginas centrado en el hoy. Frente a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), ambos son Filosofía, se diferencian en que uno trata lenguaje actual y el otro a Kant.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d5f68e0e4f88331",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a adultos interesados en comprender el TDAH y trabajar la autocompasión mediante recursos sencillos para afrontar la culpa y el desbordamiento cotidiano. Por su enfoque de desarrollo personal, encaja menos con quienes buscan una novela o un estudio centrado exclusivamente en la teoría.",
+      "texto": "Encaja con lectores adultos que buscan recursos sencillos para el TDAH en adultos y para soltar la culpa cuando todo supera, como plantea TDAH en adultos. Del caos mental a la autocompasión: Recursos sencillos para soltar la culpa y sobrevivir a los días en que todo te supera, de Bruna Freixas Llobet. No encaja con quien busca novela o un manual clínico extenso.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 130 páginas que permite consultar y marcar los recursos durante la lectura. La tapa dura resulta una alternativa para conservar el ejemplar y el Kindle permite acceder al contenido desde un dispositivo electrónico sin transportar el libro impreso.",
+      "texto": "Con 130 páginas, la edición en tapa blanda de Editorial Mentes Diversas se maneja fácil en consulta rápida. En tapa dura, esas 130 páginas aguantan mejor la relectura y el subrayado. En Kindle se lleva entero en el móvil para los días de caos mental fuera de casa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, comparte el enfoque de desarrollo personal pero TDAH en adultos. Del caos mental a la autocompasión: Recursos sencillos para soltar la culpa y sobrevivir a los días en que todo te supera, de Bruna Freixas Llobet, se centra en TDAH en adultos y autocompasión. Con Abecedario emocional (Serendipity): 252, de Leila Nomen Martín, coincide en el trabajo emocional, aunque este aborda un repertorio emocional amplio y no la experiencia concreta del TDAH.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467082128",
+        "isbn-9788433039699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "222d39c851568e20",
-  "origen": "chatgpt-web"
+  "fuente_hash": "173ac5a416ca7d5e",
+  "origen": "meta-web"
 }

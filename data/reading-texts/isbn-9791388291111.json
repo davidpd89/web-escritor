@@ -4,40 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia militar y el estudio de batallas concretas. Sus 156 páginas se ajustan mejor a quien busca una lectura centrada en un episodio bélico que a quien prefiere una introducción general a la historia.",
+      "texto": "Encaja con quien busca Saint-lô. La batalla del bocage, de David Garth, Charles H Taylor, un volumen de 156 páginas centrado en un episodio bélico concreto. La editorial lo incluye en Historia, así que no encaja si se busca ficción o una síntesis general de largo recorrido.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de HRM Editorial reúne 156 páginas en castellano dedicadas a una batalla concreta. Su extensión contenida facilita el transporte frente a los volúmenes más extensos de historia militar. El soporte en papel permite subrayar pasajes, marcar referencias y consultar el libro junto a mapas u otras obras sobre el conflicto.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por los acontecimientos históricos con 100 fotografías que remueven la conciencia. Mientras este último aborda la historia contemporánea mediante imágenes, Saint-lô. La batalla del bocage centra su atención en un episodio militar concreto.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa blanda, con 156 páginas en la edición de HRM Editorial del 27 de enero de 2027. Ese acabado ligero sirve para lectura seguida y para consulta breve en casa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388023989"
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "261190a917496f04",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c8c967fbb436ef85",
+  "origen": "meta-web"
 }

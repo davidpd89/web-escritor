@@ -4,53 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran libro del Reino de la Fantasía encaja con lectores de 9 a 12 años interesados en aventuras extensas, objetos mágicos y conflictos con personajes fantásticos. La misión impuesta por una reina hostil introduce una búsqueda con varias etapas, por lo que no responde a quien prefiera relatos breves o historias realistas.",
+      "texto": "Encaja con lectores de 9 a 12 años que disfrutan de las aventuras de Geronimo Stilton en el Reino de la Fantasía. No encaja con quien busque una historia breve o fuera de ese mundo, porque aquí el recorrido se desarrolla en ese escenario.",
       "evidencias": [
         "titulo",
+        "autores",
         "edad_recomendada",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "El gran libro del Reino de la Fantasía está recomendado para edades de 9 a 12 años y cuenta con 720 páginas. Se publica en tapa dura con sobrecubierta, una presentación física propia de un volumen extenso. La aventura gira alrededor de una misión que exige reunir varios objetos mágicos.",
+      "texto": "La editorial lo sitúa de 9 a 12 años y lo presenta en tapa dura con sobrecubierta. Con 720 páginas, es una lectura larga que pide varias sesiones y se guarda bien en la estantería.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "numero_paginas",
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El gran libro del Reino de la Fantasía es de tapa dura con sobrecubierta y reúne 720 páginas. Su encuadernación rígida permite mantener un volumen de esta extensión en una biblioteca personal, mientras que la sobrecubierta protege la cubierta durante su conservación. Es una opción física para leer por etapas o regalar.",
+      "texto": "La única opción es la tapa dura con sobrecubierta, pensada para un volumen de 720 páginas. Ese formato protege el libro en la relectura y en el préstamo entre lectores de 9 a 12 años. Como objeto, funciona bien para regalar y para tener en casa; por su extensión, resulta menos cómodo para llevarlo a diario en la mochila.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "edad_recomendada",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tercer viaje al Reino de la Fantasía comparte con El gran libro del Reino de la Fantasía la ambientación fantástica y la autoría de Geronimo Stilton, aunque cambia el dragón por un fénix como medio de transporte en este último. Regreso al Reino de la Fantasía ofrece otra diferencia: incorpora aroma a chocolate, mientras que El gran libro del Reino de la Fantasía centra su aventura en la búsqueda de objetos mágicos.",
+      "texto": "La magia del hielo en el Reino de la Fantasía (Geronimo Stilton), de Geronimo Stilton, comparte autor, protagonista y escenario con este libro. Regreso al Reino de la Fantasía, de Geronimo Stilton, también vuelve a ese mundo, mientras que este volumen se presenta como el gran libro del Reino de la Fantasía.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408074496",
-        "isbn-9788408081210"
+        "isbn-9788408321231",
+        "isbn-9788408074496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0c347e550e37c9f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9658f7adf066417b",
+  "origen": "meta-web"
 }

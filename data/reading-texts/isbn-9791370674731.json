@@ -1,29 +1,39 @@
 {
   "id": "isbn-9791370674731",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que quieren entender los Mundiales desde la geopolítica, la propaganda y la diplomacia deportiva. El libro de Paula Lopez plantea historia de los Mundiales con foco en el poder y el balón, no un anuario de resultados; quien busque solo crónicas de partidos no lo encontrará aquí.",
+      "texto": "Encaja con lectores interesados en las relaciones entre el fútbol, la política y la historia internacional. Su enfoque sobre la propaganda y la diplomacia deportiva responde a intereses distintos de los de quien busca un manual de entrenamiento futbolístico.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 148 páginas de Grupo Editorial Círculo Rojo SL. Ese volumen se maneja bien para consulta y subrayado, y cabe en mochila para leer en trayectos. Al ser una edición en castellano reciente, el texto queda fijado tal como lo presenta la editorial.",
+      "texto": "La edición en tapa blanda reúne 148 páginas dedicadas a la dimensión política y diplomática de los Mundiales de fútbol. Su extensión y encuadernación flexible facilitan llevar el ejemplar durante los desplazamientos. El formato impreso también permite subrayar pasajes sobre geopolítica y propaganda deportiva, incorporar anotaciones personales y recuperar fragmentos en consultas posteriores.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Fútbol y anarquismo (RELECTURAS), de Miguel Fernández Ubiría, el interés por las relaciones entre deporte y política. Paula Lopez centra su atención en la dimensión geopolítica y diplomática de los Mundiales, frente al vínculo específico entre fútbol y anarquismo del otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410677548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1321d3dc7636290e",
-  "origen": "meta-web"
+  "fuente_hash": "6706b692f21c5d8c",
+  "origen": "chatgpt-web"
 }

@@ -4,48 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los enigmas criminales y las investigaciones deductivas con ambientación navideña. Su combinación de asesinatos y entretenimiento lógico lo diferencia de los libros centrados exclusivamente en celebraciones familiares o actividades festivas.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Merry Murdle plantea una investigación criminal que interrumpe los planes navideños del Detective Lógico. Los asesinatos y una desaparición introducen problemas que requieren deducción, mientras que la ambientación festiva establece un contraste con los delitos. La propuesta combina el misterio con una actividad de entretenimiento basada en resolver casos.",
+      "texto": "Encaja con lectores adultos que disfrutan de resolver asesinatos con lógica durante las fiestas. No encaja con quien busque una novela larga o un libro sin acertijos y sin investigación.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 256 páginas en una edición rústica sin solapas. El soporte impreso permite avanzar por los enigmas y volver a páginas anteriores durante la resolución de los casos, sin necesidad de utilizar una pantalla.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Merry Murdle comparte autor y temática criminal con Murdle. Laberinto letal. ¡Monta el puzle y resuelve el caso! (FICCIÓN), que incorpora el montaje de un puzle, frente a la investigación deductiva ambientada en las fiestas navideñas.",
+      "modulo": "encaje_documentado",
+      "texto": "Merry Murdle, de G. T. Karber, propone una lectura de ocio y entretenimiento construida alrededor de casos por resolver. El Detective Lógico ve interrumpidas unas fiestas tranquilas por una serie de asesinatos nada festivos y debe cambiar sus planes.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 256 páginas se manejan bien sobre la mesa para ir resolviendo cada caso con papel y lápiz. Es un formato práctico para leerlo en casa en sesiones cortas durante las fiestas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los dos títulos comparados son de G. T. Karber y comparten autor y deducción con Merry Murdle. Murdle: La universidad del crimen: Gradúate con honores y conviértete en el gran experto en deducción (Voces de hoy) pone el marco en la formación, mientras Murdle: Muchos más crímenes por resolver: 100 acertijos nuevos para agudizar tu lógica y desenmascarar al asesino (Voces de hoy) se organiza como colección de casos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791259579003"
+        "isbn-9791387869939",
+        "isbn-9791387869953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "520d693c7eb406fa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "20c40eeaccf63370",
+  "origen": "meta-web"
 }

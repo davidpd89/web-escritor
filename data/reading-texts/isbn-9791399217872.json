@@ -4,45 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Francisco Ferrer Lerin y prefiere un libro muy breve de 48 páginas en tapa blanda. No encaja con quien necesita novela o ensayo extenso y quiere evitar la poesía que la editorial señala para este título.",
+      "texto": "Para quien lee Poesía en castellano y sigue a Francisco Ferrer Lerín en formato breve. No encaja con quien busque narrativa extensa, porque son 48 páginas en tapa blanda centradas en poema.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, con 48 páginas en la edición de Olifante, Ediciones de Poesia. Esa extensión cabe en bolsillo y la tapa blanda facilita la lectura seguida sin peso.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "formato_edicion",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura únicamente como Tapa blanda, con 48 páginas en edición de Olifante, Ediciones de Poesia. Ese formato sirve para lectura en una sentada y para llevarlo en el bolsillo sin ocupar espacio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con (B)andadas, de David Rejas Plazas y con 100 poemas para matar el tiempo, de Manuel Vivanco, en la adscripción a poesía. Se diferencia por autoría y extensión, ya que Porque se domina el oleaje es de Francisco Ferrer Lerin y consta de 48 páginas en tapa blanda.",
+      "texto": "Metazoa: Presencias faunísticas (NARRATIVA), de Francisco Ferrer Lerín, mantiene al mismo autor pero cambia de poesía a narrativa. 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en género poético y en brevedad, pero con otra autoría y antología distinta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388532122",
+        "isbn-9788412710083",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ea309b752cc9f3d",
+  "fuente_hash": "a21661b30a294b82",
   "origen": "meta-web"
 }

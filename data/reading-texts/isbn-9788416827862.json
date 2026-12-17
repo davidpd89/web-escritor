@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía de Ovidio y en abordar una obra poética de cierta extensión. Sus 256 páginas plantean una lectura más amplia que la de una selección breve de poemas, por lo que responde menos a quienes buscan exclusivamente narrativa en prosa.",
+      "texto": "Encaja con lectores adultos que disfrutan de la poesía clásica de Ovidio en castellano y de las ediciones de la colección NUEVA FONTANA. No encaja con quien busque una novela actual o una lectura breve de entretenimiento, porque se trata de un texto poético clásico de 256 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 256 páginas en castellano y permite distribuir la lectura en distintas sesiones. El soporte físico facilita señalar fragmentos, incorporar anotaciones y regresar a pasajes concretos durante el estudio o la relectura de la obra poética.",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer en casa o llevar en el bolso. Sus 256 páginas lo hacen manejable para una lectura pausada, sin el peso de una edición de gran formato.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el interés por la expresión poética, pero presenta una colección de poemas frente a la obra de Ovidio. 12 sones para 12 poetas, de Anthony Geist, Paco Díez, amplía la perspectiva hacia distintas voces poéticas en lugar de centrarse en un único autor.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, Las metamorfosis: 87 (NUEVA FONTANA) comparte el verso como forma, pero mira a la tradición clásica y a Ovidio en lugar de a la poesía contemporánea. Quien busque poemas actuales en castellano encontrará otra voz en Vivanco; quien prefiera un clásico, tiene aquí la opción de Ovidio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741",
-        "isbn-9791387753689"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe12d56c3d8e07d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "535c2c6c893d2591",
+  "origen": "meta-web"
 }

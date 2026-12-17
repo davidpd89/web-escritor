@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en comprender la herencia genética a partir de características físicas reconocibles, como el cabello pelirrojo o los ojos azules. Su orientación divulgativa se aparta de los manuales especializados destinados a la formación profesional en genética.",
+      "texto": "Encaja con quien quiere entender por qué el pelo, los ojos y la piel varían de color según la genética. No encaja con quien busca manual universitario de genética molecular, porque La genética de los colores de la piel, el pelo y los ojos: Por qué somos rubios, morenos, pelirrojos o tenemos los ojos azules, de Lluís Montoliu, es divulgación en 304 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la relación entre las variaciones genéticas y la pigmentación de personas y animales. Examina cuestiones como la herencia del color ocular, el albinismo y los cambios cromáticos de determinadas especies, además de relacionar la diversidad física humana con el patrimonio genético compartido.",
+      "texto": "Aborda por qué la piel, el pelo y los ojos presentan colores distintos y qué mecanismos genéticos los explican. El enfoque revisa albinismo, pelirrojo y ojos azules, compara con rayas de cebras y cambios en camaleones y pulpos, y desmonta el uso del color para separar personas.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Pinolia consta de 304 páginas en tapa blanda. El soporte físico permite marcar las explicaciones sobre pigmentación y herencia genética, así como recuperar preguntas concretas durante consultas posteriores sin necesidad de repetir toda la lectura.",
+      "texto": "Consta como Tapa blanda, con 304 páginas, en edición Tapa blanda · Pinolia. Ese formato permite lectura con pausas y consulta de ejemplos, con cuerpo suficiente para explicaciones genéticas y preguntas.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Epigenética: Anotaciones en el libro del genoma: 182 (¿QUÉ SABEMOS DE?) comparte con esta obra el interés por la genética y la autoría de Lluís Montoliu, que en aquel título escribe junto a Carlos Romá. El primero se centra en la epigenética, mientras que este volumen estudia las bases hereditarias de la pigmentación.",
+      "texto": "Frente a Epigenética: Anotaciones en el libro del genoma: 182 (¿QUÉ SABEMOS DE?), de Lluís Montoliu, Carlos Romá, que trata anotaciones del genoma, este título se centra en pigmentación humana. Comparte autor y sello divulgativo, pero cambia el objeto de estudio del mecanismo epigenético al color visible de piel, pelo y ojos.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410677401"
@@ -43,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5eef24fee70f87fe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ec4de98028c1829c",
+  "origen": "meta-web"
 }

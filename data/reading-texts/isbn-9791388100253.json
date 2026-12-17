@@ -4,47 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan de los cómics de ciencia ficción con componentes sobrenaturales. Las apariciones fantasmales, las criaturas amenazantes y los objetos peligrosos pueden resultar inquietantes para quienes prefieren aventuras sin elementos de terror.",
+      "texto": "Encaja con lectores juveniles que conocen Star Wars y quieren relatos oscuros sobre la Estrella de la Muerte. No encaja con quien busque una novela larga ni con quien no quiera escenas siniestras en un lugar en ruinas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Star Wars: Historias de la Estrella de la Muerte combina el cómic de ciencia ficción con el terror sobrenatural. La amenaza procede tanto de presencias fantasmales como de criaturas y objetos peligrosos vinculados a una estación espacial destruida.",
+      "texto": "Star Wars: Historias de la Estrella de la Muerte propone relatos en cómic sobre el lado oscuro que queda en la estación destruida. La destrucción de Alderaan pesa en ese escenario, presentado como un sitio inquietante aun después de quedar en pedazos.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 104 páginas de la edición física durante las relecturas y facilita su conservación en una colección de cómics. Kindle permite llevar la obra en un dispositivo compatible, aunque una pantalla pequeña puede dificultar la apreciación de las viñetas.",
+      "texto": "La edición en tapa dura de Star Wars: Historias de la Estrella de la Muerte, de Cavan Scott, es cartoné sin sobrecubierta de Planeta Cómic y tiene 104 páginas, un formato que aguanta bien la relectura y la estantería. En Kindle, ese mismo cómic se lleva entero en el móvil para leerlo en ratos cortos o de viaje.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y universo narrativo con Star Wars. The High Republic nº 01 (Star Wars: Cómics Tomo Marvel). Ambos pertenecen al cómic de ciencia ficción, pero Star Wars: Historias de la Estrella de la Muerte centra su propuesta en el terror sobrenatural, con apariciones fantasmales y criaturas amenazantes.",
+      "texto": "Star Wars. The High Republic nº 01 comparte autor, Cavan Scott, y el universo Star Wars, pero abre otra etapa con otros personajes y conflictos. Star Wars. Yoda, de Cavan Scott y Marc Guggenheim, también es cómic de Star Wars, aunque gira en torno a Yoda y no a la Estrella de la Muerte.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413422961"
+        "isbn-9788413422961",
+        "isbn-9788411611879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bd61b0893e410ae",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a353b94bad7592d3",
+  "origen": "meta-web"
 }

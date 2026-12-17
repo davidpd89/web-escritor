@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que prefieren alternar historias breves escritas por distintos autores. Su carácter macabro y su estructura de antología se alejan de las preferencias de quienes buscan una novela extensa con una única trama.",
+      "texto": "Encaja con quien busca diez historias cortas de terror reunidas en un solo tomo de 288 páginas. No encaja con quien evita lo macabro o quiere novela larga de un solo autor, porque son diez voces distintas.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne los relatos en 288 páginas. Su encuadernación facilita el transporte, mientras que la división en historias permite distribuir la lectura en sesiones independientes.",
+      "texto": "Solo figura en tapa blanda, con 288 páginas, cómodo para leer un relato por noche y compartir. Al ser antología de Umbriel, permite saltar entre Belén Martínez, Tiffany Calligaris y el resto sin perder el hilo.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Ilusiones que matan (Umbriel narrativa), de Tiffany Calligaris, y Espíritu salvaje (Books4pocket narrativa), de Adriana Criado. Frente a estas obras de autoría individual, la antología reúne distintas firmas alrededor de la narrativa breve de carácter macabro.",
+      "texto": "Con Ilusiones que matan (Umbriel narrativa), de Tiffany Calligaris, comparte autora y sello, pero aquel es novela y este es antología de diez relatos. Con Lockdust II, de Álvaro Paris, comparte autor y tono oscuro, pero cambia la estructura coral por una obra de autor único.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388001369",
-        "isbn-9791387749149"
+        "isbn-9791387749149",
+        "isbn-9788412967203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8b1896f11ccb464",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1faa2a26fa82f503",
+  "origen": "meta-web"
 }

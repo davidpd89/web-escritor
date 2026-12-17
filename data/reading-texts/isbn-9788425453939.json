@@ -1,33 +1,33 @@
 {
   "id": "isbn-9788425453939",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos que buscan trabajar sus limitaciones personales mediante estrategias de cambio. Su planteamiento se aparta de los tratados científicos especializados y de las narraciones de ficción, pues el título sitúa la transformación personal en primer plano.",
+      "texto": "Se dirige a lectores interesados en trabajar sus propias limitaciones mediante estrategias psicológicas. Su orientación hacia el desarrollo personal encaja menos con quienes buscan una lectura de ficción o un estudio exclusivamente teórico de la psicología.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 192 páginas y permite alternar la lectura con momentos de reflexión personal. El formato físico facilita marcar pasajes, tomar anotaciones y recuperar las estrategias que cada lector considere aplicables a sus circunstancias.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La revancha de los puntos débiles se presenta en tapa blanda, con 192 páginas en castellano. La edición de Herder Editorial reúne el contenido en un volumen físico manejable para leerlo de principio a fin o volver a determinados apartados.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Ira: Una emoción que hay que domar (y cabalgar) (fuera de colección), también de Roberta Milanese, concentra su tema en una emoción concreta. La revancha de los puntos débiles amplía el foco hacia las limitaciones personales y las estrategias para transformarlas, por lo que responde a una inquietud distinta dentro del ámbito psicológico.",
+      "texto": "Ira: Una emoción que hay que domar (y cabalgar) (fuera de colección) comparte autoría con este libro y aborda la gestión de las dificultades personales desde la psicología. Mientras aquel se concentra en una emoción concreta, esta obra de Roberta Milanese amplía el enfoque al aprovechamiento de las propias limitaciones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ],
       "enlaces": [
@@ -37,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5111f97661bdb55d",
+  "fuente_hash": "34611dcca324e0ea",
   "origen": "chatgpt-web"
 }

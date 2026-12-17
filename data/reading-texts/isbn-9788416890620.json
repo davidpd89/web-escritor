@@ -1,54 +1,66 @@
 {
   "id": "isbn-9788416890620",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una obra ilustrada donde texto e imagen van juntos, firmada por Aitor Saraiba y Paula Bonet. No encaja con quien espera solo novela sin ilustración o una guía práctica.",
+      "texto": "Para quien sigue el trabajo conjunto de Aitor Saraiba y Paula Bonet y la relación entre texto e ilustración. Encaja con lectores de biografías y memorias con componente visual y de arte y diseño. No encaja con quien busque novela lineal sin ilustración.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa dura de Lunwerg Editores, con 416 páginas, escrita por Aitor Saraiba e ilustrada por Paula Bonet. La combinación de autor de texto y autora de ilustración la distingue de ediciones solo textuales.",
+      "texto": "Volumen de Lunwerg Editores en tapa dura publicado el 2018-03-13, con 416 páginas. Figura como obra escrita por Aitor Saraiba e ilustrada por Paula Bonet. El sello lo sitúa entre cómic y novela gráfica y en el área de arte y diseño y narrativa contemporánea.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne escritura e ilustración en un proyecto firmado por Aitor Saraiba y Paula Bonet. El título Por el olvido apunta a memoria y pérdida desde una mirada artística. Se presenta dentro del catálogo de Lunwerg como obra ilustrada de 416 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 416 páginas con ilustración de Paula Bonet se conservan mejor para relectura y regalo. Al estar solo en ese formato, es el que muestra el trabajo gráfico tal como lo edita Lunwerg Editores.",
+      "texto": "Solo figura en Tapa dura entre los formatos disponibles. Con 416 páginas, la tapa dura sostiene mejor la ilustración y la relectura. Resulta adecuado para conservar y para regalo por su volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "editorial"
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Zurcir el cielo: Técnicas de costura, filosofía y tradición japonesa en el arte textil y con La desaparición de Paco (Español Somos8), ambos de Aitor Saraiba. Frente a ellos, Por el olvido: Escrito por Aitor Saraiba. Ilustrado por Paula Bonet (Ilustración) suma la coautoría visual de Paula Bonet y el formato ilustrado de 416 páginas.",
+      "texto": "Frente a Zurcir el cielo: Técnicas de costura, filosofía y tradición japonesa en el arte textil, de Aitor Saraiba, centrado en costura y tradición japonesa, Por el olvido comparte autoría pero añade la ilustración de Paula Bonet. Frente a Pecadoras capitales (Random Cómics), de Ana Galvañ, Mabel Lozano, Malika Favre, Carme Chaparro, Lyona, Magda Bandera, Paula Bonet, Nuria Labari, Sara Morante, Desirée Bela-Lobedde, María Hesse, Tania Llasera, Agustina Guerrero, Samanta Villar, donde Paula Bonet participa en antología, aquí forma dupla estable con Saraiba.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788425236365",
-        "isbn-9788494413797"
+        "isbn-9788417247645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e68f472b1c1bf31d",
+  "fuente_hash": "f666f26afd035ebe",
   "origen": "meta-web"
 }

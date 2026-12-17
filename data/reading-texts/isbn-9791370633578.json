@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías y memorias que prefieren obras de extensión reducida. Sus 130 páginas encajan menos con quienes buscan una biografía extensa o una novela de ficción.",
+      "texto": "Encaja con lectores de Biografías y memorias que busquen un relato breve en primera persona, como ¡Anda, mira! de Miguel Alcantud Rubio. No encaja con quien busque ensayo técnico, novela histórica o manual formativo.",
       "evidencias": [
         "categorias",
+        "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 130 páginas en castellano, manejable para llevar fuera de casa. La versión Kindle permite ajustar el tamaño de letra y leer desde el móvil sin transportar el ejemplar físico.",
+      "texto": "En tapa blanda, sus 130 páginas hacen un volumen ligero para llevar y regalar. En Kindle, el mismo texto de Letrame Grupo Editorial se lee entero en el móvil sin añadir peso.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Anda, mira! comparte el ámbito biográfico con 1 de 700. Mi historia y 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop). El primero anuncia una historia personal desde su título y el segundo plantea una lectura de la experiencia vital a través de lecciones, mientras que la obra de Miguel Alcantud Rubio presenta una extensión de 130 páginas.",
+      "texto": "1 de 700. Mi historia coincide en el formato de memoria personal contada por su protagonista, aunque parte de una experiencia distinta a la de ¡Anda, mira!. \"Mientras el Imperio siga ahí\" (Una conversación): 46 (el paseo central) se aleja hacia la conversación ensayística, no hacia el recuerdo autobiográfico breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388202933",
-        "isbn-9791370092962"
+        "isbn-9788419188359",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0afedfbd4b57a7bc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

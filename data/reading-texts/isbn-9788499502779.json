@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el esoterismo, la teosofía y la interpretación espiritual de los relatos sobrenaturales. Encaja menos con quienes buscan cuentos de terror destinados exclusivamente al entretenimiento.",
+      "texto": "Está dirigido a lectores interesados en el esoterismo, los fenómenos sobrenaturales y las enseñanzas teosóficas. Se distancia de la lectura de terror centrada exclusivamente en el entretenimiento, puesto que cada cuento incorpora una interpretación de su significado oculto.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura combina nueve relatos de atmósfera sobrenatural con enseñanzas de carácter iniciático. El componente fantástico y las situaciones inquietantes funcionan como punto de partida para explorar interpretaciones esotéricas.",
+      "texto": "Combina relatos de ambientación fantástica y sobrenatural con interpretaciones de carácter esotérico. Las situaciones inquietantes funcionan como punto de partida para examinar las enseñanzas iniciáticas que Helena Petrovna Blavatsky desarrolla mediante los argumentos de los cuentos.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición ilustrada incorpora comentarios explicativos asociados a cada uno de los relatos. Sus 444 páginas reúnen el contenido narrativo y las interpretaciones destinadas a examinar su significado esotérico.",
+      "texto": "La edición de Ediciones Librería Argentina incorpora ilustraciones, una traducción al castellano y comentarios explicativos para cada cuento. Sus 444 páginas permiten abordar tanto los argumentos narrativos como las interpretaciones esotéricas que los acompañan.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne en un único volumen de 444 páginas los relatos, las ilustraciones y los comentarios. El soporte físico facilita volver sobre determinados pasajes y contrastarlos con sus interpretaciones durante una lectura pausada.",
+      "texto": "En tapa blanda, el volumen reúne 444 páginas de relatos, ilustraciones y comentarios. El formato físico permite alternar la lectura de los cuentos con la consulta de sus explicaciones y volver a los pasajes que se desean interpretar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -38,11 +40,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La voz del silencio: Escucha tu sabiduría interior.: 43 (TEOSOFIA) comparte autora y orientación teosófica con este volumen. La diferencia está en el planteamiento: aquí las enseñanzas espirituales se desarrollan mediante relatos sobrenaturales acompañados de comentarios interpretativos.",
+      "texto": "La voz del silencio: Escucha tu sabiduría interior.: 43 (TEOSOFIA) comparte la autoría de Helena Petrovna Blavatsky y su vinculación con la teosofía. Mientras aquel título plantea la búsqueda de la sabiduría interior, esta obra utiliza cuentos sobrenaturales acompañados de comentarios para transmitir enseñanzas esotéricas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -52,6 +54,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ca9259a6367a287",
+  "fuente_hash": "9a4b283be924d69c",
   "origen": "chatgpt-web"
 }

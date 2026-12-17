@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que empiezan a familiarizarse con los cuentos clásicos mediante libros manipulables. Sus 12 páginas y su construcción en cartón responden mejor a una primera experiencia lectora que a la búsqueda de una narración extensa.",
+      "texto": "Para lectores de infantil que empiezan con cuentos clásicos en ediciones cortas. Rapunzel (Miniclásicos con ventanas), de Equipo Todolibro, encaja con quien busca fantasía en formato de cartón; no sirve para quien necesita texto largo o versión sin adaptar.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee como libro de cartón con ventanas, levantando cada ventana para avanzar en la trama. Las 12 páginas se prestan a lectura compartida, señalando y nombrando lo que aparece tras cada solapa en castellano.",
+      "evidencias": [
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa dura y libro de cartón aguanta tirones y dobleces propios de manos pequeñas. Sus 12 páginas de Todolibro Ediciones facilitan llevarlo en mochila y usarlo como primer contacto con el cuento.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "edicion"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "La lectura combina el cuento clásico con la exploración de las ventanas incorporadas al libro. El adulto puede acompañar al niño durante la lectura y dejar que participe manipulando las páginas de cartón.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El flautista de Hamelín (Miniclásicos con ventanas), de Equipo Todolibro, repite autoría, editorial Todolibro y el recurso de miniclásicos con ventanas. La diferencia está en el relato que da título, manteniendo el mismo tipo de edición breve.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura y cartón está orientada a la manipulación durante la lectura infantil. Sus 12 páginas permiten completar el cuento en una sesión breve y facilitan su uso compartido entre adultos y niños.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410690882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72e12ee38fcb0deb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "32cee7cd95fdacd5",
+  "origen": "meta-web"
 }

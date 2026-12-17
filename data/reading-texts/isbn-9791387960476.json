@@ -4,52 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la fotografía documental, la memoria urbana y las transformaciones sociales de Madrid. Su contenido visual responde a intereses distintos de los de quien busca una guía turística con itinerarios y recomendaciones de visita.",
+      "texto": "Encaja con quien busca historia visual de Madrid contada por fotógrafos. No encaja con quien busque novela o guía práctica; Madrid.: Retrato de una ciudad. (Libros de Autor), de Varios autores, reúne más de un siglo de vida madrileña en 304 páginas, con imágenes de Alfonso o Robert Capa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición revisada incorpora trabajos de 14 fotógrafos adicionales y amplía el recorrido histórico con un capítulo que comienza en 2020. La Fábrica reúne el material en un volumen de 304 páginas en tapa dura.",
+      "texto": "Es la edición en tapa dura de 304 páginas en castellano, publicada el 2026-11-10. Se presenta como revisada y ampliada, con catorce fotógrafos añadidos y un capítulo que cubre desde 2020 hasta la actualidad, con ensayo inicial de Antonio Muñoz Molina.",
+      "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda Madrid como paisaje humano a partir de fotografías de Alfonso, Henri Cartier-Bresson, Robert Capa, Gerda Taro, William Klein o Alberto García-Alix, entre otros. Recorre la guerra, la posguerra, el desarrollismo y la Movida hasta la pandemia, sumando miradas de Estela de Castro o Lúa Ribeira.",
       "evidencias": [
         "sinopsis_editorial",
-        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa dura. Con 304 páginas, la tapa dura sostiene mejor la reproducción fotográfica y el uso como libro de mesa y consulta.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La evolución social de Madrid se documenta mediante fotografías de diferentes etapas históricas. El volumen relaciona los cambios urbanos con acontecimientos bélicos, transformaciones económicas, movimientos culturales y experiencias colectivas durante la pandemia.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 304 páginas de historia visual y material fotográfico. Su encuadernación rígida responde al uso de un libro de consulta, destinado a observar imágenes y regresar a diferentes periodos históricos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "100 fotografías que remueven la conciencia comparte con este volumen el uso de imágenes para documentar la historia contemporánea. La diferencia está en el alcance temático: el retrato de Madrid sigue la transformación de una ciudad, mientras que el otro libro reúne fotografías históricas de temática más amplia.",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, centrado en imágenes icónicas internacionales, este título se centra en Madrid. Con Las vidas de los objetos, de Varios autores, comparte autoría coral y enfoque visual, pero aquí el hilo es la ciudad y no los objetos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791388023989",
+        "isbn-9788481819380"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e125d239162f9bb1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee62fbb208dae4f3",
+  "origen": "meta-web"
 }

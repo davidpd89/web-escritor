@@ -1,41 +1,44 @@
 {
   "id": "isbn-9791387927127",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las figuras históricas y su representación mediante el cómic. Sus 48 páginas ofrecen una lectura concentrada para quienes prefieren una aproximación gráfica antes que una biografía extensa en prosa.",
+      "texto": "Encaja con quien lee cómic histórico y quiere una lectura breve centrada en Lope de Aguirre y El Dorado, en 48 páginas. No encaja con quien busca una novela extensa ni con quien prefiere una narración sin dibujo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida para conservar y consultar sus 48 páginas de narrativa gráfica. Su extensión permite completar la lectura en una sesión y volver después sobre las ilustraciones.",
+      "texto": "En tapa dura, sus 48 páginas se leen en una sentada y el volumen queda bien conservado en la estantería. Al ser el único formato disponible, la elección se reduce a esa edición de Astiberri Ediciones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Buscavidas (Sillón Orejero) comparte la autoría de Alberto Breccia y el interés narrativo por las vidas humanas. Mientras aquella obra gira alrededor de un personaje que recopila historias ajenas, esta se concentra en una figura histórica determinada.",
+      "texto": "Frente a Buck Jones: 1 (GRAN OESTE), de Alberto Breccia, El Dorado: El delirio de Lope de Aguirre (Sillón Orejero) comparte el dibujo de Alberto Breccia y el formato de cómic. Se diferencia por su autoría compartida con Carlos Albiac y por su tema histórico de 48 páginas, en lugar de una serie del oeste.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387927646"
+        "isbn-9788412858471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71ddf33163d90078",
-  "origen": "chatgpt-web"
+  "fuente_hash": "39c36da6baf60462",
+  "origen": "meta-web"
 }

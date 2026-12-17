@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 6 de Las aventuras de sira y encaja con lectores de Aventuras que siguen series por entregas. Sira. El secreto de la momia: 6 (Las aventuras de sira), de Emmanuel Montiel, tiene 144 páginas y edición en tapa dura. No encaja con quien busque narrativa adulta o libro autoconclusivo sin continuidad.",
+      "texto": "El título lo identifica como el n.º 6 de Las aventuras de sira y encaja con lectores que buscan aventuras en castellano de 144 páginas con protagonista infantil. No encaja con quien busca ensayo para adultos o novela extensa, porque el libro se mueve en Aventuras e Infantil y juvenil.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 144 páginas de Sira. El secreto de la momia: 6 (Las aventuras de sira) resisten mejor el uso en biblioteca y el regalo dentro de una colección. Es el único formato listado, pensado para conservar el volumen de una saga.",
+      "texto": "Solo consta en Tapa dura, con 144 páginas de Travel Bug que resisten mejor el uso en mochila y el préstamo. No hay en esta ficha edición en tapa blanda, Kindle o audiolibro para este título.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), comparte la aventura de exploración, pero Sira. El secreto de la momia: 6 (Las aventuras de sira) es una entrega contemporánea de 144 páginas en tapa dura de Emmanuel Montiel. Frente a A, B, C Y La Sra.smith En Tierra De Vikingos: 11 (MiniMini), ambos son lecturas infantiles por capítulos, aunque uno apuesta por momias y el otro por vikingos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
+        "autores",
+        "numero_paginas",
         "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9788412857597"
       ]
     }
   ],

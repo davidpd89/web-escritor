@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores habituales de manga de ciencia ficción que disfrutan de los combates y de las historias sobre el pasado de sus personajes. La violencia de los enfrentamientos y la numeración avanzada de la entrega lo alejan tanto del público infantil como de quienes buscan una historia independiente.",
+      "texto": "Encaja con lectores de manga de ciencia ficción interesados en los enfrentamientos físicos, las técnicas de combate y la evolución de los personajes. Su contenido violento se aleja de las preferencias de quienes buscan historietas infantiles o aventuras sin enfrentamientos intensos.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Este manga alterna los enfrentamientos físicos con el desarrollo del pasado de sus personajes y sus vínculos con el Panzer Kunst. La evolución de Yôko y Erika aporta una dimensión personal a una trama de ciencia ficción donde también intervienen las ambiciones de Austad.",
+      "texto": "Propone una lectura de ciencia ficción en formato manga que combina acción y desarrollo de personajes. Los enfrentamientos entre distintas técnicas de combate comparten protagonismo con el pasado de Yôko y Erika, cuyas trayectorias personales adquieren importancia dentro del conflicto.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -21,21 +20,22 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 170 páginas permite manejar el manga con comodidad durante la lectura y conservarlo junto a otras entregas. Su encuadernación en rústica sin solapas incorpora una sobrecubierta independiente que protege la cubierta exterior.",
+      "texto": "La edición en tapa blanda reúne 170 páginas de manga en castellano. La encuadernación flexible facilita su transporte y la sobrecubierta proporciona una protección adicional al volumen, especialmente cuando se conserva junto al resto de la colección.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "edicion",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gunnm Alita Mars Chronicle nº 09/11: 9 (Manga Seinen), de Yukito Kishiro, es la comparación más directa por compartir autor y serie. La diferencia está en la numeración: el título identifica el presente volumen como el n.º 10/11, cuya trama desarrolla el pasado de Yôko y Erika junto con los enfrentamientos relacionados con el Panzer Kunst.",
+      "texto": "Gunnm Alita Mars Chronicle nº 09/11: 9 (Manga Seinen) comparte serie y autoría con Gunnm Alita Mars Chronicle nº 10/11. Ambos pertenecen al manga de Yukito Kishiro, aunque sus títulos identifican entregas diferentes de la misma colección.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -45,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee0e7670e785c9f5",
+  "fuente_hash": "c00a6151d104e77c",
   "origen": "chatgpt-web"
 }

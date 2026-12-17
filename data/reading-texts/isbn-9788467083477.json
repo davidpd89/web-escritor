@@ -4,50 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores que disfrutan de la ficción histórica combinada con elementos de misterio. Sus 624 páginas encajan con quienes prefieren novelas extensas, más que con lectores que buscan una intriga breve o una obra de historia estrictamente documental.",
+      "texto": "Encaja con quien busca Novela histórica y Misterio y thriller en edición de bolsillo. No encaja con quien quiere ensayo o relato breve, porque La protegida: Edición limitada a precio especial tiene 624 páginas en libro de bolsillo.",
       "evidencias": [
         "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta publicación es su presentación de bolsillo dentro de la Colección Especial de Booket. Se trata de una edición limitada publicada el 26 de agosto de 2026, con 624 páginas en castellano.",
+      "texto": "Esta edición es Libro de bolsillo de Booket, presentada como Edición limitada a precio especial dentro de Colección Especial. Consta de 624 páginas en castellano y fecha de publicación 2026-08-26.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
-        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para una novela de 624 páginas, la tapa blanda de bolsillo ofrece una presentación compacta que facilita su transporte. Permite conservar la obra en papel y alternar sesiones de lectura doméstica con otras fuera de casa.",
+      "texto": "Figura en Tapa blanda, en concreto como libro de bolsillo. Con 624 páginas, ese formato de Booket ocupa poco en estantería y resiste el transporte diario.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, por su pertenencia a la misma colección editorial. La diferencia reside en la autoría y en la elección de una obra distinta, frente a la propuesta de ficción histórica y misterio de Rafael Tarradas Bultó.",
+      "texto": "Frente a El hijo del Reich (Novela histórica), de Rafael Tarradas Bultó, comparte autoría de Rafael Tarradas Bultó y el encuadre de Novela histórica, pero cambia título y colección. Frente a A oscuras (Andanzas), de Thomas Pynchon, ambas son narrativa extensa en tapa blanda, pero una se sitúa en novela histórica y la otra en otra línea de Andanzas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408326649"
+        "isbn-9788467081725",
+        "isbn-9788411077651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37c766a073f31435",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

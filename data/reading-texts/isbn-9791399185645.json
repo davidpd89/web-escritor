@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Historia y en Siglo XX que quieran el enfoque local de Una ciudad resilente a mediados del siglo XX. Tomo 1: El Puerto de Santa María de Rafael Sánchez González. No encaja con quien busque ficción breve, porque son 799 páginas de estudio histórico en tapa blanda.",
+      "texto": "Una ciudad resilente a mediados del siglo XX. Tomo 1: El Puerto de Santa María de Rafael Sánchez González encaja con lectores de Historia interesados en siglo XX local. Con 799 páginas en tapa blanda de Peripeciaslibros, exige lectura de fondo y consulta; quien busque síntesis divulgativa breve no lo encuentra aquí.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda, con 799 páginas de Peripeciaslibros. Ese volumen pide mesa de trabajo y marca páginas, ya que la extensión dificulta llevarlo como lectura ligera.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "formato_edicion",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Respecto a Una ciudad resilente a mediados del siglo XX: El Puerto de Santa María, del mismo Rafael Sánchez González, comparte objeto y autor, pero el que nos ocupa se identifica como Tomo 1. Frente a 100 fotografías que remueven la conciencia, ambos miran al siglo XX, pero uno lo hace desde historia local de El Puerto de Santa María y el otro desde imágenes.",
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, sus 799 páginas de Peripeciaslibros permiten anotaciones, marcadores y lectura por capítulos. Es el formato disponible para Una ciudad resilente a mediados del siglo XX. Tomo 1: El Puerto de Santa María, pensado para estudio más que para llevar en el móvil.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara directamente con Una ciudad resilente a mediados del siglo XX: El Puerto de Santa María de Rafael Sánchez González, misma obra sin indicación de Tomo 1 en el catálogo. El título lo identifica como el n.º 1, lo que implica continuidad frente a volumen único y explica sus 799 páginas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791399185652",
-        "isbn-9791388023989"
+        "isbn-9791399185652"
       ]
     }
   ],

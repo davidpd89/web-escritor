@@ -4,26 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en La quinta de los molinos, de Mónica García Martínez, una guía breve de 100 páginas sobre un lugar concreto vinculada a tiempo libre. No encaja con quien espera una novela o un estudio histórico extenso, porque el foco es divulgativo y localizado.",
+      "texto": "Encaja con lectores interesados en conocer lugares relacionados con el ocio y las visitas culturales. Su extensión de 100 páginas responde a quienes buscan una lectura centrada en un lugar concreto, antes que una guía general de numerosos destinos.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda y las 100 páginas configuran una edición de extensión reducida. Puede transportarse durante una salida y consultarse sin necesidad de llevar un volumen de gran tamaño.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La quinta de los molinos ofrece sus 100 páginas en un cuaderno fácil de llevar en visita y de guardar como recuerdo. Al figurar solo tapa blanda entre los formatos disponibles, no hay alternativa en Kindle o audiolibro.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a El parque y el palacio del Capricho, de Mónica García Martínez, por autora y enfoque sobre un enclave concreto, aunque La quinta de los molinos trata otro lugar. Frente a Carlos Gardel - la voz del tango, de Mónica García Martínez, coincide en autora y se diferencia por abordar tiempo libre y patrimonio en lugar de figura musical.",
+      "texto": "La quinta de los molinos comparte autoría con El parque y el palacio del Capricho, también de Mónica García Martínez. Ambos títulos centran la atención en lugares concretos, frente al planteamiento más amplio de 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA), dedicado a distintas actividades en una ciudad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +31,12 @@
       ],
       "enlaces": [
         "isbn-9791388158780",
-        "isbn-9791388158872"
+        "isbn-9791388015724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f49ef3ef4f524adc",
-  "origen": "meta-web"
+  "fuente_hash": "608d59b35605365f",
+  "origen": "chatgpt-web"
 }

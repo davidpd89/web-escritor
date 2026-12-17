@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788410476660",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Río rojo: 22 (Artes escénicas), de Ernesto Is, se sitúa en el ámbito del arte y las biografías y memorias. Sus 144 páginas pueden interesar a lectores que buscan publicaciones culturales de extensión breve, pero no a quienes esperan un manual de desarrollo personal o una novela de misterio.",
+      "texto": "Encaja con lectores de Teatro y de Arte y diseño que buscan un texto breve en castellano de Ernesto Is. No encaja con quien quiere novela larga o ensayo académico extenso, pues consta de 144 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 144 páginas de Río rojo: 22 (Artes escénicas) pueden leerse en tapa blanda o Kindle. La edición impresa de Pepitas de calabaza ofrece un volumen físico relativamente breve; la digital permite llevar el texto en un lector electrónico o consultarlo desde el móvil.",
+      "texto": "En tapa blanda, las 144 páginas de la edición de Pepitas de calabaza se manejan bien en sala y en ensayo. En Kindle, el mismo texto de 144 páginas cabe en el móvil para consulta rápida fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 1936: 278 (Teatro), que también pertenece a la colección de Teatro y está firmado por varios autores como Andrés Lima y Albert Boronat, frente a la autoría única de Ernesto Is en Río rojo: 22 (Artes escénicas). Con 25 de noviembre o el comportamiento de las Mariposas comparte el formato teatral breve en castellano, con tono y conflicto distintos al de Río rojo: 22 (Artes escénicas).",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788410060739",
+        "isbn-9791388282782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "237ccb7cdafe479b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fbb64b87aabc33fe",
+  "origen": "meta-web"
 }

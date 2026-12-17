@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, se dirige a lectores interesados en las biografías y el ensayo. El título identifica a Plinio como protagonista de esta obra biográfica. Su planteamiento se aleja de quienes buscan ficción narrativa o un manual práctico.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 344 páginas, Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, puede leerse en tapa blanda o Kindle. La edición física permite conservar el volumen en papel, mientras que Kindle facilita llevarlo en un dispositivo electrónico. Ambos formatos corresponden al mismo título de Ediciones Siruela.",
+      "texto": "Encaja con quien quiere una vida de Plinio contada por Daisy Dunn en 344 páginas, a medio camino entre biografías y memorias e historia, publicada por Ediciones Siruela. No encaja con quien busque ficción contemporánea o un manual breve, porque el libro se centra en reconstrucción histórica y biográfica.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, las 344 páginas de Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor) se prestan a lectura con notas al margen y a regalo. En Kindle ocupa poco en el móvil y permite llevar la obra de Daisy Dunn con búsquedas de nombres y lugares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, coincide en biografía situada en un contexto histórico, pero Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor) se centra en Plinio bajo el Vesubio y lo firma Daisy Dunn. Con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, comparte el formato biográfico de 344 páginas en tapa blanda, con protagonista y época distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791388032813",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e782d0c442ac7b0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bbed4c94d46a9253",
+  "origen": "meta-web"
 }

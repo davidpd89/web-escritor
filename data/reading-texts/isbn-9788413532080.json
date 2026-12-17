@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en conocer la producción ensayística de Juan Manuel Trujillo mediante una edición de su obra reunida. Sus 539 páginas responden a una lectura extensa de autor, distinta de la que busca quien prefiere una introducción breve o una novela de ficción.",
+      "texto": "Para quien quiere reunir en un solo volumen la obra de Juan Manuel Trujillo, con 539 páginas de ensayo. Fundamento de entusiasmo: Obra reunida de Juan Manuel Trujillo encaja con lectores de ensayo que siguen autores canarios y ediciones de Cabildo de Gran Canaria; no encaja con quien busque novela breve o lectura juvenil.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda del Cabildo de Gran Canaria concentra 539 páginas en castellano en un único volumen. Por su extensión, el ejemplar físico permite alternar sesiones de lectura con consultas puntuales y utilizar marcadores para localizar distintos pasajes de la obra reunida.",
+      "texto": "Solo en tapa blanda, con 539 páginas, edición en castellano de Cabildo de Gran Canaria. El lomo ancho pide lectura en mesa y marcador, más que bolsillo, y aguanta el subrayado continuado.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) el planteamiento de reunir textos de un mismo autor. El volumen de Juan Manuel Trujillo presenta su obra reunida, mientras que el de Alejandro Llano Cifuentes concentra su contenido en cuestiones de metafísica y filosofía del lenguaje.",
+      "texto": "Comparado con (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, ambos son ensayos reunidos en torno a un autor, pero el de Trujillo es obra reunida propia y el otro es estudio sobre Kant. Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, coincide en volumen extenso, aunque uno es compilación de un autor y el otro es divulgación histórica.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9788431340995",
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c34c89dbf00aee88",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y narrativa contemporánea que buscan una lectura larga en castellano. Amargo, amargo (Literaturas), de Joanna Bator, con 672 páginas en tapa blanda de Alfaguara, no encaja con quien busque relato corto o ensayo.",
+      "texto": "Encaja con lectores de narrativa contemporánea y novela histórica que afrontan novelas largas de 672 páginas. No encaja con quien busca ensayo o lectura breve, porque Amargo, amargo (Literaturas) es una novela extensa en tapa blanda.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "editorial",
         "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda para Amargo, amargo (Literaturas), de Joanna Bator. Sus 672 páginas en tapa blanda de Alfaguara piden marcapáginas y tiempo, es el formato que hay para esta edición.",
+      "texto": "Solo consta en Tapa blanda. Sus 672 páginas en tapa blanda hacen más llevadero el volumen en mano y en mochila que una edición rígida. Es un formato que permite avanzar por una narración larga sin el peso extra de la tapa dura.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El silencio de la reina (Espasa Narrativa), de Fiona Davis, ambos están en narrativa, pero Amargo, amargo (Literaturas) se adscribe a narrativa contemporánea y novela histórica según la editorial Alfaguara. El título de Fiona Davis y el de Joanna Bator comparten extensión novelesca y tapa blanda, pero difieren en autoría y contexto histórico. Otro afín, La bicicleta robada, también combina búsqueda personal y trasfondo histórico, aunque con autor distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467081589",
+        "isbn-9791399130829"
       ]
     }
   ],

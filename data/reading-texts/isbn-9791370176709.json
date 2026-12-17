@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan romance sensual, segundas oportunidades sentimentales y protagonistas que necesitan recuperar su autonomía. El castillo proporciona el escenario de la relación amorosa, por lo que el planteamiento se distancia del terror sobrenatural.",
+      "texto": "Encaja con quien lee romance contemporáneo con bibliotecaria que empieza de cero y marchante de arte en castillo. No encaja con quien evita historias de segunda oportunidad tras plantón en el altar y tensión por demonios personales como los de Joss Beckett.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela romántica centrada en la tensión entre independencia personal y compromiso afectivo. La atracción entre una bibliotecaria que acaba de romper su compromiso matrimonial y un marchante de arte plantea un conflicto donde el deseo convive con las dificultades emocionales.",
+      "texto": "Propone una lectura de romance de la Miniserie Bianca, la número 241. Sigue a Ginny, bibliotecaria, y a Joss en Transilvania, con una invitación a un trabajo, conexión eléctrica y negociación entre libertad recién descubierta y sentimientos profundos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 192 páginas en tapa blanda ofrecen una edición manejable para quienes prefieren leer novelas románticas de extensión contenida. El formato facilita llevar el ejemplar durante desplazamientos o reservarlo para varias sesiones breves de lectura.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El arte de seducir a tu rival: 242 (Miniserie Bianca) comparte autora y colección con esta novela de Michele Renae. La diferencia está en el origen de la tensión romántica: la rivalidad entre futuros amantes frente a una relación que surge durante la búsqueda de independencia tras una infidelidad.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda y consta de 192 páginas en la edición de Harlequin Ibérica. Ese formato corto se lee en una tarde y se guarda fácil, sin necesidad de tapa dura ni de audiolibro para esta extensión.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte serie y autora con El arte de seducir a tu rival: 242 (Miniserie Bianca), de Michele Renae, pero aquí el escenario es Transilvania con castillo y no rivalidad laboral. Frente a 10 citas a ciegas (Ficción), de Ashley Elston, mantiene el motivo de citas y nuevo comienzo, con foco en una pareja adulta y trama de aventura puntual en lugar de estructura de citas múltiples.",
+      "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370176716"
+        "isbn-9791370176716",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65b6eae78e497756",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2e8eb41140a90588",
+  "origen": "meta-web"
 }

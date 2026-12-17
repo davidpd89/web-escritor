@@ -4,52 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a niños que sienten curiosidad por la caca y a familias que desean conversar sobre este asunto cotidiano mediante imágenes. Su planteamiento como álbum ilustrado de 20 páginas encaja con las lecturas infantiles compartidas, frente a quienes buscan explicaciones médicas o tratados sobre el aparato digestivo.",
+      "texto": "Encaja con público de Infantil y juvenil que busca un libro de cartón de 20 páginas de Mathis para manipulación diaria. No encaja con quien espera capítulos largos, porque la edición es tapa dura y de extensión corta.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas",
+        "autores",
+        "formato_edicion",
         "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El álbum puede utilizarse durante una lectura acompañada para conversar sobre la caca y formular preguntas relacionadas con este tema cotidiano. El adulto puede detenerse en las ilustraciones, dejar que el niño las describa y permitirle pasar las páginas de cartón. Sus 20 páginas permiten distribuir estas conversaciones en sesiones breves.",
+      "texto": "Se usa como libro de cartón para mirar, nombrar y pasar páginas gruesas con autonomía. Sus 20 páginas de Editorial Luis Vives (edelvives) están pensadas para la manipulación repetida propia del álbum ilustrado.",
       "evidencias": [
-        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura corresponde a una edición en cartón de 20 páginas. Su soporte rígido permite que los niños manipulen el ejemplar durante la lectura acompañada, practiquen el paso de páginas y regresen a las ilustraciones sin depender siempre de la ayuda de un adulto.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias",
+        "editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años comparte el interés por la curiosidad infantil. Frente a las preguntas sobre asuntos diversos de ese título, el álbum de Mathis toma la caca como tema central y plantea una lectura ilustrada de 20 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "En este catálogo solo figura en Tapa dura como libro de cartón. Ese formato de Editorial Luis Vives aporta resistencia al uso diario y conserva mejor las ilustraciones que una edición más blanda.",
       "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta, ambos están en Infantil y juvenil pero uno reúne preguntas y respuestas y el otro es un álbum ilustrado de Mathis. Frente a 100 juegos divertidos - el fútbol, de BALLON, uno propone juegos y el otro lectura de 20 páginas en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "afines_catalogo"
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788353755235"
+        "isbn-9791370342135",
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23472c9eb06a2d06",
-  "origen": "chatgpt-web"
+  "fuente_hash": "459afad2efa6ee09",
+  "origen": "meta-web"
 }

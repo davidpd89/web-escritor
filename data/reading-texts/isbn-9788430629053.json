@@ -4,50 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la historia desde abajo y quiere entender la conquista de libertades en clave ciudadana, en la órbita de poder y política. No encaja si busca una biografía individual o un manual cronológico de hechos políticos.",
+      "texto": "Encaja con quien busca historia sobre poder y política contada desde la ciudadanía y lee ensayo breve de 224 páginas. No encaja con quien quiere novela histórica o relato centrado en un solo personaje, porque aquí firman ocho autores.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la conquista de libertades a partir de historias ciudadanas, con una mirada alternativa a la oficial. El enfoque colectivo lo firman ocho autoras y autores y la editorial lo sitúa en historia y poder y política.",
+      "texto": "Trata la conquista de libertades desde una mirada ciudadana, como anuncia el título Historias ciudadanas: Una historia alternativa de la conquista de nuestras libertades (Historia). Lo firman Pilar Mera, María Muñoz, Elia Blanco Rodríguez y otros cinco autores, con edición de Taurus en castellano y encuadre en historia, poder y política.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, en la edición de Taurus en castellano con 224 páginas. Con ese volumen, el formato blanda sirve para lectura seguida y para tenerlo a mano como referencia de historia y poder y política. Publicado el 25 de junio de 2026, es el único disponible para este título.",
+      "texto": "Entre los formatos disponibles solo figura Tapa blanda, en edición Tapa blanda · Taurus en castellano. Con 224 páginas, esa tapa blanda de Taurus resulta manejable para subrayar, llevar en bolso y leer en trayectos, frente a una tapa dura más pesada para un ensayo de historia y poder y política.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
         "editorial",
-        "numero_paginas",
         "idioma",
+        "numero_paginas",
         "categorias",
-        "fecha_publicacion",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con Mujeres en transición: La movilización femenina en España en tiempos de cambio (Sílex Universidad Contemporánea), ambos miran movilizaciones colectivas, pero este abarca libertades en sentido amplio y aquel se centra en la movilización femenina. Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, comparte la revisión de relatos históricos, con marco español en un caso y mexicano en el otro.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791388205361",
-        "isbn-9786073848442"
+        "formato_edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8fd39cbe72a824f",
+  "fuente_hash": "cad852b00b9a3343",
   "origen": "meta-web"
 }

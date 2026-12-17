@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eres el brillo en una noche de estrellas encaja con lectores que buscan narrativa contemporánea con componentes románticos y de aventuras. Su combinación de géneros se aleja de las preferencias de quienes buscan exclusivamente historias de amor sin elementos de aventura.",
+      "texto": "Eres el brillo en una noche de estrellas encaja con lectores de Romance y Narrativa contemporánea que siguen a Sara Andaluz y buscan una historia de Aventuras en 358 páginas. No encaja con quien evite el romance contemporáneo largo o busque solo misterio, porque la editorial la incluye en romance, narrativa contemporánea, aventuras.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 358 páginas en una edición física que permite intercalar marcadores y conservar el ejemplar en la biblioteca personal. La versión Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de la letra.",
+      "texto": "En Tapa blanda, Eres el brillo en una noche de estrellas, de Sara Andaluz, suma 358 páginas de Sara Andaluz Rodríguez, cómoda para lectura continuada y para regalo. En Kindle, dentro de los formatos disponibles Tapa blanda y Kindle, se lleva entero en el móvil y facilita la lectura nocturna.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiene aire romántico cercano a El amor en el lugar correcto, en el momento justo (ROMÁNTICA), de Ali McNamara, los dos en romance, aunque el de Sara Andaluz figura también como aventuras y suma 358 páginas. Frente a Desafiando la tormenta: 2 (VeRa), de Elliot Rose, comparte serie romántica contemporánea, pero uno es segunda entrega identificada en el título y el otro es volumen único de Sara Andaluz Rodríguez.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387601812",
+        "isbn-9791387575625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "55c0423ffbb18863",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

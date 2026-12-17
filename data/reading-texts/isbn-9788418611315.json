@@ -4,24 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sierra del cuervo encaja con lectores habituales de narrativa contemporánea que buscan una obra de extensión media. Sus 350 páginas se alejan de las preferencias de quienes buscan cuentos breves o lecturas para una sola sesión.",
+      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de extensión media para leer en varias sesiones. Sus 350 páginas se alejan de lo que busca quien prefiere una lectura breve o un texto de consulta.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 350 páginas en un volumen de cubierta flexible. Este formato facilita llevar el libro durante los desplazamientos y continuar la lectura fuera de casa.",
+      "texto": "La sierra del cuervo se presenta en una edición en castellano de 350 páginas, publicada por La Rosa de Papel en tapa blanda. Sus cubiertas flexibles favorecen el transporte frente a una encuadernación rígida de dimensiones equivalentes. Por su extensión, es un volumen pensado para repartir la lectura en varias sesiones, aunque conviene proteger las esquinas y el lomo si se lleva habitualmente en una mochila.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sierra del cuervo comparte espacio dentro de la narrativa contemporánea con (A)típicas y 10 citas a ciegas (Ficción). La diferencia comprobable está en la autoría: Juan Gil Palao firma su obra individualmente, mientras que (A)típicas tiene dos autoras y 10 citas a ciegas (Ficción) pertenece a Ashley Elston.",
+      "texto": "La sierra del cuervo y (A)típicas permiten explorar la narrativa de distintos autores. Mientras Juan Gil Palao firma su obra en solitario, (A)típicas reúne la autoría de Laura Távora de la Riva y Paula Domínguez Domínguez.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,8 +31,7 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9788408234401"
+        "isbn-9791399148749"
       ]
     }
   ],

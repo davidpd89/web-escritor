@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde primeros cursos que disfrutan de aventuras breves y del formato cómic, con 64 páginas. No encaja con quien busca novela larga para adultos, porque Nessa Princesa 4 - Concurso De Talentos (Tinta) está incluido en infantil.",
+      "texto": "Encaja con lectores infantiles que disfrutan de las historias de Nessa Princesa y de un concurso de talentos. Quien busque una novela larga sin ilustraciones o una historia para lectores mayores no encontrará aquí ese tipo de lectura.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 64 páginas se sostienen bien en manos pequeñas y aguantan el uso en mochila. Es el formato disponible para esta edición de Algar de Nessa Princesa 4 - Concurso De Talentos (Tinta).",
+      "texto": "En tapa blanda, sus 64 páginas resultan ligeras para leer en casa, en el colegio o de viaje. Esa edición de Algar permite llevar el cuarto volumen de Nessa Princesa sin que pese en la mochila.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
@@ -23,19 +23,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ajax 3. ¡Gatocórcholis! comparte el público infantil y la estructura de serie numerada, pero es otra colección y otro protagonista. Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids) también es novela gráfica infantil, pero se centra en dragones y profecía, no en concurso de talentos.",
+      "texto": "Comparte con 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril), de Atolonia, el formato breve en cómic y el público infantil. Se diferencia en la protagonista y la situación: aquí Nessa Princesa participa en un concurso de talentos, mientras aquel gira en torno a una fiesta de la amistad.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387744205",
-        "isbn-9788427223516"
+        "isbn-9788468377667"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "397c86c9c3b6cdc5",
+  "fuente_hash": "dd5fca22507f0fcf",
   "origen": "meta-web"
 }

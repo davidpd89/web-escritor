@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788429030358",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Psicopatía y adolescencia. Un análisis clínico, jurídico y criminológico: Un análisis clínico, jurídico y criminológico (Derecho penal) se orienta a lectores adultos interesados en la relación entre conducta, salud mental y derecho penal. Su perspectiva especializada se aparta de las guías generales de crianza y de los libros de autoayuda.",
+      "texto": "Encaja con estudiantes y profesionales del derecho, la psicología y la criminología interesados en la adolescencia desde un enfoque clínico, jurídico y criminológico. No encaja con quien busque un relato de casos o una guía de intervención para familias.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se presenta en tapa blanda, con 112 páginas en castellano y edición de Editorial Reus S.a. Su extensión permite manejarla como volumen físico de consulta sobre psicopatía adolescente y derecho penal.",
+      "texto": "Solo está en tapa blanda, cómodo para leer sus 112 páginas en una o dos sesiones y consultarlas después. Su brevedad lo hace manejable como texto de estudio o de referencia puntual.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Habitar la consulta: Manual jurídico, ético, deontológico y de buena praxis para la práctica privada de la psicología comparte la mirada jurídica y ética sobre la práctica de la psicología, pero se centra en la consulta privada y no en la adolescencia. La diferencia está en el objeto: aquí el análisis de la psicopatía en la adolescencia, allí la praxis profesional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399236132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "748263fafbd44ac9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a7d3bdd7dfd3e2eb",
+  "origen": "meta-web"
 }

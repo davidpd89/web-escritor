@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cruzando fronteras se dirige a lectores interesados en la literatura de viajes y los desplazamientos entre territorios. Sus 300 páginas encajan menos con quienes buscan una lectura muy breve o prefieren géneros centrados en otros temas.",
+      "texto": "Encaja con lectores de novela histórica y aventuras que quieran una historia en castellano vinculada a viajes; Cruzando fronteras, de Ricardo Valenzuela, tiene 300 páginas. No encaja con quien busque ensayo académico o guía de viaje práctica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 300 páginas y permite llevar el libro durante los desplazamientos. Sus cubiertas flexibles facilitan guardarlo en una mochila y alternar la lectura con otras actividades.",
+      "texto": "La edición en Tapa blanda de Cruzando fronteras, de Ricardo Valenzuela, con 300 páginas, funciona para lectura seguida y para prestar. Solo figura Tapa blanda, sin versión en tapa dura, Kindle o audiolibro para este título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la temática viajera con 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA). Este último concentra su propuesta en actividades dentro de una ciudad, mientras que Cruzando fronteras plantea desde su título una perspectiva centrada en el desplazamiento entre territorios.",
+      "texto": "Sonó un violín en París (Novela) comparte la filiación de novela con trasfondo histórico, aunque desde un escenario urbano europeo. Corto Maltés. Las Etiópicas. Color pertenece al ámbito de aventuras y viajes dibujados, con estructura de cómic, frente a Cruzando fronteras, que se presenta como novela en tapa blanda.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791388015946"
+        "isbn-9788467080124",
+        "isbn-9788467943221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e33c1ce2140e29d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "387dd407cef0e3d9",
+  "origen": "meta-web"
 }

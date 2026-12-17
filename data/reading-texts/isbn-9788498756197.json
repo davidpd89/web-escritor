@@ -1,27 +1,33 @@
 {
   "id": "isbn-9788498756197",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales, emprendedores y lectores interesados en la innovación dentro del entorno empresarial. Su planteamiento se orienta a comprender ese fenómeno, frente a las necesidades de quienes buscan instrucciones técnicas de programación o desarrollo de productos.",
+      "texto": "Encaja con lectores adultos interesados en la innovación desde Silicon Valley, a partir de la mirada de Fernando Domínguez Pinuaga. No encaja con quien busque un manual fiscal o un curso técnico, porque el libro tiene 152 páginas y un enfoque de visión sobre innovación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra su contenido en 152 páginas. Esta extensión permite distribuir la lectura en sesiones breves y llevar el volumen a reuniones, desplazamientos o actividades de formación empresarial.",
+      "texto": "La única opción es la tapa blanda de Gestión 2000, con 152 páginas de la visión de Fernando Domínguez Pinuaga sobre la innovación desde Silicon Valley. Despierta: Una visión sobre la innovación desde el corazón de Silicon Valley (Gestión 2000) se termina en pocas sesiones y se guarda con facilidad junto a otros libros de economía y empresa. Al no haber Kindle ni audiolibro en esta edición, la lectura es en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1415d62912141463",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8bc0a03900cefad3",
+  "origen": "meta-web"
 }
