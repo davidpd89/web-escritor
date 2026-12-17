@@ -76,11 +76,18 @@ def _hallazgos_seo(datos: dict) -> list[dict]:
     return salida
 
 
-LECTORES = {'lector': _hallazgos_lector, 'interacciones': _hallazgos_lector,
+def _hallazgos_escritorio(datos: dict) -> list[dict]:
+    # qa/recorrido-clics-escritorio.mjs: {base, hallazgos:[{tipo, detalle, ruta}]}; sin informe o sin hallazgos = nada
+    return [dict(clase=h['tipo'], detalle=h.get('detalle', ''), donde=h.get('ruta') or '?')
+            for h in (datos or {}).get('hallazgos', [])]
+
+
+LECTORES = {'lector': _hallazgos_lector, 'interacciones': _hallazgos_lector, 'escritorio': _hallazgos_escritorio,
             'enlaces': _hallazgos_enlaces, 'seo': _hallazgos_seo}
 COMANDOS = {
     'lector': 'python qa/recorrido_lector.py --salida lector',
     'interacciones': 'python qa/recorrido_lector_interacciones.py --salida interacciones',
+    'escritorio': 'node qa/recorrido-clics-escritorio.mjs publicada escritorio.json',
     'enlaces': 'python qa/enlaces_internos_recorrido.py --base publicada --out enlaces.json',
     'seo': 'python qa/seo_tecnico_recorrido.py --base publicada --out seo.json',
 }

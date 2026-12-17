@@ -49,13 +49,9 @@
     "sin_valor_dias": 30
   },
   "transicion": {
-    "_doc": "Mientras el ruleset siga exigiendo los contextos de abajo, sus workflows conservan pull_request y terminan en segundos (ci_plan.py los da por no aplicables en la PR), así la propia PR de workflows puede fusionarse. Tras cambiar el ruleset (scripts/ruleset_aplicar.py) se vacía esta sección y se quita pull_request de esos workflows.",
-    "contextos_aun_en_el_ruleset": ["lighthouse", "pa11y-baseline", "reflow-sitewide"],
-    "workflows_pr_transitorios": [
-      "lighthouse-ci.yml",
-      "pa11y-baseline.yml",
-      "sitewide-reflow-qa.yml"
-    ]
+    "_doc": "Vacía desde 17/12/2026: el ruleset ya no exige lighthouse, pa11y-baseline ni reflow-sitewide y sus workflows no escuchan pull_request (ADR 0009). Si hiciera falta otra transición, se rellena aquí.",
+    "contextos_aun_en_el_ruleset": [],
+    "workflows_pr_transitorios": []
   },
   "slo": {
     "_doc": "PR pequeña (<= 10 ficheros y <= 300 líneas, sin bots) de creación a fusión, últimos 30 días. El pulso avisa si se incumple dos días seguidos.",

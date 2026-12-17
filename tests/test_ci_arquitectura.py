@@ -124,6 +124,12 @@ class ArquitecturaDeCI(unittest.TestCase):
         self.assertEqual(sorted(workflows_en_pr()), sorted(permitidos),
                          'workflows con pull_request distintos de pr.workflows + la transición (ADR 0005/0009)')
 
+    def test_workflows_pr_exactos(self) -> None:
+        self.assertEqual(sorted(workflows_en_pr()),
+                         ['content-index-check.yml', 'pr-marcadores.yml', 'required-merge-gate.yml',
+                          'visual-regression-qa.yml'],
+                         'solo estos workflows escuchan pull_request (ADR 0009); la QA pesada va a main y de noche')
+
     def test_la_transicion_no_mezcla_con_lo_definitivo(self) -> None:
         cfg = config()
         transitorios = set(cfg['transicion']['workflows_pr_transitorios'])
