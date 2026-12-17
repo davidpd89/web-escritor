@@ -12,6 +12,7 @@ no el código de salida:
   pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
 - `main_rojo`: el último veredicto de algún workflow en main es un fallo (cancelados y saltados no cuentan; `ignorar`
   excluye por nombre). Los QA que solo corren tras fusionar dejaron main en rojo horas sin aviso (09/12).
+- `disco`: GB libres de la unidad por debajo de `minimo_gb` (10): el disco C: lleno paró tareas el 15/12.
 - `cupo_workers`: invocaciones de Workers de hoy (UTC, GraphQL) por encima de `umbral` × `cupo_workers`. Al pasar el
   cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
   cayó así sin aviso. Credenciales: CLOUDFLARE_ANALYTICS_TOKEN o la sesión OAuth de wrangler (`wrangler login`).
@@ -26,7 +27,7 @@ config/pulso.json del repo: la ruta no viene de argumentos, porque de ella salen
 """
 from __future__ import annotations
 
-import argparse, datetime as dt, json, os, re, subprocess, sys, tempfile, urllib.request
+import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -357,6 +358,14 @@ def chequear_cupo_workers(c, t, medir=None):
     return total < c.get('umbral', 0.8) * cupo, texto
 
 
+def chequear_disco(c, t, libre=None):
+    """GB libres del disco por encima del mínimo. El 15/12 el disco C: se llenó (paró samuel57) y la limpieza solo
+    dejaba una línea en su registro: nadie lo supo hasta que fallaron las tareas."""
+    ruta = c.get('disco') or ROOT.anchor
+    gb = (libre or (lambda r: shutil.disk_usage(r).free))(ruta) / 1e9
+    return gb >= c.get('minimo_gb', 10), f'{gb:.1f} GB libres en {ruta} (aviso por debajo de {c.get("minimo_gb", 10)} GB)'
+
+
 # --- Avisos -------------------------------------------------------------------------------------------------------
 
 def tema_ntfy():
@@ -435,6 +444,8 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
             elif 'slo_ci' in c:
                 bien, texto, logs[n] = chequear_slo_ci(c, t, logs.get(n, {}))
                 resultados[n] = (bien, texto)
+            elif 'disco' in c:
+                resultados[n] = chequear_disco(c, t)
             elif 'cupo_workers' in c:
                 resultados[n] = chequear_cupo_workers(c, t, cupo)
         except Exception as e:  # una comprobación rota se avisa como tal, no tumba las demás
