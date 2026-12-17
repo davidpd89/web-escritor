@@ -299,11 +299,24 @@ def normalizado(texto: str) -> list[str]:
     return [l.rstrip() for l in texto.replace('\r\n', '\n').split('\n') if l.strip()]
 
 
+# Ref de git seguro (`rama:ruta`, `HEAD~1:ruta`...): sin '-' inicial ni caracteres de shell/opción.
+RE_REF_SEGURA = re.compile(r'^[A-Za-z0-9_][A-Za-z0-9_./~^@:+,=-]*$')
+
+
 def leer_origen(origen: str) -> str:
-    ruta = Path(origen)
-    if ruta.is_file():
-        return ruta.read_text(encoding='utf-8')
-    r = subprocess.run(['git', 'show', origen], cwd=RAIZ, capture_output=True, check=False)
+    """Lee el origen: un fichero DENTRO de la raíz del repo, o un objeto de git (`ref:ruta`)."""
+    if not origen or origen.startswith('-'):
+        raise SystemExit(f'origen no válido (no puede estar vacío ni empezar por "-"): {origen!r}')
+    raiz = RAIZ.resolve()
+    ruta = (raiz / origen).resolve()  # una ruta absoluta sustituye a la raíz; se valida abajo
+    if ruta.is_relative_to(raiz):
+        if ruta.is_file():
+            return ruta.read_text(encoding='utf-8')
+    elif ruta.exists():
+        raise SystemExit(f'ruta fuera de la raíz del repo ({raiz}): {origen}')
+    if not RE_REF_SEGURA.match(origen) or '..' in origen:
+        raise SystemExit(f'ref de git no válida: {origen!r}')
+    r = subprocess.run(['git', 'show', '--end-of-options', origen], cwd=raiz, capture_output=True, check=False)
     if r.returncode != 0:
         raise SystemExit(f'no se pudo leer {origen}: {r.stderr.decode("utf-8", "replace").strip()}')
     return r.stdout.decode('utf-8')
