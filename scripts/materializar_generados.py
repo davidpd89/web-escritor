@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))   # importable con importlib desde tests/
 import git_estado  # noqa: E402
+from cerrojo_build_pesado import cerrojo  # noqa: E402  (un solo build pesado a la vez entre worktrees)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -248,17 +249,18 @@ def main(argv: list[str]) -> int:
             with open(salida, 'a', encoding='utf-8') as f:
                 f.write(f'huella={h}' + chr(10))
         return 0
-    if '--asegurar-dia' in argv:
-        asegurar_del_dia()
+    with cerrojo('materializar_generados ' + ' '.join(argv)):   # RAM: 1,5 GB catálogo + 1,7 GB pagefind
+        if '--asegurar-dia' in argv:
+            asegurar_del_dia()
+            return 0
+        if '--asegurar' in argv:
+            _a_github_output('construido', asegurar())   # la acción solo guarda caché si de verdad construyó
+            return 0
+        if '--check' not in argv:
+            construir()
+        if '--solo-construir' not in argv:
+            comprobar()
         return 0
-    if '--asegurar' in argv:
-        _a_github_output('construido', asegurar())   # la acción solo guarda caché si de verdad construyó
-        return 0
-    if '--check' not in argv:
-        construir()
-    if '--solo-construir' not in argv:
-        comprobar()
-    return 0
 
 
 def cli(argv: list[str]) -> int:

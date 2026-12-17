@@ -26,6 +26,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
+from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre worktrees
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX
 from reading_intake_core import strip_shouting, decode_text_entities
 from reading_titles import display_title, etiqueta_paginas
@@ -4915,26 +4916,31 @@ def main():
     global HOY  # skipcq: PYL-W0603 - parámetro del proceso, se fija una vez al arrancar
     HOY = dia_del_despliegue(args.hoy, os.environ)
     try:
-        data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
-        books, outputs = render_outputs(root, data)
-        comparar = _Fases('comparar con disco')
-        drift = []
-        for rel, text in outputs.items():
-            target = root / rel
-            current = None if not target.exists() else (target.read_bytes().decode('utf-8') if rel.endswith('.ics') else target.read_text(encoding='utf-8'))
-            if current != text:
-                drift.append(rel)
-                if not args.check:
-                    target.parent.mkdir(parents=True, exist_ok=True)
-                    (target.write_bytes(text.encode('utf-8')) if rel.endswith('.ics') else target.write_text(text, encoding='utf-8', newline='\n'))
-        comparar.marca(f'{len(outputs)} archivos')
-        comparar.cierra()
-        require(not args.check or not drift, 'Catálogo desactualizado: ' + ', '.join(drift))
-        print(f'Catálogo OK: {len(books)} libros publicados; {len(drift)} archivos {"pendientes" if args.check else "actualizados"}.')
-        return 0
+        with cerrojo('build-reading-catalogue ' + ('--check' if args.check else '')):
+            return _construir_y_comparar(args, root)
     except (ValidationError, ValueError, KeyError, TypeError) as exc:
         print(f'ERROR: {exc}', file=sys.stderr)
         return 1
+
+
+def _construir_y_comparar(args, root):
+    data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
+    books, outputs = render_outputs(root, data)
+    comparar = _Fases('comparar con disco')
+    drift = []
+    for rel, text in outputs.items():
+        target = root / rel
+        current = None if not target.exists() else (target.read_bytes().decode('utf-8') if rel.endswith('.ics') else target.read_text(encoding='utf-8'))
+        if current != text:
+            drift.append(rel)
+            if not args.check:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                (target.write_bytes(text.encode('utf-8')) if rel.endswith('.ics') else target.write_text(text, encoding='utf-8', newline='\n'))
+    comparar.marca(f'{len(outputs)} archivos')
+    comparar.cierra()
+    require(not args.check or not drift, 'Catálogo desactualizado: ' + ', '.join(drift))
+    print(f'Catálogo OK: {len(books)} libros publicados; {len(drift)} archivos {"pendientes" if args.check else "actualizados"}.')
+    return 0
 
 
 if __name__ == '__main__':
