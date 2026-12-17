@@ -130,6 +130,17 @@
    "ignorar": []
   },
   {
+   "nombre": "racha roja en main",
+   "racha_main": true,
+   "minimo": 3,
+   "ventana": 300
+  },
+  {
+   "nombre": "PR con auto-merge atascada",
+   "pr_atascada": true,
+   "max_min": 60
+  },
+  {
    "nombre": "smoke producción",
    "workflow": "production-smoke-monitor.yml",
    "max_horas": 13

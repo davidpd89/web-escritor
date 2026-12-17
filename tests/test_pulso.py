@@ -124,6 +124,110 @@ class Locales(unittest.TestCase):
     def test_sin_fichero_avisa(self):
         self.assertFalse(pulso.chequear_local({'local': 'otro'}, T, self.dir)[0])
 
+class RachaMain(unittest.TestCase):
+    """Tres rojos seguidos de un mismo workflow en main (push o schedule) avisan; un éxito corta la racha."""
+
+    @staticmethod
+    def r(nombre, conclusion, n, event='push'):
+        return {'workflowName': nombre, 'conclusion': conclusion, 'createdAt': f'2026-12-10T{n:02d}:00:00Z',
+                'url': f'https://x/{nombre}/{n}', 'event': event}
+
+    def chequear(self, runs, **c):
+        return pulso.chequear_racha_main({'racha_main': True, **c}, T, lambda *_: runs)
+
+    def test_tres_rojos_seguidos_avisan_con_la_cuenta(self):
+        bien, texto = self.chequear([self.r('qa', 'failure', n) for n in range(1, 5)] + [self.r('qa', 'success', 0)])
+        self.assertFalse(bien)
+        self.assertIn('qa (4 seguidos', texto)
+
+    def test_dos_rojos_o_un_exito_en_medio_no_avisan(self):
+        self.assertTrue(self.chequear([self.r('qa', 'failure', 1), self.r('qa', 'failure', 2)])[0])
+        runs = [self.r('qa', 'failure', 1), self.r('qa', 'failure', 2), self.r('qa', 'success', 3),
+                self.r('qa', 'failure', 4), self.r('qa', 'failure', 5)]
+        self.assertTrue(self.chequear(runs)[0])
+
+    def test_cancelados_no_cortan_ni_suman_y_otros_eventos_no_cuentan(self):
+        runs = [self.r('qa', 'failure', 1), self.r('qa', 'cancelled', 2), self.r('qa', 'failure', 3),
+                self.r('qa', 'failure', 4)]
+        self.assertFalse(self.chequear(runs)[0])
+        manual = [self.r('qa', 'failure', n, event='workflow_dispatch') for n in range(1, 5)]
+        self.assertTrue(self.chequear(manual)[0])
+
+    def test_un_workflow_no_tapa_a_otro_y_gh_caido_no_cuenta(self):
+        runs = [self.r('a', 'failure', 1), self.r('b', 'failure', 2), self.r('a', 'failure', 3), self.r('b', 'success', 4)]
+        self.assertTrue(self.chequear(runs)[0])
+
+        def caido(*_):
+            raise RuntimeError('sin red')
+        self.assertIsNone(pulso.chequear_racha_main({'racha_main': True}, T, caido)[0])
+
+
+class PrAtascadas(unittest.TestCase):
+    """PR con auto-merge activo más de 60 min y en DIRTY o BLOCKED."""
+
+    @staticmethod
+    def pr(n, estado, minutos, draft=False, auto=True):
+        enabled = (T - dt.timedelta(minutes=minutos)).isoformat() if auto else None
+        return {'number': n, 'url': f'https://x/pull/{n}', 'isDraft': draft, 'mergeStateStatus': estado,
+                'autoMergeRequest': {'enabledAt': enabled} if auto else None}
+
+    def chequear(self, prs):
+        return pulso.chequear_pr_atascadas({'pr_atascada': True, 'max_min': 60}, T, lambda *_: prs)
+
+    def test_dirty_y_blocked_pasada_la_hora_avisan(self):
+        bien, texto = self.chequear([self.pr(1, 'DIRTY', 90), self.pr(2, 'BLOCKED', 61)])
+        self.assertFalse(bien)
+        self.assertIn('#1 DIRTY 90 min', texto)
+        self.assertIn('#2 BLOCKED', texto)
+
+    def test_recientes_borradores_sin_auto_merge_y_otros_estados_no_avisan(self):
+        self.assertTrue(self.chequear([self.pr(1, 'DIRTY', 30), self.pr(2, 'BLOCKED', 300, draft=True),
+                                       self.pr(3, 'DIRTY', 300, auto=False), self.pr(4, 'CLEAN', 300),
+                                       self.pr(5, 'BEHIND', 300)])[0])
+
+    def test_gh_caido_no_cuenta(self):
+        def caido(*_):
+            raise RuntimeError('sin red')
+        self.assertIsNone(pulso.chequear_pr_atascadas({'pr_atascada': True}, T, caido)[0])
+
+
+class PulsoProgramado(unittest.TestCase):
+    """Contrato (17/12): el pulso paró del 11/12 al 17/12 porque su único disparador era la tarea de Windows de la
+    autorreparación, desactivada. Debe tener un disparador programado en Actions, sin LLM, que no dependa de ella."""
+
+    def test_un_workflow_con_schedule_corre_el_pulso_en_modo_actions(self):
+        import re
+        ficheros = [f for f in (ROOT / '.github/workflows').glob('*.yml')
+                    if 'scripts/pulso.py --actions' in f.read_text(encoding='utf-8')]
+        self.assertTrue(ficheros, 'ningún workflow corre scripts/pulso.py --actions: el pulso volvería a depender del PC')
+        for f in ficheros:
+            texto = f.read_text(encoding='utf-8')
+            crons = re.findall(r"^\s*-\s*cron:\s*'([^']+)'", texto, re.M)
+            self.assertTrue(any(c.split()[1] == '*' or c.split()[1].startswith('*/') for c in crons),
+                            f'{f.name}: el pulso necesita un cron al menos horario, hay {crons}')
+            self.assertIn('GH_TOKEN', texto)
+            self.assertNotRegex(texto, r'(?i)uses:.*(claude|anthropic|openai)|secrets\.\w*(claude|anthropic|openai)')
+
+    def test_el_modo_actions_solo_usa_comprobaciones_de_github(self):
+        config = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
+        utiles = [c['nombre'] for c in config['comprobaciones'] if any(k in c for k in pulso.CLAVES_ACTIONS)]
+        for nombre in ('racha roja en main', 'PR con auto-merge atascada', 'main en rojo'):
+            self.assertIn(nombre, utiles)
+        self.assertNotIn('tarea web-escritor-autorepair', utiles)
+
+    def test_actions_filtra_la_configuracion_y_no_falla_el_job(self):
+        with tempfile.TemporaryDirectory() as d, \
+                unittest.mock.patch.object(pulso, 'ESTADO_DIR', pulso.Path(d)), \
+                unittest.mock.patch.object(pulso, 'comprobar', lambda cfg, *_: (
+                    {c['nombre']: (False, 'x') for c in cfg['comprobaciones']}, {})), \
+                unittest.mock.patch.object(pulso, 'ntfy', return_value=True) as aviso, \
+                unittest.mock.patch('sys.stdout', new_callable=io.StringIO) as salida:
+            self.assertEqual(pulso.main(['--actions']), 0)
+        self.assertNotIn('autorepair', salida.getvalue())
+        self.assertIn('racha roja en main', salida.getvalue())
+        aviso.assert_called_once()
+
+
 class MainRojo(unittest.TestCase):
     """El último veredicto de cada workflow en main manda; cancelados y saltados no cuentan."""
 
@@ -274,7 +378,7 @@ class Comprobar(unittest.TestCase):
         nombres = [c['nombre'] for c in config['comprobaciones']]
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
-            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers', 'disco')), 1, c)
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main', 'pr_atascada', 'cupo_workers', 'disco')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
