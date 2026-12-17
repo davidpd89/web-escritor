@@ -4729,7 +4729,7 @@ class _Fases:
         print(f'[{self.nombre}] total: {total:.1f} s', file=sys.stderr, flush=True)
         resumen = os.environ.get('GITHUB_STEP_SUMMARY')
         if resumen:
-            with open(resumen, 'a', encoding='utf-8') as fh:
+            with open(resumen, 'a', encoding='utf-8', newline='\n') as fh:
                 fh.write(f'### {self.nombre}: {total:.1f} s\n\n| fase | s |\n|---|---:|\n')
                 fh.writelines(f'| {f} | {t:.1f} |\n' for f, t in self.filas)
                 fh.write('\n')
