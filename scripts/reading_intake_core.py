@@ -373,7 +373,9 @@ def canonical_authors(names, index=None) -> list[str]:
 
 
 def author_index(names=None) -> dict:
-    """Clave plegada -> nombres de ficha. Sin `names`, los del registro de autores del repositorio."""
+    """Clave plegada -> nombres de ficha. Sin `names`, los del registro de autores del repositorio, con el nombre que
+    se muestra (`display_author`: «Adams.» → «Adams»), igual que el constructor y que el catálogo publicado; si no,
+    `canonical_authors` devolvería la grafía de origen de la ficha y el libro dejaría de coincidir con ella."""
     if names is not None:
         return _author_index(names)
     path = Path(__file__).resolve().parents[1] / "data/reading-authors.json"
@@ -384,7 +386,7 @@ def author_index(names=None) -> dict:
     if _AUTHOR_INDEX.get("key") != key:
         records = json.loads(path.read_text(encoding="utf-8"))
         records = records.get("autores", []) if isinstance(records, dict) else records
-        _AUTHOR_INDEX.update(key=key, index=author_index(a["nombre"] for a in records))
+        _AUTHOR_INDEX.update(key=key, index=author_index(display_author(a["nombre"]) for a in records))
     return _AUTHOR_INDEX["index"]
 
 

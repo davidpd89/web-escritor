@@ -3,14 +3,13 @@
 // Uso: node qa/autores-sellos-recorrido.mjs <publicada|local> [informe.json] [N autores] [N sellos]
 // El informe se escribe siempre dentro de qa-artifacts/ (solo se usa el nombre del fichero).
 import { chromium } from 'playwright';
-import { mkdir, writeFile } from 'node:fs/promises';
-import path from 'node:path';
+import { writeFile } from 'node:fs/promises';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const base = Object.hasOwn(BASES, process.argv[2]) ? BASES[process.argv[2]] : undefined;
 if (!base) { console.error('Base desconocida: usa publicada o local'); process.exit(2); }
-const nombreInforme = path.basename(process.argv[3] || 'autores-sellos-recorrido.json');
-if (['', '.', '..'].includes(nombreInforme)) { console.error('Nombre de informe no válido'); process.exit(2); }
+const rutaSalida = rutaInforme(process.argv[3], 'autores-sellos-recorrido.json');
 const nAutores = Math.min(Math.max(Number(process.argv[4]) || 60, 1), 300);
 const nSellos = Math.min(Math.max(Number(process.argv[5]) || 30, 1), 150);
 
@@ -91,8 +90,7 @@ try {
 } finally {
   await navegador.close();
 }
-await mkdir('qa-artifacts', { recursive: true });
-await writeFile(path.join('qa-artifacts', nombreInforme), JSON.stringify(informe, null, 1));
+await writeFile(rutaSalida, JSON.stringify(informe, null, 1));
 console.log(`autores ${informe.autores.length}, sellos ${informe.sellos.length}, con fallos ${informe.fallos.length}`);
 for (const f of informe.fallos.slice(0, 40)) console.log(f.ruta, f.fallos.join(' ; '));
 process.exit(informe.fallos.length ? 1 : 0);
