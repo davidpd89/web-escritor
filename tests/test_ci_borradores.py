@@ -47,6 +47,8 @@ def falla_en_borrador(job: dict, condicion: str) -> bool:
 class Borradores(unittest.TestCase):
     def test_obligatorios_escuchan_ready_for_review(self) -> None:
         for nombre in PESADOS:
+            if 'pull_request' not in on(cargar(nombre)):
+                continue  # ADR 0009: la QA pesada ya no escucha la PR
             with self.subTest(nombre):
                 tipos = set((on(cargar(nombre)).get('pull_request') or {}).get('types') or [])
                 self.assertTrue(TIPOS <= tipos, f'{nombre}: pull_request.types debe incluir {sorted(TIPOS - tipos)}')

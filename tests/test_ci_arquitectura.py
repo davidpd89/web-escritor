@@ -76,6 +76,12 @@ class ArquitecturaDeCI(unittest.TestCase):
         self.assertEqual(sorted(workflows_en_pr()), sorted(permitidos),
                          'workflows con pull_request distintos de pr.workflows + la transición (ADR 0005/0009)')
 
+    def test_workflows_pr_exactos(self) -> None:
+        self.assertEqual(sorted(workflows_en_pr()),
+                         ['content-index-check.yml', 'pr-marcadores.yml', 'required-merge-gate.yml',
+                          'visual-regression-qa.yml'],
+                         'solo estos workflows escuchan pull_request (ADR 0009); la QA pesada va a main y de noche')
+
     def test_la_transicion_no_mezcla_con_lo_definitivo(self) -> None:
         cfg = config()
         transitorios = set(cfg['transicion']['workflows_pr_transitorios'])
@@ -99,9 +105,9 @@ class ArquitecturaDeCI(unittest.TestCase):
                 grupo = datos['concurrency']['group']
                 self.assertIn("'main'", grupo, 'main comparte un grupo: un activo y un pendiente (el último commit)')
                 self.assertIn("'noche'", grupo)
-                cancelar = str(datos['concurrency']['cancel-in-progress'])
-                self.assertIn("github.event_name == 'pull_request'", cancelar,
-                              'solo la PR cancela el run en curso; main y la noche no se cancelan')
+                self.assertNotIn('pull_request', grupo + str(on), 'la QA pesada ya no corre en la PR (ADR 0009)')
+                self.assertIs(datos['concurrency']['cancel-in-progress'], False,
+                              'main y la noche no cancelan el run activo: coalescen')
 
     def test_ningun_obligatorio_es_qa_pesada_salvo_transicion(self) -> None:
         cfg = config()
