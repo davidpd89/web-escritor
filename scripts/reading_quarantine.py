@@ -45,6 +45,7 @@ MAX_NEW_SHARE = 0.5        # más de la mitad de las altas apartada = regla rota
 MAX_PUBLISHED_SHARE = 0.01 # más del 1 % de lo publicado revertido = regresión global
 ALERT_NEW_SHARE = 0.05     # más del 5 % de las altas apartadas (y al menos 2): se publica, pero con alerta
 ALERT_MIN_BOOKS = 2
+RECUPERADORES = None      # None: la fuente por ISBN real (todostuslibros); los tests ponen () o uno falso
 REINTENTO_DIAS = 7         # un apartado por contrato se reprueba a la semana aunque nada suyo haya cambiado
 _spec = importlib.util.spec_from_file_location('reading_catalogue_build', ROOT / 'scripts/build-reading-catalogue.py')
 build = importlib.util.module_from_spec(_spec)
@@ -515,7 +516,10 @@ def repair_normalizar(books, root, today):
     """Reescribe lo que la fuente trajo sucio (autor en mayúsculas, mojibake, HTML, ISBN con guiones, fecha d/m/a, URL
     http, sinopsis gritada o desmesurada) en vez de parar la carga o apartar el libro. Ver reading_normalizar.py."""
     import reparar_en_origen  # el módulo único de reparación: reading_normalizar + reglas del contrato
-    return sum(reparar_en_origen.reparar(books, previos=LAST.get('previos')).values())
+    # Sin ficha previa (un alta con título «A»), la otra fuente por ISBN (todostuslibros): hasta el 16/12 nadie la pasaba
+    # a reparar() y isbn-9781329655430 volvía a cuarentena cada noche. Solo se consulta si el título sigue ilegible.
+    recuperadores = RECUPERADORES if RECUPERADORES is not None else (reparar_en_origen.recuperador_ttl(),)
+    return sum(reparar_en_origen.reparar(books, previos=LAST.get('previos'), recuperadores=recuperadores).values())
 
 
 REPAIRS = (repair_catalogue_publishers, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading,
