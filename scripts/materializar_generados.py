@@ -34,6 +34,10 @@ CREAN_RUTAS = (
     ('build-reading-catalogue.py',),
     ('build-bot-index.py',),
     ('build-editoriales.py', '--data', 'data/editoriales.json', '--output', '.'),
+    # El radar depende del día (plazos): sin esto el despliegue de las 00:05 de Madrid publicaba el JSON/ICS/HTML
+    # del commit y una convocatoria que vencía ayer seguía publicada hasta que radar-clock-refresh fusionaba (17/12:
+    # Post-deploy deep audit rojo, «diversidad-entre-piratas-2026: expired»). Sin --today manda site_today()/CATALOGO_HOY.
+    ('build-radar-opportunities.py', '--data', 'data/radar-opportunities.json', '--out', 'convocatorias-escritores'),
     ('build-page-order.py',),
 )
 INDEXAN = (

@@ -37,6 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REPO = os.environ.get('GITHUB_REPOSITORY', 'davidpd89/web-escritor')
 ETIQUETA = 'ready-to-merge'
+EXCLUIDA = 'no-fusionar'  # veto manual: gana siempre sobre ready-to-merge y sobre el auto-merge en sombra
 ESPERADO = ROOT / 'config' / 'ruleset-esperado.json'
 PREFIJO_NOCTURNA = 'automation/reading-catalogue-'
 
@@ -53,6 +54,8 @@ import gh_listas  # noqa: E402
 def es_candidata(pr: dict, sombra: bool) -> str | None:
     """Origen de la petición de fusión ('etiqueta' / 'auto-merge') o None."""
     if pr.get('isDraft') or (pr.get('state') or 'OPEN') != 'OPEN':
+        return None
+    if EXCLUIDA in {l.get('name') for l in pr.get('labels') or []}:
         return None
     if ETIQUETA in {l.get('name') for l in pr.get('labels') or []}:
         return 'etiqueta'
@@ -187,7 +190,13 @@ def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool, ahora:
     else:
         if paradas:  # nadie más puede avanzar: la cabeza sigue como estaba
             acciones.append(paradas[0][0])
-    return acciones or [{'accion': 'nada', 'motivo': 'sin PR candidatas'}]
+    acciones = acciones or [{'accion': 'nada', 'motivo': 'sin PR candidatas'}]
+    for pr in sorted(prs, key=lambda p: p['number']):  # solo informativo, tras la decisión real
+        etiquetas = {l.get('name') for l in pr.get('labels') or []}
+        if EXCLUIDA in etiquetas and not pr.get('isDraft') and (pr.get('state') or 'OPEN') == 'OPEN'                 and (ETIQUETA in etiquetas or (sombra and pr.get('autoMergeRequest'))):
+            acciones.append({'accion': 'excluir', 'pr': pr['number'],
+                             'motivo': f'lleva la etiqueta `{EXCLUIDA}`: no es candidata aunque pida fusión'})
+    return acciones
 
 
 # ---------------------------------------------------------------- GitHub
