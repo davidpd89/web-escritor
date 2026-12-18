@@ -1162,8 +1162,12 @@ def next_batch(books, parked, size, out=None, agrupar_autor=False):
 # Repartirse la cola por dirección o por `--parte` obligaba a reiniciarlos todos para sumar uno y aun así se pisaban
 # al cruzarse. Cada libro en consulta tiene una reserva en `out/.reservas/<id>`, creada de forma atómica (O_EXCL):
 # ningún otro bucle lo toma mientras exista. Se borra al terminar el lote, salga bien o mal; si el proceso muere,
-# caduca a las RESERVA_TTL (más que el plazo de cualquier consulta, con sus turnos de corrección).
-RESERVA_TTL = 2 * 3600
+# caduca a las RESERVA_TTL.
+# 18/12: eran 2 h, pensadas para que no caducara en mitad de una consulta larga; pero `mantener_reservas` la renueva
+# cada 60 s mientras dura el lote, así que solo la de un proceso muerto llega a envejecer. Al reiniciar los carriles,
+# las reservas de los hijos cerrados dejaban sus libros (y, al agrupar por autor, sus autores enteros) fuera de
+# todos los bucles durante 2 h. Diez renovaciones perdidas bastan para dar por muerto al dueño.
+RESERVA_TTL = 10 * 60
 
 
 def reservar(out, book_id):
