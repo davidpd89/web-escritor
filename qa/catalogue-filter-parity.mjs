@@ -9,6 +9,8 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { FACETS, filtrar } from './catalogue-filter-reference.mjs';
+import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 
 const origin = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const TOTAL = Number(process.env.QA_PARITY_QUERIES || 2000);
@@ -18,7 +20,6 @@ const TOTAL = Number(process.env.QA_PARITY_QUERIES || 2000);
 const MIN_RANDOM = Number(process.env.QA_PARITY_MIN_RANDOM || 300);
 const BUDGET_MS = Number(process.env.QA_PARITY_BUDGET_S || 240) * 1000;
 const SEED = Number(process.env.QA_PARITY_SEED || 20261118);
-const PAGE_SIZE = 24;
 
 // Mulberry32: misma semilla, mismas consultas en cualquier máquina.
 const rng = (seed => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; })(SEED);

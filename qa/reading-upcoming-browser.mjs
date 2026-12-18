@@ -4,6 +4,8 @@
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {enteroEs} from './lib/numero-es.mjs';
+import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const limitMs = Number(process.env.UPCOMING_LIMIT_MS || 8000);
@@ -35,8 +37,8 @@ try {
     const first = await visible(page);
     const label = await countText(page);
     const total = enteroEs(label), pages = Number(await page.locator('[data-catalogue-pagination] input[max]').getAttribute('max'));
-    assert.ok(total > 24, `hay más de una página de próximos: ${label}`);
-    assert.equal(first.length, 24, 'la primera página trae 24 libros');
+    assert.ok(total > PAGE_SIZE, `hay más de una página de próximos: ${label}`);
+    assert.equal(first.length, PAGE_SIZE, `la primera página trae ${PAGE_SIZE} libros`);
     assert.ok(first.every(b => b.published >= today.slice(0, b.published.length)), 'ningún libro ya publicado: ' + JSON.stringify(first.filter(b => b.published < today).slice(0, 3)));
     const dates = first.map(b => b.published);
     assert.deepEqual(dates, [...dates].sort(), 'del más cercano al más lejano');
@@ -59,7 +61,7 @@ try {
     if (await last.count()) {
       await last.click();
       await page.waitForFunction(p => document.querySelector('.catalogue-pagination [aria-current="page"]')?.textContent === String(p), pages);
-      assert.equal((await visible(page)).length, total - 24 * (pages - 1));
+      assert.equal((await visible(page)).length, total - PAGE_SIZE * (pages - 1));
     }
     assert.deepEqual(errors, []);
     results.push({viewport: viewport.width, ms: elapsed, total, pages});
