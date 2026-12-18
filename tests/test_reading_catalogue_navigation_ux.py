@@ -6,6 +6,8 @@ import importlib.util
 import json
 import re
 import unittest
+import warnings
+from datetime import date
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
@@ -137,8 +139,19 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         pages = [ROOT / 'recomendaciones/index.html', *sorted((ROOT / 'recomendaciones/pagina').glob('*/index.html'))]
         html = ''.join(p.read_text(encoding='utf-8') for p in pages)
         expected = sum(1 for b in books for o in builder.amazon_prices(b) if builder.price_discount(b, o, anchor))
-        self.assertGreater(expected, 0)
+        # Contrato: toda ficha con descuento vigente muestra su insignia y ninguna sin descuento vigente la muestra.
+        # Con 0 vigentes (barrido de precios de hace más de OFFER_MAX_DAYS días) hay que ver 0 insignias, no fallar:
+        # 17/12/2026 este test exigía > 0 y tumbaba todas las PR mientras la carga nocturna no consultaba Amazon.
         self.assertEqual(html.count('class="catalogue-format__off"'), expected)
+        # La antigüedad del barrido se vigila aparte y solo avisa (umbrales: conservar, no bloquear).
+        sweep = builder.offers_sweep(books)
+        try:
+            age = (date.fromisoformat(anchor) - date.fromisoformat(sweep)).days
+        except ValueError:
+            age = 0
+        if age > builder.OFFER_MAX_DAYS:
+            warnings.warn(f'Barrido de precios de hace {age} días ({sweep}, referencia {anchor}): '
+                          f'{expected} descuentos vigentes. Aviso, no fallo.', stacklevel=1)
 
     def test_only_reliable_filters_and_no_scores_are_public(self):
         # David 2026-11-08: «Día de la Madre» mostraba cualquier libro de crianza. Temática, temporada, contenido

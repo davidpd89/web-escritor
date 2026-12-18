@@ -32,8 +32,8 @@ class Plan(unittest.TestCase):
 
     def test_herramientas_de_agentes_y_qa_python_no_arrancan_ninguna_suite(self):
         # Medido el 16/12: 4 de las últimas 30 PR de trabajadores solo tocaban esto y arrancaban reflow y contenidos.
-        for files in (['config/lecciones.json'], ['qa/seo_tecnico_recorrido.py'], ['.claude/skills/x/SKILL.md'],
-                      ['config/lecciones.json', 'qa/a.py', 'tests/test_a.py', 'docs/x.md']):
+        for files in (['config/lecciones/x.json'], ['qa/seo_tecnico_recorrido.py'], ['.claude/skills/x/SKILL.md'],
+                      ['config/lecciones/x.json', 'qa/a.py', 'tests/test_a.py', 'docs/x.md']):
             for suite in ('reflow', 'pa11y', 'lighthouse', 'visual'):
                 self.assertFalse(plan(suite, files)['run'], (suite, files))
             r = indices(files)
@@ -41,9 +41,9 @@ class Plan(unittest.TestCase):
 
     def test_config_que_alimenta_al_sitio_sigue_ejecutando(self):
         self.assertTrue(plan('reflow', ['config/reading-moods.json'])['run'])
-        self.assertTrue(plan('reflow', ['config/lecciones.json', 'assets/styles.css'])['run'])
+        self.assertTrue(plan('reflow', ['config/lecciones/x.json', 'assets/styles.css'])['run'])
         self.assertIn('catalogo', indices(['config/reading-moods.json'])['grupos'])
-        self.assertIn('catalogo', indices(['config/lecciones.json', 'data/content-registry.json'])['grupos'])
+        self.assertIn('catalogo', indices(['config/lecciones/x.json', 'data/content-registry.json'])['grupos'])
 
     def test_el_propio_plan_ejecuta_todo(self):
         for suite in ('reflow', 'pa11y', 'lighthouse', 'visual'):
@@ -77,8 +77,24 @@ class Plan(unittest.TestCase):
         self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], exists=lambda f: False)['routes'], [])
         self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], lane='content')['routes'], [])
 
+    def test_la_qa_pesada_no_corre_en_la_pr_segun_el_fichero_de_config(self):
+        # ADR 0009: la lista sale de la base, no de la PR; sin lista legible, suite completa.
+        solo = json.dumps({'pr': {'suites_ci_plan': ['visual', 'indices']}})
+        for suite in ('pa11y', 'lighthouse', 'reflow'):
+            r = ci_plan.plan(suite, 'pull_request', 'base', 'head', 'rama', files=['assets/css/site.css'],
+                             lane='full', leer=lambda path: solo)
+            self.assertEqual((r['run'], r['lane']), (False, 'postmerge'), suite)
+        r = ci_plan.plan('visual', 'pull_request', 'base', 'head', 'rama', files=['assets/css/site.css'],
+                         lane='full', leer=lambda path: solo)
+        self.assertTrue(r['run'])
+        r = ci_plan.plan('reflow', 'pull_request', 'base', 'head', 'rama', files=['assets/css/site.css'],
+                         lane='full', leer=lambda path: 'no es json', exists=lambda f: True)
+        self.assertTrue(r['run'])  # falla hacia lo seguro
+        self.assertTrue(ci_plan.plan('reflow', 'push', '', '', 'main')['run'])  # main y la noche, siempre completo
+
     def test_lighthouse_y_visual_solo_sus_rutas_tocadas(self):
-        leer = lambda path: (ROOT / path).read_text(encoding='utf-8')  # noqa: E731
+        todas = json.dumps({'pr': {'suites_ci_plan': ['lighthouse', 'visual']}})  # estas reglas valen cuando la suite corre
+        leer = lambda path: todas if path == ci_plan.CHECKS_CONFIG else (ROOT / path).read_text(encoding='utf-8')  # noqa: E731
 
         def p(suite, files, **kw):
             return ci_plan.plan(suite, 'pull_request', 'base', 'head', 'rama', files=files, lane='full',

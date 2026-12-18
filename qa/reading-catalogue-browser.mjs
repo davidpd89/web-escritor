@@ -127,16 +127,21 @@ try {
     const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid' }).format(marketClock);
     // Las fichas hidratadas se rellenan al mostrarse: el descuento confirmado se lee de data-format-discounts («formato:%:fecha»).
     const best = await allBooks(page).then(books => page.evaluate(([books, today, sweep]) => books.map(card => Math.max(0, ...(card['format-discounts'] || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d || sweep)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), [books, madrid, sweep]));
-    await page.waitForFunction(() => document.querySelector('.catalogue-format__off.is-current'), null, { polling: 250 });
+    // Descuentos vigentes: solo se espera la insignia si alguna ficha tiene uno (> 0). Con el barrido de precios
+    // de hace más de 3 días no hay ninguno y entonces no debe verse ninguna (17/12/2026: 30 s de espera en vano).
+    const anyCurrent = best.some(pct => pct > 0);
+    if (anyCurrent) await page.waitForFunction(() => document.querySelector('.catalogue-format__off.is-current'), null, { polling: 250 });
+    else console.log(`::warning::Sin descuentos vigentes en el catálogo (último barrido de precios: ${sweep}). Aviso, no fallo.`);
     const badges = await page.locator('[data-catalogue-book] .catalogue-format__off.is-current').count();
-    assert.ok(badges > 0, 'no discount badges rendered');
+    if (anyCurrent) assert.ok(badges > 0, 'no discount badges rendered');
+    else assert.equal(badges, 0, 'discount badges rendered without any current discount');
     for (const checked of await page.locator('.catalogue-format__off.is-current').evaluateAll((els, s) => els.map(e => e.dataset.offerChecked || s), sweep)) assert.ok((Date.parse(madrid) - Date.parse(checked)) / 864e5 <= 3, `expired badge ${checked}`);
     await page.locator('[data-filter="estado"]').evaluate(el => { el.value = 'todos'; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); });
     await openFilters(page);
     await page.locator('[data-panel-section="precio"]').evaluate(d => { d.open = true; });
     const discountBox = page.locator('[data-filter="descuento"]');
     await discountBox.check();
-    await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '')), best.filter(pct => pct >= 1).length);
+    await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '')) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), best.filter(pct => pct >= 1).length);
     assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('descuento'), '1');
     await discountBox.uncheck();
     // Los enlaces antiguos mantienen sus umbrales aunque el control visible sea una casilla.
@@ -191,7 +196,8 @@ try {
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
     await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);
     await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo({ top: 0, behavior: 'instant' }); });
-    await page.waitForFunction(() => window.scrollY === 0);
+    // Reintenta el scroll dentro de la espera: carga perezosa o anclaje de scroll pueden recolocarlo y scrollY puede quedar fraccional.
+    await page.waitForFunction(() => { if (Math.round(window.scrollY) > 1) window.scrollTo({ top: 0, behavior: 'instant' }); return Math.round(window.scrollY) <= 1; }, null, { polling: 100 });
     await page.screenshot({ path: `${OUT}/catalogue-${width}.png`, fullPage: true });
     await page.goto(`${BASE}/cuaderno/`);
     assert.equal(await page.locator('.cuaderno-feature h2 a, .cuaderno-entry h3 a').count(), 8);

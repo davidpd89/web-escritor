@@ -74,7 +74,10 @@ lh.html
 artifacts/
 qa-artifacts/
 .lighthouseci/
-.ci/
+# .ci/ son informes locales (git add -f si uno entra en una PR); solo .ci/pendientes/ se versiona: una fila = un
+# fichero (scripts/pendientes_indice.py). .ci/PENDIENTES.md es el índice generado y sigue ignorado.
+.ci/*
+!.ci/pendientes/
 
 # Preview local de /apoyar/ (generada; nunca se versiona)
 /lab/donaciones-preview/
@@ -104,6 +107,8 @@ qa-artifacts/
 /recomendaciones/ofertas.json
 /recomendaciones/ofertas-estado.json
 /recomendaciones/indice-catalogo.json
+/recomendaciones/bot-books.json
+/recomendaciones/bot-books/
 /recomendaciones/proximos-lanzamientos.ics
 /recomendaciones/**/*.xml
 /.local/materializado.huella

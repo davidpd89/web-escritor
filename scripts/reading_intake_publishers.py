@@ -30,8 +30,18 @@ def relevant_publisher(record: dict) -> bool:
     return True  # All subject areas are eligible; the source validates each edition.
 
 
+def linkable_publisher(record: dict) -> bool:
+    """Un sello con ficha publicada se puede ENLAZAR sea cual sea su modelo editorial.
+
+    `relevant_publisher` decide qué sellos se buscan o se crean; no debe impedir enlazar
+    un libro a una ficha que ya existe (decisión del 16/12: «por verificar», «coedición», «mixto»).
+    """
+    return bool(record.get("publish") and record.get("name") and record.get("slug"))
+
+
 def resolve_publishers(editoriales: dict, overrides: list[dict] | None = None,
-                       *, max_publishers: int | None = None) -> list[dict]:
+                       *, max_publishers: int | None = None,
+                       include_existing: bool = False) -> list[dict]:
     """Return canonical publisher slugs with optional manually supplied aliases.
 
     Overridden entries always use the canonical site's slug from editoriales.
@@ -44,7 +54,7 @@ def resolve_publishers(editoriales: dict, overrides: list[dict] | None = None,
                        if record.get("name")}
     result = []
     for record in editoriales.get("publishers", []):
-        if not relevant_publisher(record):
+        if not (linkable_publisher(record) if include_existing else relevant_publisher(record)):
             continue
         override = indexed_by_slug.get(record["slug"]) or indexed_by_name.get(_key(record["name"])) or {}
         if override.get("enabled") is False:

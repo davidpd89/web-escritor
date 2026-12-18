@@ -5,14 +5,10 @@
 // órdenes y páginas. Se ejecuta con cada versión y se comparan las salidas con `node qa/buscador-paridad-datos.mjs --comparar a.json b.json`.
 import { createRequire } from 'node:module';
 import fs from 'node:fs';
-import path from 'node:path';
+import { rutaInforme } from './lib/salida-qa.mjs';
 const require = createRequire(import.meta.url);
-// Las rutas de argv se acotan a qa-artifacts/ (solo el nombre del fichero).
-const enArtifacts = (ruta) => {
-  const nombre = path.basename(String(ruta || ''));
-  if (['', '.', '..'].includes(nombre)) { console.error('nombre de fichero no válido'); process.exit(2); }
-  return path.join('qa-artifacts', nombre);
-};
+// Las rutas de argv se acotan a qa-artifacts/ (solo el nombre del fichero) con el ayudante común.
+const enArtifacts = (ruta) => rutaInforme(ruta);
 
 if (process.argv[2] === '--comparar') {
   const [a, b] = process.argv.slice(3).map((f) => JSON.parse(fs.readFileSync(enArtifacts(f), 'utf8')));

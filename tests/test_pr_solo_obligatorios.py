@@ -4,6 +4,7 @@ Cualquier otro workflow en la PR ocupa runners del cupo de 20 y retrasa la puert
 """
 from __future__ import annotations
 
+import json
 import unittest
 from pathlib import Path
 
@@ -11,10 +12,9 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / '.github' / 'workflows'
-EN_LA_PR = {
-    'required-merge-gate.yml', 'content-index-check.yml', 'pa11y-baseline.yml', 'lighthouse-ci.yml',
-    'sitewide-reflow-qa.yml', 'visual-regression-qa.yml', 'pr-marcadores.yml',
-}
+# ADR 0009: la lista vive en config/checks-requeridos.json (la QA pesada solo sigue aquí mientras el ruleset la exija).
+_CONFIG = json.loads((ROOT / 'config' / 'checks-requeridos.json').read_text(encoding='utf-8'))
+EN_LA_PR = set(_CONFIG['pr']['workflows']) | set(_CONFIG['transicion']['workflows_pr_transitorios'])
 
 
 def disparadores(ruta: Path) -> dict:

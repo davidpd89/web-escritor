@@ -98,6 +98,8 @@ CONTENT_GLOBS = (
     'recomendaciones/ofertas.json',
     'recomendaciones/ofertas-estado.json',
     'recomendaciones/indice-catalogo.json',
+    'recomendaciones/bot-books.json',
+    'recomendaciones/bot-books/*.json',
     'editoriales/*/index.html',
     'editoriales-sitemap.xml',
     'editoriales/index.html',

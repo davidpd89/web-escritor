@@ -40,8 +40,8 @@ class ConfirmarFallosTest(unittest.TestCase):
 
         def vivo(pid):
             if os.name == 'nt':
-                fuera = subprocess.run(['tasklist', '/FI', f'PID eq {pid}', '/NH'], capture_output=True, text=True, check=False).stdout
-                return str(pid) in fuera
+                from salida_windows import pid_en_tasklist
+                return pid_en_tasklist(pid)
             try:
                 os.kill(pid, 0)
             except OSError:

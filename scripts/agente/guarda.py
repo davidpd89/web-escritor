@@ -2,12 +2,12 @@
 """Hook PreToolUse de Claude Code: bloquea las órdenes que ya rompieron algo y tienen lección registrada.
 
 El agente no tiene que acordarse: el hook lee la orden (Bash o PowerShell) antes de ejecutarla y, si choca con
-una lección de config/lecciones.json, sale con código 2 y el motivo en stderr (Claude Code lo bloquea y se lo
+una lección de config/lecciones/, sale con código 2 y el motivo en stderr (Claude Code lo bloquea y se lo
 enseña al agente). Cualquier error interno deja pasar la orden: el hook no puede convertirse en un bloqueo nuevo.
 
 ADR: docs/decisiones/0001-metodo-de-trabajo.md. Configuración: .claude/settings.json.
 
-    echo '{"tool_name":"Bash","tool_input":{"command":"gh pr ready 12"}}' | python scripts/agente/guarda.py
+    echo '{"tool_name":"Bash","tool_input":{"command":"git push --no-verify"}}' | python scripts/agente/guarda.py
 """
 import json
 import re
@@ -73,12 +73,9 @@ def motivo(orden, cfg):
     """Primer motivo de bloqueo de la orden, o None si puede ejecutarse."""
     for t in tramos(orden):
         p = palabras(t)
-        if es(p, 'gh', 'pr', 'create') and ('--draft' in p or '-d' in p):
-            return ('PR en borrador: no se fusiona sola y el bot repite el fallo (lección pr-borrador). '
-                    'Ábrela sin --draft.')
-        if es(p, 'gh', 'pr', 'ready'):
-            return ('gh pr ready a mano está prohibido: un borrador puede estar congelado por la carga '
-                    '(lección borrador-congelado). Si es tuya, ábrela de nuevo sin --draft.')
+        # Borradores: ya no se bloquean aquí. ADR 0008 F2: abrir en borrador y luego `gh pr ready` + auto-merge es el
+        # flujo de los trabajadores (un borrador no gasta CI pesada). La regla de #1617 (el bot reparador no abre
+        # borradores) vive en las instrucciones del bot: prohibido_en_instrucciones, con ámbito (lección pr-borrador).
         if es(p, 'gh', 'workflow', 'run') and 'reading-catalogue-sync' in t and re.search(r'dry_run\s*=\s*true', t):
             return ('Ensayo dry_run de la carga: 75 min que tumban «Espera a la carga» en todas las PR '
                     '(lección canario-bloquea-prs).')

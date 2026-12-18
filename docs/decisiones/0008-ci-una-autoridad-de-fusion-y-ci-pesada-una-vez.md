@@ -71,8 +71,11 @@ Cuatro piezas independientes, en este orden:
 2. **Una sola autoridad de fusión, en serie.**
    - Se usa Mergify si supera la prueba de la fase 1. Si no, un controlador propio
      (`.github/workflows/merge-controller.yml` + `scripts/merge_controller.py`) con:
-     - `pull_request_target` (labeled / ready_for_review);
-     - un `schedule` cada 10 min, solo para reconciliar;
+     - arranque por eventos: `push` a `main` y `workflow_dispatch`, que lanza el job final de la puerta
+       (`required-merge-gate.yml`, `gh workflow run merge-controller.yml --ref main` con `GITHUB_TOKEN`, que sí crea
+       runs por `workflow_dispatch`; `actions: write` solo en ese job). No se usa `workflow_run`
+       (`tests/test-workflow-run-solo-main.py` lo veta sin `branches: [main]`) ni `pull_request_target`;
+     - un `schedule` cada 10 min, solo para reconciliar (GitHub descarta cron con Actions cargado);
      - `concurrency: queue: max`.
    - En cada ejecución el controlador:
      - vuelve a consultar el estado real en GitHub;
