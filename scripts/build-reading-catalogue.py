@@ -2240,24 +2240,26 @@ def facet_group(key, label, options, opened=False, counts=None):
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
-# Géneros que no se ofrecen como atajo aunque sean grandes: son residuales o no son un género de lectura. Siguen en el desplegable.
-QUICK_GENRES_SKIP = {'manuales-y-formacion', 'guias-y-referencia', 'ocio-y-aficiones', 'sin-genero'}
+def genre_sort_key(name):
+    """Orden alfabético español: sin distinguir tildes ni mayúsculas y con la «ñ» detrás de la «n»."""
+    plain = unicodedata.normalize('NFD', name.casefold().replace('ñ', 'n~'))
+    return ''.join(ch for ch in plain if unicodedata.category(ch) != 'Mn')
 
 
-def genre_menu(hubs, top=8):
-    """Géneros: desplegable «Género: Todos» (hoja con buscador y todos los géneros con libros) y, debajo, los atajos
-    de los géneros con más libros (el orden sale de los datos; el JS recorta a dos líneas). Todo son enlaces HTML."""
+def genre_menu(hubs):
+    """Géneros: solo el desplegable «Filtrar por género» (hoja con buscador y todos los géneros con libros, en orden
+    alfabético). Las bolitas de los géneros más grandes se quitaron (P10-1, 18/12): repetían la hoja y empujaban
+    el listado hacia abajo en móvil. Todo son enlaces HTML."""
     if not hubs:
         return ''
-    popular = [(c, n) for c, n in hubs if c['id'] not in QUICK_GENRES_SKIP and n > 0][:top]
-    pills = ''.join(f'<a href="{genre_url(c)}">{esc(c["nombre"])}</a>' for c, _ in popular)
-    grid = ''.join(f'<li><a href="{genre_url(c)}" data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in hubs if n > 0)
-    more = ('<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog" aria-expanded="false">Género: <strong>Todos</strong> <span aria-hidden="true">▾</span></button>'
+    listed = sorted(((c, n) for c, n in hubs if n > 0), key=lambda item: genre_sort_key(item[0]['nombre']))
+    grid = ''.join(f'<li><a href="{genre_url(c)}" data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in listed)
+    more = ('<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog" aria-expanded="false">Filtrar por género <span aria-hidden="true">▾</span></button>'
             '<dialog class="genres-sheet" aria-label="Elegir género"><div class="genres-sheet__head"><strong>Género</strong>'
             '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
             '<label class="genres-sheet__search"><span class="sr-only">Buscar un género</span><input type="search" placeholder="Buscar un género" autocomplete="off" data-genres-search></label>'
             f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ningún género con ese nombre.</p></dialog>')
-    return '<nav class="quick-genres" aria-label="Géneros">' + more + '<div class="quick-genres__chips">' + pills + '</div></nav>'
+    return '<nav class="quick-genres" aria-label="Géneros">' + more + '</nav>'
 
 
 def filter_panel(search, facets, controls, quick=''):
@@ -2319,8 +2321,8 @@ def render_filters(data, type_options, counts=None, quick=()):
     for key,label in [('desde', 'Publicado desde'), ('hasta', 'Publicado hasta')]:
         dates += f'<label>{label}<input type="date" name="{key}" data-filter="{key}" min="1000-01-01" max="2100-12-31"></label>'
     controls += filter_section('fechas', 'Fecha de publicación', dates)
-    # Accesos rápidos (GPT UX r3, C3): enlaces HTML a las páginas de género más grandes, con su color; funcionan
-    # aunque el buscador aún no haya arrancado y no crean URLs combinatorias nuevas.
+    # Desplegable de géneros: enlaces HTML a las páginas de género; funcionan aunque el buscador aún no haya
+    # arrancado y no crean URLs combinatorias nuevas.
     quick_links = genre_menu(quick)
     return filter_panel(search, facets, controls, quick_links)
 

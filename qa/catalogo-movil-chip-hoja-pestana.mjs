@@ -27,16 +27,16 @@ const ctxNew = async (extra = {}) => {
 };
 const check = async (name, fn) => { try { await fn(); notes.push('OK   ' + name); } catch (error) { failures.push(name + ': ' + (error.message || error).split('\n')[0]); notes.push('FAIL ' + name); } };
 
-// 1. Chip: con puntero táctil (hover:none) un :hover residual no debe pintar el chip.
-await check('chip de género: :hover residual no lo marca en táctil', async () => {
+// 1. Botón «Filtrar por género»: con puntero táctil (hover:none) un :hover residual no debe pintarlo.
+await check('botón de género: :hover residual no lo marca en táctil', async () => {
   const ctx = await ctxNew(), page = await ctx.newPage();
   await page.goto(URL_CATALOGO, {waitUntil: 'domcontentloaded'});
-  await page.waitForSelector('.quick-genres__chips a');
+  await page.waitForSelector('.quick-genres__all');
   const cdp = await ctx.newCDPSession(page);
   await cdp.send('Emulation.setEmulatedMedia', {features: [{name: 'hover', value: 'none'}, {name: 'any-hover', value: 'none'}]});
   await cdp.send('DOM.enable'); await cdp.send('CSS.enable');
   const {root} = await cdp.send('DOM.getDocument', {depth: 0});
-  const selectors = ['.quick-genres__chips a', '.quick-genres__all'];
+  const selectors = ['.quick-genres__all'];
   for (const selector of selectors) {
     const {nodeId} = await cdp.send('DOM.querySelector', {nodeId: root.nodeId, selector});
     await cdp.send('CSS.forcePseudoState', {nodeId, forcedPseudoClasses: ['hover']});
@@ -47,14 +47,14 @@ await check('chip de género: :hover residual no lo marca en táctil', async () 
   const desk = await browser.newContext({viewport: {width: 1280, height: 800}}), dpage = await desk.newPage();
   if (LOCAL) await desk.route(/\/assets\/reading-catalogue\.(js|css)(\?.*)?$/, route => { const file = path.join(LOCAL, new URL(route.request().url()).pathname.split('/').pop()); route.fulfill({body: fs.readFileSync(file), contentType: file.endsWith('.js') ? 'text/javascript' : 'text/css'}); });
   await dpage.goto(URL_CATALOGO, {waitUntil: 'domcontentloaded'});
-  await dpage.waitForSelector('.quick-genres__chips a');
+  await dpage.waitForSelector('.quick-genres__all');
   const dcdp = await desk.newCDPSession(dpage);
   await dcdp.send('DOM.enable'); await dcdp.send('CSS.enable');
   const droot = (await dcdp.send('DOM.getDocument', {depth: 0})).root;
-  const {nodeId} = await dcdp.send('DOM.querySelector', {nodeId: droot.nodeId, selector: '.quick-genres__chips a'});
+  const {nodeId} = await dcdp.send('DOM.querySelector', {nodeId: droot.nodeId, selector: '.quick-genres__all'});
   await dcdp.send('CSS.forcePseudoState', {nodeId, forcedPseudoClasses: ['hover']});
-  const desktop = await dpage.$eval('.quick-genres__chips a', el => getComputedStyle(el).backgroundColor);
-  assert.notEqual(desktop, 'rgb(255, 255, 255)', 'con ratón el chip debe seguir resaltando al pasar');
+  const desktop = await dpage.$eval('.quick-genres__all', el => getComputedStyle(el).backgroundColor);
+  assert.notEqual(desktop, 'rgb(255, 255, 255)', 'con ratón el botón debe seguir resaltando al pasar');
   await desk.close();
   await ctx.close();
 });
