@@ -290,7 +290,8 @@ jobs:
         Clase: el --check de un constructor de la cadena compara con su salida en disco, que tras el corte no viene en
         el checkout: va detrás de materializar en su job (o no va)."""
         import re
-        constructores = sorted({paso[0] for paso in (*mat.CREAN_RUTAS, *mat.INDEXAN)})
+        # build-radar-opportunities.py --check solo valida los datos (no lee la salida en disco): puede ir antes.
+        constructores = sorted({paso[0] for paso in (*mat.CREAN_RUTAS, *mat.INDEXAN)} - {'build-radar-opportunities.py'})
         pat = re.compile(r"scripts/(" + '|'.join(map(re.escape, constructores)) + r")[^\n]*--check")
         fuera = []
         for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
