@@ -114,8 +114,6 @@
 
 
 
-
-
 const readingOffers = (() => {
   const MAX_DAYS = 3, listeners = [];
   const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -138,14 +136,12 @@ const readingOffers = (() => {
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
   const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
 
-
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
 
   const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || '', 10);
   const continuation = pageCount > 1
     ? Array.from({length: pageCount - 1}, (_, i) => ({href: `${BASE.slice(0, -1)}/pagina/${i + 2}/`}))
     : [...new Map([...(staticNav?.querySelectorAll('a[data-catalogue-page]') || [])].map(a => [a.href, a])).values()];
-
 
   const MARK = '<li class="catalogue-card" data-catalogue-book';
   const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
@@ -208,13 +204,32 @@ const readingOffers = (() => {
     if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
     return data;
   };
-  const cardsFromIndex = data => data.rows.slice(data.page_size).map((row, k) => {
-    const card = document.createElement('li');
-    card.className = 'catalogue-card'; card.setAttribute('data-catalogue-book', ''); card.setAttribute('data-card', 'libro');
-    data.cols.forEach((col, c) => { if (row[c] !== '') card.setAttribute('data-' + col, col === 'no-cover' ? '' : String(row[c])); });
-    lazyCards.set(card, {page: Math.floor((k + data.page_size) / data.page_size) + 1});
-    return card;
-  });
+  // Cada libro es un registro; el <li> solo se crea para los de la página visible.
+  const camel = name => name.replace(/-([a-z])/g, (m, c) => c.toUpperCase());
+  class Card {
+    constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.order = 0; }
+  }
+  const cardFromElement = el => { const card = new Card(el.dataset, el); card.isbn = el.querySelector('[data-isbn]')?.dataset.isbn || ''; return card; };
+  const elementOf = card => {
+    if (card.el) return card.el;
+    const el = document.createElement('li');
+    if (card.attrs) for (const [name, value] of card.attrs) el.setAttribute(name, value);
+    else {
+      el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); el.setAttribute('data-card', 'libro');
+      for (const key in card.dataset) el.setAttribute('data-' + key.replace(/[A-Z]/g, c => '-' + c.toLowerCase()), card.dataset[key]);
+    }
+    return card.el = el;
+  };
+  const cardsFromIndex = data => {
+    const keys = data.cols.map(camel);
+    return data.rows.slice(data.page_size).map((row, k) => {
+      const dataset = {};
+      for (let c = 0; c < keys.length; c++) if (row[c] !== '') dataset[keys[c]] = keys[c] === 'noCover' ? '' : String(row[c]);
+      const card = new Card(dataset);
+      lazyCards.set(card, {page: Math.floor((k + data.page_size) / data.page_size) + 1});
+      return card;
+    });
+  };
   // El HTML de una tarjeta se pide a su página estática solo al pintarla.
   const pageCache = new Map();
   const pageHtml = page => {
@@ -230,18 +245,15 @@ const readingOffers = (() => {
     return job;
   };
   const lazyCards = new WeakMap();
-  let paintJob = 0, paintDone = Promise.resolve();
+  let paintJob = 0, paintDone = Promise.resolve(), fullCards = null;
   const hydrate = async () => {
-    const localCards = [...root.querySelectorAll('[data-catalogue-book]')];
-
-
 
 
     try {
       let parts = null, data = null;
       if (root.dataset.catalogueIndex) { try { data = await readIndex(); } catch { data = null; } }
       // Un índice de otra versión o total no se usa: se lee de las páginas.
-      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || localCards.length !== Math.min(data.page_size, data.rows.length))) data = null;
+      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || cards.length !== Math.min(data.page_size, data.rows.length))) data = null;
       if (data) {
         parts = cardsFromIndex(data);
       } else {
@@ -249,23 +261,21 @@ const readingOffers = (() => {
         const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
         if (other && stale(other.version)) return false;
         parts = pages.flatMap(page => page.cards).map(({attrs, html}) => {
-          const card = document.createElement('li');
-          for (const [name, value] of attrs) card.setAttribute(name, value);
+          const dataset = {};
+          for (const [name, value] of attrs) if (name.startsWith('data-')) dataset[camel(name.slice(5))] = value;
+          const card = new Card(dataset, null, attrs);
           lazyCards.set(card, html);
           return card;
         });
       }
       try { sessionStorage.removeItem('catalogue-reload'); } catch {   }
-      const original = [...root.querySelectorAll('[data-catalogue-book]')];
+      const original = cards;
       const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
       if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
-      const fragment = document.createDocumentFragment();
-      for (const card of parts) { card.hidden = true; fragment.append(card); }
-      root.querySelector('.catalogue-grid').append(fragment);
-
-      localCards.slice(24).forEach(card => { card.hidden = true; });
+      fullCards = [...original, ...parts];
+      cards.slice(24).forEach(card => { card.el.hidden = true; });
     } catch {
-      localCards.forEach(card => { card.hidden = false; });
+      cards.forEach(card => { card.el.hidden = false; });
       const count = root.querySelector('[data-catalogue-count]');
       if (count) count.textContent = 'No se pudo preparar la búsqueda completa. Puedes recorrer las páginas del catálogo.';
       return false;
@@ -275,7 +285,7 @@ const readingOffers = (() => {
   };
   if (!continuation.length && staticNav) { staticNav.hidden = true; staticNav.classList.remove('catalogue-pagination'); }
   const FACET_SEARCH_FROM = 8;
-  const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
+  const normalize = s => (/^[\x00-\x7f]*$/.test(s) ? s : s.normalize('NFD').replace(/[\u0300-\u036f]/g, '')).toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
 
   const compact = s => normalize(s).replace(/[^\p{L}\p{N}]+/gu, '');
 
@@ -291,23 +301,19 @@ const readingOffers = (() => {
     return (words.length ? words : terms).map(w => /^97[89](?:-?\d)+-?$/.test(w) ? w.replace(/-/g, '') : w).join(' ');
   };
   const form = root.querySelector('[data-catalogue-filters]');
-  let cards, searchIndex, compactIndex, originalOrder, hasDiscounts;
-  const indexCards = () => {
-    cards = [...root.querySelectorAll('[data-catalogue-book]')];
-
-    searchIndex = new Map(cards.map(card => [card, normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.isbn || card.querySelector('[data-isbn]')?.dataset.isbn || ''}`)]));
-    compactIndex = new Map();
-    originalOrder = new Map(cards.map((card, i) => [card, i]));
+  let cards, hasDiscounts;
+  const searchOf = card => card.search ?? (card.search = normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.isbn || card.isbn || ''}`));
+  const indexCards = list => {
+    cards = list;
+    cards.forEach((card, i) => { card.order = i; });
     hasDiscounts = cards.some(card => card.dataset.formatDiscounts);
   };
-  indexCards();
+  indexCards([...root.querySelectorAll('[data-catalogue-book]')].map(cardFromElement));
   const fields = form ? [...form.elements].filter(f => f.dataset.filter) : [];
-
 
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
   const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
   const FACETS = [...KNOWN_FACETS.filter(k => pageFacets.has(k) || !boxes.length), ...[...pageFacets].filter(k => !KNOWN_FACETS.includes(k))];
-
 
   if (form && location.search) {
     const query = new URLSearchParams(location.search), names = new Set([...fields.map(f => f.dataset.filter), ...FACETS]);
@@ -349,7 +355,6 @@ const readingOffers = (() => {
   const thinRating = r => Number.isSafeInteger(r.numero_valoraciones) && r.numero_valoraciones >= 1 && r.numero_valoraciones < 5 && validRating({...r, numero_valoraciones: 5});
   const discount = o => Number.isSafeInteger(o.precio_referencia_centimos) && o.precio_referencia_centimos > o.precio_centimos ? Math.round((o.precio_referencia_centimos - o.precio_centimos) / o.precio_referencia_centimos * 100) : 0;
 
-
   const offersFor = id => (offersIndex.get(id) || []).filter(o => fresh(o, 24));
   const ratingFor = id => (ratingsIndex.get(id) || []).find(r => fresh(r, 720));
   const madridDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -383,8 +388,9 @@ const readingOffers = (() => {
     for (const k of FACETS) for (const x of v[k]) hash.append(k, x);
     return hash;
   }
-  // Un número fuera de su rango (min/max del campo) no es un filtro: «Desde -5 €» de un enlace compartido o escrito a mano dejaba fuera los libros sin precio.
-  const outOfRange = f => f.type === 'number' && (f.validity.rangeUnderflow || f.validity.rangeOverflow);
+  // Un número fuera de los límites absolutos (0–100000 €) no es un filtro; el min/max dinámico del campo es el de los resultados y no lo invalida («Hasta 5 €» con todo a más de 37 € da 0 libros).
+  const NUMBER_LIMITS = [0, 1e5];
+  const outOfRange = f => f.type === 'number' && f.value !== '' && !(f.value >= NUMBER_LIMITS[0] && f.value <= NUMBER_LIMITS[1]);
   const fieldValue = f => f.type === 'checkbox' ? (f.checked ? f.value : '') : outOfRange(f) ? '' : f.value.trim();
   const setField = (f, value) => { if (f.type === 'checkbox') { f.checked = !!value; f.value = value || '1'; } else { f.value = value; if (outOfRange(f)) f.value = ''; } };
   const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : fieldValue(f)])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
@@ -442,16 +448,17 @@ const readingOffers = (() => {
   const materialize = card => {
     const lazy = lazyCards.get(card);
     if (lazy === undefined) return;
-    if (typeof lazy === 'string') { lazyCards.delete(card); fillCard(card, lazy); return; }
+    const el = elementOf(card);
+    if (typeof lazy === 'string') { lazyCards.delete(card); fillCard(el, lazy); return; }
     if (lazy.promise) return lazy.promise;
-    card.style.minHeight = '14rem';
+    el.style.minHeight = '14rem';
     return lazy.promise = pageHtml(lazy.page).then(cards => {
       const html = cards.get(card.dataset.bookId);
       if (html === undefined) throw new Error('Card missing');
-      lazyCards.delete(card); fillCard(card, html);
+      lazyCards.delete(card); fillCard(el, html);
     }).catch(() => {
-      lazy.promise = null; card.style.minHeight = '';
-      if (!card.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || ''; card.append(title); }
+      lazy.promise = null; el.style.minHeight = '';
+      if (!el.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || ''; el.append(title); }
     });
   };
   const ratingKeys = new WeakMap();
@@ -483,13 +490,13 @@ const readingOffers = (() => {
   }
   let lastQuery = null, lastNormalized = [''];
   // Texto sin signos: se calcula solo si la búsqueda lo necesita.
-  const compactOf = card => { let t = compactIndex.get(card); if (t === undefined) compactIndex.set(card, t = searchIndex.get(card).replace(/[^\p{L}\p{N}]+/gu, '')); return t; };
+  const compactOf = card => card.compact ?? (card.compact = searchOf(card).replace(/[^\p{L}\p{N}]+/gu, ''));
   const queryOf = v => { const q = v.q || ''; if (q !== lastQuery) { lastQuery = q; lastNormalized = searchQuery(q).split(' ').map(term => [term, compact(term)]); } return lastNormalized; };
   const boundsOf = card => { const m = memoFor(card); if (m.lower == null) { const published = card.dataset.published, month = card.dataset.publishedMonth, year = card.dataset.year; m.lower = published || (month ? month + '-01' : year ? year + '-01-01' : ''); m.upper = published || (month ? new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).toISOString().slice(0, 10) : year ? year + '-12-31' : ''); } return m; };
   const lowerOf = card => boundsOf(card).lower;
   const rangeOf = card => { const pages = Number(card.dataset.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
 
-  const baseMatch = (card, v) => queryOf(v).every(([term, flat]) => searchIndex.get(card).includes(term) || (flat && compactOf(card).includes(flat))) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  const baseMatch = (card, v) => queryOf(v).every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat))) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
@@ -512,7 +519,6 @@ const readingOffers = (() => {
     const typed = pick(v.grupo).length > 0;
 
     const totalsBy = new Map(FACETS.map(k => [k, new Set()])), countsBy = new Map(FACETS.map(k => [k, new Map()]));
-
 
     const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), others = FACETS.filter(k => k !== 'formato');
     const bump = (k, x) => { const counts = countsBy.get(k); counts.set(x, (counts.get(x) || 0) + 1); };
@@ -613,7 +619,6 @@ const readingOffers = (() => {
     const compare = (a, b) => {
 
 
-
       if (v.orden === 'editorial' && v.estado === 'novedades') return freshDate(b).localeCompare(freshDate(a)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.valoracion) return nullable(rating(a), rating(b)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.estado === 'proximos') return nullable(dateOf(a), dateOf(b));
@@ -632,7 +637,7 @@ const readingOffers = (() => {
       }
     };
 
-    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || (a.hasAttribute('data-no-cover') - b.hasAttribute('data-no-cover')) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
+    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
 
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
@@ -642,11 +647,18 @@ const readingOffers = (() => {
     const held = !save && readingOffers.pending;
     if (!held) currentPage = Math.min(currentPage, pages);
     const shownPage = Math.min(currentPage, pages);
-    const page = found.slice((shownPage - 1) * pageSize, shownPage * pageSize), shown = new Set(page);
+    const page = found.slice((shownPage - 1) * pageSize, shownPage * pageSize);
 
     const fills = page.map(materialize).filter(Boolean);
-    if (grid && page.some((card, i) => grid.children[i] !== card)) grid.prepend(...page);
-    for (const card of cards) { const hide = !shown.has(card); if (card.hidden !== hide) card.hidden = hide; }
+    if (grid) {
+      const els = page.map(elementOf);
+      if (grid.children.length !== els.length || els.some((el, i) => grid.children[i] !== el)) {
+        const added = els.filter(el => el.parentNode !== grid);
+        grid.replaceChildren(...els);
+        for (const el of added) { pruneOffers(el); renderNovelty(el); renderRatingBoxes(el); }
+      }
+      for (const el of els) if (el.hidden) el.hidden = false;
+    }
     // Con tarjetas sin HTML, la paginación espera a que se pinten.
     const paint = ++paintJob;
     // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
@@ -670,13 +682,11 @@ const readingOffers = (() => {
       else if (!held && location.hash === restoredHash) {
 
 
-
         const hash = new URLSearchParams(location.hash.slice(1)), page = currentPage > 1 ? String(currentPage) : null;
         if (hash.get('pagina') !== page && (hash.has('pagina') || page)) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', location.pathname + location.search + (hash.size ? '#' + hash : '')); restoredHash = location.hash; }
       }
     }
   }
-
 
   const textOf = el => el.textContent.replace(/\s+/g, ' ').trim();
   const dateText = iso => { const [y, m, d] = iso.split('-'); return d + '/' + m + '/' + y; };
@@ -705,9 +715,6 @@ const readingOffers = (() => {
     for (const box of boxes) if (box.checked) { const k = box.dataset.facet; out.push({text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
     return out;
   }
-
-
-
 
 
 
@@ -802,7 +809,6 @@ const readingOffers = (() => {
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
 
     const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
-
 
     if (legacy > 0 && since && !since.value) { const [y, m, d] = madridDate.format(new Date()).split('-').map(Number); since.value = new Date(Date.UTC(y, m - 1, d - legacy)).toISOString().slice(0, 10); }
     apply(false);
@@ -946,7 +952,7 @@ const readingOffers = (() => {
 
   const adoptMarket = () => {
     if (!payload) return;
-    const ids = new Set([...root.querySelectorAll('[data-catalogue-book]')].map(el => el.dataset.bookId)), known = x => x && typeof x === 'object' && ids.has(x.libro_id);
+    const ids = new Set(cards.map(card => card.dataset.bookId)), known = x => x && typeof x === 'object' && ids.has(x.libro_id);
     market = { offers: payload.offers.filter(known), ratings: payload.ratings.filter(known), sales_ranks: (Array.isArray(payload.sales_ranks) ? payload.sales_ranks : []).filter(known) };
   };
 
@@ -996,13 +1002,12 @@ const readingOffers = (() => {
     }
 
     const pause = () => new Promise(resolve => setTimeout(resolve, 0));
-    hydrated = true; window.removeEventListener('hashchange', previewView); await pause(); indexCards(); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
+    hydrated = true; window.removeEventListener('hashchange', previewView); await pause(); indexCards(fullCards); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
   }
   if (form) {
     enableControls(true);
 
     const from = form.querySelector('[data-filter="desde"]'), to = form.querySelector('[data-filter="hasta"]');
-
 
     const partialDate = f => f.type === 'date' && f.value !== '' && Number(f.value.slice(0, 4)) < 1000;
     const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || dateLimits.low || '1000-01-01'; from.max = to.value || dateLimits.high || '2100-12-31'; from.min = dateLimits.low || '1000-01-01'; to.max = dateLimits.high || '2100-12-31'; };

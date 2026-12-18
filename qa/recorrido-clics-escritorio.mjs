@@ -35,7 +35,7 @@ try {
   // Autocomprobación del recorrido: QA_MUTAR=<nombre> rompe a propósito reading-catalogue.js y el recorrido DEBE ponerse rojo.
   const MUTACIONES = {
     'sin-desactivar': [/if \(box\.disabled !== off\) box\.disabled = off;/, ''],
-    'casilla-sin-filtrar': [/const hide = !shown\.has\(card\);/, 'const hide = false;'],
+    'casilla-sin-filtrar': [/const page = found\.slice\(/, 'const page = cards.slice('],
   };
   if (process.env.QA_MUTAR) {
     const [patron, reemplazo] = MUTACIONES[process.env.QA_MUTAR] || (() => { throw new Error('mutación desconocida'); })();

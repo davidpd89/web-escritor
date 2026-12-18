@@ -934,6 +934,21 @@ def sinopsis_refresh(config, *, publish):
 
 
 PROVIDER_DOWN = ('provider_unavailable', 'pending_amazon_eligibility')
+# Lo que necesita lo que viene tras el barrido de precios, sumado de lo que ya reserva cada fase: los ratos mínimos de
+# sinopsis, autores y sellos (corren aunque el plazo común haya vencido), montar la PR (MIN_TRASLADO, ~26 min medidos
+# con margen) y un ciclo de CI de la PR de datos con la publicación (~75 min, reading-catalogue-sync.yml). Medido
+# (carga 50182197198, 18/12): sin plazo, el barrido (8640 peticiones a 1,1 s, ~2 h 38 min) empezó a los 85 min y GitHub
+# canceló el job a los 240 sin guardar un solo precio.
+CICLO_CI_PR = 75 * 60
+RESERVA_TRAS_PRECIOS = int(os.environ.get(
+    'READING_RESERVA_PRECIOS', SINOPSIS_MINIMO + AUTORES_MINIMO + SELLOS_MINIMO + MIN_TRASLADO + CICLO_CI_PR))
+
+
+def plazo_de_precios(reserva=None):
+    """Instante (time.monotonic) en que el barrido de precios y el repaso de portadas dejan de pedir, o None sin
+    PUBLICAR_HASTA (local o ensayo: sin plazo)."""
+    limite = publisher.publication.limite_del_job()
+    return None if limite is None else limite - (RESERVA_TRAS_PRECIOS if reserva is None else reserva)
 MARKET_STATUS = {}  # estado del barrido de precios de la última market_refresh (refresh_offers no lanza)
 
 
@@ -1003,17 +1018,22 @@ def market_refresh(config):
         tag=config['amazon_partner_tag']
         now=datetime.now(timezone.utc)
         provider=CreatorsPrices(amazon_id,amazon_secret,tag)
+        plazo=plazo_de_precios()
+        if plazo is not None:
+            print(f'Precios Amazon: plazo en {int((plazo-time.monotonic())//60)} min '
+                  f'(reserva {RESERVA_TRAS_PRECIOS//60} min para lo que sigue)',flush=True)
         if amazon_config.get('cover_recheck_requests',600):
             # Portadas aparte del barrido de precios: cada noche se repasan todas las tipográficas.
             from reading_amazon_market import recheck_generated_covers
             cover_stats=recheck_generated_covers(books,ROOT,provider,fetch_amazon_image,cover_bytes,now,fetch_json=fetch_cover_json,
-                                                 max_requests=int(amazon_config.get('cover_recheck_requests',600)))
+                                                 max_requests=int(amazon_config.get('cover_recheck_requests',600)),
+                                                 deadline=plazo)
             print('Portadas (repaso): '+json.dumps(cover_stats,ensure_ascii=True),flush=True)
         # Nightly sweep: prices are written into formatos_compra and the pages are
         # rebuilt below; prices stay published until a newer one replaces them. The same answer
         # brings the edition's cover: a book still on its typographic cover gets the real one.
         market,price_stats=refresh_offers(books,market,provider,tag,
-                                         now,sweep_days=int(amazon_config.get('sweep_days',7)),
+                                         now,sweep_days=int(amazon_config.get('sweep_days',7)),deadline=plazo,
                                          cover=lambda book,url:swap_cover(book,ROOT,url,fetch_amazon_image,cover_bytes,now.date().isoformat()))
         MARKET_STATUS['precios']=price_stats.get('status')
         write_if_changed(ROOT/'.ci/reading-intake/prices-report.json',price_stats)
@@ -1363,6 +1383,14 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     held_before = {h['libro']['id'] for h in read_json(held_path)['libros']} if held_path.exists() else set()
     cover_store.reconcile_local(ROOT)
     conservar_publicados(report)
+    if guardado:
+        # La recuperación no pasa por aplicar: reparar antes de validar y reconstruir.
+        from catalogo_amazon import reparar_local
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        repairs = reparar_local(catalogue, ROOT)
+        catalogue_store.save(ROOT / 'data/reading-catalogue.json', catalogue)
+        report['stats'].update(repairs)
+        print(json.dumps(repairs), flush=True)
     quarantined = reading_quarantine.apply(ROOT)
     # Una regla corregida libera libros apartados: eso también se publica, aunque no haya novedades.
     released = held_before - {h['libro']['id'] for h in quarantined}

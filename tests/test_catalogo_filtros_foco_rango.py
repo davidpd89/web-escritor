@@ -26,8 +26,12 @@ def problemas(js: str) -> list[str]:
         out.append('renderFacets reordena las casillas sin recordar el elemento con foco')
     if '.focus(' not in despues:
         out.append('renderFacets reordena las casillas sin devolver el foco al elemento que lo tenía')
-    if 'rangeUnderflow' not in js or 'rangeOverflow' not in js:
-        out.append('los campos numéricos no descartan valores fuera de min/max')
+    fuera = js.find('const outOfRange')
+    if fuera < 0 or 'NUMBER_LIMITS' not in js[fuera:fuera + 300]:
+        out.append('los campos numéricos no descartan valores fuera de sus límites absolutos')
+    if fuera >= 0 and ('rangeUnderflow' in js[fuera:fuera + 300] or 'rangeOverflow' in js[fuera:fuera + 300]):
+        # 18/12: el min/max del campo de precio es el rango de los resultados; con él «Hasta 0,01 €» se ignoraba y se veían todos los libros.
+        out.append('outOfRange usa el min/max dinámico del campo: un tope bajo el precio mínimo de los resultados no filtraría nada')
     campo = js.find('const fieldValue')
     if campo < 0 or 'outOfRange' not in js[campo:campo + 200]:
         out.append('fieldValue no ignora los números fuera de rango (precio negativo en la URL)')
@@ -50,3 +54,11 @@ def test_el_contrato_detecta_el_codigo_anterior():
         "const shown = ordered.filter(label => !label.hidden);\n"
     )
     assert len(problemas(anterior)) == 5
+
+
+def test_el_contrato_detecta_el_min_max_dinamico():
+    codigo = (
+        "const outOfRange = f => f.type === 'number' && (f.validity.rangeUnderflow || f.validity.rangeOverflow);\n"
+    )
+    codigo += 'document.activeElement; list.prepend(...ordered); .focus(\n'
+    assert any('dinámico' in p for p in problemas(codigo))

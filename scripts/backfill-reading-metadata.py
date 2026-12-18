@@ -88,7 +88,7 @@ def main():
     report['clasificacion_propia'] = sum(map(len, apply_derived(catalogue).values()))
     print(json.dumps(report, ensure_ascii=False))
     if args.apply:
-        catalogue_store.save(path, catalogue, sort_keys=True)
+        catalogue_store.save(path, catalogue)
 
 
 if __name__ == '__main__':

@@ -24,11 +24,11 @@ class DesempateIgual(unittest.TestCase):
     def test_ambos_ordenan_por_empate_con_portada_y_despues_orden_original(self):
         motor = desempates(MOTOR, r'\.sort\(\(a, b\) => compare\(a, b\)(.*?)\), visible')
         oraculo = desempates(ORACULO, r'found\.sort\(\(a, b\) => compare\(a, b\)(.*?)\);')
-        self.assertIn("data-no-cover", motor)
+        self.assertIn("noCover", motor)
         self.assertIn('sinPortada', oraculo)
         self.assertIn("'noCover' in", ORACULO)
         # Mismo orden de criterios: portada primero, orden de hidratación al final.
-        self.assertLess(motor.index('no-cover'), motor.index('originalOrder'))
+        self.assertLess(motor.index('noCover'), motor.index('a.order'))
         self.assertLess(oraculo.index('sinPortada'), oraculo.index('original.get'))
 
     def test_el_oraculo_no_ignora_ningun_criterio_nuevo_del_motor(self):

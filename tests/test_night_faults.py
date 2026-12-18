@@ -15,6 +15,7 @@ from unittest.mock import MagicMock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from test_reading_branch_retry import refresh  # noqa: E402
+import catalogo_amazon  # noqa: E402
 
 
 def duerme_refresh(sleep):
@@ -58,6 +59,9 @@ class RunnerMuertoTrasElCheckpoint(unittest.TestCase):
             s.enter_context(patch.object(refresh, 'ROOT', Path(tmp)))
             p(refresh.reading_quarantine, 'apply', lambda *a, **k: [])
             p(refresh, 'command', lambda *a: None)
+            p(catalogo_amazon, 'reparar_local', lambda *a, **k: {})
+            p(refresh.catalogue_store, 'save', lambda *a, **k: None)
+            p(refresh.catalogue_store, 'load', lambda *a, **k: {'libros': []})
             p(refresh, 'read_json', lambda *a: {})
             p(refresh.subprocess, 'check_output', lambda *a, **k: '')
             p(refresh.materializar, 'construir', paso('construir'))

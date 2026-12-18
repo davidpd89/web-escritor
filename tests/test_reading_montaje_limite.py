@@ -8,6 +8,7 @@ from unittest.mock import MagicMock, patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import catalogo_amazon
 spec = importlib.util.spec_from_file_location('refresh_montaje_limite', ROOT / 'scripts/refresh-reading-catalogue.py')
 refresh = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(refresh)
@@ -35,6 +36,8 @@ class MontajeLimite(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         with patch.object(refresh, 'ROOT', Path(tmp.name)), \
+             patch.object(catalogo_amazon, 'reparar_local', return_value={}), \
+             patch.object(refresh.catalogue_store, 'save'), \
              patch.object(publication, 'limite_del_job', return_value=float(restante)), \
              patch.object(refresh.time, 'monotonic', side_effect=lambda: reloj[0]), \
              patch.object(refresh.reading_quarantine, 'apply', return_value=[]), \
