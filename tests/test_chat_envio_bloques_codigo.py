@@ -75,3 +75,31 @@ def test_la_lectura_toma_el_codigo_oculto_de_los_visores():
     assert "querySelectorAll('code-block, pre')" in js
     assert 'code[data-code-language]' in js
     assert 'textContent' in js
+
+
+def test_respuesta_nueva_se_detecta_aunque_la_pagina_quite_las_antiguas():
+    """18/12/2026: Copilot deja en la página solo los 3 últimos turnos. Con n = cuántas respuestas hay, el cuarto
+    turno nunca superaba al anterior (3 -> 3), se agotaba el plazo y la corrección buena se perdía."""
+    sync_api = pytest.importorskip('playwright.sync_api')
+    with sync_api.sync_playwright() as pw:
+        try:
+            browser = pw.chromium.launch()
+        except Exception as exc:  # sin Chromium instalado en este entorno
+            pytest.skip(f'Chromium no disponible: {exc}')
+        try:
+            page = browser.new_page()
+            page.set_content('<html><body><div id="chat"></div></body></html>')
+            turno = '''t => { const c = document.getElementById('chat');
+                c.insertAdjacentHTML('beforeend', `<div class="r">respuesta ${t}</div>`);
+                while (c.children.length > 3) c.firstElementChild.remove(); }'''
+            vistos = []
+            for t in range(1, 6):
+                antes = chat_envio.ultima_respuesta(page, '.r')['n']
+                page.evaluate(turno, t)
+                leido = chat_envio.ultima_respuesta(page, '.r')
+                assert leido['n'] > antes, (t, antes, leido)
+                vistos.append(leido['text'])
+            assert vistos == [f'respuesta {t}' for t in range(1, 6)]
+            assert chat_envio.ultima_respuesta(page, '.r')['n'] == 5  # releer no inventa respuestas nuevas
+        finally:
+            browser.close()

@@ -33,7 +33,16 @@ RESPUESTAS_JS = r'''nodes => {
         }
         return text.trim();
     };
-    return {n: nodes.length, text: nodes.length ? leer(nodes[nodes.length - 1]) : ''};
+    // n = número de orden de la última respuesta, no cuántas hay: Copilot deja en la página solo los últimos turnos
+    // (18/12/2026, 3 respuestas) y con el recuento el cuarto turno nunca «llegaba» y agotaba el plazo.
+    for (const node of nodes) {
+        if (!node.dataset.ordenRespuesta) {
+            window.__ordenRespuesta = (window.__ordenRespuesta || 0) + 1;
+            node.dataset.ordenRespuesta = String(window.__ordenRespuesta);
+        }
+    }
+    const ultima = nodes.length ? nodes[nodes.length - 1] : null;
+    return {n: ultima ? Number(ultima.dataset.ordenRespuesta) : 0, text: ultima ? leer(ultima) : ''};
 }'''
 
 
