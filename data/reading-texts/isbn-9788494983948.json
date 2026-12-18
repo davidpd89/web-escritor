@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La inocencia no muere: 8 (Del amor y otras sombras), de Antonio Chica, encaja con lectores de Narrativa juvenil y Narrativa contemporánea que buscan una historia contenida. Sus 215 páginas lo hacen abordable para lectores jóvenes, mientras que quien espere una saga extensa o fantasía no encontrará aquí ese registro.",
+      "texto": "Encaja con lectores de narrativa juvenil y contemporánea que buscan una historia de extensión media; encaja menos con quienes prefieren ensayo, cómic o lectura infantil. Consta de 215 páginas firmadas por Antonio Chica en Dunamis.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 215 páginas de Dunamis. El tamaño resulta cómodo para llevar a clase o leer en trayectos sin depender de dispositivos.",
+      "texto": "La tapa blanda de 215 páginas resulta ligera para llevar en mochila o leer en desplazamientos cotidianos. Es una edición en castellano de Dunamis fechada el 2026-11-12, sin alternativa en tapa dura ni digital en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte espacio en el catálogo con Aunque caminen por el valle de la muerte, de Álvaro Colomer: Aunque caminen por el valle de la muerte, de Álvaro Colomer. y con Cuando nos maten mañana: 230, de Rafael Marín: Cuando nos maten mañana: 230, de Rafael Marín. La diferencia principal está en la autoría y el enfoque narrativo, con Antonio Chica en La inocencia no muere: 8 (Del amor y otras sombras) frente a las propuestas de Álvaro Colomer y Rafael Marín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439732150",
+        "isbn-9791387599560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d48d5dc3e1f145b7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

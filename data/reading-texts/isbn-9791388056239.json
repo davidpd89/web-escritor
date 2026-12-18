@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historias autobiográficas sobre la infancia, los vínculos familiares y el lugar que ocupan los videojuegos en la memoria personal. Quienes busquen aventuras ambientadas dentro de mundos virtuales o instrucciones sobre videojuegos encontrarán, en cambio, una narración centrada en el abandono paterno y los recuerdos familiares.",
+      "texto": "Encaja con lectores adultos que se reconocen en crecer jugando en casa mientras el padre, Jacky, está ausente. No encaja con quien busque partidas y pantallas como aventura principal, porque el centro son los hermanos, su timidez y los conflictos familiares.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ofrece una narración de carácter autobiográfico que entrecruza los recuerdos familiares con la historia de los videojuegos. Las referencias a Space Invaders, Zelda, Atari y Nintendo sirven para situar las experiencias de los hermanos y mostrar el contraste entre el progreso tecnológico y las dificultades de su entorno familiar.",
+      "texto": "Jacky: 378 alterna recuerdos de Anthony Passeron con episodios sobre quienes crearon las máquinas y los juegos de su niñez. Space Invaders, Zelda, Atari y Nintendo marcan etapas de esa infancia mientras el entorno pierde brillo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 184 páginas, una extensión manejable para una narración que combina recuerdos de infancia e historia tecnológica. El formato permite repartir la lectura en varias sesiones y señalar las referencias a videojuegos que acompañan la reconstrucción de la relación paterna.",
+      "texto": "Está disponible en tapa blanda, con 184 páginas, un formato manejable para leerlo de forma continuada o llevarlo fuera de casa. Esa extensión breve también facilita prestarlo o regalarlo sin que resulte un volumen pesado.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, ofrece un punto de comparación por su vinculación con la literatura de recuerdos. La particularidad de la obra de Anthony Passeron reside en reconstruir una infancia atravesada por el abandono paterno mediante referencias a la evolución de los videojuegos y su presencia en la vida familiar.",
+      "texto": "Puede compararse con 25 últimos veranos (Memorias), de Stephan Schäfer, porque ambos títulos remiten a la memoria personal y familiar. Jacky: 378 se diferencia por centrar ese recuerdo en el padre, los hermanos y la llegada de los videojuegos al hogar.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -40,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4a0911be32dba7c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "50f6644d2f8648e8",
+  "origen": "meta-web"
 }

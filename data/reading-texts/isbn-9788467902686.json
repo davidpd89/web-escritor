@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788467902686",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien busca cómic y novela gráfica breve con tono de misterio y humor. No es una novela extensa, porque Investigacion en el paraiso consta de 48 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa dura con 48 páginas. La dura mantiene planas las páginas ilustradas y resiste el uso repetido, mejor que una blanda para un álbum corto.",
+      "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Investigacion en el paraiso, InvestiGators 1 - Agentes con muchos dientes (Misterios y risas) comparte la etiqueta de misterio y humor pero dentro de serie infantil. InvestiGators 2 - De cabeza al váter (Misterios y risas) mantiene el mismo planteamiento de misterios y risas con otro caso.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410190139",
+        "isbn-9788410489455",
+        "isbn-9798890988461"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "6760b091f3fdd35c",
+  "origen": "meta-web"
+}

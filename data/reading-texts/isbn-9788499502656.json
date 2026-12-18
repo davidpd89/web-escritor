@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788499502656",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la teosofía y en las interpretaciones filosóficas y espirituales del origen del sistema solar. Su planteamiento se aparta de quien busque exclusivamente un manual de astronomía o una cronología histórica convencional.",
+      "texto": "Es para lectores adultos interesados en teosofía y en la formación del sistema solar, de Arthur Powell. Quien busque astronomía divulgativa sin ese marco espiritual no encaja con el subtítulo TEOSOFÍA.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Librería Argentina (ela) se presenta en tapa blanda y contiene 372 páginas en castellano. El formato impreso permite consultar distintos pasajes y volver a las cuestiones sobre el sistema solar, la Tierra y las civilizaciones durante la lectura.",
+      "texto": "El sistema solar: Su formación y evolución.: SU FORMACIÓN Y EVOLUCIÓN Y LA TIERRA Y LA HISTORIA DE SUS CIVILIZACIONES: 49 (TEOSOFÍA), de Arthur Powell, se ofrece en tapa blanda de Ediciones Librería Argentina, con 372 páginas para una lectura pausada en papel. Ese grosor pide mesa o sillón más que lectura de pie en transporte. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a El Cuerpo causal y el ego: El cuerpo inmortal.: 44 (TEOSOFÍA), también de Arthur Powell y de la misma serie TEOSOFÍA. Este se centra en el sistema solar y la Tierra, y aquel en el cuerpo causal y el ego.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499502571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fea461da8537bd59",
-  "origen": "chatgpt-web"
+  "fuente_hash": "52c4504bfc33812d",
+  "origen": "meta-web"
 }

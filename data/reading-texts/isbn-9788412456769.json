@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Historia militar de España de 1808 a 1814 y sigue a José Gómez de Arteche y Moro en Guerra de la Independencia t. XI: Historia militar de España de 1808 a 1814. Quien no quiera historia en volumen específico de una serie no lo encontrará aquí.",
+      "texto": "Encaja con lectores interesados en la historia militar de España de 1808 a 1814. No es la opción más directa para quien busca ficción, divulgación breve o un panorama general de toda la Guerra de la Independencia en un solo tomo. La obra de José Gómez de Arteche y Moro corresponde al tomo XI.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guerra de la Independencia t. XI: Historia militar de España de 1808 a 1814, de José Gómez de Arteche y Moro, está en Tapa dura, con 416 páginas en edición de Ediciones Simtac en castellano. Al ser Historia de consulta prolongada, la tapa dura aguanta subrayado y aperturas repetidas y se sostiene mejor en estantería que la blanda.",
+      "texto": "La edición en tapa dura de Ediciones Simtac reúne 416 páginas en un formato resistente para consulta reiterada o biblioteca. Conviene menos si se busca una lectura ligera en movilidad o en pantalla, ya que el catálogo solo recoge esta encuadernación.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, comparte el enfoque histórico riguroso, aunque se centra en el conflicto militar de 1808 a 1814 y no en la diplomacia medieval. Con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, coincide en el interés documental, pero cambia por completo el objeto de estudio hacia la prensa ilustrada.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a64244825147281",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

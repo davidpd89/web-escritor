@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788408314158",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Michel de Montaigne en selección de André Gide: 176 páginas para quien quiere acercarse a los Ensayos sin afrontar una edición completa. Quien busque la obra íntegra tendrá aquí páginas seleccionadas, como indica el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "176 páginas en tapa blanda se llevan en el bolsillo de una chaqueta amplia y se leen por fragmentos. No consta Kindle, así que la lectura breve en móvil no está disponible en estos formatos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, también pertenece al ensayo filosófico del catálogo. Ensayos: \"Páginas inmortales\" seleccionadas por André Gide (Clásica) se distingue por ser una selección de Michel de Montaigne hecha por André Gide.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a138d65c4ca608d1",
+  "origen": "meta-web"
+}

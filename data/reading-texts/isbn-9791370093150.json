@@ -1,47 +1,43 @@
 {
   "id": "isbn-9791370093150",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía reunida entre 1924 y 1962, como propone La Realidad y el Deseo (1924-1962): 26 (Urgentes), de Luis Cernuda. No encaja con quien quiere narrativa o ensayo histórico sin componente poético.",
+      "texto": "La Realidad y el Deseo (1924-1962): 26 (Urgentes) encaja con lectores interesados en la poesía de Luis Cernuda y en su lectura a lo largo del periodo señalado en el título. Sus 512 páginas responden a un interés literario distinto del de quien busca una novela con una trama continua o un poemario breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Realidad y el Deseo (1924-1962): 26 (Urgentes), de Luis Cernuda, solo figura en Tapa dura en esta edición de Alianza Editorial. Son 512 páginas en castellano, un corpus extenso de poesía reunida entre 1924 y 1962. La tapa dura protege mejor ese bloque para relectura y consulta repetida en estantería.",
+      "texto": "La edición en tapa dura reúne 512 páginas de poesía en un volumen de encuadernación rígida. Este formato facilita conservar el ejemplar en la biblioteca personal y consultarlo de manera recurrente, tanto para releer poemas como para trabajar con el texto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Poema de la medicina (Malentendido), de Avicena, coincide en poesía, pero La Realidad y el Deseo (1924-1962): 26 (Urgentes) reúne obra de Luis Cernuda en castellano con arco temporal concreto. Frente a Mediodía: Revista de Sevilla. 1926-1933 (FACSIMILES), de José María Barrera López, comparte contexto literario español, con foco distinto: poemario autoral frente a revista literaria.",
+      "texto": "La Realidad y el Deseo (1924-1962): 26 (Urgentes) comparte con 100 poemas para matar el tiempo la lectura de poesía en castellano. El volumen de Luis Cernuda presenta un marco cronológico explícito, mientras que el título de Manuel Vivanco identifica su propuesta mediante una cantidad concreta de poemas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "idioma",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419026354",
-        "isbn-9791387799441"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc8b134af3423553",
-  "origen": "meta-web"
+  "fuente_hash": "5904b81ccfcc0d84",
+  "origen": "chatgpt-web"
 }

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Fantasía y Romance que siguen sagas juveniles y quieren continuar tras el primer volumen. No encaja con quien busca historia autoconclusiva o con quien evita romance dentro de fantasía, por estar incluida en Fantasía, Romance y Juvenil.",
+      "texto": "Se dirige a lectores juveniles interesados en la combinación de fantasía y romance dentro de una historia repartida en varios libros. El título lo identifica como el n.º 2 de la Bilogía Insomnes, una característica que encaja menos con quienes buscan comenzar una historia independiente.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 304 páginas se leen cómodas en viajes y aguantan la relectura de saga; en Kindle se lleva entero en el móvil y permite buscar nombres de la bilogía. Los dos están, así que la elección depende de si se prioriza papel o lectura en dispositivo.",
+      "texto": "La edición en tapa blanda ofrece 304 páginas en castellano para quienes prefieren conservar físicamente los volúmenes de la bilogía. El formato Kindle permite continuar la lectura desde un dispositivo compatible, ajustar el tamaño de letra y transportar el libro sin añadir peso al equipaje.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación directa es con Los insomnes: Bilogía Insomnes 1 (Fantasía), también de Jen Williams, por compartir autoría, género y bilogía. Los títulos identifican el orden de lectura: aquel figura como el n.º 1 y Los empíreos: Bilogía Insomnes 2 (Fantasía) como el n.º 2.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419831484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac3defa075d64690",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

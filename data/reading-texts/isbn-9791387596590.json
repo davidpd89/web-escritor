@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en narrativa contemporánea en castellano que prefieren obras de extensión moderada. Sus 232 páginas encajan menos con quienes buscan una lectura muy breve o una novela de gran volumen.",
+      "texto": "Bajo el agua pertenece a la narrativa contemporánea y se orienta a quienes buscan ficción de este ámbito literario. Tara Menon firma una obra de 232 páginas, una extensión intermedia para lectores que no quieren abordar un volumen especialmente largo. No se presenta como fantasía, novela histórica ni literatura de aventuras.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para quienes prefieren leer en papel, la tapa blanda reúne 232 páginas en una edición de cubierta flexible. La versión Kindle permite continuar la lectura en dispositivos compatibles y ajustar la presentación del texto.",
+      "texto": "Bajo el agua cuenta con 232 páginas y permite elegir entre tapa blanda y Kindle. La edición física de Adn Editorial Grupo Anaya sirve para conservar el libro en papel o regalarlo, mientras que Kindle facilita continuar la lectura desde un dispositivo electrónico. La elección depende principalmente de la preferencia por el soporte impreso o digital.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo el agua puede ponerse en relación con 25 últimos veranos (Memorias), de Stephan Schäfer, dentro de una selección de lecturas narrativas. La diferencia explícita está en la presentación: el título de Stephan Schäfer incorpora la indicación Memorias, mientras que Bajo el agua figura como narrativa contemporánea. Tara Menon firma este último, que tiene 232 páginas y se ofrece en papel y Kindle.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc0dcdaafef1cec1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "40e5f4c3ae7a4eea",
+  "origen": "copilot-web"
 }

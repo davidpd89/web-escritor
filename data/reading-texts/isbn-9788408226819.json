@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Venuscentrismo (Destino. Fuera de colección), de Isa Muguruza, encaja con lectoras y lectores jóvenes interesados en arte y diseño. La editorial lo incluye en novela juvenil y consta de 136 páginas; quien busque ensayo técnico o poesía no encontrará ese registro aquí.",
+      "texto": "Encaja con lectores juveniles interesados en arte y diseño en un volumen de 136 páginas. No encaja con quien busque una novela extensa o un texto pensado solo para adultos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura. Con 136 páginas, la tapa dura protege mejor el ejemplar para estantería y regalo y mantiene la apertura para páginas ilustradas; cabe en la mano y se transporta sin doblarse.",
+      "texto": "Se ofrece en tapa dura, un formato que protege mejor las 136 páginas al guardarlo o regalarlo. Pesa más que una edición blanda, así que encaja mejor en casa o en una estantería.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Citas conmigo misma, de Isa Muguruza. Frente a ese título, Venuscentrismo (Destino. Fuera de colección) se presenta vinculado a arte y diseño y a público juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419434289"
       ]
     }
   ],

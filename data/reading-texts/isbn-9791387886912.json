@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de traducción y personas que desean desarrollar estas competencias mediante ejercicios prácticos. También contempla el aprendizaje autónomo con ayuda de un volumen complementario, frente a quienes buscan únicamente explicaciones teóricas sobre los idiomas.",
+      "texto": "Encaja con estudiantes interesados en adquirir destrezas básicas de traducción del alemán al español mediante el aprendizaje activo. Su propósito formativo se aleja de las necesidades de quienes buscan una lectura de entretenimiento o un curso general de conversación en alemán.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Plantea un aprendizaje basado en la realización de actividades vinculadas a objetivos formativos concretos. El trabajo práctico está orientado a adquirir las habilidades fundamentales para traducir del alemán al español.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La cuarta edición del manual consta de 301 páginas y dispone de una guía didáctica complementaria publicada en otro volumen. Esta organización permite trabajar los ejercicios y consultar por separado las orientaciones para desarrollarlos.",
+      "texto": "La cuarta edición consta de 301 páginas en castellano y está publicada por Publicacions de la Universitat Jaume I. Corresponde a la edición en tapa blanda con ISBN 9791387886912, publicada el 2 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "idioma",
+        "editorial",
+        "formato_edicion",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite utilizar sus 301 páginas como material habitual de estudio. El soporte impreso facilita realizar anotaciones junto a las actividades y consultar distintos ejercicios durante las sesiones de aprendizaje.",
+      "texto": "La tapa blanda permite utilizar las 301 páginas del manual como material físico de estudio. Este formato admite anotaciones manuscritas y facilita la consulta de distintos apartados durante las sesiones de aprendizaje de la traducción.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Traducción alemán-español. Aprendizaje activo de destrezas básicas (4ª ed.). Guía didáctica: 2 (Universitas) comparte autoría y materia con este manual. La diferencia reside en su función: la guía acompaña la enseñanza del contenido, mientras que el manual se centra en el aprendizaje de las destrezas básicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387886929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c483ca4fe57bea17",
+  "fuente_hash": "328dbaee758c6b92",
   "origen": "chatgpt-web"
 }

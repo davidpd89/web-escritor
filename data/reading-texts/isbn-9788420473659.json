@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Oro (Literaturas) de Dan Rhodes y disfruta del cruce entre romance y humor en formato breve. No encaja si espera ensayo o thriller puro, porque la editorial lo incluye en narrativa contemporánea, novela juvenil y consta de 208 páginas.",
+      "texto": "Encaja con lectores de narrativa contemporánea que quieren una novela breve de Dan Rhodes, de 208 páginas. Quien busque una obra extensa o un manual encontrará aquí una lectura de ficción en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Oro (Literaturas) reúne 208 páginas y funciona bien para lectura continuada y préstamo. Al estar solo como Tapa blanda, es la opción para tenerlo a mano en la edición de Alfaguara.",
+      "texto": "Está disponible en tapa blanda, formato ligero para leer fuera de casa y guardar sin ocupar mucho espacio. Sus 208 páginas se manejan bien en sesiones cortas o en pocos días de lectura seguida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Corazones hambrientos (Literaturas), también de Dan Rhodes, por compartir autoría. Frente a ese título, Oro (Literaturas) se presenta en una edición de Alfaguara de 208 páginas en tapa blanda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788420409962"
       ]
     }
   ],

@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Micro Relatos Peruanos reúne seis firmas y encaja con quien quiere relatos breves en castellano para leer en ratos cortos. No encaja con quien busca una novela extensa, porque son 34 páginas en total.",
+      "texto": "Encaja con lectores adultos que prefieren microrrelatos y volúmenes muy breves, de 34 páginas, con varias autorías. No encaja con quien busque una novela o una sola voz narrativa sostenida.",
       "evidencias": [
         "titulo",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, edición de Lulu.com, con 34 páginas que se leen de una sentada y se guardan en cualquier bolsillo. Al ser tapa blanda y corta, sirve para regalo rápido o para llevar sin funda.",
+      "texto": "La edición de Lulu.com en tapa blanda reduce Micro Relatos Peruanos a 34 páginas que se leen de una sentada y se guardan sin ocupar apenas sitio. Al ser tan breve, el papel no supone una carga para llevarlo encima y permite pasarlo a otro lector al terminar. No hay formato digital, por lo que no se puede abrir en el móvil ni leerlo en pantalla en un trayecto.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 24 historias para enamorarte en navidad: Relatos navideños por reunir piezas breves, aunque este título se define como microrrelatos peruanos y no como relatos de navidad. Frente a 30 relatos de amor y 1 poema desesperado, el acento no está en el amor anunciado en ese título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2af1ee167a77271",
+  "fuente_hash": "61d232b140b1dbf4",
   "origen": "meta-web"
 }

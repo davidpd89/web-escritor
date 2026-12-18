@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788466221696",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca consultar nombres en un volumen amplio de 350 páginas de Luis Tomas Melgar Valero, dentro de una obra de referencia. Es útil para buscar entradas concretas en momentos puntuales, por ejemplo al elegir un nombre. No encaja con quien quiere una historia seguida, una novela o un libro breve para leer en pocas sesiones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura conviene en un libro de consulta de 350 páginas que se va a abrir repetidamente en casa. Mantiene mejor la forma del ejemplar y resiste el uso frecuente sobre una mesa. Para llevarlo fuera resulta menos cómodo que una edición flexible.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La Enciclopedia de las Motos, de Luis Tomas Melgar Valero, por compartir autor y uso de consulta. Se diferencia en el asunto tratado, los nombres frente a las motos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466214100"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "8e4b30a9cc039654",
+  "origen": "meta-web"
+}

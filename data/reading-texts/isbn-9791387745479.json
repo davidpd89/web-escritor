@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía contemporánea interesados en la reflexión cultural, la ironía y las perspectivas alejadas de lo convencional. Su combinación de pensamiento y extrañamiento responde a una búsqueda distinta de la poesía exclusivamente sentimental o de la narrativa con argumento continuado.",
+      "texto": "Encaja con lectores de poesía contemporánea interesados en una mirada irónica sobre la cultura reciente. No encaja con quien busque una novela o una trama continua, porque reúne poemas escritos a lo largo de veinticinco años.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,37 +12,50 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura poética de la cultura contemporánea mediante textos compuestos durante veinticinco años. Los espacios periféricos, las ruinas y la mirada irónica articulan una reflexión estética en la que el pensamiento tiene un peso central.",
+      "texto": "Propone leer en conjunto poemas de distintas etapas de Alberto Santamaría. El conjunto se describe como una cartografía del primer cuarto del siglo XXI, con atención a márgenes, ruinas y espacios excéntricos.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Visor Libros reúne en 156 páginas una selección de poemas de Alberto Santamaría escritos durante veinticinco años. El volumen se presenta en castellano y tapa blanda, con un alcance temporal que permite apreciar distintas etapas de su producción poética.",
+      "texto": "Esta edición de Visor Libros, en tapa blanda y en castellano, consta de 156 páginas y tiene fecha de publicación 2026-10-21. Reúne poemas de Alberto Santamaría escritos a lo largo de veinticinco años, por lo que permite leer en un solo volumen textos de etapas distintas de su trayectoria.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
+        "edicion",
         "idioma",
-        "formato_edicion"
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 156 páginas de poesía. Su extensión permite alternar la lectura continuada con sesiones dedicadas a poemas individuales, mientras que el soporte físico facilita las anotaciones y la relectura de determinados versos.",
+      "texto": "Está disponible en tapa blanda, en un volumen de 156 páginas manejable para leer por partes y volver a poemas concretos. Es el único formato indicado entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con De las cosas pálidas, de Alberto Santamaría, porque comparten autoría, aunque Una distorsión narrativa reúne poemas de veinticinco años. Frente a Barrio Venecia: Casi una historia obrera (Episodios Nacionales), también de Alberto Santamaría, este libro se presenta como un conjunto de poemas y no como una historia obrera.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433947116",
+        "isbn-9788483812839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e72d6cb26355afb4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la innovación territorial, el desarrollo local y sus dimensiones políticas y económicas. Su carácter de ensayo colectivo lo distancia de las lecturas narrativas y de los libros centrados en el crecimiento personal.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda distintas dimensiones de la innovación y las experiencias vinculadas al desarrollo local. La participación de varios autores configura un enfoque colectivo sobre cuestiones relacionadas con la economía y la política.",
+      "texto": "Encaja con quien estudia innovación y desarrollo local desde una mirada colectiva, con once firmas en el volumen. No encaja con quien busque una explicación breve de un solo autor o un manual paso a paso.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,17 +12,41 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 252 páginas en tapa blanda permiten alternar la lectura continuada con sesiones de consulta. El formato impreso facilita las anotaciones y la recuperación de pasajes durante el estudio de cuestiones territoriales.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda facetas y experiencias de innovación y desarrollo local, con México señalado en el título. El enfoque es plural, como indica ese mismo título, y se sitúa entre política, economía y ensayo.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de Tirant Humanidades reúne 252 páginas en castellano, un tamaño manejable para consultar Facetas y experiencias de innovación y desarrollo local II (Plural -México-) en mesa de estudio. Permite subrayar aportaciones de Katya Amparo Luna López, Hortensia Gómez Viquez y el resto de firmas, y comparar capítulos sin depender de una pantalla. Para trabajo en biblioteca, aula o despacho, el papel ayuda a hojear rápido entre experiencias de innovación y desarrollo local.",
+      "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global, de Laleh Khalili, por tratar economía y poder. Difiere de A toda máquina: China y la gran carrera por el futuro, de Dan Wang, porque aquí el foco es el desarrollo local y firman varias personas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410424470",
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f077d23abb128fed",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

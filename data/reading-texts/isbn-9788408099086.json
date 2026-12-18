@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan narrativa juvenil en castellano con tema vinculado a arte y diseño, de Jordi Jordi Sierra i Fabra. No encaja con quien espera poesía o un manual técnico, porque La música del viento: 1 (Cuatrovientos +12) está incluido en narrativa juvenil y consta de 224 páginas.",
+      "texto": "La música del viento: 1 (Cuatrovientos +12) se dirige al público juvenil interesado en obras de narrativa contemporánea. La indicación +12 del título orienta hacia lectores a partir de esa edad, mientras que su clasificación como novela juvenil la distingue de las lecturas destinadas específicamente a adultos. Tiene 224 páginas y está escrita por Jordi Jordi Sierra i Fabra.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La música del viento: 1 (Cuatrovientos +12) está en tapa blanda, con 224 páginas en castellano en edición de Planetalector del 13 de enero de 2011. Ese formato en papel, incluido por la editorial en arte y diseño y narrativa contemporánea, aguanta el uso continuado de una novela juvenil de Jordi Jordi Sierra i Fabra y se transporta sin dispositivo.",
+      "texto": "La música del viento: 1 (Cuatrovientos +12) puede leerse en tapa blanda, con 224 páginas en castellano. Esta edición de Planetalector permite llevar el libro en papel y conservarlo en una biblioteca juvenil. Por su extensión, también puede distribuirse la lectura en sesiones, sin depender de un dispositivo electrónico.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La música del viento: 1 (Cuatrovientos +12) puede compararse con La Ciudad de las Bestias (Black Friday) (Memorias del Águila y del Jaguar 1) por su orientación hacia lectores de narrativa juvenil. La diferencia comprobable está en la autoría: Jordi Jordi Sierra i Fabra firma el primero e Isabel Allende el segundo. Además, el título de este último remite a unas memorias y a un escenario de bestias, mientras que el primero hace referencia a la música.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
         "categorias",
-        "formatos_disponibles",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466359603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b9d78cda0b158f4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

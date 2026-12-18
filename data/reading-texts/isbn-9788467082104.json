@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía de Miguel Hernández y los clásicos contemporáneos. Su lectura responde a intereses literarios diferentes de los de quien busca una historia desarrollada mediante capítulos narrativos.",
+      "texto": "Encaja con quien busca poesía de Miguel Hernández en una edición breve de 144 páginas. Quien no lea poesía habitualmente puede usarlo como acercamiento corto, aunque no ofrece narrativa.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 144 páginas y permite conservar el poemario como volumen de biblioteca o regalo. Kindle facilita la lectura en dispositivos electrónicos, mientras que el audiolibro permite apreciar los versos mediante la escucha.",
+      "texto": "En tapa dura queda protegido para conservarlo y regalarlo, con 144 páginas manejables. En Kindle se lee en pantalla y en Audiolibro se escucha sin depender del papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología poética (Contemporánea | Narrativa) ofrece una selección de la producción de Miguel Hernández frente a la lectura de un poemario concreto. El rayo que no cesa (Literatura ilustrada) presenta la misma obra en una edición ilustrada que incorpora a Pedro Oyarbide.",
+      "texto": "Se compara con Asuntos del cielo, de Miguel Hernández, por compartir autor y terreno poético. Se diferencia porque El rayo que no cesa (Clásicos contemporáneos) es un título concreto frente a otra recopilación del mismo autor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466363754",
-        "isbn-9791387761905"
+        "isbn-9788412680058"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a44a7f0bdf28509f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

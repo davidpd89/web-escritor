@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y bélica que quieren una trama situada en el conflicto en Medio Oriente y la radicalización yihadista, firmada por Guillermo Calderón López. No encaja con quien evita el contexto bélico contemporáneo, porque Contra Cruzada lo toma como eje en sus 340 páginas.",
+      "texto": "El conflicto en Medio Oriente y la radicalización yihadista centran la temática anunciada de Contra Cruzada: Una novela histórica y bélica sobre el conflicto en Medio Oriente y la radicalización yihadista, de Guillermo Calderón López. Sus 340 páginas corresponden a una novela histórica de asunto bélico. Por esa temática, queda alejada de quienes buscan ficción romántica o conflictos cotidianos sin trasfondo militar.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Winged, con 340 páginas, un volumen medio que se transporta bien y deja margen para anotaciones. Al ser la única opción disponible, la elección es entre tenerlo en papel o no leerlo en otros soportes.",
+      "texto": "Contra Cruzada: Una novela histórica y bélica sobre el conflicto en Medio Oriente y la radicalización yihadista se publica en tapa blanda con 340 páginas. La edición de Winged permite seguir la narración en papel y conservarla como ejemplar físico. Su extensión conviene considerarla si se busca una lectura breve para desplazamientos.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1898-El padre ausente, de Alfonso De Sas, permite comparar Contra Cruzada: Una novela histórica y bélica sobre el conflicto en Medio Oriente y la radicalización yihadista con otra referencia del catálogo vinculada a la ficción histórica. La segunda identifica expresamente un conflicto bélico y la radicalización yihadista, mientras que el título de la primera remite a otro marco temporal. También son obras de autores diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a2029e235191cefe",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

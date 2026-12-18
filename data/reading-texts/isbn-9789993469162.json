@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9789993469162",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien busca poesía breve en español con 80 páginas de René Rodríguez Soriano. No encaja con quien espere novela o ensayo largo, porque su formato apuesta por la concisión lírica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 80 páginas invitan a lectura pausada y a marcar versos; en Kindle se lleva entera en el móvil y se consulta rápido. Papel para regalo y biblioteca, digital para viajes ligeros.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y tono lírico con Canciones rosa para una niña gris metal, de René Rodríguez Soriano, aunque Rumor de pez mantiene su identidad propia dentro de la obra del autor. Con El mal del tiempo, también de René Rodríguez Soriano, coincide en autoría individual y en público de poesía, cambiando el tema central.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9780557080427",
+        "isbn-9781458382955"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "98036e1a10b71f43",
+  "origen": "meta-web"
+}

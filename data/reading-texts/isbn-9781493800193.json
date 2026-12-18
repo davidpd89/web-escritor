@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Kingii el lagarto con collar (Literary Texts), de Janeen Brian, encaja con primeros lectores que buscan aventuras breves con animales. No encaja con quien quiere una novela larga, porque consta de 30 páginas y la editorial la incluye en aventuras, infantil.",
+      "texto": "Encaja con niños que empiezan a leer aventuras cortas: 30 páginas con Kingii, un lagarto con collar, como protagonista del título. La extensión permite terminarlo en una sesión de lectura compartida. No encaja con quien busque una novela larga, lectura juvenil extensa o un libro para adultos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 30 páginas pesan poco y se pasan rápido en lectura compartida. Al ser el único entre los formatos disponibles, resulta práctico para mochila y para llevar a clase.",
+      "texto": "Solo consta en tapa blanda, suficiente para sus 30 páginas y fácil de manejar en manos pequeñas. Sirve para lectura compartida y para llevarlo en la mochila.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Abril Abremundos 1 - El bosque susurrador por el componente de aventura infantil. Se diferencia de 4 cobayas mutantes. La bestia de las profundidades (4 guinea pigs. The beast of the deep - Spanish Edition), con varios animales y un tono distinto.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418279614",
+        "isbn-9791387972936"
       ]
     }
   ],

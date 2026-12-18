@@ -1,43 +1,46 @@
 {
   "id": "isbn-9788491339182",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La organización de empresas en la Universitat de València: Cuatro décadas de docencia, investigación y transferencia del conocimiento, de Joan R. Sanchis-Palacio, Ana T. Ejarque-Catalá, encaja con quien estudia o enseña organización de empresas. Con 454 páginas y enfoque en Economía y empresa, no encaja con quien busque narrativa o divulgación general.",
+      "texto": "Encaja con quien estudia historia universitaria y organización de empresas en la Universitat de València. El trabajo recorre cuatro décadas de docencia, investigación y transferencia del conocimiento en 454 páginas. No encaja con quien busque consejos prácticos de gestión para aplicar de inmediato.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda cuatro décadas de docencia, investigación y transferencia del conocimiento en la organización de empresas. El enfoque es institucional y se centra en la Universitat de València, no en una empresa concreta. Esa delimitación lo sitúa entre la historia universitaria y la economía.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, sus 454 páginas editadas por Universitat de València permiten consulta con marcadores y trabajo en mesa. Es un formato pensado para estudio continuado más que para lectura en móvil.",
+      "texto": "Solo consta en tapa blanda, así que la elección es el ejemplar físico de 454 páginas. Ese formato facilita consultar capítulos, marcar páginas y tenerlo junto a otros libros de estudio. Para leerlo fuera de casa conviene contar con su extensión antes de llevarlo en la mochila.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), ambos pertenecen a economía y empresa, pero La organización de empresas en la Universitat de València: Cuatro décadas de docencia, investigación y transferencia del conocimiento se centra en la evolución docente e investigadora de un departamento. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte el interés por la empresa, desde la gestión de personas.",
+      "texto": "Se compara con 1929: La historia de la mayor crisis del capitalismo en el siglo XX, de Andrew Ross Sorkin, porque ambos miran la economía desde la historia. Se diferencia porque este libro se limita a la Universitat de València y a cuatro décadas de docencia e investigación. Frente a El crack de 1929: La burbuja, el pánico y las lecciones que todo inversor y trader debería conocer., de David Cánovas Expósito, no se dirige a inversores.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9791387904548",
+        "isbn-9791399268638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfb89c14a99a4c20",
+  "fuente_hash": "4081e3669afc774b",
   "origen": "meta-web"
 }

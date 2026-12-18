@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la ciencia ficción con un planteamiento insólito en Los dinosaurios perecieron de hastío, de Liviu Nanu. Quien busque una novela extensa puede encontrar breves sus 138 páginas, y quien prefiera un relato realista quedará fuera de su propuesta.",
+      "texto": "Los dinosaurios perecieron de hastío encaja con lectores de ciencia ficción que prefieren libros cortos, de unas pocas sesiones de lectura. No está pensado para quienes buscan manuales técnicos, novela histórica extensa o literatura infantil.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los dinosaurios perecieron de hastío, de Liviu Nanu, se ofrece en tapa blanda, un formato cómodo para una lectura de 138 páginas en pocas sesiones. No hay en esta ficha tapa dura, Kindle ni audiolibro entre los formatos disponibles, así que la edición en papel es la opción de esta ficha.",
+      "texto": "Disponible en tapa blanda, sus 138 páginas forman un volumen ligero y cómodo para transportar en el bolso o la mochila. Es el único formato listado en el catálogo para leer en papel esta obra de Liviu Nanu.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1984 (Platino Clásicos Ilustrados), de George Orwell, Los dinosaurios perecieron de hastío, de Liviu Nanu, aparece en el mismo catálogo como lectura afín, pero su título apunta a los dinosaurios mientras el otro apunta al año 1984. El texto del catálogo presenta 1984 como una de las grandes distopías de la literatura moderna, un marco distinto al que sugiere el título de Liviu Nanu. Quien busque esa distopía encontrará en Orwell un referente, mientras que quien parta del título de Nanu encontrará otra propuesta de ciencia ficción.",
+      "texto": "Junto a 2.350, ¡El año del contacto!, de Carlos García Barbé, y 2037 Paraíso neuronal: 92 (Sueños de tinta), de Jose Maria de Teresa Nogueras, comparte el ámbito de la ciencia ficción en castellano. Los dinosaurios perecieron de hastío se diferencia por la autoría de Liviu Nanu, su extensión de 138 páginas y la edición de Grupo Editorial Círculo Rojo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9791387952860"
+        "isbn-9789560809582",
+        "isbn-9788484655800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0dda7bd071db3093",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

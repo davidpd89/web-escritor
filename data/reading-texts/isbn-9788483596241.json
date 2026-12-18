@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro breve en castellano y conoce a Oscar Wilde, interesado en el decadentismo de fin de siglo. Con 78 páginas, no es lectura para quien espere novela extensa o desarrollo psicológico largo; la trama se resuelve en una noche en la terraza del palacio de Herodes.",
+      "texto": "Encaja con lectores de teatro breve y de clásicos de Oscar Wilde interesados en el decadentismo. Quien busque una novela o una lectura infantil encontrará un drama en un acto de 78 páginas, con erotismo y violencia.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
         "sinopsis_editorial"
@@ -13,20 +14,35 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone teatro en un solo acto: Salomé: Drama en un acto: 23 (Clásicos), de Oscar Wilde, con 78 páginas. Presenta a una princesa fascinada por un profeta preso que la rechaza, la promesa del tetrarca de concederle lo que pida, el baile de los siete velos y la reclamación posterior. La pieza se inscribe en teatro y arte y diseño y se asocia al decadentismo por su tono.",
+      "texto": "Propone una escena nocturna en el palacio de Herodes, donde Salomé se fascina con Iokanaán encerrado en la cisterna. El rechazo del profeta lleva a la danza de los siete velos y a reclamar su cabeza.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 78 páginas se leen de una sentada y permiten subrayar y llevar a clase. En Kindle se lleva entero en el móvil y facilita la relectura del acto único sin cargar peso.",
+      "texto": "En tapa blanda, Salomé: Drama en un acto: 23 (Clásicos), de Oscar Wilde, ocupa 78 páginas, un volumen breve para leer la obra completa de una vez, subrayar parlamentos y llevarlo a clase o a un ensayo. En Kindle se lleva en el móvil para volver a pasajes concretos, como el rechazo de Iokanaán o la danza de los siete velos, sin depender del ejemplar físico.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos completos comparte autoría con Oscar Wilde, pero reúne relatos frente a este drama en un acto. El retrato de Dorian Gray también es de Oscar Wilde y se lee como novela, mientras que Salomé concentra la acción en una noche.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408309543",
+        "isbn-9788467083903"
       ]
     }
   ],

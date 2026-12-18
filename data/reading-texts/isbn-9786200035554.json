@@ -1,27 +1,42 @@
 {
   "id": "isbn-9786200035554",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el comportamiento animal, el enriquecimiento ambiental y las relaciones entre especies en zoológicos. Su objeto de estudio es muy específico para quienes buscan una introducción general a la zoología.",
+      "texto": "Encaja con quien estudia el enriquecimiento ambiental en zoológicos y las interacciones entre depredador y presa ante muestras fecales como estímulo sensorial. Con 52 páginas, de Andrea Peralta Álvarez, no encaja con la lectura general ni con la ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 52 páginas, una extensión manejable para consultar el estudio durante sesiones breves. El formato físico permite subrayar observaciones y añadir anotaciones relacionadas con el comportamiento animal.",
+      "texto": "Enriquecimiento ambiental en zoológicos: Evaluación de las interacciones depredador y presa tras el uso de muestras fecales como estímulo sensorial, de Andrea Peralta Álvarez, está en tapa blanda de Editorial Académica Española. Con 52 páginas, es un estudio breve para consultar en papel, marcar pasajes y llevarlo a clase o al trabajo sin cargar un manual grueso. Quien necesite buscar términos en pantalla o consultarlo en el móvil no tiene formato digital entre las opciones disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a este estudio en zoológicos, #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, se ocupa del sistema fiscal. (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, se orienta a la transformación digital y no al comportamiento animal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d126289be9db4e28",
-  "origen": "chatgpt-web"
+  "fuente_hash": "58349548451525ae",
+  "origen": "meta-web"
 }

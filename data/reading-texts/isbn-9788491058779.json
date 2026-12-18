@@ -4,58 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en un poema épico sobre Aquiles, la ira, la gloria y el destino durante la guerra de Troya. No encaja con quien busque una novela en prosa, porque la obra atribuida a Homero supera los quince mil versos.",
+      "texto": "Está dirigida a lectores interesados en la poesía épica, la cultura griega antigua y las representaciones literarias del heroísmo. Encaja menos con quienes buscan una narración contemporánea en prosa o un relato de aventuras breve.",
       "evidencias": [
+        "categorias",
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El relato se sitúa hacia el cierre de una guerra que duró diez años, con Aquiles como figura central. La ira, el honor, el retorno y lo inevitable aparecen ligados a decisiones tomadas en combate.",
+      "texto": "Propone una lectura de poesía épica centrada en Aquiles y la fase final de la guerra de Troya. El conflicto bélico sirve para explorar cuestiones como la gloria, la ira, el honor y el destino dentro de la tradición cultural griega.",
       "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos publica Ilíada: Ediciones icónicas en libro de bolsillo y en castellano, con 568 páginas. La traducción es de Fernando Gutiérrez y la fecha editorial es el 2027-02-11.",
+      "texto": "Esta edición de Penguin Clásicos se distingue por la traducción al castellano de Fernando Gutiérrez y su presentación dentro de Ediciones icónicas. El volumen contiene 568 páginas en formato de bolsillo y recoge una epopeya cuya extensión original supera los quince mil versos. Al comparar distintas ediciones de Homero, la identidad del traductor y la encuadernación son aspectos relevantes, especialmente para quienes desean trabajar el texto mediante anotaciones o realizar lecturas sucesivas.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en libro de bolsillo facilita transportar las 568 páginas y anotar versos en papel. Kindle permite llevar el poema en el móvil y buscar pasajes sobre Aquiles sin cargar el volumen.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 568 páginas en un volumen físico de bolsillo que permite realizar anotaciones sobre el papel. Kindle facilita la consulta del poema desde un dispositivo electrónico y evita cargar con el ejemplar durante los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Ilíada & Odisea. Edición limitada con cantos decorados, de Homero, reúne dos poemas en un estuche, frente a este volumen único de bolsillo. Ilíada (Austral Singular), de Homero, contiene el mismo poema, pero corresponde a otra edición distinta de Ilíada: Ediciones icónicas.",
+      "texto": "Estuche Ilíada & Odisea. Edición limitada con cantos decorados reúne las dos epopeyas atribuidas a Homero. Frente a esa presentación conjunta con decoración en los cantos, esta edición de bolsillo contiene únicamente el poema centrado en la guerra de Troya.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "edicion"
+        "edicion",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408322610",
-        "isbn-9788467055214"
+        "isbn-9788408322610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f6677d5f29cec9f",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

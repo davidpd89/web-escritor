@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que buscan reunir La máquina del tiempo, La isla del doctor Moreau, El hombre invisible y La guerra de los mundos en un solo volumen de Herbert George Wells. No encaja con quien quiere una sola novela breve, porque esta edición suma 592 páginas.",
+      "texto": "Encaja con quien quiere leer reunidas La máquina del tiempo, La isla del doctor Moreau, El hombre invisible y La guerra de los mundos, de Herbert George Wells, en 592 páginas de ciencia ficción. No encaja con quien busque una sola historia breve, un cómic o lectura juvenil corta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grandes novelas: La máquina del tiempo, La isla del doctor Moreau, El hombre invisible, La guerra de los mundos (Clásicos de la literatura), de Herbert George Wells, se ofrece en tapa dura en la edición de RBA Libros publicada el 25 de marzo de 2026. Para un tomo de 592 páginas que reúne cuatro novelas, la tapa dura ayuda a que el lomo aguante abrirlo por cualquiera de ellas y a guardarlo junto a otros clásicos. Es la opción pensada para leer en casa y volver a una novela concreta sin depender de una pantalla.",
+      "texto": "Consta en tapa dura de RBA Libros, adecuada para sostener y guardar un volumen de 592 páginas que reúne varias novelas. Es un ejemplar para leer en casa y dejar en la estantería, más que para llevar a diario en una bolsa pequeña.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guerra de los mundos (cómic) parte del mismo autor, Herbert George Wells, y de uno de los títulos reunidos aquí. Este volumen se diferencia porque agrupa varias novelas en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408286165"
       ]
     }
   ],

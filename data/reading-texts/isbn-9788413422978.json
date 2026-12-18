@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica y misterio que asumen una lectura larga de 584 páginas. No encaja con quien busca un cómic breve o infantil, por la extensión y por el enfoque de From Hell Edición a color (novela gráfica) (Biblioteca Alan Moore).",
+      "texto": "From Hell Edición a color (novela gráfica) (Biblioteca Alan Moore) se dirige a lectores adultos interesados en el misterio narrado mediante viñetas. Sus 584 páginas y su presentación como novela gráfica la alejan de quienes buscan una novela convencional en prosa o una lectura ilustrada breve.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura, con 584 páginas en la edición de Planeta Cómic. Ese formato aguanta el peso del tomo y facilita conservar las páginas en color en estantería.",
+      "texto": "La tapa dura reúne las 584 páginas de From Hell Edición a color (novela gráfica) (Biblioteca Alan Moore) en un volumen físico publicado por Planeta Cómic. Esta edición permite consultar las ilustraciones en color sobre papel y resulta adecuada para quien quiere conservar la obra en formato encuadernado.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "titulo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a From Hell (nueva edición) (Biblioteca Alan Moore), de Alan Moore, Eddie Campbell, comparte autores y obra, y cambia la presentación al especificar edición a color. Con Archivos dc watchmen, de Alan Moore, Dave Gibbons, coincide en la autoría de Alan Moore y se diferencia en universo y personajes.",
+      "texto": "From Hell (nueva edición) (Biblioteca Alan Moore) comparte autores, Alan Moore y Eddie Campbell, y pertenece a la misma obra editorialmente identificada como From Hell. La diferencia explícita de esta edición es su presentación a color; frente a Archivos dc watchmen, también vinculado a Alan Moore, mantiene la autoría conjunta con Eddie Campbell.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788411611398",
@@ -40,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93a579f1a7ec085b",
-  "origen": "meta-web"
+  "fuente_hash": "a6c16a103a6a7ba0",
+  "origen": "copilot-web"
 }

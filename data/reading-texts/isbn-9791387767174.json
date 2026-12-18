@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Líneas guía para el ministerio del exorcismo: A la luz del ritual vigente (SIN COLECCIÓN) de Asociación Internacional de Exorcistas, con 222 páginas de religión y espiritualidad. No encaja con quien busca novela o ensayo laico.",
+      "texto": "Encaja con quien busca líneas guía para el ministerio del exorcismo a la luz del ritual vigente, de Asociación Internacional de Exorcistas, en 222 páginas. Está en religión y espiritualidad como texto de consulta, no como novela de terror. No encaja con quien espera una lectura devocional general o relatos de casos para entretenerse.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 222 páginas facilitan la consulta y el transporte para estudio. Es el único formato y coincide con la edición de Ediciones Cor Iesu en castellano.",
+      "texto": "En tapa blanda, las 222 páginas se consultan, se marcan y se dejan abiertas sobre la mesa durante el estudio del ritual vigente. El formato flexible facilita llevarlo a una reunión o clase sin el peso de una cubierta dura. Para uso repetido, conviene proteger las esquinas si viaja en una carpeta.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, por el ámbito religioso. Se diferencia porque Líneas guía para el ministerio del exorcismo se centra en el exorcismo y en el ritual vigente.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],

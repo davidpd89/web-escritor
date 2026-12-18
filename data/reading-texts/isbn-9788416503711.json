@@ -1,45 +1,41 @@
 {
   "id": "isbn-9788416503711",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Turismo rural: 1 (Bolchiro teatro), de Jordi Galcerán, encaja con quien busca teatro en castellano dentro de arte y diseño. Quien no busca una pieza de 83 páginas para leer en una tarde puede no encontrar aquí una novela larga.",
+      "texto": "Turismo rural: 1 encaja con lectores interesados en el teatro de humor y las obras de extensión reducida. Sus 83 páginas se ajustan menos a quienes buscan una novela extensa o una guía práctica sobre turismo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 83 páginas en la edición de Bolchiro. Esa tapa blanda de Turismo rural: 1 (Bolchiro teatro) permite llevarlo a ensayos, marcar texto y guardarlo sin volumen extra.",
+      "texto": "La edición en tapa blanda reúne 83 páginas en un volumen breve y manejable. Su extensión facilita tanto la lectura individual como el uso del ejemplar en actividades de lectura teatral.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección teatral con Del teatro y otros males que acechan en los corrales: 26 (Pigmalión Candilejas), que también aborda el hecho teatral desde otra mirada. Frente a El manual de la buena esposa: 142 (VdB Teatro S.XXI), Turismo rural: 1 (Bolchiro teatro) mantiene la autoría única de Jordi Galcerán y la extensión breve de 83 páginas.",
+      "texto": "El manual de la buena esposa: 142 (VdB Teatro S.XXI) comparte con Turismo rural: 1 su vinculación con la literatura teatral. La diferencia está en la autoría: el primero reúne a varios autores, mientras que el segundo está firmado únicamente por Jordi Galcerán.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419370396",
         "isbn-9791387644901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed3278735e9bd53b",
-  "origen": "meta-web"
+  "fuente_hash": "26834f440eb48797",
+  "origen": "chatgpt-web"
 }

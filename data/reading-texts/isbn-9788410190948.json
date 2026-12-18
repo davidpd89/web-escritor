@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788410190948",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conoce tus hormonas. Cuida tus emociones: El equilibrio hormonal es la clave para sentirte mejor (Sin límites), de Pilar Polvillo, se dirige a lectores interesados en la relación entre hormonas, emociones y bienestar psicológico. Su enfoque de ensayo juvenil no corresponde a quien busca una novela de ficción o una historia de aventuras.",
+      "texto": "Encaja con quien quiere leer sobre hormonas y emociones, como anuncia Conoce tus hormonas. Cuida tus emociones: El equilibrio hormonal es la clave para sentirte mejor (Sin límites). No encaja con quien busque ficción, y tiene 192 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Conoce tus hormonas. Cuida tus emociones: El equilibrio hormonal es la clave para sentirte mejor (Sin límites) tiene una edición en tapa blanda de 192 páginas. El papel permite volver a apartados concretos durante la lectura y consultar el contenido sin utilizar dispositivos electrónicos.",
+      "texto": "La edición en tapa blanda de 192 páginas facilita consultar Conoce tus hormonas. Cuida tus emociones: El equilibrio hormonal es la clave para sentirte mejor (Sin límites) por partes, subrayar y volver a un capítulo concreto. También se lleva bien fuera de casa, aunque para uso intensivo de consulta conviene proteger la cubierta flexible.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 365 desayunos o meriendas saludables, de Inma Clemente Alarcón, por el interés compartido en el bienestar. La diferencia es el foco: hormonas y emociones frente a desayunos o meriendas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409945016"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5996784d70b96f62",
-  "origen": "chatgpt-web"
+  "fuente_hash": "535b1d01244a373c",
+  "origen": "meta-web"
 }

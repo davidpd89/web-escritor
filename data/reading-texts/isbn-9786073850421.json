@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9786073850421",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de ensayo interesados en la música, como indica el título. No encaja con quien busque ficción ni con quien quiera un tratado largo, porque tiene 160 páginas.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa blanda, de Grijalbo, cómodo para leer por capítulos, subrayar y llevarlo a una conversación sobre música. Sus 160 páginas lo hacen apto para ratos sueltos y para regalar sin entregar un volumen pesado. No hay opción de escucha entre los formatos disponibles, así que la lectura es en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1966. El año del nacimiento del rock / 1966. The Year Rock Was Born, de Alberto Blanco, también gira en torno a la música. Este libro se diferencia por plantear la música que nos define, según su título, y por firmarlo De Sopitas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073842242"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "ff8a33c0d7776c42",
+  "origen": "meta-web"
+}

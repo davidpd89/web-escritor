@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren relatos breves de narrativa contemporánea y quieren probar la voz de Pablo Escudero Abenza. Sus 144 páginas no encajan con quien busca una novela larga con una sola trama continuada.",
+      "texto": "La culpa de todo la tiene Gordon Lish: 1 (Prisma) pertenece al ámbito de los relatos y la narrativa contemporánea. Pablo Escudero Abenza firma un volumen de 144 páginas para lectores adultos interesados en ficción breve. Por su clasificación literaria, no responde a quien busca un ensayo biográfico o un manual de escritura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 144 páginas y fácil de llevar. Esa brevedad lo hace adecuado para leer en ratos cortos y para regalar sin un ejemplar voluminoso.",
+      "texto": "Con 144 páginas, La culpa de todo la tiene Gordon Lish: 1 (Prisma) está disponible en tapa blanda. Su extensión permite optar por un volumen físico relativamente breve para leer y conservar. La edición en castellano está publicada por Editorial Luz de Fondo y recoge la obra de Pablo Escudero Abenza.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El formato de ficción breve permite relacionar La culpa de todo la tiene Gordon Lish: 1 (Prisma) con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. Pablo Escudero Abenza figura en narrativa contemporánea, mientras que el título de Patricia Bonet anuncia relatos centrados en el amor y la Navidad. La diferencia está en la orientación temática explícita del segundo libro frente al enfoque literario general del primero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4e311cd1ce3a430",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

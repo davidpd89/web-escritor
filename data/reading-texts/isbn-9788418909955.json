@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca cómic y novela gráfica de autor en castellano. Cenizas. Edición ampliada (Sillón Orejero), de Álvaro Ortiz, se presenta en tapa dura con 216 páginas. No encaja con quien busque novela solo en texto o libro infantil.",
+      "texto": "Encaja con lectores de cómic y novela gráfica que buscan misterio y aventuras en la obra de Álvaro Ortiz. La edición ampliada suma 216 páginas, así que pide más tiempo que un álbum breve y ofrece una lectura gráfica extensa. No encaja con quien prefiera solo texto o una historia corta para una sentada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura como único formato disponible. Con 216 páginas, el cartoné de Astiberri Ediciones protege bien el dibujo en la relectura y como regalo. Al ser edición ampliada, el formato grande favorece la lectura de viñetas.",
+      "texto": "Solo consta en tapa dura en la edición de Astiberri Ediciones, presentada como edición ampliada. Con 216 páginas, la cubierta rígida protege mejor las páginas al hojear y al guardarlo en estantería. Es un formato más de conservación y regalo que de llevar en un bolsillo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con La pequeña genia 1. La partida de shatranj (Txikiberri), de Álvaro Ortiz, comparte autoría y lenguaje de cómic, pero Cenizas. Edición ampliada (Sillón Orejero) es una obra independiente en tapa dura y no parte de esa serie. Con La pequeña genia y el monstruo del valle (Txikiberri), de Álvaro Ortiz, la diferencia es de público y registro dentro del mismo sello.",
+      "texto": "Comparte autor con La pequeña genia y el monstruo del valle (Txikiberri), de Álvaro Ortiz. Se diferencia de Black candy (Comics autores españoles), de Alejandro Cruz Santana y Antonio Sachs, en autoría y en presentarse como edición ampliada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418909115",
-        "isbn-9788419670427"
+        "isbn-9788419670427",
+        "isbn-9788419949332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed8109a367f088fa",
+  "fuente_hash": "3c496a2ab5d9d46a",
   "origen": "meta-web"
 }

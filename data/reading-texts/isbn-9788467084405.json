@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas familiares interesados en la historia social, la vida de barrio y las experiencias femeninas durante el siglo XX. Se aleja de la ficción histórica centrada exclusivamente en acontecimientos militares o grandes figuras políticas.",
+      "texto": "Encaja con lectores de novela histórica familiar ambientada en Barcelona durante el siglo XX. Quien prefiera una trama breve o centrada en un solo protagonista debe tener en cuenta sus 480 páginas y las cinco hijas de la familia Molina.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina novela histórica y relato familiar desde la perspectiva de unas hermanas que crecen en el barrio de Sants. El trabajo, las relaciones sentimentales y las celebraciones populares comparten espacio narrativo con las consecuencias de la guerra y las dificultades económicas de la posguerra.",
+      "texto": "Tania Juste sigue a Julia, Pilar, Carmen, Ángeles y Lola desde Valencia hasta el barrio de Sants. La lectura combina República, guerra, bombardeos y posguerra con bailes de Fiesta Mayor, cine y vida asociativa.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Booket reúne las 480 páginas en un volumen físico adecuado para repartir la lectura en varias sesiones. Kindle facilita continuar la novela en el móvil o en un lector electrónico y adaptar la letra a las preferencias personales.",
+      "texto": "La tapa blanda de Booket facilita llevar las 480 páginas en el bolso o leer en transporte. Kindle conviene si se prefiere ajustar la letra y no cargar peso durante una lectura larga.",
       "evidencias": [
         "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparada con 36-39: Malos tiempos: Edición total, de Carlos Giménez, Chicas del barrio, las (Novela) pone el foco en cinco hermanas y su vida en Sants. El título afín remite a unos años concretos, mientras Tania Juste recorre varias etapas del siglo XX.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4df2a024de7953a2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

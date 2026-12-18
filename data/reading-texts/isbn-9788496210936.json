@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cocina de Sevilla directo, la (Sin coleccion) de Manuel Rodriguez encaja con quien busca recetas sevillanas concretas y consulta cocina y ocio y tiempo libre. No encaja con quien quiere cocina general internacional o libros sin anclaje local, porque el título acota a Sevilla.",
+      "texto": "Encaja con lectores adultos interesados en la cocina de Sevilla en un libro de 150 páginas de Manuel Rodriguez. No encaja con quien busca cocina general sin vínculo local, porque el título Cocina de Sevilla directo, la (Sin coleccion) acota el tema.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda, edición de Signatura Ediciones. Con 150 páginas, permite tenerlo abierto en la encimera y consultarlo mientras se cocina.",
+      "texto": "En tapa blanda, las 150 páginas de Manuel Rodriguez se consultan en la encimera, se apoyan abiertas con menos peso y admiten notas junto a una receta. Es un formato práctico para cocinar en casa y volver a una preparación de Sevilla sin depender del móvil. Para consultar en pantalla mientras se compra, haría falta otra edición.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 recetas especial niños: En un plis plas porque ambos se sitúan en la cocina práctica. Se diferencia porque Cocina de Sevilla directo, la (Sin coleccion) se centra en Sevilla y el otro anuncia recetas para niños.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387520885"
       ]
     }
   ],

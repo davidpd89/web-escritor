@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas adultas interesadas en comprender su malestar emocional y modificar hábitos cotidianos asociados a la ansiedad. Su orientación hacia la autoayuda encaja menos con quienes buscan un manual académico de psicología o una obra centrada en el diagnóstico clínico.",
+      "texto": "No estoy bien y no sé por qué: Cómo dejar de vivir en piloto automático y superar la ansiedad silenciosa encaja con lectores interesados en desarrollo personal y psicología. No es la opción más indicada para quien busque ficción o un manual académico ajeno a la autoayuda.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,28 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 288 páginas y permite subrayar pasajes relacionados con los hábitos personales o las emociones. La edición Kindle facilita repartir la lectura en sesiones breves, ajustar el tamaño de letra y recuperar fragmentos marcados desde un dispositivo electrónico.",
+      "texto": "En tapa blanda, sus 288 páginas en castellano se adaptan a la lectura subrayada en papel o al regalo físico. En Kindle permite llevar el texto en el móvil o lector electrónico sin depender del ejemplar impreso.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Abraza a tu niño interior: Nunca es tarde para sanar tu infancia, de Victoria Cadarso, el interés por comprender el malestar emocional. Mientras esta obra relaciona las experiencias infantiles con la conducta adulta, Tamara Arroyo Fenoll centra su propuesta en la ansiedad silenciosa y los automatismos de la vida cotidiana.",
+      "texto": "No estoy bien y no sé por qué: Cómo dejar de vivir en piloto automático y superar la ansiedad silenciosa se acerca a Abecedario emocional (Serendipity): 252, de Leila Nomen Martín, por su terreno emocional. Difiere de 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, en su enfoque centrado en la ansiedad silenciosa y la autoría de Tamara Arroyo Fenoll.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410944206"
+        "isbn-9788467082128",
+        "isbn-9788433039699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39eb618a5202d5e9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f65f618e6fe3c73a",
+  "origen": "gemini-web"
 }

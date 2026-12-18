@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve en castellano y quiere leer a Alfonso Hernández Catá en 112 páginas. No encaja si busca una novela extensa o una propuesta fuera de El ángel de Sodoma.",
+      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra breve de 112 páginas de Alfonso Hernández Catá. Quien prefiera novelas extensas encontrará aquí una extensión reducida.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 112 páginas de El ángel de Sodoma se manejan como libro de mano y quedan bien en estantería. En Kindle, la misma edición de Lulu.com permite llevarlo entero en el móvil y retomar la lectura sin peso.",
+      "texto": "En tapa blanda, El ángel de Sodoma queda como ejemplar físico breve, de 112 páginas, fácil de llevar y de prestar. En Kindle, la narrativa de Alfonso Hernández Catá se lee en el móvil o en un lector y no ocupa espacio en el equipaje. Para una lectura corta, la diferencia principal es conservar el objeto o priorizar la comodidad en desplazamientos.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, cambia la autoría frente a Alfonso Hernández Catá. 4 Pecados capitales, de Manuel Amores Torrijos, es otra alternativa del catálogo con un título de planteamiento distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388477720"
       ]
     }
   ],

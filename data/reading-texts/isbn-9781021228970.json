@@ -1,43 +1,41 @@
 {
   "id": "isbn-9781021228970",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la poesía clásica y en las traducciones literales al castellano. Sus 452 páginas y su enfoque literario encajan menos con quienes buscan una lectura breve o un estudio exclusivamente histórico.",
+      "texto": "Encaja con lectores adultos que quieren La Ilíada en versión directa y literal de Luis Segalá Y Estalella, con ilustraciones. No encaja con quien busca una lectura breve o una novela contemporánea, porque es un poema extenso en esta edición.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press se ofrece en tapa blanda y contiene 452 páginas en castellano. Es una opción física para consultar la traducción, marcar pasajes y conservar el volumen en una biblioteca personal.",
+      "texto": "La Tapa blanda suma 452 páginas para esta versión directa y literal de Luis Segalá Y Estalella, con ilustraciones de Flaxman y A.J. Church. Es un libro para leer por partes en casa, apoyado, porque el peso se nota en lecturas largas. En papel las ilustraciones se miran sin ampliar ni desplazar la página, algo útil si se alterna texto e imagen.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Yliada De Homero, Traducida Del Griego En Verso Endecasilabo Castellano Por Ignacio Garcia Malo... comparte la obra de Homer, pero anuncia una traducción en verso endecasílabo frente a la versión directa y literal de Luis Segalá Y Estalella. La Odisea, también de Homer, permite continuar con otra obra del mismo autor en lugar de comparar traducciones de un mismo título.",
+      "texto": "La comparación inmediata es con La Odisea, también de Homer, si se quiere seguir con el otro poema asociado a ese nombre. Aquí, en cambio, se lee La Ilíada en la versión directa y literal de Luis Segalá Y Estalella, con ilustraciones de Flaxman y A.J. Church. La elección depende de qué poema se busca y de si interesa esta presentación ilustrada concreta.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021247360",
         "isbn-9789361905452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84e855f4b19b6c55",
-  "origen": "chatgpt-web"
+  "fuente_hash": "68365d536b3769ce",
+  "origen": "meta-web"
 }

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan con relatos y fantasía breve, con Sopa de cuentos (Jóvenes Lectores), de Luis Bernardo Pérez Puente, en 96 páginas. No encaja con quien busca novela larga para adultos o ensayo.",
+      "texto": "Sopa de cuentos (Jóvenes Lectores) encaja con niños que disfrutan de las historias fantásticas y prefieren leer cuentos antes que novelas extensas. La combinación de fantasía y relatos resulta menos adecuada para quienes buscan seguir una única trama larga durante todo el libro.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 96 páginas se manejan bien en el aula y en casa para lecturas cortas. Es el formato disponible en la edición de Editorial Bambú, ligero para llevar.",
+      "texto": "La edición en tapa blanda contiene 96 páginas en castellano, una extensión que facilita organizar la lectura infantil en sesiones breves. Su cubierta flexible permite llevar el ejemplar en la mochila, tanto para la lectura autónoma como para compartir los cuentos en familia.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sopa de cuentos (Jóvenes Lectores) comparte el formato de relatos infantiles y el componente fantástico con Cuentos de Grimm (Cuentos fantásticos). La diferencia está en la autoría y el planteamiento: Luis Bernardo Pérez Puente firma el primer volumen, mientras que Magela Ronda presenta historias procedentes de la tradición de los hermanos Grimm.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370344245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5d8a07bcad971fec",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

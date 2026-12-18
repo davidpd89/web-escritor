@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica interesados en biografías y memorias y en arte y diseño vinculados a 1945. Cartier-Bresson. Alemania 1945 (DIABOLO), de Jean-David Morvan, no encaja con quien busca cocina, crianza o poesía.",
+      "texto": "Encaja con lectores de cómic y biografías interesados en el nombre y el año que anuncia el título, de Jean-David Morvan. Quien busque solo texto encontrará una obra clasificada también en arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, Cartier-Bresson. Alemania 1945 (DIABOLO), de Jean-David Morvan, presenta 150 páginas en castellano en edición de Diana Larosa. La tapa dura protege las 150 páginas de lectura visual y se apoya estable en atril o estantería.",
+      "texto": "Cartier-Bresson. Alemania 1945 (DIABOLO) viene en tapa dura, con 150 páginas de Jean-David Morvan en un volumen pensado para conservar. La cubierta rígida protege el cómic al hojearlo, guardarlo en la estantería y regalarlo a quien siga las biografías en viñetas. Para llevarlo a diario resulta menos flexible que una edición en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion",
-        "editorial"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaudí. La Sagrada Familia y el éxtasis, de Salva Rubio y Agustin Comotto, comparte el interés por una figura nombrada en el título. Wigman. La danza o la vida (NOVELA GRÁFICA) también anuncia una figura y se presenta como novela gráfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387969332",
+        "isbn-9788419188649"
       ]
     }
   ],

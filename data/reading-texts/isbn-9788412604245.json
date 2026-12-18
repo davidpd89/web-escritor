@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trilogía ¡Iiiuminatus!, de Robert Shea, se orienta a lectores interesados en el misterio y en obras de extensión considerable. Sus 728 páginas la separan de los relatos breves, por lo que responde menos a quien busca una lectura corta que a quien prefiere dedicar varias sesiones a un mismo volumen.",
+      "texto": "encaja con quien busca misterio, ciencia ficción y humor en una trilogía reunida en 728 páginas. no encaja con quien quiere una lectura breve o un solo volumen corto e independiente.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trilogía ¡Iiiuminatus! se publica en tapa blanda, en una edición bunko de Orciny Press. Reúne 728 páginas en castellano, una extensión que conviene considerar para transportarlo a diario o sostenerlo durante sesiones largas de lectura.",
+      "texto": "consta en tapa blanda, pese a reunir una trilogía en 728 páginas. la cubierta flexible reduce algo el peso frente a una edición rígida, pero sigue siendo un tomo grueso para leer en casa con apoyo. quien lo lleve a diario notará el volumen en la mochila y el desgaste en las esquinas.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "se puede poner junto a Cuna de Gato / Cat's Cradle, de Kurt Vonnegut, si se busca ficción con componente especulativo. se diferencia de Astrosniks, cuyo título y autoría colectiva apuntan a otra propuesta.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388441189",
+        "isbn-9791387748906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3820605b18d4d45",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3ad7db8dc0dad8bc",
+  "origen": "meta-web"
 }

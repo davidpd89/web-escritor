@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marianela (Penguin Clásicos), de Benito Pérez Galdós, encaja con quien quiere clásicos de narrativa contemporánea en castellano. Con 288 páginas, pide atención sostenida; quien busque teatro breve o ciencia ficción no lo tiene aquí.",
+      "texto": "Marianela, de Benito Pérez Galdós, encaja con quien busca una novela de 288 páginas de este autor sin afrontar una obra mucho más extensa. No encaja con quien prefiere narrativa muy breve, fantasía o ciencia ficción. Su extensión permite leerla en varias sesiones y comentarla sin perder el hilo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Marianela (Penguin Clásicos) conserva sus 288 páginas de Penguin Clásicos para lectura en papel. En Kindle se lleva entera en el móvil y permite buscar nombres y pasajes.",
+      "texto": "En tapa blanda se lleva como libro de bolsillo pese a sus 288 páginas. En Kindle se lee en el móvil sin cargar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Doña Perfecta: edición de un catedrático de la Universidad Complutense de Madrid (Penguin Clásicos), de Benito Pérez Galdós, Marianela (Penguin Clásicos) comparte autor, editorial y época, y se diferencia en trama y personajes. Con Fortunata y Jacinta I y II (Estuche) (Clásicos de la literatura), de Benito Pérez Galdós, coincide en autor y sello clásico y se distingue por ser edición en dos volúmenes frente a un solo libro de 288 páginas.",
+      "texto": "Se acerca a Tristana (El libro de bolsillo - Bibliotecas de autor - Biblioteca Pérez Galdós), de Benito Pérez Galdós, por compartir autoría. Se diferencia de Fortunata y Jacinta I y II (Estuche) (Clásicos de la literatura) en que aquí es una sola novela de 288 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788491050131",
-        "isbn-9791370311728"
+        "isbn-9791370311728",
+        "isbn-9788420660967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c925aa95a993a8e",
+  "fuente_hash": "c7b366870059bb4b",
   "origen": "meta-web"
 }

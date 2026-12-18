@@ -1,28 +1,44 @@
 {
   "id": "isbn-9786073840071",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en el poder judicial, la política y el derecho. Su enfoque institucional se aleja de las lecturas centradas en experiencias personales o ficción narrativa.",
+      "texto": "Encaja con lectores adultos interesados en poder y política y en derecho, a partir del título El cártel judicial: Radiografía de un poder fallido / Judicial Cartel. X-Ray of a Failing Power: Radiografía de un poder fallido/ X-Ray of a Failing Power. No encaja con quien busca ficción o una lectura infantil, porque J. Jesús Lemus firma una obra de 296 páginas sobre ese ámbito.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Grijalbo y con 296 páginas. Permite consultar los distintos apartados en papel y volver a ellos durante la lectura de un tema institucional.",
+      "texto": "La única opción es la tapa blanda de Grijalbo, en castellano y con 296 páginas, así que no hay que decidir entre papel, pantalla o escucha. Ese grosor se lleva en un bolso para leer por trayectos y permite subrayar nombres y pasajes sobre poder y política y derecho. Para quien quiera consultarlo a menudo, el papel facilita volver a una página marcada sin depender de un dispositivo.",
       "evidencias": [
         "formatos_disponibles",
         "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Gertz Manero. El fiscal imperial / Gertz Manero. The Imperial Prosecutor, también de J. Jesús Lemus, por compartir autoría y foco en poder y política. Se diferencia en el objeto que nombra el título: aquí es el cártel judicial y allí es Gertz Manero.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073850841"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f426ddea847b29ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e317b513f10065db",
+  "origen": "meta-web"
 }

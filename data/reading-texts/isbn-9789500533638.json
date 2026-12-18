@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue temas de poder y política y busca un análisis en castellano firmado por Julio Sevares. No encaja con quien espera poesía o ficción de aventuras, porque el libro de Ediciones Corregidor | Argentina tiene 224 páginas y se encuadra en el fondo de poder y política.",
+      "texto": "Choque de gigantes se dirige a lectores adultos interesados en el poder, la política y su relación con la economía. Julio Sevares firma una obra de 224 páginas publicada por Ediciones Corregidor | Argentina. Por su clasificación temática, encaja menos con quienes buscan una novela de ficción o una lectura centrada exclusivamente en cuestiones empresariales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 224 páginas de extensión media para consulta y subrayado. Al ser tapa blanda de Ediciones Corregidor | Argentina, sirve para tenerlo a mano y anotar, no para escucha ni para lectura en una sola pantalla.",
+      "texto": "Choque de gigantes está disponible en tapa blanda, con 224 páginas en castellano. Esta edición de Ediciones Corregidor | Argentina permite consultar el contenido en papel y volver a pasajes concretos durante la lectura. Su extensión facilita organizar la lectura por sesiones sin recurrir a un volumen especialmente largo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Choque de gigantes puede compararse con A toda máquina: China y la gran carrera por el futuro por su proximidad a las cuestiones políticas y económicas. La diferencia está en el enfoque identificable: el libro de Dan Wang sitúa a China y la carrera por el futuro en el título, mientras que el de Julio Sevares se presenta dentro del ámbito del poder y la política. Ambos pertenecen al terreno del análisis de asuntos públicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7134ff562bb893bc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

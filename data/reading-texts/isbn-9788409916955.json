@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antimadridismo encaja con quien sigue ensayo sobre fútbol y ocio y tiempo libre firmado por Carlos Agrasar Celemín. No encaja con quien busca novela o una guía práctica, porque consta de 235 páginas centradas en ensayo.",
+      "texto": "Se dirige a lectores interesados en el antimadridismo y en la reflexión escrita sobre las aficiones futbolísticas. Su planteamiento como ensayo encaja menos con quienes buscan una novela deportiva o una lectura centrada en aprender técnicas de juego.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 235 páginas. En ese formato se maneja bien para lectura seguida y para tenerlo a mano durante la temporada.",
+      "texto": "La edición en tapa blanda reúne 235 páginas en un volumen físico con cubierta flexible. Este formato facilita el transporte y permite alternar la lectura en casa con sesiones fuera de ella, además de admitir anotaciones directamente sobre el papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El interés por el fútbol permite compararlo con Antropología del fútbol: La cara oculta del jugador: 18, de Alberto del Campo Tejedor. Mientras este último sitúa al jugador en el centro de su planteamiento antropológico, Antimadridismo delimita su asunto alrededor de una posición concreta dentro de la afición futbolística.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410043275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "038ba848e755f7dd",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

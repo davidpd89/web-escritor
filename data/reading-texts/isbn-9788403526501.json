@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esto no es arte: 10 maneras de volver a crear como un niño (Inspiración), de Austin Kleon, encaja con lectores que quieren recuperar la creatividad desde Desarrollo personal y Arte y diseño. No encaja con quien busca un manual técnico de dibujo, porque propone hábitos y desbloqueos, no técnicas académicas.",
+      "texto": "Diez propuestas centradas en recuperar el impulso creador articulan Esto no es arte: 10 maneras de volver a crear como un niño (Inspiración), de Austin Kleon. Sirve a quienes quieren desbloquear hábitos creativos en 240 páginas y no convence a quien busque un tratado teórico o narrativa de ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esto no es arte: 10 maneras de volver a crear como un niño (Inspiración), de Austin Kleon, consta de 240 páginas en edición Tapa blanda · Aguilar. En Tapa blanda queda abierto sobre la mesa para hojear y anotar. En Kindle, el otro formato disponible, se lleva entero en el móvil y permite buscar entre las 10 maneras.",
+      "texto": "Entre Tapa blanda y Kindle se reparten las 240 páginas de esta edición. La copia impresa resulta práctica para hojear en el escritorio o regalar, y Kindle ofrece acceso inmediato en el móvil o lector electrónico.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conecta con El camino del artista para cada día: Inspiración diaria para una vida creativa, de Julia Cameron, y con Cómo vivir una vida con arte: 366 inspiraciones de artistas para llevar la creatividad a tu día a día, de Katy Hessel. A diferencia de esos planteamientos diarios, Esto no es arte: 10 maneras de volver a crear como un niño (Inspiración) organiza su enfoque en diez maneras bajo la firma de Austin Kleon.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388324239",
+        "isbn-9788403525184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b36d36bb185e76cd",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

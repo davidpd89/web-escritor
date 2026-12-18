@@ -4,43 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños pequeños que disfrutan reconociendo animales, escuchando sonidos y compartiendo lecturas breves con un adulto. Su propuesta se aleja de los cuentos extensos destinados a lectores que ya leen de manera autónoma.",
+      "texto": "Orienta su lectura a los primeros años de infancia, con un planteamiento centrado en animales de granja y deportes. No encaja con lectores que busquen argumentos complejos ni con quienes prefieran textos extensos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura combina las actividades deportivas de los personajes con la escucha de sonidos de animales. Durante la lectura compartida, el adulto puede invitar al niño a identificar qué animal está escuchando o a imitar los sonidos de la granja.",
+      "texto": "Funciona como una lectura en voz alta apoyada en los sonidos de los animales mientras practican distintas disciplinas. Ant Parker plantea una dinámica breve para repetir y participar.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 12 páginas y facilita las sesiones breves de lectura compartida. Su encuadernación rígida ofrece mayor resistencia a la manipulación frecuente por parte de los pequeños lectores.",
+      "texto": "Su formato en tapa dura de 12 páginas, editado por Ediciones SM, ofrece mayor resistencia para el manejo diario y el regalo infantil. La encuadernación rígida soporta mejor las aperturas repetidas de los más pequeños.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte público infantil con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat. La diferencia está en la actividad lectora: este libro propone reconocer sonidos y acompañar a personajes animales, mientras que el otro aborda acontecimientos históricos.",
+      "texto": "Comparte el componente de juego con 100 juegos divertidos - el fútbol, de BALLON, aunque reduce el enfoque a una escena deportiva de corta duración. Frente a 100 juegos divertidos- princesas y unicornios, de BALLON, cambia el imaginario fantástico por el entorno de granja.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427218062"
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b01eae2a1640444d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

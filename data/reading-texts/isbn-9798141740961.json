@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ciencia ficción sobre un planeta dañado por la explotación y un último bosque que hay que defender. Allan se enfrenta a unas élites dispuestas a incinerar ese bosque final, así que no encaja con quien busque una historia ligera sin conflicto social.",
+      "texto": "Encaja con lectores de ciencia ficción interesados en las consecuencias de la explotación medioambiental y los conflictos derivados del control de los recursos naturales. La defensa del último bosque frente a las decisiones de las élites lo aleja de las historias centradas exclusivamente en la exploración tecnológica o espacial.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 261 páginas se llevan con facilidad y se leen en casa o fuera. En Kindle, El Guardabosques de J. F. Gómez se lleva entero en el móvil sin cargar con el volumen físico.",
+      "texto": "La tapa blanda de 261 páginas permite leer El Guardabosques en papel con una extensión intermedia, adecuada para repartir la lectura en varias sesiones. La edición Kindle facilita continuar la historia durante los desplazamientos desde un lector electrónico o un móvil, con posibilidad de ajustar el tamaño de letra.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Guardabosques comparte el terreno de la ficción especulativa con 1984, de George Orwell, y 2.350, ¡El año del contacto!, de Carlos García Barbé. La particularidad de la obra de J. F. Gómez reside en su conflicto ecológico: la supervivencia del último bosque frente a los intereses de quienes ejercen el poder.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5d0a598d3fcd67f3",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

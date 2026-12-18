@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia y filosofía griega a través de Carlos García Gual y lee ensayo breve. No encaja con quien quiere novela, porque Simposios y banquetes griegos (SIN COLECCION) consta como 176 páginas incluidas en historia, ensayo y filosofía.",
+      "texto": "Encaja con quien se interesa por la historia y la filosofía griegas de la mano de Carlos García Gual, en 176 páginas. La edición de Editorial Alfabeto de 2022 trata los simposios y banquetes griegos en un ensayo manejable. No encaja con quien busca ficción o una lectura muy breve.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo consta solo en Tapa blanda, con 176 páginas y edición de Editorial Alfabeto del 27 de abril de 2022. Para Simposios y banquetes griegos (SIN COLECCION), de Carlos García Gual, esas 176 páginas en blanda permiten subrayar y transportar el ensayo sin volumen extra.",
+      "texto": "Solo está en Tapa blanda, en Editorial Alfabeto, ligera para llevar sus 176 páginas y consultarlas. Simposios y banquetes griegos (SIN COLECCION) se lee bien con marcas y vueltas atrás en papel. Quien prefiera pantalla tendrá que usar el ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Breve historia de la esperanza, de Mathieu Bélisle, como lectura de ensayo y filosofía. Se diferencia porque Simposios y banquetes griegos (SIN COLECCION) es de Carlos García Gual y se centra en simposios y banquetes griegos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "formato_edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399185881"
       ]
     }
   ],

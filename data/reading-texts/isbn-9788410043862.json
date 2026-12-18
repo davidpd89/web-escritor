@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a aficionados al automóvil interesados en los modelos clásicos y los youngtimers del periodo 1970-2000. Su delimitación temporal encaja menos con quienes buscan información sobre vehículos de última generación o sobre los primeros automóviles de la historia.",
+      "texto": "Los coches del periodo 1970-2000 centran Nuevos clásicos y Youngtimers: Los coches más deseados de una generación (1970-2000), de Larry Edsall, pensado para aficionados al motor y al ocio especializado. Quien busque novela, ensayo filosófico o manuales ajenos a la automoción no encontrará su terreno. Reúne 240 páginas en castellano con fecha 2026-09-21.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 240 páginas favorece la conservación del ejemplar como parte de una biblioteca dedicada al automóvil. La rigidez de las cubiertas protege mejor el volumen durante las consultas repetidas y resulta práctica cuando se adquiere como regalo para un aficionado.",
+      "texto": "Tapa dura es el formato disponible para Nuevos clásicos y Youngtimers: Los coches más deseados de una generación (1970-2000), de modo que sus 240 páginas resisten consultas repetidas. Es la opción más sólida para regalar o dejar abierta sobre una mesa de consulta.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, comparte con el libro de Larry Edsall el interés retrospectivo por una afición. La diferencia está en el objeto de esa mirada al pasado: la trayectoria de un club de fútbol frente a los automóviles del periodo 1970-2000.",
+      "texto": "Con respecto a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, Nuevos clásicos y Youngtimers: Los coches más deseados de una generación (1970-2000) comparte el interés por la memoria de una afición, aunque cambia el fútbol por los automóviles. Frente a 100 juegos divertidos - el fútbol, de BALLON, prioriza el catálogo temático frente al pasatiempo.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418735479"
+        "isbn-9788418735479",
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75751e3dce143321",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c2bef68e40d7b7c8",
+  "origen": "gemini-web"
 }

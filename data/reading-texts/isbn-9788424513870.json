@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de psicología, arte y trabajo con memoria y trauma que buscan intervenciones desde la terapia e imágenes de la herida. No encaja con quien espere una novela o un manual técnico de una sola autoría.",
+      "texto": "Encaja con lectores adultos que trabajan o estudian la relación entre arte, memoria, trauma y terapia. Quien espere una novela o un manual de autoayuda encontrará una obra colectiva de 362 páginas, con muchas firmas y un planteamiento de intervención.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone lectura coral sobre arte, memoria y trauma desde intervenciones terapéuticas y análisis de imágenes de la herida. Reúne múltiples autorías en 362 páginas en castellano, con enfoque en psicología y ensayo, y encaje en arte y diseño.",
+      "texto": "El título lo identifica como vol. 2 y lo subtitula Intervenciones desde la terapia, imágenes de la herida. Propone una lectura por aportaciones de autoras y autores diversos, centrada en dar forma al dolor mediante imágenes y procesos artísticos.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 362 páginas editadas por Ciencia / Psicología. El volumen físico sostiene mejor el trabajo con imágenes y la consulta repetida que una lectura rápida en pantalla.",
+      "texto": "La edición disponible es en tapa blanda y consta de 362 páginas. Ese formato facilita consultar capítulos sueltos y volver a las imágenes de la herida que anuncia el subtítulo sin cargar con una edición rígida.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte, memoria y trauma. Aletheia, dar forma al dolor, vol. 1: Sobre procesos, arte y memoria: 367 comparte proyecto y varias firmas, pero pone el acento en procesos y memoria. Art al Quadrat. Memorias colectivas/Represiones cotidianas se acerca por la memoria colectiva y se diferencia porque gira en torno a Art al Quadrat.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788424513726",
+        "isbn-9788417434502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66ec177f32a98874",
+  "fuente_hash": "76b21c1a7c884017",
   "origen": "meta-web"
 }

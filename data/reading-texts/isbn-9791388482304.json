@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791388482304",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos que buscan ciencia ficción en una novela de 356 páginas firmada por Vincent WarTen. No es la elección para quien quiere no ficción o una lectura muy breve.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa blanda, un formato manejable para leer sus 356 páginas en casa o fuera. Al ser una sola edición impresa, la decisión es simplemente si se quiere el libro en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1984, de George Orwell, Mimi es una obra de Vincent WarTen con un título centrado en un nombre propio. También se puede poner junto a 2.350, ¡El año del contacto!, de Carlos García Barbé, aunque ese otro título anuncia ya un año y un contacto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a9a7a7a77e30ed9e",
+  "origen": "meta-web"
+}

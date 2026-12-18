@@ -4,24 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una visión de conjunto de La Segunda República (1931-1936): Las claves de la primera democracia española del siglo XX desde la historia del Siglo XX. No encaja con quien espera una novela o una lectura ligera sin aparato histórico.",
+      "texto": "Encaja con lectores adultos interesados en la historia del siglo XX y en el estudio de la Segunda República. Resulta menos adecuada para quien busca ficción, divulgación breve o un acercamiento introductorio fuera del ámbito histórico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen examina los ejes de la Segunda República entre 1931 y 1936 en una edición actualizada y revisada. Ángel Luis López Villaverde aborda el periodo desde una perspectiva histórica centrada en el siglo XX.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo está en Tapa blanda, con 518 páginas. Ese formato facilita subrayar y transportar un volumen extenso de Sílex Ediciones para estudio o consulta.",
+      "texto": "La edición disponible en tapa blanda reúne 518 páginas en castellano para una lectura continuada o de consulta. Al contar únicamente con este formato, no ofrece alternativas digitales ni de audio para llevar en el móvil.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Catolicismo y librepensamiento en guerra cultural en europa (Siglos XIX y X), de M.ª Concepción Marcos del Olmo, Ángel Luis López Villaverde, aunque allí el marco cronológico se amplía a los siglos XIX y X. Frente a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, cambia de época y se centra en la democracia española del siglo XX.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694470",
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f961022b81cdb7f0",
-  "origen": "meta-web"
+  "fuente_hash": "9e1efee2976e7d8e",
+  "origen": "gemini-web"
 }

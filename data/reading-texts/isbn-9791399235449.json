@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791399235449",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Está dirigido a lectores infantiles interesados en historias breves cuyo título sitúa la amistad en primer plano. Con 50 páginas, responde mejor a la búsqueda de una lectura corta que a la de una novela infantil extensa.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 50 páginas en tapa blanda permiten disponer de un ejemplar físico de poca extensión para la lectura infantil. La edición en castellano puede utilizarse tanto para la lectura autónoma como para compartir el libro con un adulto, sin depender de dispositivos electrónicos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aldea de pradoverde: Mr Peppers y la biblioteca perdida ofrece otra lectura infantil de Clara Belvane con el mismo personaje en el título. Mientras este volumen anuncia un motivo relacionado con la amistad, el otro dirige la atención hacia la desaparición de una biblioteca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399235456"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a2a2ba301a7df7d2",
+  "origen": "chatgpt-web"
+}

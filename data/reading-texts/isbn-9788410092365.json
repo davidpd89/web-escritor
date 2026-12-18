@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Intentions 1924 entre la nueva literatura y la generación del 27, de Guillermo Perdomo Hernandez, se orienta a lectores de ensayo interesados en la historia literaria y las generaciones de escritores. Sus 160 páginas y su enfoque ensayístico no corresponden a quien busca una novela de ficción o una lectura romántica.",
+      "texto": "Encaja con lectores adultos de ensayo interesados en la nueva literatura y la generación del 27 que nombra el título. No encaja con quien busca ficción, porque Guillermo Perdomo Hernandez firma un ensayo de 160 páginas.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Intentions 1924 entre la nueva literatura y la generación del 27 se publica en tapa blanda, con 160 páginas en castellano. Su extensión permite manejar el volumen durante la lectura y regresar a pasajes concretos sin utilizar un lector electrónico.",
+      "texto": "Consta en tapa blanda de Mercurio Editorial, en castellano y con 160 páginas de ensayo de Guillermo Perdomo Hernandez. Es una extensión breve para llevarlo a clase, a una biblioteca o en un bolso de trabajo y anotar márgenes mientras se lee. Si se va a consultar por temas, el papel permite poner pestañas y volver a los pasajes sobre la generación del 27 que nombra el título.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con \"Palabra silente\": música, retórica y ritmo en la poesía de Luis Alberto de Cuenca: 185 (Iluminaciones) por mirar ambos a la literatura desde el ensayo. Se diferencia en el foco del título: aquí Intentions 1924 entre la nueva literatura y la generación del 27 y allí la poesía de Luis Alberto de Cuenca.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387939724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7dde29f0dada37ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7eadbabeb137b2ed",
+  "origen": "meta-web"
 }

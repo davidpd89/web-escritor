@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que buscan un recetario de cocina vinculado a MasterChef, con propuestas para preparar en casa. Por su enfoque práctico, encaja menos con quienes prefieren libros sobre historia de la gastronomía o nutrición.",
+      "texto": "Está dirigido a quienes buscan recetas para ampliar su repertorio culinario y practicar en casa. Su orientación práctica responde menos a lectores interesados exclusivamente en la historia de la cocina o en estudios sobre nutrición.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne recetas de cocina bajo el sello MasterChef, en una edición de 224 páginas firmada por Shine y RTVE. Su contenido está orientado a la preparación de platos, por lo que puede consultarse durante la planificación de comidas o mientras se cocina.",
+      "texto": "El volumen contiene un recetario de cocina vinculado a MasterChef, desarrollado a lo largo de 224 páginas. Su finalidad es proporcionar preparaciones que el lector pueda consultar al planificar comidas o practicar sus habilidades culinarias.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y formato de bolsillo, publicada por Booket. Sus 224 páginas permiten tener el recetario reunido en un volumen físico que puede guardarse en la cocina y consultarse al preparar las recetas.",
+      "texto": "Sus 224 páginas se presentan en una edición de bolsillo con tapa blanda. El tamaño compacto facilita guardar el recetario en la cocina y transportarlo para consultar preparaciones fuera de casa.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y temática culinaria con Comer en familia con MasterChef, que orienta sus propuestas hacia las comidas familiares. Frente a 101 platos de pescado y marisco (SABORES), centrado en esos ingredientes, este recetario presenta un planteamiento culinario general.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467080988",
+        "isbn-9788425342295"
       ]
     }
   ],

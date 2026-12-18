@@ -1,48 +1,43 @@
 {
   "id": "isbn-9791388516085",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Balade en Alsace encaja con viajeros interesados en el patrimonio regional, las leyendas populares y la lectura bilingüe en francés y español. Se ajusta menos a quienes buscan exclusivamente información práctica para organizar desplazamientos y alojamientos.",
+      "texto": "Quien prepare una escapada o consulte rutas en castellano encontrará en Balade en Alsace una referencia centrada en viajes de María López López. No encaja con lectores que busquen ficción o un estudio histórico profundo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Balade en Alsace propone una lectura cultural que relaciona las leyendas locales con los lugares donde se sitúan. Cada relato aparece en francés y español e incorpora una selección de lugares de interés y curiosidades que complementan la exploración del territorio.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 152 páginas y permite alternar la lectura de los relatos en francés y español. El formato físico facilita consultar las propuestas de visitas durante una escapada o realizar anotaciones mientras se practica el idioma.",
+      "texto": "Con 152 páginas en Tapa blanda de Cuatro Hojas, resulta ligero para llevar en el equipaje de mano y consultar sobre el terreno. Sirve como obsequio práctico para viajeros, sin versiones en e-reader ni audio.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA) comparte con Balade en Alsace el interés por explorar un destino concreto. Mientras el primero plantea actividades en una ciudad, Balade en Alsace combina la exploración del patrimonio regional con leyendas locales presentadas en francés y español.",
+      "texto": "Frente a 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA), de Xavier Carmaniu Mainadé, comparte el enfoque de propuestas de salida para Balade en Alsace. Respecto a 39 meses. La parte íntima de una vuelta al mundo en pareja, de Lucía Madrid, Aníbal Bueno, prioriza la consulta de destino en 152 páginas frente al relato de larga travesía.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388015724"
+        "isbn-9791388015724",
+        "isbn-9791388079658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64f6ee9e283778a3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c8d14d0c1a3032f5",
+  "origen": "gemini-web"
 }

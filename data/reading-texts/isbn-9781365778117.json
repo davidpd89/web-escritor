@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un título de Religión y espiritualidad firmado por Manuel Rodriguez en edición de Lulu.com. No encaja si espera una novela al uso, porque la obra se encuadra en biografías y memorias y suma 390 páginas en tapa blanda.",
+      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad en un libro extenso de 390 páginas de Manuel Rodriguez. No encaja con quien busca una lectura breve o de ficción ligera, porque Los Mal Nacidos exige más tiempo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, con 390 páginas en la edición de Lulu.com del 25 de febrero de 2017. Ese volumen en rústica permite subrayar y transportarlo sin depender de batería ni de lector electrónico.",
+      "texto": "La tapa blanda hace más llevaderas las 390 páginas de Manuel Rodriguez para leer en sillón o cama y marcar pasajes con pestañas. Al ser un volumen largo, el papel flexible ayuda a abrirlo sin forzar el lomo como ocurriría al apoyarlo plano. Quien lea en móvil necesitará otra edición, porque esta se lee impresa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a El Tarot Hermético porque ambos son de Manuel Rodriguez y se mueven en temas espirituales según sus títulos. Se diferencia de Cocina de Sevilla directo, la (Sin coleccion) porque ese otro libro del mismo autor es de cocina.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781387054176",
+        "isbn-9788496210936"
       ]
     }
   ],

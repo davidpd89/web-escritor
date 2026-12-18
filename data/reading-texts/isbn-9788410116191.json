@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público juvenil que busca novelas románticas de Sophie Jomain. Su clasificación editorial combina romance y literatura juvenil, con una extensión de 388 páginas. No se presenta como una obra de terror, una aventura fantástica ni una lectura de carácter divulgativo.",
+      "texto": "Encaja con lectores juveniles que buscan romance de Sophie Jomain en una edición extensa, de 388 páginas. Quien prefiera relatos breves o historias sin eje romántico encontrará aquí una propuesta centrada en ese género.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,44 +14,44 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Amigo invisible. Edición especial (TBR) identifica expresamente esta publicación como una edición especial. La versión de TBR está encuadernada en tapa dura, contiene 388 páginas y se publicó el 15 de octubre de 2026. Estos datos permiten distinguirla por editorial, encuadernación y extensión al comparar ejemplares.",
+      "texto": "Amigo invisible. Edición especial se presenta en tapa dura, publicada por TBR en castellano. Son 388 páginas, un dato útil para distinguirla de ediciones en otros formatos o con otra extensión.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura, con 388 páginas en castellano. Esta encuadernación resulta apropiada para conservar el ejemplar en una biblioteca personal o entregarlo como regalo. Se trata de la edición especial publicada por TBR.",
+      "texto": "La única opción es la tapa dura de TBR, con 388 páginas de romance juvenil de Sophie Jomain. Conviene si el ejemplar va a circular entre lectores, guardarse como edición especial o releerse, porque las cubiertas rígidas protegen mejor un volumen de esa extensión que una cubierta flexible.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "editorial"
+        "editorial",
+        "categorias",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "31 días para enamorarte: Cada día, una carta (Destino Juvenil) comparte autora y orientación romántica con Amigo invisible. Edición especial (TBR). El primero anuncia una estructura vinculada a cartas, mientras que el segundo se identifica por su edición especial en tapa dura. Te querré para siempre: Hay personas que están destinadas a encontrarse (Destino Juvenil) es otra referencia de Sophie Jomain dentro del romance juvenil.",
+      "texto": "Se compara con 31 días para enamorarte: Cada día, una carta y con Un otoño para enamorarnos, también de Sophie Jomain y centrados en el enamoramiento. Frente a ellos, Amigo invisible. Edición especial se distingue por presentarse como edición especial en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo",
-        "edicion"
+        "formatos_disponibles"
       ],
       "enlaces": [
         "isbn-9788408312604",
-        "isbn-9788408331100"
+        "isbn-9788408325499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de59c974d47225cb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ecae2974b634729a",
+  "origen": "meta-web"
 }

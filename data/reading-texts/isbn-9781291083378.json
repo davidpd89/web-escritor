@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Cuidados en ulceras por presion parte I dentro de Manuales y formación y necesita un texto breve de 33 páginas para repaso rápido. No encaja con quien espera un compendio extenso de enfermería nefrológica ni un estudio de antropología.",
+      "texto": "Encaja con personal o estudiantes de enfermería que consultan cuidados en úlceras por presión, como indica Cuidados en ulceras por presion parte I, de Victor Manuel Ayala Milla. Sus 33 páginas lo plantean como material breve de estudio o repaso, no como tratado amplio. No encaja con lectores sin relación con cuidados sanitarios ni con quien busca consejo para un caso personal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa blanda y tiene 33 páginas, en edición de Lulu.com. Su tamaño breve facilita llevarlo a prácticas, tenerlo a mano durante el estudio o guardarlo con apuntes de enfermería. Al ser papel, permite señalar apartados y volver a ellos sin depender de un dispositivo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría con Antropologia y cuidados enfermeros en hemodialisis, de Victor Manuel Ayala Milla, pero este título aborda ulceras por presion parte I y aquel antropología en hemodiálisis. Respecto a Compendio de enfermeria nefrologica tomo I:, de Victor Manuel Ayala Milla, el primero es un apunte específico y el segundo parte de una serie más amplia de nefrología.",
+      "texto": "Se relaciona con Compendio de enfermeria nefrologica tomo I, de Victor Manuel Ayala Milla, por autoría y uso formativo. Cuidados en ulceras por presion parte I se centra en úlceras por presión, no en nefrología.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781291083309",
         "isbn-9781291062717"
       ]
     }

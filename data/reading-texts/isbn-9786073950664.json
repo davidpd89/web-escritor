@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos de fantasía romántica interesados en la serie Empíreo de Rebecca Yarros. El título identifica esta entrega como la número 2, por lo que se orienta a quienes siguen la serie y no a quienes buscan una novela independiente.",
+      "texto": "Encaja con lectores de fantasía y romance que ya siguen la serie Empíreo / Empyrean y buscan esta entrega de Rebecca Yarros. Quien prefiera novelas breves o autoconclusivas puede no encajar con un volumen de 896 páginas identificado con el número 2.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos decorados y la encuadernación rígida distinguen esta edición especial de tirada limitada. El volumen contiene 896 páginas en castellano y su título lo identifica como el n.º 2 de Empíreo.",
+      "texto": "Lo que distingue a este ejemplar es el acabado de los cantos, decorados, dentro de una tirada presentada como especial y limitada. Lleva encuadernación dura y texto en castellano, con 896 páginas, así que se conserva y se expone mejor en la estantería que para llevarlo a diario en la mochila. En el título figura el número 2 de Empíreo / Empyrean, la serie de Rebecca Yarros.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación disponible es en tapa dura, con cantos decorados y 896 páginas. Por su extensión y acabado especial, está orientada a la conservación en una colección física y a quienes prefieren un ejemplar de encuadernación rígida para la lectura y la relectura.",
+      "texto": "Está disponible en tapa dura, un formato más resistente para un volumen de 896 páginas y para conservarlo como edición especial. No figura otra opción entre los formatos disponibles en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara de forma directa con Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada, de Rebecca Yarros, por compartir autoría y serie. Se diferencia de Las cosas más preciosas (Novela), también de Rebecca Yarros, porque esta ficha corresponde a la entrega identificada con el número 2 y a una edición con cantos decorados.",
+      "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408310129",
+        "isbn-9788408326465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b1a5f47a31d4bc6c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en las aventuras relacionadas con animales y con las familias que comparten lecturas breves. Sus 32 páginas ofrecen una extensión reducida frente a los libros juveniles de varios capítulos.",
+      "texto": "Encaja con quienes buscan una lectura infantil breve de Marta Albiol, con solo 32 páginas para leer de una sentada. Resulta menos adecuada para lectores adultos que esperen tramas extensas o desarrollos complejos. Su enfoque se ajusta a la etiqueta de Infantil y juvenil en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 32 páginas en castellano. Su extensión reducida y su cubierta flexible permiten manejar el ejemplar durante la lectura compartida, transportarlo en una mochila infantil o incorporarlo a una rutina de lectura en familia.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "idioma",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda de Editorial Gusanillo, con 32 páginas ligeras y manejables. Funciona bien para llevar en mochila o entregar como detalle sencillo sin ocupar espacio. No ofrece versión digital ni audiolibro en esta ficha.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la orientación infantil con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil). Ambos ofrecen propuestas de lectura para niños, aunque Marta Albiol aborda las aventuras relacionadas con animales y Mercè Fabregat se ocupa de acontecimientos históricos desde la no ficción.",
+      "texto": "Frente a 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa, Solete y las gallinas: (Aventuras de un peludo) se centra en una única entrega de 32 páginas en vez de una recopilación. También difiere de 100 juegos divertidos - el fútbol, de BALLON, al priorizar la lectura breve sobre propuestas lúdicas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427218062"
+        "isbn-9791370343132",
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e81c79caf8e15307",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

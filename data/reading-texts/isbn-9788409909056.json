@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue el boxeo y quiere una lectura corta sobre sus problemas estructurales. No encaja con quien busca manual técnico o biografía de púgiles, porque se encuadra en Ensayo y Ocio y aficiones.",
+      "texto": "Resulta adecuado para lectores interesados en los problemas del boxeo que firma Hugo Daniel Fernández López en 88 páginas. No encaja con quienes buscan ficción extensa o un tratado voluminoso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. Con 88 páginas, la edición de Agencia del Isbn en tapa blanda se lee en una tarde y se guarda en cualquier cajón; en Kindle, El libro negro del boxeo: los 10 problemas de la dulce ciencia cabe entero en el móvil para releer los diez problemas.",
+      "texto": "En tapa blanda, sus 88 páginas forman un volumen ligero para consulta rápida o regalo sencillo. En Kindle se lleva entero en el móvil y facilita leer en desplazamientos sin sumar peso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el foco deportivo con Antimadridismo, de Carlos Agrasar Celemín, aunque cambia el boxeo por el fútbol. Frente a Cartas de Ciudad Reloj, de Roberto Barragán Pineda, se distancia del tono de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409916955",
+        "isbn-9791399134414",
+        "isbn-9791399134421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "397691726a5523b8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

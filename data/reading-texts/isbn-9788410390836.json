@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apocalipsis Island: CHILE (LINEA Z), de José del Real, está dirigido a lectores que buscan literatura de terror en castellano. Sus 272 páginas ofrecen una extensión intermedia dentro de la narrativa de género. No responde a las preferencias de quienes evitan el terror o buscan específicamente poesía y narrativa romántica.",
+      "texto": "Encaja con quien busca terror en una historia apocalíptica, como anuncia Apocalipsis Island: CHILE, de José del Real. Con 272 páginas, no encaja con quien evite el terror o busque una lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Apocalipsis Island: CHILE (LINEA Z) está publicado en tapa blanda por Línea Z y tiene 272 páginas. La edición física permite llevar el libro durante los desplazamientos y conservarlo en papel. Su extensión facilita organizar la lectura en varias sesiones sin manejar un volumen especialmente largo.",
+      "texto": "Apocalipsis Island: CHILE, de José del Real, está en tapa blanda de Línea Z, con publicación editorial el 2025-02-27. Sus 272 páginas de terror se llevan bien para leer fuera de casa o en sesiones nocturnas sin el peso de una cubierta rígida, aunque esa flexibilidad se nota si el libro se presta o viaja suelto en la mochila. La compra queda en papel: no hay Kindle para el móvil ni audiolibro para la escucha entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con A ciegas: 51 (Noches Negras), de Josh Malerman, este libro sitúa el apocalipsis en el lugar que nombra su título. After God 7 (Shônen), de Sumi Eno, se presenta como séptimo tomo de una distopía, frente a esta entrega de José del Real.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690458",
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a21eb33d6a745fdf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ed58b795b477fa8b",
+  "origen": "meta-web"
 }

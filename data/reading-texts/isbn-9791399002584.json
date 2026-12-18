@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Almendro Amargo encaja con lectores de poesía que buscan una obra breve de Ángel Guinda, tanto para conocer su escritura como para ampliar sus lecturas del autor. Sus 64 páginas responden a un interés por la expresión poética antes que por el desarrollo de una trama novelesca.",
+      "texto": "Es para lectores adultos que prefieren un libro breve de Ángel Guinda, con 64 páginas, frente a volúmenes extensos del mismo autor. Encaja con quien quiere poesía en sesiones cortas y un ejemplar fácil de terminar y releer. Quien busque una antología amplia o una novela continuada necesitará otra extensión y otro género.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 64 páginas permite llevar el poemario fuera de casa y alternar lecturas breves con relecturas más pausadas. Su reducida extensión también facilita conservarlo como volumen independiente dentro de una colección dedicada a Ángel Guinda.",
+      "texto": "La tapa blanda acompaña un volumen de 64 páginas de Olifante. Ediciones de Poesia, ligero para llevar, prestar y releer en papel. En ese formato se marcan páginas y se vuelve a piezas cortas sin pantalla. No consta Kindle, así que la lectura depende del ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida Ávida, de Ángel Guinda, comparte autor con Almendro Amargo y sirve como contraste de escala dentro de su obra. Almendro Amargo se diferencia por sus 64 páginas y por una imagen vegetal y amarga en el título. Quien dude entre ambos puede decidir por extensión: brevedad aquí, volumen amplio en Vida Ávida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399002539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "811a7dc78cf77109",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

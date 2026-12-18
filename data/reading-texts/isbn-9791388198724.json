@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a personas interesadas en el desarrollo personal que buscan una publicación presentada como agenda. Su planteamiento encaja menos con quienes desean una novela o una obra académica sobre psicología.",
+      "texto": "Encaja con lectores adultos de desarrollo personal que busquen una agenda, como indica el título, en 240 páginas. No encaja con quien quiera un ensayo para leer seguido ni una obra de ficción.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una agenda física de 240 páginas para manejar directamente sobre una mesa o llevar consigo. El soporte en papel permite realizar anotaciones personales durante su utilización.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, en la edición de Imprimelibros. Para una agenda de 240 páginas, la cubierta flexible facilita abrirla a diario, escribir y llevarla en el bolso. A cambio, las esquinas y el lomo se marcarán con el uso continuo, sobre todo si viaja suelta entre otros objetos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con La meta eres tú: Correr hacia tu mejor versión (Deportes) el interés por el desarrollo personal. La diferencia reside en el planteamiento anunciado por sus títulos: una agenda de orientación personal frente a una propuesta vinculada a la práctica de correr.",
+      "texto": "Frente a Del tatami a la vida, cuyo título parte de un tatami, Mi agenda vuelve a ti (Sande Wellness Collection) se presenta como agenda. También se diferencia de En mi romantasy era: Citas y afirmaciones encantadoras para fans de la romantasy, centrado en citas y afirmaciones.",
       "evidencias": [
         "titulo",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448045920"
+        "isbn-9791370678562",
+        "isbn-9791388177132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f579278e22fe6ee0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

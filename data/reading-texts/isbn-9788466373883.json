@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788466373883",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de narrativa breve que siguen la serie indicada en el título como Antes de que se enfríe el café 2. Con 240 páginas, no encaja con quien busca empezar por el primer volumen o leer una novela larga.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda funciona como libro de bolsillo de 240 páginas para llevar a diario. En Kindle ocupa menos y permite continuar la serie en el móvil sin cargar el ejemplar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación natural es Antes de que se enfríe el café: 1 (Best Seller | Ficción), de Toshikazu Kawaguchi. Este volumen es el que el título identifica como el n.º 2, así que se diferencia por su lugar posterior en la serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466364041"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "192e4d1789be0e55",
+  "origen": "meta-web"
+}

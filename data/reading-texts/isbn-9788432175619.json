@@ -4,32 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en cuestionar sus hábitos de consumo, la organización del descanso y el significado del tiempo libre. Su planteamiento filosófico y social queda lejos de las guías que recopilan actividades recreativas o propuestas de entretenimiento.",
+      "texto": "Encaja con lectores interesados en ensayos breves y filosofía sobre el ocio contemporáneo, la alienación y el perfeccionamiento moral. No se ajusta a quien busque narrativa de ficción ni textos extensos de consulta.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ocio con dignidad (Bolsillo), de Carlos Marín-Blázquez, aborda la paradoja posmoderna de delegar el descanso en grandes corporaciones y el malestar psicológico que genera ese entretenimiento uniforme. Desde un enfoque de ensayo breve y filosófico, propone recuperar el tiempo libre para el perfeccionamiento moral, la plenitud personal y la vida en comunidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Carlos Marín-Blázquez analiza la influencia de las empresas sobre las formas de entretenimiento y descanso. Examina sus consecuencias para el bienestar psicológico y plantea una concepción del ocio vinculada al desarrollo moral de las personas y a la convivencia.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, publicada por Ediciones Rialp en 2026-11-03. Con 156 páginas en formato bolsillo, resulta ligera para llevar en el bolso, subrayar ideas en papel o leer de una sentada.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 156 páginas y pertenece a una colección de bolsillo. Su extensión permite distribuir la lectura en varias sesiones, con la posibilidad de anotar argumentos y señalar pasajes para retomarlos posteriormente.",
+      "modulo": "lecturas_afines",
+      "texto": "En este catálogo comparte espacio con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, y con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte. Ocio con dignidad (Bolsillo), de Carlos Marín-Blázquez, se centra en el consumo del ocio contemporáneo y en el tiempo libre como vía de comunidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c8e76ef8b94c2a46",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

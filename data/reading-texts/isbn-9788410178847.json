@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788410178847",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Big Time: la gran vida de Perico Vidal: 138 (Libros del Asteroide) se dirige a lectores interesados en la narrativa contemporánea relacionada con el ámbito artístico. Sus 280 páginas ofrecen una extensión intermedia y se apartan de las búsquedas centradas en fantasía o aventuras juveniles.",
+      "texto": "Es para quien quiere leer la vida de Perico Vidal contada por Marcos Ordóñez en 280 páginas. Quien busque ficción o una biografía de otro ámbito encontrará aquí un relato centrado en una persona concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libros del Asteroide publica Big Time: la gran vida de Perico Vidal: 138 (Libros del Asteroide) en tapa blanda y castellano. Sus 280 páginas forman un volumen físico de extensión moderada, que puede transportarse y prestarse sin depender de un dispositivo de lectura.",
+      "texto": "Big Time: la gran vida de Perico Vidal: 138, de Marcos Ordóñez, consta en tapa blanda con 280 páginas. Ese formato facilita subrayar nombres y episodios, doblar una esquina para volver a una anécdota y llevar la biografía en un bolso sin el peso de una cubierta rígida. Para leer en casa por capítulos y consultar después pasajes marcados, la flexibilidad compensa la menor protección al guardarlo.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad) también se presenta como una vida ligada al cine. Big Time: la gran vida de Perico Vidal: 138 se diferencia por la persona retratada y por la autoría de Marcos Ordóñez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba8496655d58180f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "134b67dc6dbe703a",
+  "origen": "meta-web"
 }

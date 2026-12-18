@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan Rendirse o morir de Juan Miguel Villafruela Güemes en edición extensa. No encaja con quien quiere ocio breve o librojuego, porque son 446 páginas de narrativa histórica en tapa blanda.",
+      "texto": "Rendirse o morir encaja con lectores habituales de ficción histórica que buscan una novela de recorrido amplio. Sus 446 páginas requieren mayor disponibilidad de tiempo que una narración breve, por lo que responde menos a quienes prefieren lecturas cortas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rendirse o morir figura únicamente en Tapa blanda. Sus 446 páginas en tapa blanda de Exlibric sostienen lectura larga y continuada sin depender de pantalla.",
+      "texto": "La edición en tapa blanda contiene 446 páginas en castellano. La cubierta flexible permite prescindir de la rigidez de una encuadernación en tapa dura, aunque la extensión del volumen invita a distribuir la lectura en varias sesiones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rendirse o morir comparte el interés por la ficción histórica con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo). La diferencia principal está en el medio narrativo: la obra de Juan Miguel Villafruela Güemes es una novela, mientras que la segunda pertenece al cómic europeo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "112b45158b4c30c3",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

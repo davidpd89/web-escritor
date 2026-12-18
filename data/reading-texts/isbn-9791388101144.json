@@ -4,27 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan del manga shonen y las historias gráficas con componentes humorísticos. El título lo identifica como el n.º 11 de 13, por lo que encaja menos con quienes buscan comenzar la colección desde su primer volumen.",
+      "texto": "Encaja con lectores juveniles de manga que siguen Eyeshield 21 y buscan un tomo extenso de 568 páginas de Riichiro Inagaki y Yusuke Murata. El título lo identifica como el n? 11/13, así que empezar por aquí deja fuera entregas anteriores.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 568 páginas, una extensión que favorece repartir la lectura en varias sesiones. El soporte físico permite apreciar la composición de las viñetas y conservar el volumen junto al resto de la colección.",
+      "texto": "Eyeshield 21 n? 11/13 (Manga Shonen), de Riichiro Inagaki y Yusuke Murata, viene solo en tapa blanda de Planeta Cómic, con 568 páginas. Es un tomo grueso de cómic y novela gráfica para leer apoyado y guardar en orden con la serie, más que para llevarlo a diario. No hay formato digital para leerlo en el móvil.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los títulos más próximos son Eyeshield 21 nº 10/13 (Manga Shonen) y Eyeshield 21 nº 12/13 (Manga Shonen), ambos de Riichiro Inagaki y Yusuke Murata. Comparten colección y autoría, pero su numeración corresponde a entregas diferentes, un aspecto relevante para mantener el orden de lectura.",
+      "texto": "Eyeshield 21 nº 10/13 (Manga Shonen) comparte autoría de Riichiro Inagaki y Yusuke Murata y precede a este tomo. Eyeshield 21 nº 12/13 (Manga Shonen) continúa después, con el partido contra el Teikoku.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo"
       ],
@@ -36,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ae004d5c27f730d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "68fd7aebf3247cb1",
+  "origen": "meta-web"
 }

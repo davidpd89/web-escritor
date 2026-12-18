@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan romance en castellano de Alo Jezabel en 188 páginas. No encaja con quien quiera ensayo extenso o recetario, porque Quédate conmigo, por favor se cataloga en Romance, Juvenil y Narrativa juvenil.",
+      "texto": "Quédate conmigo, por favor, de Alo Jezabel, encaja con lectores juveniles interesados en historias románticas. Sus 188 páginas ofrecen una extensión relativamente breve dentro de la narrativa juvenil. Por su orientación temática, queda fuera de las preferencias de quienes buscan principalmente terror, aventuras o ficción histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quédate conmigo, por favor de Alo Jezabel consta solo en Tapa blanda en formatos disponibles, con 188 páginas en edición de Lulu Press. Ese formato de 188 páginas resulta manejable para llevar en mochila y leer en trayectos, sin alternativa Kindle listada en esta ficha.",
+      "texto": "Quédate conmigo, por favor está disponible en tapa blanda, con una edición de 188 páginas publicada por Lulu Press. Su extensión permite transportarlo en una mochila o bolso sin cargar con una novela especialmente voluminosa. Es una elección de formato físico para quien prefiere pasar páginas y conservar el ejemplar en papel.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quédate conmigo, por favor comparte orientación romántica con 10 citas a ciegas (Ficción), de Ashley Elston, y A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott. La primera comparación apunta a las citas como elemento del título; la segunda, a la distancia entre personas. La obra de Alo Jezabel se presenta como romance juvenil de 188 páginas, sin identificar esos elementos como parte de su argumento.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791387871673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9dfc55501981577",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

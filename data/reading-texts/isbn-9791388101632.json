@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Patlabor nº 04: 4 (Manga Shonen) de Masami Yuuki y busca ciencia ficción en manga. La editorial lo incluye en cómic y novela gráfica y novela juvenil, por lo que no encaja con quien no quiere series largas en tapa blanda.",
+      "texto": "Encaja con lectores juveniles de manga y ciencia ficción que aceptan un volumen extenso de 536 páginas. El título lo identifica como el n.º 04, así que no encaja igual si se busca empezar desde el principio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 536 páginas, un tomo grueso de Planeta Cómic que concentra mucho material en un solo volumen. Ese formato facilita seguir la serie sin cambiar de tomo a mitad de arco.",
+      "texto": "Patlabor nº 04: 4 (Manga Shonen) está en tapa blanda, el acabado habitual para leer manga abriendo bien las páginas. El matiz importante es el grosor: 536 páginas hacen que no sea un tomo ligero de bolsillo y que se lea mejor apoyado. Quien lo quiera para trayectos cortos debe contar con ese peso; quien lo coleccione en serie encontrará continuidad de formato.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación directa es Patlabor nº 02: 2 (Manga Shonen), de Masami Yuuki, del mismo autor y la misma serie. Se diferencia por el número que indica cada título dentro de la colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387919085"
       ]
     }
   ],

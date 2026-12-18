@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Teatro sin fin (Best Seller | Ficción), de Alejandro Jodorowsky, un texto de 472 páginas incluido en teatro y arte y diseño. No encaja con quien quiere solo novela histórica o cómic, aunque la editorial lo relacione con narrativa contemporánea.",
+      "texto": "Encaja con lectores adultos que buscan teatro de Alejandro Jodorowsky en un volumen amplio de bolsillo, de 472 páginas, para leerlo por piezas, marcar escenas o volver a pasajes concretos. No encaja con quien quiera una obra corta para una tarde ni con quien prefiera novela, porque Teatro sin fin (Best Seller | Ficción) se anuncia desde el título como teatro y exige más tiempo de lectura.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Teatro sin fin (Best Seller | Ficción), de Alejandro Jodorowsky, figura en tapa blanda, en libro de bolsillo de 472 páginas publicado por Penguin Bolsillo. Ese volumen en bolsillo resulta manejable para una lectura larga de teatro y arte y diseño y ocupa poco en estantería.",
+      "texto": "La tapa blanda de bolsillo permite llevar Teatro sin fin (Best Seller | Ficción), subrayar parlamentos, anotar acotaciones y marcar escenas en sus 472 páginas sin el peso de una tapa dura. No hay opción en pantalla ni en audio, así que para leer a Alejandro Jodorowsky en el móvil, buscar texto o escucharlo haría falta otra edición.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
+        "edicion",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cabaret místico (Best Seller | Ficción), de Alejandro Jodorowsky, por compartir autoría. Se diferencia de Antes del Incal en que aquel título aparece firmado también por Zoran Janjetov.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418052613",
+        "isbn-9788416709298",
+        "isbn-9788483463062"
       ]
     }
   ],

@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9781021253132",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca una obra de historia centrada en las cruzadas y firmada por Michaud. Sus 310 páginas piden una lectura seguida de no ficción; quien prefiera una novela o un texto breve encontrará aquí otro tipo de libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en tapa blanda, formato manejable para leer en casa o llevar en una bolsa. Con 310 páginas, conviene tratarlo como volumen de consulta y lectura pausada, no como ejemplar de bolsillo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, este libro se centra en las cruzadas. Aquel título remite a una revista, mientras que Historia De Las Cruzadas... se presenta como historia firmada por Michaud.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a7aa0715dbd925d1",
+  "origen": "meta-web"
+}

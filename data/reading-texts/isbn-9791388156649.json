@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue ensayo y filosofía y busca la edición de Maledictio de Santiago Pitarch. Lobos y leviatanes consta de 210 páginas en tapa blanda, lectura contenida para quien prefiere textos breves y centrados. No encaja con quien espera relato o manual práctico.",
+      "texto": "Encaja con lectores adultos de ensayo y filosofía que buscan una lectura breve, de 210 páginas. Quien prefiera narrativa o una explicación divulgativa sin carga filosófica encontrará aquí otro tipo de propuesta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 210 páginas, se lleva fácil en mochila y permite subrayar sin preocuparse por la batería. Es el formato que aparece en la edición Tapa blanda · Maledictio.",
+      "texto": "Lobos y leviatanes, de Santiago Pitarch, se ofrece solo en tapa blanda en la edición de Maledictio. Con 210 páginas, el ejemplar cabe en una mochila y se abre con flexibilidad para subrayar o anotar al margen. Para quien lee ensayo y filosofía en papel, es la vía física disponible, sin opción de pantalla en los formatos recogidos.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) por el terreno del ensayo y la filosofía. Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, Lobos y leviatanes se presenta desde dos figuras, lobos y leviatanes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],

@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de sagas familiares extensas que disfrutan de los conflictos entre padres e hijos y las referencias bíblicas. Su amplitud generacional y sus dilemas morales se alejan de las preferencias de quien busca una historia breve centrada en la acción.",
+      "texto": "Encaja con lectores adultos que buscan una saga familiar extensa ambientada en California. No encaja con quien prefiera brevedad: son 688 páginas y el recorrido de los Hamilton y los Trask abarca desde el conflicto de Secesión hasta la época de la primera contienda mundial.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una novela familiar de alcance generacional que utiliza la rivalidad entre hermanos para explorar la necesidad de reconocimiento paterno. El contexto histórico y las referencias bíblicas amplían el conflicto doméstico hacia cuestiones relacionadas con la culpa y la conducta moral.",
-      "evidencias": [
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne las 688 páginas en un volumen pensado para ocupar menos espacio que una edición convencional. Su extensión hace conveniente utilizar un marcapáginas y repartir la lectura en varias sesiones.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela de resonancias bíblicas con los Hamilton y los Trask como ejes familiares. Adam intenta educar a Cal y Aron, presentados como nuevos Caín y Abel, mientras Cathy Ames entra en la trayectoria de Cal.",
       "evidencias": [
-        "edicion",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa blanda, en libro de bolsillo de 688 páginas. El formato de bolsillo ayuda a transportar un volumen muy extenso, aunque su grosor lo hace más cómodo para leer apoyado que de pie.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los hechos del rey Arturo y sus nobles caballeros (Narrativas Históricas) comparte autoría con esta novela y permite comparar el tratamiento de los conflictos morales. John Steinbeck aborda allí la tradición caballeresca, mientras que aquí sitúa las tensiones éticas dentro de las relaciones familiares.",
+      "texto": "Se compara con Los hechos del rey Arturo y sus nobles caballeros (Narrativas Históricas), de John Steinbeck, por compartir autoría. Al este del Edén. (Edición con cartel de serie): La novela en la que se basa la serie de Netflix sigue a familias en California; el otro título se sitúa en torno a Arturo y Merlín.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -42,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1dceffca142dda0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "daee8dd36cd75f4a",
+  "origen": "meta-web"
 }

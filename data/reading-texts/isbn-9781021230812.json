@@ -1,29 +1,39 @@
 {
   "id": "isbn-9781021230812",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en el cultivo de la tierra y en los conocimientos agrícolas expuestos mediante estudios técnicos. Su planteamiento se aleja de las novelas rurales y de los libros centrados en experiencias personales de agricultores.",
+      "texto": "Encaja con quien busca estudios para propagar entre agricultores conocimientos para el mejor cultivo de las tierras. No encaja con quien necesita recomendaciones agrícolas actuales para una parcela concreta.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press ofrece 320 páginas en tapa blanda y está publicada en castellano. Su extensión permite trabajar los estudios agrícolas en papel y regresar a los apartados relacionados con el cultivo de las tierras.",
+      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, con 320 páginas. Sirve para consultar por temas de cultivo de las tierras y dejar marcas en los estudios que interesen a cada agricultor. No consta en Kindle, así que no se puede llevar en el móvil para mirarlo en el campo desde esta edición.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
+        "numero_paginas",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, este libro de Luis María Utor se dirige a agricultores. Coinciden como textos prácticos de consulta y difieren en el sector al que miran.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "140f238da72823c6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7cdbfe43ecd90e46",
+  "origen": "meta-web"
 }

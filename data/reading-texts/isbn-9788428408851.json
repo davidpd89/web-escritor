@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Secretos del aire se dirige a lectores que buscan publicaciones relacionadas con la religión y la espiritualidad. Su orientación temática resulta distinta de la que encontraría quien busca aventuras, intriga o entretenimiento mediante una historia de ficción.",
+      "texto": "Secretos del aire se dirige a lectores interesados en cuestiones religiosas y espirituales. Por su orientación temática, encaja menos con quienes buscan una novela de entretenimiento o una aproximación exclusivamente científica a sus inquietudes.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Perpetuo Socorro publica Secretos del aire en tapa blanda, con 266 páginas en castellano. La cubierta flexible facilita llevar el ejemplar consigo y distribuir su lectura entre distintas sesiones, tanto en casa como fuera de ella.",
+      "texto": "Secretos del aire se publica en tapa blanda, con 266 páginas en castellano. La encuadernación flexible facilita su manejo durante la lectura personal y permite distribuir el contenido en sesiones dedicadas a la reflexión.",
       "evidencias": [
-        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Secretos del aire comparte el ámbito religioso con 2050: Perspectivas para la Iglesia. La obra de Cardenal Robert Sarah anuncia expresamente una mirada hacia el futuro de la institución eclesiástica, frente al planteamiento temático más abierto del título elegido por Elias Pascual Ezquerra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],

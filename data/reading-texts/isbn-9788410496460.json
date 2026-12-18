@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las tinieblas del corazón (Narrativa basada en hechos reales), de Albert Sánchez Piñol, se orienta a lectores interesados en aventuras y narrativa contemporánea vinculada a hechos reales. Con 376 páginas, requiere una lectura más extensa que una novela corta y no se presenta como un ensayo académico.",
+      "texto": "Encaja con quien busca aventuras basadas en hechos reales, como anuncia el subtítulo de Las tinieblas del corazón (Narrativa basada en hechos reales). No encaja con quien prefiera una lectura breve, porque tiene 376 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las tinieblas del corazón (Narrativa basada en hechos reales) se publica en tapa blanda, con 376 páginas en castellano. La cubierta flexible permite manejar este volumen durante la lectura y guardarlo en una mochila sin la estructura rígida de una tapa dura.",
+      "texto": "La edición de Alfaguara en tapa blanda aligera un libro de aventuras de 376 páginas, pensado para leer durante varios días. Resulta más práctica para viajar o leer en la cama que una tapa dura, aunque por extensión sigue siendo un tomo que se agradece apoyar sobre una mesa.",
+      "evidencias": [
+        "editorial",
+        "categorias",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La piel fría (Hispánica), de Albert Sánchez Piñol, por compartir autor. También puede ponerse junto a Pandora en el Congo (Hispánica), del mismo autor, frente al planteamiento de hechos reales de este título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420412139",
+        "isbn-9788420422794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "649e43a546fe1163",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee7dc01385f8bd0e",
+  "origen": "meta-web"
 }

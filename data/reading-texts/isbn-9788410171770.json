@@ -4,15 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las consecuencias sociales del nazismo y en las relaciones personales sometidas a presiones políticas. Encaja menos con quienes buscan una novela romántica centrada exclusivamente en la pareja, porque la discriminación racial y la transformación de la sociedad condicionan el conflicto sentimental.",
+      "texto": "Está dirigida a lectores adultos interesados en las consecuencias personales del autoritarismo y la radicalización política. Encaja menos con quienes buscan una historia romántica ajena a la persecución racial y los enfrentamientos ideológicos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La cruz torcida ofrece una perspectiva literaria casi contemporánea al ascenso del nazismo, pues Sally Carson escribió la novela en 1934 y situó sus acontecimientos entre 1932 y 1933. El enfoque es doméstico y social: examina la radicalización política, el desempleo y la persecución racial a través de sus efectos sobre una familia.",
+      "texto": "La cruz torcida ofrece una perspectiva literaria del ascenso del nazismo escrita prácticamente al mismo tiempo que los acontecimientos narrados. Sally Carson escribió la novela en 1934 y situó su conflicto familiar entre 1932 y 1933, con especial atención a la discriminación laboral y racial.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,11 +21,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 352 páginas de la novela en un ejemplar físico que permite marcar y consultar episodios concretos. Kindle facilita la lectura durante desplazamientos y la búsqueda de referencias a personajes o acontecimientos sin necesidad de transportar el libro.",
+      "texto": "La edición en tapa blanda de Editorial Periférica tiene 352 páginas y permite conservar la novela como ejemplar físico para prestar o releer. Kindle ofrece una alternativa digital para distribuir la lectura entre distintas sesiones y ajustar el tamaño de letra.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cruz torcida tiene su referencia más próxima en Cruz torcida, también de Sally Carson, por la coincidencia de autoría y denominación. La cruz torcida corresponde a la edición de Editorial Periférica de 352 páginas, cuya trama aborda la transformación de una familia durante el ascenso del nazismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370092344"
       ]
     }
   ],

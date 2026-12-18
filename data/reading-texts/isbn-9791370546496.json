@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia marítima durante el reinado de Felipe II, especialmente en las armadas y los riesgos de la navegación. Sus 576 páginas responden a una búsqueda de contenido histórico extenso, frente a quienes prefieren una introducción breve o una aventura naval de ficción.",
+      "texto": "Es para lectores adultos interesados en la historia y, en concreto, en las armadas, los tesoros y las tempestades vinculadas a Felipe II. Sus 576 páginas piden tiempo; no encaja con quien busque una novela o una lectura breve de divulgación rápida.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,15 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar y marcar pasajes de sus 576 páginas directamente sobre el papel. El formato Kindle facilita la lectura durante desplazamientos y permite llevar una obra de esta extensión sin cargar con el volumen físico.",
+      "texto": "En tapa blanda se lee en papel una obra extensa, de 576 páginas, cómoda para consultar y subrayar. En Kindle, ese mismo volumen se lleva en el móvil o en el lector electrónico sin cargar con el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 100 años de Pulgarcito: La revista donde empezó todo comparte el interés por mirar al pasado, pero el enfoque cambia. El océano de Felipe II: Armadas, tesoros y tempestades se centra en Felipe II, mientras que el otro título se ocupa de una revista y de su recorrido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c150cf7841bc0a64",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

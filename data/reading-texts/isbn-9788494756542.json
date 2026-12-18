@@ -4,43 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y aventuras en castellano y quiere una historia de Alfredo Álamo Marzo de 210 páginas. No encaja si prefiere un ensayo o una narración sin elementos fantásticos como los que propone El detective que tenía mariposas en el estómago (Midian).",
+      "texto": "Encaja con quien busca fantasía con un detective como eje y una extensión contenida de 210 páginas. No encaja con quien prefiera relatos sueltos o una lectura sin componente fantástico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El detective que tenía mariposas en el estómago (Midian) presenta 210 páginas para lectura continuada y para anotar. Es el formato que recoge la edición de Orciny Press en castellano dentro de los disponibles.",
+      "texto": "La edición de Orciny Press es en tapa blanda y suma 210 páginas, un grosor fácil de llevar en la mochila o en un bolso grande. Esa flexibilidad ayuda a leer en trayectos y a prestarlo sin preocuparse por una cubierta rígida. Para quien lee sobre todo en casa, el mismo formato se guarda bien junto a otros títulos de Alfredo Álamo Marzo.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La guerra de los hambrientos 1. Tormenta comparte autor, Alfredo Álamo Marzo, y editorial con El detective que tenía mariposas en el estómago (Midian), dentro de fantasía y aventuras. Morder El Bordillo: 13 (Midian) mantiene esa colección Midian, aunque plantea otro caso y otro tono dentro del mismo sello.",
+      "texto": "La comparación más directa es Morder El Bordillo: 13 (Midian), del mismo autor, Alfredo Álamo Marzo. Ambos comparten la referencia a Midian en el título, mientras que este pone el acento en un detective.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "editorial",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788494236600",
         "isbn-9788412261325"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01f98c3852fbeab1",
+  "fuente_hash": "a381b8c12172c9b9",
   "origen": "meta-web"
 }

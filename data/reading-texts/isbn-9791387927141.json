@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien disfruta del humor en cómic y novela gráfica y quiere la versión de Albert Monteys y John Kennedy Toole de una novela conocida. No encaja con quien busca un manual práctico o una novela sin imágenes, porque La conjura de los necios (Sillón Orejero) es una edición en tapa dura de Astiberri Ediciones con 240 páginas.",
+      "texto": "Encaja con lectores adultos que buscan cómic y humor en 240 páginas, con Albert Monteys y John Kennedy Toole en la autoría. No encaja con quien espera solo texto narrativo sin dibujo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 240 páginas editadas por Astiberri Ediciones, un soporte que protege el dibujo y aguanta mejor la relectura y el regalo. Al ser la única opción, no hay versión en tapa blanda ni en Kindle para este título.",
+      "texto": "La conjura de los necios (Sillón Orejero) viene en tapa dura de Astiberri Ediciones, con 240 páginas de cómic y humor. La cubierta rígida protege mejor las páginas al releer, prestarlo o colocarlo junto a otros volúmenes gráficos. También es la opción a elegir para regalar a quien sigue a Albert Monteys o conoce el título de John Kennedy Toole.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 7 Rebolling street (Súper Humor Mortadelo 48) por el componente de humor gráfico. Se diferencia de A calzón quitado (La Volátil) en que La conjura de los necios (Sillón Orejero) reúne a Albert Monteys y John Kennedy Toole.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9788426403377"
       ]
     }
   ],

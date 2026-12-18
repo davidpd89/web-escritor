@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores atraídos por National geographic kids - dinosaurios peligrosos - libro sonoro con 30 botones para oír palabras y sonidos - PI kids (Apple sound book). No encaja con quien busca una lectura larga de narrativa, porque consta de 11 páginas y está pensado para interacción breve.",
+      "texto": "Encaja con público infantil atraído por los dinosaurios y los libros sonoros de extensión breve, con 11 páginas. Queda lejos de lectores que buscan desarrollo narrativo largo o lectura en solitario avanzada.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,37 +13,38 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa pulsando los 30 botones para oír palabras y sonidos vinculados a los dinosaurios peligrosos. Cada doble página propone tocar y escuchar, en formato de libro sonoro de PI Kids.",
+      "texto": "Se utiliza activando sus 30 botones para oír palabras y sonidos vinculados a dinosaurios peligrosos. El soporte de tapa dura de 11 páginas facilita la manipulación repetida durante sesiones cortas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, con 11 páginas, resiste el uso repetido y el manejo de manos pequeñas alrededor de los botones. Al ser el único formato disponible, es el que sostiene el mecanismo sonoro y la lectura en mesa o suelo.",
+      "texto": "En tapa dura, sus 11 páginas resisten mejor el manejo frecuente de manos pequeñas y el uso compartido. Es un formato pensado para la interacción física con los botones antes que para lectura en pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con National geographic kids - tesoro de cuentos con sonidos - libro con 39 botones de sonidos y cuentos de animales de todo el mundo - PI kids, ambos son libros sonoros de national geographic con botones, pero uno se centra en dinosaurios peligrosos y el otro en cuentos de animales. Frente a A orillas del mar (A ver, a ver), de Anna MILBOURNE, la diferencia es que este es un libro de observación sin sonido, mientras que el de dinosaurios propone escuchar palabras y sonidos.",
+      "texto": "Se parece a National geographic kids - tesoro de cuentos con sonidos - libro con 39 botones de sonidos y cuentos de animales de todo el mundo - PI kids, de National Geographic, por el sello y el componente sonoro, pero cambia el foco a dinosaurios y reduce la extensión a 11 páginas. A diferencia de Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), de Paul Mason, prioriza el botón sonoro sobre la divulgación anatómica.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798384604792",
-        "isbn-9781474996495"
+        "isbn-9788408294825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e984aad7a37c1de8",
-  "origen": "meta-web"
+  "fuente_hash": "06cc9c52418707c3",
+  "origen": "gemini-web"
 }

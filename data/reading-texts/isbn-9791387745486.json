@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a quien sigue la colección Visor de Poesía y busca en castellano a Fabio Morábito, con un volumen de 118 páginas en tapa blanda de Visor Libros. Es lectura de poemas, con edición de 2026-10-07 incluida en poesía. No encaja con quien busca narrativa contemporánea, memorias o un libro de muchas páginas en otro género.",
+      "texto": "Conviene a lectores que buscan poesía breve y no encaja con quien prefiere narrativa extensa o trama lineal. Cimbra: 1318 reúne 118 páginas firmadas por Fabio Morábito y publicadas por Visor Libros. Si el lector busca prosa argumental o manuales técnicos, el formato poético queda lejos de ese interés.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el único formato disponible para Cimbra: 1318 en este catálogo. Sus 118 páginas resultan ligeras para llevar en mochila o leer de una sentada. No incluye edición en tapa dura ni soporte digital o de audio.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con (B)andadas en su adscripción a poesía y en formato de tapa blanda de pocas páginas. Frente a 100 poemas para matar el tiempo, ambos de poesía, Cimbra: 1318 (Visor de Poesía) se identifica por autor, Fabio Morábito, y por pertenecer a Visor de Poesía.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, Cimbra: 1318 comparte el terreno poético con una extensión de 118 páginas. También se aproxima a 12 sones para 12 poetas, de Anthony Geist y Paco Díez, aunque aquí la autoría recae en un solo nombre, Fabio Morábito.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "201cc9a8a75e1603",
-  "origen": "meta-web"
+  "fuente_hash": "666a8f64c62058b0",
+  "origen": "gemini-web"
 }

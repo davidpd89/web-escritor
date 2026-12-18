@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien busca cómic y novela gráfica de humor en castellano de LARCENET. La vuelta al campo. Edición integral (Comic europeo) reúne 292 páginas en un solo volumen, así que no encaja con quien quiere lectura breve o novela sin imágenes.",
+      "texto": "Encaja con quien busca cómic europeo con humor, firmado por LARCENET. Sus 292 páginas y su condición de edición integral lo alejan de quien prefiere un álbum breve o una novela sin dibujos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa blanda de Norma Editorial. Con 292 páginas en edición integral, el bloque en rústica permite abrir las páginas dobles del cómic europeo y guardarlo como tomo único, sin versión en Kindle o tapa dura según los formatos disponibles.",
+      "texto": "Está disponible en tapa blanda de Norma Editorial. Es la opción en papel para leer sus 292 páginas, con un formato flexible pese a tratarse de una edición integral.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La mazmorra. Integral 7, donde también figura LARCENET entre los autores. Se diferencia porque aquel título reúne a Sfar Trondheim, David B y BOULET junto a LARCENET, mientras que este se firma solo con LARCENET.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467979145",
+        "isbn-9788467984552"
       ]
     }
   ],

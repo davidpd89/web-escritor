@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que buscan hacer figuras con papel y con quien prefiere una actividad manual a leer una historia. Mar Benegas firma un volumen de 126 páginas centrado en el origami, por lo que no responde a quien busca un cuento o una novela.",
+      "texto": "Se dirige a niños que sienten curiosidad por transformar el papel en figuras mediante el plegado. Su orientación hacia las manualidades y el entretenimiento infantil lo diferencia de los libros destinados al aprendizaje de la lectura o al seguimiento de una historia de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para abrirlo junto al papel mientras se trabaja. Sus 126 páginas se consultan en papel, sin opción de lectura en móvil o escucha entre los formatos disponibles.",
+      "texto": "Las 126 páginas de la edición en tapa blanda pueden consultarse durante las actividades de plegado sin depender de una pantalla. La cubierta flexible facilita llevar el libro junto con los materiales de manualidades y utilizarlo tanto en casa como en actividades infantiles fuera de ella.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Origami de animales (Figuras con papel), también de Mar Benegas, porque ambos títulos se centran en figuras con papel. Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de la misma autora, este libro propone origami en lugar de una serie con magia, humor y aventuras.",
+      "texto": "Origami para niños (Figuras con papel) comparte autora y temática con Origami de animales (Figuras con papel). Los dos títulos de Mar Benegas se centran en las manualidades con papel, aunque el primero plantea el origami infantil de manera general y el segundo se especializa en las representaciones de animales.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370342326",
-        "isbn-9791387972936"
+        "isbn-9791370342326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa3c6f4e497ce040",
-  "origen": "meta-web"
+  "fuente_hash": "9a1b68b1c948beb7",
+  "origen": "chatgpt-web"
 }

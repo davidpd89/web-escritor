@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021236869",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la reflexión filosófica y moral a partir de textos religiosos. Su atención al espíritu y al corazón, mediante libros sapienciales, lo distancia de un manual de filosofía secular o de una historia cronológica de las escuelas filosóficas.",
+      "texto": "Encaja con lectores adultos interesados en la filosofía del espíritu y del corazón enseñada en los Sagrados Libros citados en el título. No encaja con quien busca una introducción general sin referencia a esos libros.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,19 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Legare Street Press contiene 306 páginas en castellano. Su extensión permite abordar el contenido en varias sesiones y utilizar el ejemplar impreso para regresar a las reflexiones vinculadas a los distintos libros citados en el título.",
+      "texto": "Con 306 páginas en Tapa blanda, esta filosofía del espíritu y del corazón se presta a una lectura de estudio por sesiones. El papel ayuda a marcar referencias a Proverbios, Eclesiastés, Sabiduría y Eclesiástico y a volver sobre ellas. Es un volumen para mesa de trabajo, donde se pueda dejar abierto mientras se contrasta un pasaje.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley por su propósito de estudio religioso. La diferencia está en los libros citados: este enseña la filosofía del espíritu y del corazón desde Proverbios, Eclesiastés, Sabiduría y Eclesiástico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07650c6445a7e77d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "55f60dedb86e3911",
+  "origen": "meta-web"
 }

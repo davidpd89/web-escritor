@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan del suspense criminal, el humor negro y los personajes de moral cuestionable. Se aleja del misterio policial convencional al conceder especial importancia a la rivalidad familiar y la ambición económica.",
+      "texto": "Encaja con lectores adultos que buscan una sátira criminal sobre ambición, dinero y privilegio en la élite londinense. No encaja con quien prefiera un thriller sin humor o una investigación policial clásica, porque el duelo es entre Diana Leyland y Cat.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,35 +12,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una intriga criminal con componentes de sátira social, en la que las relaciones familiares funcionan como instrumentos de poder. La investigación de Cat sobre Diana Leyland enfrenta dos intereses incompatibles y convierte el acceso a la riqueza en parte esencial del conflicto.",
+      "texto": "Propone una lectura de sospecha creciente: Diana Leyland ha enviudado tres veces y ahora apunta a David Farrand. Cat investiga su pasado oscuro, así que la tensión nace de las preguntas sin respuesta y de cómo cada una intenta imponerse a la otra.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 384 páginas de la edición en tapa blanda permiten abordar la novela en varias sesiones de lectura. Su encuadernación flexible resulta práctica para quienes alternan la lectura doméstica con los desplazamientos cotidianos.",
+      "texto": "La edición de Suma de Letras es en tapa blanda, con 384 páginas, un grosor intermedio para leer Con uñas y dientes en varias sesiones sin que resulte pesado en la mano. La cubierta flexible se adapta mejor a llevarlo en un bolso o mochila, y en papel permite marcar el punto en el que Cat avanza en su investigación sobre Diana Leyland.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Cómo cazar a tu asesino (Best Seller | Ficción), también de Bella Mackie, la combinación de misterio criminal y humor ácido. En esta ocasión, el conflicto gira alrededor de matrimonios sospechosos, privilegios económicos y una hijastra decidida a investigar.",
+      "texto": "La comparación más cercana es Cómo cazar a tu asesino, de Bella Mackie, por compartir autora y terreno de crimen con humor. En Con uñas y dientes el centro cambia a Diana Leyland, sus tres maridos muertos y el enfrentamiento con Cat, la hija de David Farrand.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410257382",
         "isbn-9788466393799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ff1e62a5560e9a8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dbb297d3a581f98c",
+  "origen": "meta-web"
 }

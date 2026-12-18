@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788466244817",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien quiere un ensayo breve sobre Drácula dentro de la serie de horror. Con 192 páginas, es lectura de una tarde para aficionados al género. No encaja con quien busca novela de vampiros o estudio académico extenso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa dura. Con 192 páginas, es ligero pero resistente para colección y regalo. No existe en tapa blanda ni en Kindle según los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se entiende junto a Frankenstein: 2 (Laboratorio del Terror), también de Alberto Jiménez García y de la misma colección. Frente a Crímenes sin Resolver: 2 (Criminología), que trata casos reales, Drácula: Anatomía del Horror: 1 (Laboratorio del Terror) entra en anatomía del horror literario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466244824",
+        "isbn-9788466243278"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a4be2b7677f17d08",
+  "origen": "meta-web"
+}

@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan con el cómic y quieren historia antigua contada en viñetas, como propone Antiguas Civilizaciones en Cómic: 2 (Mi Primer Cómic) de María López Creative. No encaja con quien busca novela histórica sin dibujos, porque su formato es tapa dura de 56 páginas y su encuadre es cómic y novela gráfica.",
+      "texto": "Encaja con lectores infantiles que prefieren acercarse a las civilizaciones antiguas en cómic y en una extensión breve. Sus 56 páginas lo dejan fuera para quien busca un relato largo o una explicación extensa sin viñetas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura de Libsa, las 56 páginas de Antiguas Civilizaciones en Cómic: 2 (Mi Primer Cómic) resisten el uso repetido y se abren planas para ver las viñetas. Es el único formato disponible y está pensado para lectura en mesa más que en móvil.",
+      "texto": "Se ofrece en tapa dura, una opción práctica para releer sus 56 páginas y para regalarlo a un lector infantil. No hay edición digital entre los formatos disponibles, así que la lectura queda ligada al ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Mitos, dioses y gladiadores de la Antigua Roma en el interés por el pasado antiguo, aunque este título lo plantea como cómic infantil de 56 páginas. Frente a La lupa sobre... los fósiles, el fuego y otros flipantes descubrimientos (BOKATA BOOKS - No Ficción), el foco está en civilizaciones y no en descubrimientos contados por sus protagonistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388034886",
+        "isbn-9786075841632"
       ]
     }
   ],

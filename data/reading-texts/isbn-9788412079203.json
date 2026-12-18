@@ -4,37 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que disfrutan de relatos corales con varias firmas y del Sturm und Drang como referencia histórica y literaria. No es una novela larga de un solo autor ni un ensayo académico sobre el movimiento.",
+      "texto": "Tormenta e ímpetu: Una antología Sturm und Drang encaja con lectores que buscan relatos de distintas autorías y una lectura vinculada a la narrativa contemporánea y la histórica. Sus 234 páginas reúnen una propuesta colectiva, por lo que no responde a quien prefiera seguir una única novela extensa escrita por un solo autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tormenta e ímpetu: Una antología Sturm und Drang propone una lectura de relatos con vínculos tanto con la narrativa contemporánea como con la novela histórica. La obra reúne a doce autores en 234 páginas, una estructura colectiva que la distingue de una novela de autoría individual. Su título remite al Sturm und Drang, aunque esa referencia no determina por sí sola la ambientación de los textos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 234 páginas editadas por Tinta Púrpura Ediciones. Ese formato facilita pasar el volumen entre colaboradores de un taller o dejarlo como lectura de relatos sueltos.",
+      "texto": "Tormenta e ímpetu: Una antología Sturm und Drang se presenta en tapa blanda, con 234 páginas en castellano. Es una edición física que permite leer los relatos por separado y volver a ellos sin depender de un dispositivo electrónico. El formato facilita llevar el volumen en el bolso o la mochila, aunque exige espacio para guardarlo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Hasta que acabe la guerra (Plata), de Bruno Puelles, que es obra de un solo autor, aquí la autoría es colectiva. Respecto a Clima futuro: Antología de ficción climática (Pluma futura), también antología con Bruno Puelles entre los firmantes, cambia el eje temático del clima al Sturm und Drang.",
+      "texto": "Clima futuro: Antología de ficción climática (Pluma futura) comparte con Tormenta e ímpetu: Una antología Sturm und Drang el formato de antología y la participación de Bruno Puelles, pero centra su propuesta en la ficción climática. El origen del País de las Maravillas también comparte autoría, en este caso Josué Ramos, y se diferencia por su referencia explícita al País de las Maravillas frente al Sturm und Drang.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410439115",
-        "isbn-9788412382877"
+        "isbn-9788412382877",
+        "isbn-9788412720914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8b53edea48479a7",
-  "origen": "meta-web"
+  "fuente_hash": "738f5172d9c27781",
+  "origen": "copilot-web"
 }

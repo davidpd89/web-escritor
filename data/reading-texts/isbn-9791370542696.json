@@ -4,17 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de autoayuda que buscan una lectura breve de desarrollo personal en castellano, firmada por Brenda Zambrano. Quien busque una biografía extensa o un manual técnico no encontrará aquí ese planteamiento.",
+      "texto": "Encaja con quien busca autoayuda en castellano de Brenda Zambrano en un volumen corto, La vida es un ratito: 01 (Autoayuda), de 150 páginas. El título lo identifica como el n.º 01, dato práctico si se quiere empezar por ese número y no por otro de la autora. Es lectura adulta de desarrollo personal, para avanzar por partes y retomar donde se dejó. No encaja con quien busca ficción extensa, un libro para niños o un ensayo académico con aparato de notas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "idioma"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 150 páginas, un formato cómodo para una lectura breve y continuada. Es la única opción disponible para este libro, pensada para llevarlo y leerlo sin el peso de una edición rígida.",
+      "texto": "Solo consta en tapa blanda, con 150 páginas. Es una opción en papel para leer por partes y dejar marcado el punto de lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -22,19 +23,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el terreno de la experiencia personal con 1 de 700. Mi historia, de Rocío Ortega López, aunque con autoría distinta. Quien busque la voz de Brenda Zambrano encontrará aquí su propio libro, mientras que el otro título ofrece la historia de Rocío Ortega López.",
+      "texto": "Se puede comparar con Supervivientes en España (SIN COLECCION), de Brenda Zambrano, por compartir autora. Se diferencia porque este título incluye autoayuda y el otro no lo indica así.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388202933"
+        "isbn-9788413988719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb8ad36d921145ba",
+  "fuente_hash": "3878755c8ea8b96a",
   "origen": "meta-web"
 }

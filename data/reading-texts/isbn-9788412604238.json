@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan relatos vinculados al terror y a escenarios de ficción oscura. ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) reúne una autoría colectiva y una extensión de 400 páginas. Su planteamiento se aleja de las lecturas realistas y de quienes prefieren una novela atribuida a un único autor.",
+      "texto": "Encaja con lectores adultos de terror y relatos que buscan una obra colectiva, con quince autores firmando ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata). No encaja con quien prefiera una sola voz narrativa ni con quien evite el terror o la ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra se presenta como un compendio de relatos de terror, con una autoría compartida entre distintos escritores. El título sitúa su propuesta en un infierno arrasado y la identifica con el número 1 de Saga Radiata, sin que eso determine por sí solo su posición narrativa. La edición reúne 400 páginas de contenido en castellano.",
+      "texto": "Propone una lectura de compendio, no de novela unitaria: el título lo identifica como el n.º 1 de Saga Radiata y reúne a Álvaro Aparicio, Santiago Eximeno, David Jasso y otros autores. Sus 400 páginas se reparten entre esa pluralidad de firmas, entre el ensayo, los relatos y la ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) está disponible en tapa blanda, con 400 páginas. El soporte físico permite leer el compendio por partes y volver a relatos concretos dentro del mismo volumen. La edición de Orciny Press está publicada en castellano.",
+      "texto": "Está disponible en tapa blanda, en la edición de Orciny Press de 400 páginas. Es el formato para leerlo en papel y llevarlo fuera de casa sin el peso añadido de una encuadernación rígida, y también la única opción si se quiere regalar esta edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "categorias"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La noche líquida: 383 (Voces / Literatura), de Miguel Garrido de Vega, porque Miguel Garrido de Vega también firma en ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata), aunque allí lo hace junto a otros catorce autores. Más allá de Lovecraft: 26 (Disovery), de Álvaro Aparicio, comparte otra firma del compendio y se diferencia en que responde a un solo autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788483933794",
+        "isbn-9788412823189"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e8f2be8389cb3a3e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

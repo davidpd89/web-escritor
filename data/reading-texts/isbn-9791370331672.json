@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reconstruccion democratica en España encaja con lectores interesados en la historia política española y los procesos de reconstrucción democrática. Sus 396 páginas lo alejan de quienes buscan una introducción histórica de extensión reducida o una lectura de ficción.",
+      "texto": "Encaja con lectores adultos interesados en la historia contemporánea que anuncia el título y en un trabajo de 396 páginas. No encaja con quien busca una novela o una lectura breve de divulgación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para una lectura histórica de 396 páginas, la tapa blanda facilita el manejo del ejemplar durante sesiones prolongadas. También permite subrayar conceptos y añadir notas al margen para recuperar información posteriormente.",
+      "texto": "La reconstruccion democratica en España suma 396 páginas en tapa blanda de Editorial Comares, así que el papel flexible ayuda a manejar un volumen ya grueso. Encaja con quien lee por capítulos, marca pasajes de Enrique Berzal de la Rosa e Ignacio Fernández de Mata y lo mueve para consultar. Para uso intensivo en mesa, la cubierta blanda pedirá más cuidado que una edición rígida.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría parcial con Vidas por oficio: Y otras indagaciones históricas, donde figura Ignacio Fernández de Mata. Se diferencia de Aguas subterráneas en España y Portugal durante la segunda mitad del siglo XX (Sociedad y Ciencias Sociales) porque La reconstruccion democratica en España pone el acento en la reconstrucción democrática.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694814",
+        "isbn-9788491597582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "690323a7a277c9ba",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

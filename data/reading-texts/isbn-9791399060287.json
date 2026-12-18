@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Canto, tinta, lino: Ottaviano Petrucci, inventor de la imprenta musical: 34 (Mvsica libraria) encaja con quien busca Novela histórica y Arte y diseño alrededor de la imprenta musical y la figura de Ottaviano Petrucci. Con 96 páginas en tapa dura de Antonio Torralba, no encaja con quien espera novela extensa o relato contemporáneo.",
+      "texto": "El libro de Antonio Torralba encaja con lectores interesados en la historia de la música, la impresión y la figura de Ottaviano Petrucci. Su orientación hacia el ensayo biográfico responde a intereses culturales e históricos antes que a la búsqueda de una aventura de ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 96 páginas de Dairea Ediciones que aguantan bien la consulta en mesa y el regalo como libro objeto. Al no existir otra versión, no hay lectura ligera en móvil ni escucha en audio.",
+      "texto": "La edición en tapa dura ofrece un volumen de 96 páginas con una cubierta rígida que favorece su conservación. Por su temática musical y artística, el formato resulta adecuado tanto para la lectura individual como para incorporarlo a una biblioteca especializada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro de Antonio Torralba y El barro dorado: Balada de manises, de José Andrés Muniain Hernández, presentan desde sus títulos referencias a oficios y técnicas artísticas. El primero centra su atención en la imprenta musical y su inventor, mientras que el segundo remite al trabajo con el barro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f9db81145969d88",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

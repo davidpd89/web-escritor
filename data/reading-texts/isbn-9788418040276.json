@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todas las personas que fui (Random Cómics), de Alfonso Casas, se dirige a lectores interesados en el desarrollo personal y las memorias contadas mediante el cómic. Por su enfoque autobiográfico y gráfico, se aleja de los manuales de ejercicios y de las novelas de ficción convencional.",
+      "texto": "Encaja con lectores adultos que buscan desarrollo personal y psicología contados en cómic. Con 208 páginas exige más tiempo que un álbum breve, y no encaja con quien prefiere ficción sin componente autobiográfico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todas las personas que fui (Random Cómics) está disponible en tapa dura, con 208 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca y consultarlo de nuevo, especialmente por su pertenencia al cómic y la novela gráfica.",
+      "texto": "La tapa dura protege mejor un volumen de 208 páginas pensado para conservar. El Kindle permite leerlo en pantalla y transportarlo sin peso añadido.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y formato con MonstruosaMente (Random Cómics), de Alfonso Casas. Frente a El final de todos los agostos (Ilustración), este se sitúa también en biografías y memorias y en autoayuda.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417247881",
+        "isbn-9788419466419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef9b9abb75dfcea4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5e51eec4409208a",
+  "origen": "meta-web"
 }

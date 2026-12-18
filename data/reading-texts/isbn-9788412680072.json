@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las diosas que hay en MÍ / les deesses que HI ha en mi, de Amalia Sanchís, se dirige a lectores de poesía que buscan un volumen breve. Sus 90 páginas en castellano encajan con la lectura de poesía en papel, pero no con quien prefiere una novela extensa.",
+      "texto": "Encaja con quien busca poesía breve en torno a las diosas, como anuncia Las diosas que hay en MÍ / les deesses que HI ha en mi, de Amalia Sanchís. Con 90 páginas, no encaja con quien busque narrativa o un ensayo extenso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las diosas que hay en MÍ / les deesses que HI ha en mi se publica en tapa blanda, con 90 páginas. La edición de In-verso Ediciones de Poesía permite leer y conservar el volumen en papel, con una extensión manejable para transportarlo.",
+      "texto": "Las diosas que hay en MÍ / les deesses que HI ha en mi, de Amalia Sanchís, está en tapa blanda de In-verso Ediciones de Poesía. Con 90 páginas, es un poemario ligero para llevar encima, abrir por cualquier poema y releer en ratos cortos sin el peso de una antología extensa. Quien prefiera leer poesía en el móvil o subrayar en pantalla no tiene esa opción entre los formatos disponibles, limitados al papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a este poemario de Amalia Sanchís, 100 poemas para matar el tiempo, de Manuel Vivanco, anuncia por su título una cantidad cerrada de poemas. 12 sones para 12 poetas, de Anthony Geist y Paco Díez, se plantea como obra compartida entre varios poetas.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27f37588de8b18c7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f17f6f637158444b",
+  "origen": "meta-web"
 }

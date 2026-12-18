@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia local que buscan un estudio extenso sobre El Puerto de Santa María a mediados del siglo XX. No encaja con quien quiere una guía breve o novela, porque Una ciudad resilente a mediados del siglo XX: El Puerto de Santa María de Rafael Sánchez González suma 860 páginas de investigación.",
+      "texto": "Está dirigido a lectores interesados en la historia de El Puerto de Santa María durante las décadas centrales del siglo XX. Sus 860 páginas responden a la búsqueda de una lectura extensa sobre una ciudad concreta, más que a la de una introducción breve a la historia general del periodo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 860 páginas conforman un tomo de consulta para mesa y biblioteca, no de bolsillo. Al figurar solo en tapa blanda, la lectura es en papel y pide marcapáginas y tiempo, sin alternativa en Kindle o audiolibro.",
+      "texto": "La edición en tapa blanda contiene 860 páginas, una extensión considerable para un volumen físico. Su tamaño favorece la lectura apoyada sobre una mesa y la consulta pausada en casa frente al transporte cotidiano.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una ciudad resilente a mediados del siglo XX. Tomo 1: El Puerto de Santa María comparte autoría, ámbito geográfico y periodo histórico con este libro. Ambos pertenecen a la producción de Rafael Sánchez González sobre la misma ciudad, aunque el título del primero lo identifica expresamente como un tomo inicial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399185645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "07b771d113581dac",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

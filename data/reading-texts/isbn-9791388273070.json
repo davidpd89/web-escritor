@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en enigmas criminales protagonizados por personas ajenas a los cuerpos policiales. Encaja menos con quienes buscan suspense de acción, ya que el planteamiento concede especial importancia al conocimiento que Molly Gray tiene del hotel y su funcionamiento.",
+      "texto": "Encaja con lectores adultos de misterio ambientado en un hotel, con una protagonista vinculada a la limpieza y al protocolo. Quien busque una investigación policial clásica encontrará aquí a Molly Gray como centro del caso, no a un equipo de detectives.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de misterio que convierte un entorno laboral en escenario de una investigación. La muerte inesperada de un escritor compromete la reputación del hotel Regency Grand, mientras la posición de Molly Gray dentro del establecimiento resulta determinante para esclarecer lo sucedido.",
+      "texto": "Propone un misterio en torno a la muerte repentina de un escritor durante un acto en el hotel Regency Grand. La tensión procede de la reputación del establecimiento y de lo que Molly Gray puede aportar para aclarar lo ocurrido.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,16 +20,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 336 páginas y pertenece a una colección de bolsillo, una presentación orientada al transporte y la lectura cotidiana. Kindle facilita continuar la investigación desde un móvil o lector electrónico compatible y modificar el tamaño del texto.",
+      "texto": "En tapa blanda son 336 páginas manejables para leer en casa o llevar en el bolso. En Kindle, esa misma extensión se lee en el móvil o en un lector electrónico sin cargar con el ejemplar impreso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es El secreto de la camarera (NEFELIBATA), también de Nita Prose, por autoría y por el oficio de camarera que anuncia el título. Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, este libro se sitúa en un hotel y gira alrededor de una muerte durante un evento.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410346123",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad15bc175d3728cc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "61f5c5d7641f2466",
+  "origen": "meta-web"
 }

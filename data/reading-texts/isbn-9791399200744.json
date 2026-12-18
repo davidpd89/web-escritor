@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recuerdos, de Manuel Iborra, encaja con quien lee biografías y memorias y quiere seguir el recuerdo de una vida contada por su autor. No encaja con quien busque una novela ni con quien espere un manual, porque el libro se sitúa en el relato de recuerdos.",
+      "texto": "Encaja con quien busca Recuerdos, de Manuel Iborra, dentro de biografías y memorias y con relación con arte y diseño. Son 300 páginas en castellano, una extensión media para leer por capítulos o sesiones. Quien busque ficción, diálogo novelesco o una trama inventada encontrará aquí un libro de memoria personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Ediciones Ocho y Medio. Con 300 páginas, es un volumen de extensión media para leer en casa, marcar pasajes y retomar por capítulos.",
+      "texto": "La edición de Ediciones Ocho y Medio es en tapa blanda y suma 300 páginas. Ese formato permite llevarlo en bolso o mochila, doblar la cubierta al leer y marcar páginas con separadores. Para regalarlo o guardarlo en estantería, el ejemplar físico deja visible el lomo junto a otros libros de memorias.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, por partir de una experiencia personal contada en primera persona. Se diferencia porque Recuerdos es de Manuel Iborra y se orienta también al arte y diseño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],

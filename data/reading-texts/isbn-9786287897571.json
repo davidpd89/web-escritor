@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Fin de la Eternidad / The End of Eternity, de Isaac Asimov, se dirige a lectores de ciencia ficción interesados en obras consideradas clásicas del género. Por su clasificación, se diferencia de las novelas contemporáneas realistas y de los libros divulgativos sobre ciencia, aunque comparta con estos últimos una referencia científica.",
+      "texto": "Encaja con lectores interesados en los clásicos de ciencia ficción y en la producción literaria de Isaac Asimov. Su género queda fuera de las preferencias de quienes buscan narrativa estrictamente realista.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Fin de la Eternidad / The End of Eternity se ofrece en tapa blanda, en una edición de Debolsillo de 288 páginas. La encuadernación flexible permite llevar la novela en una mochila o bolso y conservarla en una biblioteca sin el volumen de una tapa dura.",
+      "texto": "Debolsillo publica esta obra en tapa blanda, con 288 páginas en castellano. Su extensión y encuadernación permiten llevar el ejemplar durante desplazamientos y alternar la lectura entre distintos lugares.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos completos 2: 125 y Los Propios Dioses / The Gods Themselves permiten ampliar la lectura de la obra de Isaac Asimov. El primero se distingue por reunir relatos, mientras que el segundo ofrece otro título del mismo escritor para quienes desean continuar explorando su producción literaria.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786287897472",
+        "isbn-9788498891577",
+        "isbn-9788498891669"
       ]
     }
   ],

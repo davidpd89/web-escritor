@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Novela histórica y Misterio y thriller que asumen una lectura extensa. Una clara llamada (SENSIBLES A LAS LETRAS), de Upton Sinclair, consta de 764 páginas, por lo que no encaja con quien busca una novela breve o lectura infantil.",
+      "texto": "Encaja con quien acepta una lectura larga de narrativa contemporánea, porque Una clara llamada (SENSIBLES A LAS LETRAS), de Upton Sinclair, tiene 764 páginas. No encaja con quien busque un libro corto para terminar en pocas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 764 páginas pesan en mano pero facilitan la consulta y el préstamo. En Kindle, ese mismo texto de Hoja de Lata se lleva entero en el móvil y permite búsquedas sin cargar volumen.",
+      "texto": "Una clara llamada (SENSIBLES A LAS LETRAS), de Upton Sinclair, se ofrece en tapa blanda y en Kindle, y la edición de Hoja de Lata tiene 764 páginas. En papel es un volumen grueso, más cómodo para leer en casa y seguir el avance por el grosor que queda. En Kindle, esas 764 páginas se llevan en el móvil o en un lector y se puede retomar la lectura fuera de casa sin cargar el ejemplar.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, comparte la base histórica pero difiere en autoría y en planteamiento editorial. Con Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, coincide en el anclaje histórico y se separa en extensión y en sello.",
+      "texto": "Se puede comparar con A oscuras (Andanzas), de Thomas Pynchon, por ser otra obra narrativa de autor distinto. Frente a Alarcón y el caso protestante, de Adrián Fonseca, Una clara llamada (SENSIBLES A LAS LETRAS) es de Upton Sinclair y alcanza 764 páginas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467985542",
-        "isbn-9788408326649"
+        "isbn-9788411077651",
+        "isbn-9791388290671"
       ]
     }
   ],

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos que buscan veinticinco historias breves más un recuerdo, en 228 páginas. No encaja con quien quiera una novela larga de trama única o prefiera otros géneros distintos a relatos.",
+      "texto": "Encaja con quien prefiere relatos a una novela continua: el título anuncia veinticinco relatos y un recuerdo, reunidos en 228 páginas de Luis Antonio Álvarez Ogando. Permite leer piezas sueltas, parar entre una y otra y retomar sin seguir una única trama. No encaja con quien busca una sola historia larga con los mismos personajes de principio a fin.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para Veinticinco relatos y un recuerdo de Luis Antonio Álvarez Ogando; con 228 páginas resulta manejable para leer por relatos sueltos. Su edición de Lulu.com de 2022-09-14 se presta a lectura fragmentada.",
+      "texto": "La edición de Lulu.com es en tapa blanda y es el único formato disponible para estos 228 páginas de relatos. La cubierta flexible lo hace manejable para leer en casa y llevar en una bolsa, aunque se marca más que una tapa dura si se presta. No consta versión digital para leer los relatos en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, por reunir piezas breves. Se diferencia en que aquí el título suma veinticinco relatos y un recuerdo, sin centrarse solo en el amor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388234095"
       ]
     }
   ],

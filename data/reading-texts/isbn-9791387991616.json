@@ -3,34 +3,39 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible es Tapa blanda, edición de El Viejo Topo en castellano de 579 páginas. GEOPOLÍTICA CLAVES Y TENDENCIAS: las dinámicas geográficas (El Viejo Topo), de Federico Aznar Fernandez-Montesinos, se publicó el 2026-09-03 y ese papel facilita subrayar y consultar tablas con calma. Con ese grosor, conviene lectura en mesa más que en bolsillo.",
+      "modulo": "para_quien",
+      "texto": "GEOPOLÍTICA CLAVES Y TENDENCIAS: las dinámicas geográficas, de Federico Aznar Fernandez-Montesinos, encaja con lectores adultos de ensayo y política y actualidad. No encaja con quien busque una introducción corta: el volumen alcanza 579 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "titulo",
         "autores",
-        "fecha_publicacion"
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La única opción es la tapa blanda, más flexible para subrayar y transportar que una edición rígida de igual extensión. Aun así, sus 579 páginas piden bolso o mochila si se lee fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Geopolitica claves y tendencias, de Federico Aznar Fernandez-Montesinos comparte autor y materia con este título, por lo que continúa la misma línea de análisis geopolítico. Frente a 99 fraudes: Así nos engañan, de Rubén Sánchez, que aborda engaños cotidianos, este se centra en claves y tendencias de geografía política.",
+      "texto": "Se compara con Geopolitica claves y tendencias, de Federico Aznar Fernandez-Montesinos, por autoría y por el asunto geopolítico que anuncia el título. A toda máquina: China y la gran carrera por el futuro, de Dan Wang, desplaza el foco hacia China según su propio título.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387991746",
-        "isbn-9788409929818"
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fbb809b588eeed7",
+  "fuente_hash": "7e65fe2092636e32",
   "origen": "meta-web"
 }

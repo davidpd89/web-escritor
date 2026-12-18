@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ciencia ficción que siguen Star Wars: Novelas y buscan una entrega extensa de 584 páginas. No encaja con quien busque cómic puro o lectura breve; aunque la editorial lo incluye en cómic y novela gráfica, el título lo presenta como novela.",
+      "texto": "Star Wars: Reinado del imperio n? 01: La mascara del miedo ( (Star Wars: Novelas), de Alexander Freed, encaja con lectores adultos de ciencia ficción que buscan una novela extensa de ese universo. El título lo identifica como el n.º 01 y el volumen tiene 584 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda de Planeta Cómic, que con 584 páginas resulta más cómodo para lectura prolongada en casa que para bolsillo. La edición mantiene el texto en castellano y la numeración n.º 01 de la serie Reinado del imperio.",
+      "texto": "Solo consta en tapa blanda, más flexible para sostener durante sesiones largas que una edición rígida. Con 584 páginas, aun así ocupa y pesa como una novela larga de bolsillo amplio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 1984, de George Orwell, cambia la autoría y el universo anunciado por el título. 2.350, ¡El año del contacto!, de Carlos García Barbé, también se presenta desde un título de anticipación, pero con otra firma y otro planteamiento nominal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],

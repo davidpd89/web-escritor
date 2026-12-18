@@ -1,23 +1,32 @@
 {
   "id": "isbn-9791387526948",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 56 páginas en tapa blanda ofrecen un soporte físico para las actividades con pegatinas. El cuaderno puede utilizarse por sesiones, sin necesidad de mantener la continuidad propia de una lectura narrativa.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles que buscan una actividad breve con Stitch en lugar de una historia larga. Sus 56 páginas y el título Stitch. Superstickers lo sitúan como libro de actividad, por lo que no encaja con quien espera un cuento narrado de principio a fin.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa blanda, un formato ligero para llevar y manejar durante la actividad. Con 56 páginas, resulta manejable para usarlo en casa o fuera sin el peso de una edición en tapa dura.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "7 cuentos de Lilo & Stitch: Recopilatorio de cuentos (Disney. Lilo & Stitch) comparte personajes, autoría y público con este cuaderno. Ambos ofrecen entretenimiento infantil, pero uno lo hace mediante relatos y el otro mediante actividades con pegatinas.",
+      "texto": "Se compara con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, también de Disney y centrado en Stitch según su título. La diferencia está en el uso: aquel se presenta como recopilatorio de cuentos y Stitch. Superstickers como libro de actividad de 56 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -27,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2ab55e4e5eddff5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "56119901887e8621",
+  "origen": "meta-web"
 }

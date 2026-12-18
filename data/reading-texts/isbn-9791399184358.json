@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere entender en castellano la forja de la fiesta de Moros y Cristianos en Dénia contada por Pangel Albi Cantó. Moros y Cristianos en Dénia: La forja de una fiesta es un texto de Historia y ensayo de 184 páginas, no una novela ni un recetario festivo.",
+      "texto": "Está dirigido a lectores interesados en la historia local de Dénia y en la formación de sus tradiciones festivas. El enfoque histórico y ensayístico responde a intereses distintos de los de quien busca una novela ambientada en los enfrentamientos entre moros y cristianos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo aparece solo en Tapa blanda, con 184 páginas en la edición de Edicions del Sud en castellano del 2026-11-12. Moros y Cristianos en Dénia: La forja de una fiesta, de Pangel Albi Cantó, por su extensión contenida se lee en pocas sentadas y se archiva junto a otros volúmenes de Historia.",
+      "texto": "La tapa blanda concentra el estudio histórico en un volumen de 184 páginas con cubierta flexible. El formato físico permite señalar pasajes mediante separadores o realizar anotaciones durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "titulo",
-        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, comparte el interés por la historia de una manifestación cultural concreta. La diferencia reside en el objeto de estudio: Pangel Albi Cantó aborda una tradición festiva de Dénia, mientras que Antoni Guiral se ocupa de una revista.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9fcebed080ba647c",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

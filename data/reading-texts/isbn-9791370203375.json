@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y en los gladiadores de Colonia Patricia Corduba. No encaja con quien busque una novela de aventuras ni con quien prefiera una lectura ligera sin contexto histórico.",
+      "texto": "Gladiadores. Los soldados de la arena: Colonia Patricia Corduba (Historia) se dirige a lectores adultos interesados en la historia de los gladiadores y su relación con Colonia Patricia Corduba. Su temática se centra en los combatientes de la arena, por lo que encaja con quienes buscan un estudio histórico sobre este asunto. Encaja menos con quienes prefieren novelas de ficción histórica o una visión general del desarrollo de las ciudades romanas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 320 páginas se manejan bien para una lectura seguida en casa o en la biblioteca. La edición de Almuzara en castellano permite consultarla con calma y subrayar pasajes sin el peso de un volumen mayor.",
+      "texto": "Gladiadores. Los soldados de la arena: Colonia Patricia Corduba (Historia) se presenta en tapa blanda, con 320 páginas en castellano. La edición de Almuzara ofrece un volumen físico que puede transportarse y consultarse sin depender de una pantalla. Su extensión permite valorar el tiempo de lectura y el espacio que ocupará en la biblioteca antes de comprarlo.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gladiadores. Los soldados de la arena: Colonia Patricia Corduba (Historia) comparte autor y contexto histórico con Córdoba Romana. La consolidación de la ciudad clásica, de Desiderio Vaquerizo Gil. La diferencia está en el tema: el primero aborda los gladiadores de Colonia Patricia Corduba, mientras que el segundo se centra en la consolidación de la ciudad clásica. Ambos permiten aproximarse al pasado romano desde asuntos distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410720367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cdb668127f09dfce",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

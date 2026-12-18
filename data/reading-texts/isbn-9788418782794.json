@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788418782794",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Joi: Una novela: 1 (Libros del Condotiero), de Ángela Segovia, encaja con quien busca una novela en castellano de 300 páginas y sigue a la autora. Su extensión pide una lectura continuada, a diferencia de sus poemarios breves. Quien busque solo poesía no encontrará aquí poemas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda, adecuada para una novela de 300 páginas que se lee durante varios días. Es un formato manejable para leer en casa o llevar en la mochila. No hay otra opción de formato.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hora del abejorro: 34 (Libros inútiles) comparte con el libro de Ángela Segovia la autoría y la edición en castellano. La diferencia está en la forma, porque el primer título es poesía breve y el segundo es una novela de 300 páginas con lectura continuada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788418782480"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2adee33783796cae",
+  "origen": "meta-web"
+}

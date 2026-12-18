@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio en formato cómic infantil juvenil, como propone Sarah Holmes nº 02: Y el monstruo del West End: 2 (Cómic infantil juvenil) de Inma Almansa González, Luis Ponce Segura. No encaja con quien quiere una novela extensa sin imágenes, porque son 72 páginas en tapa dura.",
+      "texto": "Encaja con lectores infantiles de misterio en cómic que ya conocen la serie o quieren una entrega breve. El título lo identifica como el n.º 02 y tiene 72 páginas; no encaja con quien prefiera historias largas en texto.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 72 páginas de Planeta Cómic de Sarah Holmes nº 02: Y el monstruo del West End: 2 (Cómic infantil juvenil), de Inma Almansa González, Luis Ponce Segura, resisten la manipulación frecuente y mantienen plana la apertura del cómic. En Kindle, esa misma edición de 72 páginas cabe en el móvil y permite ampliar viñetas en trayectos cortos.",
+      "texto": "En tapa dura, sus 72 páginas quedan mejor protegidas para relectura y para guardar junto a otros tomos. En Kindle gana en ligereza para desplazamientos, pero pierde el manejo compartido del álbum en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Queda entre Sarah Holmes nº 01: Y las agujas del Big Ben: 1 (Cómic infantil juvenil) y Sarah Holmes nº 03: Y el London Eye: 3 (Cómic infantil juvenil), de Inma Almansa González y Luis Ponce Segura. Se diferencia de Brigada Felina 1 - Los guardianes de isla Brumosa (Mi primer cómic) porque aquí manda el misterio anunciado en el título.",
+      "evidencias": [
         "titulo",
         "autores",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491749202",
+        "isbn-9788411404228",
+        "isbn-9788448873226"
       ]
     }
   ],

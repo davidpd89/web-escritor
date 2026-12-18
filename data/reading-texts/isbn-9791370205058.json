@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes disfrutan de las novelas que combinan relaciones sentimentales y ambientación histórica. Con 168 páginas, se ajusta menos a lectores que buscan una narración extensa o prefieren historias alejadas del componente romántico.",
+      "texto": "Encaja con lectores de romance y novela histórica que prefieren 168 páginas frente a novelas extensas. Quien busque ciencia ficción o lectura infantil encontrará otro planteamiento.",
       "evidencias": [
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Por sus 168 páginas, la edición en tapa blanda es una opción manejable para transportar y leer fuera de casa. El formato Kindle permite prescindir del ejemplar físico y adaptar la presentación del texto a las preferencias del lector.",
+      "texto": "En tapa blanda, La taberna de Choni se lleva bien fuera de casa, con 168 páginas en un ejemplar flexible para leer en trayectos. En Kindle se lee en el móvil sin añadir peso y se retoma donde se dejó. El papel conviene para prestar el libro; la pantalla, para llevarlo junto a otras lecturas.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La taberna de Choni (Novela) comparte el componente sentimental con A bordo del Destino: 347 (HQN), de Maia Clark, cuya historia parte de un amor mantenido en secreto. La novela de Rafael Escuredo combina romance y ficción histórica, mientras que la de Maia Clark presenta una travesía motivada por un encuentro amoroso.",
+      "texto": "Con Cada tarde a las ocho comparte una escala cotidiana sugerida por los títulos: una taberna en un caso y una hora repetida cada tarde en el otro. Se diferencia en la autoría, Rafael Escuredo frente a Víctor M. del Pozo, y en el escenario anunciado. Aquí la lectura se concreta en 168 páginas, un dato útil si se busca una novela breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370177010"
+        "isbn-9788412957297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f4e4b25bb28be44",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e8e537cf7ae0082d",
+  "origen": "meta-web"
 }

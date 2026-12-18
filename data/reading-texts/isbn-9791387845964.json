@@ -4,26 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya leyó la primera entrega y busca romance con ambientación victoriana; el título lo identifica como el n.º 2 de Una señorita muy poco victoriana. No encaja con quien quiere una historia autoconclusiva sin seguir diarios, porque retoma personajes y trama previa.",
+      "texto": "Los diarios de Emma M. Lion 2: Una señorita muy poco victoriana encaja con lectores atraídos por el romance y el aire histórico en 232 páginas. Quienes busquen una obra cerrada o sin vínculos con la serie de Beth Brower quedarán fuera.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda y Kindle; la edición en tapa blanda tiene 232 páginas y mantiene el objeto libro para préstamo. En Kindle ocupa poco y permite continuar la serie sin añadir peso en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con Los diarios de Emma M. Lion 1: Una señorita muy poco victoriana (SUMA), de Beth Brower, es continuación directa de la misma autora y protagonista. Con Los diarios de Emma M. Lion 3: Una señorita muy poco victoriana (SUMA), también de Beth Brower, comparte estructura de diario, pero cada volumen avanza en la cronología de 1883.",
+      "modulo": "que_formato_elegir",
+      "texto": "Para una lectura ágil en desplazamientos, la tapa blanda de 232 páginas de Suma de Letras resulta manejable en estantería y mochila. Quien prefiera cambiar de tamaño de letra o leer en el móvil tiene la opción Kindle.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Los diarios de Emma M. Lion 1: Una señorita muy poco victoriana, de Beth Brower: Los diarios de Emma M. Lion M. coincide en firma y continuidad de diarios, pero abre la secuencia. Respecto a Los diarios de Emma M. Lion 3: Una señorita muy poco victoriana, de Beth Brower, representa el paso anterior dentro del mismo ciclo.",
+      "evidencias": [
         "autores",
         "afines_catalogo"
       ],
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e03fc2e52a78ac4b",
-  "origen": "meta-web"
+  "fuente_hash": "529768be8ed48e92",
+  "origen": "gemini-web"
 }

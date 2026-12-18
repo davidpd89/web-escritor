@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren un ensayo sobre la historia de Marvel firmado por varios autores. Quien busque un cómic de aventuras o una novela encontrará aquí un texto de no ficción.",
+      "texto": "Encaja con lectores interesados en la historia marvel en formato pack, en 300 páginas de ensayo y arte. No encaja con quien busque leer cómics de superhéroes en vez de un recorrido histórico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el Pack - historia marvel de Varios autores se presta a la lectura pausada y a la consulta posterior. Sus 300 páginas forman un ensayo que se guarda bien en la estantería junto a otros libros de no ficción. Los formatos disponibles no incluyen tapa blanda, Kindle ni audiolibro, así que la única opción es esta edición de Plan B Publicaciones.",
+      "texto": "La tapa dura de Plan B Publicaciones da consistencia a un pack de 300 páginas pensado para guardar, consultar por partes y dejar en la estantería junto a otros libros de ensayo y arte. Ese acabado encaja mejor con el regalo y la conservación que con llevarlo a diario en la mochila. Es el formato disponible, sin tapa blanda más ligera ni versión en pantalla para leer por fragmentos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "categorias"
+        "edicion",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Andalucía: Pueblo, cultura y conciencia: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI, de Varios autores, comparte la autoría colectiva y el enfoque ensayístico, aunque trata otro tema. Frente a Cartografía social de Chile 2025, de Varios autores, este pack se centra en la historia de Marvel y no en un retrato social contemporáneo.",
+      "texto": "Se compara con Revista de occidente 537: La locura del arte por el cruce entre ensayo y arte, aunque Pack - historia marvel dedica sus 300 páginas en tapa dura a recorrer marvel y no a un número de revista. También se acerca a Ilusión y persuasión (Ensayos) por el terreno ensayístico, con el Barroco como centro en ese otro título. Se diferencia de Momentum, que no anuncia historia de marvel ni arte, así que sirve peor como alternativa para quien llega buscando ese recorrido concreto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370201562",
-        "isbn-9789563575385"
+        "isbn-9788408327608",
+        "isbn-9789878272467",
+        "isbn-9788409821914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1afd6cd9cca4ef9c",
+  "fuente_hash": "06b8d46cedbad1ac",
   "origen": "meta-web"
 }

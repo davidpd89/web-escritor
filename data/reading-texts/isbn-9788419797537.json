@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Religión y espiritualidad que buscan Una mirada de esperanza de Conferencia Episcopal Española Española; menos con quien espere novela o ensayo laico. La edición de Edice Ed. lo presenta en 204 páginas en castellano dentro de religión y espiritualidad.",
+      "texto": "Una mirada de esperanza se orienta a lectores adultos interesados en la religión y la espiritualidad. La autoría de Conferencia Episcopal Española Española y su clasificación temática sitúan la obra en el ámbito religioso. Encaja menos con quienes buscan narrativa fantástica, una novela de intriga o contenidos alejados de cuestiones espirituales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Una mirada de esperanza ofrece 204 páginas en formato ligero para lectura seguida y para llevar. La edición de Edice Ed. del 2026-11-01 concentra el texto en un solo volumen sin alternativas de formato.",
+      "texto": "Una mirada de esperanza está disponible en tapa blanda y consta de 204 páginas en castellano. Esta edición de Edice Ed. permite leerlo en papel y conservarlo para futuras consultas. Su extensión resulta más contenida que la de un volumen de estudio de gran tamaño, algo que puede influir en la elección de una lectura física para casa o para llevar fuera.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
-        "fecha_publicacion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una mirada de esperanza puede compararse con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, por su vinculación con el pensamiento religioso y la Iglesia. El título de Cardenal Robert Sarah plantea expresamente una mirada hacia el futuro de la institución, mientras que Una mirada de esperanza presenta un enfoque religioso asociado a la esperanza. También se diferencian por su autoría: una obra está firmada por Conferencia Episcopal Española Española y la otra por Cardenal Robert Sarah.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "237e7cd93f0ec480",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

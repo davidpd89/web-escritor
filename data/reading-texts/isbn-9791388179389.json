@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga justicia, violencia y conflicto en la Edad Moderna desde la historia y el ensayo. No encaja con quien busca novela histórica o manual introductorio breve, porque son 290 páginas de estudio académico.",
+      "texto": "Se dirige a lectores interesados en la historia de la justicia y las manifestaciones de violencia durante la Edad Moderna. Su temática encaja con quienes buscan estudios históricos sobre conflictos, antes que con quienes prefieren novelas ambientadas en ese periodo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata justicia, violencia y conflicto en la Edad Moderna, como indica el título Justicia, violencia y conflicto en la Edad Moderna (Estudios históricos La Olmeda). El enfoque es de historia y ensayo, firmado por María José Pérez Álvarez y Alfredo Martín García, con edición de Ediciones Trea.",
+      "texto": "El estudio aborda la justicia, la violencia y el conflicto desde una perspectiva histórica centrada en la Edad Moderna. La combinación de estos asuntos delimita una aproximación temática al periodo, frente a una historia general organizada únicamente por acontecimientos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda entre los formatos disponibles, en edición de Ediciones Trea en castellano. Con 290 páginas, la tapa blanda facilita la lectura con notas y el traslado a biblioteca o clase.",
+      "texto": "La edición en tapa blanda reúne 290 páginas en castellano. Este encuadernado facilita el transporte del volumen y permite incorporar anotaciones o marcadores durante la lectura y la consulta de cuestiones históricas.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) el interés por la historia de las instituciones. Mientras este último volumen se centra en documentación municipal, el libro de María José Pérez Álvarez y Alfredo Martín García aborda la justicia y los conflictos durante la Edad Moderna.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0cea162e50cada6d",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

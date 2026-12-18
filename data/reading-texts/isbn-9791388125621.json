@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la novela histórica y de las tramas articuladas alrededor de encuentros y retratos en tiempo de guerra. Sus 240 páginas ofrecen una lectura de extensión media. No encaja con quien busque un ensayo histórico o una novela contemporánea.",
+      "texto": "Encaja con quien lee novela histórica y le atrae una estructura anunciada como tres encuentros, dos retratos y una guerra, en 240 páginas de Juan Checa Giménez. No encaja con quien busca una historia actual ni con quien quiere una lectura muy breve de una tarde. El número 1 del título lo identifica como inicio o primera parte.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 240 páginas en casa o fuera de ella. Se lleva bien en la mochila y permite avanzar por capítulos sin peso. También funciona como regalo para lectores de novela histórica.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con 1898-El padre ausente el marco de novela histórica y la presencia de un conflicto de época. Se diferencia porque Tres encuentros, dos retratos y una guerra: 1 (Ecu), de Juan Checa Giménez, se articula alrededor de tres encuentros, dos retratos y una guerra. 1898-El padre ausente se centra en la ausencia del padre en 1898.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda hace llevadero un volumen de 240 páginas para leer en casa, en viaje o en transporte sin cargar una cubierta rígida. Se guarda bien junto a otras novelas históricas y se presta con facilidad si se quiere comentar la guerra que anuncia el título. Para subrayar nombres o fechas, el papel flexible ayuda.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a 1898-El padre ausente, de Alfonso De Sas, por el fondo histórico que sugieren ambos. Se diferencia porque Tres encuentros, dos retratos y una guerra: 1 se organiza en torno a encuentros y retratos.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a4d8bf33e075f26",
+  "fuente_hash": "8b0bc56b69197e8a",
   "origen": "meta-web"
 }

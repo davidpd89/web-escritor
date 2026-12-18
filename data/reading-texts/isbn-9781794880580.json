@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La rebelión de los hombres, de Federico Saura Quiles, dentro de aventuras, ciencia ficción. No encaja con quien evita ediciones breves de 128 páginas en tapa blanda.",
+      "texto": "Encaja con lectores que buscan aventuras y ciencia ficción en un volumen breve de 128 páginas. No encaja con quien prefiere novelas históricas o relatos realistas sin componente especulativo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La rebelión de los hombres, de Federico Saura Quiles, figura solo en Tapa blanda. Con 128 páginas en la edición en castellano de Lulu.com, publicada el 28 de octubre de 2021, la rústica ocupa poco en mochila y se guarda sin peso extra.",
+      "texto": "La única opción es la tapa blanda de Lulu.com, con 128 páginas de aventuras y ciencia ficción. Es un volumen breve y ligero para leer en trayectos, llevar junto a otros libros o terminar en sesiones cortas sin cargar un tomo grueso. La cubierta flexible se marca antes que una rígida, así que conviene no llevarlo suelto en una mochila muy llena.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El terror en tiempos de cólera comparte la autoría de Federico Saura Quiles, aunque su título apunta al terror. La rebelión de los hombres se sitúa en cambio entre las aventuras y la ciencia ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781365217357"
       ]
     }
   ],

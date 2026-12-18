@@ -1,44 +1,42 @@
 {
   "id": "isbn-9791399201130",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Pedro Serrano y busca Poesía en volumen breve. No encaja con quien espera novela o relato largo, porque Idolatría de lo plano: 46 (CHAMÁN ANTE EL FUEGO) consta de 86 páginas de poesía.",
+      "texto": "Idolatría de lo plano: 46 encaja con lectores habituales de poesía y con quienes buscan acercarse al género mediante un volumen de 86 páginas. Se distancia de las preferencias de quienes buscan una novela con una trama continuada o un ensayo expositivo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Idolatría de lo plano: 46 (CHAMÁN ANTE EL FUEGO) reúne 86 páginas de Chamán Ediciones en un formato ligero para llevar y leer por poemas. Al ser el único formato disponible, funciona para lectura intermitente y préstamo.",
+      "texto": "Idolatría de lo plano: 46 se presenta en tapa blanda y tiene 86 páginas. Su extensión permite transportar el ejemplar con facilidad, marcar pasajes y volver a distintas páginas durante sucesivas sesiones de lectura.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte género de Poesía y brevedad, pero este es de Pedro Serrano y se presenta como entrega 46 de CHAMÁN ANTE EL FUEGO. Con (B)andadas, de David Rejas Plazas, coincide en formato de poemario corto en tapa blanda, mientras aquel propone otro autor y proyecto.",
+      "texto": "Idolatría de lo plano: 46 y 100 poemas para matar el tiempo, de Manuel Vivanco, pertenecen al ámbito de la poesía. El primero reúne la obra de Pedro Serrano en 86 páginas, mientras que el segundo identifica en su propio título una selección de 100 poemas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0920ef6f3cddbc42",
-  "origen": "meta-web"
+  "fuente_hash": "ab6edaea30ebd5cc",
+  "origen": "chatgpt-web"
 }

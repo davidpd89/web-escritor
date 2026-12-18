@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de romance juvenil con bruma, lago helado, bosques encantados y criaturas feéricas en clave de cómic. No encaja con quien busque novela histórica rigurosa o romance adulto sin elemento fantástico.",
+      "texto": "Encaja con lectores juveniles que buscan romance y fantasía en formato gráfico, con un matrimonio impuesto y un heredero al trono de por medio. Quien prefiera una historia sin magia ni criaturas feéricas encontrará aquí bruma, desapariciones y un lago helado.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de fantasía y romance en cómic y novela gráfica, con Victoria Holstein ante un matrimonio impuesto para evitar la ruina familiar. El relato alterna salones con bailes y promesas y un ducado donde la bruma, el lago helado y las criaturas feéricas hacen que la gente desaparezca.",
+      "texto": "Propone una lectura breve de romantasy gráfico: Victoria Holstein debe elegir entre salvar a su familia mediante un matrimonio impuesto o seguir su deseo. Bailes, miradas prohibidas, bosques encantados y traición sostienen el conflicto en 80 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 80 páginas de Serendipia Editorial aguantan mejor la relectura y el regalo y luce la ilustración. En Kindle, esas 80 páginas se llevan enteras en el móvil para lecturas cortas.",
+      "texto": "En tapa dura, sus 80 páginas quedan mejor protegidas para releerlo o regalarlo. En Kindle se lleva en el móvil o en un lector electrónico y se lee sin cargar con el volumen físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte formato gráfico con Castillos en el mar, volumen 2, de Wendy Martin, aunque aquí el eje es un matrimonio impuesto en un ducado envuelto en bruma. Frente a Death or marriage vol 02, de COJOMO, el título ya marca otra cosa: en La canción del fiordo pesan también las leyendas del lago helado y las criaturas feéricas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388034633",
+        "isbn-9791387593346"
       ]
     }
   ],

@@ -4,46 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia de la España imperial interesados en ceremonial, arcos efímeros y etiqueta de 1526. No encaja con quien busque novela histórica sobre Isabel de Portugal y Carlos V en lugar de edición de fuente y estudio.",
+      "texto": "Está dirigido a lectores interesados en la historia imperial, las costumbres cortesanas y el estudio de documentos históricos. Su carácter académico y el tratamiento detallado del ceremonial matrimonial se apartan de las expectativas de quien busca una novela histórica o una biografía novelada.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa blanda de UJA Editorial, bilingüe en español y portugués, con traducción al español, edición del portugués original, notas abundantes, estudio e ilustraciones. Consta de 204 páginas y recoge relación manuscrita inédita de testigo de vista del viaje desde Almeirim a Sevilla.",
+      "texto": "El volumen de UJA Editorial permite consultar un mismo documento histórico tanto en español como en portugués. Sus 204 páginas incorporan el texto original, una traducción anotada y un estudio con material ilustrado que contextualiza los acontecimientos.",
       "evidencias": [
-        "edicion",
         "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el viaje de la emperatriz Isabel de Portugal en 1526, su entrada en Sevilla el 3 de marzo de 1526 y la entrada de Carlos V una semana después y la ceremonia nupcial. Trata arcos efímeros, ceremonial de la primera mitad del siglo XVI y detalles no recogidos en otras fuentes.",
+      "texto": "El estudio aborda el ceremonial imperial, la etiqueta cortesana y las manifestaciones públicas vinculadas al matrimonio de Isabel de Portugal y Carlos V. El testimonio presencial de los acontecimientos de 1526 permite examinar también las construcciones ornamentales temporales utilizadas durante la recepción en Sevilla.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda: las 204 páginas permiten consultar a la vez la traducción, el portugués original y las notas. Al ser edición de estudio con ilustraciones, la tapa blanda facilita llevarla a archivo y subrayar.",
+      "texto": "La tapa blanda facilita el manejo del volumen durante sesiones de estudio y consultas documentales. Con 204 páginas, reúne el material necesario para cotejar el manuscrito portugués con su traducción española y consultar las anotaciones correspondientes.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el estudio histórico de las relaciones entre España y Portugal con Aguas subterráneas en España y Portugal durante la segunda mitad del siglo XX (Sociedad y Ciencias Sociales), de Lucía Alvaredo. Frente al análisis de la explotación de los acuíferos durante las dictaduras, este volumen examina las relaciones cortesanas y el ceremonial imperial de 1526.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491597582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e7ef15b593d91823",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

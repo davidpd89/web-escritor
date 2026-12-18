@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a aficionados al ajedrez interesados en conocer la figura de Faustino Oro desde una perspectiva biográfica. Encaja menos con lectores que buscan ficción o cuyo interés por el ajedrez se limita al aprendizaje de sus reglas.",
+      "texto": "Interesa a quienes siguen el ajedrez y las historias de precocidad en este ámbito, menos indicada para lectores que busquen ficción o guías de aperturas. Faustino Oro. Descubriendo a un prodigio, de Jorge Rosito, cuenta con 192 páginas. Quien no sienta curiosidad por el perfil biográfico del protagonista puede pasar de largo.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial la Casa del Ajedrez publica esta obra biográfica de 192 páginas en tapa blanda y en castellano. El formato físico permite señalar pasajes sobre Faustino Oro y recuperar fragmentos durante conversaciones o actividades relacionadas con el ajedrez. Su extensión también facilita incorporarlo a una biblioteca personal dedicada a esta disciplina sin recurrir a un volumen especialmente largo.",
+      "texto": "En tapa blanda, Editorial la Casa del Ajedrez reúne 192 páginas fáciles de sostener en lectura continuada o consulta puntual. Como regalo, Faustino Oro. Descubriendo a un prodigio funciona bien para aficionados al tablero que prefieran el papel.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 366 futbolistas de todos los tiempos que han hecho historia, de Alfredo Relaño, Faustino Oro. Descubriendo a un prodigio se concentra en una única figura vinculada al ajedrez. Comparte con Alpinismo de secano: La esencia de la escalada natural, de Eduard Sallent Vilanova, la presencia del deporte como eje, aunque con otro tono y autoría.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081947",
+        "isbn-9788498297461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ca84ba979749c90",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

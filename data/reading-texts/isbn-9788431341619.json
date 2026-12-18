@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a MUN y busca un volumen breve de arte y diseño alrededor de Museo de memorias inconstantes (Arte). Sus 88 páginas permiten una lectura de una tarde; no encaja con quien espera novela o un manual extenso.",
+      "texto": "Museo de memorias inconstantes (Arte) encaja con lectores interesados en el ámbito museístico, el arte y su relación con la historia. Sus 88 páginas ofrecen una lectura de extensión reducida, alejada de las preferencias de quienes buscan una novela de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 88 páginas en castellano publicado por Ediciones Universidad de Navarra, S.a. Ese acabado ligero sirve para llevarlo a salas, subrayar referencias y consultarlo como cuaderno de obra.",
+      "texto": "Con 88 páginas en tapa blanda, el volumen resulta manejable para transportarlo y consultarlo fuera de casa. Su formato impreso permite marcar páginas y recuperar fragmentos durante posteriores consultas relacionadas con el arte.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Museo de memorias inconstantes (Arte) comparte con 100 fotografías que remueven la conciencia el interés por la relación entre las manifestaciones artísticas y la historia. El volumen de MUN presenta una orientación museística, mientras el segundo título reúne fotografías conocidas de la historia contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5cce5a818443da9c",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

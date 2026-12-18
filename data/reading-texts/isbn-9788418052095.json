@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciudad y los perros (Reservoir Gráfica), de Mario Vargas Llosa, encaja con quien busca ese título en la línea Reservoir Gráfica de Reservoir Books, de 160 páginas en tapa dura y clasificado en cómic y novela gráfica. No encaja con quien quiere solo texto sin viñetas, porque la editorial lo incluye en cómic y novela gráfica y en narrativa contemporánea.",
+      "texto": "Encaja con quien busca La ciudad y los perros, de Mario Vargas Llosa, en una edición de 160 páginas vinculada al cómic y la novela gráfica. No encaja con quien busque una edición extensa solo en texto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La ciudad y los perros, de Mario Vargas Llosa, tiene tapa dura de Reservoir Books, Kindle y audiolibro. La tapa dura protege sus 160 páginas, vinculadas al cómic y la novela gráfica, si se va a hojear a menudo, prestarlo o regalarlo; el Kindle lo deja en el móvil para leer sin cargar el volumen. El audiolibro permite seguirlo en escucha durante trayectos, pero renuncia al componente gráfico que sí se aprecia en papel o en pantalla.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Le dedico mi silencio (Contemporánea | Narrativa), del mismo Mario Vargas Llosa, La ciudad y los perros (Reservoir Gráfica) comparte autor pero figura en Reservoir Books como cómic y novela gráfica de 160 páginas, no como narrativa en prosa suelta. Con Los cachorros (Láurea) coincide en autor y en pertenecer al fondo de Vargas Llosa, aunque este título se presenta en el catálogo como cómic y novela gráfica en tapa dura.",
+      "texto": "Frente a La ciudad y los perros, Los cachorros (Láurea), también de Mario Vargas Llosa, pone el acento en los cachorros de su título. Le dedico mi silencio (Contemporánea | Narrativa) comparte autoría y se presenta desde el silencio.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466379779",
-        "isbn-9788420476599",
         "isbn-9791387975685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97e0e396252b1262",
+  "fuente_hash": "d6563bf29c053c1f",
   "origen": "meta-web"
 }

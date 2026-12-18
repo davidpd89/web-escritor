@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo de teoría contemporánea y quiere una lectura de 265 páginas de Mariano Ernesto Mosquera sobre programas para la teoría después de su fin. No encaja con quien busca ficción o una introducción breve, porque Falso arranque: Programas para la teoría después de su fin: 151 (Estudios y Ensayos) se presenta como estudio y ensayo.",
+      "texto": "Falso arranque: Programas para la teoría después de su fin: 151 (Estudios y Ensayos) se dirige a lectores adultos interesados en la reflexión teórica y el ensayo. El propio título sitúa la teoría como asunto central y la obra tiene 265 páginas. No encaja con quien busca una narración de ficción o una introducción práctica a una actividad.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Falso arranque: Programas para la teoría después de su fin: 151 (Estudios y Ensayos), de Mariano Ernesto Mosquera, ofrece sus 265 páginas en un volumen manejable para subrayar y anotar. Es el único formato entre los disponibles, editado por UMA Editorial en castellano.",
+      "texto": "Falso arranque: Programas para la teoría después de su fin: 151 (Estudios y Ensayos) está disponible en tapa blanda, con 265 páginas en castellano. Este formato permite subrayar el texto impreso, añadir anotaciones y consultar pasajes durante el estudio. Su extensión resulta manejable para transportar el libro y alternar la lectura con otras actividades.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Falso arranque: Programas para la teoría después de su fin: 151 (Estudios y Ensayos) comparte el terreno del ensayo filosófico con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera. El primero anuncia una reflexión sobre la continuidad de la teoría, mientras que el segundo se presenta como una obra de teoría filosófica. Son títulos de Mariano Ernesto Mosquera y Pablo Gianera, respectivamente.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e2f0bd38855e39f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

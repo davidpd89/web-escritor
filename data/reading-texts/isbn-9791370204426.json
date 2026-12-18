@@ -1,31 +1,39 @@
 {
   "id": "isbn-9791370204426",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Córdoba, arte y patrimonio y santos mártires, dentro de religión y espiritualidad. Córdoba y los santos mártires (Arte y patrimonio), de Antonio Varo Pineda, no encaja con quien busca novela histórica o guía devocional contemporánea.",
+      "texto": "Encaja con lectores adultos interesados en Córdoba y en los santos mártires desde el arte y el patrimonio. No encaja con quien busca una novela ni una lectura breve, porque suma 320 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de Almuzara con 320 páginas: formato de consulta para Córdoba y los santos mártires (Arte y patrimonio), de Antonio Varo Pineda, si quieres pasar páginas y volver atrás. En Kindle, esas 320 páginas viajan en el móvil y facilitan la lectura en la calle o en el archivo, con búsqueda por nombres.",
+      "texto": "Córdoba y los santos mártires (Arte y patrimonio), de Antonio Varo Pineda, está en tapa blanda y en Kindle. El papel conviene para consultar sus 320 páginas, poner marcas y volver a un santo o a un lugar sin perder el hilo. El Kindle conviene si se quiere llevar de viaje o leerlo fuera de casa sin cargar el ejemplar.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas, centrado en una celebración, Córdoba y los santos mártires (Arte y patrimonio) se centra en una ciudad y en sus mártires. Comparten interés por la tradición cristiana, con foco distinto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484654650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0f58d1080462300",
+  "fuente_hash": "57782b0a16fe11a3",
   "origen": "meta-web"
 }

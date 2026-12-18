@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788415932628",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue el cómic de Víctor Santos y quiere dos historias en un mismo volumen. Quien busque una novela en prosa o un solo título suelto no encontrará ese planteamiento aquí.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa dura, en la edición de Dolmen Editorial. Sus 166 páginas reúnen Jingle Belle y Demon Cleaners en un volumen resistente para guardar; para este título no hay otra presentación.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fahrenheit 451 (novela gráfica) comparte autor, Víctor Santos, y el formato de novela gráfica con Pack Dolmen: Jingle Belle + Demon Cleaners (COMIC). La diferencia está en el origen: una adapta una novela conocida y el pack reúne dos cómics del autor en un mismo volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411404273",
+        "isbn-9788408298700"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "bd30778067d0f83c",
+  "origen": "meta-web"
+}

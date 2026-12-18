@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un título para quien busca romance contado en cómic y novela gráfica. Llámame por tu nombre (VR), de André Aciman, Sarah Maxwell-McNicol, con 256 páginas, no encaja con quien quiere solo novela sin viñetas.",
+      "texto": "Encaja con quien busca romance en cómic y novela gráfica, con André Aciman y Sarah Maxwell-McNicol, en un volumen de 256 páginas. No encaja con quien prefiere solo texto narrativo ni con quien busca una lectura infantil. Quien ya conozca la historia en prosa encontrará aquí una versión para leer en páginas ilustradas.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -14,25 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay Tapa blanda y Kindle para este libro. La Tapa blanda de VR con 256 páginas deja ver el dibujo a tamaño completo y sirve para regalo; el Kindle de Llámame por tu nombre (VR) cabe entero en el móvil para leer fuera de casa.",
+      "texto": "En tapa blanda, Llámame por tu nombre (VR) se hojea bien apoyado en una mesa y permite ver cada página completa de un vistazo. En Kindle se lleva en el móvil para leer fuera de casa, aunque en pantalla pequeña se aprecia peor el conjunto de la página. Para regalar a un lector de novela gráfica, el papel se entrega mejor.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Llámame por tu nombre (Best Seller | Ficción), Llámame por tu nombre (VR) mantiene historia y autores pero cambia el formato a cómic. Comparado con Encuéntrame (Literaturas), de André Aciman, comparte el romance de André Aciman y se diferencia por la narrativa gráfica.",
+      "texto": "Se acerca a Encuéntrame (Literaturas), de André Aciman, porque comparte a André Aciman entre sus autores. Se diferencia en que Llámame por tu nombre (VR) se presenta también como cómic y novela gráfica, con Sarah Maxwell-McNicol.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420439402",
-        "isbn-9788466372046"
+        "isbn-9788420439402"
       ]
     }
   ],

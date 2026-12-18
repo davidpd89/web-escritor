@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue los discursos del papa León XIV y busca el volumen de María Teresa Cid Vázquez sobre la visita a España. Tiene 186 páginas y lo edita Fundación Universitaria Española dentro de Religión y espiritualidad; no encaja con quien busca novela o ensayo ajeno a lo religioso.",
+      "texto": "Discursos del papa León XIV: Visita a España (6-12 de junio de 2026): 29 (Fuera de colección) está orientado a lectores interesados en religión y espiritualidad que quieran consultar los textos de esa visita en castellano. No encaja con quien busque ficción narrativa o un manual práctico alejado de la actualidad religiosa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible solo en Tapa blanda, con 186 páginas que permiten lectura seguida y consulta por discursos. El formato de Fundación Universitaria Española facilita subrayar y conservar en estantería.",
+      "texto": "Fundación Universitaria Española publica esta obra en tapa blanda. Sus 186 páginas en encuadernación flexible permiten manejar el volumen con comodidad para la lectura pausada, subrayar fragmentos de los discursos o guardarlo en estantería sin ocupar demasiado espacio.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, o de 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, el libro de María Teresa Cid Vázquez recoge los discursos de una visita concreta a España en junio de 2026. Comparte el enfoque religioso, pero se centra en un acontecimiento fechado en 2026.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349",
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "59e6ab46e5b084cf",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

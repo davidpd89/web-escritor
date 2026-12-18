@@ -4,52 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Soy un zorro (Brilla en la oscuridad), de Susaeta Ediciones, en libro de cartón de 10 páginas para primeras lecturas con efecto visual. La editorial lo incluye en aventuras, infantil, por el protagonista animal, no por una aventura larga para lector autónomo.",
+      "texto": "Encaja con público infantil que busca una propuesta breve centrada en un zorro, mientras que queda lejos de quien prefiere novelas largas o lecturas para adultos. Sus 10 páginas y su edición de cartón de Susaeta Ediciones apuntan a un primer contacto sencillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El subtítulo Brilla en la oscuridad indica que se lee con luz y luego a oscuras para ver el brillo. Al ser libro de cartón de 10 páginas de Susaeta Ediciones, se hojea con luz, se apaga y se observa el efecto en cada página del zorro.",
-      "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formato_edicion",
         "edicion"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "El juego gira en torno a la lectura compartida a oscuras gracias al efecto Brilla en la oscuridad de Soy un zorro (Brilla en la oscuridad). Al tratarse de un libro de cartón de 10 páginas, admite pasarlo de mano en mano con facilidad.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura como libro de cartón. Con 10 páginas, la tapa dura protege el material que brilla y resiste la manipulación repetida; no hay versión en tapa blanda ni en Kindle para este título.",
+      "texto": "Solo figura disponible en Tapa dura, respaldada por su edición como libro de cartón de Susaeta Ediciones. Con 10 páginas, resulta práctico para regalar o guardar en una estantería infantil sin depender de pantallas.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo"
+        "edicion",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Soy un hámster (Brilla en la oscuridad), de Susaeta Ediciones, ambos son de la misma serie Brilla en la oscuridad, libro de cartón de 10 páginas, cambian solo el animal protagonista. Con A dormir (Abrazalibro), de Susaeta Ediciones comparte editorial y público infantil en libro de cartón, pero uno juega con el brillo en la oscuridad y el otro con la rutina de sueño.",
+      "texto": "Comparte catálogo y autoría de Susaeta Ediciones con Animales: Seis cuentos ilustrados donde los animales son los protagonistas, aunque este último reúne seis cuentos en lugar de centrarse en un zorro. Frente a A rodar, de Susaeta Ediciones: ¡Acciona los interruptores e ilumina la acción!, cambia el mecanismo luminoso por una propuesta enfocada en el animal.",
       "evidencias": [
-        "afines_catalogo",
+        "autores",
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370342951",
-        "isbn-9791370340629"
+        "isbn-9791370344283",
+        "isbn-9791370341589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2171dbc29e9bd94",
-  "origen": "meta-web"
+  "fuente_hash": "cb5efd3968449cc8",
+  "origen": "gemini-web"
 }

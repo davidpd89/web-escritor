@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca ciencia ficción en castellano en formato breve, como Secuestros americanos (Narrativa) de Mauro Javier Cárdenas, que consta de 224 páginas. No encaja si quiere narrativa contemporánea extensa o manual técnico, porque mueve su propuesta entre ensayo, novela juvenil, relatos y ciencia ficción.",
+      "texto": "Secuestros americanos (Narrativa) encaja con lectores interesados en la ciencia ficción y en propuestas literarias próximas al relato y al ensayo. Se aleja de las preferencias de quienes buscan exclusivamente narrativa realista o una lectura romántica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 224 páginas de Secuestros americanos (Narrativa) pesan poco y se llevan fácil en mochila. Es el único entre los formatos disponibles para esta edición de Gólem, por lo que no hay alternativa en tapa dura o Kindle aquí.",
+      "texto": "Sus 224 páginas se presentan en una edición en tapa blanda. La extensión y el tipo de encuadernación permiten llevar el ejemplar durante desplazamientos y distribuir la lectura en varias sesiones.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito de la ciencia ficción con 1984, de George Orwell, aunque la obra de Mauro Javier Cárdenas también se aproxima al ensayo y al relato. Frente a 1984. La novela gráfica: La Novela Gráfica/ Graphic Novel (Best Seller | Ficción), la diferencia reside en la propuesta narrativa frente al formato gráfico.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788466352062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb5f7094e9448a92",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

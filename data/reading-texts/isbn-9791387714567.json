@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de novela histórica ambientada en el Imperio Romano del siglo I d. C., con navieros, espías y luchas de poder. No encaja con quien busca relato contemporáneo breve, porque El hombre de Damasco desarrolla conspiración contra Roma desde dentro a lo largo de una trama extensa.",
+      "texto": "Encaja con lectores adultos de novela histórica dispuestos a seguir una conspiración contra Roma en el siglo I d. C. Quien prefiera libros breves debe tener en cuenta sus 992 páginas antes de empezarlo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone lectura de novela histórica con intriga política en un mundo de emperadores y reyes. El hombre de Damasco sigue a Benasur de Judea, poderoso naviero y comerciante, mientras mueve piezas en un Imperio que se resiste a desaparecer.",
+      "texto": "El hombre de Damasco sitúa a Benasur de Judea entre emperadores, reyes, espías y ambiciones enfrentadas. La lectura combina ese tablero político con el choque entre un mundo antiguo que se resiste y otro que empieza a nacer.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura con sobrecubierta de Istoría, las 992 páginas ofrecen soporte firme para lectura prolongada y mapa de personajes. En tapa blanda aligera peso para trayectos largos. En Kindle permite llevar las 992 páginas en el móvil y consultar nombres con el buscador.",
+      "texto": "En tapa dura con sobrecubierta, sus 992 páginas quedan mejor protegidas para conservar y regalar el volumen. La tapa blanda reduce el peso en papel, mientras que Kindle evita cargar con un libro tan extenso.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por otra época con 1898-El padre ausente, de Alfonso De Sas, aunque El hombre de Damasco se traslada al Imperio Romano del siglo I d. C. Frente a 36-39: Malos tiempos: Edición total, de Carlos Giménez, aquí el relato lo firma Alejandro Núñez Alonso y gira en torno a Benasur de Judea.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],

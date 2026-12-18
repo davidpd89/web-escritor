@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en la historia local, las fortificaciones y las hipótesis sobre el origen de construcciones defensivas. Su objeto de estudio son las murallas de Cetina, por lo que se aparta de las historias generales que recorren múltiples épocas y territorios.",
+      "texto": "Encaja con lectores interesados en el estudio histórico de fortificaciones y en el origen de las defensas de Cetina; no es lo más indicado para quienes buscan narrativa de ficción ni tratados extensos. El enfoque de José Manuel Lechado se centra en un análisis concreto de las murallas y en una hipótesis sobre su procedencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero y manejable para una obra de 76 páginas. Su extensión breve facilita una lectura directa o una consulta puntual en el sello Sílex Ediciones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Terra incognita (N.Histórica) comparte autoría con Las murallas de Cetina: Análisis de las fortificaciones cetineras y una hipótesis sobre su origen (Sílex Historia), pues ambas obras son de José Manuel Lechado. Esta última identifica expresamente su objeto de análisis: las defensas de Cetina y una propuesta sobre su origen.",
+      "texto": "Comparte autoría con Terra incognita (N.Histórica), de José Manuel Lechado, aunque se orienta al análisis de las fortificaciones de Cetina en lugar de plantearse como novela histórica. Frente a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, acota el foco en un enclave defensivo concreto más que en la diplomacia bajomedieval.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387694579"
+        "isbn-9791387694579",
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8cce782b429b36a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "024ec3a0366edda7",
+  "origen": "gemini-web"
 }

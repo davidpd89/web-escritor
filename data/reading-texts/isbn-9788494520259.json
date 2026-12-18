@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía que buscan un libro breve en tres lenguas sobre la ciudad. La ciutat: The city - La ciudad, de Josep Marian de Déu, no encaja con quien espera novela, cocina o guías prácticas.",
+      "texto": "Encaja con lectores de poesía que buscan un volumen breve, de 112 páginas, de Josep Marian de Déu y con la ciudad anunciada en el título La ciutat: The city - La ciudad. Se lee por piezas y admite relecturas sueltas sin exigir una sesión larga. Quien prefiera narrativa, una trama continuada o un libro extenso encontrará aquí otra clase de lectura.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, La ciutat: The city - La ciudad, de Josep Marian de Déu, reúne 112 páginas en castellano en edición Tapa blanda · Ed. Xavier Mollà I Revert. Al ser de 112 páginas, cabe en el bolso y deja subrayar y anotar al margen sin peso.",
+      "texto": "La tapa blanda contiene sus 112 páginas de poesía en un volumen ligero para llevar y abrir por cualquier poema. Sirve para leer en trayectos cortos, marcar versos y volver a ellos sin cargar un libro voluminoso. Para conservarlo, la cubierta flexible conviene protegerla si va a ir a diario en el bolso.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
-        "autores",
         "numero_paginas",
-        "idioma",
-        "edicion",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene en común con 100 poemas para matar el tiempo, de Manuel Vivanco, el género de poesía y el formato breve, pero La ciutat: The city - La ciudad gira en torno a la ciudad y al trilingüe. Frente a (B)andadas, de David Rejas Plazas, ambos son poesía en castellano, aunque con temáticas y autoría distintas.",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el terreno poético con otra autoría. (B)andadas, de David Rejas Plazas, es otra alternativa del catálogo frente a Josep Marian de Déu.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388532122",
@@ -39,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f865f3fde4813530",
+  "fuente_hash": "56239edf5db74b17",
   "origen": "meta-web"
 }

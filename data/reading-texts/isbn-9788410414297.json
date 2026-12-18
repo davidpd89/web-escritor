@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue biografías y memorias vinculadas al boxeo, con el cruce de deporte y crónica social que propone Fernando Vadillo. No encaja con quien espera ficción o un libro infantil, porque Boxeo, dioses y gángsters (GENERAL) es una obra en castellano de 288 páginas incluida en tiempo libre.",
+      "texto": "Encaja con lectores adultos interesados en boxeo y en el mundo que rodea a los gángsters, como reúne el título. Sus 288 páginas no encajan con quien busque un manual de entrenamiento.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Boxeo, dioses y gángsters (GENERAL) con sus 288 páginas resulta cómodo para anotar y prestar. En Kindle, ese mismo texto de Editorial Melusina S.l se lleva completo en el móvil y permite retomar la lectura entre asaltos.",
+      "texto": "Boxeo, dioses y gángsters (GENERAL), de Fernando Vadillo, se ofrece en tapa blanda y en Kindle, con 288 páginas. En papel se tiene el volumen completo para leer en casa y volver a pasajes sobre boxeo marcando el ejemplar; en Kindle se lleva en el móvil o en el lector sin cargar el libro físico en trayectos. Si se lee sobre todo fuera de casa, el formato digital evita el bulto de casi trescientas páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 12 canastas: 1 (Autor), de Carlos Álvarez, comparte el interés por el deporte contado desde dentro. Boxeo, dioses y gángsters (GENERAL) se diferencia por el boxeo y por sumar dioses y gángsters a su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387719883"
       ]
     }
   ],

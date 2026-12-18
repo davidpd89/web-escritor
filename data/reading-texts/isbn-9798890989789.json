@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un Final, de Hollywood / Hollywood Ending se dirige a lectores de romance interesados en una obra de John Green publicada por Nube de Tinta. Sus 448 páginas suponen una lectura de cierta extensión, menos ajustada a quienes buscan una historia romántica breve.",
+      "texto": "Un Final, de Hollywood / Hollywood Ending, de John Green, encaja con quienes buscan una novela romántica en castellano. Sus 448 páginas plantean una lectura de cierta extensión, menos adecuada para quien prefiera libros breves o textos de divulgación. La edición pertenece al catálogo de Nube de Tinta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un Final, de Hollywood / Hollywood Ending está disponible en tapa blanda, con 448 páginas en castellano. Esta edición de Nube de Tinta permite tener la obra completa en un volumen físico de cubierta flexible, tanto para lectura personal como para regalar.",
+      "texto": "Un Final, de Hollywood / Hollywood Ending está disponible en tapa blanda, con 448 páginas. Es una edición física de Nube de Tinta en castellano, pensada para leer en papel y conservar en la estantería. Su extensión permite valorar el tamaño de la lectura antes de comprarla.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un Final, de Hollywood / Hollywood Ending comparte autor y temática romántica con Un final, de Hollywood, también de John Green. Este último se presenta como una novela centrada en los personajes y las relaciones amorosas, mientras que Un Final, de Hollywood / Hollywood Ending cuenta con una edición identificada de 448 páginas en tapa blanda. Los títulos son muy similares, por lo que conviene comprobar la edición antes de tratarlos como lecturas distintas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788419514295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97bf93805e03a7f3",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

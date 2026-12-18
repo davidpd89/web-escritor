@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ante la libertad se dirige a lectores adultos interesados en la reflexión filosófica sobre la libertad y el poder político. Sus 117 páginas ofrecen una lectura de extensión reducida para quienes prefieren el ensayo frente a la ficción o los manuales de aplicación práctica.",
+      "texto": "Resulta adecuado para lectores interesados en el pensamiento político y filosófico en torno a la libertad; no encaja con quien busca narrativa de entretenimiento o manuales de trámite. Publicado el 2026-10-29, el volumen de Kenyi Martin Alcántara se mueve entre el ensayo y la reflexión conceptual.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "fecha_publicacion",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición de 117 páginas en castellano, con una encuadernación rígida para conservar el ejemplar y consultarlo posteriormente. La versión Kindle permite realizar anotaciones digitales, ajustar el tamaño de letra y recuperar pasajes durante la relectura.",
+      "texto": "En tapa dura, sus 117 páginas ofrecen un ejemplar sólido para biblioteca o regalo sobrio. Si se prefiere Kindle, resulta cómodo para consultar pasajes en el móvil o subrayar sin cargar con el volumen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte firma con Consultas vinculantes. El manual práctico: Cómo formular consultas tributarias y entender los efectos de la respuesta, de Kenyi Martin Alcántara, aunque se aleja de su vertiente procedimental. Frente a Cómo funciona la propaganda: 16 (meta·polis), de Jason Stanley, mantiene un registro teórico sobre el poder sin coincidir en la autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409967131",
+        "isbn-9791399152142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e5fa33f2998e2f0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

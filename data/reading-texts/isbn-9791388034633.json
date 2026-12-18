@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica, novela juvenil y romance que siguen el romantasy; el título lo identifica como el volumen 2. Quien busque un álbum infantil breve no lo encontrará aquí, porque consta de 304 páginas en tapa blanda y combina fantasía y romance en formato cómic de Wendy Martin.",
+      "texto": "Encaja con público juvenil interesado en romance y fantasía en cómic y novela gráfica, de Wendy Martin. El título lo identifica como el n.º 2, así que no es el punto de entrada a la serie.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, edición de Hachette en tapa blanda. Con 304 páginas, ocupa más que un álbum y se lleva mejor en bolso que en bolsillo; la encuadernación blanda facilita la lectura seguida.",
+      "texto": "Solo consta en tapa blanda, un formato ligero para las 304 páginas de Wendy Martin en cómic y novela gráfica con romance y fantasía. Esa ligereza ayuda a llevarlo fuera de casa, aunque la cubierta flexible se marca si se dobla o se mete sin protección en una mochila. Como el título lo identifica como el n.º 2, conviene guardarlo junto al volumen anterior sin forzar el lomo.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
+        "autores",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Corazón oscuro (Random Cómics), de Jay Asher, Jessica Freeburg, también en formato de cómic. Este se diferencia por su autoría de Wendy Martin y por ser el volumen que indica su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo",
-        "editorial"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417247041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abe647f06e653835",
+  "fuente_hash": "585640bdf74bdd45",
   "origen": "meta-web"
 }

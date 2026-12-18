@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer a Franz Kafka en relatos y en una edición breve de 160 páginas. No encaja con quien busca una novela larga o una lectura infantil, porque reúne La Metamorfosis y otros relatos.",
+      "texto": "Encaja con quien busca La Metamorfosis. Y otros relatos, de Franz Kafka, en 160 páginas y en castellano. La reunión de relatos permite leer una pieza, parar y seguir otro día sin perder un hilo largo. Quien prefiera una novela única y extensa encontrará aquí textos breves reunidos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta manejable para 160 páginas y para leer los relatos en sesiones cortas. Kindle permite llevar esta misma recopilación en el móvil y retomarla sin llevar el ejemplar.",
+      "texto": "La edición de Editorial Edaf en tapa blanda suma 160 páginas, manejable para subrayar, llevar en bolso y prestar. En Kindle se lee en pantalla, con letra ajustable y acceso desde el móvil en trayectos. El papel deja el ejemplar visible en casa; el digital ocupa menos espacio al viajar.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a La metamorfosis y otros cuentos: Ediciones icónicas, de Franz Kafka, por reunir la misma pieza central con otros relatos. Se diferencia en la edición elegida y en detalles como sus 160 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788491058168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7d97b53fbbb0ff1",
+  "fuente_hash": "10b0fc0dc29ce55d",
   "origen": "meta-web"
 }

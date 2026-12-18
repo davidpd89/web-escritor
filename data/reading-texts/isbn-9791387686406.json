@@ -4,50 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores de infantil y con familias que buscan ciencia muy breve para mirar juntos. Una piedrecita (Hector Dexet), de Hector Dexet, con 22 páginas en libro de cartón, no encaja con quien necesita texto largo o explicación detallada.",
+      "texto": "Encaja con niños que están empezando a manipular libros por sí mismos, porque es un libro de cartón de Editorial Kókinos con solo 22 páginas. La propuesta de Hector Dexet gira en torno a una piedrecita, así que funciona para ratos cortos de mirada y conversación sobre un objeto pequeño y reconocible. Quien busque un cuento largo para leer antes de dormir encontrará una extensión muy breve.",
       "evidencias": [
-        "titulo",
+        "edicion",
+        "editorial",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón para pasar páginas gruesas, señalar y nombrar. La edición de Editorial Kókinos, con 22 páginas, está pensada para manos pequeñas y lectura compartida en voz alta.",
+      "texto": "Se utiliza pasando las páginas de cartón una a una y siguiendo qué ocurre con la piedrecita que nombra el título. Sus 22 páginas permiten repetir la lectura completa varias veces seguidas, señalar la piedrecita en cada aparición y dejar que el niño intente pasar la página siguiente. La edición de Editorial Kókinos en libro de cartón está pensada para ese manejo directo, no para una lectura larga en voz alta.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
         "titulo",
-        "formato_edicion",
-        "editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura como libro de cartón, el formato que resiste mordiscos y uso repetido. Con 22 páginas, Una piedrecita (Hector Dexet) queda protegido y resulta fácil de manipular para la etapa infantil.",
+      "texto": "Está disponible en tapa dura y la edición se presenta como libro de cartón de Editorial Kókinos. Con 22 páginas, ese soporte resiste mejor la manipulación repetida propia de la lectura infantil.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y formato con El Papá Noel de los animales (Hector Dexet), de Hector Dexet, ambos de Hector Dexet en libro de cartón, aunque uno se centra en una piedrecita y el otro en Papá Noel y los animales. Con A orillas del mar (A ver, a ver), de Anna MILBOURNE, coincide en iniciación a la naturaleza para infantil, pero el de Hector Dexet se ciñe a un único elemento y no a la costa.",
+      "texto": "El Papá Noel de los animales (Hector Dexet), de Hector Dexet, comparte autoría y público infantil, aunque su título se orienta a los animales. ¡A que no nos atrapas! (Hector Dexet), también de Hector Dexet, se diferencia por plantear una persecución desde el título.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387686482",
-        "isbn-9781474996495"
+        "isbn-9791387686383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe1509a261d8f58d",
+  "fuente_hash": "687dee996786c8c1",
   "origen": "meta-web"
 }

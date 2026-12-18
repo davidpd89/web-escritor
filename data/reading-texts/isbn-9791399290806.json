@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca leer La divina comedia de Dante Alighieri en castellano en una edición completa de 444 páginas. No encaja con quien prefiera una versión abreviada o adaptada, porque esta edición presenta la obra en su extensión íntegra.",
+      "texto": "Encaja con lectores interesados en obras poéticas de temática religiosa y espiritual. Sus 444 páginas plantean una lectura de considerable extensión, alejada de las preferencias de quienes buscan una introducción breve a la espiritualidad o un poemario de lectura rápida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "idioma",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 444 páginas en la estantería y en la relectura. Esa misma encuadernación lo hace cómodo como ejemplar de consulta en casa, más que como lectura ligera de bolsillo.",
+      "texto": "La tapa dura proporciona una encuadernación resistente para un volumen de 444 páginas en castellano. Resulta adecuada para conservar la obra en una biblioteca personal, regalarla o mantener un ejemplar destinado a relecturas y consultas de fragmentos a lo largo del tiempo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Divina comedia liberada. Purgatorio y Divina comedia liberada. Infierno comparten autoría con La divina comedia, de Dante Alighieri. Frente a esos volúmenes, cuyos títulos delimitan partes concretas de la obra, esta edición se presenta bajo el título general y reúne 444 páginas en castellano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9791388154706",
+        "isbn-9788410025769"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96152dc4b5fe55bc",
-  "origen": "meta-web"
+  "fuente_hash": "1f870d25c7ea25c2",
+  "origen": "chatgpt-web"
 }

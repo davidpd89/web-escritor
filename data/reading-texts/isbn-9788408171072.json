@@ -4,49 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan la ESO y buscan una historia en castellano sobre ese paso, con ilustraciones de Kim Amate. Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios), de María Menéndez-Ponte Cruzat, Kim Amate, con 224 páginas, no encaja si se busca un libro para prelectores.",
+      "texto": "Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) se dirige a lectores interesados en el comienzo de la educación secundaria y en libros con ilustraciones. Por su temática escolar, encaja menos con quienes buscan lecturas centradas en la etapa preescolar o en los primeros cursos de primaria.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es de Editorial Planeta en tapa dura, con 224 páginas y con ilustraciones de Kim Amate acreditadas en portada. Se distingue por presentar la obra como Diarios dentro del catálogo de la editorial.",
+      "texto": "Esta edición de Editorial Planeta se presenta en tapa dura, en castellano y con 224 páginas. El título acredita las ilustraciones de Kim Amate y la ficha editorial identifica a María Menéndez-Ponte Cruzat entre sus autores. Su ISBN es 9788408171072 y su fecha de publicación editorial es el 10 de junio de 2026.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y en Kindle. La tapa dura de Editorial Planeta aguanta mochila y préstamo; en Kindle se lleva completo en el móvil y permite ajustar letra para lecturas de 224 páginas.",
+      "texto": "La tapa dura permite tener las 224 páginas de Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) en un volumen físico, adecuado para conservar en una estantería o entregar como regalo. Kindle permite llevar la lectura en un dispositivo compatible sin transportar el libro impreso. La elección depende de si se prefiere consultar las páginas en papel o leer en pantalla.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, ambos están en infantil y juvenil pero uno es diario de ficción sobre la ESO y el otro recorre hechos históricos. Con 100 juegos divertidos - el fútbol, de BALLON, comparte público infantil, con enfoque de actividades frente a narrativa con autoría de María Menéndez-Ponte Cruzat y Kim Amate.",
+      "texto": "Frente a 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein y Michael Espinosa, Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) centra su propuesta en el inicio de la secundaria. El primero anuncia una colección de cuentos breves; el segundo identifica un contexto escolar concreto y destaca las ilustraciones de Kim Amate. La diferencia principal está entre la variedad de relatos y el tema educativo señalado en el título.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789403239484",
-        "isbn-9788427218062"
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2788117b6bb51dff",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

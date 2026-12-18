@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que buscan aventuras en un pack de Jerry Siegel y Reg Bunn. Quien no lee cómic o espera una novela con texto corrido encontrará aquí otro tipo de lectura.",
+      "texto": "Dirigido a seguidores de aventuras y ciencia ficción ilustrada con el tándem Jerry Siegel y Reg Bunn, y poco recomendable para quien rechaza el cómic o busca prosa tradicional. Reúne 200 páginas en castellano editadas por Plan B Publicaciones, S.l.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el Pack 02 - spider de Jerry Siegel y Reg Bunn aguanta mejor la relectura y el regalo que una edición blanda. Sus 200 páginas forman un volumen compacto para leer en casa y guardar junto a otros cómics. Los formatos disponibles no incluyen tapa blanda, Kindle ni audiolibro, así que la decisión queda en esa única edición de Plan B Publicaciones.",
+      "texto": "Pack 02 - spider se edita en castellano con encuadernación Tapa dura bajo Plan B Publicaciones, S.l., una opción firme para conservar sus 200 páginas en estantería o entregarla como regalo. La edición corresponde a la ficha 9791388441103, con fecha de publicación 2026-09-03, y no incluye alternativas en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A returner's Magic should BE special 06: 6, de WOOKJAKGA, USONAN, este pack de Jerry Siegel y Reg Bunn pertenece a otra tradición del cómic. Comparte el formato de cómic y las aventuras, pero cambia los autores y la serie. Quien busque un cómic de aventuras encontrará aquí un punto de partida distinto.",
+      "texto": "En el cruce de cómic y aventura comparte catálogo con Batman/Juez Dredd, de Alan Grant, John Wagner, si bien Pack 02 - spider reúne 200 páginas de Jerry Siegel y Reg Bunn. A diferencia de Antares, de Lluís Ferrer Ferrer, aquí la edición corresponde a Plan B Publicaciones, S.l.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788467981827"
+        "isbn-9791399126266",
+        "isbn-9788418225925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f46fd4e71595019c",
-  "origen": "meta-web"
+  "fuente_hash": "f7e8a20a1c789337",
+  "origen": "gemini-web"
 }

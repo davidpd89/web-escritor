@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788408031239",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de misterio y thriller de Lorenzo Silva que aceptan una novela de 400 páginas. Quien prefiera relatos cortos o géneros sin misterio puede elegir otro título del autor.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa dura, un formato sólido para conservar sus 400 páginas. Es la opción disponible para leer en papel, prestar o regalar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Púa (Áncora & Delfín), de Lorenzo Silva, por autoría y misterio. Frente a Afanes sin provecho (Relatos), de Lorenzo Silva, este título no se presenta como libro de relatos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423363261",
+        "isbn-9788423370863"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a4970235d8c12e7a",
+  "origen": "meta-web"
+}

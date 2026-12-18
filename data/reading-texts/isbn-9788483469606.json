@@ -1,29 +1,30 @@
 {
   "id": "isbn-9788483469606",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en el trabajo de enfermería y en el humor relacionado con situaciones reales. Su enfoque se aleja de los manuales sanitarios y de las explicaciones científicas especializadas: el título pone el acento en las anécdotas y en la respuesta humorística ante la realidad.",
+      "texto": "Es para quien busca humor a partir de anécdotas de enfermeras, en 256 páginas. No encaja con quien espere un manual sanitario, porque el subtítulo pone el acento en el sentido del humor ante la realidad.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Debolsillo se presenta en tapa blanda y contiene 256 páginas en castellano. Es un formato físico que permite llevar el libro en el bolso o la mochila y consultar distintos pasajes sin depender de un dispositivo electrónico.",
+      "texto": "Consta en tapa blanda de Debolsillo, con 256 páginas de anécdotas de Elisabeth G. Iborra. Es un formato práctico para leer en trayectos, retomar por ratos y dejarlo a medias sin perder el hilo de cada anécdota. No consta edición digital, así que quien lea sobre todo en el móvil tendrá que pasar al papel.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anécdotas de enfermeras: Edición ampliada con Emergencias que no creerás (Best Seller | Ficción) comparte autoría con este libro y mantiene las experiencias de enfermería como referencia. El título de la edición ampliada incorpora expresamente las emergencias, mientras que Anécdotas de enfermeras: No hay leyendas urbanas, sino sentido del humor ante la pura realidad (BEST SELLER) destaca el humor ante las situaciones reales.",
+      "texto": "La referencia más cercana es Anécdotas de enfermeras: Edición ampliada con Emergencias que no creerás (Best Seller | Ficción), también de Elisabeth G. Iborra. Esta edición no se presenta como ampliada, así que quien ya conozca aquella debe fijarse en ese matiz.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f671ba18f7e502e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "592e034a4deff8bd",
+  "origen": "meta-web"
 }

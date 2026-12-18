@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un álbum de 32 páginas sobre una osa que no puede dormir, de Alicia Acosta y Ester García. No encaja con quien busque capítulos largos o trama juvenil, porque es una edición de Nubeocho en tapa dura incluida en infantil.",
+      "texto": "Encaja con pequeños lectores que se identifican con las dificultades para conciliar el sueño y con familias que comparten lecturas antes de acostarse. Sus 32 páginas responden a una lectura infantil breve, distinta de las historias extensas destinadas a lectores más autónomos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
+        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 32 páginas de Nubeocho resisten la manipulación diaria y la lectura antes de dormir; al ser un álbum ilustrado corto, se sostiene bien abierto y aguanta el paso de manos entre pequeños lectores.",
+      "texto": "La tapa dura protege las 32 páginas del volumen durante su manipulación habitual por parte de los pequeños lectores. La extensión permite incorporarlo a una sesión de lectura compartida antes de dormir, mientras que la encuadernación favorece su conservación ante las relecturas frecuentes.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 juegos divertidos - el fútbol, que propone actividades, Pequeña Osa no puede dormir (NUBEOCHO) es un relato de 32 páginas con autoría de Alicia Acosta y Ester García centrado en el sueño. Comparado con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), comparte sello infantil pero difiere en enfoque narrativo y extensión.",
+      "texto": "100 cuentos cortos comparte con Pequeña Osa no puede dormir el público infantil y la posibilidad de realizar lecturas breves en familia. La diferencia está en la propuesta: una colección de cuentos frente a un volumen centrado, desde su título, en la dificultad para dormir.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9789403239484",
-        "isbn-9788427218062"
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da3c81a627fbdb1c",
-  "origen": "meta-web"
+  "fuente_hash": "59ef38f893d0aeb1",
+  "origen": "chatgpt-web"
 }

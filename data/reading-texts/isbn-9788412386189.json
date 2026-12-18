@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788412386189",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles y con quien colecciona ediciones ilustradas de Pinocho, aquí con 292 páginas. No encaja con quien quiere una lectura breve para empezar.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura sostiene mejor un volumen de 292 páginas pensado para conservar y regalar. El Kindle aligera el transporte y el audiolibro permite escucharlo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Las aventuras de Pinocho (Clásicos ilustrados), también de Carlo Collodi e ilustrada. Se diferencia de Las aventuras de Pinocho (edición conmemorativa) por la línea MinaLima que nombra su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414016923",
+        "isbn-9791387922894",
+        "isbn-9798874345143",
+        "isbn-9788491056584"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "08423e5559ae006f",
+  "origen": "meta-web"
+}

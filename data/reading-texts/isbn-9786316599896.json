@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles de fantasía romántica interesados en la magia prohibida, las disputas por el poder y las relaciones condicionadas por la supervivencia. Se distancia del romance cotidiano sin elementos sobrenaturales y de las historias sentimentales ajenas a la violencia.",
+      "texto": "Encaja con lectores juveniles de fantasía y romance atraídos por competiciones peligrosas, magia prohibida y un príncipe de mala reputación. Quien busque una historia tranquila o sin violencia encontrará una competición de vida o muerte y una isla al borde de la guerra.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,23 +12,35 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina fantasía romántica y conflicto político mediante una competición por la corona de una isla amenazada por la guerra. El vínculo entre Maeve y un dirigente rebelde nace de una deuda relacionada con el uso de magia prohibida, lo que introduce un conflicto entre obediencia y libertad personal.",
+      "texto": "El título lo identifica como el n.º 1 de La isla mártir y plantea el trato de Maeve para salvar a su hermana mayor. A cambio queda bajo las órdenes de un líder rebelde y entra en la disputa por ser reina y esposa del príncipe.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 456 páginas para quienes prefieren conservar el libro en su biblioteca. La versión Kindle permite llevar la novela en un dispositivo electrónico y ajustar el tamaño de letra durante la lectura.",
+      "texto": "En tapa blanda, sus 456 páginas se prestan a leer por tandas y a dejar el libro a otra persona. En Kindle resulta más ligero para llevarlo fuera de casa y seguir leyendo en el móvil sin ocupar espacio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Adversaria del villano, de Hannah Nicole Maehrer, por el choque con una figura peligrosa y atractiva dentro de un mundo de fantasía. También dialoga con Academia selentia, de Judith Camacho, aunque aquí el centro no es una academia sino una competición por la corona de la isla.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399059663",
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df0daea0ec96928b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2bf9200901f6e172",
+  "origen": "meta-web"
 }

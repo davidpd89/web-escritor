@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791387640415",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores adultos de historia interesados en París y en el Hotel Lutetia, de refugio literario a centro de poder alemán, según el subtítulo de Jane Rogoyska. Sus 384 páginas piden atención a nombres y fechas. No encaja con quien busque una novela o historia antigua.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Consta solo en tapa blanda, con 384 páginas para lectura en papel. Ese formato pide un sitio tranquilo para seguir nombres y fechas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, como historia centrada en un lugar o publicación concreta. Jane Rogoyska se centra en el Hotel Lutetia y en París.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "03d33a4838721a3b",
+  "origen": "meta-web"
+}

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura breve de ciencia ficción en castellano, de 152 páginas, para una tarde. No encaja con quien prefiera novelas largas o historias fuera de la ciencia ficción.",
+      "texto": "Se orienta a lectores interesados en la ciencia ficción con una extensión media; no encaja con quien busque otros géneros ni un volumen largo. La edición de Grupo Editorial Círculo Rojo reúne 152 páginas en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda es el único formato disponible para El final, de Antonio Fidel Cruz Dueñas, con 152 páginas manejables para leer en casa o en trayectos cortos. Resulta práctica para anotar o prestar sin el peso de un volumen mayor. Si buscas lectura en el móvil, en Kindle o en audiolibro, esta edición de Grupo Editorial Círculo Rojo no ofrece esas alternativas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1984, coincide en el marco de la ciencia ficción, pero cambia la autoría a Antonio Fidel Cruz Dueñas y reduce la extensión a 152 páginas. Con 2.350, ¡El año del contacto! comparte el mismo género, aunque difiere en planteamiento y firma.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de El final, de Antonio Fidel Cruz Dueñas, resulta ligera para llevar sus 152 páginas en el bolso o la mochila. Al haber un único formato disponible, la elección se reduce a esa edición en tapa blanda.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4de395c4bb72d692",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

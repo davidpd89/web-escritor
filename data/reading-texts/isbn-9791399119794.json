@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791399119794",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Immortalis (Gribaudo), de E. H. Vane, encaja con quien busca Fantasía con romance y aventuras en una novela larga de 528 páginas. Se aleja de quien quiere manual o lectura sin elementos fantásticos.",
+      "texto": "Encaja con lectores de fantasía y romance que buscan una novela extensa, de 528 páginas. Quien prefiera aventuras sin componente romántico o una lectura corta encontrará aquí otro tipo de propuesta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 528 páginas resisten mejor la relectura y funcionan como regalo; en Kindle se lleva entero en el móvil para leer por capítulos. Son los dos formatos disponibles para esta edición de Gribaudo.",
+      "texto": "Immortalis suma 528 páginas, así que la tapa dura de Gribaudo conviene para conservar la novela de fantasía y romance, prestarla y releerla sin castigar la cubierta. Kindle permite llevarla completa en el móvil y leer en ratos cortos sin cargar un tomo grueso. Para regalar a quien colecciona en papel, la tapa dura tiene más presencia; para viajar o leer en transporte, el formato digital es más práctico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte terreno romántico con A siete años de ti, pero este libro se sitúa en la fantasía y las aventuras. Academia selentia también sugiere un entorno de fantasía, con autoría distinta de E. H. Vane.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410391154",
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb57986c0c191a61",
+  "fuente_hash": "30f3e60073bf81cd",
   "origen": "meta-web"
 }

@@ -1,32 +1,46 @@
 {
   "id": "isbn-9791387896195",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro clásico en castellano y una lectura de 176 páginas firmada por Aristófanes; Las nubes (Textos Clásicos Gredos) se publica en tapa blanda por Gredos. No encaja con quien busque novela actual o ensayo contemporáneo.",
+      "texto": "Las nubes se dirige a lectores interesados en el teatro y el humor como formas literarias. La obra de Aristófanes reúne ambas vertientes en una edición de 176 páginas. Encaja menos con quienes buscan una novela narrativa convencional o una lectura centrada en la acción y las aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 176 páginas de la colección Textos Clásicos Gredos, cómoda para anotar intervenciones y llevar a clase. Al ser tapa blanda en castellano, resulta manejable para lectura seguida y para consulta puntual.",
+      "texto": "Las nubes se presenta en tapa blanda, con 176 páginas en castellano. La edición de Gredos permite leer la obra en papel y volver a sus pasajes durante el estudio o la lectura personal. Su extensión resulta manejable para transportarla y consultarla sin recurrir a un volumen de gran tamaño.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
+        "idioma",
         "editorial",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las nubes puede compararse con El sueño de una noche de verano: Edición con prólogo y notas por su pertenencia al teatro y su relación con el humor. Aristófanes y William Shakespeare representan autorías distintas dentro de la literatura dramática. Otra referencia es El manual de la buena esposa: 142 (VdB Teatro S.XXI), que comparte el formato teatral, aunque reúne una autoría colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387644901",
+        "isbn-9788410908109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "209f0b3627438719",
-  "origen": "meta-web"
+  "fuente_hash": "ffd479c3ecf8b515",
+  "origen": "copilot-web"
 }

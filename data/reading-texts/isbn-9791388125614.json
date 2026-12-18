@@ -1,39 +1,44 @@
 {
   "id": "isbn-9791388125614",
-  "familia": "no_ficcion",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia local y las curiosidades de Alicante. Su ámbito geográfico concreto responde a una búsqueda diferente de la de quien desea adquirir una visión general de la historia nacional o mundial.",
+      "texto": "Curiosidades en Alicante: 1 conecta con lectores de historia local interesados en el trabajo de Pascual Rosser Limiñana en Editorial ECU; el título lo identifica como el n.º 1. Quien prefiera novela o estudios centrados en otros países encontrará propuestas más ajustadas en otras fichas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de 250 páginas en tapa blanda ofrece un soporte manejable para alternar la lectura en casa con los desplazamientos. También permite marcar pasajes de interés personal y recuperarlos mediante anotaciones o separadores.",
+      "texto": "La única presentación disponible es la tapa blanda de Editorial ECU, con 250 páginas cómodas para sostener durante la lectura en casa o de viaje. Quien busque tapa dura, Kindle o audiolibro no encontrará esas opciones en este título.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) el interés por la historia vinculada a un lugar concreto. El libro de Pascual Rosser Limiñana se ocupa de curiosidades alicantinas, mientras que el otro título delimita su contenido a documentación municipal de Vitoria.",
+      "texto": "A diferencia de 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, y de 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos), de Pablo Javier Davoli, Curiosidades en Alicante: 1 enfoca sus 250 páginas en el ámbito local alicantino. Comparte con ellos el interés divulgativo e histórico, pero desde la mirada de Pascual Rosser Limiñana en Editorial ECU.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788413195520"
+        "isbn-9791388375002",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "921a3205f0c990af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9c3f9e2d72558e43",
+  "origen": "gemini-web"
 }

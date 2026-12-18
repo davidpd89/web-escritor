@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer París mediante una aproximación visual a la ciudad. Su naturaleza de guía ilustrada responde a intereses turísticos y artísticos, más que a la búsqueda de una historia de ficción ambientada en sus calles.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para una guía ilustrada de 304 páginas. Es una presentación orientada tanto a la consulta doméstica de sus contenidos visuales como a la conservación del ejemplar o su entrega como regalo.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Coincide con Itálica (Arte y patrimonio) en el interés por conocer un lugar a través de su dimensión cultural. Marin Montagut presenta una guía ilustrada de París, mientras que Rosa García Perea aborda el patrimonio arqueológico mediante elementos como los mosaicos, las termas y los edificios antiguos.",
+      "texto": "Encaja con quien busca una guía ilustrada sobre París y un libro de viajes y arte para consultar por partes, con 304 páginas de Marin Montagut. Quien busque una novela o una guía solo práctica de itinerarios encontrará un enfoque más visual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura protege mejor un volumen ilustrado de 304 páginas que se consulta repetidamente o se regala. Al ser el único formato disponible, la lectura queda ligada al ejemplar en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitales de cine (Fuera de coleccion) también mira ciudades desde un ángulo cultural, aunque lo hace desde el cine y con varios autores. Siempre París: Guía ilustrada de una ciudad infinita se concentra en una sola ciudad y en el trabajo de Marin Montagut.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370205577"
+        "isbn-9788409762361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fee64ad8a262e276",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

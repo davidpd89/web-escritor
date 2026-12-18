@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Ensayo sobre Economía y empresa y Política y actualidad desde una lectura hacker-fanoniana. No encaja con quien busca aventura juvenil o guía de videojuegos.",
+      "texto": "Se dirige a lectores interesados en el ensayo crítico sobre economía, política y tecnología. Quien prefiera ficción, divulgación ligera o lecturas de evasión rápida no encajará con su propuesta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Colonialismo digital: Por una crítica hacker-fanoniana tiene 316 páginas y pide lectura con notas. La edición de Pleca Ediciones en castellano funciona para subrayado y trabajo en mesa.",
+      "texto": "La edición en tapa blanda de Pleca Ediciones, con 316 páginas, resulta práctica para estudio y consulta en mesa. No cuenta con versiones Kindle ni audiolibro para lectura móvil o escucha.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global, de Laleh Khalili, comparte el enfoque crítico sobre estructuras económicas, pero Deivison Faustino y Walter Lippold centran el ensayo en la dimensión digital. Con Artículos (1990-1999), de Robert Kurz, coincide en el registro ensayístico y difiere en la autoría y el marco temporal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788492026449",
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f086a8ac1813f77",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

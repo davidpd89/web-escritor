@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectoras y lectores de fantasía romántica en formato cómic que siguen historias de compromiso concertado con un duque slime. Quien no disfrute de la combinación de fantasía y romance en viñetas, o no lea a Mashimesa Emoto en este registro, no encontrará aquí su lectura.",
+      "texto": "Encaja con quien busca fantasía y romance en cómic, en un volumen de 164 páginas que el título identifica como el n.º 1. Quien prefiera solo texto narrativo encontrará aquí lectura gráfica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 164 páginas que se leen en una tarde y se guardan fácil en estantería. Esa edición de Sekai Editorial funciona para colección y para regalo entre lectoras de manga.",
+      "texto": "Un feliz compromiso entre el duque slime y la noble caída en desgracia Vol. 1, de Mashimesa Emoto, está en tapa blanda con 164 páginas. El papel permite hojear hacia atrás, revisar viñetas y guardar el inicio junto a entregas posteriores. Por extensión se transporta en mochila y se lee en sesiones cortas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Castillos en el mar, volumen 2, de Wendy Martin, por tratarse también de un volumen seriado en formato gráfico. Se diferencia en autoría y en su mezcla de fantasía y romance.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388034633"
       ]
     }
   ],

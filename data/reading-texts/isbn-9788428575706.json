@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien quiere tener La Santa Biblia (letra grande): (tela) de Varios autores en un volumen de consulta continua. Pertenece al ámbito de religión y espiritualidad, no al de novela histórica ni al de ensayo divulgativo.",
+      "texto": "Encaja con quien quiere leer La Santa Biblia en letra grande, en una edición en tela de 2016 páginas. No encaja con quien busque una edición breve o de bolsillo para llevar encima.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 2016 páginas con letra grande aguantan el uso diario y el apoyo en atril; es un volumen para tener fijo en casa. No figura edición en tapa blanda ni en Kindle entre los formatos disponibles.",
+      "texto": "En tapa dura, la edición en tela sostiene mejor un volumen de 2016 páginas para uso continuado en casa. La letra grande favorece la lectura prolongada frente a ediciones con letra pequeña.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El Corán por tratarse de un texto religioso central en otra tradición, frente a La Santa Biblia en letra grande y en tela, con 2016 páginas para lectura continuada. Se diferencia de El camino de la corresponsabilidad, que no se presenta como texto sagrado ni como edición de consulta diaria. La elección aquí pasa por tradición, letra grande y volumen de referencia, no por un ensayo breve sobre religión.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419797513",
+        "isbn-9788491050728"
       ]
     }
   ],

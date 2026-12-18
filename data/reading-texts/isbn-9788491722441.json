@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia local a fondo y sigue el trabajo de Aitor Pescador Medrano sobre Valtierra, con el enfoque de Historia de las corralizas de Valtierra: El compromiso de la memoria: 243 (Ensayo y Testimonio). Su extensión de 272 páginas exige interés por el detalle documental. No encaja con quien quiere síntesis general o ficción histórica.",
+      "texto": "Encaja con lectores adultos de historia interesados en Valtierra y en la memoria que anuncia el subtítulo. No encaja con quien busque ficción, porque Aitor Pescador Medrano lo presenta como historia en 272 páginas.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda; con 272 páginas, es un volumen manejable para consulta y lectura en mesa. La edición de Pamiela Argitaletxea en tapa blanda facilita llevarlo a archivo o biblioteca.",
+      "texto": "Solo consta la tapa blanda para Historia de las corralizas de Valtierra: El compromiso de la memoria: 243 (Ensayo y Testimonio), práctica para anotar nombres, marcar capítulos y consultar las 272 páginas de Aitor Pescador Medrano. No hay opción en pantalla ni en audio entre los formatos disponibles, por lo que la consulta se hace en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Francisco de Xabier: Nacimiento de un mito, muerte de una nación (ORREAGA), de Aitor Pescador Medrano, por compartir autoría. Se diferencia de Amorebieta-Etxano 1936-1945 en el lugar que nombra cada título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417713584",
+        "isbn-9788417713577",
+        "isbn-9788481363463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "978c6430fa991c02",
+  "fuente_hash": "7c0ee2077ce4f0f1",
   "origen": "meta-web"
 }

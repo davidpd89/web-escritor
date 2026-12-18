@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Semillero de Tierra, de Nigel Stubley, es un libro de 580 páginas en castellano para quien lee ciencia ficción extensa y quiere una historia con desarrollo largo. No encaja con quien busca lecturas breves o poesía, aunque la editorial lo incluya también en ensayo y relatos.",
+      "texto": "Encaja con lectores adultos de ciencia ficción que aceptan novelas largas, de 580 páginas, de Nigel Stubley. No encaja con quien busque una lectura breve o realista sin componente especulativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 580 páginas, un volumen grueso que pesa en mano y pide lectura en casa. Al estar solo en ese formato no hay alternativa en Kindle para llevar entero en el móvil ni audiolibro para escuchar.",
+      "texto": "La edición de Lulu Press en tapa blanda es la única vía para leer las 580 páginas de Semillero de Tierra, un volumen de ciencia ficción que conviene leer apoyado y por tramos para no forzar el lomo. La cubierta flexible aligera algo el conjunto frente a una tapa dura, pero sigue siendo un libro grueso para llevar a diario en la mochila. Sin edición digital, no se puede trasladar esa extensión al móvil ni ajustar la letra en pantalla.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984 por compartir el terreno de la ciencia ficción, aunque este título es de Nigel Stubley y alcanza 580 páginas. Frente a 2.350, ¡El año del contacto!, el enunciado no anuncia un año de contacto, sino un semillero ligado a la Tierra del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],

@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de revistas culturales que siguen arte y diseño, historia y guías y referencia. Espill 77, de Varios autores, consta de 149 páginas en tapa blanda y lo edita Universitat València, por lo que no encaja con quien busca novela o infantil.",
+      "texto": "Encaja con lectores de ensayo, arte y política que siguen una publicación numerada como Espill 77, en 149 páginas. No encaja con quien busque un libro monográfico sobre un solo tema cerrado.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 149 páginas manejables para lectura por artículos y consulta. La edición en castellano de Universitat València se archiva bien junto a otros números de la colección.",
+      "texto": "La tapa blanda de Universitat València encaja con un número de 149 páginas para leer, subrayar y archivar junto a otras entregas de Espill sin ocupar como un volumen rígido. Su extensión permite terminarlo en varias sesiones y volver a artículos concretos de ensayo, arte o política. Es el formato disponible para esta entrega, sin tapa dura de coleccionista ni versión en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Moda. Conceptos, diseñadores y estilos, de Varios autores, comparte autoría colectiva y el foco en arte y diseño, pero aborda moda en lugar de los contenidos de Espill 77. Díalogos de escultura ibérica: El Musée du Louvre en el Museo Arqueológico Nacional, de Varios autores, también es de Varios autores y en tapa blanda, pero se centra en escultura ibérica, mientras este número reúne temas variados.",
+      "texto": "Se compara con El cuidado fragmentado: Familias, espacios, desigualdades sociales y políticas públicas (Serie General Universitaria) por el terreno del ensayo social. La diferencia es que aquel es un libro temático y este es el número 77 de Espill.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
+        "titulo",
         "categorias",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023323",
-        "isbn-9788480036818"
+        "isbn-9791387639327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "165062ab84df1dd3",
+  "fuente_hash": "33c980d513b5145d",
   "origen": "meta-web"
 }

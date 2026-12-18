@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica firmada por Miguel Angel Felipe en castellano. No encaja con quien evita la narración centrada en un periodo histórico concreto y prefiere otros géneros.",
+      "texto": "Encaja con lectores adultos de novela histórica de Miguel Angel Felipe que aceptan un título breve y enigmático como 6:01. Sus 222 páginas dan una novela de extensión media, para varias sesiones sin llegar a un tomo muy largo. No encaja con quien busca un relato muy breve ni con quien prefiere poesía o ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda entre los formatos disponibles, en edición de Lulu.com en castellano. Con 222 páginas y publicación del 2021-07-06, la rústica resulta manejable para llevar, subrayar y prestar. Al no haber tapa dura, Kindle ni audiolibro, no hay alternativa en digital ni en cartoné para este título.",
+      "texto": "La edición disponible es en tapa blanda, manejable para leer en casa o en transporte y para marcar páginas. Con 222 páginas no resulta especialmente voluminoso y cabe en una bolsa mediana. Para regalo es un ejemplar sencillo; si se va a leer en trayectos diarios, su peso es menor que el de una tapa dura.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1898-El padre ausente por el peso de una referencia temporal en el título. Frente a 257: Camino a la Inmortalidad, este libro se titula solo 6:01 y se clasifica como novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9798951264879"
       ]
     }
   ],

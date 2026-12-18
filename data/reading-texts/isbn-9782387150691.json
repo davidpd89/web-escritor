@@ -1,10 +1,10 @@
 {
   "id": "isbn-9782387150691",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el modernismo, la fotografía y el patrimonio artístico vinculado a los viajes. Su planteamiento temático encaja menos con quienes buscan una novela o una lectura centrada en personajes.",
+      "texto": "Modernismo Secreto encaja con lectores que relacionan los viajes con el interés por el patrimonio artístico y el modernismo. Se ajusta menos a quienes buscan una lectura de ficción o prefieren libros de viajes desvinculados del arte y el diseño.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,16 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 288 páginas durante las consultas repetidas y facilita su conservación como volumen de colección. Es un formato orientado a la consulta doméstica y al regalo, frente a la comodidad de transportar una edición ligera.",
+      "texto": "Modernismo Secreto cuenta con una edición en tapa dura de 288 páginas en castellano. Las cubiertas rígidas favorecen su conservación como libro de consulta sobre viajes y arte, especialmente si se utiliza para preparar futuras visitas o como ejemplar de biblioteca personal.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "150 casas imprescindibles (VIAJES) comparte con Modernismo Secreto el interés por los viajes vinculados al entorno construido. Jacinthe Gigou y Thijs Demeulemeester centran su título en una selección de viviendas, mientras Phil Lewis delimita su propuesta alrededor del modernismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419043641"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40e889e48ad36e0e",
+  "fuente_hash": "e412a4a022114dd6",
   "origen": "chatgpt-web"
 }

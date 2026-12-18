@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan biografías breves para el tiempo libre y prefieren un libro manejable de 192 páginas. Campeones sin corona, de Akiba Rubinstein, se sitúa en Biografías y memorias y en ocio. Quien busque una obra extensa o de otro tema puede no encontrar aquí lo que espera.",
+      "texto": "Conecta con lectores atraídos por Biografías y memorias y por Ocio y aficiones de Akiba Rubinstein en 192 páginas. Quien busque ficción o un manual ajeno al recorrido vital y recreativo quedará fuera de su propuesta. La edición en castellano mantiene un alcance acotado.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevarlo y leerlo en ratos sueltos. Sus 192 páginas lo hacen fácil de terminar sin dedicarle muchas sesiones. La edición es de Editorial la Casa del Ajedrez y salió el 2026-11-19.",
+      "texto": "Disponible en tapa blanda de Editorial la Casa del Ajedrez, un formato manejable para sus 192 páginas. Sirve tanto para lectura pausada en casa como para regalar a aficionados al tema. No dispone de edición Kindle ni audiolibro en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 366 futbolistas de todos los tiempos que han hecho historia, de Alfredo Relaño, planteado como repertorio deportivo, Campeones sin corona se apoya en la figura de Akiba Rubinstein. Coincide con Antihéroes Olímpicos (DIVULGACION), de Cris Broquetas, Paula Blumen en el interés por trayectorias deportivas, con otra autoría y extensión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081947",
+        "isbn-9788467941517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2341ddcae5e55876",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,34 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en formato revista, con relatos de ciencia ficción escritos por distintas voces como las de Ari Pérez o Andrea Chapela. Quien espera una novela larga de un solo autor no lo encontrará aquí, porque Rocambolesca 04 (Revista Rocambolesca) funciona por piezas breves.",
+      "texto": "Encaja con quien busca relatos breves de ciencia ficción en español reunidos en formato de revista. Quien prefiera una novela extensa con un solo arco narrativo encontrará aquí una estructura fragmentada. Las 159 páginas permiten leerlo en pocas sesiones.",
       "evidencias": [
         "categorias",
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Rocambolesca 04 (Revista Rocambolesca) reúne piezas breves que la editorial sitúa en narrativa contemporánea, relatos y ciencia ficción. Con 159 páginas y firmas como Ari Pérez, Alicia Mares o Andrea Chapela, propone una lectura fragmentada propia de revista.",
+      "texto": "Propone una lectura coral de relatos enmarcados en la ciencia ficción, con diez firmas como Ari Pérez, Alicia Mares y Andrea Chapela. La publicación fechada el 2025-04-01 reúne piezas independientes bajo el sello Independently Published. Su extensión de 159 páginas favorece la lectura salteada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 159 páginas se manejan bien para subrayar y prestar entre lectores de la revista. En Kindle, esa misma extensión se lleva entera en el móvil y permite retomar cada relato por separado.",
+      "texto": "En tapa blanda ofrece una edición física de 159 páginas firmada por Independently Published. El formato Kindle resulta práctico para llevar el número en el móvil o lector electrónico y consultar relatos en desplazamientos. La elección depende de si se prioriza el objeto impreso o la portabilidad digital.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría parcial con Todos los fines del mundo, de Andrea Chapela, y con Todos los fines del mundo / All the Ends of the World, de Andrea Chapela. Mientras esos títulos se centran en la voz de una sola autora, Rocambolesca 04 (Revista Rocambolesca) reparte el volumen entre diez firmas. También se aproxima a Adviento Fantástico 2025, de Ana Saiz, David Fernández Vaamonde por su enfoque colectivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439746232",
+        "isbn-9786073857451",
+        "isbn-9798298825436",
+        "isbn-9798177460734"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b1aec850ff7cc66",
-  "origen": "meta-web"
+  "fuente_hash": "f017a562fa0c2992",
+  "origen": "gemini-web"
 }

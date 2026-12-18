@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano ciencia ficción contenida de Roberto Lamuño y prefiere una lectura que se resuelve en pocas sentadas. No encaja con quien quiere un ensayo o una saga extensa, porque son 204 páginas en tapa blanda de Baliza Editorial.",
+      "texto": "A lo largo de 204 páginas, el título de Roberto Lamuño encaja con seguidores de la ciencia ficción que buscan una extensión manejable; no resulta adecuado para quien busque no ficción o manuales prácticos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, DEVALIA: Ha sido un largo viaje, de Roberto Lamuño, ofrece sus 204 páginas en un formato ligero que se lleva y se presta fácil. En Kindle se lee entero en el móvil y permite llevar el texto de Baliza Editorial sin añadir peso.",
+      "texto": "Tapa blanda de Baliza Editorial ofrece un ejemplar físico ligero de 204 páginas fácil de transportar; Kindle resulta práctica para leer en el móvil o en viaje. No dispone de edición en audiolibro.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, comparte el ámbito de la ciencia ficción pero difiere en época, autoría y longitud. Con 1984, de George Orwell, mantiene el vínculo genérico sin coincidir en enfoque ni extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789871129492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "62b6ac3121e26f6f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

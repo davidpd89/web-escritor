@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sí de las niñas (Penguin Clásicos), de Leandro Fernández de Moratín, encaja con quien quiere leer teatro clásico en castellano. Con 160 páginas, es lectura breve; quien busque novela extensa o ciencia ficción no lo encontrará aquí.",
+      "texto": "El sí de las niñas, de Leandro Fernández de Moratín, encaja con lectores de teatro que quieren una obra completa en 160 páginas, útil para leerla seguida o por actos. No encaja con quien prefiere novela narrada en prosa continua o una historia larga. También sirve si buscas un texto breve para clase o club de lectura.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,23 +13,28 @@
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany, Juan Mayorga, El sí de las niñas (Penguin Clásicos) comparte la etiqueta de teatro, pero es de Leandro Fernández de Moratín y tiene 160 páginas frente a una creación colectiva actual. Con Abre el ojo: 312 (Teatro), de Francisco de Rojas Zorrilla, coincide en clásico teatral en castellano y se diferencia en época y autor.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda funciona como libro de bolsillo para leer o llevar a clase. En Kindle ocupa poco espacio y permite consultar el texto en el móvil.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Abre el ojo: 312 (Teatro), de Francisco de Rojas Zorrilla, por tratarse también de teatro. Se diferencia en autoría, aquí Leandro Fernández de Moratín, y en sus 160 páginas.",
+      "evidencias": [
         "afines_catalogo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788410060739",
         "isbn-9788498162158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07644cd8a30cfab0",
+  "fuente_hash": "f55dad823fd27bc0",
   "origen": "meta-web"
 }

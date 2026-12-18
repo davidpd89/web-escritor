@@ -1,41 +1,47 @@
 {
   "id": "isbn-9791387749231",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que prefieren novelas de extensión amplia. Sus 448 páginas plantean una dedicación mayor que la requerida por un cuento breve o una narración fantástica de lectura rápida.",
+      "texto": "A solas con Madre apunta a lectores de fantasía que disfruten con libros extensos de 448 páginas firmados por Melissa Albert y publicados por Umbriel. Quien prefiera no ficción, historia o lecturas rápidas de pocas páginas no encontrará aquí lo que busca.",
       "evidencias": [
+        "titulo",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 448 páginas en un volumen de encuadernación flexible. Por su extensión, permite organizar la lectura en sesiones sucesivas y utilizar un marcapáginas para retomar el relato.",
+      "texto": "Umbriel edita A solas con Madre en tapa blanda, con 448 páginas pensadas para lectura pausada en papel y transporte razonable en el día a día. Al no ofrecerse en tapa dura ni en versión electrónica, la decisión pasa por hacerse con este ejemplar físico.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, comparte con la obra de Melissa Albert el ámbito de la ficción fantástica. Se diferencian en su planteamiento editorial, pues el título del primero identifica una entrega numerada, mientras que A solas con Madre (Umbriel narrativa) se presenta como una novela de 448 páginas.",
+      "texto": "Entre otros títulos de ficción fantástica, A solas con Madre se diferencia de A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, y de A donde te lleve el tiempo / Wherever Time Takes You, de Ana Lilia Cepeda. Frente al tono de saga mágica del primero o la edición bilingüe del segundo, el libro de Melissa Albert se publica en castellano por Umbriel como volumen independiente de 448 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
+        "idioma",
+        "editorial",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791399305517"
+        "isbn-9791399305517",
+        "isbn-9786073862240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2862611f2a39143a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "30ba74de0657d4bd",
+  "origen": "gemini-web"
 }

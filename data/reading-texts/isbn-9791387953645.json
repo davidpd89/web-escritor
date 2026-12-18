@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el trabajo de Ciruelo y busca un volumen de 160 páginas para hojear y conservar. No encaja con quien busca una novela con argumento, porque El Libro del Dragón (2ª Edición) se presenta como obra gráfica de autor.",
+      "texto": "Los dragones son el motivo central de El Libro del Dragón (2ª Edición), de Ciruelo. Por su temática y su clasificación editorial, se orienta a lectores interesados en estas criaturas fantásticas y en las publicaciones vinculadas al cómic y la novela gráfica. No responde a la búsqueda de un manual técnico ni de una obra centrada en asuntos cotidianos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien las 160 páginas en la estantería y en la relectura. Quien prefiera leer en el móvil o escuchar el libro no tiene aquí esa opción.",
+      "texto": "El Libro del Dragón (2ª Edición) cuenta con 160 páginas y una edición en tapa dura publicada por Moztros Producciones SL. Esta encuadernación permite conservarlo como volumen físico de consulta y colocarlo en una biblioteca dedicada al arte fantástico. La segunda edición mantiene el formato de libro impreso en castellano.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El interés por la creación visual relaciona El Libro del Dragón (2ª Edición), de Ciruelo, con 100 historias breves sobre diseño, de Cristóbal Páez. El primero concentra su temática en los dragones y aparece vinculado al cómic y la novela gráfica; el segundo plantea historias sobre diseño. La elección depende de si interesa una temática fantástica concreta o una aproximación más amplia al diseño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ea43338585248f11",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

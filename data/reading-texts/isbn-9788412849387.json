@@ -4,46 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la teoría económica, las desigualdades del desarrollo capitalista y sus implicaciones políticas. Su orientación crítica se aleja de los libros destinados a gestionar las finanzas personales o aprender técnicas de administración empresarial.",
+      "texto": "Encaja con lectores adultos interesados en la crítica de la economía política y en el desarrollo desigual del capitalismo. Quien busque una novela o una introducción breve a la economía encontrará aquí un volumen colectivo de 290 páginas con nueve autores.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de análisis económico mediante ensayos de autoría colectiva. El desarrollo desigual del capitalismo constituye el asunto central, abordado desde la crítica de la economía política en lugar de mediante una trama narrativa.",
+      "texto": "Propone una lectura de ensayos, no una narración seguida. El subtítulo sitúa el enfoque en la crítica de la economía política y la autoría repartida entre Xabier Arrizabalo Montoro, Fahd Boundi Chraki y otros siete firmantes marca ese carácter colectivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra los ensayos en 290 páginas. El soporte físico facilita marcar argumentos, anotar conceptos económicos y recuperar pasajes concretos al contrastar las aportaciones de los distintos autores.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El Capital de Marx: breve historia de una larga controversia (ECONOMISTA) comparte la atención a la teoría económica y la participación de Fahd Boundi Chraki. Ese libro se concentra en la controversia alrededor de una obra económica concreta, mientras que el volumen colectivo examina las desigualdades del desarrollo capitalista.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa blanda, en la edición de Ecobook - Editorial del Economista. Con 290 páginas, ese formato se maneja bien para subrayar, consultar capítulos sueltos y llevarlo en la mochila.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El Capital de Marx: breve historia de una larga controversia, de Fahd Boundi Chraki, también presente entre los autores de este volumen. Frente a ese título centrado en una obra de Marx, este reúne ensayos de varios autores sobre el capitalismo; Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), de Miguel Anxo Bastos Boubeta, aborda en cambio el pensamiento anarcocapitalista.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399202724"
+        "isbn-9791399202724",
+        "isbn-9791388182457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fdcc615527e2af1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "594790ee5394f8c0",
+  "origen": "meta-web"
 }

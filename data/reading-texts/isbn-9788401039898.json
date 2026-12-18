@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Biografías y memorias y Ensayo sobre el franquismo y la Iglesia. No encaja con quien busca ficción juvenil del propio Martín Vigil ni con quien evita relatos con abuso a menores.",
+      "texto": "Encaja con lectores adultos interesados en la historia cultural del franquismo y la transición desde una perspectiva crítica y documental. No es apto para público infantil ni para quien busque un acercamiento amable o hagiográfico a la figura retratada.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la trayectoria de José Luis Martín Vigil, autor muy leído en los sesenta y setenta, sacerdote, con piso en Madrid y velero, y las acusaciones que marcaron su salida de la Compañía de Jesús. El libro de Miguel Fernández reconstruye esa figura contradictoria y el contexto social que recibió denuncias y no actuó.",
+      "texto": "Examina el contraste entre la popularidad editorial de José Luis Martín Vigil y las denuncias de pederastia y encubrimiento institucional. Miguel Fernández sitúa el caso en el contexto de la Iglesia y la sociedad española.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 328 páginas aguantan bien la lectura prolongada y el préstamo. En Kindle, ese mismo volumen se lleva entero en el móvil para consultas rápidas.",
+      "texto": "En tapa blanda, sus 328 páginas de Plaza & Janés funcionan bien para lectura continua y consulta de notas en casa. En Kindle resulta práctico para llevar el volumen en el móvil o tablet y buscar pasajes con rapidez.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, la atención a perfiles fuera de lo común, pero se centra en un caso de investigación histórica y abusos. Frente a Arrugas [Español], de Paco Roca, abandona el registro gráfico para desarrollar un ensayo biográfico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387964719",
+        "isbn-9788496815391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c026a2aa9c9f3286",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

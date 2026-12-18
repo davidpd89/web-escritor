@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de aventuras como Santiago (Istoría), de Francisco Narla, y disfruta de un libro largo de 576 páginas para una lectura reposada. No encaja con quien evita la novela histórica o prefiere historias contemporáneas breves sin componente de aventuras.",
+      "texto": "Encaja con lectores de novela histórica y aventuras que buscan 576 páginas de Francisco Narla. No encaja con quien prefiere novelas breves o narrativa contemporánea sin marco histórico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 576 páginas de Santiago (Istoría) aguantan mejor la relectura y el préstamo y funciona como ejemplar de regalo. En Kindle, ese mismo texto de 576 páginas se lleva completo en el móvil y permite retomar la lectura fuera de casa.",
+      "texto": "En tapa dura, Santiago se conserva mejor con sus 576 páginas y resulta más apto para regalo o para guardarlo junto a otros libros de Francisco Narla en la estantería. En Kindle se lleva entero en el móvil o en el lector sin el peso del papel, una diferencia clara en una novela histórica larga que se lee en transporte, en la cama o de viaje. La elección depende del uso principal: objeto duradero para casa y relectura, o comodidad para avanzar capítulos en cualquier sitio sin cargar el volumen.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Suseia y a Ultreia en autor, Francisco Narla, y en el terreno de la novela histórica. Se diferencia de Estuche saga Compostela porque Santiago es un libro individual y no un estuche.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387714321",
+        "isbn-9791387714475",
+        "isbn-9791387714239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14316a4022f684d2",
+  "fuente_hash": "921508a9f34dc3c1",
   "origen": "meta-web"
 }

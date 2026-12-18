@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un cómic de humor con Mortadelo y Filemón de Francisco Ibáñez en una entrega corta de 48 páginas. Quien prefiera narración larga en prosa o humor sin dibujos encontrará aquí otro tipo de lectura.",
+      "texto": "Encaja con público infantil y seguidores del humor de Francisco Ibáñez en formato breve; encaja menos con quien prefiere novelas extensas o relatos ajenos al cómic. Reúne 48 páginas en el sello Magos del Humor de Bruguera.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, una opción que protege las 48 páginas en lecturas repetidas y en el préstamo entre niños. La edición de Bruguera se guarda bien en la estantería y se maneja con facilidad por su extensión breve.",
+      "texto": "La edición disponible en tapa dura ofrece 48 páginas compactas, adecuadas para una lectura rápida o para conservar en estantería. Publicada por Bruguera en castellano el 2026-05-19, no cuenta con edición Kindle ni audiolibro en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en autoría y registro cómico con Mi primer 13, Rue del Percebe: ¡Con más de 60 historietas para partirse de risa!, de Francisco Ibáñez: Mi primer 13, Rue del Percebe: ¡Con más de 60 historietas para partirse de risa!, de Francisco Ibáñez. y con Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166), de Francisco Ibáñez: Mortadelo y Filemón. Se distinguen en la extensión y estructura, con 48 páginas en Mortadelo y Filemón. ¡Miseria, la bacteria! (Magos del Humor 172) frente a recopilaciones de mayor amplitud o tramas de distinto número.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431776",
+        "isbn-9788402431998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0d98cc3411d8587",
-  "origen": "meta-web"
+  "fuente_hash": "c16bb99b2bce66d5",
+  "origen": "gemini-web"
 }

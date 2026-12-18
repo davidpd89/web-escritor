@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue al Comisario Montalbano y busca misterio en libro de bolsillo de 224 páginas. No encaja con quien quiere empezar la saga sin orden previo ni con quien evita las series policiacas italianas.",
+      "texto": "Encaja con lectores adultos de misterio y thriller de Andrea Camilleri. El título lo identifica como el n.º 8 de Comisario Montalbano, así que no encaja igual con quien quiera empezar la serie desde el principio.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda y en Kindle, como libro de bolsillo de Penguin Bolsillo de 224 páginas en castellano. La blanda pesa poco y cabe en un bolsillo lateral para llevar el Comisario Montalbano 8 a diario; el Kindle guarda marcas y permite ajustar letra para leer de noche. El título lo identifica como el n.º 8, útil para seguir orden en ambos soportes.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma",
+        "autores",
         "titulo"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 224 páginas forman un libro de bolsillo para llevar y leer por capítulos. En Kindle, el mismo caso se lee en el móvil sin cargar el ejemplar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El perro de terracota (Comisario Montalbano 2) (Best Seller | Ficción), ambos son de Andrea Camilleri con el mismo comisario, pero el título lo identifica como el n.º 8 y el otro como el n.º 2. Respecto a Juego de espejos (Comisario Montalbano 22), comparten autor y serie, con 22 entregas de diferencia en la numeración.",
+      "texto": "Se compara con La excursión a Tindari (Comisario Montalbano 7), de Andrea Camilleri, por precederlo en la misma serie numerada. Se diferencia de El traje gris, también de Andrea Camilleri, porque El olor de la noche (Comisario Montalbano 8) (Best Seller | Ficción) pertenece a esa secuencia del comisario.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418173295",
-        "isbn-9788498385762"
+        "isbn-9791388428067",
+        "isbn-9788478886685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e54d0aadac09f06",
+  "fuente_hash": "72b472570b1313a5",
   "origen": "meta-web"
 }

@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo (Novela) una historia de misterio de 320 páginas de Kim Jiyun. No encaja con quien quiere ensayo o manual, porque la obra se encuadra en Misterio y thriller y narrativa contemporánea.",
+      "texto": "Conecta con seguidores del misterio y el thriller en castellano que busquen una novela de Kim Jiyun en Booket. No encaja con quien priorice ensayo o divulgación, dado su planteamiento de 320 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo solo consta en Tapa blanda, en libro de bolsillo con 320 páginas según la edición de Booket. El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo (Novela) de Kim Jiyun es una novela de 320 páginas que en rústica cabe en bolso y no abulta. Ese formato de Booket permite abrirlo con una mano y marcar páginas sin dañar el lomo.",
+      "texto": "Solo aparece en tapa blanda, en una edición de libro de bolsillo de Booket con 320 páginas. Su tamaño compacto favorece el trayecto diario y la lectura ligera, sin opciones de tapa dura, Kindle o audiolibro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y planteamiento con El misterio de las recetas de la señora Jeong: El bestseller coreano que ha cautivado a lectores de todo el mundo, de Kim Jiyun: El misterio de las recetas de la señora Jeong: El bestseller coreano que ha cautivado a lectores de todo el mundo, de Kim Jiyun. Se diferencian en el eje de cada historia: la lavandería de Yeonnam-dong frente a las recetas de la señora Jeong.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325512",
+        "isbn-9786073948166"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6cfd2254a7d7c788",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

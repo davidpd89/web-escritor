@@ -1,44 +1,42 @@
 {
   "id": "isbn-9791388356179",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía que siguen la Colección Valparaíso de Poesía y la voz de José Sarria. Con 108 páginas, Inventar la alegría: 620 (Colección Valparaíso de Poesía) no es narrativa larga ni antología coral, sino un poemario de autor.",
+      "texto": "Está dirigido a lectores adultos aficionados a la poesía contemporánea que prefieren un volumen conciso de 108 páginas. No es la opción para quien busca novela, ensayo extenso o lectura infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda, con 108 páginas en la edición de Valparaíso Ediciones. Ese formato cabe en la mano, aguanta bien la relectura de poemas sueltos y se guarda sin ocupar mucho en la estantería.",
+      "texto": "Inventar la alegría: 620 solo aparece en tapa blanda, con 108 páginas editadas por Valparaíso Ediciones. Resulta un ejemplar ligero, práctico para llevar encima y leer sin prisas en cualquier momento.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de 100 poemas para matar el tiempo, de Manuel Vivanco, que se plantea como antología amplia, Inventar la alegría: 620 (Colección Valparaíso de Poesía) es obra unitaria de José Sarria. Con (B)andadas, de David Rejas Plazas, comparte el hecho de ser poesía actual en tapa blanda, pero con distinta autoría y propuesta.",
+      "texto": "Comparte la forma poética breve con 100 poemas para matar el tiempo, de Manuel Vivanco, y con 12 sones para 12 poetas, de Anthony Geist y Paco Díez. La diferencia principal está en la autoría individual de José Sarria y en la propuesta específica de Inventar la alegría: 620 frente a antologías colectivas o poemarios de otros creadores.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e5e68960235c3f7",
-  "origen": "meta-web"
+  "fuente_hash": "39d5a8f5ec7e37d5",
+  "origen": "gemini-web"
 }

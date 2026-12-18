@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las biografías medievales y la historia eclesiástica. El estudio del obispo Berenguer de Palou II ofrece una perspectiva centrada en una figura histórica concreta, frente a quienes buscan una introducción general a la historia medieval.",
+      "texto": "Encaja con lectores de historia medieval interesados en un obispo de Barcelona entre 1197 y 1241, como indica el título. Sus 336 páginas no encajan con una lectura divulgativa breve ni con ficción histórica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 336 páginas en castellano. El soporte impreso permite marcar referencias cronológicas, anotar nombres y recuperar pasajes concretos durante la consulta de esta biografía histórica.",
+      "texto": "Mitra y loriga: El obispo de Barcelona Berenguer de Palou II (c. 1197-1241): 4 (Tempus) consta solo en tapa blanda, sin edición digital para consultar en pantalla. Con 336 páginas de historia, es un volumen para leer con calma, marcar pasajes y volver a nombres y fechas del periodo que anuncia el título. Para llevarlo a diario resulta menos ligero que un ensayo breve, así que encaja mejor como lectura de mesa.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El Cardenal Antonio Despuig y Dameto (1745-1813): Patronazgo y Clientela: 30, de Alberto Juan Felani Pintos, por ocuparse también de un eclesiástico con poder. Mitra y loriga: El obispo de Barcelona Berenguer de Palou II (c. 1197-1241): 4 (Tempus) se diferencia por el periodo medieval que marca su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399124927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "98edbe86e37062d0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

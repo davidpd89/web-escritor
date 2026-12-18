@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de Andy Weir y Sarah Andersen y busca historias cortas de fantasía y aventuras en cómic, con 128 páginas de lectura rápida. Menos afín a quien espera novela extensa de ciencia ficción o ensayo.",
+      "texto": "Fantasía, juvenil, aventuras y cómic y novela gráfica se combinan en Érase una vez y otras mentiras, de Andy Weir y Sarah Andersen. Cómic y fantasía juvenil lo alejan de quien busca una novela adulta en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 128 páginas de Érase una vez y otras mentiras (Montena) funcionan para llevar, prestar y regalar. En Kindle, el mismo contenido se lleva entero en el móvil para lecturas intercaladas.",
+      "texto": "Tapa blanda recoge sus 128 páginas en papel, formato habitual para ver las viñetas a página completa. Kindle permite llevarlo en pantalla, con lectura condicionada por el tamaño del dispositivo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andy Weir firma también El marciano (Best Seller | Ficción), sin Sarah Andersen en la autoría indicada. Érase una vez y otras mentiras suma a Sarah Andersen y se presenta como cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413143781"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca03d06c8b073651",
+  "fuente_hash": "3f11890c89281d90",
   "origen": "meta-web"
 }

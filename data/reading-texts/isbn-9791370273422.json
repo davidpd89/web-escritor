@@ -1,41 +1,41 @@
 {
   "id": "isbn-9791370273422",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan trabajar la huella de carbono de producto y organización, con 298 páginas de contenido aplicado. No encaja con quien busque una lectura divulgativa breve o una novela.",
+      "texto": "Encaja con lectores adultos que cursan formación técnica o trabajan con la huella de carbono de producto y organización. Queda lejos de quien busca narrativa de ficción o una lectura de entretenimiento.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 298 páginas en castellano de la edición de IC Editorial se consultan con facilidad y se transportan al trabajo o al aula. Es la única presentación disponible, así que la decisión es usarlo como volumen de consulta en papel.",
+      "texto": "Disponible únicamente en tapa blanda, la edición de IC Editorial reúne 298 páginas en castellano. Este formato permite subrayar, tomar notas y consultar con comodidad un volumen de extensión media.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 razones para recomendar Donna Plus Menocífuga, Huella de carbono de producto y organización SEAG01 aborda la huella de carbono de producto y organización en lugar de recomendaciones sobre un producto concreto. Su enfoque es técnico y aplicado, con 298 páginas para trabajar el tema con detalle.",
+      "texto": "Huella de carbono de producto y organización. SEAG01 comparte autoría con Begoña Martínez Escudier en SEA_A_1697_04. Identificación y gestión de los residuos generados. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos y en SEA_A_1697_03. Cumplimentación del certificado de servicio de biocidas. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos. Se diferencian en el objeto técnico: medición de huella de carbono frente a gestión de residuos y certificados en servicios de biocidas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419461520"
+        "isbn-9791370274825",
+        "isbn-9791370275655"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27886fc19b84c8e6",
-  "origen": "meta-web"
+  "fuente_hash": "9ea5843e709401f9",
+  "origen": "gemini-web"
 }

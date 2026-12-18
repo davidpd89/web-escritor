@@ -4,52 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo funcionan las cosas: De las palancas al láser, de los molinos de viento al wifi: una guía visual sobre el funcionamiento de todo lo que nos rodea. (Ciencia y naturaleza), de David Macaulay, encaja con quien busca una guía visual de ciencia y naturaleza. No encaja con quien no quiera un libro de consulta con 408 páginas centrado en mecanismos.",
+      "texto": "Está dirigido a lectores interesados en comprender cómo funcionan los mecanismos y las tecnologías de uso cotidiano mediante explicaciones visuales. David Macaulay aborda desde las palancas y los molinos de viento hasta el láser y el wifi. Por su enfoque técnico, encaja menos con quien busca una lectura centrada exclusivamente en la naturaleza o en la historia de la ciencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 408 páginas resisten el uso como libro de consulta en casa. Es el único formato disponible en esta edición de Folioscopio, pensado para abrirlo en mesa y ver ilustraciones a doble página.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Atlas de aves nidificantes de la Comarca de Pamplona = Iruñerriko hegazti habiagileen atlasa, de Xabier Esparza, Maite Laso, Olatz Aizpurua, Luis M. Carrascal, Javier Rodríguez-Pérez, Juan Arizaga, también es atlas y guía, pero de ornitología local. El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual), de DK, comparte el enfoque visual sobre máquinas, centrado en aviación y no en principios generales.",
-      "evidencias": [
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788410192508",
-        "isbn-9780241837696"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "David Macaulay aborda el funcionamiento de mecanismos y tecnologías de distintas épocas mediante una guía visual. El recorrido anunciado va de las palancas y los molinos de viento al láser y el wifi, conectando principios mecánicos con aplicaciones tecnológicas. Sus 408 páginas reúnen estas cuestiones en un volumen de divulgación científica.",
+      "texto": "Explica el funcionamiento de mecanismos, máquinas y tecnologías mediante un enfoque visual. El recorrido abarca principios mecánicos, representados por las palancas y los molinos de viento, y aplicaciones tecnológicas como el láser y el wifi. Sus 408 páginas reúnen estos contenidos en una obra de divulgación científica orientada a comprender cómo funcionan las cosas.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "categorias"
       ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Folioscopio se presenta en tapa dura y tiene 408 páginas. Es un volumen físico para consultar las explicaciones visuales de mecanismos y tecnologías, con una encuadernación rígida adecuada para mantenerlo como libro de referencia. Su extensión permite abordar distintos dispositivos y principios de funcionamiento dentro de una misma obra.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual) comparte el enfoque visual sobre tecnología, pero se concentra en la aviación y su evolución histórica. La obra de David Macaulay amplía el campo a mecanismos y tecnologías de distintos ámbitos. Frente a Enciclopedia del océano, de Camilla de la Bédoyère, cambia el estudio de un entorno natural por la explicación del funcionamiento de objetos y dispositivos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241837696",
+        "isbn-9788410553903"
+      ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "508ab27cf9a2d40c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

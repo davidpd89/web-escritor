@@ -4,52 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores muy pequeños que empiezan con libros de 10 páginas y con la serie de aventuras que brilla en la oscuridad; Susaeta Ediciones lo firma como libro de cartón. No encaja con quien busca una novela juvenil extensa o un texto con capítulos largos.",
+      "texto": "Soy un hámster (Brilla en la oscuridad) está dirigido al público infantil y se centra en un animal doméstico. Sus 10 páginas de cartón ofrecen una lectura breve para quienes muestran interés por los animales. No responde a quien busca una novela juvenil extensa o una narración dirigida a adultos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias",
-        "autores",
-        "formato_edicion"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como libro de cartón de 10 páginas y se juega con el efecto del título Soy un hámster (Brilla en la oscuridad). Tras exponerlo a la luz, se apaga la luz para ver qué partes brillan y señalar al hámster.",
+      "texto": "Soy un hámster (Brilla en la oscuridad) se utiliza como libro de lectura y exploración de páginas de cartón. El título introduce al hámster como protagonista y hace referencia a la oscuridad, mientras que sus 10 páginas permiten recorrerlo en una sesión breve. Puede compartirse con un adulto o manipularse durante la lectura infantil.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura como libro de cartón de Susaeta Ediciones. Con 10 páginas, aguanta la manipulación diaria, se limpia fácil y queda estable en la estantería baja para alcanzarlo sin ayuda.",
+      "texto": "Soy un hámster (Brilla en la oscuridad) está disponible en tapa dura, en una edición de cartón de Susaeta Ediciones. Sus 10 páginas forman un libro físico de extensión reducida, manejable para sesiones cortas de lectura infantil. Es una opción para quien prefiere pasar páginas y compartir el libro en lugar de leer en una pantalla.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Soy un zorro (Brilla en la oscuridad) porque ambos son de Susaeta Ediciones en libro de cartón que brilla en la oscuridad. Se diferencia de Susaeta - Unicornios (Cuentos de 5 minutos) porque este plantea cuentos de 5 minutos, mientras Soy un hámster (Brilla en la oscuridad) es un libro de cartón de 10 páginas para mirar y tocar.",
+      "texto": "Soy un hámster (Brilla en la oscuridad) comparte el interés por los animales con Aletas, patas y garras (Huellas), ambos de Susaeta Ediciones. El primero se centra en un hámster y alude a la oscuridad desde el título, mientras que el segundo plantea una temática animal más amplia. También puede compararse con Animales, que contiene seis cuentos ilustrados con animales protagonistas.",
       "evidencias": [
         "titulo",
         "autores",
-        "formato_edicion",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370342944",
-        "isbn-9791370341596"
+        "isbn-9791370343859",
+        "isbn-9791370341589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03ff3a83c1b2338e",
-  "origen": "meta-web"
+  "fuente_hash": "701eb8a85ac7f191",
+  "origen": "copilot-web"
 }

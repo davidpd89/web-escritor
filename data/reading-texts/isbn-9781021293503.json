@@ -1,30 +1,38 @@
 {
   "id": "isbn-9781021293503",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la devoción a S. Joseph y en los discursos religiosos sobre las virtudes de los santos. Su orientación espiritual y su extensión de 534 páginas lo distinguen de una biografía breve o de un estudio histórico general.",
+      "texto": "Encaja con lectores adultos de devoción que buscan discursos sobre las virtudes y privilegios de S. Joseph para inspirar devoción y amor a este santo. El título lo dirige a todo el mundo, pero su centro es muy concreto y repetido a lo largo de los discursos. No encaja con quien busca un tratado general de espiritualidad o una biografía sin ese enfoque devocional.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press está publicada en tapa blanda y suma 534 páginas en castellano. El formato impreso permite avanzar por los distintos discursos y regresar a los pasajes dedicados a cada virtud o privilegio.",
+      "texto": "La edición en Tapa blanda suma 534 páginas de discursos, así que funciona mejor como libro de casa que como lectura para llevar. En papel se puede elegir un discurso, marcarlo y volver a él en otra ocasión sin perder el sitio. Su grosor aconseja leerlo apoyado y por partes, no de una sentada.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley dentro de la lectura religiosa. La diferencia es el objeto: este reúne discursos sobre S. Joseph para inspirar devoción.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6548237860c0dc6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "caf8509b2fd8ed9b",
+  "origen": "meta-web"
 }

@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo, historia y divulgación científica interesados en la tuberculosis y en su recorrido como infección. No encaja con quien busque una novela de John Green, porque Todo es tuberculosis: La historia de la infección más mortal de la humanidad (Nube de Tinta) aborda ese tema en 208 páginas.",
+      "texto": "Todo es tuberculosis: La historia de la infección más mortal de la humanidad, de John Green, se dirige a lectores interesados en la historia de las enfermedades y la divulgación científica. Sus 208 páginas abordan un tema sanitario desde una perspectiva histórica. Encaja menos con quienes buscan una novela de ficción o una historia romántica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Nube de Tinta deja un volumen breve de 208 páginas para leer y subrayar en papel. El Kindle conviene si se prefiere llevarlo en el móvil y ajustar el tamaño de letra.",
+      "texto": "Todo es tuberculosis: La historia de la infección más mortal de la humanidad puede elegirse en tapa blanda o Kindle. La edición en papel de Nube de Tinta tiene 208 páginas y permite consultar el libro físicamente; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen. Ambas opciones corresponden a una obra de divulgación sobre la tuberculosis.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años, de Jared Diamond, por unir historia y enfermedad. Se diferencia de Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday), de John Green, porque aquí John Green escribe un ensayo y no una novela.",
+      "texto": "Todo es tuberculosis: La historia de la infección más mortal de la humanidad puede compararse con Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años, de Jared Diamond, por su interés en cuestiones históricas relacionadas con la enfermedad y la humanidad. El libro de John Green se concentra en la tuberculosis, mientras que el de Jared Diamond anuncia un recorrido histórico mucho más amplio. La diferencia principal está en la escala del tema tratado.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466395816",
         "isbn-9791388387692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "867196c9ad80526d",
-  "origen": "meta-web"
+  "fuente_hash": "a4f19864c829e2f1",
+  "origen": "copilot-web"
 }

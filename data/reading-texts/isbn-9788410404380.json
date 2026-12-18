@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía clásica y de literatura de viajes que quieren leer a Bashô Matsuo en castellano. No encaja con quien busca una guía actual de destinos o una novela con trama, porque Diario de un esqueleto a la intemperie (Clasicos satori) se mueve entre el dietario y el verso.",
+      "texto": "Conecta con quienes leen poesía y crónicas de viaje con voluntad contemplativa. Quien busque una novela de trama extensa o una guía práctica de rutas no partirá del registro habitual de Bashô Matsuo. En el catálogo aparece vinculado a poesía y viajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, en libro de tela, con 176 páginas que resisten el uso repetido y el subrayado. Ese formato conserva mejor el ejemplar en estantería y facilita la lectura pausada que pide un clásico.",
+      "texto": "El libro de tela de Satori Ediciones C.b., registrado en tapa dura con 176 páginas, prioriza el valor material, la conservación y el regalo. No resulta la alternativa más práctica si se busca lectura en el móvil o audiolibro, ausentes en la oferta disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La vuelta al mundo en 30 poemas (Literatura ilustrada), de Alicia Aradilla, comparte el cruce de viajes y poesía, pero Diario de un esqueleto a la intemperie (Clasicos satori) es obra de un solo autor clásico y no una antología ilustrada. Respecto a 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, no propone planes prácticos, sino un recorrido interior.",
+      "texto": "Frente a La vuelta al mundo en 30 poemas (Literatura ilustrada), de Alicia Aradilla, comparte el cruce entre verso y desplazamiento, aunque conserva la forma de diario de Bashô Matsuo. Con 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, coincide en la idea de viaje, pero se aleja del tono poético y de la autoría clásica.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dde563a8686ee8f1",
-  "origen": "meta-web"
+  "fuente_hash": "213ecca8d54be49e",
+  "origen": "gemini-web"
 }

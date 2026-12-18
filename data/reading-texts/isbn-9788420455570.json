@@ -4,21 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Correr el tupido velo (Hispánica), de Pilar Donoso, un libro de 464 páginas encuadrado en Biografías y memorias y Arte y diseño. No encaja con quien quiere ficción breve o manual técnico.",
+      "texto": "Encaja con lectores adultos interesados en biografías y memorias vinculadas también al arte y diseño. Sus 464 páginas piden una lectura pausada, por lo que no encaja con quien busca un texto breve o una novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda en la edición de Alfaguara, con 464 páginas que piden lectura en mesa y marca páginas. Al ser un único formato disponible, la elección es entre llevar ese ejemplar o esperar otras ediciones.",
+      "texto": "Está disponible en tapa blanda, un formato manejable para leer en casa o llevar en una bolsa. Con 464 páginas, conviene apoyarlo al leer durante sesiones largas para cuidar el lomo.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 10 lecciones en mi vida: Lo que de verdad importa, también centrado en una trayectoria personal contada en primera persona. Frente a ese título, Correr el tupido velo (Hispánica) se sitúa además en el terreno del arte y diseño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],

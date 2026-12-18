@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788411073899",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue la serie de misterio de Alan Parks y busca el título identificado como 4, con 416 páginas. Quien no haya leído los números anteriores puede preferir empezar antes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda se mantiene como libro de bolsillo para leer en papel. En Kindle, las 416 páginas se llevan en un dispositivo y se ajusta la lectura en pantalla sin cargar el ejemplar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa después de Bobby March vivirá para siempre: 3, también de Alan Parks, si se atiende a la numeración de los títulos. La diferencia principal entre ambos, a la vista del catálogo, es ese lugar consecutivo dentro de la secuencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411072236"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "de384b744be38066",
+  "origen": "meta-web"
+}

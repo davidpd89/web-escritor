@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia sobre la idea de nación a través de El honor de la Nación, de Carlos Martínez-Vara de Rey. No encaja con quien espera novela o ensayo de actualidad; es una obra de 336 páginas incluida en Historia.",
+      "texto": "Se dirige a lectores adultos interesados en la historia y en cuestiones relacionadas con el honor nacional, asunto que enuncia su título. Queda fuera de las preferencias de quienes buscan una narración de ficción o una lectura histórica de extensión reducida.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda; con 336 páginas, ofrece cuerpo para lectura prolongada y para prestar. No hay versión Kindle ni audiolibro recogida para este título en el catálogo.",
+      "texto": "La tapa blanda ofrece una edición en castellano de 336 páginas. Permite abordar la lectura histórica por sesiones y disponer de un ejemplar físico en el que realizar anotaciones, marcar pasajes o recuperar fragmentos durante consultas posteriores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, comparte el enfoque histórico, aunque aborda la trayectoria de una publicación. El honor de la Nación presenta desde su título una cuestión vinculada a la identidad nacional, frente al interés por la historia editorial del otro volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fc57847bb22f94ae",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

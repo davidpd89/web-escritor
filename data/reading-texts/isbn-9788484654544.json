@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca ensayo y filosofía en formato breve. Cultura o barbarie, de J.l. Rodriguez Garcia, Luis Beltran, tiene 217 páginas y entra en ese ámbito, por lo que no encaja con quien espera novela o manual práctico.",
+      "texto": "Encaja con quien lee ensayo y filosofía y se interesa por la tensión entre cultura y barbarie que plantea el título. No encaja con quien busca narrativa o una lectura ligera de divulgación, porque son 217 páginas de ensayo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Edición en Tapa blanda · Mira Editores, S.a., en castellano, con 217 páginas. Con esa extensión, la tapa blanda se lee en pocas sesiones y ocupa poco en estantería junto a otros ensayos. No aparece otra presentación distinta de la tapa blanda.",
+      "texto": "Solo consta en tapa blanda, con 217 páginas de ensayo y filosofía para leer con lápiz al lado. El papel facilita subrayar una tesis, doblar una esquina y volver a un argumento de Cultura o barbarie cuando se retoma días después. Quien busque buscar palabras al instante o llevarlo en el móvil no encontrará Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formato_edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) coincide en el encuadre de ensayo y filosofía, pero con autor y enfoque propios. Ante la libertad también se mueve en el mismo terreno reflexivo que Cultura o barbarie, y se diferencia por su autoría y planteamiento.",
+      "texto": "Se compara con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, por situarse también en el ensayo y la filosofía. Cultura o barbarie se diferencia porque está firmado por J.l. Rodriguez Garcia y Luis Beltran y plantea su tema como una alternativa entre cultura y barbarie.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791399263213",
-        "isbn-9788409942176"
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "579c7c722522a8e5",
+  "fuente_hash": "7509bf0e827dbb10",
   "origen": "meta-web"
 }

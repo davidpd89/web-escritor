@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Copra: Libro 2, de Michael Fiffe, encaja con lectores de cómic y novela gráfica que siguen una serie y quieren una lectura extensa. El título lo identifica como el Libro 2, así que quien empieza aquí se incorpora a una historia ya en marcha. No encaja con quien busca un primer volumen autoconclusivo o una lectura infantil breve.",
+      "texto": "Encaja con lectores de cómic y novela gráfica de aventuras y ciencia ficción que sigan a Michael Fiffe. El título lo identifica como el n.º 2, así que quien empiece de cero puede echar en falta el volumen anterior.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para un cómic de 432 páginas que se lee por entregas. La encuadernación blanda lo hace más cómodo de sostener durante sesiones largas que una edición rígida. Quien prefiere leer en el móvil o escuchar la historia no tiene aquí esa opción.",
+      "texto": "Solo consta en tapa blanda, así que la decisión es cómo cuidar un cómic de 432 páginas de Michael Fiffe. La cubierta flexible aligera un tomo que el título identifica como el n.º 2, pero el lomo sufre si se abre del todo o se guarda tumbado bajo otros libros. En vertical y sin forzar la apertura se conserva mejor para releerlo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100% Marvel masacre-gwen. completamente nueva, completamente mortífera, de Cavan Scott y Stefano Nesi, Copra: Libro 2 comparte el formato de cómic, pero no forma parte de ese universo de personajes. Frente a 6. Corto Maltés En Siberia (B/N), de Hugo Pratt y Álvaro Pons, también comparte el cómic de aventuras, aunque aquel es un sexto volumen en blanco y negro y este es el Libro 2 de Michael Fiffe.",
+      "texto": "Se puede comparar con Batman/Juez Dredd, de Alan Grant, John Wagner, también en clave de cómic. La diferencia está en la autoría, aquí de Michael Fiffe, y en que el título lo identifica como el n.º 2.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
+        "titulo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791370134945",
-        "isbn-9788467944372"
+        "isbn-9788418225925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f7fa940e5fd9b86",
+  "fuente_hash": "fb62d46e52160ecc",
   "origen": "meta-web"
 }

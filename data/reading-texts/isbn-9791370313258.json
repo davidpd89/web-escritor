@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los clásicos literarios de temática navideña y en la narrativa de Charles Dickens. Sus 184 páginas permiten abordar una lectura de extensión contenida, frente a quienes prefieren novelas largas o publicaciones prácticas sobre las celebraciones navideñas.",
+      "texto": "Es para quien quiere un clásico de Charles Dickens en 184 páginas, con la Navidad en el título y en la edición en tapa dura de RBA Libros. Esa extensión lo hace asumible en pocas sesiones y adecuado para releer en fechas navideñas o para un primer contacto con el autor. No encaja con quien busque una novela larga de Charles Dickens ni una lectura ajena al ambiente que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "RBA Libros presenta este clásico en tapa dura y con una extensión de 184 páginas. La encuadernación favorece su conservación como ejemplar de biblioteca personal, su relectura durante las fiestas y su uso como regalo.",
+      "texto": "La tapa dura protege bien un volumen de 184 páginas de RBA Libros y lo hace adecuado para regalo, relectura y guardado en estantería. La cubierta rígida mantiene la forma del libro aunque se abra muchas veces en sesiones cortas. Para llevar en el bolsillo o en un bolso pequeño resulta menos flexible y más pesada que una edición blanda.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cuento de Navidad, de Charles Dickens, por autor y tema navideño del título. Se diferencia de Casa desolada (NARRATIVA) porque esta edición se presenta como Canción de Navidad (Clásicos de la literatura).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416995905",
+        "isbn-9791387722623",
+        "isbn-9791370192709",
+        "isbn-9791399221107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dce52f9729b861dd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

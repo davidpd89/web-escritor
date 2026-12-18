@@ -4,24 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien vive el Mundial de fútbol como experiencia humana y quiere leer sobre las pasiones que despierta. No encaja con quien busque un manual de táctica o un relato de ficción, porque Mundial de fútbol: Pasiones humanas al desnudo: 01 (Deporte), de Francisco Posadas, se publica como libro de tiempo libre.",
+      "texto": "Encaja con quien quiere leer sobre el mundial de fútbol desde las pasiones humanas, como anuncia Mundial de fútbol: Pasiones humanas al desnudo: 01 (Deporte), en 152 páginas. Es una lectura breve de ensayo y ocio, no una crónica de resultados. No encaja con quien busca alineaciones, estadísticas del torneo o una guía práctica para seguir partidos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en edición de Letrame, con 152 páginas. Esa extensión permite leerlo en un par de sesiones y llevarlo al campo, al bar o de viaje durante el Mundial. Quien quiera un libro corto sobre las pasiones humanas del fútbol tiene en esta edición la única opción.",
+      "texto": "Se ofrece en tapa blanda, ligera para leer fuera de casa y llevarla a una conversación sobre fútbol sin cargar un volumen rígido. Con 152 páginas, el formato acompaña una lectura seguida y permite subrayar ideas para comentarlas después. Si se quiere guardar como recuerdo del torneo, la cubierta flexible exigirá más cuidado.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Antropología del fútbol: La cara oculta del jugador: 18, de Alberto del Campo Tejedor, por mirar el fútbol más allá del partido. Se diferencia porque aquí el eje es el mundial y las pasiones humanas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410043275"
       ]
     }
   ],

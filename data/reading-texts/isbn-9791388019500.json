@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en la relación entre literatura, poder y política. Se aleja de las preferencias de quienes buscan exclusivamente un poemario o un estudio político de carácter divulgativo.",
+      "texto": "Se orienta a lectores de narrativa contemporánea interesados en la relación entre literatura, poesía y cuestiones políticas. Su planteamiento narrativo responde a una búsqueda distinta de la de quien desea un poemario o un manual para aprender a traducir haikus.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Galaxia Gutenberg publica esta edición en castellano, fechada el 18 de marzo de 2026. El volumen tiene 288 páginas y una encuadernación en tapa blanda, características que permiten identificar esta presentación editorial.",
+      "texto": "La edición de Galaxia Gutenberg pertenece a la colección Narrativa y reúne 288 páginas en castellano. Se publicó el 18 de marzo de 2026 con encuadernación en tapa blanda y se identifica mediante el ISBN 9791388019500.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "formato_edicion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite llevar sus 288 páginas durante los desplazamientos sin añadir la rigidez de una cubierta dura. Su extensión admite una lectura repartida en varias sesiones y el formato impreso permite marcar pasajes para retomarlos posteriormente.",
+      "texto": "La tapa blanda ofrece una edición física de 288 páginas para quienes prefieren leer en papel y transportar el libro durante sus desplazamientos. La publicación de Galaxia Gutenberg también permite conservar y marcar los pasajes literarios a los que se quiera regresar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La resta / The Remainder (Narrativa), de Alia Trabucco Zerán, constituye otro título narrativo con el que comparar la obra de Monika Zgustova. Ambas comparten su orientación hacia la narrativa literaria, aunque pertenecen a autoras distintas y el título de la obra de Monika Zgustova introduce una referencia explícita a la traducción poética.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426426154"
       ]
     }
   ],

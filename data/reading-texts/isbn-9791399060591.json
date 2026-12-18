@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la figura de Victorina Durán, el arte y la documentación de colecciones. La combinación de una semblanza y un catálogo responde a intereses biográficos y artísticos, más que a la búsqueda de una narración de ficción.",
+      "texto": "Encaja con lectores adultos interesados en Victorina Durán y en la colección López-Triquell. Quien busque una novela o una biografía extensa encontrará un volumen breve, de 96 páginas, firmado por Eva Moreno, Paula Villanueva, Antonio Cea y María José Bruña Bragado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen reúne dos vertientes complementarias: la aproximación biográfica a Victorina Durán y la catalogación de la colección López-Triquell. Su planteamiento vincula el estudio de una figura individual con la documentación artística dentro de una misma publicación de autoría colectiva.",
+      "texto": "Aborda la semblanza de Victorina Durán junto al catálogo de la colección López-Triquell. El enfoque combina la presentación de la figura nombrada en el título con el inventario de esa colección en 96 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 96 páginas dedicadas a una semblanza y un catálogo artístico. La encuadernación rígida favorece la conservación del ejemplar y su consulta repetida como parte de una biblioteca personal de arte.",
+      "texto": "Se ofrece en tapa dura, un formato que protege bien un catálogo de 96 páginas pensado para consultarse y guardarse. Para regalar o conservar junto a otros libros de arte, esa encuadernación resulta más resistente que una edición ligera.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría de Eva Moreno con Amarres Gay y con Hechizos de amor. Frente a esos dos títulos, Victorina Durán, Semblanza y catálogo de la colección López-Triquell se distingue por reunir a Eva Moreno, Paula Villanueva, Antonio Cea y María José Bruña Bragado en torno a una colección concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781329586291",
+        "isbn-9781329571228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c134f16a60c0f2e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

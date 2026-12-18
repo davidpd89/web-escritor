@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el pensamiento filosófico y los fundamentos de la ética. Sus 392 páginas ofrecen una lectura para abordar de manera reflexiva, alejada de los manuales de consejos prácticos y de la narrativa de entretenimiento.",
+      "texto": "Filosofía de 392 páginas es el ámbito de Ética, de Benedictus de Spinoza, catalogada en filosofía por Penguin Clásicos. Quien busque ficción narrativa, novelas o guías prácticas de consulta rápida no encontrará ese género aquí.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda contiene 392 páginas en castellano. Su presentación facilita el transporte y permite trabajar directamente sobre el texto, subrayar conceptos y añadir anotaciones durante el estudio.",
+      "texto": "La edición en tapa blanda de Penguin Clásicos reúne 392 páginas en formato de bolsillo, manejable para mochila o escritorio. Al no ofrecer edición digital en este catálogo, la consulta y el anotado dependen del papel.",
       "evidencias": [
-        "edicion",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Ética, de Benedictus de Spinoza, el catálogo relaciona (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, dentro del ámbito filosófico en castellano. Se diferencian en la autoría, el título y el alcance concreto de cada obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788431340995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed4dcddb94d0e550",
-  "origen": "chatgpt-web"
+  "fuente_hash": "72419cd31ecac325",
+  "origen": "gemini-web"
 }

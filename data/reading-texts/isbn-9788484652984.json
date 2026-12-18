@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en oración y reflexión desde la vida cotidiana, con enfoque de espiritualidad cristiana. No encaja con quien busca ficción o manual técnico, porque es un volumen de 649 páginas de ensayo religioso.",
+      "texto": "Encaja con lectores adultos interesados en oración y reflexión diaria, a partir del planteamiento de Bernardo Ebri Torne. Sus 649 páginas exigen constancia, así que no encaja con quien busca una lectura espiritual breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 649 páginas. Ese volumen extenso exige un formato manejable para lectura continuada y anotaciones.",
+      "texto": "Está disponible en tapa blanda, aunque sus 649 páginas forman un volumen grueso para leer en casa con apoyo. Ese formato facilita subrayar y volver a pasajes concretos durante la reflexión.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, por el ámbito religioso compartido. Se diferencia en el enfoque cotidiano de oración que anuncia Mística del día a día: oración desde la reflexión, se hace camino al andar, de Bernardo Ebri Torne.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91bba81efc1a1e0d",
+  "fuente_hash": "44330712308b1c9f",
   "origen": "meta-web"
 }

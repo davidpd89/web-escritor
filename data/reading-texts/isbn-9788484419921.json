@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores que quieren chistes cortos para contar y reír en grupo, con la firma de Pau Clua y Àlex López dentro de No ficción ilustrados. No es novela ni libro de aprendizaje curricular, sino un recopilatorio de 216 páginas que Montena sitúa en infantil.",
+      "texto": "Encaja con niños y niñas que quieren un libro de chistes ilustrado de 216 páginas, firmado por Pau Clua y Àlex López. Funciona para leer a saltos, compartir chistes en voz alta y volver a páginas sueltas sin seguir un orden. No encaja con quien busca una historia seguida con personajes, capítulos y desenlace.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 216 páginas de Súperchistes. Los Chistes Más Tronchante: Libro de chistes para niños y niñas: 1 (No ficción ilustrados) aguantan el trote de mochila, patio y biblioteca y se abren por cualquier parte. Es el formato listado, manejable para leer en voz alta.",
+      "texto": "La tapa blanda de Montena reúne 216 páginas de chistes para niños y niñas. Conviene para leer en casa, compartir en voz alta y llevarlo en la mochila sin el peso de una edición rígida. Al abrirse por cualquier parte, el papel facilita que varios lectores lo hojeen a la vez.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Mini Súper Chistes 1 - Para reírte a carcajadas: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López, por autoría y planteamiento. Este volumen tiene 216 páginas y se presenta como entrega inicial en su título.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419975614"
       ]
     }
   ],

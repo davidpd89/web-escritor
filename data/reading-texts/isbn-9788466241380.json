@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788466241380",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para aficionados a Agatha Christie que disfrutan resolviendo enigmas en formato libro. Con 224 páginas y tapa dura, invita a juego pausado. No encaja con quien busca novela o biografía de la autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa dura. Sus 224 páginas aguantan el uso repetido y el subrayado de pistas. Al no haber versión Kindle, no hay opción para llevar en el móvil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte colección y autor con Asesinos en Serie: 1 (Criminología), ambos de Alberto Jiménez García en tapa dura. Frente a ese título centrado en criminología, Enigmas de Agatha Christie: 8 propone enigmas ligados a la autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788466242745"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "101567bba55af549",
+  "origen": "meta-web"
+}

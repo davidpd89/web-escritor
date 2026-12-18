@@ -4,40 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Cadenas del Rey. Edición de Lujo Con Cantos Tintados / The King's Chains. Deluxe Edition with Sprayed Edges: 2 (Saga Rey) se dirige a lectores juveniles interesados en la fantasía romántica y las historias donde el romance forma parte del universo fantástico. Su clasificación editorial combina fantasía, romantasy y romance; el título identifica el libro como el n.º 2 de Saga Rey.",
+      "texto": "Las Cadenas del Rey. Edición de Lujo Con Cantos Tintados / The King's Chains. Deluxe Edition with Sprayed Edges: 2 (Saga Rey) se dirige al público juvenil que busca ficción con fantasía y romance. Karine Bernal Lobo combina ambos géneros en una obra de 476 páginas. No encaja con quien prefiera una novela realista o una lectura breve ajena a las relaciones románticas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Las Cadenas del Rey se distingue por su tapa dura y sus cantos tintados, características indicadas en el título completo. Editorial Planeta publica el volumen en castellano, con 476 páginas. El título lo identifica como el n.º 2 de Saga Rey, lo que permite distinguirlo de otros volúmenes de la colección.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un ejemplar físico de 476 páginas con cantos tintados, una presentación pensada también para conservar o regalar. El audiolibro permite escuchar Las Cadenas del Rey sin depender de la lectura en papel, por lo que resulta otra opción para quienes prefieren el formato sonoro.",
+      "texto": "Las Cadenas del Rey. Edición de Lujo Con Cantos Tintados / The King's Chains. Deluxe Edition with Sprayed Edges: 2 (Saga Rey) puede elegirse en tapa dura o audiolibro. La edición física de Editorial Planeta reúne 476 páginas y cantos tintados, un detalle visible para quien quiera conservar o regalar el ejemplar. El audiolibro permite escuchar la obra sin depender de la lectura en papel.",
       "evidencias": [
         "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de lujo de Las Cadenas del Rey. Edición de Lujo Con Cantos Tintados / The King's Chains. Deluxe Edition with Sprayed Edges: 2 (Saga Rey) se distingue por sus cantos tintados y su encuadernación en tapa dura. Editorial Planeta la publica en castellano, con 476 páginas y una presentación que incorpora un acabado decorativo en los bordes del papel.",
+      "modulo": "lecturas_afines",
+      "texto": "Academia selentia, de Judith Camacho, y Adversaria del villano, de Hannah Nicole Maehrer, son dos títulos con los que comparar Las Cadenas del Rey. Edición de Lujo Con Cantos Tintados / The King's Chains. Deluxe Edition with Sprayed Edges: 2 (Saga Rey), de Karine Bernal Lobo. Esta última combina fantasía y romance, se dirige al público juvenil y presenta una edición de lujo con cantos tintados. Las otras obras permiten explorar autorías distintas, aunque sus tramas y tonos no quedan establecidos por los datos de comparación.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9791399059663",
+        "isbn-9791388108327"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: repite otro bloque",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "b3a3fb260fb6c381",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

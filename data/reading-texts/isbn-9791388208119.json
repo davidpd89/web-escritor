@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía juvenil con aventuras, por la adscripción de Arcanum, la heredera perdida, de Lucía Cervera Rodríguez, a esas líneas. No encaja con quien evita la fantasía o quiere relato adulto sin componente juvenil.",
+      "texto": "Arcanum, la heredera perdida encaja con lectores juveniles que buscan historias de fantasía y aventuras. Su planteamiento se aleja de los intereses de quienes prefieren narraciones realistas o buscan una lectura breve, pues alcanza las 378 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 378 páginas en esta edición de Editorial la Fragua del Trovador. Ese volumen resulta manejable para llevar y subrayar en lectura continuada.",
+      "texto": "La tapa blanda ofrece un soporte manejable para una narración de 378 páginas. Permite repartir la lectura en varias sesiones y transportar el ejemplar sin añadir la rigidez de una encuadernación en tapa dura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arcanum, la heredera perdida comparte el ámbito de la fantasía con Acero y magia 1 - El aprendiz de Argéntea. Sus títulos presentan figuras distintas: una heredera perdida en la obra de Lucía Cervera Rodríguez y un aprendiz en la de Carlos Rubio Palao, cuyo título también alude expresamente a la magia.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9b9eefbe00820f4",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

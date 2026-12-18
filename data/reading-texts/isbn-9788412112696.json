@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que buscan una historia breve sobre actitud ante la vida, como Héctor o el lado optimista de la vida (SIN COLECCION) de Serenella Quarello. No encaja con quien quiere manual o narrativa para adultos.",
+      "texto": "Encaja con lectores infantiles en un libro breve de 36 páginas de Serenella Quarello, con Héctor en el título. No encaja con quien busca preguntas y respuestas o un libro de juegos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Héctor o el lado optimista de la vida (SIN COLECCION) se edita en tapa dura con 36 páginas, fácil de sostener por manos pequeñas y de conservar en estantería infantil. Al figurar solo tapa dura, es la presentación de Tres Tigres Tristes disponible.",
+      "texto": "La edición de Tres Tigres Tristes es en tapa dura y es el único formato disponible para las 36 páginas de Serenella Quarello. La cubierta rígida aguanta mejor el uso infantil, el hojeo repetido y la lectura compartida que una tapa blanda. No consta versión digital, así que no hay opción de leerlo en una tableta.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a 100 cuentos cortos, también para público infantil. Se diferencia en que aquí hay una sola historia en torno a Héctor y allí una recopilación amplia de cuentos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343132"
       ]
     }
   ],

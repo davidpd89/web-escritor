@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la novela histórica centrada en reyes visigodos y en la formación de Spania. No encaja con quien busca un ensayo académico sobre Recaredo o una crónica documental, porque Recaredo, el rey que forjo spania es una novela de Juan Perez-Foncea.",
+      "texto": "Encaja con quien busca novela histórica centrada en Recaredo, en 312 páginas de Juan Perez-Foncea. Recaredo, el rey que forjo spania anuncia desde el título un personaje real y un marco de formación política, así que el interés está en ese pasado y no en la actualidad. No encaja con quien prefiera historia contemporánea, narrativa actual o un ensayo sin trama novelesca.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 312 páginas, se lee con comodidad y pesa poco para transportar; en Kindle permite llevar la edición de Almuzara en el móvil y buscar nombres. Ambas opciones conservan el mismo texto en castellano publicado el 13 de octubre de 2026.",
+      "texto": "En tapa blanda, la edición de Almuzara se lee en papel como un volumen manejable de 312 páginas para sesiones largas en casa. En Kindle se lleva Recaredo, el rey que forjo spania en el móvil, se amplía la letra y se retoma en trayectos sin cargar el ejemplar. Para regalar o prestar, manda el papel; para leer fuera, manda el digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1898-El padre ausente también anuncia un marco histórico en su título, aunque remite a un año concreto. Recaredo, el rey que forjo spania se diferencia porque su título nombra a un rey.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],

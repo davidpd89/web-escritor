@@ -1,20 +1,29 @@
 {
   "id": "isbn-9788495839510",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Albert Espinosa y Antonio Mercero firman Planta 4 en 133 páginas, para lectores adultos interesados en textos vinculados a la escena; no encaja con quien busca un tratado de arte y diseño. Su extensión breve permite leerlo de una vez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 133 páginas se leen de una sentada y se guardan sin ocupar estante. Al ser el único entre los formatos disponibles, es el formato que facilita llevar Planta 4 y subrayar ideas.",
+      "texto": "Tapa blanda es el formato disponible para sus 133 páginas y facilita llevarlo a una lectura o ensayo; no consta edición digital entre los formatos disponibles. Albert Espinosa y Antonio Mercero quedan en una edición física ligera.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Albert Espinosa (edición estuche con: El mundo azul. Ama tu caos | Vuelve a amar tu caos y el roce de vivir) (Best Seller | Ficción)\", de Albert Espinosa: Albert Espinosa (edición estuche con: El mundo azul. Ama tu caos | Vuelve a amar tu caos y el roce de vivir) (Best Seller | Ficción), de Albert Espinosa, que reúne ficción del mismo autor, Planta 4 se presenta como ensayo breve con coautoría de Antonio Mercero. Con El caso de las japonesas muertas (Best Seller)\", de Antonio Mercero: El caso de las japonesas muertas (Best Seller), de Antonio Mercero comparte autor, pero cambia a narrativa.",
+      "texto": "El caso de las japonesas muertas (Best Seller), de Antonio Mercero, comparte uno de los autores, pero se anuncia como caso frente a Planta 4; Cree en los sueños y ellos te crearán (edición especial firmada por el autor) (Campaña | Libros firmados), de Albert Espinosa, comparte el otro autor. Albert Espinosa y Antonio Mercero firman juntos el título comparado.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -22,12 +31,13 @@
       ],
       "enlaces": [
         "isbn-9788466380799",
+        "isbn-9788466390378",
         "isbn-9788466357401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eeaf95ff0486ff4",
+  "fuente_hash": "eed8ee40b7817149",
   "origen": "meta-web"
 }

@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para público de cómic y novela gráfica infantil que sigue series cortas de humor, con 48 páginas en castellano. No encaja con quien busca novela sin imágenes o historias largas de más de cien páginas.",
+      "texto": "Encaja con público infantil que lee cómics de humor y sigue a una pandilla, como anuncia el subtítulo Una pandilla desastrosa. El título lo identifica como el tomo 3, así que encaja menos con quien quiera empezar la serie desde el principio.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 48 páginas de Blackie Books pesan poco y se abren bien para lectura compartida. Al ser el único de los formatos disponibles, resulta práctico para llevar y regalar.",
+      "texto": "La edición es en tapa blanda y tiene 48 páginas, un grosor ligero para llevarlo en la mochila o leerlo de una sentada. Es el único formato disponible, pensado para leerse en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Anatol Lapifia Vol.1 ¡Allá Vamos! por ser también cómic infantil de humor con entregas numeradas. Se diferencia en que Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición) es una nueva edición de un tomo avanzado, no el arranque de su serie.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412257168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d8c778a8bfd837a",
+  "fuente_hash": "fe9dfcd6de184fe9",
   "origen": "meta-web"
 }

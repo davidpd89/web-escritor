@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia de BMW Motorrad y en las motos. Sus 224 páginas permiten recorrer esa trayectoria con calma. Quien busque una novela o una lectura infantil puede no encontrar aquí lo que busca.",
+      "texto": "Encaja con lectores interesados en BMW Motorrad y en la historia sobre dos ruedas, en 224 páginas de Christopher P. Baker. Quien no busque motocicletas o prefiera ficción no encontrará aquí su tema.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato resistente para sus 224 páginas y para conservar el ejemplar. La edición es de Editorial Base (es) y salió el 2026-09-14. Funciona bien como libro para tener en casa y como regalo para quien sigue la marca.",
+      "texto": "BMW Motorrad. Leyenda sobre dos ruedas, de Christopher P. Baker, viene en tapa dura en la edición de Editorial Base, con 224 páginas en castellano. La cubierta rígida lo hace apto para consultar en casa, abrirlo repetidas veces, conservarlo en la estantería y regalarlo a quien se interese por BMW Motorrad. Para llevarlo en trayectos cortos resulta menos práctico que un libro de bolsillo, y no figura otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, comparte el interés histórico por un fenómeno cultural. Se diferencia porque este libro se centra en BMW Motorrad, según su título.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "121de93ced206b10",
+  "fuente_hash": "ab84a76df7872fd7",
   "origen": "meta-web"
 }

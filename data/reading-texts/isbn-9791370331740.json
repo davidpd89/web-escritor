@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791370331740",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Juego de espejos con el otro. de Francisco Majuelos Martinez y quiere un ensayo breve de 156 páginas sobre poder y política. No encaja con quien busque reportaje periodístico o memorias personales, porque es un texto de análisis incluido en poder y política.",
+      "texto": "Juego de espejos con el otro. se orienta a lectores adultos interesados en el ensayo y las cuestiones relacionadas con el poder y la política. Sus 156 páginas ofrecen una extensión contenida dentro de la no ficción. No responde a la búsqueda de una novela de intriga política ni de una obra narrativa centrada en personajes.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en edición tapa blanda de Editorial Comares, con 156 páginas. Ese formato resulta cómodo para lectura de estudio y anotación al margen sin peso extra.",
+      "texto": "Juego de espejos con el otro. está disponible en tapa blanda, con 156 páginas en castellano. Es una edición física de Editorial Comares que permite consultar el texto y volver a pasajes concretos sin depender de un dispositivo electrónico. Su extensión facilita una lectura repartida en sesiones relativamente cortas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juego de espejos con el otro. puede ponerse junto a Algoritmos de resistencia (Ensayo), de Emiliano Treré y Tiziano Bonini, dentro de las lecturas de ensayo vinculadas a cuestiones políticas. La obra de Francisco Majuelos Martinez se clasifica en poder y política, mientras que el título afín introduce los algoritmos y la resistencia como ejes de interés. Son aproximaciones diferenciadas por su enfoque temático y autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483813218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4920d9c0492d359b",
-  "origen": "meta-web"
+  "fuente_hash": "5c6e3fb9b19a534a",
+  "origen": "copilot-web"
 }

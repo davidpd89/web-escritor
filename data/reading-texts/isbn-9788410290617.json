@@ -1,41 +1,41 @@
 {
   "id": "isbn-9788410290617",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interese por la historia y el arte y el diseño a través de Pirámide del Sol, de Sebastián Thomas. No encaja con quien busque una novela o un estudio extenso, porque es un volumen de 128 páginas.",
+      "texto": "Conviene a lectores atraídos por el arte, el diseño y su cruce con la historia en un volumen de 128 páginas. Queda lejos de quienes busquen ficción de entretenimiento o manuales paso a paso.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas hacen de este libro un volumen ligero y fácil de llevar. Es el único formato disponible, así que la lectura es en papel.",
+      "texto": "RM edita este título solo en tapa blanda, un formato manejable de 128 páginas para consulta y estudio visual ligero. No ofrece variantes en Kindle ni audiolibro dentro de los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 fotografías que remueven la conciencia, Pirámide del Sol se centra en un tema concreto ligado a la historia, en lugar de reunir imágenes de la historia contemporánea. Frente a 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, comparte el interés histórico, pero cambia el periodo y el objeto de estudio.",
+      "texto": "A diferencia de 100 historias breves sobre diseño, de Cristóbal Páez: 100 historias breves sobre diseño, de Cristóbal Páez., se centra en una única obra de Sebastián Thomas en lugar de fragmentar el tema en cien piezas. Con 100 fotografías que remueven la conciencia, de Varios autores: * Las 100 fotografías más famosas de la historia contemporánea. comparte el cruce documental, pero cambia el soporte fotográfico coral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388023989",
-        "isbn-9791388032813"
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9f04c7881c54fbc",
-  "origen": "meta-web"
+  "fuente_hash": "2014759a744612ee",
+  "origen": "gemini-web"
 }

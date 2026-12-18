@@ -4,46 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los conflictos sentimentales, la introspección psicológica y las relaciones marcadas por la falta de reciprocidad. Su tratamiento de la soledad afectiva encaja menos con quienes buscan una historia romántica ligera o centrada en la construcción de una relación correspondida.",
+      "texto": "Encaja con quien busca una confesión amorosa breve, escrita como carta a un escritor renombrado en el día de su cumpleaños. No encaja con quien espere una relación correspondida o una trama con giros externos, porque el peso está en el amor sostenido y en la indiferencia recibida.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una narración de carácter íntimo que utiliza una carta para explorar las consecuencias emocionales del amor no correspondido. El relato contrapone la importancia que una mujer concede a su vínculo sentimental con la indiferencia del destinatario. El conflicto se desarrolla principalmente alrededor de los recuerdos y la necesidad de reconocimiento.",
+      "texto": "Es una lectura corta de 112 páginas construida alrededor de una carta escrita en los últimos días de vida de su remitente. El conflicto no es un suceso, sino la distancia entre lo que ella ha sentido durante años y el reconocimiento que nunca llegó.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 112 páginas ofrece un ejemplar de extensión reducida que puede leerse en pocas sesiones. Kindle permite ajustar la presentación del texto y llevarlo en un dispositivo móvil. El audiolibro proporciona una alternativa de escucha especialmente relacionada con el carácter confesional de la narración.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida (Clásicos) presenta la misma obra de Stefan Zweig dentro de otra colección editorial, por lo que la comparación responde a una elección de edición. Mendel, el de los libros: 1 (Clásicos Libres) permite continuar con el mismo autor mediante una obra distinta, cuyo título sitúa el interés en los libros frente al conflicto sentimental de la confesión amorosa.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda deja un ejemplar de 112 páginas fácil de guardar o regalar. El Kindle sirve para llevarlo en el móvil, y el audiolibro permite escucharlo seguido sin depender de la pantalla.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es Amok, de Stefan Zweig, por compartir autoría y una extensión contenida frente a novelas largas. También se acerca a Novela de ajedrez (Clásicos), de Stefan Zweig, aunque Carta de una desconocida se organiza como confesión en forma de carta y no alrededor de una partida.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9781021186362",
         "isbn-9791387833503",
-        "isbn-9791370195779"
+        "isbn-9791387833527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f139e922bf33c233",
-  "origen": "chatgpt-web"
+  "fuente_hash": "16f1a0995ee5274f",
+  "origen": "meta-web"
 }

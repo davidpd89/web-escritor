@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Gran Simpático de Luis Eduardo Reyes encaja con quien busca Humor y una novela de 286 páginas en castellano. No encaja con quien quiere otro género o una lectura en otro idioma.",
+      "texto": "Encaja con lectores adultos que buscan humor en una novela de 286 páginas de Luis Eduardo Reyes. No encaja con quien busca chistes breves para niños, porque El Gran Simpático tiene extensión de novela.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El Gran Simpático mantiene sus 286 páginas en papel para anotaciones y préstamo. En Kindle se transporta completo en el móvil y permite retomar la lectura en cualquier sitio.",
+      "texto": "En tapa blanda, las 286 páginas de Luis Eduardo Reyes se prestan, se dejan en la mesilla y se retoman sin batería. En Kindle, el humor se lleva en el móvil para ratos muertos y viajes, sin sumar peso a la mochila. Papel para compartir en casa; pantalla para leer a trozos fuera.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 4 dormitorios con piscina porque ambos se presentan como narrativa con tono ligero en el catálogo afín. Se diferencia de 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados) porque ese anuncia chistes infantiles y este es una novela de 286 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412958409",
+        "isbn-9788419085665"
       ]
     }
   ],

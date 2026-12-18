@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un testimonio breve en primera persona y quiere Confesiones de un divorcio: 113 (Narrativas) de Na Hye-seok. No encaja con quien espera una novela histórica extensa, porque son 104 páginas incluidas en Biografías y memorias y Ensayo.",
+      "texto": "Se dirige a lectores interesados en la escritura autobiográfica y la reflexión personal sobre el divorcio. Sus 104 páginas permiten abordar el tema mediante una lectura breve de no ficción, distinta de una novela romántica o de un manual práctico sobre la separación matrimonial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 104 páginas de Gallo Nero Ediciones se leen en una tarde y se prestan con facilidad. En Kindle el texto cabe entero en el móvil y permite consultar notas sobre el contexto de la autora.",
+      "texto": "La tapa blanda de Gallo Nero Ediciones ofrece 104 páginas en castellano, una extensión manejable para llevar el ejemplar durante los desplazamientos. La versión Kindle permite ajustar el tamaño de letra y leer el texto desde un dispositivo electrónico sin transportar el volumen físico.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Confesiones de un divorcio: 113 (Narrativas) puede compararse con Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, por su orientación hacia la experiencia vital y la reflexión personal. La diferencia está en el asunto que delimita el título de Na Hye-seok: el divorcio frente a un planteamiento más amplio sobre la vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410415836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c38b327c2765a5a",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

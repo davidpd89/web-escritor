@@ -4,38 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer Ilíada (edición especial conmemorativa) (Ediciones Conmemorativas) de Homero en castellano, dentro de clásicos y poesía. No encaja con quien busque narrativa contemporánea actual, porque se trata del poema épico de Homero en edición de Penguin Clásicos.",
+      "texto": "Esta edición se dirige a lectores de poesía clásica interesados en la obra de Homero y a quienes coleccionan ediciones conmemorativas. Sus 568 páginas y su pertenencia a la tradición poética la alejan de las lecturas breves de narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa dura de Penguin Clásicos, identificada como edición especial conmemorativa dentro de Ediciones Conmemorativas. Consta de 568 páginas y fecha editorial 2026-06-11, distinta de la tapa blanda o de las portátiles que circulan de Homero.",
+      "texto": "El título identifica el volumen como una edición especial conmemorativa perteneciente a Ediciones Conmemorativas. Publicada por Penguin Clásicos el 11 de junio de 2026, reúne 568 páginas en castellano con encuadernación en tapa dura, características que permiten distinguirla de otras ediciones de la misma obra.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "formato_edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura. Con 568 páginas, esa encuadernación protege mejor el lomo para relecturas y para tener el texto a mano en estantería, sin depender de batería.",
+      "texto": "La tapa dura proporciona mayor rigidez y protección a un volumen de 568 páginas destinado a conservarse y releerse. Su carácter conmemorativo también responde a un uso de colección o regalo, mientras que la extensión y la encuadernación favorecen la lectura en casa frente al transporte cotidiano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ILÍADA Liberada (edición portátil) permite acercarse a la misma obra de Homero mediante una presentación orientada al transporte, frente al carácter conmemorativo de este volumen en tapa dura. Estuche Ilíada & Odisea. Edición limitada con cantos decorados amplía la elección a dos obras del mismo autor y añade una presentación con cantos decorados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788408322610",
+        "isbn-9791388154713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "057b3862be54cc01",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

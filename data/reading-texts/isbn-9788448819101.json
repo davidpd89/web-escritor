@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos: Cuentos Completos (All Stories in One Volume), de Beatrix Potter, encaja con quien busca clásicos infantiles en volumen único para leer por cuentos sueltos. Con 400 páginas y encuadre en Relatos e Infantil y juvenil, no encaja con quien busca novela histórica o ensayo.",
+      "texto": "Beatrix Potter reúne sus cuentos completos para infancia y para quien quiere tenerlos juntos; no encaja con quien busca un solo cuento breve para una noche. Sus 400 páginas se leen por piezas, a lo largo de muchas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 400 páginas aguantan la relectura y el paso de manos entre hermanos. Al ser el único entre los formatos disponibles, es el formato que protege las páginas y sirve para tener Cuentos completos: Cuentos Completos (All Stories in One Volume) en la estantería familiar.",
+      "texto": "Tapa dura es el formato disponible para sus 400 páginas y protege un volumen pensado para durar y consultarse; no consta tapa blanda entre los formatos disponibles. Beatrix Potter queda en un tomo físico amplio, más de estantería que de mochila.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuento de Peter Conejo, de Beatrix Potter, comparte autora y mundo animal, pero es un cuento suelto frente a Cuentos completos: Cuentos Completos (All Stories in One Volume); El cuento de Jeremías Pescador también aisla un personaje. Beatrix Potter se lee aquí en recopilación o en piezas separadas según la elección.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "formato_edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387748487",
+        "isbn-9791388154362"
       ]
     }
   ],

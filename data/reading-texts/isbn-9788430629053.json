@@ -4,41 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia sobre poder y política contada desde la ciudadanía y lee ensayo breve de 224 páginas. No encaja con quien quiere novela histórica o relato centrado en un solo personaje, porque aquí firman ocho autores.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata la conquista de libertades desde una mirada ciudadana, como anuncia el título Historias ciudadanas: Una historia alternativa de la conquista de nuestras libertades (Historia). Lo firman Pilar Mera, María Muñoz, Elia Blanco Rodríguez y otros cinco autores, con edición de Taurus en castellano y encuadre en historia, poder y política.",
+      "texto": "Encaja con lectores adultos interesados en la historia de la conquista de las libertades y la acción política desde una mirada colectiva. Quien busque una novela o una biografía centrada en una sola figura encontrará aquí un ensayo coral de ocho autores.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "idioma",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Revisa cómo se han ganado los derechos y libertades públicas desde la participación social, evitando una lectura centrada solo en élites. El volumen de 224 páginas reúne a Pilar Mera, María Muñoz, Elia Blanco Rodríguez, Alejandro Camino Rodríguez, Ferran Gómez Albentosa, Fátima Martínez Pazos, Miguel Martorell e Irene Mendoza Martín bajo el sello Taurus.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Entre los formatos disponibles solo figura Tapa blanda, en edición Tapa blanda · Taurus en castellano. Con 224 páginas, esa tapa blanda de Taurus resulta manejable para subrayar, llevar en bolso y leer en trayectos, frente a una tapa dura más pesada para un ensayo de historia y poder y política.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para leer sus 224 páginas fuera de casa o en trayectos diarios. Esta edición en castellano de Taurus facilita el manejo continuo y resulta práctica para subrayar o tomar notas durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona con Mujeres en transición: La movilización femenina en España en tiempos de cambio, donde también participa Fátima Martínez Pazos junto a Adriana Cases Sola, aunque aquella obra se centra en la movilización femenina en España. También contrasta con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, que aborda la historia política desde una trayectoria individual en lugar del enfoque ciudadano colectivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388205361",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cad852b00b9a3343",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

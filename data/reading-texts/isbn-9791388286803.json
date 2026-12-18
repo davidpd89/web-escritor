@@ -1,41 +1,47 @@
 {
   "id": "isbn-9791388286803",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las implicaciones jurídicas de la inteligencia artificial y su relación con la justicia. Su enfoque corresponde al ámbito del derecho, por lo que responde a intereses distintos de los de quien busca aprender a utilizar herramientas informáticas.",
+      "texto": "Encaja con lectores adultos interesados en justicia, epieikeia e inteligencia artificial desde un enfoque jurídico. No encaja con quien busca una introducción general a la tecnología, porque se presenta como monografía jurídica.",
+      "evidencias": [
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la justicia sin epieikeia en la era de la inteligencia artificial, con la imagen del Leviatán invisible en el título. Lo firma Abel B. Veiga Copo dentro de Monografías Jurídicas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite utilizar esta monografía jurídica como volumen de lectura y consulta. Con 212 páginas, ofrece espacio para realizar anotaciones y trabajar directamente sobre el ejemplar durante el estudio.",
+      "texto": "La única opción es la tapa blanda de Marcial Pons Ediciones Jurídicas y Sociales, con 212 páginas de Abel B. Veiga Copo. Conviene para estudio jurídico con subrayado, notas al margen y consulta por capítulos en papel. Al no constar edición digital, quien lea en pantalla tendrá que trabajar con el ejemplar físico en mesa, clase o despacho.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Contrato de seguro: concepto, caracteres y elemento subjetivo (Gran tratado) y La transmisión internacional de obras de arte (Monografías) comparten autor y orientación jurídica con este libro. Los primeros abordan los seguros y la transmisión de obras artísticas, respectivamente, mientras que Abel B. Veiga Copo centra aquí la atención en la justicia y la inteligencia artificial.",
+      "texto": "Se compara con La transmisión internacional de obras de arte (Monografías) por compartir autoría de Abel B. Veiga Copo y formato de monografía. Se diferencia porque este trata justicia e inteligencia artificial y aquel, obras de arte en el plano internacional.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410856776",
         "isbn-9788410856431"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a7fecefd920ba24",
-  "origen": "chatgpt-web"
+  "fuente_hash": "46601e2c0779346b",
+  "origen": "meta-web"
 }

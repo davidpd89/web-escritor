@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9782493729361",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para quien quiere un texto breve de Alberto López Sanjurjo vinculado en el título a Gustave Flaubert, en 70 páginas. No encaja con quien espera seguir un tomo largo o una serie numerada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda de ALS, las 70 páginas de Un alma sencilla: Gustave Flaubert se llevan en un bolso pequeño y se leen en casa sin el peso de una novela extensa. El papel viene bien para prestarlo, releer un pasaje marcado o colocarlo junto a otros volúmenes breves de Alberto López Sanjurjo. Al constar solo en ese formato, no hay opción de consultarlo en el móvil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El alma de la casa: Théophile Gautier comparte autor y el recurso de nombrar a otra figura en el título, aunque cambia esa referencia. Doña Gertrudis: Tomo III se aparta porque se anuncia como tomo y pone otro nombre al frente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9782493729415",
+        "isbn-9782493729354"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3d67fa285f61b9ce",
+  "origen": "meta-web"
+}

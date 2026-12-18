@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic europeo que siguen a Milo Manara Jean-Pierre Enard y buscan obra en castellano de 96 páginas. No encaja con público infantil o con quien evite desnudo explícito, porque la obra está catalogada en Cómic y novela gráfica para adultos.",
+      "texto": "Encaja con lectores adultos de cómic que buscan un volumen breve de Milo Manara Jean-Pierre Enard. Sus 96 páginas se leen en poco tiempo; quien busque una historia larga en prosa no encontrará ese formato.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa dura, lo que preserva mejor el dibujo de 96 páginas y el tamaño de plancha. El Arte del Azote (SIN COLECCION) en tapa dura funciona como volumen de colección y de regalo.",
+      "texto": "Solo consta en tapa dura, de Norma Editorial. Con 96 páginas, la cubierta rígida protege mejor las páginas al guardarlo o al regalarlo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984 (novela gráfica): Basado en la obra de George Orwell por ser también una obra gráfica en volumen. Se diferencia en la autoría, porque este lleva la firma de Milo Manara Jean-Pierre Enard y aquel se basa en George Orwell.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],

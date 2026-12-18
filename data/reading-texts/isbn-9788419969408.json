@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la música y el arte que quieren leer Elogio de Rameau: Seguido de Elogio histórico de Mr. Rameau, de Hugues Maret: 89 (Periplos), de Andrés Alberto Gómez; no encaja con quien espera ficción o manual práctico. Con 288 páginas y encuadre en arte y diseño, pide atención a dos textos de homenaje histórico.",
+      "texto": "Encaja con quien se interesa por la música y por un elogio a Rameau seguido del elogio histórico de Hugues Maret, en 288 páginas. Está clasificado en arte y diseño, pero el título apunta a lectura musical e histórica, no a una guía práctica de diseño. No encaja con quien espera una novela o consejos para crear imágenes.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. En Tapa blanda, las 288 páginas de Elogio de Rameau: Seguido de Elogio histórico de Mr. Rameau, de Hugues Maret: 89 (Periplos) se manejan con comodidad para consulta y toma de notas; es la edición de Fórcola Ediciones.",
+      "texto": "En tapa blanda, sus 288 páginas se consultan bien en una mesa de estudio, yendo del elogio principal al texto de Hugues Maret sin forzar el lomo. El formato flexible facilita marcar pasajes y volver a ellos al preparar una clase o una reseña. Para llevarlo a una biblioteca, ocupa menos que un volumen rígido de arte.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, por el vínculo con la música. Se diferencia porque Elogio de Rameau se organiza como elogio a Rameau, no como lecciones de vida.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],

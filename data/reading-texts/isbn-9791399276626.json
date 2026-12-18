@@ -1,30 +1,41 @@
 {
   "id": "isbn-9791399276626",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano y sigue a Pol Guasch en formato breve de la colección Ultramarinos. Quien espere una novela extensa encontrará poco de su interés, porque aquí el texto se contiene en 88 páginas.",
+      "texto": "Encaja con lectores de poesía que buscan un libro breve de Pol Guasch, de 88 páginas, para leerlo entero y volver después a poemas concretos. La parte del fuego: 18 pide lectura atenta y pausada, no seguimiento de una trama. No encaja con quien espera narrativa larga, ensayo argumentativo o explicaciones sobre cada texto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La parte del fuego: 18 (Ultramarinos) suma 88 páginas y resulta manejable para lectura pausada y anotaciones a lápiz. Es el único formato listado, pensado para tener a mano y releer poemas sueltos.",
+      "texto": "La tapa blanda hace que sus 88 páginas se lleven con facilidad y que La parte del fuego: 18 pueda abrirse en ratos cortos. La cubierta flexible ayuda a marcar páginas y a releer sin forzar el lomo. Como contrapartida, es un ejemplar más expuesto a marcas si se transporta suelto en el bolso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede leer cerca de 100 poemas para matar el tiempo, de Manuel Vivanco, también en terreno poético. Se diferencia por la autoría y por no anunciar un número de poemas en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac1ccf7a4ae3c88a",
+  "fuente_hash": "cbf715581dac3c12",
   "origen": "meta-web"
 }

@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano los Relatos de la india de Ramiro Calle Capilla en edición de Kailas Editorial, dentro de Relatos. No encaja con quien busca novela larga o manual teórico. Son 320 páginas que se leen por piezas, una historia tras otra.",
+      "texto": "Relatos de la india, de Ramiro Calle Capilla, se orienta a quienes buscan historias vinculadas a la India y prefieren el formato narrativo. Sus 320 páginas ofrecen una extensión considerable dentro de una obra de relatos. No es la elección más ajustada para quien busca específicamente una guía práctica de salud o un manual de ejercicios.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura Tapa blanda entre los formatos disponibles de Relatos de la india, con 320 páginas en Tapa blanda · Kailas Editorial. Esa tapa blanda de Kailas Editorial aguanta bien la lectura fragmentada y el préstamo entre lectores.",
+      "texto": "Las 320 páginas de Relatos de la india se ofrecen en tapa blanda, publicada por Kailas Editorial. Es una edición física en castellano que permite avanzar por el volumen y retomarlo sin depender de un dispositivo electrónico. Por su extensión, conviene tener en cuenta el tiempo de lectura antes de elegirlo para desplazamientos o vacaciones.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos de la india puede compararse con La memoria eterna de mi gato Émile: y otras historias para el espíritu, también de Ramiro Calle Capilla. Ambos se presentan como obras narrativas del mismo autor, pero el primero señala la India como referencia temática y el segundo anuncia historias relacionadas con un gato y el espíritu. La elección depende de qué asunto interese más al lector.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387534165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c176d90892f28968",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

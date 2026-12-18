@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fugitivo de la desesperación (Poetica satori) está dirigido a lectores que buscan poesía en castellano. Por su género, responde a un interés literario diferente del de quienes prefieren una novela con una trama narrativa continuada.",
+      "texto": "Encaja con lectores adultos de poesía que aceptan un volumen amplio, de 232 páginas, firmado por Sakutarô Hagiwara. El título, Fugitivo de la desesperación, anuncia un tono grave que conviene tener en cuenta antes de elegirlo. No encaja con quien busque narrativa con personajes, diálogo y desenlace.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura, presentada como libro de tela, contiene 232 páginas. La encuadernación rígida favorece la conservación del ejemplar durante las relecturas y ofrece una presentación física adecuada para regalar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura es el único formato y protege mejor un poemario de 232 páginas pensado para relectura. También funciona mejor como regalo que una edición frágil, porque se conserva en estantería. Quien quiera leer en móvil no tiene alternativa digital en esta edición.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la poesía con 100 poemas para matar el tiempo, de Manuel Vivanco. Ambos títulos permiten acercarse a autores diferentes: este volumen pertenece a Sakutarô Hagiwara, mientras que el otro reúne una selección de poemas identificada por su cantidad en el propio título.",
+      "texto": "Se compara con 12 sones para 12 poetas por el terreno poético compartido. Se diferencia porque aquí firma un solo autor, Sakutarô Hagiwara, frente a una propuesta de varios poetas.",
       "evidencias": [
         "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a0b2dbcee38448e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "672fc79950942dc9",
+  "origen": "meta-web"
 }

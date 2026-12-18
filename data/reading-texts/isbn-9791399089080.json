@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la divulgación de ciencia y quiere un número monográfico sobre cuántica en formato revista. No encaja con quien busca un manual universitario de física o una introducción larga y sistemática. Su cabecera es Revista Trépanos.",
+      "texto": "Cuántica: 23 encaja con lectores adultos interesados en publicaciones científicas en castellano. Su título remite a la cuántica y su clasificación editorial lo sitúa en el ámbito de la ciencia. No responde a la búsqueda de una novela de ciencia ficción ni se presenta como un manual universitario con ejercicios.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 116 páginas. Ese formato de revista permite leer por artículos y transportarlo doblado en bolso. Para consulta puntual y lectura en trayectos resulta más ágil que un libro de referencia.",
+      "texto": "Cuántica: 23 está disponible en tapa blanda y reúne 116 páginas. Esta edición en castellano permite leerlo y consultarlo directamente en papel, sin necesidad de pantalla. Por su extensión, resulta más manejable para transportar que un volumen científico de gran tamaño.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Anatomía. Estructuras y sistemas, de Varios autores, comparte autoría coral y enfoque de ciencia, pero Cuántica: 23 (Revista Trépanos) trata física cuántica en formato revista, mientras el otro aborda cuerpo humano. Frente a El libro de la geografía: 39 (El libro de...), de Varios autores, ambos son de Varios autores en divulgación, uno centrado en cuántica y otro en geografía.",
+      "texto": "Cuántica: 23 comparte el interés por la ciencia con Eclipses. La Sombra de un gigante y El libro del clima (Ensayo). Los tres permiten acercarse a cuestiones científicas, pero sus temas son diferentes: cuántica, eclipses y clima, respectivamente. Cuántica: 23 está firmado por Varios autores, mientras que El libro del clima (Ensayo) incluye también a Greta Thunberg.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023286",
-        "isbn-9788446058830"
+        "isbn-9791370468712",
+        "isbn-9788426423344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b832a1e3b563a0b1",
-  "origen": "meta-web"
+  "fuente_hash": "3f6a9a9a004f4d6f",
+  "origen": "copilot-web"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788498891416",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de ciencia ficción dispuestos a una novela de 480 páginas de Adrian Tchaikovsky. No encaja con quien prefiere relatos breves o narrativa sin ese marco de género.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Consta solo en tapa dura, con 480 páginas. Resulta más adecuada para guardar y releer que para transportar cada día.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Herederos del tiempo, también de Adrian Tchaikovsky, por compartir autor. La diferencia visible está en el título, Huérfanos de la Tierra: 106, y en sus 480 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788498891195"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "9bfd41e956b2eb46",
+  "origen": "meta-web"
+}

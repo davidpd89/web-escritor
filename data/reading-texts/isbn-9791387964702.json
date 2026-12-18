@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro dentro de ensayo, historia y narrativa contemporánea, con 240 páginas de Danilo Kis. No encaja con quien quiere novela con trama lineal ni con quien evita textos dramáticos.",
+      "texto": "Noche y niebla: 401 encaja con lectores adultos interesados en la literatura dramática y su relación con la historia. Se ajusta menos a quienes buscan exclusivamente entretenimiento ligero o una lectura infantil.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas se subrayan y transportan fácil, y la edición de Editorial Acantilado funciona para estudio. Al estar solo en este formato, no hay versión en tapa dura, Kindle o audiolibro.",
+      "texto": "La edición en tapa blanda reúne 240 páginas en un volumen físico adecuado para la lectura habitual. Permite marcar pasajes, incorporar anotaciones y consultar fragmentos durante una relectura.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1936: 278 (Teatro) comparte con Noche y niebla: 401 el interés por la literatura dramática y su dimensión histórica. La diferencia está en la autoría: el primero reúne a varios escritores, mientras que el segundo pertenece exclusivamente a Danilo Kis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410060739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5c6e45db40fc2ca",
-  "origen": "meta-web"
+  "fuente_hash": "cbc2a8c8b51f7d11",
+  "origen": "chatgpt-web"
 }

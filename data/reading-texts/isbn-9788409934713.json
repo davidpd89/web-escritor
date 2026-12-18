@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción en castellano con Todo a su tiempo, de Maruja Roselló Moscardó, una novela de 239 páginas. No encaja con quien evita la ciencia ficción o quiere poesía, ensayo o clásicos de aventuras, porque la editorial la incluye solo en ciencia ficción.",
+      "texto": "Todo a su tiempo encaja con lectores que buscan narrativa de ciencia ficción en castellano y prefieren libros de extensión intermedia. Sus 239 páginas ofrecen una lectura más próxima a ese género que a los intereses de quienes buscan narrativa estrictamente realista o divulgación científica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todo a su tiempo ofrece Tapa blanda y Kindle; la edición en tapa blanda tiene 239 páginas y funciona para lectura reposada y préstamo. La versión Kindle permite llevar las 239 páginas en el móvil y continuar en cualquier parte.",
+      "texto": "La tapa blanda permite leer las 239 páginas en papel, conservar el ejemplar en una colección personal o regalarlo. La edición Kindle facilita llevar Todo a su tiempo en un lector electrónico o en el móvil, ajustar el tamaño de letra y retomar la lectura durante los desplazamientos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984, de George Orwell, y 2.350, ¡El año del contacto!, de Carlos García Barbé, ofrecen otras opciones dentro de la ciencia ficción. Frente a estas obras de distinta autoría, Todo a su tiempo permite acercarse a la narrativa del género escrita por Maruja Roselló Moscardó.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43aa2f4ae66cf4c9",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,49 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia derecho e historia y quiere profundizar en las Leyes de Reforma en la sociedad mexicana. No encaja con quien busca ficción o síntesis breve, porque La impronta de las Leyes de Reforma en la sociedad mexicana: 1045 (Doctrina Jurídica), de José Luis Soberanes Fernández y Carmen-José Alejos Grau, tiene 660 páginas.",
+      "texto": "Está dirigido a lectores adultos interesados en la historia del derecho y en las consecuencias sociales de las reformas legislativas. Sus 660 páginas y su enfoque jurídico e histórico encajan con una lectura de estudio o consulta. No responde a quien busca una novela histórica ni una introducción breve a las Leyes de Reforma.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina las Leyes de Reforma desde su relación con la sociedad mexicana, dentro de un marco jurídico e histórico. El título pone el foco en la huella social de esas leyes, más que en una exposición general de acontecimientos políticos. La obra pertenece a la colección Doctrina Jurídica y tiene una extensión de 660 páginas.",
+      "evidencias": [
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 660 páginas, un volumen denso de Instituto de Investigaciones Juridicas pensado para mesa de trabajo. Ese formato permite subrayar, anotar y consultar capítulos con calma.",
+      "texto": "La edición en tapa blanda reúne las 660 páginas de la obra en un único volumen físico. Este formato permite consultar el texto, utilizar marcadores y volver a pasajes concretos durante el estudio de las Leyes de Reforma. Por su extensión, conviene tener en cuenta el manejo del volumen si se va a transportar con frecuencia.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Administración romana y lucha contra la piratería: del hostis humani generis a la jurisdicción universal contemporánea: COLECCIÓN «ROMA, DERECHO Y GLOBALIZACIÓN» (monografico), de José Luis Zamora Manzano, que aborda piratería y jurisdicción universal, este título se centra en la impronta de las Leyes de Reforma. Con Breve historia del Derecho Romano (LIBROS TECNICOS Y DE CONSULTA), de Fernando Gil González, comparte el encuadre en derecho, pero con otro corpus y otro periodo.",
+      "texto": "Comparte con Constituciones fundacionales del Perú: 49 (Leyes) el interés por las leyes y su contexto histórico, aunque se centra en la sociedad mexicana y las Leyes de Reforma, frente al marco constitucional peruano del otro título. También se relaciona con Breve historia del Derecho Romano (LIBROS TECNICOS Y DE CONSULTA) por su dimensión jurídica e histórica, pero cambia el derecho romano por las reformas mexicanas.",
       "evidencias": [
         "titulo",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370650148",
-        "isbn-9788412474770"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina la influencia de las Leyes de Reforma sobre la sociedad mexicana desde una perspectiva histórica y jurídica. El estudio vincula las transformaciones legislativas con sus repercusiones sociales, situando el derecho en su contexto histórico.",
-      "evidencias": [
-        "titulo",
-        "categorias"
+        "isbn-9788412474770",
+        "isbn-9788498161427"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "0338919f55b902a9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

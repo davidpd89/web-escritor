@@ -4,21 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un estudio de Historia sobre Habana en julio de 1933 bajo el Machadato. Encaja con lectores interesados en represión y denuncia pública de ese periodo, no con quien espere novela o ensayo actual sobre otro país.",
+      "texto": "Encaja con quien busca historia política centrada en el Machadato y en una acusación pública situada en julio de 1933. No es una lectura de ficción ni un repaso general, porque el título acota el caso a una página de horror concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda en formatos disponibles, con 196 páginas en la edición de Mercurio Editorial. Es un volumen breve en tapa blanda que cabe en una mano y permite lectura seguida.",
+      "texto": "La opción disponible es la tapa blanda, con 196 páginas en un volumen manejable para leer y subrayar. Al no figurar otro formato, la elección se reduce a aceptar ese ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con A la sombra del imperio: Rusia, Occidente y el camino hacia el abismo, también centrado en poder e historia política. Se diferencia en el foco: este libro se concentra en el Machadato en 1933, mientras que aquel mira las ambiciones imperiales de Moscú.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410648043"
       ]
     }
   ],

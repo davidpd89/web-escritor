@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de viajes entendidos como lectura del territorio por montes, valles y llanuras, con escritores como hilo. No encaja con quien busque una guía práctica de rutas o una novela, porque Paisajes del camino: Escritores por montes, valles y llanuras: 90 (Periplos) de Eduardo Martínez de Pisón es un ensayo de 324 páginas incluido en viajes.",
+      "texto": "Paisajes del camino: Escritores por montes, valles y llanuras: 90 (Periplos), de Eduardo Martínez de Pisón, vincula los paisajes y los desplazamientos con la literatura. Sus 324 páginas corresponden a una obra clasificada como ensayo y viajes. Por su planteamiento, se aleja de las guías centradas exclusivamente en datos prácticos para organizar desplazamientos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, en edición de Fórcola Ediciones, con 324 páginas. La tapa blanda resulta cómoda para llevar en mochila y anotar referencias de autores durante el camino.",
+      "texto": "Las 324 páginas de Paisajes del camino: Escritores por montes, valles y llanuras: 90 (Periplos) se publican en tapa blanda. Fórcola Ediciones ofrece una edición física en castellano que permite consultar y releer los pasajes sobre escritores y paisajes. Su extensión corresponde a un volumen de lectura prolongada.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminos de agua: Viajes literarios por los ríos: 83 (Periplos) comparte con Paisajes del camino: Escritores por montes, valles y llanuras: 90 (Periplos) la relación entre literatura y territorio. Eduardo Martínez de Pisón figura en ambas obras, aunque la primera también está firmada por Fernando Peña Rambla. Una centra su recorrido en los ríos; la otra amplía el paisaje a montes, valles y llanuras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419969354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2eef9709b07067cd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

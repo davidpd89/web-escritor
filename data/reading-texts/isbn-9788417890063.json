@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos interesados en el misterio que aprecian un enfoque de humanidades y ensayo. Quienes busquen narrativa infantil o juvenil no encontrarán aquí ese tipo de contenido.",
+      "texto": "Culpa la tienes tu,la (Humanidades), de Quico Espino, encaja con lectores adultos que buscan obras relacionadas con el misterio y los clásicos. Su clasificación combina esos ámbitos, por lo que puede interesar a quienes exploran títulos fuera del thriller contemporáneo más convencional. Resulta menos afín a quien busca exclusivamente romance, fantasía o narrativa infantil.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, la ambientación en la intriga y el misterio, si bien la propuesta de Jacobsen se plantea como una cuenta atrás de adviento. Frente a 4 mentiras, de Francesca Cala, el texto de Quico Espino añade una vertiente de ensayo vinculada a las humanidades.",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, ofrece un punto de comparación por su vinculación con el thriller. Culpa la tienes tu,la (Humanidades), de Quico Espino, figura entre las obras de misterio y clásicos, mientras que el título de Per Jacobsen se presenta como un thriller de adviento. La diferencia para el lector está en esa orientación navideña explícita frente a una clasificación que también remite a los clásicos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427055063",
-        "isbn-9788419074409"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a2ca4cf76861543e",
-  "origen": "gemini-api:gemini-flash-latest"
+  "origen": "copilot-web"
 }

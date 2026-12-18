@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía romántica ambientada en instituciones académicas, con magia oscura e investigaciones criminales. Se aleja de las historias universitarias realistas y del romance cotidiano por la presencia de asesinatos, secuelas bélicas y conspiraciones mágicas.",
+      "texto": "Se dirige a lectores juveniles interesados en la fantasía académica, los misterios sobrenaturales y las relaciones románticas entre personajes enfrentados. Encaja menos con quienes prefieren romances ligeros, debido a la presencia de asesinatos, secuelas de guerra y prácticas de magia oscura.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,15 +12,16 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una fantasía romántica que combina investigación criminal y aprendizaje de magia oscura en un entorno universitario. La relación sentimental se desarrolla mediante una colaboración inicialmente conflictiva, condicionada por las experiencias bélicas de los protagonistas.",
+      "texto": "El hechizo más oscuro combina fantasía universitaria, investigación criminal y tensión romántica. El conflicto sentimental se desarrolla en paralelo a una conspiración que amenaza a la comunidad mágica, mientras los protagonistas afrontan las consecuencias personales de una guerra anterior.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 552 páginas con cubierta rígida para conservar en la biblioteca personal. Kindle permite llevar la novela completa en un dispositivo electrónico sin transportar el volumen. El audiolibro ofrece una alternativa para escuchar la historia durante desplazamientos o tareas cotidianas.",
+      "texto": "La tapa dura ofrece una encuadernación resistente para conservar una novela de 552 páginas. Kindle facilita la lectura de una obra extensa sin cargar con el volumen físico. El audiolibro permite seguir la narración durante desplazamientos o actividades compatibles con la escucha.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -28,11 +29,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Academia selentia, de Judith Camacho, la referencia a un entorno académico. La propuesta específica de Wanda Hellmund combina estudios universitarios de magia, una investigación por asesinato y una relación entre personajes afectados por la guerra.",
+      "texto": "Academia selentia, de Judith Camacho, ofrece un punto de comparación por la referencia académica de su título y el entorno universitario de El hechizo más oscuro. La novela de Wanda Hellmund se distingue por combinar el aprendizaje de magia prohibida con una investigación criminal y las heridas emocionales de sus protagonistas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399059663"
@@ -41,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "737323e53c3e6a63",
+  "fuente_hash": "bfca3e0ff9b3b752",
   "origen": "chatgpt-web"
 }

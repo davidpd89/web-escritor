@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo, de Mario Galán, encaja con lectores de biografías y memorias y ocio y tiempo libre que quieren el día a día del periodismo en carrera. No encaja con quien busque ficción o manual técnico, porque parte de la experiencia profesional de Mario Galán en Letrame Grupo Editorial.",
+      "texto": "Dirigido a quienes siguen el rally Dakar, el periodismo deportivo o los relatos de experiencia real escritos por Mario Galán. Quienes busquen ficción pura o un manual de mecánica no hallarán ese enfoque. Sus 362 páginas exigen tiempo y continuidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo, de Mario Galán, figura en Tapa blanda con 362 páginas en castellano. Ese formato aguanta bien la lectura en viaje y permite marcar etapas, mapas y anécdotas sin peso extra.",
+      "texto": "En tapa blanda, sus 362 páginas equilibran volumen y portabilidad para leer viajes o tardes sin el peso del cartoné. Sirve como lectura de fondo o regalo para aficionados al motor; no consta en tapa dura, Kindle ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 366 futbolistas de todos los tiempos que han hecho historia, de Alfredo Relaño, prioriza la crónica periodística en primera persona sobre el repaso enciclopédico. Frente a 12 canastas: 1 (Autor), de Carlos Álvarez, traslada el foco deportivo desde el baloncesto hacia la resistencia en el desierto.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387719883",
+        "isbn-9788467081947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74bc52734f85b1e5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

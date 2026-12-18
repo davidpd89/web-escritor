@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ibáñez Mítico 2 - El preboste de seguridad está dirigido a lectores desde los 7 años que disfrutan de las historietas humorísticas de Mortadelo y Filemón. También ofrece contenido editorial sobre la trayectoria de Francisco Ibáñez, por lo que no se limita a contar una aventura nueva ni responde a quien busque una novela en prosa.",
+      "texto": "Encaja con lectores a partir de 7 años que disfrutan del humor de Mortadelo y Filemón en historieta. También puede interesar a quien busque material extra sobre Francisco Ibáñez, y no a quien solo quiera una aventura sin contexto editorial.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial",
@@ -15,42 +14,52 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Bruguera presenta Ibáñez Mítico 2 - El preboste de seguridad en tapa dura con sobrecubierta y 64 páginas. Esta recuperación incluye la historieta completa, viñetas restauradas, material inédito y un prólogo de Jordi Canyissà, con el propósito de acercarse a la versión dibujada originalmente por Francisco Ibáñez.",
+      "texto": "Esta edición presenta El preboste de seguridad de forma íntegra, con material inédito y viñetas restauradas. Incluye un prólogo de Jordi Canyissà y forma parte de la colección Ibáñez Mítico.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
-        "numero_paginas",
         "sinopsis_editorial",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada para Ibáñez Mítico 2 - El preboste de seguridad comienza a los 7 años. Sus 64 páginas combinan una aventura gráfica de humor con materiales adicionales sobre su creación, en una edición física de tapa dura con sobrecubierta.",
+      "texto": "Está recomendado a partir de 7 años y consta de 64 páginas de cómic y humor. La edición de Bruguera es en tapa dura con sobrecubierta e incluye la historieta de Mortadelo y Filemón con prólogo de Jordi Canyissà. También incorpora material inédito y viñetas restauradas.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "edicion"
+        "editorial",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con sobrecubierta reúne las 64 páginas de Ibáñez Mítico 2 - El preboste de seguridad en un ejemplar físico que permite observar las viñetas restauradas y conservar el material adicional. Kindle ofrece la opción de leerlo digitalmente, aunque la presentación de las páginas dependerá de la pantalla utilizada.",
+      "texto": "Hay Tapa dura y Kindle para un cómic de 64 páginas recomendado a partir de 7 años. La tapa dura con sobrecubierta de Bruguera conserva en papel la historieta íntegra, el prólogo de Jordi Canyissà, el material inédito y las viñetas restauradas. Kindle lo pone en pantalla en el móvil, útil para consultarlo sin llevar el ejemplar de Ibáñez Mítico.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "edad_recomendada",
+        "edicion",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Mortadelo y Filemón. ¡Miseria, la bacteria! (Magos del Humor 172), de Francisco Ibáñez, por compartir autor y personajes. Ibáñez Mítico 2 - El preboste de seguridad se diferencia por recuperar la historieta con prólogo, material inédito y viñetas restauradas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788402432001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5a9feca4b0538f37",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estraperlo encaja con lectores de narrativa interesados en obras de temática histórica y de extensión considerable. Sus 620 páginas requieren una dedicación mayor que la que busca quien prefiere relatos breves o novelas cortas.",
+      "texto": "Estraperlo se dirige a lectores adultos que buscan una novela extensa dentro del ámbito de la narrativa histórica. La obra de Óscar Figueruelo Burrieza tiene 620 páginas y está publicada en castellano. Por su extensión, encaja menos con quienes prefieren lecturas breves; tampoco responde a la búsqueda de un manual o un ensayo histórico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 620 páginas de Estraperlo en un volumen de cubierta flexible. Su extensión favorece una lectura repartida en varias sesiones, aunque conviene tener presente el tamaño del ejemplar si se pretende transportar habitualmente.",
+      "texto": "Estraperlo se presenta en tapa blanda, con 620 páginas en castellano. La edición corresponde a Salto Al Vacío0 y reúne la obra de Óscar Figueruelo Burrieza en un único volumen físico. Su extensión es un factor práctico para quien quiera transportarlo durante los desplazamientos o leerlo fuera de casa.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estraperlo puede compararse con 1898-El padre ausente, de Alfonso De Sas, y 36-39: Malos tiempos: Edición total, de Carlos Giménez, por su presencia entre las lecturas históricas del catálogo. Los títulos de estas dos obras incorporan referencias temporales, mientras que Estraperlo se identifica por un término asociado a prácticas comerciales clandestinas. La novela de Óscar Figueruelo Burrieza tiene 620 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9db4c31b41787b53",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

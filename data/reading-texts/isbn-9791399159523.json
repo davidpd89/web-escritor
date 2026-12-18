@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Egipto y en formas de aproximarse a un destino distintas del turismo convencional. Su planteamiento ensayístico responde menos a los intereses de quienes buscan exclusivamente una guía práctica para organizar sus vacaciones.",
+      "texto": "Agua, orden y relato. Turista por Egipto a contrapelo: 1 (Viajes) se dirige a lectores adultos interesados en los viajes y en las miradas personales sobre los destinos. León Arsenal firma un volumen de 214 páginas cuyo título sitúa Egipto en el centro de la propuesta. No encaja con quien busca una novela de ficción o un manual técnico de transporte y alojamiento.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 214 páginas y resulta manejable para llevar durante un desplazamiento. Su extensión permite alternar la lectura en casa con sesiones más breves durante un viaje.",
+      "texto": "Agua, orden y relato. Turista por Egipto a contrapelo: 1 (Viajes) se publica en tapa blanda, con 214 páginas. La edición de Kokapeli permite llevar el volumen durante un desplazamiento y consultarlo sin conexión ni dispositivos electrónicos. Su extensión también facilita dividir la lectura en varias sesiones.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua, orden y relato. Turista por Egipto a contrapelo: 1 (Viajes) puede compararse con Descifrando Washington (Ciudades contadas), de Sara Canals Serra: ambos se aproximan a un destino desde una perspectiva que va más allá de su imagen habitual. Sara Canals Serra aborda la capital estadounidense y su imagen oficial; León Arsenal sitúa su mirada turística en Egipto. Cambian el territorio y la autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408321491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d900d76d62cea53",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

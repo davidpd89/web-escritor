@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que buscan cuentos breves para acompañar la crianza, porque Cuentos para criar con sentido común (Nube de Tinta), de Armando Bastida, se presenta como relatos vinculados a la crianza. No encaja con quien busque una antología infantil sin enfoque parental.",
+      "texto": "Encaja con adultos que buscan cuentos sobre criar con sentido común, de Armando Bastida, y no solo una historia infantil suelta. Sus 96 páginas permiten leer un cuento, comentarlo y volver a él cuando surge una situación de crianza. No encaja igual con quien quiere una novela infantil larga ni con quien evita temas de familia y crianza.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas de Nube de Tinta se sostienen bien para lectura en voz alta y para tener a mano en casa. En Kindle ocupa poco y se lleva entero en el móvil para consultas rápidas.",
+      "texto": "En tapa dura, sus 96 páginas se prestan a regalo, a dejar el libro a mano y a consultar cuentos concretos muchas veces. En Kindle se lee en el móvil cuando se quiere llevar sin volumen, por ejemplo en una sala de espera. Si se va a compartir en casa, el papel facilita pasar de un cuento a otro; si se lee en solitario fuera, gana la edición digital.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y enfoque con Cuentos para criar con amor y respeto, también de Armando Bastida. Se diferencia de Mara y el miedo: Un cuento para aprender a acompañar el miedo (Los niños del parque), centrado en el miedo según su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788417605865",
+        "isbn-9798255307197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68194a928a7e570f",
+  "fuente_hash": "55b1fddb54041aeb",
   "origen": "meta-web"
 }

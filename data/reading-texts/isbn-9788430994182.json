@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en el pensamiento de Friedrich Nietzsche y en las relaciones entre filosofía y arte. Su atención específica a Wagner encaja menos con quienes buscan una introducción general a la historia de la filosofía.",
+      "texto": "Encaja con quien se interesa por Friedrich Nietzsche y por Wagner a la vez, en 216 páginas situadas entre filosofía, ensayo y arte. Es una lectura de estudio o de interés previo, no una puerta de entrada general a la filosofía. No encaja con quien busca ficción, una biografía completa o un libro sobre música sin carga filosófica.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 216 páginas y permite trabajar directamente sobre el texto durante la lectura. El soporte físico facilita el subrayado, las anotaciones al margen y la consulta de pasajes previamente señalados.",
+      "texto": "La edición de Tecnos es en tapa blanda y es el único formato disponible para sus 216 páginas. Ese tamaño permite llevarlo a una biblioteca o clase y subrayar en papel sin cargar un volumen grueso. Quien prefiera buscar términos en pantalla tendrá que trabajar solo con el ejemplar físico.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Así habló Zaratustra: Un Libro Para Todos Y Para Ninguno, también de Friedrich Nietzsche. Se diferencia en el foco: estos son escritos sobre Wagner y aquel se centra en Zaratustra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491054313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "02b16780ce063aaa",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

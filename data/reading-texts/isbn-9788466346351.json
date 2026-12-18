@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que entran a George Orwell por la vía visual y prefieren cómic y novela gráfica a la novela original. No encaja con quien busca solo texto sin ilustraciones, porque la edición es la novela gráfica de 176 páginas incluida en narrativa juvenil.",
+      "texto": "Encaja con lectores juveniles que quieren acercarse a George Orwell en novela gráfica. Tiene 176 páginas; quien busque solo texto en prosa encontrará una versión dibujada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y en Kindle, con 176 páginas en edición de Penguin Bolsillo. La tapa dura resiste mejor la lectura repetida y queda bien como regalo; el Kindle permite llevar las 176 páginas en el móvil y consultar al momento.",
+      "texto": "La tapa dura de Penguin Bolsillo, publicada en 2019, conviene para conservar y prestar la novela gráfica, hojear las 176 páginas en papel y apreciar las viñetas a tamaño completo sin hacer zoom. El Kindle conviene para llevarla en el móvil en trayectos y leerla fuera de casa sin cargar el volumen. En pantalla pequeña, el dibujo de Bernardi Odyr pierde visión de conjunto y obliga a ampliar viñetas que en papel se ven de un vistazo.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara de forma directa con Rebelión en la granja: Novela gráfica, porque ambos adaptan la misma obra de George Orwell. Se diferencia en la autoría gráfica, ya que este lleva también la firma de Bernardi Odyr.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388454004"
       ]
     }
   ],

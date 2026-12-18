@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de George Orwell interesados en acercarse a su obra mediante la narrativa gráfica. También encaja con aficionados al cómic, pero responde a una preferencia distinta de la de quienes buscan leer la novela en su presentación exclusivamente textual.",
+      "texto": "Christina Dumalasova, Katerina Horakova y George Orwell firman este volumen de 112 páginas en cómic y novela gráfica y política y actualidad. Queda lejos de quienes prefieran prosa extensa o un tratado sin viñetas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 112 páginas de esta novela gráfica durante la conservación y las sucesivas consultas. Su presentación física también responde al uso como regalo o ejemplar de colección para lectores de cómic.",
+      "texto": "La encuadernación en tapa dura protege mejor las 112 páginas ilustradas de Blume frente al uso repetido y sienta bien como regalo en estantería. Sin edición Kindle ni audiolibro en la ficha, el seguimiento de la página depende del objeto impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Rebelión en la granja (la novela gráfica) (Best Seller | Ficción), de George Orwell, Bernardi Odyr, en el punto de partida narrativo, aunque con otro equipo creativo. Se distancia de Dentro de la ballena: Escritos sobre política y literatura (1936-1946), de George Orwell, porque ese volumen reúne textos ensayísticos y no una novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466346351",
+        "isbn-9788434440494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca53ab85216560ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a00272af4ffd56a1",
+  "origen": "gemini-web"
 }

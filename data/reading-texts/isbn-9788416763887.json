@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788416763887",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca una novela gráfica breve vinculada a memorias, con 96 páginas de Arianna Melone. No encaja con quien prefiera una biografía extensa en prosa o una lectura de varios cientos de páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 96 páginas se leen como un volumen ligero para llevar y releer. En Kindle, el mismo título se consulta en pantalla sin cargar el ejemplar impreso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Almudena. Una biografía: Una biografía / A Biography por el interés biográfico, aunque Las jóvenes de Safo se presenta en 96 páginas. También dialoga con Andersen: una vida de cuentos (Tiralíneas), centrado en una vida, frente a un título que pone el foco en varias jóvenes.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426426536",
+        "isbn-9791387702274"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e03009591c6fcd54",
+  "origen": "meta-web"
+}

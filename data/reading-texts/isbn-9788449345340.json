@@ -4,35 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen a Angélica Velasco Sesma y quieren una ética ecofeminista del cuidado, la compasión y la no violencia. No encaja con quien busque manual práctico o ficción, porque es un ensayo de 336 páginas en tapa blanda.",
+      "texto": "Conecta con lectores interesados en el pensamiento político, la filosofía moral y las propuestas ecofeministas centradas en el cuidado. Angélica Velasco Sesma desarrolla en 336 páginas una reflexión publicada por Ediciones Paidós. No encaja con quien busque narrativa de entretenimiento ni análisis puramente estadísticos sin marco ético.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la ternura llevada a lo bestia como base para una ética ecofeminista. El enfoque une cuidado, compasión y no violencia para pensar la relación con los animales y con lo político desde la propuesta de Angélica Velasco Sesma.",
+      "texto": "Plantea una ética ecofeminista articulada en torno al cuidado, la compasión y la no violencia dentro de la colección Contemporánea. El texto cruza ensayo, filosofía y cuestiones de poder y política en castellano. Su edición figura con fecha del 15 de abril de 2026 en Ediciones Paidós.",
       "evidencias": [
         "titulo",
-        "autores"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Ediciones Paidós, con 336 páginas que se manejan bien para subrayar y anotar. En Kindle se lleva entero en el móvil y permite buscar pasajes sobre cuidado y no violencia durante la lectura.",
+      "texto": "Se ofrece en tapa blanda y en Kindle, con 336 páginas en la edición impresa de Ediciones Paidós. La tapa blanda facilita la anotación sostenida, mientras que Kindle permite llevar el texto en el móvil o lector electrónico. No consta edición en tapa dura ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot comparte la discusión política y teórica, pero aquí el núcleo es la ética ecofeminista del cuidado y la no violencia. Con Cómo funciona la propaganda: 16 (meta·polis), de Jason Stanley coincide el interés por el poder público, aunque este libro prioriza la compasión y la resistencia no violenta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425454059",
+        "isbn-9791399152142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fcdc62543dbba3b1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

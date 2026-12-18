@@ -4,34 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los perplejos encaja con lectores interesados en la narrativa que incorpora preguntas filosóficas y religiosas a las experiencias personales. Se aparta de las novelas de aventuras convencionales al conceder importancia a la interpretación de las creencias, los recuerdos y las fronteras.",
+      "texto": "Encaja con quien lee narrativa sobre judaísmo, filosofía y viaje tras Maimónides, con una narradora que cuestiona lo heredado. No encaja con quien busca una trama cerrada y lineal: hay fronteras, mapas inestables y recuerdos inciertos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cynthia Rimsky combina recursos de la novela, el ensayo y la escritura de viajes en una misma narración. La búsqueda intelectual vinculada a Maimónides sirve para examinar conflictos entre pensamiento filosófico, religión y autoridad desde una perspectiva contemporánea.",
+      "texto": "Propone una lectura entre novela, diario de viaje, ensayo y crónica, según su propia presentación. El recorrido pasa por Córdoba y sigue los pasos de Maimónides, con desvíos por varias ciudades europeas.",
       "evidencias": [
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 216 páginas y permite marcar pasajes relacionados con las reflexiones filosóficas de la narradora. Kindle ofrece una alternativa para consultar esos fragmentos mediante búsquedas de texto y leer desde dispositivos compatibles.",
+      "texto": "En tapa blanda, sus 216 páginas se leen y se anotan como libro de viaje y ensayo. En Kindle se lleva en el móvil, útil si se lee en trayectos y se quiere buscar un nombre al momento.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ramal (Cuad. Catedra Alfonso Reyes), también de Cynthia Rimsky, por autoría y narrativa contemporánea. Este se define además como diario de viaje y crónica en torno a Maimónides.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789562890908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b9a5e128e3387246",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

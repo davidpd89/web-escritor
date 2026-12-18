@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del humor sobre la escuela en formato de cómic y novela gráfica que propone Maestra de pueblo. La escuela vaciada (Ficción), de Maestra de pueblo, Cristina Picazo. No encaja con quien busca una novela larga, porque son 112 páginas en clave de viñetas.",
+      "texto": "Es para lectores adultos de humor en cómic y novela gráfica que quieran 112 páginas de Maestra de pueblo y Cristina Picazo, en edición de Grijalbo. El título sitúa el asunto en la escuela vaciada, un foco reconocible para quien conoce el ámbito escolar. No encaja con quien busque una historia solo en texto o una novela extensa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 112 páginas de Grijalbo de Maestra de pueblo. La escuela vaciada (Ficción), de Maestra de pueblo, Cristina Picazo, se abren completas para ver viñetas y se prestan con facilidad. En Kindle, el mismo contenido de 112 páginas ocupa una sola descarga y permite llevarlo en el móvil para leer entre clases sin cargar peso.",
+      "texto": "La tapa blanda de Grijalbo hace ligero un volumen de 112 páginas, fácil de llevar, hojear y prestar. El Kindle permite leerlo en móvil o lector sin cargar el ejemplar. Si se quiere compartir en papel, la edición impresa resulta más práctica.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y arranque del título con Maestra de pueblo. Borrón y cuenta nueva (Ficción). Se diferencia de Leo Luna 3 - Un Halloween flipante (Jóvenes lectores) porque ese otro título anuncia otro personaje y público en su nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425358616",
+        "isbn-9791387741341"
       ]
     }
   ],

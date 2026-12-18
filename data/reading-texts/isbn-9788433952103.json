@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo en castellano sobre filosofía contemporánea; la editorial lo incluye en ensayo y filosofía. No encaja con quien espera ficción o guía práctica, porque se plantea como reflexión de 272 páginas en tapa blanda.",
+      "texto": "Encaja con lectores interesados en reflexionar sobre la vida cotidiana desde una perspectiva filosófica. La propuesta de desespectacularizar la existencia se distancia de las lecturas centradas en la ficción o de las guías prácticas para realizar paseos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 272 páginas de Editorial Anagrama. Ese formato sostiene la relectura y las anotaciones en papel de El paseo: Desespectacularizar la vida (Argumentos).",
+      "texto": "Sus 272 páginas se presentan en tapa blanda, un formato que permite alternar la lectura continuada con sesiones más breves. El soporte físico facilita subrayar argumentos y volver sobre las reflexiones que susciten mayor interés.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte con El paseo: Desespectacularizar la vida (Argumentos) su orientación ensayística y filosófica. La diferencia temática reside en la atención que la obra de Remedios Zafra dedica a la espectacularización de la existencia.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d59228c8ce764a0d",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

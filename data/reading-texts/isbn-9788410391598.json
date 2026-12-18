@@ -1,40 +1,42 @@
 {
   "id": "isbn-9788410391598",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en novelas donde las relaciones sentimentales ocupan un lugar central. Encaja menos con quienes prefieren historias en las que el componente amoroso queda subordinado a la investigación criminal o la aventura.",
+      "texto": "Encaja con lectores de romance que quieran 384 páginas de Ashley Poston en castellano. Quien busque fantasía como elemento central puede encontrar aquí una clasificación más centrada en el romance.",
       "evidencias": [
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 384 páginas en tapa blanda permiten repartir la lectura entre varias sesiones sin recurrir a una edición de cubierta rígida. Es un formato práctico para alternar la lectura en casa con los desplazamientos habituales.",
+      "texto": "Solo consta en tapa blanda en la edición de Titania, sin opción en pantalla entre los formatos citados. Sus 384 páginas piden hueco en la bolsa y se leen mejor apoyado en casa o en un trayecto largo que de pie. Como regalo funciona como ejemplar físico, aunque la cubierta flexible se marca antes que una rígida.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A siete años de ti (Titania fresh) y El sonido del amor (Titania fresh) permiten continuar leyendo a Ashley Poston dentro de la misma colección editorial. Sus títulos presentan motivos distintos: el paso del tiempo, el sonido y, en El jardín de algún día (Titania fresh), un espacio asociado al futuro.",
+      "texto": "Comparte autora con A siete años de ti, de Ashley Poston, y con Un amor de novela, de Ashley Poston. Frente a 10 citas a ciegas (Ficción), de Ashley Elston, la diferencia principal es la autoría, aunque ambos títulos se mueven en el romance.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9789566402756",
         "isbn-9788410391154",
-        "isbn-9791388001284",
-        "isbn-9788410391246"
+        "isbn-9788410391208",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10e304443ec1f581",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c9c6337de85be5c1",
+  "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021241320",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La gran vía: Revista madrileña cómico-lírica, fantástico callejera en un acto y cinco cuadros se dirige a lectores adultos interesados en el teatro musical y las revistas escénicas madrileñas. Su estructura dramática y sus 48 páginas la diferencian de los estudios históricos extensos y de las novelas narradas en prosa.",
+      "texto": "Una revista madrileña cómico-lírica en un acto y cinco cuadros es la propuesta de La gran vía: Revista madrileña cómico-lírica, fantástico callejera en un acto y cinco cuadros. Sus 48 páginas se ajustan a lectores interesados en teatro breve y humor escénico; no es una novela de ambientación madrileña ni un estudio histórico sobre urbanismo.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,17 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La gran vía: Revista madrileña cómico-lírica, fantástico callejera en un acto y cinco cuadros está disponible en tapa blanda, publicada por Legare Street Press. Sus 48 páginas permiten manejar el texto durante una lectura o consulta de su estructura teatral, sin necesidad de un volumen de gran extensión.",
+      "texto": "Con 48 páginas, La gran vía: Revista madrileña cómico-lírica, fantástico callejera en un acto y cinco cuadros ofrece una lectura teatral breve en tapa blanda. La edición en castellano de Legare Street Press permite seguir sobre papel la división en un acto y cinco cuadros, además de señalar intervenciones o pasajes para su estudio.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El manual de la buena esposa: 142 (VdB Teatro S.XXI) comparte con La gran vía: Revista madrileña cómico-lírica, fantástico callejera en un acto y cinco cuadros su pertenencia al teatro. La obra de Joaquín Valverde, Felipe Pérez Y González y Federico Chueca se identifica como revista cómico-lírica madrileña, mientras que el título afín remite a la figura de la esposa y cuenta con una autoría colectiva diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387644901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6dc6ed17a5f33391",
-  "origen": "chatgpt-web"
+  "fuente_hash": "412e9984e9fb2788",
+  "origen": "copilot-web"
 }

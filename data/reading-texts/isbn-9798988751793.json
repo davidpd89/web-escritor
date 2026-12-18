@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798988751793",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la guerra de quinta generación y en su presentación desde una perspectiva ciudadana. Por su orientación hacia ese asunto, no corresponde a quien busca una introducción general a la psicología clínica o un relato de ficción bélica.",
+      "texto": "encaja con quien busca política y actualidad en torno a la guerra de quinta generación, planteada como guía del ciudadano. no encaja con quien espera ficción o un ensayo histórico general.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en castellano se publica en tapa blanda y consta de 192 páginas. Este formato permite leer y consultar en papel la sesión introductoria de la guía, conservando el volumen como referencia física.",
+      "texto": "consta en tapa blanda, con 192 páginas sobre la guerra de quinta generación planteada como guía del ciudadano. el formato flexible facilita subrayar y doblar la lectura en sesiones cortas sin el peso de una tapa dura. es manejable para llevarlo a una charla o releer un apartado concreto.",
       "evidencias": [
-        "idioma",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "puede compararse con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección) por el interés en el presente político y social. se diferencia de 3 de Marzo: Huelga, masacre, memoria (ORREAGA), centrado en un hecho y su memoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419132697",
+        "isbn-9788410246904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a799202a6195b703",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa58665390700822",
+  "origen": "meta-web"
 }

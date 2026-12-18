@@ -1,27 +1,41 @@
 {
   "id": "isbn-9786137358047",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores con interés académico o científico en el estudio de Caligus rogercresseyi. Su planteamiento especializado se aleja de las introducciones generales a la ciencia destinadas a lectores sin intereses concretos en esta materia.",
+      "texto": "Encaja con lectores adultos con interés científico o técnico en el ciclo de vida de Caligus rogercresseyi. Quien busque divulgación general puede encontrarlo demasiado especializado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 76 páginas. Su extensión facilita utilizar el ejemplar como material de consulta puntual, subrayar conceptos y conservar anotaciones directamente sobre el papel.",
+      "texto": "Ciclo de vida de Caligus rogercresseyi: Bases experimentales hacia nuevas perspectivas, de Joaquín Neumann Heise y Sofía Siegling Bohn, solo está en tapa blanda de Editorial Académica Española. Sus 76 páginas forman un volumen breve de consulta para revisar las bases experimentales en papel, anotar al margen o llevarlo a una sesión de trabajo. No hay Kindle para buscar Caligus rogercresseyi en pantalla ni tapa dura para un uso más intensivo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, Ciclo de vida de Caligus rogercresseyi: Bases experimentales hacia nuevas perspectivas trata un tema científico concreto. Ambos tienen un carácter formativo, pero difieren por completo en materia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3457d953939ab7ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a5e79a519364f1b4",
+  "origen": "meta-web"
 }

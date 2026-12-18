@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de extensión moderada para incorporar a sus lecturas habituales. Sus 202 páginas ofrecen una alternativa a los volúmenes narrativos extensos y a las lecturas especializadas de carácter técnico o formativo.",
+      "texto": "Orienta a lectores de narrativa contemporánea que prefieren propuestas de editorial independiente como Candaya, y no encaja con quien busca géneros de evasión como fantasía o ciencia ficción. La ficha de José Antonio Garriga Vela se limita a datos editoriales básicos sin adelantar argumento ni franja de edad. Quien necesite un gancho temático explícito antes de comprar encontrará pocas pistas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Candaya en tapa blanda reúne 202 páginas en castellano. Su extensión permite distribuir la lectura en varias jornadas sin necesidad de transportar un volumen especialmente largo, tanto en los desplazamientos cotidianos como durante las vacaciones.",
+      "texto": "La tapa blanda de Muntaner, 38: 113 reúne 202 páginas en un formato práctico para lectura cotidiana y desplazamientos. No dispone de tapa dura, edición Kindle ni audiolibro en este catálogo.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con (A)típicas dentro de las opciones de lectura de narrativa contemporánea. Una diferencia concreta reside en la autoría: José Antonio Garriga Vela firma su obra individualmente, mientras que (A)típicas reúne a Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "texto": "Con 25 últimos veranos (Memorias), de Stephan Schäfer, coincide en el marco de catálogo de lectura literaria, aunque se separa por el horizonte de memoria explícita de ese título frente a la formulación de Muntaner, 38: 113. Respecto a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, varía la autoría y el planteamiento de conjunto.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8aaabb73494af0d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "626eff8620738fd5",
+  "origen": "gemini-web"
 }

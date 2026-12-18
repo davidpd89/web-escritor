@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en la relación entre la creación artística, las experiencias biográficas y la salud mental. Su atención al internamiento psiquiátrico de Leonora Carrington lo distingue de las lecturas dedicadas exclusivamente a contemplar o estudiar obras de arte.",
+      "texto": "Encaja con lectores adultos que quieran una biografía breve de Leonora Carrington apoyada en sus memorias y en su producción artística. Quien busque solo una lectura sobre arte encontrará también análisis psiquiátrico del internamiento en Santander.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Juan Francisco Díez Manrique combina la reconstrucción biográfica con el análisis artístico y psiquiátrico. Examina las circunstancias del ingreso de Leonora Carrington en Santander, las interpretaciones diagnósticas de su caso y el contenido de sus delirios, tomando sus memorias como punto de partida.",
+      "texto": "Trata la vida de Leonora Carrington, su producción artística y el episodio que condujo a su internamiento en Santander. Juan Francisco Díez Manrique revisa además criterios diagnósticos en psiquiatría y aspectos de las temáticas delirantes en 30 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 30 páginas, la edición en tapa blanda tiene la extensión de un estudio biográfico breve y permite conservar anotaciones junto al texto. El formato Kindle facilita su lectura en dispositivos electrónicos y la búsqueda de términos relacionados con el análisis psiquiátrico y artístico.",
+      "texto": "En tapa blanda, sus 30 páginas se leen como un cuaderno breve y fácil de llevar. En Kindle conviene a quien prefiera leerlo en el móvil o guardarlo junto a otros textos cortos sin ocupar espacio.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano e Inge Kloepfer, por el interés en una trayectoria personal. La diferencia está en el objeto: Leonora Carrington: (Las fantasías que nos habitan) se centra en memorias, producción artística e internamiento en Santander.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f12d26fd0c6d4566",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9789948469254",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Libro de Alá, de Shiekh Sultan Al Qasimi, encaja con quien busca un texto breve de 26 páginas sobre materia religiosa. Quien busque una obra teatral o una novela no encontrará aquí ese formato.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Alqasimi Publications en tapa blanda reúne 26 páginas en castellano. Esa extensión tan breve permite leer el texto completo en una sesión y consultarlo después por pasajes. La tapa blanda lo hace ligero para llevar y fácil de guardar junto a otros libros breves del mismo autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La causa, de Shiekh Sultan Al Qasimi, comparte autoría y brevedad, pero Libro de Alá se inscribe en materia religiosa, no en teatro. También se distingue de Alejandro Magno, de Shiekh Sultan Al Qasimi, porque no es una pieza sobre una figura histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789948469278",
+        "isbn-9789948469209"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7b9de52e5192ab86",
+  "origen": "meta-web"
+}

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan novela histórica larga de José López Martínez, con Un extraño en Antioquía de 580 páginas incluida en novela histórica. No encaja con quien quiere cómic breve o guía práctica, porque aquí hay narración extensa en tapa blanda.",
+      "texto": "Encaja con lectores adultos que buscan novela histórica y relatos de familia y crianza con un desarrollo largo, ya que suma 580 páginas. Puede quedar lejos de quien prefiere lecturas breves o centradas en géneros distintos a la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un extraño en Antioquía está en Tapa blanda, con 580 páginas que requieren buen apoyo en lectura prolongada. Ese formato de Universo de Letras mantiene el peso contenido para un volumen de este tamaño.",
+      "texto": "La edición disponible es en tapa blanda, con 580 páginas publicadas por Universo de Letras en castellano. Resulta adecuada para llevar en mano durante el trayecto diario o guardar en estantería, aunque no ofrece alternativa digital ni de audio en este catálogo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, comparte un enfoque narrativo centrado en la memoria y el vínculo familiar, aunque Un extraño en Antioquía reúne 580 páginas bajo la firma de José López Martínez. También se diferencia de 36-39: Malos tiempos: Edición total, de Carlos Giménez, por su publicación en castellano en tapa blanda a cargo de Universo de Letras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "03716571a76b886f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

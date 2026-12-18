@@ -4,10 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cree en los sueños y ellos te crearán (edición especial firmada por el autor) (Campaña | Libros firmados), de Albert Espinosa, encaja con lectores juveniles interesados en la fantasía y los temas de crecimiento personal. La obra también se relaciona con la familia, la crianza y la autoayuda. Sus 128 páginas ofrecen una extensión breve frente a las novelas de fantasía de largo recorrido.",
+      "texto": "Encaja con lectores infantiles interesados en la fantasía y las lecturas relacionadas con el crecimiento personal. Su orientación familiar y su extensión de 128 páginas se ajustan también a la lectura compartida, frente a quienes buscan una novela fantástica extensa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial",
         "numero_paginas"
@@ -15,25 +13,37 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición especial es la firma de Albert Espinosa en un volumen de tapa dura. Penguin Bolsillo presenta la obra en castellano, con una extensión de 128 páginas. Su encuadernación y la firma aportan dos características físicas relevantes para quienes coleccionan ejemplares del autor.",
+      "texto": "Esta edición especial se distingue por incorporar la firma de Albert Espinosa y presentarse en tapa dura. Publicada por Penguin Bolsillo, contiene 128 páginas en castellano y combina el interés por la lectura con el valor de conservar un ejemplar firmado.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Cree en los sueños y ellos te crearán (edición especial firmada por el autor) (Campaña | Libros firmados) es de tapa dura. Con 128 páginas, ofrece una lectura breve en un volumen rígido que puede conservarse y consultarse de nuevo. La firma de Albert Espinosa convierte esta presentación en una alternativa física para regalo o colección.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para proteger las 128 páginas durante el uso habitual. La firma del autor añade un elemento diferenciador para quienes buscan un ejemplar físico destinado al regalo o a una colección personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escamas doradas: La fuerza más grande del universo comparte autoría con este libro y combina la fantasía con cuestiones emocionales. Aquella obra aborda el dolor compartido y el amor mediante una fábula ilustrada, mientras que esta edición pone el acento en los sueños y cuenta con la firma de Albert Espinosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426434555",
+        "isbn-9788466380799"
       ]
     }
   ],

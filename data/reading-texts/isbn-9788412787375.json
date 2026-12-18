@@ -4,47 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Serpientes españolas encaja con lectores interesados en los reptiles y el conocimiento científico de la fauna. Su temática se aleja de los intereses de quienes buscan relatos de ficción protagonizados por animales o contenidos de entretenimiento narrativo.",
+      "texto": "Encaja con lectores interesados en las serpientes españolas y en una aproximación breve, de 58 páginas. Quien busque ficción o un tratado extenso encontrará un enfoque distinto, firmado por numerosos autores.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El objeto de estudio son las serpientes españolas, delimitadas por el ámbito geográfico que establece el título. La obra se sitúa en el terreno de la ciencia y reúne las aportaciones de un equipo de autores, en lugar de presentarse como el trabajo de una sola firma.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Serpientes españolas está disponible en tapa blanda, con 58 páginas en castellano. Su extensión permite manejarlo como una publicación breve y consultar sus contenidos en papel sin recurrir a un dispositivo electrónico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Serpientes españolas y Pensar España: presente, pasado y futuro comparten una referencia geográfica a España, pero el primero trata un asunto científico y el segundo plantea una perspectiva temporal sobre el país. Además, Eduardo Fernández figura entre los autores de ambas obras, aunque sus objetos de estudio son diferentes.",
+      "texto": "Aborda las serpientes españolas desde la divulgación científica. La autoría compartida por Aitana Barriuso, Marta Canós y otros especialistas marca un enfoque colectivo en solo 58 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa blanda, y con 58 páginas resulta un cuadernillo ligero para llevar en la mochila o consultar antes de una salida al campo. La edición de Ahe no busca el peso ni la rigidez de un manual de estantería, sino una lectura breve sobre serpientes españolas que se puede terminar y repasar sin cargar un volumen grueso. Para quien lo quiera guardar junto a guías de naturaleza, ocupará poco espacio.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pensar España. Presente, pasado y futuro, de Eduardo Fernández, comparte el interés por España, pero su título apunta a una reflexión general y no a un grupo animal. 50 cosas que hay que saber sobre IA, de Keith Mansfield, también divulga, aunque su tema es la IA.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370475581"
+        "isbn-9791387929763",
+        "isbn-9788434441309"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5b45345bd612109",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

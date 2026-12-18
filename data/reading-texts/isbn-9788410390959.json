@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788410390959",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buena gente (Novela grafica), de Isaac Sánchez, se dirige a lectores que prefieren el cómic y la narración gráfica frente a la novela convencional. Sus 112 páginas lo sitúan entre las obras de extensión breve y no responden a quien busca una novela extensa escrita únicamente en prosa.",
+      "texto": "Buena gente encaja con quien quiere leer a Isaac Sánchez en cómic y novela gráfica, en un volumen cerrado de 112 páginas y en castellano. No encaja con quien busque una novela solo en texto, una obra infantil o una lectura larga para varios días.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Buena gente (Novela grafica) se presenta en tapa dura, con 112 páginas en castellano. La cubierta rígida proporciona soporte durante la lectura y protege el volumen al guardarlo, una característica práctica para conservar una novela gráfica en una estantería.",
+      "texto": "La edición de Novela Grafica es en tapa dura, útil si se va a releer, prestar o guardar en la estantería junto a otros cómics. Sus 112 páginas no hacen un tomo pesado, pero la cubierta rígida protege mejor las esquinas y el lomo que una tapa blanda.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 1984 (novela gráfica): Basado en la obra de George Orwell, porque ambos se presentan como novela gráfica. Se diferencia en autoría, ya que Buena gente es de Isaac Sánchez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2dd24d910d264fb0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c7c5f905eb8f8709",
+  "origen": "meta-web"
 }

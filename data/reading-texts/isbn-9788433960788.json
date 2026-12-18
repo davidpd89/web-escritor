@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la prosa breve de Amélie Nothomb y de historias centradas en relaciones tensas; Antichrista: 754 (Compactos), de Amélie Nothomb, tiene 136 páginas y se lee en una tarde. No encaja con quien busca cómic, ensayo histórico o manuales extensos, ni con quien evita conflictos interpersonales intensos.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que quieren a Amélie Nothomb en 136 páginas. No encaja con quien busca una novela larga, porque Antichrista: 754 (Compactos) es breve y de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, como libro de bolsillo de Editorial Anagrama de 136 páginas. Ese formato ligero cabe en bolsillo y facilita la lectura en transporte, sin pretensión de archivo.",
+      "texto": "La edición de bolsillo en tapa blanda deja las 136 páginas de Amélie Nothomb en un volumen ligero para leer fuera de casa y terminar en pocas sesiones. En papel resulta fácil volver a una escena marcada y prestar el ejemplar. Quien prefiera pantalla tendrá que elegir otra edición, porque esta de Editorial Anagrama es impresa.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
+        "autores",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Estupor y temblores: 747 (Compactos) porque ambos comparten autora y colección en el título. Se diferencia de Atentado (Narrativa (Circe)) porque ese se anuncia en otra colección distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788477653288",
+        "isbn-9788433960764"
       ]
     }
   ],

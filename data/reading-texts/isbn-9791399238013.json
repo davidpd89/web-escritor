@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Arte y diseño que siguen la obra de Neil Young a través del disco Harvest. No encaja con quien busca novela o manual práctico, porque se trata de un ensayo de 216 páginas de Luis Lapuente y Ana Aréjula.",
+      "texto": "Harvest. La mina de oro de Neil Young: 23 (Elepé) se dirige a lectores interesados en la música de Neil Young y en libros dedicados a discos concretos. Sus 216 páginas permiten abordar ese interés en un volumen independiente. Encaja menos con quien busca una novela de ficción o una biografía general del músico.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 216 páginas de Harvest. La mina de oro de Neil Young: 23 (Elepé) se hojean bien y permiten ver maquetación propia de Efe Eme. Es el único formato disponible en esta edición.",
+      "texto": "Harvest. La mina de oro de Neil Young: 23 (Elepé) se publica en tapa blanda, con 216 páginas en castellano. Esta edición de Efe Eme permite consultar el libro en papel y transportarlo sin el peso habitual de una encuadernación rígida. Es una opción física para leerlo por partes o conservarlo junto a otros libros sobre música.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Harvest. La mina de oro de Neil Young: 23 (Elepé) puede compararse con 10 lecciones en mi vida: Lo que de verdad importa, ya que ambos se relacionan con figuras musicales. El primero se centra en un disco de Neil Young, mientras que el segundo plantea su contenido mediante lecciones personales. También comparte el interés por la cultura musical con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958, aunque este último se orienta hacia un repertorio de zarzuelas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9791399183030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6126d24538e705a2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

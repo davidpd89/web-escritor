@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a Ellen Marie Wiseman en castellano dentro de novela histórica; Libros de Seda lo sitúa también en narrativa contemporánea y tiene 384 páginas. No encaja con quien quiere poesía breve o ensayo corto, por extensión y género.",
+      "texto": "Encaja con lectores de novela histórica que acepten una obra de 384 páginas de Ellen Marie Wiseman. Quien busque una lectura breve o ambientada solo en el presente encontrará un perfil distinto.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda; con 384 páginas, Las mentiras que nos contaron (Narrativa histórica) aguanta bien la lectura seguida sin ser un tomo de tapa dura. Es la edición de Libros de Seda de 2026-09-14.",
+      "texto": "Las mentiras que nos contaron (Narrativa histórica), de Ellen Marie Wiseman, se presenta en tapa blanda en la edición de Libros de Seda. Sus 384 páginas piden varias sesiones y un marcador a mano, aunque el formato flexible facilita leer en el sofá, en la cama o llevarlo en una bolsa amplia. Quien prefiera pantalla debe tener en cuenta que el formato disponible es el impreso en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1898-El padre ausente, de Alfonso De Sas, comparte el interés por el pasado que sugiere su título. 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, se diferencia en autoría y en el asunto que anuncia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9798951264879"
       ]
     }
   ],

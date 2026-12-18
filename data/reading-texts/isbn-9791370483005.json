@@ -4,33 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos interesados en la independencia femenina, las relaciones sentimentales y las desigualdades sociales. Resulta menos adecuado para quienes buscan una historia romántica breve centrada exclusivamente en la pareja.",
+      "texto": "Encaja con lectores adultos que buscan romance e independencia femenina en una edición extensa de Charlotte Brontë. Quien quiera solo Jane Eyre en un volumen breve encontrará 952 páginas porque también incluye Shirley.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El volumen combina narrativa romántica, análisis psicológico y crítica social mediante las novelas Jane Eyre y Shirley. La primera aborda la autonomía personal frente a las convenciones sociales, mientras que la segunda incorpora las tensiones laborales de una sociedad industrial.",
+      "texto": "Propone dos novelas: Jane Eyre sigue a una joven huérfana frente a la pobreza y la injusticia, y Shirley se sitúa en la Inglaterra industrial. En ambas pesan los conflictos morales, las diferencias de clase y las historias de amistad y amor.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne ambas novelas en un volumen de 952 páginas con estampaciones doradas. Su encuadernación favorece la conservación y el uso como pieza de colección, aunque la extensión hace menos cómodo transportarlo a diario.",
+      "texto": "Está en tapa dura, con encuadernación y estampaciones en oro, pensada para conservarse en una biblioteca y para regalo. Sus 952 páginas lo hacen menos práctico para llevar a diario que para leer en casa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jane Eyre, de Charlotte Brontë, ofrece esa novela por separado, mientras que este volumen la reúne con Shirley. Estuche Hermanas Brontë (Contiene: Cumbres borrascosas y Jane Eyre) (Campaña edición con cantos tintados), de Emily Brontë y Charlotte Brontë, cambia Shirley por Cumbres borrascosas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491058403",
+        "isbn-9788419688132",
+        "isbn-9788427259782",
+        "isbn-9788491055266",
+        "isbn-9788491056027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4060ea971b926cb2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

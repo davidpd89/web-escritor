@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de las festividades, las creencias populares y las tradiciones relacionadas con los difuntos. Su enfoque histórico y mitológico responde a intereses distintos de quienes buscan relatos de terror o actividades para celebrar Halloween.",
+      "texto": "Encaja con lectores adultos interesados en el origen, la mitología y la evolución de la fiesta de difuntos. No encaja con quien busque cuentos de miedo o manualidades para una fiesta.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 185 páginas en un volumen físico adecuado para conservar en la biblioteca personal. La cubierta rígida protege las páginas durante las consultas posteriores y permite utilizar el libro como regalo relacionado con Halloween.",
+      "texto": "La tapa dura conviene para un libro de historia de 185 páginas sobre origen, mitología y evolución de la fiesta de difuntos, porque se consulta y se guarda mejor. Es el único formato, así que no hay lectura en pantalla. Su extensión permite leerlo por capítulos y volver a apartados concretos sin que resulte un tomo pesado.",
       "evidencias": [
         "titulo",
+        "categorias",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 años de Pulgarcito: La revista donde empezó todo por mirar hacia atrás para explicar una tradición cultural. Se diferencia porque aquí el objeto es Halloween y la fiesta de difuntos, no una revista.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fa02dc37afe48a9a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

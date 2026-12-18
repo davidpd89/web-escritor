@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esto es ciencia y cocina / This Is Science and Cooking está dirigido a personas interesadas en la relación entre los conocimientos científicos y la preparación de alimentos. El libro de Heinz Wuth tiene 224 páginas y se sitúa en el ámbito de la cocina; no corresponde a una obra de ficción ni a una lectura centrada en personajes.",
+      "texto": "Encaja con quien se interesa por la cocina desde la ciencia en 224 páginas de Heinz Wuth. No encaja con quien busca narrativa o un recetario infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esto es ciencia y cocina / This Is Science and Cooking cuenta con una edición en tapa blanda de 224 páginas, publicada en castellano. El formato físico permite consultar el contenido mientras se trabaja en la cocina y volver a las páginas necesarias, sin depender de una pantalla.",
+      "texto": "Consta en tapa blanda, más ligera para mover entre cocina, mesa y estantería. Con 224 páginas se maneja bien para consultar por partes. Si el uso va a ser diario junto a fogones, la cubierta flexible se desgasta antes que una dura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Esto es ciencia & cocina (Cocina internacional), también de Heinz Wuth, esta edición lleva el título Esto es ciencia y cocina / This Is Science and Cooking. Viene en tapa blanda con 224 páginas. La diferencia útil para decidir es la encuadernación y el peso al usarlo en cocina.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425364044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03f3ac07198504af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d43d08028afdd8e",
+  "origen": "meta-web"
 }

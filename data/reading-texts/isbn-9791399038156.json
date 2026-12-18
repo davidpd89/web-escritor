@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791399038156",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores adultos de terror y misterio que aceptan una novela larga, de 412 páginas, de Fran Moreno. Quien busque una lectura breve o sin componente de terror puede elegir un título más corto.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda contiene 412 páginas en un solo volumen transportable, aunque ya pesa para leerlo con una mano. Para sesiones largas en casa resulta más cómodo apoyarlo que sostenerlo en alto.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más cercana es Motel Penumbra, de Fran Moreno, por compartir autor y la palabra motel en el título. También se distingue de A ciegas: 51 (Noches Negras), de Josh Malerman, por la autoría y por no llevar numeración de colección en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038163",
+        "isbn-9791387690458"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "35726b8eee253443",
+  "origen": "meta-web"
+}

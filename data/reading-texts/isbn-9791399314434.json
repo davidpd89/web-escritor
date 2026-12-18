@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o escribe guiones y sigue el trabajo de Gerard Oms. Molt Lluny: Guion cinematográfico: 24 (Espiral / Setenta Teclas) es un texto de Arte y diseño, no una novela al uso, por lo que no encaja con quien busca ficción narrada.",
+      "texto": "Orienta su lectura a personas interesadas en la escritura audiovisual y en el formato de guion cinematográfico firmado por Gerard Oms. No encaja con quien busca una novela convencional ni con lectores infantiles. Su brevedad lo hace manejable para una consulta puntual o un estudio de escena.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 112 páginas en edición de Ediciones Ocho y Medio SL. Ese tamaño corto facilita subrayar, llevarlo a clase o a rodaje y consultarlo como material de trabajo.",
+      "texto": "Está disponible en tapa blanda, con 112 páginas publicadas por Ediciones Ocho y Medio en castellano. La encuadernación flexible facilita llevarlo en mochila para anotar escenas o repasarlo en clase. No se contemplan ediciones en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, comparte el interés por la creación visual, pero cambia por completo la forma: aquí hay un texto de guion y allí piezas breves sobre diseño. También se distancia de 100 fotografías que remueven la conciencia, de Varios autores, centrada en la imagen fotográfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e21e3dd5b62a254a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

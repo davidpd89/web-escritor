@@ -1,41 +1,38 @@
 {
   "id": "isbn-9788429030402",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la cultura cinematográfica y en las personas destacadas en los programas de cine. Su orientación ensayística responde a intereses distintos de los de quien busca una novela o una obra de entretenimiento narrativo.",
+      "texto": "Encaja con quien se interesa por las personas sobresalientes en los programas de cine. Carlos R. Vide lo trata en 124 páginas, así que no encaja con quien busque una historia general del cine o una biografía extensa de una sola persona.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 124 páginas, la edición en tapa blanda permite abordar el contenido en pocas sesiones. La encuadernación flexible facilita su transporte y la consulta durante otras actividades relacionadas con el cine.",
+      "texto": "La edición disponible es en tapa blanda, con 124 páginas. Por su extensión resulta manejable para leerlo de seguido o consultarlo por partes, y ocupa poco espacio frente a volúmenes más gruesos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cine-máquinas de guerra, de Sonia Rangel, comparte el interés por el ámbito cinematográfico, aunque plantea desde su título una perspectiva vinculada a la guerra. La música indie: Una historia cultural, de Chris Deville, amplía la comparación hacia otra manifestación artística desde una perspectiva histórica y cultural.",
+      "texto": "Se compara con Cine-máquinas de guerra, de Sonia Rangel, porque ambos títulos ponen el cine en el centro. La diferencia está en el enfoque que anuncian: Personas sobresalientes en los programas de cine (Otium) se refiere a personas y programas, mientras que Cine-máquinas de guerra une cine y guerra en su título.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789566426349",
-        "isbn-9788411004862"
+        "isbn-9789566426349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20cac2359406a413",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ccb98467028e4036",
+  "origen": "meta-web"
 }

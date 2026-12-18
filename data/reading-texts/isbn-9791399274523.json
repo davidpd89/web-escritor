@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Fantasía y Misterio y thriller en formato breve, de 192 páginas, y quiere una edición en tapa blanda de Shiro Libros. No encaja con quien necesita una guía extensa o una lectura infantil, porque Bestias extrañas de Yan Ge se encuadra en narrativa contemporánea según su editorial.",
+      "texto": "Encaja con quien busca una lectura breve de ficción en español con un enfoque de misterio o fantasía, más que con quienes exigen una novela extensa o un tramo de edad infantil acotado. El volumen reúne 192 páginas publicadas por Shiro Libros en noviembre de 2026. Quien prefiera sagas largas o tramas con un desarrollo extenso puede notar su extensión contenida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Bestias extrañas de Yan Ge ofrece 192 páginas en un volumen manejable para lectura continuada y transporte. Es el único formato disponible entre los listados, publicado por Shiro Libros el 2026-11-11, sin edición en tapa dura, Kindle o audiolibro.",
+      "texto": "Solo figura disponible en tapa blanda, con 192 páginas editadas por Shiro Libros. Es una opción ligera y manejable para llevar en mochila o leer en trayectos cortos. No contempla edición en tapa dura ni lectura en Kindle o audiolibro dentro de este catálogo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes, Bestias extrañas plantea un acercamiento más breve y unitario sin apoyarse en una serie juvenil numerada. Con Amanda Black 10 - La película maldita (Juan Gómez-Jurado y Bárbara Montes), de Juan Gómez-Jurado, Bárbara Montes, comparte el atractivo por el enigma, aunque aquí la firma corresponde a Yan Ge y el volumen se mantiene en 192 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417921378",
+        "isbn-9788419910547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4da705e8664425d5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

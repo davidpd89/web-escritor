@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano un ensayo breve sobre poesía firmado por Ben Lerner, con 96 páginas en tapa blanda. No encaja si busca un poemario largo o una novela, porque la editorial lo incluye en ensayo, poesía y su extensión es muy contenida.",
+      "texto": "Es para quien lee ensayo sobre poesía y quiere un texto breve de Ben Lerner, de 96 páginas. El odio a la poesía: 90 (Héroes Modernos) se sitúa entre ensayo y poesía, pero no funciona como poemario para leer versos sueltos. Quien busque una novela del autor o una antología de poemas encontrará una reflexión corta y concentrada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda, con 96 páginas en la edición de Ediciones Alpha Decay S.a del 27 de febrero de 2017. Ese tamaño cabe en un bolsillo y permite la lectura completa en un trayecto corto.",
+      "texto": "Se ofrece en tapa blanda de Ediciones Alpha Decay, con 96 páginas. Su brevedad lo hace cómodo para llevar encima, leer en una tarde y releer pasajes concretos con marcas en el margen. No consta formato digital, así que la lectura en pantalla no es una alternativa en esta edición.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Las luces, de Ben Lerner, descrito con versos y prosas. El odio a la poesía: 90 (Héroes Modernos) se sitúa en el ensayo, así que la lectura es argumentativa frente a una escritura más mezclada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788433951151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe1a8f8e8162f847",
+  "fuente_hash": "07dbbea8ff0d4218",
   "origen": "meta-web"
 }

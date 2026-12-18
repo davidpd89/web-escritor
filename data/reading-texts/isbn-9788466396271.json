@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en el lenguaje simbólico y las relaciones entre amor, naturaleza y existencia. Encaja menos con quienes buscan una historia romántica convencional o una expresión sentimental de interpretación inmediata.",
+      "texto": "Encaja con lectores adultos de poesía interesados en un amor unido a la muerte y al mundo natural. No encaja con quien busque narrativa o un lenguaje llano, porque predominan las imágenes visionarias y de escala cósmica.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,26 +12,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una lectura poética de carácter visionario que requiere atención a las imágenes y sus asociaciones. El amor funciona como eje temático desde el que Vicente Aleixandre explora el deseo, la existencia y la muerte en relación con la naturaleza.",
+      "texto": "Es un poemario de 136 páginas de Vicente Aleixandre, presentado en una edición conmemorativa por el centenario de la Generación del 27. Su lectura gira en torno a un amor de escala cósmica, donde el deseo se mezcla con el mundo natural y con la conciencia de morir. El lenguaje visionario y las imágenes intensas piden una lectura pausada, poema a poema, más que una pasada rápida en busca de una historia.",
       "evidencias": [
+        "numero_paginas",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición conmemorativa en tapa dura tiene 136 páginas y ofrece una cubierta resistente para conservar el volumen o regalarlo. La alternativa en tapa blanda resulta más flexible para transportarla y realizar lecturas breves fuera de casa.",
+      "texto": "Tapa dura conviene para conservar esta edición conmemorativa y releer los poemas con la encuadernación protegida. Tapa blanda resulta más ligera para llevar las 136 páginas y leer fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Historia del corazón: 55 porque ambos libros son de Vicente Aleixandre. La destrucción o el amor (Best Seller | Ediciones Conmemorativas) se centra en el amor como fuerza cósmica, mientras que el otro título anuncia el corazón como eje desde su nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399043624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "954aed2e34c8c201",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

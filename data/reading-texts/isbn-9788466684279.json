@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la actualidad política y el oficio periodístico y busca un relato extenso de 568 páginas. No encaja con quien busca novela o una biografía centrada en una sola figura, porque el volumen se mueve entre biografías y memorias y política y actualidad.",
+      "texto": "Se dirige a lectores interesados en las relaciones entre política, periodismo y expectativas de cambio generacional. Su planteamiento como crónica de no ficción encaja con quienes buscan conocer experiencias vinculadas al poder y la comunicación, más que con quienes prefieren una novela política.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Salirse del tablero trata de una generación que creyó cambiar la política y el periodismo y acabó rota, según su propio subtítulo. El enfoque es el de Sergio Gregori como cronista, con edición de Ediciones B en castellano.",
+      "texto": "Sergio Gregori aborda las aspiraciones de transformación política y periodística de una generación desde la perspectiva de su posterior fractura. El enfoque de crónica sitúa el interés en el contraste entre las expectativas colectivas de cambio y sus consecuencias.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Ediciones B son 568 páginas en castellano que piden mesa y lectura por tramos, propias de una crónica de biografías y memorias y política y actualidad. El formato conserva mejor las 568 páginas para consulta. En Kindle la misma obra de Sergio Gregori se lleva entera en el móvil y permite buscar nombres y subrayar pasajes de la generación que narra.",
+      "texto": "Kindle facilita llevar las 568 páginas de esta crónica en un dispositivo electrónico y ajustar el tamaño de letra durante sesiones prolongadas. La tapa blanda permite realizar anotaciones directamente sobre el papel y conservar un ejemplar físico para futuras consultas sobre política y periodismo.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias",
         "formatos_disponibles",
-        "autores",
-        "formato_edicion",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adolfo Suárez: La opción más difícil (Biografías) comparte el interés por la política, pero concentra su atención en una figura individual. Sergio Gregori adopta una perspectiva generacional que incorpora también el periodismo y las consecuencias de unas aspiraciones colectivas de transformación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa23854acaba2e19",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

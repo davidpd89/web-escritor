@@ -1,43 +1,47 @@
 {
   "id": "isbn-9791399135565",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ha perdido a alguien por suicidio y busca testimonios en forma de cartas, con interés por la autoayuda y el ensayo. No encaja con quien espera un tratado clínico de psiquiatría, porque Los gritos del alma: Cartas a nuestros seres de Luz que fallecieron por suicidio de Ubuntu-Asociación Andaluza de Supervivientes por Suicidio de un Ser Querido reúne cartas de supervivientes en 168 páginas.",
+      "texto": "Encaja con lectores adultos que buscan cartas dirigidas a seres queridos fallecidos por suicidio. No encaja con quien prefiera evitar ese tema o busque una exposición teórica alejada del testimonio personal.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el duelo tras el suicidio desde la forma epistolar indicada en el título: cartas a nuestros seres de Luz. La autoría de Ubuntu-Asociación Andaluza de Supervivientes por Suicidio de un Ser Querido sitúa el enfoque en la experiencia de supervivientes.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 168 páginas se lee en ratos cortos y permite dejar anotaciones al margen. Al estar solo Tapa blanda, no hay versión Kindle para llevar entero en el móvil ni audiolibro para escucha.",
+      "texto": "Solo consta en tapa blanda, así que la elección no es entre papel y pantalla, sino si ese ejemplar físico de 168 páginas encaja con el uso previsto. Permite leer las cartas de Los gritos del alma: Cartas a nuestros seres de Luz que fallecieron por suicidio en sesiones separadas, dejar marcadores y volver a páginas concretas. Para leer en el móvil o escuchar durante desplazamientos, este formato exige llevar el volumen encima.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), de Raúl Lizana Zamudio por partir de vivencias de supervivientes, aunque Los gritos del alma: Cartas a nuestros seres de Luz que fallecieron por suicidio se centra en el duelo por suicidio. Frente a 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia, de Emmanuel Isaías Sarmiento Hernández, uno es testimonial y el otro es clínico.",
+      "texto": "Puede compararse con 1 de 700. Mi historia, de Rocío Ortega López, por el peso de una historia personal contada en primera persona. Se diferencia en que Los gritos del alma: Cartas a nuestros seres de Luz que fallecieron por suicidio reúne cartas vinculadas a una asociación de supervivientes.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388501142",
-        "isbn-9788425455070"
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "145ddda186db18e3",
+  "fuente_hash": "9238743f4b86626a",
   "origen": "meta-web"
 }

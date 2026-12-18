@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la narrativa contemporánea desarrollada mediante el lenguaje del cómic. Sus 264 páginas ofrecen una lectura gráfica de cierta extensión, diferente de la experiencia de una novela escrita exclusivamente en prosa.",
+      "texto": "Encaja con lectores de narrativa contemporánea que disfrutan de las historias contadas mediante imágenes y texto. Sus 264 páginas permiten una lectura gráfica de cierta extensión, alejada de las preferencias de quienes buscan relatos breves o novelas exclusivamente en prosa.",
       "evidencias": [
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación resistente para conservar y releer sus 264 páginas. La edición Kindle permite llevar la obra en un dispositivo electrónico, aunque una pantalla amplia facilita la lectura de las imágenes y los textos de una novela gráfica.",
+      "texto": "La tapa dura protege las 264 páginas de la edición impresa y facilita su conservación para sucesivas lecturas. El formato Kindle permite llevar la obra en un dispositivo compatible sin cargar con el volumen físico, aunque el tamaño de la pantalla condiciona la visualización de las viñetas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -21,19 +22,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1 comparte con este libro el empleo de la narrativa gráfica. La obra de Crystal S Chan pertenece a una colección de clásicos adaptados al manga, mientras que la de Guillermo Corral y Laura Pérez se sitúa en la narrativa contemporánea.",
+      "texto": "Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1 y Bakuman. Edición coleccionista 01: 1 permiten comparar distintas propuestas de narrativa gráfica. Frente al planteamiento de adopción familiar del primero y la creación de manga del segundo, El iglú presenta una obra de narrativa contemporánea firmada por Guillermo Corral y Laura Pérez.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467983074"
+        "isbn-9788467983074",
+        "isbn-9788467982732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4174390f1829255d",
+  "fuente_hash": "bdb60a2aac7aea9b",
   "origen": "chatgpt-web"
 }

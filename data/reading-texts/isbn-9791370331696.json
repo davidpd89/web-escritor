@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la ética de su trabajo en un entorno digital. Quien busque una novela, una guía práctica paso a paso o una lectura ligera no encontrará aquí ese tipo de libro.",
+      "texto": "Encaja con lectores adultos interesados en filosofía y en la ética profesional en la era digital que anuncia el título. No encaja con quien busca ficción o consejos rápidos, porque Emilio Martinez Navarro desarrolla el tema en 188 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 188 páginas que se llevan con facilidad en la bolsa o la mochila. Esa extensión lo hace manejable para leer por capítulos y subrayar sin que el volumen resulte pesado.",
+      "texto": "Etica profesional en la era digital está en tapa blanda de Editorial Comares, con 188 páginas de Emilio Martinez Navarro. Ese formato permite subrayar, llevarlo a clase o al trabajo y leer por sesiones sin cargar un tomo rígido. Para consulta frecuente conviene usar marcapáginas y cuidar la cubierta, porque el uso repetido se nota antes en tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a (L.P. XXXIX) Ética para empresarios (Obras Completas de Leonardo Polo) por compartir el interés por la ética aplicada. Se diferencia de (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano) porque Etica profesional en la era digital se centra en el ámbito profesional digital.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9788431341497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce231c0347a93c34",
+  "fuente_hash": "752f04657a464e98",
   "origen": "meta-web"
 }

@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9786076973592",
+  "familia": "practico",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores adultos que buscan frases de inspiración para tratarse con cariño, como anuncia el subtítulo. No encaja con quien espera un ensayo largo: son 100 páginas de Martha Salamanca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda funciona como libro de mesilla para abrir por una frase cada día. En Kindle, esas 100 páginas se consultan en el móvil en cualquier momento.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a #Quiérete Mucho: Y otros clichés, de Daniela Ginestar, por el tono de autoestima anunciado en ambos títulos. Se diferencia de Cómo romper un corazón en 3 pasos, de Martha Salamanca, centrado en una ruptura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786072682559",
+        "isbn-9789561238459"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "84a8684f305664cb",
+  "origen": "meta-web"
+}

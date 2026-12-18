@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elysia. La máquina y el sueño, de Héctor Díez Gutiérrez, encaja con quien busca ciencia ficción en castellano publicada por Terra Ignota Ediciones. No encaja con quien no quiere una historia articulada alrededor de una máquina y un sueño en 376 páginas.",
+      "texto": "Encaja con lectores adultos de ciencia ficción que aceptan una novela de 376 páginas de Héctor Díez Gutiérrez. Quien prefiera narrativa realista o libros cortos para público infantil no encontrará aquí ese planteamiento.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 376 páginas en edición de Terra Ignota Ediciones. Ese acabado ligero facilita la lectura seguida y el transporte, y mantiene el bloque compacto en la estantería.",
+      "texto": "Está disponible en tapa blanda, práctica para transportar una novela de 376 páginas y leer en trayectos. La cubierta flexible pide más cuidado si se quiere guardar o prestar varias veces.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984, de George Orwell, dentro del terreno de la ciencia ficción. Se diferencia por la autoría de Héctor Díez Gutiérrez y por un título, Elysia. La máquina y el sueño, que pone el foco en una máquina y en el sueño.",
+      "evidencias": [
         "titulo",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],

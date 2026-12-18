@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una novela de Romance y Novela histórica firmada por Carla Montero. No encaja con quien evite ese cruce de géneros o no quiera La dama de la niebla (Novela) en su edición de 544 páginas.",
+      "texto": "La dama de la niebla (Novela), de Carla Montero, combina novela histórica y romance en 544 páginas. Se orienta a lectores adultos interesados en ambos géneros y dispuestos a leer una obra extensa. No responde a quien busca una novela breve ni a quien prefiere evitar las historias con componente romántico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 544 páginas, la Tapa dura aguanta mejor la relectura y el préstamo, la Tapa blanda de Booket resulta más manejable para llevar. Kindle permite llevar el texto completo en el móvil y Audiolibro deja avanzar sin tener el libro a mano.",
+      "texto": "Las 544 páginas de La dama de la niebla (Novela) pueden leerse en tapa dura, tapa blanda o Kindle, y también existe audiolibro. La tapa dura sirve para conservar o regalar el volumen; la tapa blanda corresponde a la edición de bolsillo de Booket. Kindle permite llevar la obra en formato digital y el audiolibro ofrece la opción de escucharla.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una dama en juego (Best Seller | Ficción) y El jardín de las mujeres Verelli (Novela) comparten con La dama de la niebla (Novela) la autoría de Carla Montero. Son referencias para quien quiere continuar leyendo a la misma escritora, aunque sus títulos no permiten afirmar que compartan argumento o personajes. La dama de la niebla (Novela) se distingue aquí por sus 544 páginas y su combinación editorial de romance y novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788499089119",
+        "isbn-9788423370702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "26c7334be4973bd2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

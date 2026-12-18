@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cazatesoros 1 - El cromo de oro (Montena), de Enrique Carlos Martín, encaja con lectores infantiles que disfrutan del misterio y las aventuras. El título lo identifica como el n.º 1, por lo que es el punto de entrada a la serie para quien la empieza.",
+      "texto": "Es para público infantil que disfruta del misterio y las aventuras en 128 páginas, con Enrique Carlos Martín como autor. El título lo identifica como el n.º 1 y el objeto es el cromo de oro, un buen punto de entrada. No encaja con quien busque una novela larga para adultos.",
       "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de Montena de Cazatesoros 1 - El cromo de oro permite leer en papel las 128 páginas de Enrique Carlos Martín, prestarlo entre compañeros y seguir el misterio y las aventuras sin pantalla. Kindle sirve para llevarlo en una tableta o en el móvil de un adulto cuando se viaja y no se quiere cargar el ejemplar. Para público infantil que lee en casa o en clase, el papel facilita compartirlo; para desplazamientos, el digital evita el volumen.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
         "titulo",
+        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas se manejan con facilidad para leer en casa o llevar al colegio. En Kindle, el mismo texto se lleva entero en el móvil o en la tableta sin cargar con el libro.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cazatesoros 2 - El patinete alado (Montena), de Enrique Carlos Martín, continúa la misma serie y el mismo autor, por lo que es la lectura siguiente tras este primer volumen. Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes, comparte el misterio y la aventura para lectores jóvenes, aunque cambia de autora y de protagonistas.",
+      "texto": "Se acerca a Cazatesoros 2 - El patinete alado, de Enrique Carlos Martín, y a Cazatesoros 3 - El pastel infinito, de Enrique Carlos Martín, como continuación de la serie. Aquí el objeto buscado es el cromo de oro.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387809133",
-        "isbn-9788417921378"
+        "isbn-9791387724375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f1c280e1282cc48",
+  "fuente_hash": "04bf3cc5977c6c5c",
   "origen": "meta-web"
 }

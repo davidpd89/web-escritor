@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791388042911",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Surtido 1+1 (Duomo bolsillo), de Varios autores, encaja con quien busca Narrativa contemporánea en formato breve de 111 páginas para leer entre trayectos. No encaja con quien quiere novela de autor único con desarrollo largo o con quien evita antologías de varios autores.",
+      "texto": "Surtido 1+1 se dirige a lectores de narrativa contemporánea que buscan una publicación breve en castellano. Sus 111 páginas permiten distinguirlo de obras de mayor extensión, aunque su descripción editorial no desarrolla argumentos ni personajes. No es una elección orientada específicamente a quienes buscan fantasía, terror o novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda de Duomo Ediciones, sus 111 páginas caben en el bolsillo y sirven como regalo ligero. Al estar solo en Tapa blanda, no hay versión Kindle para llevar entero en el móvil ni audiolibro para escuchar.",
+      "texto": "Surtido 1+1 se presenta en tapa blanda, con 111 páginas y edición de Duomo Ediciones. Es una opción física de extensión reducida, manejable para llevar en el bolso o consultar durante desplazamientos. El formato permite conservar el ejemplar en papel sin el volumen de una edición extensa.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Surtido 1+1 puede compararse con 1+1 Clásicos POP, también firmado por Varios autores y vinculado por su denominación a la misma fórmula editorial. La diferencia está en que Surtido 1+1 figura como narrativa contemporánea, mientras que el otro título hace referencia expresa a los clásicos. Ambos permiten explorar publicaciones de autoría colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "429a36ea435566a9",
-  "origen": "meta-web"
+  "fuente_hash": "644d581cf48d6352",
+  "origen": "copilot-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inocencias destruidas, inocencias restauradas se ajusta a lectores de ciencia ficción que buscan una lectura extensa. Sus 440 páginas requieren una dedicación mayor que la que busca quien prefiere relatos breves u obras de lectura rápida.",
+      "texto": "Inocencias destruidas, inocencias restauradas se ajusta a lectores que buscan una obra extensa de ciencia ficción. Sus 440 páginas requieren una dedicación mayor que una narración breve, por lo que encaja menos con quienes disponen de poco tiempo o prefieren historias estrictamente realistas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,10 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reduce el peso que supondría una encuadernación rígida para un volumen de 440 páginas. Permite distribuir la lectura en distintas sesiones y conservar el ejemplar en una biblioteca personal.",
+      "texto": "La edición física reúne 440 páginas en castellano con encuadernación en tapa blanda. Este formato permite abordar una lectura extensa sin el peso adicional habitual de las cubiertas rígidas y facilita el uso de marcapáginas para distribuirla en varias jornadas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inocencias destruidas, inocencias restauradas comparte el marco de la ciencia ficción con 2037 Paraíso neuronal: 92 (Sueños de tinta), de Jose Maria de Teresa Nogueras. Sus títulos sugieren enfoques distintos: la pérdida y recuperación de la inocencia en la obra de Jj Santos frente a una temática neuronal situada en el futuro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484655800"
       ]
     }
   ],

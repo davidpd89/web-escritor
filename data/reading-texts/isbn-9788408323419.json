@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores que disfrutan de la novela histórica combinada con elementos de misterio. Sus 608 páginas requieren una dedicación mayor que la de una narración breve, por lo que encaja menos con quienes buscan resolver una intriga en pocas sesiones.",
+      "texto": "Adecuado para aficionados a la ficción histórica con componentes de misterio que no teman un volumen largo; no convendrá a quien prefiera lecturas rápidas o sin reconstrucción de época. Kai Meyer entrega 608 páginas en este sello.",
       "evidencias": [
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de Booket ofrece las 608 páginas de la novela en tapa blanda y en castellano. El formato facilita el transporte de una obra extensa, aunque su volumen resulta menos manejable que el de otros libros de bolsillo más breves.",
+      "texto": "En tapa blanda de bolsillo bajo el sello Booket, La biblioteca de la niebla (Novela histórica) prioriza la portabilidad frente a sus 608 páginas. Es un formato práctico para leer en trayectos, con menor presencia de regalo que una cubierta rígida.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mantiene vínculo directo con Los libros, el niño y la noche por la firma de Kai Meyer y con Alarcón y el caso protestante por el cruce entre historia y enigma. Se diferencia de Los libros, el niño y la noche por su edición de bolsillo en Booket y su peso histórico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408333531",
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "32e95ac66ed406b3",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

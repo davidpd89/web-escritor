@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El velo de los sueños (TBR) encaja con lectores juveniles que buscan una combinación de fantasía y romance. Sus 480 páginas responden a quienes prefieren novelas de cierta extensión, frente a quienes buscan relatos breves o historias sentimentales de carácter realista.",
+      "texto": "Encaja con público juvenil que busca fantasía y romance en una novela extensa de C.N. Crawford y Alex Rivers. Sus 480 páginas dan recorrido a ese cruce de géneros y piden constancia lectora. No encaja con quien prefiera lectura breve, realismo sin elementos fantásticos o una historia sin componente romántico.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar o regalar un volumen de 480 páginas. La edición Kindle permite leer la novela en dispositivos compatibles, ajustar el tamaño de letra y evitar el peso del ejemplar físico durante los desplazamientos.",
+      "texto": "En tapa dura, la edición de TBR reúne 480 páginas en castellano y aguanta mejor la relectura, el préstamo y el regalo. Es la opción para conservar en estantería una novela juvenil gruesa. En Kindle se lleva entera en el móvil o en lector electrónico sin cargar ese volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Adversaria del villano, de Hannah Nicole Maehrer, por el terreno de la fantasía con romance. Difiere por la autoría de C.N. Crawford y Alex Rivers y por sus 480 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38ccc9333dd587d0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4e4576ad586c2598",
+  "origen": "meta-web"
 }

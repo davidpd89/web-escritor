@@ -1,26 +1,41 @@
 {
   "id": "isbn-9788415431282",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se plantea cambiar de trabajo o de modelo de empresa y quiere plantearlo desde la psicología. No encaja con quien busca un manual técnico de economía o psicología clínica.",
+      "texto": "Encaja con quien quiera replantearse el trabajo y la empresa desde la idea de reinventarse, en 224 páginas. No encaja con quien busque ficción o consejos ajenos al ámbito profesional.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 224 páginas que facilitan la lectura de una sentada y las anotaciones al margen. Ese formato conserva esquemas y notas para volver a consultar.",
+      "texto": "La única opción es la tapa blanda de Conecta, práctica para subrayar ideas sobre trabajo y empresa y volver a ellas en papel. Sus 224 páginas se pueden leer por capítulos y llevar en una bolsa sin el peso de la tapa dura. No hay edición digital entre los formatos disponibles para leer en el móvil.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El principito se pone la corbata: Una fábula para redescubrir lo que de verdad importa (Clave), de Borja Vilaseca, comparte autoría. Se diferencia porque se presenta como fábula, mientras que Qué harías si no tuvieras miedo: El valor de reinventarse para transformar el trabajo, la empresa y la economía apunta al cambio profesional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466355162",
+        "isbn-9788466354608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "088d7ae40f466398",
+  "fuente_hash": "0252e942a600c4e7",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un ensayo sobre liturgia y restauración de la Santa Misa, no para quien espera novela o relato devocional breve. La herejía de lo informe: Sobre la restauración de la Santa Misa, de Martin Mosebach, consta de 292 páginas y está incluido en religión y espiritualidad.",
+      "texto": "Encaja con quien busca leer sobre la restauración de la Santa Misa desde la religión y la espiritualidad. Martin Mosebach firma un texto de 292 páginas centrado en ese asunto, por lo que no encaja con quien prefiera una lectura devocional breve o una novela.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,21 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 292 páginas en edición de Pequeño Monasterio permiten subrayar y consultar el texto con calma. Al figurar solo en tapa blanda, ese es el formato previsto para estudio y para tenerlo a mano en mesa de lectura.",
+      "texto": "La edición disponible es en tapa blanda, con 292 páginas. Ese formato facilita llevarlo y leerlo por partes, aunque para conservarlo y releerlo conviene guardarlo con más cuidado que un volumen encuadernado en tapa dura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, porque ambos títulos se ocupan de cuestiones de la Iglesia. La diferencia está en el foco: La herejía de lo informe: Sobre la restauración de la Santa Misa se concentra en la Santa Misa, mientras que el otro título plantea perspectivas para la Iglesia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370238261",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas adultas que buscan empleo y quieren explorar oportunidades laborales que no aparecen en las ofertas publicadas. Su objetivo práctico lo diferencia de las obras sobre historia del trabajo, análisis económico general o reflexión teórica sobre el mercado laboral.",
+      "texto": "Está pensado para quien busca empleo y quiere acceder a ofertas no publicadas, como anuncia el subtítulo. No encaja con quien ya tiene trabajo y busca lectura de ocio sin aplicación práctica.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra está publicada en tapa blanda por Grupo Editorial Círculo Rojo SL y cuenta con 162 páginas. El formato físico permite consultar sus apartados durante la búsqueda de empleo y regresar a las cuestiones relacionadas con el acceso a ofertas no publicadas.",
+      "texto": "Aprende a buscar empleo en el mercado laboral oculto. Cómo acceder a las ofertas de empleo no publicadas, de Marta Fernández González, viene en tapa blanda de Grupo Editorial Círculo Rojo. Sus 162 páginas se consultan bien junto a un cuaderno, con subrayados y notas mientras se prepara una búsqueda de empleo. El formato ligero permite llevarlo a una sesión de orientación o repasarlo en casa por apartados, sin tratarlo como libro de estantería.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, por el terreno laboral compartido. Este libro de Marta Fernández González se centra en cambio en quien busca empleo y en ofertas no publicadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d962d4184a392a6f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e822f55d82cdcd5b",
+  "origen": "meta-web"
 }

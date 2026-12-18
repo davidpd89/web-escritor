@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de memorias interesados en las experiencias personales vinculadas al alpinismo y la soledad. Su carácter autobiográfico responde a una búsqueda diferente de la de quienes necesitan un manual de técnicas deportivas.",
+      "texto": "Encaja con quien lee relatos personales de montaña y busca una cita con los Drus contada en primera persona. No encaja con quien quiere una guía técnica de rutas o un manual de escalada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 160 páginas en un volumen manejable para alternar la lectura en casa con los desplazamientos. El formato físico también permite señalar pasajes y regresar a ellos durante una relectura.",
+      "texto": "En tapa blanda, Soledad: Mi cita con los Drus (Literatura no ficción), de Benjamin Védrines, se puede meter en la mochila sin sumar el peso ni la rigidez de una cubierta dura. Sus 160 páginas permiten leerlo en casa en pocas sesiones, llevarlo a un refugio o terminarlo durante un viaje y prestarlo después a otro lector de montaña. Para quien lo quiera consultar o releer por partes, el papel flexible se abre bien sobre la mesa y ocupa poco en la estantería.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Alpinismo de secano: La esencia de la escalada natural, de Eduard Sallent Vilanova, por el mundo de la escalada. Se diferencia porque Soledad: Mi cita con los Drus (Literatura no ficción) se presenta como experiencia personal de Benjamin Védrines.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498297461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b0f76cc378424039",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca 100 recetas especial niños: En un plis plas para cocinar rápido en casa. No encaja con quien no busca libros de cocina o de ocio y tiempo libre ni quiere recetas orientadas a niños.",
+      "texto": "Encaja con adultos que buscan recetas para preparar comidas destinadas a los niños y disponen de poco tiempo para cocinar. Su orientación hacia la alimentación infantil resulta menos ajustada a quienes buscan un recetario especializado en un ingrediente o una técnica culinaria concreta.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,29 +12,38 @@
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne 100 recetas especial niños: En un plis plas, de Éditions Larousse, en un volumen de 208 páginas. Está editado por Larousse en tapa blanda y sirve para preparar menús cotidianos con niños.",
+      "texto": "El título anuncia 100 recetas destinadas al público infantil con un planteamiento centrado en la rapidez de preparación. Distribuidas en un volumen de 208 páginas, ofrecen un repertorio culinario para variar las comidas de los niños y consultar distintas propuestas en el ámbito doméstico.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite consultar las 208 páginas del recetario en papel mientras se preparan las comidas. La versión Kindle facilita llevar las recetas en el móvil o la tableta y consultarlas durante la compra de ingredientes, sin transportar el ejemplar físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs), centrado en grandes chefs, este título de Éditions Larousse se centra en cocina infantil rápida. Con 101 platos de pescado y marisco (SABORES) comparte el formato recetario, pero aquel acota a pescado y marisco mientras este abarca menú infantil variado.",
+      "texto": "101 recetas de pasta (SABORES) presenta un repertorio culinario de extensión similar en número de recetas, pero centrado en la pasta en lugar de la alimentación infantil. Por su parte, 101 platos de pescado y marisco (SABORES) organiza su propuesta alrededor de estos alimentos, mientras que el recetario de Éditions Larousse combina la orientación hacia los niños con la rapidez de preparación.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788408327158",
-        "isbn-9788425342295"
+        "isbn-9788425342295",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebe76724a08a8d32",
-  "origen": "meta-web"
+  "fuente_hash": "437cfd91f7301c18",
+  "origen": "chatgpt-web"
 }

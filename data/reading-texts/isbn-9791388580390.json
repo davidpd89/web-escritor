@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388580390",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Compositores y músicos suicidas: Conversaciones con mi hija Leodegunda Isabel (III), de Miguel Ángel Pico Pascual, encaja con quien lee sobre compositores y músicos desde el arte y diseño. Quien busque novela o un manual práctico encontrará aquí otro tipo de lectura.",
+      "texto": "Atrae a lectores interesados en la historia musical y en el cruce entre biografía y conversación familiar. Queda fuera de lo que buscan quienes prefieren manuales prácticos o ficción de entretenimiento. Miguel Ángel Pico Pascual plantea Compositores y músicos suicidas: Conversaciones con mi hija Leodegunda Isabel (III) en 110 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Compositores y músicos suicidas: Conversaciones con mi hija Leodegunda Isabel (III), de Miguel Ángel Pico Pascual, se ofrece en tapa blanda. Con 110 páginas, el formato en papel resulta manejable para leer las conversaciones en sesiones cortas.",
+      "texto": "Está disponible en tapa blanda, con una edición de Punto Rojo Libros S.l. de 110 páginas. Ese formato permite una lectura pausada en papel y resulta manejable para regalar a aficionados a la música. No cuenta con edición Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte catálogo con 10 lecciones en mi vida: Lo que de verdad importa y con Algún tiempo atrás. La vida de Gustavo Cerati / Some Time Ago. The Life of Gusta vo Cerati: La vida de Gustavo Cerati/ the Life of Gustavo Cerati. Ambos títulos afines abordan trayectorias vitales o musicales, mientras que Compositores y músicos suicidas: Conversaciones con mi hija Leodegunda Isabel (III) adopta el marco de diálogo de Miguel Ángel Pico Pascual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9786073836142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "268dde8e93b235cb",
-  "origen": "meta-web"
+  "fuente_hash": "0d33ecdf190f7a8e",
+  "origen": "gemini-web"
 }

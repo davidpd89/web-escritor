@@ -4,32 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la guerra civil española en Castilla-La Mancha y en las Comunicaciones del II Congreso de Memoria Democrática. No encaja con quien busque una biografía individual al uso o ficción sobre el Siglo XX.",
+      "texto": "Conviene a lectores adultos interesados en la guerra civil española y en los estudios de memoria democrática en Castilla-La Mancha. No encaja con quienes buscan una biografía individual o una novela sobre el conflicto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la guerra civil española en Castilla-La Mancha a partir de las comunicaciones del II Congreso de Memoria Democrática. El enfoque es coral, con autoría de Alba Nueda Lozano, Anna Scicolone y participantes del congreso.",
+      "texto": "Recoge comunicaciones vinculadas al II Congreso de Memoria Democrática en Castilla-La Mancha sobre la guerra civil. Alba Nueda Lozano y Anna Scicolone presentan el conjunto dentro de la historia del siglo XX.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 336 páginas. Ese formato resulta práctico para manejar actas, notas y referencias de Serendipia Editorial en lectura de consulta.",
+      "texto": "Sus 336 páginas en tapa blanda resultan idóneas para consultar ponencias o conservar en estantería de estudio. No se ofrece en tapa dura ni en formatos digitales o de audio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito histórico del catálogo con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), de Carlos Brito Díaz, Antonio Cano Ginés, María del Cristo Rodríguez Gómez, pero se centra en la guerra civil en Castilla-La Mancha. A diferencia de 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, reúne comunicaciones académicas sobre memoria histórica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491925422",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a0e7be74a70efd4",
-  "origen": "meta-web"
+  "fuente_hash": "888beda29fb05f13",
+  "origen": "gemini-web"
 }

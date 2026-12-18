@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía en castellano de Brandon Sanderson, con la amplitud de 1200 páginas de El Archivo de las Tormentas 1. No encaja con quien quiere lectura breve o relato cerrado sin saga.",
+      "texto": "Encaja con lectores de fantasía dispuestos a empezar una serie extensa, pues el título lo identifica como el n.º 1 de El Archivo de las Tormentas. No encaja con quien busca una novela breve y cerrada de Brandon Sanderson.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura de Nova, las 1200 páginas aguantan mejor la relectura y el apoyo en mesa para una novela larga. En Kindle aligera el peso y permite llevar la saga completa en el móvil.",
+      "texto": "En tapa dura, el volumen de 1200 páginas gana resistencia para conservarlo y releerlo. En Kindle se lleva entero en el móvil o en un lector sin cargar ese grosor.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a El Hombre Iluminado: Una novela del Cosmere en la autoría de Brandon Sanderson y en su vínculo con un universo de fantasía amplio. Se diferencia porque este abre El Archivo de las Tormentas, mientras el otro se presenta como novela del Cosmere.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413149615",
+        "isbn-9788419260123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ad6065e4739c660",
+  "fuente_hash": "88bb4eb725d007b7",
   "origen": "meta-web"
 }

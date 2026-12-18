@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la escritura de guiones y su relación con las artes visuales. Su planteamiento temático se aleja de los intereses de quienes buscan exclusivamente novelas convencionales o manuales de técnica cinematográfica.",
+      "texto": "Encaja con lectores interesados en guiones y en el ámbito artístico, en un volumen de 200 páginas de Ana Coretas. Quien busque una novela al uso no encontrará aquí ese formato narrativo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 200 páginas en un volumen físico en castellano. Este formato facilita la lectura fuera de casa y permite marcar pasajes relacionados con la escritura de guiones para consultarlos posteriormente.",
+      "texto": "Siete guiones jamás rodados, de Ana Coretas, se ofrece en tapa blanda en la edición de Bod - Books On Demand. Sus 200 páginas permiten leer un guion, cerrar el libro y retomarlo otro día sin perder el hilo de un volumen único y manejable. Para quien quiera papel en castellano y transportarlo entre casa y trabajo, ese es el formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, comparte el interés por la cultura gráfica y editorial. 100 historias breves sobre diseño, de Cristóbal Páez, se diferencia por centrarse en diseño según su título.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37aa20fc013020c1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

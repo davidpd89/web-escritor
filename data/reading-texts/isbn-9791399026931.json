@@ -1,41 +1,43 @@
 {
   "id": "isbn-9791399026931",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer distintas voces de la poesía escrita por mujeres y en disfrutar de su presentación ilustrada. La selección colectiva permite acercarse a autoras como Alejandra Pizarnik, Gloria Fuertes o Gabriela Mistral, en lugar de concentrar la lectura en la producción de una sola poeta.",
+      "texto": "Encaja con público infantil que se acerca a la poesía mediante una antología ilustrada con muchas autoras. Quien busque un cuento único o una novela encontrará poemas de voces diversas en 168 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 168 páginas en castellano y presenta la selección poética acompañada de ilustraciones. El soporte impreso permite alternar la lectura de los poemas con la observación de las imágenes, marcar composiciones concretas y volver a ellas en sesiones independientes.",
+      "texto": "Solo consta en tapa blanda, en la edición de Pintar-pintar Editorial. Sus 168 páginas reúnen una antología ilustrada con autoras como Gloria Fuertes, Gabriela Mistral y Alejandra Pizarnik, así que el formato ligero facilita abrirlo por un poema suelto en casa o en clase. Quien lo quiera para uso diario con niños deberá cuidarlo más que una tapa dura.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección) la combinación de poesía e ilustración y la presencia de Julia Uceda. Mientras aquella antología se centra en su producción poética, este volumen reúne sus textos junto a los de otras autoras.",
+      "texto": "Se compara con Gloria Fuertes. Tanto amas, tanto vales, de Gloria Fuertes, porque Gloria Fuertes figura entre las autoras de la antología. La diferencia es que Vientos verdes Genias de la poesía Antología ilustrada reúne a muchas autoras y no se centra en una sola.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419132666"
+        "isbn-9788410847781"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b28c7cd5dbf8f0e0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "74e8932ba6e664e5",
+  "origen": "meta-web"
 }

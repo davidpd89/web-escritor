@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía y de religión y espiritualidad que buscan una entrega breve de 74 páginas dentro de Harp poetry, firmada por Isabel Igelmo Ribera. Su planteamiento lírico y el carácter de número 47 de la colección no encaja con quien busque novela larga, ensayo argumentado o manual práctico con instrucciones paso a paso.",
+      "texto": "Donde se refugia la vida: 47 (Harp poetry) se dirige a lectores interesados en la poesía vinculada con la espiritualidad y la reflexión personal. Sus 74 páginas ofrecen una lectura de extensión reducida, alejada de lo que busca quien prefiere novelas largas con una trama sostenida.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda de Comte D Aure S.l, con 74 páginas y fecha de 2026-11-18 bajo el sello Harp poetry. Ese formato de 74 páginas cabe en bolsillo y permite lectura en trayectos cortos, con volumen manejable para subrayar y llevar de un sitio a otro.",
+      "texto": "La edición en tapa blanda reúne 74 páginas en castellano, una extensión que permite llevar el ejemplar durante los desplazamientos sin cargar con un volumen grueso. El soporte físico facilita señalar poemas, escribir anotaciones y recuperar determinados pasajes en sucesivas lecturas.",
       "evidencias": [
-        "formato_edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "edicion",
-        "titulo"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde se refugia la vida: 47 (Harp poetry) comparte el interés por la reflexión espiritual con El profeta, de Kahlil Gibran, y El camino a seguir / The Way Forward, de Yung Pueblo. La obra de Isabel Igelmo Ribera presenta una identidad expresamente poética, mientras que los otros títulos sugieren, respectivamente, una figura espiritual y una orientación hacia el camino personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073858342",
+        "isbn-9788411191296",
+        "isbn-9791388147357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b510efb7d2d8684a",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

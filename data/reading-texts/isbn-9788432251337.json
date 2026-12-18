@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a H. P. Lovecraft en 192 páginas dentro de Biblioteca Austral de Terror y sigue relatos de clásicos. No encaja con quien evita el terror cósmico o prefiere novela actual extensa.",
+      "texto": "Encaja con lectores adultos de terror que quieren leer a H. P. Lovecraft en 192 páginas. Quien busque cuentos sueltos encontrará un título concreto, no una recopilación anunciada como tal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, En las montañas de la locura (Biblioteca Austral de Terror) de 192 páginas cabe en bolsillo y resiste la lectura en transporte. Al estar solo en Tapa blanda, no hay variante digital listada para llevar en el móvil.",
+      "texto": "Solo consta en tapa blanda, ligera para llevar una lectura de 192 páginas. Ese tamaño facilita terminarlo en pocos días y transportarlo sin peso extra.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor, H. P. Lovecraft, con Cuentos de H. P. Lovecraft, pero aquel anuncia cuentos. Dagón y otros relatos también reúne relatos, frente a este título centrado en las montañas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445020616",
+        "isbn-9788445019856"
       ]
     }
   ],

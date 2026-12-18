@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Drácula: 65 (Piel de clásicos), de Bram Stoker, encaja con quien busca terror clásico en una edición completa de 350 páginas. No es una lectura para quien prefiera novelas breves o géneros alejados del terror.",
+      "texto": "Es para quien quiere leer a Bram Stoker en una edición de 350 páginas de terror. Quien busque una versión juvenil breve encontrará aquí un volumen más extenso y en tapa dura.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Edimat Libros solo está disponible en tapa dura. Sus 350 páginas en ese formato resisten mejor el uso repetido y sirven como libro para regalar o conservar en la estantería.",
+      "texto": "Solo consta en tapa dura de Edimat Libros, con 350 páginas. Aguanta mejor la relectura, el préstamo y el paso por la estantería que una cubierta flexible. A cambio, pesa más para llevarlo a diario y se lee con más comodidad en casa que en transporte.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación inmediata es Drácula, también de Bram Stoker, por compartir título y autoría. Drácula: 65 (Piel de clásicos) se distingue por su presentación en tapa dura y sus 350 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408326816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9358f7ef2593a94a",
-  "origen": "perplexity-web"
+  "origen": "meta-web"
 }

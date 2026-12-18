@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Las bolas de Cavendish (Alfaguara) de Fernando Vallejo en ensayo con componente de ciencia y ciencia ficción. Quien busque novela juvenil o cómic no encaja, porque el libro se presenta como ensayo de 200 páginas.",
+      "texto": "Encaja con lectores adultos de ensayo que buscan un volumen de 200 páginas de Fernando Vallejo. Quien prefiera ficción o una lectura infantil encontrará aquí una propuesta distinta.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -14,22 +13,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las bolas de Cavendish (Alfaguara) está en Tapa blanda con 200 páginas y en Kindle. La tapa blanda sirve para lectura con marcas y préstamo; el Kindle permite llevar las 200 páginas en el móvil y buscar términos.",
+      "texto": "Las bolas de Cavendish, de Fernando Vallejo, consta en tapa blanda y en Kindle, con 200 páginas en la edición de Alfaguara. La tapa blanda conviene para leer en papel, subrayar, prestarlo o guardarlo en la estantería. El Kindle conviene para llevarlo en el móvil y leer fuera de casa sin cargar el volumen, aunque con esa extensión el libro impreso ya es ligero.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El desbarrancadero (Ed. 25 Aniversario) / The Abyss (25th Anniversary Edition), de Fernando Vallejo, pero Las bolas de Cavendish (Alfaguara) se encuadra en ensayo de Alfaguara y no en narrativa autobiográfica. Esa adscripción a ensayo lo separa dentro del mismo autor.",
+      "texto": "Se puede comparar con El desbarrancadero (Ed. 25 Aniversario) / The Abyss (25th Anniversary Edition) por compartir autor, Fernando Vallejo. Se diferencia porque Las bolas de Cavendish se presenta como ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9786287880566"
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea11c8f3e40c126a",
+  "fuente_hash": "7b3b608a8f7ddc69",
   "origen": "meta-web"
 }

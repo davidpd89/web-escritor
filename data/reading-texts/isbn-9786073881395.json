@@ -4,10 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una lectura de no ficción dirigida a adultos que buscan obras de ensayo firmadas por Denise Dresser. Sus 576 páginas plantean una lectura extensa, distinta de la ficción narrativa o de los manuales de consulta breve.",
+      "texto": "Se dirige a lectores de ensayo que buscan una obra extensa de no ficción, con 576 páginas. Por su género y extensión, responde a intereses distintos de los de quienes prefieren relatos ficticios o lecturas breves.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
         "sinopsis_editorial"
@@ -15,12 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Penguin Random House Grupo Editorial reúne 576 páginas en castellano. Es una opción física para leer y consultar el ensayo, con una extensión que conviene tener en cuenta si se transporta habitualmente.",
+      "texto": "La edición en tapa blanda contiene 576 páginas en castellano. Dada su extensión, el ejemplar físico permite organizar la lectura en varias sesiones, incorporar marcadores y realizar anotaciones durante la consulta.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más gritos, menos susurros / More Shouting, Less Whispering comparte el género ensayístico con Aquí nunca pasó nada III: Ciudad Real entre líneas (XIX al XXI): 22 (Ciudad Real Ensayo). Este último delimita su asunto mediante una referencia geográfica y temporal, además de presentar una autoría colectiva frente a la autoría individual de Denise Dresser.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387661809",
+        "isbn-9791387661908"
       ]
     }
   ],

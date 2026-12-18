@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque una novela histórica en castellano de Alexis Ravelo encaja con Los milagros prohibidos: 363 (Nuevos Tiempos), una edición en tapa blanda de 332 páginas. No encaja con quien busque otro género, porque la editorial la incluye además en narrativa contemporánea, novela juvenil.",
+      "texto": "Los milagros prohibidos: 363 (Nuevos Tiempos) se encuadra en la novela histórica y responde a lectores interesados en narraciones vinculadas con ese género. Alexis Ravelo firma una obra de 332 páginas, de mayor extensión que una novela breve. Quien busque fantasía épica o una historia presentada principalmente como romance no encontrará esas orientaciones en su clasificación temática.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Los milagros prohibidos: 363 (Nuevos Tiempos) de Alexis Ravelo presenta sus 332 páginas en un volumen de Ediciones Siruela manejable para lectura seguida y para guardar en estantería. Es la única opción recogida, por lo que la elección no es entre soportes distintos.",
+      "texto": "Las 332 páginas de Los milagros prohibidos: 363 (Nuevos Tiempos) se ofrecen en tapa blanda, bajo el sello Ediciones Siruela. Este formato permite leer y conservar la novela en papel, además de regalar un ejemplar físico. La extensión corresponde a un volumen que requiere más espacio de transporte que una edición de bolsillo especialmente breve.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los milagros prohibidos: 363 (Nuevos Tiempos) puede relacionarse con 1898-El padre ausente por su presencia en un conjunto de lecturas de orientación histórica. La diferencia verificable es que el título de Alfonso De Sas incorpora expresamente 1898, mientras que el de Alexis Ravelo pertenece a la colección Nuevos Tiempos. Este último tiene 332 páginas y se publica en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "afines_catalogo",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d682187baa21641c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

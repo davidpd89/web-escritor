@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica centrada en Oriente Medio tras la Primera Guerra Mundial y en la figura de Gertrude Bell. No encaja con quien busca un cómic o una historia breve de aventuras sin trasfondo político.",
+      "texto": "Encaja con lectores de novela histórica interesados en Gertrude Bell, Oriente Medio y los juegos de poder tras la Primera Guerra Mundial. No encaja igual con quien busque aventuras sin contexto político, porque fronteras, intereses coloniales y petróleo ocupan un lugar central.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mesopotamia (MAXI), de Olivier Guez, propone una novela histórica que rescata la vida de Gertrude Bell, conocida como la reina del desierto, en el contexto de conflictos territoriales e intereses coloniales. La trama sigue a una mujer políglota, arqueóloga y espía que trazó fronteras y participó en los juegos de poder del Imperio británico.",
+      "texto": "La lectura sigue a Gertrude Bell en tareas de exploración, arqueología y espionaje, con varios idiomas como herramienta de trabajo. A su alrededor se mueven Lawrence de Arabia y Winston Churchill, mientras se decide el futuro de Irak y se tensan Siria, el Kurdistán y Palestina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda dentro de la colección Maxi-tusquets, con 352 páginas. Ese formato de libro de bolsillo facilita llevarlo y guardarlo, y sostiene una lectura larga de corrido.",
+      "texto": "Solo consta en tapa blanda, como libro de bolsillo de 352 páginas para leerlo en trayectos y retomar la trama histórica con facilidad. No hay alternativa en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte marco de pasado bélico y político con 36-39: Malos tiempos: Edición total, pero Olivier Guez sitúa la acción en Mesopotamia y en la vida de Gertrude Bell. Frente a 1898-El padre ausente, cambian el territorio, los personajes históricos y el tipo de conflicto colonial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c594be5a1f6ba73",
+  "fuente_hash": "f8491c8318acb2ee",
   "origen": "meta-web"
 }

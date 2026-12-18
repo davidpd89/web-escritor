@@ -1,47 +1,41 @@
 {
   "id": "isbn-9791399114041",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror en castellano que buscan a Herman Raucher y una historia de 296 páginas publicada por Panico Books el 2026-11-09. No encaja con quien rechace el terror ni con quien prefiera antologías de relatos cortos.",
+      "texto": "La casa de Maynard se dirige a lectores interesados en la literatura de terror que buscan una obra de 296 páginas. Quienes prefieren evitar las lecturas orientadas a provocar inquietud o miedo encontrarán una mayor afinidad con otros géneros.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, edición de Panico Books del 2026-11-09, sus 296 páginas de La casa de Maynard (PANICO BOOKS) aguantan lectura seguida en casa y marcan bien las pausas. En Kindle, disponible también, ocupa poco en el móvil y permite leer en castellano sin luz adicional.",
+      "texto": "Las 296 páginas de La casa de Maynard pueden leerse en tapa blanda o en Kindle. La edición impresa permite conservar el ejemplar en la biblioteca personal, mientras que la digital facilita ajustar el tamaño de letra y continuar la lectura desde el móvil.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "titulo",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte estantería de terror con A ciegas: 51 (Noches Negras) de Josh Malerman, aunque este último plantea supervivencia sensorial y La casa de Maynard se centra en una casa. Con #drcl midnight children, vol.7 de Sakamoto Shin'ichi coincide en la atmósfera inquietante, pero aquel es manga y este es narrativa en prosa.",
+      "texto": "La casa de Maynard y 25 días hasta Navidad, de Per Jacobsen, se relacionan por su orientación hacia la inquietud del lector. La diferencia está en el planteamiento: el libro de Herman Raucher pertenece al terror, mientras que el de Per Jacobsen adopta la fórmula del thriller de adviento.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388495007",
-        "isbn-9791387690458"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "336b57282cf2fe7c",
-  "origen": "meta-web"
+  "fuente_hash": "9892878d336e8a8d",
+  "origen": "chatgpt-web"
 }

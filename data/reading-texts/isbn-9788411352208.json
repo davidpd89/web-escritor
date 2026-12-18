@@ -1,33 +1,34 @@
 {
   "id": "isbn-9788411352208",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia el certificado COMM085PO y busca economía y empresa con 492 páginas sobre marketing y reputación online y comunidades virtuales. No encaja con quien quiere ensayo breve o ficción.",
+      "texto": "Está pensado para quien estudia marketing y reputación on line y comunidades virtuales con Alexandre Hermida Mondelo. Con 492 páginas, no encaja con quien busque una introducción breve o una lectura de ocio.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 492 páginas de Avanza Editorial sobre Marketing y reputación on line y comunidades virtuales del COMM085PO. La rústica permite tenerlo abierto junto al portátil mientras trabajas. Con casi quinientas páginas, el blando aligera el transporte diario a formación.",
+      "texto": "La edición de Avanza Editorial es en tapa blanda, con 492 páginas sobre marketing y reputación on line y comunidades virtuales, así que funciona mejor como manual de estudio para subrayar y consultar por apartados. Su extensión lo hace menos práctico para llevarlo a diario que para tenerlo en la mesa de trabajo durante el curso o la formación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Previsión en la gestión comercial y herramientas-COMT050PO, de Alexandre Hermida Mondelo y Promociones comerciales en el punto de venta-COMM026PO, de Alexandre Hermida Mondelo comparten autor, Alexandre Hermida Mondelo, y formato de manual para certificados. Frente a ellos, este se centra en Marketing y reputación on line: Comunidades virtuales, mientras los otros abordan previsión y promociones.",
+      "texto": "Comparte autor con Previsión en la gestión comercial y herramientas-COMT050PO, también de Alexandre Hermida Mondelo, pero cambia el tema comercial por marketing y reputación on line. Promociones comerciales en el punto de venta-COMM026PO se centra en el punto de venta, no en comunidades virtuales.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388586101",
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e340cb220d79052",
+  "fuente_hash": "dd052a6204d37429",
   "origen": "meta-web"
 }

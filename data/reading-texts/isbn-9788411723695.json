@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Religión y espiritualidad interesados en Los libros de Enoc (Esoterismo), atribuido a Anónimo. Sus 240 páginas y el rótulo Esoterismo lo alejan de quien busque una novela contemporánea o un texto infantil.",
+      "texto": "Encaja con quien busca los libros de Enoc dentro del esoterismo y la religión y espiritualidad. No encaja con quien busca una novela o una explicación científica, porque se presenta como texto religioso.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, en una edición de Ediciones Obelisco de 240 páginas. Ese formato físico sirve para consulta pausada y para subrayar, sin alternativa en Kindle indicada.",
+      "texto": "Está en tapa blanda, con 240 páginas. Ese formato facilita subrayar y volver a pasajes concretos sin cargar un volumen pesado.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es El libro de Enoc, también atribuido a Anónimo. Frente a Curso Superior De Religion, comparte el terreno religioso, pero este se identifica expresamente con Enoc y el esoterismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021250063",
+        "isbn-9786078688999"
       ]
     }
   ],

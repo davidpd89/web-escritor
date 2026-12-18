@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la novela histórica con enigma y con un trasfondo de ciencia ficción en El secreto de la reina, de M.ª Concepción Regueiro Digón. Quien busque una lectura breve y directa puede notar sus 242 páginas como una extensión media, y quien prefiera un solo género cerrado puede echar en falta un enfoque único.",
+      "texto": "El secreto de la reina encaja con lectores que buscan ficción en castellano donde se cruzan la novela histórica, la ciencia ficción y el misterio. No es la opción adecuada para quien prefiere no ficción, ensayo o libros infantiles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de El secreto de la reina, de M.ª Concepción Regueiro Digón, es en tapa blanda, un formato manejable para leer en casa o fuera con sus 242 páginas. Sirve tanto para una primera lectura como para regalar sin elegir entre otras ediciones, porque no constan tapa dura, Kindle ni audiolibro en los datos de esta ficha.",
+      "texto": "Esta edición se presenta en tapa blanda, con 242 páginas de extensión y un peso manejable para leer fuera de casa o en el sofá. Al ser el único formato disponible en este catálogo, es la vía directa para tener la obra de M.ª Concepción Regueiro Digón en papel.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Codex Yuso: El libro que rompe el tiempo, de Juanca Romero Hasmen, El secreto de la reina, de M.ª Concepción Regueiro Digón, comparte el juego con el tiempo y el misterio, pero su peso histórico lo distingue del planteamiento más especulativo del otro título. Quien busque intriga con marco de época encontrará aquí un punto de partida distinto al de una aventura centrada en romper el tiempo.",
+      "texto": "Frente a El Tercer Reino (Panorama de narrativas), de Karl Ove Knausgård, que parte de qué pasaría si la gente dejara de morir, El secreto de la reina combina novela histórica, ciencia ficción y misterio. También se distingue de Megalodón (Best Seller | Ficción), de Steve Alten, tanto en la autoría de M.ª Concepción Regueiro Digón como en su edición de Les Editorial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409925599"
+        "isbn-9788433952042",
+        "isbn-9788413147352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cb970ef62692349",
-  "origen": "meta-web"
+  "fuente_hash": "a35713b005fec332",
+  "origen": "gemini-web"
 }

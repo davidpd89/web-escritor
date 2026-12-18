@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de edad juvenil que prefieren aprender historia de España mirando mapas en lugar de leer una novela larga. Susaeta - Historia de España en mapas (Atlas Ilustrado), de María Aldave Gianni Palitta Giorgio Bergamino, reúne 256 páginas en tapa dura de Susaeta Ediciones. No encaja con quien busca ficción histórica o relato biográfico extenso, porque es un atlas de consulta visual.",
+      "texto": "Encaja con lectores interesados en la historia de España contada mediante mapas, en un atlas ilustrado de 256 páginas. Quien busque una narración seguida sin apoyo cartográfico tendrá una experiencia diferente.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 256 páginas de Susaeta - Historia de España en mapas (Atlas Ilustrado) aguantan mejor la apertura en mesa y el uso en clase o biblioteca. Es el formato que figura y que publica Susaeta Ediciones, pensado para regalo y relectura de mapas, no para lectura en movilidad.",
+      "texto": "En tapa dura, Historia de España en mapas (Atlas Ilustrado) se consulta mejor sobre una mesa, con sus 256 páginas abiertas para seguir cada mapa sin forzar el lomo. La cubierta rígida ayuda a conservar un atlas pensado para volver a él por épocas o territorios. Es el único formato disponible, sin edición digital para ampliar los mapas en pantalla.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA) comparte el uso del atlas para ordenar información histórica y geográfica. Se diferencia en el alcance anunciado, centrado aquí en España y en mapas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436281712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bfa200b6c3993a0",
+  "fuente_hash": "0cf33b5d1f3aefbc",
   "origen": "meta-web"
 }

@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tardes de otoño (Montena) encaja con lectores juveniles que disfrutan de las novelas románticas de gran extensión. Con 750 páginas, responde mejor a quienes desean dedicar varias sesiones a una historia de amor que a quienes buscan romances breves o lecturas independientes de poca duración.",
+      "texto": "Apunta a lectores jóvenes atraídos por el romance y a seguidores de Joana Marcús, con poca utilidad para quienes buscan ensayo o no ficción. Sus 750 páginas exigen constancia frente a lecturas cortas de un fin de semana. Montena lo sitúa en el ámbito juvenil con fecha de publicación prevista para el 18 de marzo de 2027.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite conservar las 750 páginas de la novela en una edición física para la biblioteca personal. Kindle evita transportar un volumen de considerable extensión y facilita ajustar la tipografía durante sesiones prolongadas de lectura.",
+      "texto": "En tapa blanda, sus 750 páginas resultan voluminosas para llevar encima a diario, aunque funcionan bien como ejemplar físico de estantería. Kindle permite cargar toda la extensión en el móvil o lector electrónico sin sumar peso. La edición de Montena en castellano no ofrece audiolibro entre las opciones disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte con Tardes de otoño (Montena) la temática sentimental y una referencia estacional en el título. La diferencia está en la estructura de lectura: la obra de Patricia Bonet reúne relatos navideños, mientras que la novela de Joana Marcús desarrolla su propuesta romántica a lo largo de 750 páginas.",
+      "texto": "Se acerca a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, por el eje romántico, pero cambia el formato de piezas breves por un volumen de 750 páginas. También contrasta con 31 días para enamorarte: Cada día, una carta, de Sophie Jomain, al no apoyarse en una estructura epistolar diaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9788409929177",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6137220f3a79d565",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4b95e93b52038d01",
+  "origen": "gemini-web"
 }

@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788418040924",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Disfuncional (Random Cómics), de Galder Varas, se orienta a lectores que buscan temas de familia, crianza y desarrollo personal en formato de cómic. Su clasificación lo distingue de los libros centrados exclusivamente en técnicas educativas o explicaciones académicas sobre las relaciones familiares.",
+      "texto": "encaja con quien busca Disfuncional, un cómic de humor de Galder Varas en 128 páginas, con componente de memorias y relación con la familia y la crianza. es una lectura visual y breve, para quien prefiere avanzar por viñetas antes que con capítulos largos solo en texto. no encaja con quien espera un manual de crianza con pautas ordenadas, una novela al uso o una biografía extensa y detallada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disfuncional (Random Cómics) tiene una edición en tapa blanda de 128 páginas, publicada por Random Cómic. Su extensión permite distribuir la lectura en sesiones breves, y la encuadernación flexible facilita transportarlo y guardarlo junto a otros cómics.",
+      "texto": "consta en tapa blanda y en Kindle, con 128 páginas de cómic. en papel se sigue la página completa sin ampliar ni desplazar la imagen, algo útil en viñetas con varios detalles. en Kindle se lleva en el móvil o en un lector, aunque conviene comprobar que la pantalla hace justicia al dibujo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "puede compararse con La razón de todo. Tomo 1, de David Ramirez, por el terreno del cómic y el humor cotidiano que sugiere el catálogo. se diferencia de Mamá necesita un minuto (Crianza), cuyo título pone el foco en la crianza.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387927240",
+        "isbn-9791387849078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fb9e49fda2dc291",
-  "origen": "chatgpt-web"
+  "fuente_hash": "11658e830e4b5212",
+  "origen": "meta-web"
 }

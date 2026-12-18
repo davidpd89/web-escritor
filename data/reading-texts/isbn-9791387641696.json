@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer relatos completos de Walter Tevis en un solo volumen de 400 páginas, en lugar de una novela seguida. No encaja con quien busque una única trama larga o lecturas infantiles breves.",
+      "texto": "Encaja con lectores adultos que prefieren relatos y quieren los completos de Walter Tevis reunidos en un solo volumen. Con 400 páginas permite leer una pieza, parar y volver otro día sin perder el hilo de una novela. No encaja con quien busca una historia única, breve y seguida de principio a fin.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,29 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Impedimenta reúne los 400 páginas en papel, útil para consultar un relato concreto. El Kindle lleva el mismo conjunto en el móvil y facilita retomar la lectura entre un relato y otro fuera de casa.",
+      "texto": "La tapa blanda hace más llevadero un volumen de 400 páginas y facilita abrirlo por un relato concreto. El Kindle permite alternar relatos en el móvil o en un lector electrónico sin cargar el tomo. En papel se localiza mejor una pieza para releer; en digital se gana en trayectos.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Gambito de Dama (Best Seller | Ficción), de Walter Tevis, por compartir autoría con El rey ha muerto: Los relatos completos (Impedimenta). La diferencia está en la forma: aquí el título anuncia relatos completos, frente a aquel título centrado en una sola obra.",
+      "texto": "Comparte autor con Gambito de Dama (Best Seller | Ficción), de Walter Tevis, útil para pasar de los relatos a una novela del mismo autor. Se diferencia porque este reúne relatos completos y suma 400 páginas. La elección es entre piezas breves reunidas o una sola historia larga.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788466358484",
-        "isbn-9788420460284"
+        "isbn-9788466358484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "756c0c285f4f1975",
+  "fuente_hash": "bbdf490eaf759e97",
   "origen": "meta-web"
 }

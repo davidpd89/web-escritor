@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de Romance de 320 páginas firmada por Lauren Izquierdo con librería y Navidad de fondo. No encaja con quien quiere ensayo, biografía o una historia sin componente romántico.",
+      "texto": "La librera que odiaba la Navidad, de Lauren Izquierdo, encaja con lectores de romance que busquen una historia centrada en ese género y ambientada en época navideña. Quienes rechacen las tramas románticas o prefieran ensayo y no ficción no encontrarán lo que buscan.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Suma de Letras, con 320 páginas, funciona para regalo y relectura; el Kindle permite llevarla en el móvil y ajustar letra para leer en trayectos.",
+      "texto": "Suma de Letras ofrece tapa blanda y Kindle para sus 320 páginas: la tapa blanda resulta práctica para subrayar o regalar en papel, mientras que Kindle facilita llevarla en el móvil o lector electrónico. No dispone de tapa dura ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -23,12 +23,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con 24 historias para enamorarte en navidad: Relatos navideños en la ambientación navideña y el tono romántico, pero aquel es una antología de relatos y este es una novela de Lauren Izquierdo con una librera como protagonista. Con 10 citas a ciegas (Ficción) comparte el eje romance contemporáneo, aunque cambia escenario y estructura narrativa.",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet: 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet., comparte el componente romántico navideño, pero aquí se trata de una novela de 320 páginas de Lauren Izquierdo. Con 10 citas a ciegas (Ficción), de Ashley Elston: 10 citas a ciegas (Ficción), de Ashley Elston. coincide en el terreno romántico, diferenciándose por el título y la autoría.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788408234401",
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dc1d68158f02b6c",
-  "origen": "meta-web"
+  "fuente_hash": "162dd8bb951d686c",
+  "origen": "gemini-web"
 }

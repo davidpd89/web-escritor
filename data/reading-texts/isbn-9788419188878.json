@@ -4,26 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a aficionados al Real Betis Balompié y a lectores interesados en los comienzos del fútbol sevillano desde una perspectiva histórica. Sus 512 páginas responden a un interés por la historia deportiva, distinto del de quienes buscan información sobre competiciones actuales o instrucciones para practicar este deporte.",
+      "texto": "Encaja con quien busca historia del fútbol sevillano a través del Real Betis Balompié y acepta 512 páginas de lectura y consulta. Alberto del Campo Tejedor pone el foco en los orígenes, útil para quien quiere detalle y no solo una síntesis. No encaja con quien espera un resumen corto o una historia sin centro en ese club.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 512 páginas en castellano. Su extensión permite utilizar el ejemplar tanto para una lectura continuada como para consultas posteriores sobre historia futbolística, señalando páginas concretas mediante marcadores físicos.",
+      "texto": "La opción es la tapa blanda de El Paseo Editorial, con fecha de 18 de mayo de 2026 y 512 páginas. Es adecuada para leer en casa, consultar los orígenes del fútbol sevillano y volver a pasajes concretos. Para llevarla a diario pesa, y con consultas frecuentes la tapa blanda se desgasta antes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "titulo"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: repite otro bloque",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "9769a99e264952e7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b70575399dc9c308",
+  "origen": "meta-web"
 }

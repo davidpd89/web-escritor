@@ -1,20 +1,34 @@
 {
   "id": "isbn-9791399142341",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los tontos (CHAI EDITORA) se dirige a lectores interesados en la narrativa contemporánea que disfrutan del formato de relato. Sus 260 páginas ofrecen una lectura de extensión media, menos ajustada a quienes buscan una novela extensa con una trama continuada.",
+      "texto": "Los tontos encaja con lectores que buscan relatos de narrativa contemporánea en lugar de una novela extensa. La obra de Joan Silber cuenta con 260 páginas y se publica en castellano. Su clasificación como relatos la aleja de quienes prefieren una única historia desarrollada en formato de novela.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Los tontos se ofrece en tapa blanda, con 260 páginas en castellano. Esta edición de Chai Editora permite leer en papel una obra clasificada como relatos y repartir su lectura en distintas sesiones. La encuadernación flexible facilita llevar el volumen y guardarlo sin ocupar tanto espacio como una edición rígida.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los tontos (CHAI EDITORA), de Joan Silber, y 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparten el formato de relato. La diferencia está en su orientación: narrativa contemporánea de carácter general frente a historias expresamente vinculadas al romance navideño.",
+      "texto": "Los tontos comparte el formato de relatos con 24 historias para enamorarte en navidad: Relatos navideños, aunque este último título anuncia expresamente historias de amor ambientadas en Navidad. También puede compararse con 30 relatos de amor y 1 poema desesperado, que combina narraciones amorosas y poesía. La obra de Joan Silber se sitúa en la narrativa contemporánea sin delimitar su propuesta a esos temas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,12 +37,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5c64f31a0962f35",
-  "origen": "chatgpt-web"
+  "fuente_hash": "132e98d65815d848",
+  "origen": "copilot-web"
 }

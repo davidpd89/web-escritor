@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan del manga de fantasía con componentes románticos y relaciones entre personajes. Su combinación de romance y elementos sobrenaturales encaja con quienes siguen historias de romantasy en formato de cómic, pero no con quienes buscan una narración realista o exclusivamente de acción.",
+      "texto": "Encaja con lectores de manga de fantasía y romance que siguen a Nanami, Tomoe y Yukiji y aceptan entrar en una historia avanzada. Quien empiece desde cero puede perderse, porque el título lo identifica como el n.º 09 y hay un viaje en el tiempo previo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Julietta Suzuki desarrolla una historia de fantasía romántica en la que los vínculos entre los personajes están condicionados por acontecimientos del pasado. Los desplazamientos temporales de Nanami permiten abordar el destino de Tomoe y Yukiji desde una perspectiva que conecta distintas épocas.",
+      "texto": "Propone una lectura de cómic con viaje en el tiempo, reencuentro con Kuromaro y revelación del destino de Tomoe y Yukiji. Julietta Suzuki sitúa ese tramo en una era donde todo ha terminado, con peso en lo ya ocurrido.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda (Bunko) contiene 384 páginas y ofrece la historia en un único volumen físico. Es la edición disponible para quienes prefieren leer el manga en papel y conservarlo junto a los demás tomos de la colección.",
+      "texto": "La edición disponible es en tapa blanda, con 384 páginas, un tomo grueso para leer de una sentada larga o por partes. Su extensión lo hace menos ligero para llevar a diario que un volumen breve de manga.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Angel Sanctuary núm. 02 de 10: 2, de Kaori Yuki, por ser otro tomo numerado de serie gráfica con fantasía. Frente a Blood Bank 2 (Distrito Manhwa), de Silb, aquí el conflicto pasa por el viaje en el tiempo de Nanami y el destino de Tomoe y Yukiji.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387885687",
+        "isbn-9788419819994"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e58a3f180ea29f39",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

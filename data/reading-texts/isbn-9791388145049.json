@@ -3,33 +3,38 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda de Larousse, con 224 páginas en castellano. Ese volumen de Doctora, una pregunta: Todo lo que tu médico no tiene tiempo de contarte de Ana Pérez Ballesta permite subrayar, marcar capítulos y dejarlo en la mesita para consulta por temas. Con 224 páginas no es un tocho de referencia, se hojea y se presta sin miedo a perder anotaciones digitales.",
+      "modulo": "para_quien",
+      "texto": "A través de 224 páginas, Ana Pérez Ballesta responde a dudas habituales de salud y bienestar desde la divulgación científica. Quien busque ficción narrativa o un manual técnico especializado encontrará aquí un enfoque distinto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo",
         "autores",
-        "idioma"
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Al estar disponible únicamente en tapa blanda, el volumen de Larousse se consulta en papel para subrayar o repasar sus 224 páginas. Su formato físico facilita tenerlo a mano en casa o entregarlo como regalo.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede poner al lado de 80 recomendaciones para evitar tóxicos: Reduce tu exposición a disruptores endocrinos y microplásticos (Salud y bienestar) y de Alarga tu esperanza de vida: Cómo la ciencia nos ayuda a controlar, frenar y revertir el proceso de envejecimiento (Best Seller | No Ficción). Comparten la divulgación sobre salud y bienestar con Doctora, una pregunta: Todo lo que tu médico no tiene tiempo de contarte, pero el primero se centra en tóxicos cotidianos y el segundo en envejecimiento, mientras este parte de preguntas de consulta.",
+      "texto": "En la misma línea divulgativa sobre salud, 80 recomendaciones para evitar tóxicos: Reduce tu exposición a disruptores endocrinos y microplásticos (Salud y bienestar) de Dr. Nicolás Olea se centra en la exposición química, mientras que Doctora, una pregunta: Todo lo que tu médico no tiene tiempo de contarte plantea consultas médicas cotidianas. Por su parte, Alto en mitos: Sobre medicina y alimentación. Derriba las creencias que te impiden tener una vida saludable (Bienestar, salud y vida sana) de Dr. Nico Soto pone el foco en desmentir creencias sobre alimentación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788491182788",
-        "isbn-9788466391467"
+        "isbn-9788425367564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c47f80bfcdbbb887",
-  "origen": "meta-web"
+  "fuente_hash": "8d68991315f5a71c",
+  "origen": "gemini-web"
 }

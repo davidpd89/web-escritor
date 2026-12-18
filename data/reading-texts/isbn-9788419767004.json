@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La república de otoño: 3 (Los magos de la pólvora), de Brian McClellan, encaja con lectores interesados en fantasía y aventuras vinculadas a una serie. El título lo identifica como el n.º 3 de Los magos de la pólvora, de modo que quien busque una obra presentada como independiente encontrará aquí una entrega numerada.",
+      "texto": "encaja con lectores de fantasía que siguen Los magos de la pólvora, porque el título lo identifica como el n.º 3. no encaja como primera lectura de la serie ni para quien busca una novela corta, con 576 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La república de otoño: 3 (Los magos de la pólvora) cuenta con una edición en tapa dura de 576 páginas. Este volumen de Gamon Fantasy, publicado en castellano, ofrece una encuadernación rígida para conservarlo junto a otros libros de la serie y consultarlo durante una lectura prolongada.",
+      "texto": "consta en tapa dura, con 576 páginas de fantasía y el título lo identifica como el n.º 3 de Los magos de la pólvora. la cubierta rígida protege mejor un volumen grueso que se va a conservar junto al resto de la serie. a cambio, pesa más para leer en trayectos o llevarlo a diario.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La república de otoño: 3 (Los magos de la pólvora) se relaciona directamente con La campaña escarlata: 2 (Los magos de la pólvora), también de Brian McClellan. Los títulos identifican ambas entregas con los números 3 y 2, respectivamente; la diferencia para el lector es su posición indicada dentro de la misma serie de fantasía.",
+      "texto": "se compara directamente con La campaña escarlata: 2 (Los magos de la pólvora), de Brian McClellan, porque comparte serie y autor. la diferencia principal que marca el título es el orden: aquel es el 2 y este se identifica como el 3.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788418711442"
@@ -38,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4523231566241231",
-  "origen": "chatgpt-web"
+  "fuente_hash": "55852a2c0140f335",
+  "origen": "meta-web"
 }

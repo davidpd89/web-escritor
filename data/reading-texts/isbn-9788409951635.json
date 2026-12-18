@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con misterio en castellano y disfruta de novelas de 417 páginas con varios hilos. No encaja con quien evita el género fantástico o prefiere relatos breves sin componente de misterio.",
+      "texto": "Se ajusta a quienes buscan una novela de 417 páginas firmada por A. N.ibáñez que cruce Fantasía y Misterio y thriller. No encaja con lectores que prefieran relatos breves o una sola línea genérica sin giros de enigma. La edición en castellano responde a las etiquetas asignadas por el catálogo.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 417 páginas se sostienen como ejemplar de A.n. Ibáñez publicado el 2026-11-19 para tener a mano. En Kindle, el mismo texto de A. N.ibáñez se lleva entero en el móvil sin añadir volumen.",
+      "texto": "Combina tapa blanda para quienes prefieren volumen físico de 417 páginas y Kindle para leer en pantalla o llevarlo en el móvil. El formato impreso sienta bien en estantería; el digital facilita retomar capítulos en cualquier trayecto. No consta audiolibro disponible.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes, Dragonhall: Las siete voces reúne 417 páginas en un único título de fantasía y misterio. Con Amanda Black 2 - El amuleto perdido, de Juan Gómez-Jurado, Bárbara Montes comparte el cruce con el enigma, pero cambia de autoría y planteamiento.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "autores"
+        "categorias",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417921378",
+        "isbn-9788418054327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "982679d9504c63c7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

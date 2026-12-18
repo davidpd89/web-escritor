@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adolescentes interesados en el desarrollo personal y la adquisición de hábitos mediante la lectura de novelas gráficas. Su finalidad formativa lo distingue tanto de los cómics destinados exclusivamente al entretenimiento como de los manuales de autoayuda escritos para adultos.",
+      "texto": "Encaja con adolescentes que prefieren trabajar hábitos personales en novela gráfica, como indica el título de Sean Covey. Tiene 240 páginas; no encaja con quien busca un manual solo en texto ni con lectores infantiles.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 240 páginas en castellano y presenta los contenidos de desarrollo personal mediante el formato de novela gráfica. El ejemplar físico permite seguir las secuencias visuales, detenerse en ellas y volver a consultar los pasajes dedicados a los hábitos personales.",
+      "texto": "Está disponible en tapa blanda, un formato flexible para una novela gráfica de 240 páginas que se consulta por partes. Esa edición en castellano es la de Penguin Random House Grupo Editorial.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo",
-        "categorias"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con En busca de la felicidad perdida: Una novela gráfica para aprender a ser feliz, de Rebecca Shankland y Jean-François Marmion, porque ambos usan la novela gráfica con un propósito de desarrollo personal. Se diferencia en el público y el foco: este se dirige a adolescentes y se organiza en 7 hábitos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "db007354d0dc0590",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

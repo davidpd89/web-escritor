@@ -4,41 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan y la habichuela mágica está dirigido a niños desde los 4 años que escuchan o leen cuentos de fantasía con humor. Roald Dahl reinterpreta una historia tradicional mediante versos y un desenlace diferente al habitual. La presencia de un gigante hambriento introduce una amenaza que puede impresionar a los lectores más pequeños.",
+      "texto": "Encaja con lectores a partir de 4 años que escuchan el cuento de Juan, la habichuela y el gigante. No encaja con quien busca una novela larga, porque tiene 32 páginas y es un álbum ilustrado.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Juan y la habichuela mágica está recomendado a partir de 4 años y tiene 32 páginas. Es un álbum ilustrado basado en uno de los cuentos en verso de Roald Dahl, por lo que combina narración poética e imágenes. Su extensión permite compartir la historia durante una sesión de lectura acompañada.",
+      "texto": "Juan y la habichuela mágica está recomendado a partir de 4 años, edad de lectura compartida y álbum ilustrado. Tiene 32 páginas en tapa dura de Alfaguara, extensión breve para contarlo de una sentada y volver a mirarlo. No es un libro de capítulos para lectores que ya leen solos novelas largas.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juan y la habichuela mágica puede leerse en tapa dura o Kindle. La edición física de Alfaguara reúne sus 32 páginas en un álbum ilustrado que puede manejarse durante la lectura compartida. Kindle permite acceder al cuento en formato digital desde dispositivos compatibles, sin necesidad de transportar el libro impreso.",
+      "texto": "Juan y la habichuela mágica, de Roald Dahl, consta en tapa dura y Kindle en Alfaguara, con 32 páginas y edad recomendada a partir de 4 años. La tapa dura se sostiene como álbum ilustrado para mirar en compañía, señalar dibujos y releer en casa. El Kindle permite llevarlo en el móvil en viajes o esperas, aunque se pierde el manejo compartido del álbum en papel.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles",
+        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La terrible señorita Trunchbull y otros relatos de maldades y villanos, de Roald Dahl, por compartir autor. Se diferencia porque este título se centra en Juan y la habichuela mágica y aquel anuncia relatos de villanos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388277771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "143f1ae7eaeaf82a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

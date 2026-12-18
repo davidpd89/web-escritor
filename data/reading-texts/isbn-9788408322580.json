@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con los más pequeños que disfrutan de los monstruos amables, las sorpresas y el humor. No encaja con lectores que busquen una historia larga para leer solos, porque es un álbum breve pensado para compartir.",
+      "texto": "Gran Hotel Monstruoso está dirigido a pequeños lectores que disfrutan buscando personajes entre ilustraciones y levantando solapas. Encaja menos con quienes prefieren cuentos sin elementos terroríficos o historias centradas exclusivamente en el texto.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa abriendo solapas y buscando a una fantasma muy traviesa mientras se recorren las estancias del hotel. El recorrido pasa por el spa de los muertos vivientes, las cocinas del inframundo y un concierto de música terrorífica, con paradas para mirar, reír y volver atrás.",
+      "texto": "El juego consiste en recorrer las dependencias de un hotel de monstruos mientras se busca a una fantasma traviesa. Las solapas permiten interactuar con las ilustraciones durante la exploración de espacios como el spa, las cocinas y el concierto.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato que resiste la manipulación de sus 52 páginas y el juego con las solapas. Esa encuadernación también facilita la lectura compartida en voz alta y el uso repetido.",
+      "texto": "La edición en tapa dura reúne 52 páginas con ilustraciones y solapas. La cubierta rígida aporta resistencia exterior durante las sesiones de lectura compartida y la manipulación frecuente del álbum.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gran Hotel Monstruoso comparte la participación de Albert Arrayás con Mil abrazos y un pellizco largo y Cuando me dices que no (Salud y bienestar para peques). Frente al enfoque de bienestar infantil que identifica este último título, Gran Hotel Monstruoso plantea una búsqueda entre monstruos mediante ilustraciones y solapas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408313687",
+        "isbn-9788448852894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d1f4e9614e89b975",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788410390188",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee cómic de aventuras y humor y busca el tramo Sammy 1978-1981, de Raoul Cauvin. No encaja con quien prefiera historias actuales o solo texto, porque se presenta como cómic.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ayuda a conservar Sammy 1978-1981, de Raoul Cauvin, como tramo fechado de una serie que se suele guardar por años. Sus 168 páginas se hojean bien en casa y aguantan mejor las relecturas que una edición flexible llevada a diario.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Sammy 1976-1978, también con Raoul Cauvin, por compartir personaje y continuidad de años en el título. La diferencia es el periodo recogido, 1978-1981 frente a 1976-1978.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410031104"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d42a630890d9d609",
+  "origen": "meta-web"
+}

@@ -1,47 +1,45 @@
 {
   "id": "isbn-9791370634186",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo en castellano de Elvira Carreras Torres con lectura de extensión media. No encaja con quien espera manual técnico o ficción, porque la editorial lo incluye en ensayo y consta de 242 páginas.",
+      "texto": "Encaja con lectores adultos que buscan un ensayo de Elvira Carreras Torres en torno a la idea que anuncia La obra de arte eres tú. No encaja con quien prefiere ficción o un texto breve, porque alcanza las 242 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 242 páginas de La obra de arte eres tú de Letrame Grupo Editorial permiten subrayar y transportar sin peso extra. Al ser el único formato disponible, es el que recoge la edición en castellano publicada el 11 de diciembre de 2026.",
+      "texto": "La elección se limita a la Tapa blanda de Letrame Grupo Editorial, en castellano, así que la decisión es de uso en papel y no de pantalla o escucha. Con 242 páginas, La obra de arte eres tú se puede llevar en una mochila, subrayar y releer por partes sin el peso de un volumen extenso. Para regalarlo, ese mismo formato en papel permite entregarlo directamente, frente a quien prefiera leer en el móvil.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, ambos aparecen como ensayo y se diferencian por tema y autoría, de Francisco Martín Moreno frente a Elvira Carreras Torres. Con (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), comparte el marco de ensayo en castellano y se separa por objeto y por editorial, Letrame Grupo Editorial frente a la edición citada.",
+      "texto": "Se puede comparar con #Quiérete Mucho: Y otros clichés, de Daniela Ginestar, por el interés compartido en el lector y su mirada sobre sí mismo. Frente a 100 fábulas para despertar, de Borja Vilaseca, La obra de arte eres tú se presenta como ensayo de Elvira Carreras Torres y no como un conjunto de fábulas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788431340995",
-        "isbn-9786073848442"
+        "isbn-9789561238459",
+        "isbn-9791388038556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "860f1bfe1b018e35",
+  "fuente_hash": "cfa0fb3910fd6dec",
   "origen": "meta-web"
 }

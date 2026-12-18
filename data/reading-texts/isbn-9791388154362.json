@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a niños que disfrutan de los cuentos clásicos con personajes animales y a familias que buscan lecturas compartidas. Su extensión de 80 páginas encaja menos con quienes prefieren novelas infantiles largas.",
+      "texto": "Beatrix Potter dedica el cuento a Peter Conejo, para infancia que sigue a un personaje animal concreto; no encaja con quien busca todos los cuentos reunidos. Sus 80 páginas ofrecen una lectura más extensa que un álbum corto.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una cubierta rígida que protege las 80 páginas del cuento. Es un formato adecuado para las lecturas familiares repetidas y para conservar el ejemplar durante la infancia.",
+      "texto": "Tapa dura es el formato disponible para sus 80 páginas y protege un cuento de relectura frecuente; no consta tapa blanda entre los formatos disponibles. Beatrix Potter queda en edición física independiente.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuento de Los dos ratoncitos malvados, de Beatrix Potter, comparte autora y protagonismo animal, aunque pasa de un conejo a dos ratoncitos; El sastre de Gloucester cambia el foco a un sastre. Beatrix Potter se lee en El cuento de Peter Conejo centrado en Peter Conejo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388154386",
+        "isbn-9791387748500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c55264bec76c4d25",
-  "origen": "chatgpt-web"
+  "fuente_hash": "966299c99bdf77e1",
+  "origen": "meta-web"
 }

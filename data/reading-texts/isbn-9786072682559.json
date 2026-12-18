@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo romper un corazón en 3 pasos, de Martha Salamanca, pertenece al romance y se dirige a quienes buscan ficción centrada en ese género. Con 330 páginas en castellano, se diferencia de una novela corta y no corresponde a una búsqueda centrada en el terror o la investigación criminal.",
+      "texto": "Cómo romper un corazón en 3 pasos encaja con quien busca romance de Martha Salamanca en una novela de 330 páginas, para leer durante varios días. No encaja con quien prefiera fantasía, relatos sueltos o una lectura muy breve de una tarde.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa blanda y en Kindle, así que se puede elegir entre el ejemplar en papel o llevar sus 330 páginas en el móvil o en un lector. El Kindle conviene para trayectos y viajes; la tapa blanda, si se quiere prestar, regalar o guardar el libro en casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación por autora es El despertar de Nerea, de Martha Salamanca, útil para quien ya ha leído a la autora y quiere repetir firma. Cómo romper un corazón en 3 pasos se presenta como romance y tiene 330 páginas, así que la decisión puede tomarse por género y extensión frente a ese otro título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cómo romper un corazón en 3 pasos puede leerse en tapa blanda o Kindle. La versión impresa permite conservar y prestar sus 330 páginas en un solo volumen; Kindle ofrece la misma extensión de lectura en formato digital, sin ocupar espacio físico en la estantería.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786072682573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "343f47532b22e933",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ea7e4fa9c3881683",
+  "origen": "meta-web"
 }

@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan mensajes breves del mundo espiritual para acompañar el día a día. Quien busque un estudio doctrinal o un manual con ejercicios encontrará aquí otro tipo de lectura.",
+      "texto": "Orienta a lectores interesados en prácticas espirituales cotidianas, mientras que queda lejos de quienes buscan ficción narrativa o análisis histórico riguroso. Sus 200 páginas proponen una lectura breve vinculada a la obra de Tania Karam. Publicado por Penguin Random House Grupo Editorial, no encaja con quien prefiere tratados doctrinales extensos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer un mensaje cada día en casa. Con 200 páginas, se presta a la lectura fragmentada sin necesidad de seguir un capítulo largo.",
+      "texto": "Solo figura en tapa blanda, una opción ligera para consultar a diario en 200 páginas. Penguin Random House Grupo Editorial edita este volumen en castellano con fecha prevista para el 23 de marzo de 2027. No cuenta con edición Kindle ni audiolibro en el catálogo, por lo que no sirve para leer o escuchar en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, este título se aparta del enfoque institucional y eclesiástico para centrarse en mensajes diarios. Con 2027: Cielo y Tierra: Anuario de Ciclos, de Varios autores, comparte el interés por marcos temporales y espirituales, aunque aquí la firma es única.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399255539",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc2178b4bfdeffe6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a Arthur Schopenhauer en formato breve y reflexivo sobre el envejecer. No encaja con quien busca un manual de hábitos o una obra sistemática como su tratado mayor.",
+      "texto": "Encaja con lectores adultos interesados en envejecer desde la filosofía de Arthur Schopenhauer en 224 páginas. No encaja con quien busca consejos prácticos paso a paso, porque se presenta como ensayo filosófico.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el envejecer desde la mirada filosófica del autor. Se presenta como El arte de envejecer (El libro de bolsillo - Bibliotecas de autor - Biblioteca Schopenhauer) y la editorial lo sitúa entre ensayo y filosofía.",
+      "texto": "Aborda el envejecer como cuestión filosófica, como anuncia El arte de envejecer (El libro de bolsillo - Bibliotecas de autor - Biblioteca Schopenhauer). El enfoque es el del ensayo, con 224 páginas para desarrollar el tema sin formato de manual.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y en Kindle. La tapa dura, con 224 páginas en edición de Alianza Editorial, aguanta la relectura y el préstamo. En Kindle se lleva entero en el móvil y permite subrayar y buscar pasajes con rapidez.",
+      "texto": "En tapa dura, las 224 páginas de Alianza Editorial forman un ejemplar para dejar en la mesilla, releer por capítulos y regalar sin que se marque la cubierta al primer uso. Ese peso extra se nota si se lleva a diario, pero protege mejor las consultas repetidas en casa. En Kindle, Arthur Schopenhauer se lee en el móvil o en lector electrónico durante un viaje y permite volver a una frase marcada sobre envejecer sin cargar el volumen. Tapa dura si prima conservar y regalar; Kindle si prima leer a ratos fuera y buscar pasajes al momento.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a El arte de insultar (El libro de bolsillo - Bibliotecas de autor - Biblioteca Schopenhauer) porque ambos comparten autor y serie anunciada en el título. Se diferencia de El Arte De Tener Razon porque aquí el asunto es envejecer, no discutir.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420643328",
+        "isbn-9788441427006"
       ]
     }
   ],

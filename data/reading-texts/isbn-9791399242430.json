@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aunque estemos rotos: 49 (Narrativa), de Angelina Peraza, encaja con quien busca relatos en castellano y lecturas breves que se cierran en pocas sentadas; sus 180 páginas facilitan esa lectura fragmentada. No encaja con quien espera una novela larga con una sola trama y evita el formato de relatos.",
+      "texto": "Encaja con quien prefiere narrativa contemporánea en piezas breves frente a una novela continua. Con 180 páginas, no es la opción más indicada para quienes buscan manuales o estudios extensos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aunque estemos rotos: 49 (Narrativa) está disponible en Tapa blanda, con 180 páginas de manejo cómodo para subrayar, prestar y tener en estantería. Al no figurar Kindle ni audiolibro, es el formato físico de Kálathos Ediciones SL el que sostiene la lectura y el regalo.",
+      "texto": "La edición de Kálathos Ediciones SL está disponible en tapa blanda, pensada para leer en tramos o regalar. Sus 180 páginas permiten intercalar sesiones cortas sin depender de un dispositivo.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con 29 minutos y medio, de Ana Francés De Velasco, Aunque estemos rotos: 49 (Narrativa) comparte el terreno de los relatos pero responde a la autoría de Angelina Peraza. Sus 180 páginas ofrecen un recorrido contenido dentro de la narrativa breve.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412445268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7fc1aba697799b41",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

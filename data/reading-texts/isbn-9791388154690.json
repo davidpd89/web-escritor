@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de lectores de poesía clásica que también disfrutan de las narraciones de aventuras. Se distancia de las preferencias de quienes buscan exclusivamente novelas contemporáneas escritas en prosa.",
+      "texto": "Encaja con quien quiere leer a Virgilio en una edición en castellano de 400 páginas, entre clásicos, aventuras y poesía. Quien busque narrativa contemporánea breve encontrará una lectura clásica y extensa.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 400 páginas y dispone de cubiertas rígidas que protegen el volumen. Este formato permite conservar la obra en una biblioteca personal y presentarla como regalo.",
+      "texto": "La tapa dura da más resistencia a un volumen de 400 páginas pensado para conservarse y releerse. Es el único formato disponible, sin opción para leer en el móvil.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bucólicas - Geórgicas - Apéndice Virgiliano comparte la autoría de Virgilio, pero reúne otras obras frente a ENEIDA Liberada. La Odisea (edición coleccionista) (Inolvidables), de Homero, ofrece otro clásico antiguo con autor distinto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387896331",
+        "isbn-9789361905452",
+        "isbn-9788427255982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ef9dc7d00c06afa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c13f682b82f04a30",
+  "origen": "meta-web"
 }

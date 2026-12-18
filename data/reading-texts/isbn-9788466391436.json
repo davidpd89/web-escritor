@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras que busquen Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos) de Santiago Díaz. No encaja con quien evite la novela histórica de largo recorrido.",
+      "texto": "Encaja con quien busca novela histórica y aventuras de Santiago Díaz en una lectura larga de 576 páginas. La edición en libro de bolsillo de Penguin Bolsillo facilita llevar ese volumen, pero no lo convierte en una lectura breve. No encaja con quien prefiera historias cortas o ambientadas en el presente.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Libro de bolsillo · Penguin Bolsillo en tapa blanda, con 576 páginas y publicación editorial el 2026-06-04. Se presenta como edición especial limitada Verano dentro de la Campaña Ahora por menos de Penguin Bolsillo.",
+      "texto": "Se distingue por ser la edición especial limitada Verano de Los nueve reinos, publicada en libro de bolsillo por Penguin Bolsillo. Reúne 576 páginas en tapa blanda, una presentación manejable para una novela de esa extensión.",
       "evidencias": [
+        "titulo",
         "edicion",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 576 páginas pesan pero se llevan en mochila y aguantan la lectura continuada de Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos). Es el único formato disponible para esta referencia.",
+      "texto": "En tapa blanda y formato de bolsillo, sus 576 páginas se transportan mejor que en una edición grande de cubierta rígida. Aun así, el grosor se nota en un bolso pequeño y conviene reservarlo para mochila o lectura en casa. Para viaje largo, esa combinación de bolsillo y tapa flexible ayuda a abrirlo sin forzar tanto el lomo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Talión (Autores Españoles e Iberoamericanos) por compartir autor, Santiago Díaz. Se diferencia en el terreno anunciado, novela histórica y aventuras aquí frente al misterio del otro título en el catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408186076"
       ]
     }
   ],

@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia teatro y quiere leer a Bertolt Brecht en sus propios textos sobre puesta en escena, con 352 páginas de ensayo. No encaja con quien busca una obra dramática para representar o una biografía del autor, porque es un volumen de Artes escénicas en tapa blanda.",
+      "texto": "Encaja con lectores adultos interesados en el teatro y en los escritos de Bertolt Brecht sobre ese ámbito. No encaja con quien busca una obra teatral para leer como ficción, porque el título lo presenta como escritos sobre teatro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sus 352 páginas permiten subrayar y llevar marcas de lectura para clase o ensayo. Es el único formato, sin Kindle ni audiolibro, editado por Alba Editorial.",
+      "texto": "Solo consta en tapa blanda, un formato manejable para consultar sus 352 páginas y subrayar durante la lectura. Esa extensión pide un ejemplar físico cómodo para volver a pasajes concretos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La ópera de los tres centavos, de Bertolt Brecht y Teatro completo (Bibliotheca AVREA), de Bertolt Brecht, Escritos sobre teatro (Artes escénicas) no es una pieza para escena sino una recopilación de ideas sobre teatro. Comparte autor y editorial de referencia en teatro, pero cambia el enfoque: aquí Brecht expone teoría, no personajes en acción.",
+      "texto": "Se compara con La ópera de los tres centavos porque ambos libros son de Bertolt Brecht. Se diferencian en el planteamiento: este reúne escritos sobre teatro y el otro se presenta con un título de obra concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399130072",
-        "isbn-9788437630434"
+        "isbn-9791399130072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8098cd4b030e221",
+  "fuente_hash": "51396ecf4bf0f28b",
   "origen": "meta-web"
 }

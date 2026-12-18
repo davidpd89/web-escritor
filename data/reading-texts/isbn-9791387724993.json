@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras en cómic y novela gráfica infantil que siguen series largas. Chorigato 3 - Secuestro de Kaka en las Siete Gataratas (Montena), de Pau Clua, tiene 160 páginas y continúa la saga; no encaja con quien busque una historia autoconclusiva sin personajes previos.",
+      "texto": "Pensado para público infantil aficionado a las aventuras en viñetas, Chorigato 3 - Secuestro de Kaka en las Siete Gataratas encaja con quienes buscan una historia ilustrada ágil de Pau Clua. Queda lejos de lectores adultos que prefieran prosa extensa o ensayos técnicos sin componente gráfico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 160 páginas resisten mejor el transporte en mochila y el regalo; es la edición de Montena en castellano. En Kindle, el mismo texto se lleva completo en el móvil para lectura en trayectos.",
+      "texto": "Con 160 páginas, la tapa dura resiste mejor la estantería infantil y el regalo, mientras que Kindle permite llevar el volumen en un lector digital o en el móvil. Quien priorice hojear viñetas en físico tiene en la encuadernación rígida su opción principal.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Chorigato 2 - Persecución en San Poncho y algo más, de Pau Clua, mantiene el mismo autor y el enfoque de aventura ilustrada, aunque el título lo identifica como el n.º 3 y cambia el caso. En cambio, 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López comparte autoría principal pero gira hacia recopilaciones de chistes sin trama continua.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387724962",
+        "isbn-9788419085665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db2991c3b71e9885",
-  "origen": "meta-web"
+  "fuente_hash": "4e5bf8946ce129b7",
+  "origen": "gemini-web"
 }

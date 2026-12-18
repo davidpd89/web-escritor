@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa contemporánea de Antonio Muñoz Molina y en la recuperación de clásicos mediante ediciones con prólogo. Sus 624 páginas requieren una dedicación mayor que una lectura breve, por lo que se ajusta menos a quienes buscan terminar un libro en pocas sesiones.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea dispuestos a abordar una novela de 624 páginas de Antonio Muñoz Molina. No encaja con quien busca una lectura corta ni con quien prefiere no ficción.",
       "evidencias": [
         "autores",
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición incorpora un prólogo de Pere Gimferrer como introducción a la obra de Antonio Muñoz Molina. Publicada por Austral Editorial el 17 de abril de 2024, reúne 624 páginas en castellano y presenta una encuadernación en tapa dura.",
+      "texto": "Esta edición de Austral Editorial es en tapa dura e incluye un prólogo de Pere Gimferrer, como señala el título El jinete polaco: Prólogo de Pere Gimferrer. Se publicó el 2024-04-17 y consta de 624 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "edicion",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de un volumen de 624 páginas destinado a lecturas prolongadas y posibles relecturas. Por su extensión y encuadernación, resulta más apropiado para leer en casa o conservar en una biblioteca personal que para llevar diariamente en una bolsa pequeña.",
+      "texto": "Solo consta en tapa dura, una encuadernación resistente para conservar y releer un volumen de 624 páginas. Al no figurar Kindle entre los formatos disponibles, se lee en el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -35,20 +32,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ardor guerrero (Biblioteca Breve) y Beltenebros: 560 (Letras Hispánicas) comparten la autoría de Antonio Muñoz Molina con esta obra. Los tres títulos pertenecen a colecciones editoriales distintas, y esta edición se distingue por incorporar un prólogo de Pere Gimferrer que precede al texto literario.",
+      "texto": "Se compara con Carlota Fainberg, de Antonio Muñoz Molina, por compartir autoría con El jinete polaco: Prólogo de Pere Gimferrer. También se acerca a Beltenebros: 560 (Letras Hispánicas), de Antonio Muñoz Molina, aunque esta edición se distingue por su prólogo de Pere Gimferrer y sus 624 páginas en tapa dura.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788432248979",
+        "isbn-9788420441610",
         "isbn-9788437621456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0a6b7b3badbe327",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3f4b92b41e9b53c4",
+  "origen": "meta-web"
 }

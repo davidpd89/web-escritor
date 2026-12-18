@@ -4,50 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan montando y observando bichos pequeños. No encaja con quien busca un libro de cuentos para leer seguido sin manipulación.",
+      "texto": "Encaja con público infantil atraído por los insectos y las propuestas manipulativas de ocio. No encaja con quien busque una lectura larga o una obra literaria convencional, ya que se trata de un volumen de 12 páginas firmado por Equipo Susaeta.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Es un libro de cartón de 12 páginas, de Equipo Susaeta, de la serie Construye en 3D. Se usa construyendo las figuras de Insectos (Construye en 3D) y hojeando cada modelo para ver forma y partes.",
+      "texto": "Funciona como un material de montaje tridimensional en torno a los insectos, pensado para manipular sus 12 páginas de cartón. La edición de Susaeta Ediciones en castellano combina el soporte físico del libro con una dinámica constructiva.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa dura como libro de cartón de 12 páginas de Susaeta Ediciones. El cartón de Insectos (Construye en 3D), de Equipo Susaeta, sostiene los troqueles para montar las piezas y resiste el montaje y desmontaje repetido.",
+      "texto": "En tapa dura y con estructura de libro de cartón, sus 12 páginas resisten mejor la manipulación repetida en casa o como regalo infantil. No ofrece edición digital ni audiolibro, algo coherente con su componente constructivo en 3D.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
         "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Construye un robot (Construye en 3D) comparte formato y autoría de Equipo Susaeta y la idea de construir en 3D, pero cambia insectos por robot. Frente a El pequeño triceratops (Monto y juego con dinosaurios), que propone montar dinosaurios, este se centra en insectos y en 12 páginas de cartón.",
+      "texto": "Comparte autoría de Equipo Susaeta y mecánica de montaje en 3D con Construye un robot (Construye en 3D), aunque cambia los insectos por la temática robótica. Con Recorta y construye Notre Dame coincide en el trabajo manual, pero se aleja del patrimonio arquitectónico.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370344641",
-        "isbn-9791370342234"
+        "isbn-9791370342340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92a12bed5d95a948",
-  "origen": "meta-web"
+  "fuente_hash": "8ae3845699bd5527",
+  "origen": "gemini-web"
 }

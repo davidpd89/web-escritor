@@ -4,52 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los textos de Josep Pla y en las recopilaciones literarias acompañadas de una introducción editorial. Por su carácter de selección y sus 360 páginas, responde a una búsqueda distinta de la de una historia cronológica o una novela de argumento continuo.",
+      "texto": "Encaja con lectores adultos interesados en la prosa ensayística y el contexto histórico que firma Josep Pla. No resulta la opción más directa para quien busca ficción narrativa o una introducción breve a la materia. Sus 360 páginas en castellano piden una lectura pausada.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Calendario sin fechas: Selección y prólogo de Xavier Febrés (Destino Clásicos) incorpora una selección y un prólogo atribuidos expresamente a Xavier Febrés. Ediciones Destino la publicó el 2022-11-09 en castellano, con 360 páginas y encuadernación en tapa blanda.",
+      "texto": "Esta entrega corresponde a la selección y prólogo de Xavier Febrés publicada por Ediciones Destino el 2022-11-09. Se presenta en tapa blanda con 360 páginas e ISBN 9788423362325. Mantiene el texto en castellano bajo el sello de Ediciones Destino.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 360 páginas que reúnen la selección de textos y el prólogo anunciados en el título. Este formato permite leer los textos en papel, consultar de nuevo pasajes concretos y conservar el volumen junto a otras ediciones de Destino Clásicos.",
+      "texto": "En este catálogo figura únicamente en tapa blanda, un formato ligero para manejar sus 360 páginas en el día a día. No cuenta con edición en tapa dura ni versión digital en la ficha.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Israel en 1957: Un reportaje (Destino Clásicos) comparte autor y colección con este volumen, pero su título delimita un reportaje situado en un lugar y año concretos. Lo infinitamente pequeño (Contemporánea) también es de Josep Pla, aunque pertenece a otra colección y no anuncia una selección con prólogo como Calendario sin fechas: Selección y prólogo de Xavier Febrés (Destino Clásicos).",
+      "texto": "Comparte autoría y enfoque documental con Israel en 1957: Un reportaje, de Josep Pla y con La inflación alemana. Crónicas 1923-1924, de Josep Pla. A diferencia de esas crónicas centradas en un escenario o coyuntura concreta, Calendario sin fechas: Selección y prólogo de Xavier Febrés reúne una selección prologada.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788423368907",
-        "isbn-9788423364305"
+        "isbn-9788423363940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ba43de6038e8f1c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6ae0ff26d0471cee",
+  "origen": "gemini-web"
 }

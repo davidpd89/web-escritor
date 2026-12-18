@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Dar el salto (Contraluz), de Carla Martí, una historia ubicada en romance con 512 páginas. No encaja si prefiere lecturas breves, géneros como misterio o ensayo, o una extensión menor para una sola tarde.",
+      "texto": "Encaja con lectores de romance que quieran una novela de Carla Martí de 512 páginas, con tiempo para una historia desarrollada en un solo volumen. También encaja con quien busque una autora distinta dentro del mismo género. No encaja con quien prefiera relatos cortos, novelas breves o lecturas que se terminen en una o dos sesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda sostiene bien sus 512 páginas para anotar y releer; el Kindle permite llevar ese volumen largo en el móvil y ajustar letra para sesiones prolongadas.",
+      "texto": "En tapa blanda, Dar el salto se lee en papel y se guarda en la estantería con un tomo flexible de 512 páginas. En Kindle esas mismas páginas se llevan en un lector o en el móvil sin cargar el grosor del libro. El papel conviene para leer en casa; la pantalla, para aprovechar trayectos y esperas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "10 citas a ciegas (Ficción) coincide con Dar el salto (Contraluz) en romance centrado en citas, pero se presenta como ficción breve frente a las 512 páginas de Carla Martí en Contraluz. 25 citas y un café (ACTUAL) también gira en torno a citas y café, con enfoque ACTUAL, distinto de la historia larga de una sola autora en tapa blanda.",
+      "texto": "Se compara con 25 citas y un café (ACTUAL), de Laura Alonso, por el terreno de las citas que anuncia su título. Se diferencia en autoría, con Carla Martí, y en presentarse como una novela de 512 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408234401",
         "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47005112366942aa",
+  "fuente_hash": "30f8a5cfece90532",
   "origen": "meta-web"
 }

@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la novela histórica de Irene Cordón i Sol-Sagalés y quiere seguir a Herjuf, gobernador de Elefantina. No encaja con quien busca una trama urbana actual, porque el viaje parte de Elefantina hacia el País de Yam.",
+      "texto": "Se dirige a lectores de novela histórica interesados en el antiguo Egipto, las expediciones comerciales y las relaciones entre culturas. Encaja menos con quienes buscan un estudio académico de historia antigua, ya que desarrolla los acontecimientos mediante una recreación novelesca de la vida de Herjuf.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El pacto bajo la acacia (Novela histórica) propone una lectura de exploración que parte de testimonios encontrados en Asuán. Sigue a Herjuf, gobernador de Elefantina al servicio de los faraones, en expediciones hacia el País de Yam, con desierto, tribus y caravanas cargadas de incienso y oro.",
+      "texto": "La novela combina reconstrucción histórica y aventuras de exploración, con especial atención a los contactos comerciales y diplomáticos entre pueblos. Las cuatro expediciones de Herjuf estructuran una ficción basada en inscripciones funerarias reales, donde la supervivencia y la lealtad condicionan las relaciones entre los personajes.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 432 páginas de Desperta Ferro Ediciones permiten seguir los cuatro viajes sin añadir peso excesivo. El formato facilita marcar banquetes en la corte de Menfis, hogueras en aldeas de Nubia y rutas por el desierto.",
+      "texto": "La edición en tapa blanda contiene 432 páginas y reúne las cuatro expediciones que articulan la novela. Por su extensión, es un volumen pensado para distribuir la lectura en varias sesiones, con la flexibilidad de una cubierta blanda.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pacto bajo la acacia (Novela histórica) y 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) comparten el interés por las expediciones y los peligros del desplazamiento. Se diferencian en el medio narrativo: novela sobre exploraciones terrestres y fluviales frente a cómic sobre un naufragio.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "30c558dfbda1275f",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

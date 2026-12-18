@@ -3,30 +3,41 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 104 páginas que se leen de una sentada y ocupan poco en la mochila. Los niños tontos (Cátedra base) en ese formato sirve para anotar en clase y llevar a cualquier sitio.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores jóvenes que prefieren relatos breves de Ana María Matute en solo 104 páginas, en la edición de Ediciones Cátedra. Permite leer por piezas, en clase o en ratos cortos, sin seguir una trama larga. No encaja con quien busca una novela extensa o un álbum ilustrado infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda hace muy portable un libro de 104 páginas para clase, mochila o lectura seguida en casa. Es la única opción recogida en castellano, sin alternativa en pantalla ni en audio. Su poco grosor facilita prestarlo, subrayarlo y llevarlo junto a otros materiales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Ana María Matute (Austral Cuentos) comparte autora, Ana María Matute, y planteamiento de colección breve, mientras Los niños tontos (Cátedra base) es esa entrega concreta de la autora. El polizón del Ulises (LITERATURA JUVENIL - Clásicos Modernos) también es de Ana María Matute, pero como novela y no como conjunto breve.",
+      "texto": "Se acerca a Cuentos de Ana María Matute por autora y por el formato breve que anuncian ambos títulos. Se diferencia de El polizón del Ulises (LITERATURA JUVENIL - Clásicos Modernos), presentado como literatura juvenil y no como relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467860870",
-        "isbn-9788423370047"
+        "isbn-9788423370047",
+        "isbn-9788467860870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f9eb6e62b754e97",
+  "fuente_hash": "84c5feaec606bdb0",
   "origen": "meta-web"
 }

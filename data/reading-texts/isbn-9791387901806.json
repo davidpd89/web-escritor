@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo (Disney. Pesadilla antes de Navidad), de Disney, es una edición de Libros Disney de 32 páginas en tapa dura. Encaja con quien busca un cuento corto para leer solo y no con quien busca una lectura extensa.",
+      "texto": "Está pensado para lectores infantiles que empiezan a leer solos una aventura de Pesadilla antes de Navidad, como indica el propio título. Con 32 páginas, no encaja con quien busque una novela larga o una historia desarrollada en muchos capítulos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa dura. Con 32 páginas y edición de Libros Disney en tapa dura, es manejable para manos pequeñas y lectura autónoma; no hay versión Kindle listada para llevarlo en el móvil.",
+      "texto": "En tapa dura, Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo se abre y se cierra muchas veces sin que las esquinas de sus 32 páginas se resientan tanto como en una cubierta flexible. Ese acabado también lo hace más fácil de guardar en la estantería, llevar en la mochila y entregar como regalo, con la lectura siempre en papel y sin depender de una pantalla.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Agente Stitch 5. Los roedores de Roswell, de Disney, comparte sello Disney con Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo (Disney. Pesadilla antes de Navidad).",
+      "texto": "Comparte con Agente Stitch 4. Doble desafío: Narrativa la autoría de Disney y el público infantil, pero cambia el escenario de Pesadilla antes de Navidad por el de Stitch. También se diferencia de Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), porque este se presenta como cuento para leer solo y no como cómic.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901943"
+        "isbn-9791387901493",
+        "isbn-9788419487889",
+        "isbn-9788419487704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3b7dc218e630094",
+  "fuente_hash": "43c02193e589468b",
   "origen": "meta-web"
 }

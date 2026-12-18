@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el dibujo arquitectónico y las casas del Marquesat de Dénia dibujadas por José Luis Romany Aranda que anuncia el título. No encaja con quien busca narrativa o ensayo general, porque la obra se encuadra en arte y diseño y su autoría es del Instituto Valenciano de la Edificación.",
+      "texto": "Interesa a quienes siguen el dibujo arquitectónico y el patrimonio local de José Luis Romany Aranda en castellano. Queda lejos de quien busca ficción narrativa, manuales paso a paso o lectura ligera de bolsillo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, que para 268 páginas protege mejor láminas y dibujos. Ese acabado de Instituto Valenciano de la Edificación lo hace más estable para consulta y para tenerlo abierto sobre mesa.",
+      "texto": "Solo se ofrece en tapa dura, una encuadernación pensada para consulta en mesa y conservación en estantería. Sus 268 páginas respaldan el uso como volumen de referencia físico, sin versión digital para móvil ni edición en audio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, comparte el interés por la cultura visual, aunque aquí el eje recae en los cuadernos de casas del Marquesat de Dénia. Con 100 oficios para el recuerdo (volumen 2): Un viaje por la España rural en busca de las labores del pasado (Vintage y nostalgia), de Eugenio Monesma, coincide en la memoria territorial española, pero sin centrarse en el registro gráfico de la edificación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419555601",
+        "isbn-9791388220289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "855ff9982e83ffd1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía que prefieren volúmenes de extensión reducida y lecturas que pueden distribuirse en sesiones breves. Sus 48 páginas responden a un tipo de lectura distinto del que busca quien prefiere novelas extensas con una trama continuada.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y sus 48 páginas configuran un volumen ligero y fácil de transportar. Su extensión permite llevarlo durante los desplazamientos cotidianos y retomarlo en distintos momentos del día.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Mitos griegos que nos habitan permite continuar la lectura de Pedro José Grande Sánchez desde un título vinculado expresamente a la mitología. Por su parte, 100 poemas para matar el tiempo comparte el género poético con El peso y la intemperie (POESIA), aunque pertenece a otro autor.",
+      "texto": "El peso y la intemperie, de Pedro José Grande Sánchez, es poesía en solo 48 páginas, editada por Bookman Poesía. Encaja con quien quiere un poemario breve para leer en una o dos sesiones y releer poemas sueltos; quien busque una historia con personajes o un libro extenso encontrará otro tipo de lectura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "48 páginas hacen de El peso y la intemperie un cuaderno ligero en tapa blanda de Bookman Poesía, sin otro formato disponible. El papel conviene para abrirlo al azar, marcar un poema y llevarlo encima sin que pese, algo que en poesía breve se nota más que en una novela.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, también anuncia poemas en el título. El peso y la intemperie, de Pedro José Grande Sánchez, no indica un número de poemas y cambia de autoría y de imagen central.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399008234",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12ed5a56054f30ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8512f16f45cbd659",
+  "origen": "meta-web"
 }

@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en conocer la trayectoria poética de Cristina Peri Rossi mediante una selección de textos comprendidos entre 1971 y 2023. Responde a una búsqueda de poesía de distintas etapas creativas, más que al interés por una historia desarrollada mediante personajes y acontecimientos.",
+      "texto": "Conviene a lectores habituados a la poesía que quieran recorrer una selección amplia de Cristina Peri Rossi; no encaja con quien busque argumento narrativo o desarrollo novelado. Sus 158 páginas permiten lecturas breves y fragmentarias.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 158 páginas se presentan en tapa blanda y en castellano. La edición física permite marcar poemas, añadir anotaciones personales y recuperar composiciones concretas sin necesidad de seguir una lectura consecutiva.",
+      "texto": "Solo está disponible en tapa blanda, con 158 páginas manejables para llevar en mochila o regalar como antología. Al no contar con edición digital ni audio, no admite lectura en el móvil ni escucha.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Juego de espejos (Biblioteca Breve), de Cristina Peri Rossi, mantiene la voz de la autora pero concentra la atención en el poema frente a la extensión novelesca. Con Turbación: 49, de Cristina Peri Rossi, comparte firma y brevedad, aunque aquí el formato es poético.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432251559",
+        "isbn-9788419964397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abcff258dcfaaf3c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ded4f3f4ed5f0ad5",
+  "origen": "gemini-web"
 }

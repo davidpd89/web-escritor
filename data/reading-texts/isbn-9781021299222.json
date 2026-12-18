@@ -1,29 +1,41 @@
 {
   "id": "isbn-9781021299222",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de la devoción mariana y en los relatos religiosos sobre apariciones e imágenes veneradas. Su asunto concreto, la Virgen Maria De Guadalupe y el origen de su imagen, lo aleja de una historia general de Mexico o de una narración de ficción.",
+      "texto": "Encaja con lectores interesados en la Virgen Maria De Guadalupe y en el origen de su milagrosa imagen, tema central del título de Luis Bezerra-Tanco. No encaja con quien busca ficción o un estudio ajeno a esa devoción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 146 páginas en castellano, una extensión más breve que la de otras recopilaciones religiosas amplias. El volumen publicado por Legare Street Press permite seguir de manera continuada el relato sobre la aparición y el origen de la imagen venerada.",
+      "texto": "Está en tapa blanda y suma 146 páginas, en la edición de Legare Street Press del texto de Luis Bezerra-Tanco sobre la Virgen Maria De Guadalupe. Es breve para leer en pocas sesiones el relato de la aparición y el origen de su milagrosa imagen. También resulta ligero para llevarlo a una lectura fuera de casa o prestarlo sin que ocupe mucho.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014) por el vínculo mariano que muestran ambos títulos. Se diferencia porque este se centra en Guadalupe y en su imagen.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484654629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc927c0f1b763bce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "58b5414eb449d858",
+  "origen": "meta-web"
 }

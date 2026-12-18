@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere preparar una mochila de 72 horas y entender el uso del material que lleva. No encaja con quien busca un manual extenso de supervivencia o de montaña, porque Tu mochila de emergencia de 72 horas: Preparación y uso del material que llevas en tu mochila es una guía breve de José Ignacio Zambrano Sánchez.",
+      "texto": "Encaja con quien quiere preparar una mochila de emergencia de 72 horas y revisar qué material llevar, con una guía breve de 26 páginas. Tu mochila de emergencia de 72 horas: Preparación y uso del material que llevas en tu mochila apunta a preparar y usar ese material, no a leer una historia. No encaja con quien busque un manual extenso de supervivencia o una lectura de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 26 páginas, se consulta como folleto de referencia rápida y se guarda junto al equipo. El formato de Iinsy Ediciones prioriza la portabilidad sobre la lectura prolongada.",
+      "texto": "La tapa blanda mantiene las 26 páginas en un cuadernillo ligero para guardar junto al material de la mochila y consultarlo al preparar el equipo. Su brevedad hace que el papel pese poco y se pueda revisar entero antes de salir. Para anotar qué falta o qué ya está guardado, el ejemplar físico se maneja mejor que una pantalla en plena preparación.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) también tiene forma de guía breve, pero su título se centra en flores de alta montaña. Tu mochila de emergencia de 72 horas: Preparación y uso del material que llevas en tu mochila se centra en preparar material.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735967"
       ]
     }
   ],

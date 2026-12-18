@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche EL REY PASTOR (TAPA BLANDA) está dirigido a lectores adultos interesados en la fantasía romántica o romantasy. Rachel Gillig firma esta edición de 900 páginas, que reúne sus contenidos en un estuche de tapa blanda; su clasificación también incluye el romance.",
+      "texto": "Encaja con lectores adultos de fantasía y romance que aceptan un estuche extenso, de 900 páginas. Quien busque una lectura breve o sin componente romántico encontrará aquí una propuesta más exigente en tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para Estuche EL REY PASTOR (TAPA BLANDA). Sus 900 páginas conforman una edición física extensa, pensada para quienes prefieren tener el conjunto en papel y conservarlo en la estantería en lugar de leerlo en un dispositivo electrónico.",
+      "texto": "El estuche en tapa blanda reúne 900 páginas en formato físico, pensado para conservarse junto y leerse en casa. Su extensión hace menos práctico llevarlo a diario que un volumen suelto.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Academia selentia por el entorno de fantasía que sugiere su título. Frente a A siete años de ti, Estuche EL REY PASTOR (TAPA BLANDA) se presenta como estuche y suma el romance a la fantasía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410391154",
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "082a2f43f57939f2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

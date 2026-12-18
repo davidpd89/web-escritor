@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Brenda Peynado y quiere ciencia ficción en formato breve, con 258 páginas y etiqueta de narrativa contemporánea y relatos en la ficha de Crononauta. No encaja con quien busca manual, ensayo académico o romance cerrado.",
+      "texto": "Brenda Peynado firma esta propuesta de ciencia ficción que la editorial enmarca también en ensayo, narrativa contemporánea y relatos. Quien busque una novela extensa de un solo género tradicional encontrará un planteamiento híbrido de 258 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Agente del tiempo cuenta con tapa blanda de 258 páginas y con versión Kindle. La tapa blanda de Crononauta sirve para subrayar y prestar; el Kindle permite llevar las 258 páginas en el móvil y ajustar tipografía.",
+      "texto": "Entre tapa blanda y Kindle, sus 258 páginas en papel resultan manejables para llevar en el bolso o regalar. En digital se consulta en el móvil o en lector electrónico sin cargar peso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la ficción especulativa, 1984 de George Orwell ofrece un clásico distópico frente a la firma actual de Brenda Peynado en Agente del tiempo. También puede mirarse 2.350, ¡El año del contacto! de Carlos García Barbé si se prefiere otra visión contemporánea del género.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d176045dc9e33b9b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

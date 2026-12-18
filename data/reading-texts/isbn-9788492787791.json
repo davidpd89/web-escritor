@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la organización eclesial, la sinodalidad y el pensamiento de Guillermo Rovirosa. Su enfoque temático se aleja de las lecturas devocionales centradas en la oración individual.",
+      "texto": "Encaja con lectores interesados en el pensamiento eclesial y la figura de Guillermo Rovirosa. No es la lectura más indicada para quien busca una obra de ficción o un tratado extenso de historia general. El texto procede de Comisión Permanente HOAC y figura como el número 15.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en un cuaderno de tapa blanda con encuadernación grapada y 43 páginas. Esta presentación permite utilizarlo como material de lectura individual o llevarlo a reuniones de reflexión religiosa sin transportar un volumen extenso.",
+      "texto": "Su edición grapada de 43 páginas funciona como cuaderno breve y fácil de llevar para estudio puntual o reunión. Al contar solo con tapa blanda en el catálogo, no ofrece opción en tapa dura para estantería ni formato de audio.",
       "evidencias": [
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, comparte la reflexión sobre la vida eclesial, pero adopta un recorrido más breve y centrado en Guillermo Rovirosa. Frente a \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, mantiene el marco de religión y espiritualidad con otra tradición y autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8df78b8090e2371b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb943bc0342de36a",
+  "origen": "gemini-web"
 }

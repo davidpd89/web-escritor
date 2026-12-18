@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791388306242",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por sus 310 páginas, encaja con lectores infantiles acostumbrados a afrontar libros de cierta extensión. Resulta menos adecuado para quienes están iniciándose en la lectura autónoma y todavía necesitan textos muy breves.",
+      "texto": "Encaja con lectores infantiles y juveniles que ya sostienen una lectura de 310 páginas de Katarzyna Wasilkowska. No encaja con quien busque un cuento muy breve para leer de una vez, porque ¡Ya voy, ya voy! tiene esa extensión.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 310 páginas en un volumen físico para leer en casa o llevar fuera. Kindle facilita transportar el libro sin añadir peso y ajustar el tamaño de letra a las necesidades del lector.",
+      "texto": "¡Ya voy, ya voy!, de Katarzyna Wasilkowska, está en tapa blanda y en Kindle, con 310 páginas en la edición de Nórdica Libros. En papel, un lector infantil o juvenil puede llevarlo en la mochila, ver cuánto ha avanzado y dejarlo a mano para seguir al día siguiente. En Kindle ocupa menos espacio en viajes o en la mochila, aunque la lectura pasa a depender de una pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 100 cuentos cortos, aunque ese título anuncia muchos cuentos y ¡Ya voy, ya voy! se presenta como un solo libro de Katarzyna Wasilkowska. Frente a 1.100 preguntas, respuestas y curiosidades, la diferencia está en el planteamiento: preguntas y curiosidades frente a una obra narrativa infantil y juvenil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342135",
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52e7cecaba24af14",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f9c908011fb2b515",
+  "origen": "meta-web"
 }

@@ -1,29 +1,42 @@
 {
   "id": "isbn-9781021256850",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores adultos que estudian la minería, la geografía de los yacimientos y los documentos técnicos de carácter histórico. Su atención a explotaciones y lugares concretos lo diferencia de una historia general de la minería o de una narración de aventuras.",
+      "texto": "Encaja con quien busca una memoria de Modesto Vega sobre las minas de las provincias de Gualgayoc, Caxamarca y Huamachuco. El interés está en la localidad del cerro mineral de Hualgayoc, no en una visión general de la minería. No encaja con quien busca información minera actual de esas provincias ni datos para invertir o trabajar hoy.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 202 páginas en castellano y está publicada por Legare Street Press. Su extensión facilita manejar el volumen durante consultas sobre las localidades mineras que aparecen en el título, sin necesitar un dispositivo de lectura.",
+      "texto": "La edición de Legare Street Press es en tapa blanda, con 202 páginas en castellano. Esa extensión permite leer seguida la memoria de Modesto Vega y volver después a la localidad del cerro mineral de Hualgayoc sin manejar un tomo grueso. No consta en Kindle para consultarla en el móvil ni en audiolibro para escucharla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "titulo"
+        "idioma",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, esta memoria de Modesto Vega trata de minas. Se parecen en su carácter formativo y se diferencian en asunto y época.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88f1f58b19b044f8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f3ef65f50be26aa2",
+  "origen": "meta-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES), de Luca Paltrinieri, Karlos Aizpurua Paltrinieri y Eneko Aizpurua Falcón, encaja con lectores curiosos por animales marinos que quieren datos en 130 páginas. No encaja con quien busca novela o manual profesional, por tema y formato divulgativo infantil.",
+      "texto": "Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) se dirige al público infantil interesado en los pulpos y en los libros dedicados a animales. Sus 130 páginas ofrecen una extensión concreta para organizar la lectura en varias sesiones. Encaja menos con quien busca una historia de ficción protagonizada por personajes humanos o un manual especializado para adultos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, de El Club de la Lucha Creativa, con 130 páginas para manejar, prestar y marcar. Al no haber Kindle, no hay versión para móvil en esta edición.",
+      "texto": "La opción en papel de Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) es la tapa blanda. El volumen reúne 130 páginas en español y pertenece a una colección dedicada a los animales. Su encuadernación flexible permite manejarlo durante la lectura infantil y guardarlo junto a otros libros de consulta sobre fauna.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) puede compararse con 1.100 preguntas, respuestas y curiosidades, de F. Valiente y Equipo Susaeta, y 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein y Michael Espinosa. Los tres pertenecen al ámbito infantil, pero responden a intereses diferentes: los pulpos, las preguntas y curiosidades o los cuentos breves. El primero se distingue por centrarse en un animal concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342135",
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87a2c7b5f2816f60",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

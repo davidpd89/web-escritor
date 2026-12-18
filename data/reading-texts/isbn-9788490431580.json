@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Súper Chistes 4 - Los chistes más alucinantes sobre nuestros mejores amigos: ¡LOS ANIMALES!: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López, encaja con quien busca chistes cortos de animales en castellano. Quien busque una novela o misterio seguido no encaja, porque es un recopilatorio de 224 páginas de humor.",
+      "texto": "Encaja con niños y niñas que buscan chistes sobre animales en un libro ilustrado de 224 páginas, de Pau Clua y Àlex López. Es para leer a ratos, contar chistes a otros y saltar de una página a otra sin seguir una trama. No encaja con quien prefiere cuentos, aventuras con personajes o una historia continua.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en Tapa blanda, con 224 páginas en la edición de Montena de 2014-03-13. Ese formato de tapa blanda aguanta el uso repetido y el préstamo entre niños, sin edición en tapa dura, Kindle o audiolibro.",
+      "texto": "En tapa blanda se hojea y se comparte mejor en papel, con sus 224 páginas de chistes sobre animales. En Kindle se lleva en un dispositivo y ocupa menos espacio en viajes o en una mochila ya cargada. Para leer entre varios niños y niñas, el ejemplar impreso resulta más práctico; para llevarlo siempre encima, pesa menos la opción digital.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación cercana es 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López, por autoría y formato de chistes. La diferencia está en el tema: fútbol frente a animales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419085665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a42d43a6950e84f6",
+  "fuente_hash": "ce603949484f3b93",
   "origen": "meta-web"
 }

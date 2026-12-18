@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Carlos Giménez y busca Cómic y novela gráfica y Relatos en Primer amor y otros romances (Best Seller | Ficción). Con 208 páginas en libro de bolsillo de Penguin Bolsillo en castellano, publicado el 2020-03-05 en tapa blanda, pide lectura visual por viñetas. No encaja si busca novela larga solo textual, porque la editorial lo incluye en cómic y novela gráfica.",
+      "texto": "Cómic y novela gráfica y relatos definen Primer amor y otros romances (Best Seller | Ficción), de Carlos Giménez. Primer amor y romances centran el título, por lo que no encaja con quien busca cómic infantil o de aventuras.",
       "evidencias": [
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda, edición de Penguin Bolsillo en castellano. En tapa blanda sus 208 páginas se hojean rápido y conservan el trazo de Carlos Giménez mejor que en pantalla pequeña.",
+      "texto": "Tapa blanda en libro de bolsillo es el formato de Primer amor y otros romances (Best Seller | Ficción), de Carlos Giménez, con 208 páginas de Penguin Bolsillo. Tapa blanda y bolsillo facilitan llevar este cómic de relatos encima, leerlo por piezas y prestarlo sin el peso de una edición rígida. Penguin Bolsillo lo edita en papel, así que quien prefiere ampliar viñetas en pantalla no tiene esa alternativa.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "autores"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carlos Giménez firma también Paseo conmigo mismo, descrito como un cómic conceptual sobre sus secretos creativos. Primer amor y otros romances (Best Seller | Ficción) se orienta en cambio a romances según su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387740016"
       ]
     }
   ],

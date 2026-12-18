@@ -4,26 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien reconoce el estrés de la vida universitaria en clave de humor gráfico, Universitaria estresada (Random Cómics), de Universitaria estresada Universitaria Estresada, encaja por sus 144 páginas dentro de Cómic y novela gráfica. No encaja con quien busca ensayo extenso o ficción sin dibujo, porque es una obra breve de Random Cómic centrada en Ocio y tiempo libre.",
+      "texto": "Encaja con lectores adultos de humor en viñetas que se reconocen en la etapa universitaria anunciada en el título. Quien busque una novela en prosa encontrará un cómic de 144 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa dura entre los formatos disponibles para Universitaria estresada (Random Cómics), con 144 páginas en castellano en la edición de Random Cómic del 2018-09-20. La tapa dura protege las viñetas de Universitaria estresada Universitaria Estresada en la mochila y aguanta la relectura corta entre clases.",
+      "texto": "Solo está en tapa dura, con 144 páginas de humor en cómic. La cubierta rígida protege las viñetas al hojearlo muchas veces, dejarlo sobre la mesa o regalarlo a quien vive la etapa universitaria del título. Para llevarlo en un bolso pequeño resulta más rígido que un tomo flexible.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "autores"
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de una ansiosa: Historias de mi supuesta vida adulta (Random Cómics), de Beth Evans, comparte el tono personal y la colección indicada en el título. A calzón quitado (La Volátil), de Agustina Guerrero, cambia de autora y de colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426403377",
+        "isbn-9788417247010"
       ]
     }
   ],

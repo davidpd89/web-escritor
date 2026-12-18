@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector juvenil que busca cómic y novela gráfica en castellano de Ana Oncina Tortosa. Planeta Manga: Just Friends (Universo Planeta Manga) tiene 208 páginas y está incluido en narrativa juvenil, por lo que no encaja con quien busca novela solo textual para adultos.",
+      "texto": "Encaja con lectores juveniles que buscan cómic y romance de Ana Oncina Tortosa. No encaja con quien prefiere una novela en prosa, porque sus 208 páginas se presentan como manga.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda de Planeta Cómic. Con 208 páginas, la rústica sostiene bien la lectura de manga y el préstamo entre lectores, sin edición en tapa dura, Kindle o audiolibro en los formatos disponibles.",
+      "texto": "La edición disponible es en tapa blanda de Planeta Cómic. Con 208 páginas, es un volumen en papel manejable para leer y llevar en la mochila.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Planeta Manga: Planeta (Universo Planeta Manga), también de Ana Oncina Tortosa y dentro del mismo universo indicado en el título. Se diferencia en el título concreto, Just Friends, frente a Planeta en aquel volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387781248",
+        "isbn-9788411404402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "864d4fb6b5a883f9",
+  "fuente_hash": "aafc487c611b2d8a",
   "origen": "meta-web"
 }

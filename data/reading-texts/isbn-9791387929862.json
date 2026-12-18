@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro encaja con lectores adultos interesados en estudios académicos y en la semítica o en homenajes a figuras docentes; su enfoque especializado lo hace poco atractivo para niños o para lectores que buscan narrativa de ficción.",
+      "texto": "Encaja con lectores adultos interesados en estudios sobre un universo semitico y en el homenaje a Gregorio del olmo lete que recoge Clara Carbonell Ortiz. No encaja con quien busca una novela o una lectura ligera de divulgación general.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se asemeja a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) y a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, pues los tres son manuales de formación dirigidos a público profesional adulto; sin embargo, mientras los dos últimos tratan temas de economía y gestión, Un universo semitico aborda la semítica y el homenaje académico, por lo que su contenido temático difiere claramente.",
+      "texto": "Se puede comparar con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) por su carácter especializado y de consulta. Se diferencia en el tema, porque aquel trata del sistema fiscal y este reúne estudios en honor de Gregorio del olmo lete.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b92c9319ec8571d4",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "fuente_hash": "ca7dea63831152f9",
+  "origen": "meta-web"
 }

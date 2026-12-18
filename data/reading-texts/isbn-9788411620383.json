@@ -1,41 +1,48 @@
 {
   "id": "isbn-9788411620383",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el derecho y en la memoria de las dictaduras europeas durante la primera mitad del siglo XX. No encaja con quien busque una novela histórica o una introducción general sin enfoque jurídico.",
+      "texto": "Encaja con lectores adultos que buscan un estudio sobre memoria y reparación del conflicto en las dictaduras europeas de la primera mitad del siglo XX. No es una lectura general de divulgación histórica: su enfoque, de Jose Antonio Perez Juan y Sara Moreno Teja, se sitúa en el terreno del derecho.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la memoria y la reparación del conflicto vinculadas a las dictaduras europeas durante la primera mitad del siglo XX. El planteamiento es el de un volumen de estudios, con una extensión de 250 páginas, orientado a examinar ese pasado desde el derecho.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 250 páginas se llevan con facilidad para la consulta y el estudio. Es la única opción disponible en este caso, pensada para leer con calma y volver sobre los estudios.",
+      "texto": "Está disponible en tapa blanda, un formato manejable para consultar y subrayar un texto de 250 páginas. Al no figurar otra opción entre los formatos disponibles, la elección se reduce a esa edición en papel de Aranzadi.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abogacía Internacional: Nuevos horizontes de una profesión global comparte el enfoque jurídico, pero mira a la profesión en el presente y no a la memoria histórica. Acceso a la justicia e integración digital de las personas mayores (Estudios) también es un estudio jurídico, aunque se centra en el acceso a la justicia y en la integración digital.",
+      "texto": "Se acerca a Ciencias penales, franquismo y memoria democrática: una mirada desde el pasado, el presente y el futuro, de Manuel Luis Ruiz Morales, por el cruce entre derecho y memoria. Se diferencia en el marco: aquel título se centra en el franquismo, mientras este amplía el foco a las dictaduras europeas de la primera mitad del siglo XX.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388078644",
-        "isbn-9791370610128"
+        "isbn-9788410856349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5cba169e6547556",
+  "fuente_hash": "ac8752c7e70d7be2",
   "origen": "meta-web"
 }

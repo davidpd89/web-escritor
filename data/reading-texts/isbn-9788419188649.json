@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica interesados en biografías de artistas y en arte y diseño. No encaja con quien busca un ensayo académico extenso, porque son 160 páginas en formato gráfico.",
+      "texto": "Se dirige a lectores jóvenes interesados en la danza, las biografías artísticas y la narración mediante imágenes. Su planteamiento gráfico y biográfico se aleja de lo que busca quien prefiere un manual de técnica de baile o una novela escrita exclusivamente en prosa.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la trayectoria de Wigman a partir de la alternativa que plantea el título Wigman. La danza o la vida: (NOVELA GRÁFICA) (el paseo narrativa). El enfoque es de biografía en cómic y novela gráfica, de 160 páginas, firmada por Fernando González Viñas, Joaquín Santiago García y editada por El Paseo Editorial dentro de biografías y memorias y arte y diseño.",
+      "texto": "La danza y la dimensión biográfica del arte constituyen los ejes temáticos de esta novela gráfica. Fernando González Viñas y Joaquín Santiago García abordan estas cuestiones mediante un lenguaje narrativo visual, en lugar del formato convencional de una biografía en prosa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 160 páginas de El Paseo Editorial. El álbum de Fernando González Viñas, Joaquín Santiago García pesa poco, se abre bien en mano para la lectura gráfica y aguanta el uso juvenil sin el volumen de una tapa dura grande.",
+      "texto": "La edición en tapa blanda reúne 160 páginas y permite alternar la lectura del texto con la observación de las imágenes sobre papel. Su encuadernación resulta práctica para transportar el volumen y dedicar varias sesiones a la lectura de la novela gráfica.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "autores",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Beethoven: el manga: 0 el tratamiento de una figura vinculada al arte mediante la narrativa gráfica. Mientras Wigman. La danza o la vida (NOVELA GRÁFICA) sitúa la danza en el centro de su propuesta biográfica, el título de Jun Matsuura se orienta hacia la figura de un músico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416763443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7d69ce96512769f",
-  "origen": "meta-web"
+  "fuente_hash": "a5ea705e0537d6ac",
+  "origen": "chatgpt-web"
 }

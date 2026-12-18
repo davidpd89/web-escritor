@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo que siguen a Byung-Chul Han y quieren una lectura breve sobre la crisis social contemporánea. Sin respeto: Una crisis social (Contextos) consta de 128 páginas y se mueve entre ensayo y filosofía, por lo que no encaja con quien busca narrativa o manual práctico.",
+      "texto": "Encaja con quien lee ensayo y filosofía sobre una crisis social, como anuncia Sin respeto: Una crisis social (Contextos). No encaja con quien busca narrativa o un manual práctico, porque son 128 páginas de ensayo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas se leen de una sentada y se subrayan con comodidad. En Kindle, el mismo texto de Ediciones Paidós se lleva entero en el móvil para consultas rápidas.",
+      "texto": "En tapa blanda, sus 128 páginas se anotan y se releen como un ensayo breve sobre una crisis social. En Kindle, el mismo texto se lleva en el móvil, se consulta en un trayecto y permite buscar una palabra concreta al momento. La elección depende de si se va a subrayar en papel o a leer fuera de casa sin cargar el ejemplar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con En el enjambre (fuera de colección), de Byung-Chul Han, por compartir autor. Sin respeto: Una crisis social (Contextos) se diferencia porque su título pone el foco en el respeto y en una crisis social.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425451256"
       ]
     }
   ],

@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788411618458",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de novela gráfica interesados en Palestina y en el trabajo de Joe Sacco. No encaja con quien busca ficción de aventuras o una lectura infantil, porque el título y el formato apuntan a un relato gráfico para adultos.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 328 páginas se leen en papel y se pueden prestar o guardar en la estantería. En Kindle, la novela gráfica se lleva en un dispositivo, aunque el papel facilita volver atrás entre páginas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es Gorazde (Novela gráfica), también de Joe Sacco, por autoría y por formato. Se diferencian en el lugar que nombra cada título, Palestina frente a Gorazde.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410492783"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7820ae8354f0dcb5",
+  "origen": "meta-web"
+}

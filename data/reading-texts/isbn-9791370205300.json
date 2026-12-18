@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca novela histórica y narrativa contemporánea encuentra en Piconera (Novela), de Juanele Zafra, un título encuadrado en esas dos líneas por Almuzara. No encaja con quien espera poesía o ensayo, porque la edición se presenta como novela en tapa blanda.",
+      "texto": "Juanele Zafra sitúa Piconera (Novela) para lectores atraídos por la novela histórica y la ficción de largo aliento. Quienes rechacen el marco histórico o prefieran ensayo breve no encontrarán aquí su terreno.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Piconera (Novela) ofrece 320 páginas en la edición de Almuzara para lectura seguida y para regalo que deba conservarse. En Kindle mantiene las 320 páginas en el móvil para llevarla entera sin peso adicional.",
+      "texto": "La edición de Almuzara reúne 320 páginas en tapa blanda para lectura tradicional y también en Kindle para llevar en lector electrónico o móvil. No contempla tapa dura ni audiolibro entre las opciones disponibles.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga con 1898-El padre ausente por el anclaje en episodios y épocas históricas. Dista de 36-39: Malos tiempos: Edición total en el planteamiento formal, ya que se presenta como novela histórica y no como obra gráfica.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3ff596622386995",
-  "origen": "meta-web"
+  "fuente_hash": "cd648e641da103d0",
+  "origen": "gemini-web"
 }

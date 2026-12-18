@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores aficionados a los acertijos de deducción que prefieren participar en la resolución de un misterio. Encaja menos con quienes buscan una novela policial convencional en la que la investigación avance sin intervención del lector.",
+      "texto": "Encaja con quien disfrute resolviendo enigmas por eliminación en un ambiente navideño con un asesinato. No encaja con quien busque una novela al uso, porque el avance depende de descartar sospechosos con doce pistas.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La propuesta funciona como un juego de investigación basado en eliminar sospechosos mediante pistas. El lector debe aplicar la deducción para identificar al responsable de un asesinato entre una multitud de personas con una apariencia semejante.",
+      "texto": "Propone encontrar a un asesino vestido de Papá Noel entre más de 40.000 nombres. Las pistas permiten eliminar inocentes hasta desenmascarar al culpable en plena celebración navideña.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 192 páginas dedicadas a una investigación mediante enigmas. El soporte físico facilita volver a las pistas anteriores y consultar distintas partes del volumen mientras se descartan sospechosos.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar pistas y nombres durante el juego. Sus 192 páginas permiten llevarlo encima y retomarlo por sesiones cortas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detectograms: El topo que se infiltró comparte autoría con este libro y plantea también una actividad detectivesca. Mientras aquel título se orienta al descifrado de códigos, la investigación navideña de Tim Collins se organiza alrededor de la eliminación progresiva de sospechosos.",
+      "texto": "Se compara con Detectograms: El loro que sabía demasiado: Más de 45 enigmas para resolver el misterio (Varios), de Tim Collins, por la autoría y los enigmas. Se diferencia porque aquí el caso se centra en un asesinato navideño y en descartar sospechosos.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408316091",
@@ -42,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42247f3334ca456b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "27cc36e7a1652006",
+  "origen": "meta-web"
 }

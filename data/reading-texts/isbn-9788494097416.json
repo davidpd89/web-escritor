@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen Amaya 1963: Taranta. Agosto. Luto. Ausencia (Singular), de Ana María Moix, encaja con quien busca biografías y memorias de arte y diseño y no encaja con quien evita los perfiles de 158 páginas.",
+      "texto": "Encaja con quien se interese por Carmen Amaya y por el año 1963 que destaca el título, en una mirada biográfica de 158 páginas de Ana María Moix. Es una edición de 2013, breve frente a biografías extensas. No encaja con quien busque una vida completa y detallada o una novela.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, el formato de su edición de Libros del Silencio. Con 158 páginas, resulta manejable para lectura en mesa y aguanta bien la conservación y el regalo.",
+      "texto": "La única opción es la tapa dura de Libros del Silencio, más resistente para conservar, regalar y guardar en la estantería. Sus 158 páginas hacen un volumen manejable, aunque menos flexible para llevar en una bolsa pequeña. No hay tapa blanda ni formato digital entre los disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Vals Negro (BIOGRAFIAS), también de Ana María Moix, este título se centra en Carmen Amaya y no en otra figura biografiada. Respecto a Poesía completa, de Ana María Moix, comparte autoría pero cambia el género, de la poesía al perfil biográfico.",
+      "texto": "Poesía completa, de Ana María Moix, comparte autoría con este libro sobre Carmen Amaya. La diferencia está en el género poético que anuncia el título afín frente al enfoque biográfico de esta obra de 158 páginas.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788426425881",
-        "isbn-9788477653189"
+        "isbn-9788426425881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18b7670aba2a952b",
+  "fuente_hash": "13f66a85125b2c7c",
   "origen": "meta-web"
 }

@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias y Viajes que buscan un relato en primera persona alrededor de Tío grande: 373. No encaja con quien espera ciencia ficción o manual, porque la obra de Jacobo Bergareche Mendoza se sitúa en narrativa contemporánea según su edición.",
+      "texto": "Tío grande: 373, de Jacobo Bergareche Mendoza, aparece vinculado a biografías, memorias y viajes, mientras que su clasificación editorial lo sitúa en narrativa contemporánea. Sus 272 páginas se orientan a lectores adultos interesados en esos ámbitos literarios. No es la elección más ajustada para quien busque un manual práctico o una guía de destinos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 272 páginas de la edición de Libros del Asteroide resultan cómodas para leer en desplazamiento. Al ser el único formato, es el que sirve tanto para biblioteca personal como para préstamo.",
+      "texto": "Tío grande: 373 se publica en tapa blanda, con 272 páginas en castellano. La edición de Libros del Asteroide permite conservar el volumen en papel y leerlo sin dispositivos electrónicos. Por su extensión, es un libro físico de tamaño de lectura intermedio, aunque el número de páginas no determina por sí solo su peso o dimensiones.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Al andar: Vivencias del Camino de Santiago por el peso del desplazamiento y el recuerdo personal, aunque Tío grande: 373 parte de Jacobo Bergareche Mendoza y no de una ruta jacobea. Con Bajo este cielo abierto: Viajes, amor y revolución (Tezontle) comparte el cruce de viajes y vivencia íntima, pero con distinta autoría y enfoque.",
+      "texto": "Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, se relaciona con Tío grande: 373, de Jacobo Bergareche Mendoza, por su presencia en un catálogo de lecturas vinculadas a los viajes y las vivencias personales. La primera obra identifica expresamente el Camino de Santiago y destaca las experiencias compartidas; Tío grande: 373 aparece además asociado editorialmente a la narrativa contemporánea y tiene 272 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388099496",
-        "isbn-9788437508573"
+        "isbn-9791388099496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11c57f5e16d32095",
-  "origen": "meta-web"
+  "fuente_hash": "92a0cd4e119435ae",
+  "origen": "copilot-web"
 }

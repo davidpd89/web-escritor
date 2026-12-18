@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio de las recetas de la señora Jeong: El bestseller coreano que ha cautivado a lectores de todo el mundo (Planeta Internacional), de Kim Jiyun, se dirige a lectores interesados en el misterio y la narrativa contemporánea. Su clasificación lo sitúa en la narrativa de intriga, por lo que no corresponde a quien busque principalmente fantasía, romance o divulgación.",
+      "texto": "Resulta afín a lectores de narrativa contemporánea y misterio en castellano que sigan la obra de Kim Jiyun en Editorial Planeta. Quienes busquen no ficción o lecturas técnicas pueden pasar de largo ante sus 320 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 320 páginas en una edición física de Editorial Planeta, mientras que Kindle permite acceder al texto en formato digital. La primera opción corresponde a quien prefiere conservar un ejemplar impreso; la segunda facilita leerlo en dispositivos electrónicos.",
+      "texto": "Ofrece tapa blanda y Kindle para sus 320 páginas en castellano. La tapa blanda encaja en estantería o regalo, mientras que Kindle facilita llevar el texto en el móvil o lector digital; no figura edición en tapa dura ni audiolibro.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guarda relación directa con El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo, de Kim Jiyun: El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo, de Kim Jiyun, con quien comparte autora. La diferencia reside en el motivo central de cada título: recetas vinculadas a la señora Jeong frente a la lavandería de Yeonnam-dong.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408308409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a6e3538a731b65b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "738cbe401781af51",
+  "origen": "gemini-web"
 }

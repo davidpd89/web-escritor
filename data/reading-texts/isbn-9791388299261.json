@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica en castellano centrada en una amistad, con el caso de Gordón Ordás y Miguel Castaño que da título El Albéitar, El Tipógrafo Y El Hijo Del Zapatero. No encaja con quien quiere poesía, cómic o un relato breve, porque son 562 páginas de narrativa en tapa blanda.",
+      "texto": "Encaja con quien lee novela histórica extensa y le interesa una amistad entre Gordón Ordás y Miguel Castaño. No encaja con quien busca una lectura corta, porque alcanza 562 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
         "numero_paginas",
-        "autores",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Albéitar, El Tipógrafo Y El Hijo Del Zapatero: Gordón Ordás y Miguel Castaño, una amistad inquebrantable (Narrativa) está en Tapa blanda, con 562 páginas de Eolas Ediciones. Ese volumen sostiene mejor la lectura prolongada y el marcado de capítulos, sin alternativa digital listada.",
+      "texto": "La tapa blanda aligera un volumen de 562 páginas sobre Gordón Ordás y Miguel Castaño, aunque sigue siendo un libro para leer apoyado en casa. En transporte se puede llevar en una mochila amplia, pero sostenerlo de pie cansa antes que una novela breve. Para quien lo consulte por partes, la cubierta flexible ayuda a abrirlo sobre la mesa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a 1898-El padre ausente, de Alfonso De Sas, por el interés histórico que anuncian ambos títulos. Se diferencia en que este libro se centra en Gordón Ordás y Miguel Castaño y en su amistad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],

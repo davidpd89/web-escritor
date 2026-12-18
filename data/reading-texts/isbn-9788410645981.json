@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta recopilación encaja con lectores que desean abordar una saga completa sin adquirir sus entregas por separado. Sus 848 páginas y la reunión de los libros 1 al 7 responden mejor a ese propósito que a la búsqueda de una lectura breve o de un volumen individual.",
+      "texto": "Encaja con lectores que buscan fantasía y prefieren tener una colección completa en un solo volumen. Los siete libros de C S Lewis ocupan 848 páginas en tapa dura. Por su extensión, encaja menos con quienes buscan lecturas breves o entregas independientes.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de HarperCollins Ibérica reúne los libros 1 al 7 en un volumen de 848 páginas en castellano. Se distingue por la encuadernación en tapa dura y los cantos tintados, características propias de esta presentación de lujo publicada en marzo de 2026.",
+      "texto": "Esta edición reúne los libros 1 al 7 en tapa dura con cantos tintados. HarperCollins Ibérica publica el volumen en castellano, con 848 páginas y fecha editorial del 25 de marzo de 2026. El ISBN 9788410645981 permite distinguir esta presentación de otras recopilaciones de la obra.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
         "idioma",
-        "formato_edicion",
-        "fecha_publicacion"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar la recopilación de 848 páginas con sus cantos tintados y ofrece una presentación física para regalo. Kindle evita transportar un volumen de esa extensión y facilita la lectura en dispositivos electrónicos. El audiolibro permite seguir la narración mientras se realizan otras actividades.",
+      "texto": "La tapa dura es la opción para conservar los siete libros reunidos en un volumen físico con cantos tintados; Kindle permite leerlos en un dispositivo electrónico y el audiolibro, escucharlos. La edición física de HarperCollins Ibérica tiene 848 páginas. La elección depende de si se prefiere una recopilación para la estantería, la lectura digital o la escucha.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Crónicas de Narnia, Edición de lujo, tapa dura con estuche: 7 libros en 1 reúne la misma saga de C. S. Lewis. Ambas propuestas permiten adquirir el conjunto de las entregas, pero se distinguen por su presentación física: una destaca por el estuche y la otra por los cantos tintados.",
+      "texto": "Las Crónicas de Narnia, Edición de lujo, tapa dura con estuche: 7 libros en 1 es la comparación más directa porque también reúne la colección de C S Lewis en un volumen. Ambas ediciones comparten la encuadernación en tapa dura, pero ofrecen presentaciones distintas. La de HarperCollins Ibérica tiene 848 páginas y cantos tintados, mientras que la edición afín incorpora un estuche.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
+        "editorial",
+        "numero_paginas",
         "formato_edicion"
       ],
       "enlaces": [
@@ -47,6 +52,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0fe788797d4e124e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4ab109a61498aa41",
+  "origen": "copilot-web"
 }

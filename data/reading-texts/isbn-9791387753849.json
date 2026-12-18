@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una aproximación breve a la figura de Mariano Fortuny y Madrazo a través de Vida y mundos creativos. Mariano Fortuny y Madrazo: 3 (Papeles para la historia), de Juan Antonio Gómez-Morán Argüelles. No encaja con quien espera una novela o un manual técnico, porque es biografía y arte y diseño.",
+      "texto": "Encaja con lectores interesados en las biografías de creadores y en la relación entre trayectoria personal y actividad artística. Sus 96 páginas ofrecen una aproximación de extensión reducida, frente a las biografías extensas o los manuales prácticos de creación artística.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra relaciona la vida de Mariano Fortuny y Madrazo con sus ámbitos de creación artística. Juan Antonio Gómez-Morán Argüelles adopta una perspectiva biográfica que reúne el interés por la historia personal y el estudio del arte y el diseño.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,26 +21,30 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata vida y mundos creativos de Mariano Fortuny y Madrazo, tal como indica el título y la colección Papeles para la historia. Afronta el tema desde el repaso biográfico y el comentario de su producción artística, con el sello de Eolas Ediciones en castellano.",
+      "modulo": "que_formato_elegir",
+      "texto": "Con 96 páginas en tapa blanda, la edición de Eolas Ediciones resulta manejable para una lectura breve o repartida en varias sesiones. Su formato físico permite subrayar pasajes y conservar el volumen junto a otras publicaciones de historia del arte.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 96 páginas en la edición de Eolas Ediciones. Ese formato breve en tapa blanda facilita una lectura de una sentada y el uso como cuaderno de consulta.",
+      "modulo": "lecturas_afines",
+      "texto": "Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad) comparte el interés por estudiar una trayectoria personal vinculada a la creación. La diferencia está en el ámbito abordado: Juan Antonio Gómez-Morán Argüelles se ocupa de la vida y los mundos creativos de Mariano Fortuny y Madrazo, mientras que María del Pilar García Herrador centra su atención en el cine industrial y la academia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f312385722fa650b",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

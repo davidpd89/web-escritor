@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque Los mundos extraños de la ciencia ficción de Wally Wood de Wally Wood y Hervé Bourhis por ciencia ficción contada en cómic y novela gráfica. No encaja con quien quiera solo novela sin imágenes o un ensayo de ciencia ficción sin viñetas.",
+      "texto": "Los mundos extraños de la ciencia ficción de Wally Wood está orientado a lectores de cómic interesados en la ciencia ficción y en la obra de Wally Wood. Con 204 páginas, ofrece una extensión intermedia para explorar este ámbito de la narrativa gráfica. No responde a la búsqueda de una novela convencional escrita únicamente en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Los mundos extraños de la ciencia ficción de Wally Wood ofrece 204 páginas con cubierta rígida que protege mejor las viñetas y aguanta préstamo y relectura. Es el formato editado por Diabolo Ediciones y facilita la lectura a doble página en mesa.",
+      "texto": "Los mundos extraños de la ciencia ficción de Wally Wood cuenta con una edición en tapa dura de 204 páginas. Diabolo Ediciones lo publica en castellano, con una encuadernación rígida que permite guardarlo y consultarlo como volumen de colección. Su extensión corresponde a un libro físico de tamaño medio.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los mundos extraños de la ciencia ficción de Wally Wood puede compararse con American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA), de Hervé Bourhis. Ambos comparten la presencia de Hervé Bourhis en sus créditos y su vinculación con la narrativa gráfica. La diferencia temática aparece en los títulos: uno se centra en la ciencia ficción de Wally Wood y el otro remite a Hollywood.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ecd0cd7864f30fb1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

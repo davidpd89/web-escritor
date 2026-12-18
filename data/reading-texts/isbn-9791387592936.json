@@ -4,55 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de 336 páginas y quiere una lectura continuada de Kiran Millwood Hargrave. Quien evite ficción histórica extensa o prefiera relatos breves no encontrará aquí ese formato.",
+      "texto": "Encaja con lectores adultos de novela histórica que buscan una obra de Kiran Millwood Hargrave centrada, según su título, en una isla de mujeres. No es la opción para quien prefiera narrativa contemporánea o una lectura breve, porque esta edición tiene 336 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la especial limitada con cantos pintados en tapa dura de Atico de los Libros. Consta de 336 páginas y se presenta como Vardo (ed. especial limitada con cantos pintados): La isla de las mujeres (Ático de los Libros), de Kiran Millwood Hargrave, editado por Atico de los Libros.",
+      "texto": "Lo que distingue a Vardo (ed. especial limitada con cantos pintados): La isla de las mujeres es el acabado físico: edición especial limitada con cantos pintados, en tapa dura de Atico de los Libros. Es la edición en castellano de Kiran Millwood Hargrave publicada el 8 de junio de 2026, con 336 páginas e ISBN 9791387592936. Como solo consta en tapa dura, quien busque esa presentación concreta debe fijarse en los cantos pintados y en ese ISBN, no solo en el título.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
+        "autores",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vardo (ed. especial limitada con cantos pintados): La isla de las mujeres (Ático de los Libros), de Kiran Millwood Hargrave, solo figura en tapa dura de Atico de los Libros. Con 336 páginas en castellano, la tapa dura protege el bloque para lectura continuada y la edición con cantos pintados queda como ejemplar de colección. Al ser edición de Atico de los Libros en tapa dura, mantiene mejor la relectura que un formato blando.",
+      "texto": "Solo consta en tapa dura, así que la elección es esa edición física de 336 páginas. La cubierta rígida y los cantos pintados la orientan más a conservarla o regalarla que a llevarla a diario en un bolso pequeño.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, comparte base histórica pero difiere en autoría y enfoque, al ser de Kiran Millwood Hargrave. Frente a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, ambas remiten a episodios históricos, pero la obra de Kiran Millwood Hargrave es novela en tapa dura y la otra es cómic europeo.",
+      "texto": "Se puede comparar con 1898-El padre ausente, de Alfonso De Sas, porque ambos títulos remiten a un pasado concreto, aunque el de Kiran Millwood Hargrave pone el foco en una isla de mujeres. También se diferencia de 36-39: Malos tiempos: Edición total, de Carlos Giménez, cuyo título acota un periodo de años distinto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467985542",
-        "isbn-9791387643850"
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb939b14b6d0d291",
+  "fuente_hash": "af9609a64dd73f4f",
   "origen": "meta-web"
 }

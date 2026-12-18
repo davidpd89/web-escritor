@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien cursa el módulo MP 1782 en Fabricación Mecánica y necesita el nivel básico de Prevención de riesgos laborales. MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica), de Javier Rodrigo Agulló, no encaja con quien busca prevención en otros sectores o una lectura general sobre seguridad.",
+      "texto": "Fabricación mecánica es el sector al que se aplica MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica). El manual de Javier Rodrigo Agulló responde a necesidades de formación básica en seguridad laboral de lectores adultos vinculados a ese ámbito. No sustituye a un tratado de diseño mecánico ni a un manual general de procesos industriales.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda. Sus 152 páginas lo hacen manejable para llevar al taller o al aula y consultar durante las prácticas del módulo.",
+      "texto": "MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica) tiene 152 páginas y se ofrece en tapa blanda. La edición física de Ediciones Paraninfo permite estudiar el contenido sobre papel, señalar apartados y conservar el volumen para consultas posteriores. Es un formato manejable para un manual técnico de esta extensión.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a MP 1724. Prevención de riesgos laborales en construcción (Edificación y Obra Civil), de Javier Rodrigo Agulló, cambia de sector y de código, de construcción a Fabricación Mecánica con MP 1782. Con MP 1782. Nivel básico de Prevención de riesgos laborales (Hostelería y Turismo), también de Javier Rodrigo Agulló, comparte nivel y código pero aplica los contenidos a hostelería en lugar de fabricación.",
+      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Energía y Agua comparte con MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica) el nivel formativo y la materia de prevención laboral. Javier Rodrigo Agulló firma ambos títulos, pero el primero se identifica con energía y agua y el segundo con fabricación mecánica. Para distinguirlos, importa el sector profesional al que se aplica la formación.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788428377270",
-        "isbn-9788428377355",
-        "isbn-9788428377348",
-        "isbn-9788428377416"
+        "isbn-9788428377416",
+        "isbn-9788428377386",
+        "isbn-9788428377409",
+        "isbn-9788428377362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41267beeba079b4e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

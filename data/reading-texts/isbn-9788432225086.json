@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la poesía reunida de Agustín Fernández Mallo entre 1998 y 2012. Ya nadie se llamará como yo + Poesía reunida (1998-2012) (Los Tres Mundos) consta de 616 páginas y la editorial la incluye en poesía y narrativa contemporánea. No encaja con quien busca solo novela juvenil breve.",
+      "texto": "Encaja con quien quiere reunir en un solo volumen la poesía de Agustín Fernández Mallo indicada en el título, con 616 páginas. No encaja con quien busca un poemario breve o narrativa en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 616 páginas aguantan mejor la relectura y el subrayado; en Kindle se lleva entero en el móvil. Los dos formatos están en los formatos disponibles. La edición de Seix Barral en tapa blanda pesa, pero ordena bien un corpus extenso.",
+      "texto": "Ya nadie se llamará como yo + Poesía reunida (1998-2012) (Los Tres Mundos), de Agustín Fernández Mallo, puede leerse en tapa blanda de Seix Barral o en Kindle. El papel, con 616 páginas, sirve para consultar en casa, marcar poemas y hojear por años, pero resulta grueso para llevar a diario. Kindle evita ese peso y permite buscar un título concreto en el móvil o en un lector.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Yo siempre regreso a los pezones y al punto 7 del Tractatus (Hispánica), también de Agustín Fernández Mallo, por compartir autoría. Se diferencia en el alcance: este título anuncia poesía reunida y el otro nombra un libro concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420402390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71b7dedc400cad30",
+  "fuente_hash": "ec4b3cd82012d255",
   "origen": "meta-web"
 }

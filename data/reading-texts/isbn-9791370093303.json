@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos literarios interesados en los conflictos morales, la culpa y la psicología de los personajes. Quien busque una investigación policial centrada en identificar al culpable encontrará aquí una perspectiva diferente, orientada hacia las consecuencias personales del crimen.",
+      "texto": "Encaja con lectores interesados en los clásicos literarios, la psicología de los personajes y los dilemas sobre la responsabilidad moral. Se distancia de las novelas policiacas centradas en resolver enigmas, pues el interés principal reside en las consecuencias interiores del crimen y el sufrimiento de quien lo comete.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela psicológica en la que el conflicto principal enfrenta las convicciones intelectuales del protagonista con su conciencia moral. El asesinato funciona como punto de partida para explorar el aislamiento, el sufrimiento y la posibilidad de redención.",
+      "texto": "Propone una lectura psicológica y moral dentro de la narrativa clásica rusa. El asesinato funciona como punto de partida para examinar los límites de las convicciones individuales, el peso de la conciencia y la posibilidad del perdón. La compasión introduce un contrapunto al deterioro emocional del protagonista.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,31 +20,33 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad física de esta edición de Alianza Editorial reside en la encuadernación en tapa dura y la coloración de los cantos. El volumen contiene 700 páginas en castellano y pertenece a Alianza Clásicos.",
+      "texto": "Los cantos tintados distinguen esta edición especial de Alianza Editorial, con un acabado que aporta color a los bordes de las páginas. Publicada en castellano en noviembre de 2026, presenta encuadernación en tapa dura y reúne 700 páginas en un único volumen.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "numero_paginas",
+        "fecha_publicacion",
         "idioma",
+        "numero_paginas",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 700 páginas en una edición física con cantos tintados, adecuada como objeto de colección o regalo. Kindle permite leer la novela sin transportar un volumen de esa extensión y modificar el tamaño de la letra.",
+      "texto": "La tapa dura reúne las 700 páginas en un volumen con cantos tintados, orientado a quienes desean conservar una edición física con acabados decorativos. Kindle facilita la lectura de una obra extensa fuera de casa y permite adaptar el tamaño de los caracteres a las preferencias personales.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El doble comparte autoría, ambientación urbana y exploración del aislamiento personal con esta novela de Fiódor Dostoyevski. Mientras El doble aborda la inseguridad y la desconfianza de un funcionario, aquí el conflicto psicológico nace de una transgresión moral y sus consecuencias.",
+      "texto": "El doble comparte con esta novela de Fiódor Dostoyevski la ambientación en San Petersburgo y el interés por personajes solitarios sometidos a conflictos psicológicos. Mientras aquella obra aborda la inseguridad y la desconfianza de un funcionario, esta centra su reflexión en la responsabilidad moral y las consecuencias emocionales de un asesinato.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -54,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03b17a5070e281c7",
+  "fuente_hash": "2cb502ab4394b9f6",
   "origen": "chatgpt-web"
 }

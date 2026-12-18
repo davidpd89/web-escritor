@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9781021237033",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien quiera leer las memorias de Felipe de Comines, señor de Argenton, en un texto extenso de 496 páginas. No encaja con quien busque una síntesis breve ni una novela sobre su época.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 496 páginas piden una lectura pausada en casa, más que un libro de bolsillo para llevar a todas partes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el relato de una vida con Adolfo Suárez: La opción más difícil (Biografías), aunque esa obra es una biografía escrita por Juan Francisco Fuentes y esta son memorias. Aquí la perspectiva es la del propio autor del relato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430628537"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7cb14e3c0c9c2052",
+  "origen": "meta-web"
+}

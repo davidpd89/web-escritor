@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer Cuento de Navidad: 103 (Clásicos Libres) de Charles Dickens en una edición breve de clásicos. Sus 132 páginas en tapa blanda lo hacen abordable para quien busca un clásico de Fantasía sin una novela larga; no encaja si busca narrativa contemporánea actual o una antología extensa.",
+      "texto": "Encaja con lectores aficionados a los clásicos breves y a la fantasía tradicional; no es adecuado para quien busque edición en e-book o una novela extensa. Ed. Perelló publica este volumen de Charles Dickens con 132 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cuento de Navidad: 103 (Clásicos Libres) ofrece 132 páginas en castellano, manejable para llevar, prestar y regalar. Es el único formato recogido, editado por Ed. Perelló, y evita depender de dispositivo.",
+      "texto": "La tapa blanda es la única opción disponible para este título de 132 páginas, cómoda para llevar en mochila o prestar. No ofrece alternativa para leer en el móvil ni formato de audio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y motivo con Canción de Navidad, de Charles Dickens, pero se distingue por su sello editorial, Ed. Perelló, y sus 132 páginas. Frente a Un cuento de Navidad, de Charles Dickens, difiere en la presentación de colección indicada en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408292074",
+        "isbn-9789361909955",
+        "isbn-9791399221107",
+        "isbn-9791388577000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "71a7a626e2bbb1bb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

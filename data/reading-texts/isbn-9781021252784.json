@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781021252784",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en aprender las reglas del ajedrez y estudiar sus fundamentos estratégicos mediante un tratado tradicional. Abarca el movimiento de las piezas y los principios de ataque y defensa; encaja menos con quien busca una crónica de torneos o una historia biográfica de ajedrecistas.",
+      "texto": "Las reglas, el movimiento de las piezas y los medios de ataque y defensa son los contenidos anunciados por Tratado Elemental Del Juego De Ajedrez: Que Contiene La Marcha Y Alcance De Sus Piezas, Sus Reglas, Los Principios Jenerales Y Particulares El ... Y Los Diversos Medios De Ataque Y Defense. La obra de Ulysse DesRoches responde a un interés por aprender o consultar fundamentos del ajedrez, no por leer ficción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y contiene 68 páginas en castellano. Su extensión breve facilita mantener el tratado junto al tablero para consultar las reglas, revisar los movimientos de las piezas y contrastar los principios de ataque y defensa durante la práctica.",
+      "texto": "Sus 68 páginas hacen de Tratado Elemental Del Juego De Ajedrez un volumen breve en tapa blanda, manejable para consultar reglas y movimientos mientras se juega. La edición de Legare Street Press está en castellano y conserva un título que anuncia contenidos tanto generales como particulares del ajedrez.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tratado Elemental Del Juego De Ajedrez y 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena comparten el interés por las actividades lúdicas. Ulysse DesRoches se concentra en las reglas, piezas y estrategias del ajedrez, mientras que Osvaldo Ibáñez Muñoz presenta el juego como herramienta de convivencia. Uno trata un juego concreto; el otro anuncia una colección de juegos colaborativos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36bdc29e70b544c6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d6742fbc6d1200b2",
+  "origen": "copilot-web"
 }

@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Novela histórica breve de Nica Nica de Leon con memoria familiar. La morriña de mi abuelo moncho, con 110 páginas, no encaja con quien espere un ensayo académico o una saga extensa.",
+      "texto": "Encaja con quien busca una novela histórica corta, de 110 páginas, firmada por Nica Nica de Leon. No encaja con quien prefiera una obra extensa o un ensayo, pese a la mención editorial a ese terreno.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda. Con 110 páginas, se lee en una tarde y se guarda sin ocupar mucho, al no haber otras opciones.",
+      "texto": "Solo consta en tapa blanda, en la edición de Servicios de Escritura Jphc. Sus 110 páginas hacen un ejemplar ligero, fácil de llevar en el bolso y de terminar en pocas sesiones. Quien lo quiera para conservarlo o regalarlo no tiene alternativa en tapa dura, por lo que deberá cuidar esquinas y lomo.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1898-El padre ausente, también vinculado a un pasado familiar por su título, La morriña de mi abuelo moncho se presenta en 110 páginas. Se diferencia de 36-39: Malos tiempos: Edición total, cuyo título remite a un periodo cerrado y a una edición total.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],

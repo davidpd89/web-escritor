@@ -1,49 +1,41 @@
 {
   "id": "isbn-9781409294184",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En manos del espíritu encaja con quien busca lecturas de religión y espiritualidad y de ocio y tiempo libre, como indica su editorial Lulu Press, Inc. No encaja con quien no quiera un texto de 456 páginas centrado en ese ámbito.",
+      "texto": "Encaja con lectores adultos interesados en espiritualidad que aceptan una lectura larga, de 456 páginas. Anset Kellar firma En manos del espíritu, así que quien busque un texto breve de consulta encontrará un volumen extenso.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En manos del espíritu, de anset kellar, solo figura en tapa blanda en castellano, edición de Lulu Press, Inc. del 23 de junio de 2009. Con 456 páginas, la tapa blanda facilita subrayar, llevarlo en mochila y leer por bloques frente a una tapa dura más pesada.",
+      "texto": "Está disponible en tapa blanda, opción más ligera para un libro de 456 páginas que se lee en casa por sesiones. Conviene apoyarlo al leer y marcar páginas si se retoma durante varios días.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Caminos de Ifá. Odi y Omolúos y con Caminos de Ifá. Ogunda y Omolúos, de Ernesto Valdés Jane, comparte editorial temática en religión y espiritualidad. En manos del espíritu, de anset kellar, se presenta como título único de 456 páginas, mientras los otros pertenecen a una serie extensa sobre Ifá.",
+      "texto": "Se compara con La sonrisa de una trapera, de Paul Glynn, dentro de lecturas de fondo espiritual. Se diferencia en autoría y extensión, ya que En manos del espíritu es de Anset Kellar y alcanza 456 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo",
-        "categorias"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781105074141",
-        "isbn-9781105074202"
+        "isbn-9781291442991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc8d857c4f6594d1",
+  "fuente_hash": "d35d9c3f35a869eb",
   "origen": "meta-web"
 }

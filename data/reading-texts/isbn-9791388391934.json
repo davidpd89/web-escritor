@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y misterio que disfrutan de pueblos cerrados, cuadernos con reglas propias y protagonistas que investigan lo que otros callan. No encaja con quien busque una trama sin elemento sobrenatural, porque en Lo que ya está escrito el cuaderno anticipa acontecimientos y convierte palabras en realidad.",
+      "texto": "Encaja con lectores juveniles que buscan misterio en un pueblo y un objeto con reglas por descifrar. No encaja con quien prefiera una investigación sin elementos fantásticos, porque el cuaderno de Clara parece convertir palabras en realidad.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Lo que ya está escrito propone una lectura de fantasía con misterio situada en San Lázaro. Gira en torno a un cuaderno que adelanta lo que va a ocurrir y vuelve reales las palabras escritas, mientras Clara intenta entender unas normas que otros vecinos, como Marco, manejan mejor.",
+      "texto": "La lectura combina llegada a San Lázaro, sucesos que se repiten y vecinos que ocultan información. Clara intenta entender el cuaderno mientras Marco parece conocer unas reglas que ella apenas intuye.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 338 páginas de Lo que ya está escrito de Arrate Caballero permiten marcar donde los sucesos se repiten y donde Clara intenta descifrar el cuaderno en San Lázaro. Al ser Tapa blanda de Editorial Cuadranta, resulta ligero para llevar y para anotar las reglas que intuye Marco.",
+      "texto": "Está disponible en tapa blanda, adecuada para llevar en la mochila o leer en desplazamientos. Con 338 páginas, es un volumen de extensión media que no exige el peso de una edición rígida.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado y Bárbara Montes, por el componente de misterio dirigido a lectores jóvenes. Se diferencia en que Lo que ya está escrito, de Arrate Caballero, se articula en torno a un cuaderno que anticipa acontecimientos en San Lázaro.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],

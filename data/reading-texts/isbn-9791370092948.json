@@ -3,30 +3,37 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien se interesa por la historia y por los espacios del imaginario ibérico tratados en 568 páginas. Quien busque una lectura breve o una novela encontrará aquí un ensayo extenso de otro tipo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 568 páginas en la edición de Alianza Editorial. La tapa blanda sirve para subrayar y consulta pausada; el Kindle permite llevar las 568 páginas en el móvil y buscar topónimos sin cargar el volumen.",
+      "texto": "En tapa blanda se maneja como libro de consulta para leer por partes y volver a pasajes concretos. En Kindle, sus 568 páginas se llevan en el móvil o en un lector sin cargar con el volumen físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El jardín de la felicidad: Obras y fragmentos (Quintaesencia), coincide en temática clásica y en fondo humanístico, pero aquel se centra en Epicuro y este en Espacios del imaginario ibérico. Frente a 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos), ambos son de historia, uno explora el mito peninsular y el otro la relación de Washington con américa y el mundo.",
+      "texto": "Puede compararse con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, por el interés histórico de ambos. Se diferencia porque Breve geografía mítica de España: Espacios del imaginario ibérico recorre espacios del imaginario ibérico, mientras el otro título se centra en embajadores de la Baja Edad Media.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440609",
-        "isbn-9791388375002"
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8693f14ef500fa26",
+  "fuente_hash": "5f4bad04ab9dd815",
   "origen": "meta-web"
 }

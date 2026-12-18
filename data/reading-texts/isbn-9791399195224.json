@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves en castellano de María Ramos Rodríguez y sigue la Colección Medusa; el título lo identifica como el n.º 2. No encaja si espera una novela extensa, porque El nombre olvidado: 2 (Colección Medusa) consta de 74 páginas y la editorial lo incluye en relatos.",
+      "texto": "Encaja con quien busca una lectura muy breve en castellano, de 74 páginas, dentro de una colección numerada. El título lo identifica como el n.º 2, así que no encaja igual para quien quiera empezar una colección por su primer volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 74 páginas que caben en cualquier bolso y se leen en ratos cortos. El papel facilita subrayar y prestarlo dentro de la Colección Medusa sin depender de pantalla.",
+      "texto": "El nombre olvidado: 2 (Colección Medusa) solo consta en tapa blanda, y con 74 páginas de María Ramos Rodríguez es un volumen para leer de una sentada, en un trayecto o entre lecturas más largas. El papel permite guardarlo junto al resto de la colección y localizarlo por el lomo sin abrir una biblioteca digital. No hay edición digital citada, así que no sirve para quien acumule lecturas breves en el móvil.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, por la forma breve anunciada en el título. Se diferencia de 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, porque María Ramos Rodríguez no anuncia tema amoroso en El nombre olvidado: 2 (Colección Medusa).",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],

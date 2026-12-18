@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias y Ensayo que siguen a María Fernández-Miranda y quieren un texto breve de 208 páginas sobre el paso del tiempo. No encaja con quien busca manual práctico o ficción narrativa con trama y personajes inventados.",
+      "texto": "Encaja con lectores adultos de biografías y memorias y de ensayo que buscan una obra breve de María Fernández-Miranda. Sus 208 páginas dejan fuera a quien prefiera una novela o una lectura infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El desorden de cumplir años (Obras diversas) suma 208 páginas de Plaza & Janés cómodas para anotar y releer. En Kindle el mismo texto de María Fernández-Miranda se lee en el móvil y permite llevar las 208 páginas sin peso extra.",
+      "texto": "En tapa blanda, sus 208 páginas se prestan a llevarlo en el bolso y a subrayarlo. En Kindle, el mismo texto se lee en el móvil sin cargar el ejemplar impreso.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, por el terreno del ensayo y la memoria. Se diferencia en autoría y en planteamiento, centrado aquí en María Fernández-Miranda y en cumplir años.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],

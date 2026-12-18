@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer seguidos Alas de sangre, Alas de hierro y Alas de ónix dentro de la fantasía con romance de Rebecca Yarros. No encaja con quien busque una sola novela breve, porque el estuche suma 2528 páginas.",
+      "texto": "Encaja con lectores de fantasía y romance que quieren Alas de sangre, Alas de hierro y Alas de ónix reunidos. Suma 2528 páginas de Rebecca Yarros, así que no encaja con quien busca una sola novela breve.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa dura como estuche premium, una opción pensada para conservar juntos los tres títulos y para regalo. Su extensión de 2528 páginas lo hace poco práctico para transportarlo a diario.",
+      "texto": "Solo consta en tapa dura como estuche premium, pensado para conservar la serie junta. Con 2528 páginas en total, es un conjunto para estantería y regalo, no para transportar a diario.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada es uno de los títulos que el estuche reúne. Estuche premium Serie Empíreo (Alas de sangre + Alas de hierro + Alas de ónix), de Rebecca Yarros, suma 2528 páginas frente a un volumen suelto.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408310129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2e52c747abfa791",
+  "fuente_hash": "e8e74d9cae6d9961",
   "origen": "meta-web"
 }

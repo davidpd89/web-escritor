@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro que reúne cuentos y versos, firmado por I. Lugrix. No encaja con quien quiere solo novela extensa, porque Cuentos y Versos tiene 192 páginas y la editorial lo incluye en poesía.",
+      "texto": "Cuentos y Versos encaja con lectores adultos interesados en alternar poesía y relatos breves. I. Lugrix firma esta obra de 192 páginas en castellano, publicada por Lulu Press, Inc. Por la combinación de formas literarias indicada en el título, se aleja de quienes buscan exclusivamente una novela extensa con una trama continua.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda de Lulu Press, Inc., con 192 páginas. Ese volumen único permite tener juntos los cuentos y los versos sin cambiar de libro.",
+      "texto": "Cuentos y Versos se presenta en tapa blanda, con 192 páginas. La edición en papel permite alternar la lectura de los cuentos y los versos de I. Lugrix, así como volver a textos concretos sin utilizar un dispositivo. Está publicada en castellano por Lulu Press, Inc.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos y Versos guarda relación con Antología Mundial de poesía y narrativa: 2026 porque ambos títulos reúnen referencias a la poesía y a formas narrativas. La diferencia principal está en la presentación y la autoría: Cuentos y Versos es una obra de I. Lugrix de 192 páginas, mientras que Antología Mundial de poesía y narrativa: 2026 se presenta como antología y figura a nombre de Leo Zelada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399134087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fa3eefba43d7160b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

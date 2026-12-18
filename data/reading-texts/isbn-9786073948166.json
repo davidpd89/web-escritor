@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa contemporánea coreana interesados en historias vinculadas a la cocina. Por su naturaleza novelística, responde a una búsqueda literaria antes que a la de un recetario o un manual gastronómico.",
+      "texto": "Encaja con quien busca narrativa contemporánea en castellano firmada por Kim Jiyun y editada por Editorial Planeta. Puede no convencer a lectores que prefieran ensayos, obras breves o sagas largas, al tratarse de un volumen de 320 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 320 páginas en castellano. Es un formato adecuado para repartir la lectura en varias sesiones y transportar el ejemplar durante los desplazamientos habituales.",
+      "texto": "Únicamente consta en tapa blanda, con 320 páginas en castellano de Editorial Planeta. Es un formato manejable para llevar en mochila y entregar como detalle impreso, sin opción de tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y tono con El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo, de Kim Jiyun: El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo, de Kim Jiyun. Se distinguen en el escenario y el título: una gira en torno a las recetas de la señora Jeong y la otra a la lavandería de Yeonnam-dong.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408308409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "11f2b56ef6d0b3c2",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

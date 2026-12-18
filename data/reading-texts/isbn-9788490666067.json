@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo corto de 176 páginas sobre arte y diseño. No encaja con quien espera una novela de ficción o un poemario infantil.",
+      "texto": "Encaja con lectores adultos interesados en el arte y en la perspectiva como forma simbólica, según el título de Erwin Panofsky. Quien busque una guía práctica de dibujo encontrará un planteamiento más teórico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Editorial Planeta, con 176 páginas, se abre plano para consultar y se lleva en la mochila sin bulto. Al ser el único formato disponible, es el que permite subrayar y llevar marcas para clase.",
+      "texto": "Está en tapa blanda, con 176 páginas sobre la perspectiva como forma simbólica. Ese formato ligero facilita llevarlo a clase, subrayar a Erwin Panofsky y consultarlo junto a otros libros de arte. Quien lo quiera como ejemplar de conservación debe contar con una cubierta flexible.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias breves sobre diseño, de Cristóbal Páez, también se acerca al diseño, pero anuncia historias breves frente al ensayo sobre la perspectiva. 100 fotografías que remueven la conciencia cambia el centro hacia la fotografía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],

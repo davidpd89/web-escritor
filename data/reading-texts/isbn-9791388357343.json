@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la zarzuela y en la trayectoria de Lola Millanes entre España y América, con perfil de estudio biográfico. No encaja si busca novela, humor o relato infantil, ya que es biografía de 564 páginas.",
+      "texto": "Se dirige a lectores interesados en las biografías de intérpretes de zarzuela y en la actividad artística entre España y América. Su enfoque biográfico lo distancia de los manuales de técnica vocal y de las obras de ficción ambientadas en el teatro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 564 páginas, formato que facilita la lectura prolongada y las anotaciones propias de un estudio de Artes & Estudio. Al ser tomo extenso, conviene valorar el peso para transporte y la resistencia del lomo en relecturas.",
+      "texto": "La edición en tapa blanda reúne 564 páginas en un volumen físico con cubierta flexible. Su extensión permite plantear la lectura en varias sesiones y utilizar ejemplares marcados con separadores para recuperar pasajes concretos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad), de María del Pilar García Herrador, comparte el enfoque biográfico sobre una mujer vinculada a las artes. Mientras aquella obra aborda el ámbito cinematográfico y académico, Josep Maria Rebés Molina centra su atención en una intérprete de zarzuela.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0b715e474bfda7b1",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan narrativa de ciencia ficción en castellano y disponen de tiempo para una lectura de extensión media. Se aparta de las preferencias de quienes buscan exclusivamente historias realistas, relatos breves o publicaciones de divulgación científica.",
+      "texto": "Encaja con lectores de ciencia ficción que quieren una novela de 320 páginas de Peter Heller. Quien prefiera romance, historia sin especulación o lecturas muy breves tendrá aquí otra propuesta.",
       "evidencias": [
+        "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Blackie Books presenta 320 páginas en tapa blanda y en castellano. La flexibilidad de la cubierta facilita su manejo durante la lectura continuada, tanto en casa como fuera de ella, sin depender de un dispositivo electrónico.",
+      "texto": "En tapa blanda, La constelación del perro / The Dog Stars se maneja como novela de lectura continuada, con 320 páginas en un ejemplar flexible para llevar a diario. El papel conviene a quien subraya o dobla esquinas, pero ocupará más que una edición digital. Es el único formato disponible, sin tapa dura ni lectura en pantalla.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La constelación del Perro constituye la referencia más directa por compartir autoría con La constelación del perro / The Dog Stars, cuya denominación incorpora también el título en inglés. Frente a estas referencias de Peter Heller, 1984 (Platino Clásicos Ilustrados) ofrece una aproximación a la ciencia ficción desde la tradición distópica de George Orwell.",
+      "texto": "Con 1984 comparte el territorio de la ciencia ficción para quien compara lecturas del género. Se diferencia en la autoría, Peter Heller frente a George Orwell, y en el título centrado en un perro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387748784",
-        "isbn-9791387952860"
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ce7ca83d1da07034",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

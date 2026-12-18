@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con pájaros muertos dibujo coronas: 54 (Narrativa Pez de Plata), de José Luis Pascual, se dirige a lectores de terror y narrativa contemporánea. Con 144 páginas, responde a la búsqueda de una obra relativamente breve, pero no a la de una lectura centrada en el humor o la aventura juvenil.",
+      "texto": "Con pájaros muertos dibujo coronas: 54 encaja con lectores de terror y relatos que quieren un libro breve de José Luis Pascual, de 144 páginas, para avanzar por piezas y parar entre una y otra. Esa brevedad lo hace manejable para quien prueba el terror sin entrar en una novela larga. No encaja con quien prefiera una única historia extensa con desarrollo continuo ni con quien evite el terror como tono principal.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con pájaros muertos dibujo coronas: 54 (Narrativa Pez de Plata) está editado en tapa blanda y tiene 144 páginas en castellano. Su extensión y encuadernación permiten transportarlo como un volumen de bolsillo, aunque el formato indicado es tapa blanda y no una edición de bolsillo específica.",
+      "texto": "La tapa blanda hace manejable un volumen de 144 páginas para lecturas interrumpidas, de relato en relato, en casa o en trayectos cortos. El papel flexible pesa poco y se guarda en una bolsa pequeña, aunque la cubierta puede doblarse si se lleva junto a objetos duros. Quien lo quiera para leer de noche en pantalla no encontrará esa opción en esta edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Anatomía del miedo, de Rubin Editorial, porque esa antología reúne cuentos donde la normalidad se desmorona ante lo macabro. Se diferencia en la autoría: aquí firma José Luis Pascual y el libro tiene 144 páginas.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11282f4d4884df42",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ddbf166e781bb902",
+  "origen": "meta-web"
 }

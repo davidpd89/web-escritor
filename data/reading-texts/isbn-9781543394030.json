@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una historia corta en castellano, con 34 páginas, dentro de infantil y fantasía. No encaja con quien espera una novela larga o un ensayo, por extensión y enfoque.",
+      "texto": "Encaja con lectores infantiles que empiezan a leer cuentos breves situados en Argentina. Tiene 34 páginas; quien busque una novela larga por capítulos encontrará un texto mucho más corto.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle. La tapa blanda de Vista Higher Learning sirve para lectura breve en papel; el Kindle permite llevar las 34 páginas en el móvil.",
+      "texto": "En tapa blanda se maneja bien como cuento corto de 34 páginas para leer en casa o en clase. En Kindle se lleva en el móvil o en una tableta cuando no se quiere cargar papel.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con A bailar 6: Coppélia y el brujo por dirigirse también a lectores infantiles. Frente a Abril Abremundos 1 - El bosque susurrador, presentado como serie con magia y aventuras, este es un cuento de 34 páginas situado en Argentina.",
+      "evidencias": [
+        "afines_catalogo",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410558595",
+        "isbn-9791387972936"
       ]
     }
   ],

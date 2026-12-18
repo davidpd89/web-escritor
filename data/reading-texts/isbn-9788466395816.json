@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en novelas donde el romance ocupa un lugar central. Sus 304 páginas ofrecen una lectura narrativa de extensión media, menos orientada a quienes buscan fantasía o aventuras como género principal.",
+      "texto": "Encaja con lectores juveniles que buscan romance dentro de una novela juvenil de John Green. No encaja con quien busca una historia adulta o un relato sin componente romántico, porque la editorial lo sitúa en romance y narrativa contemporánea.",
       "evidencias": [
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de Bajo la misma estrella se identifica como edición limitada de Black Friday y pertenece al sello Penguin Bolsillo. Está publicada en castellano, tiene 304 páginas y se presenta en formato de bolsillo con tapa blanda.",
+      "texto": "Es la edición limitada · Black Friday de Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday), publicada por Penguin Bolsillo. Se distingue por esa presentación de campaña y por su formato de libro de bolsillo, con 304 páginas en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 304 páginas de Bajo la misma estrella en una edición de bolsillo. Este formato facilita llevar la novela en una mochila o bolso y leerla en desplazamientos, sin depender de un dispositivo electrónico.",
+      "texto": "Esta edición de Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday), de John Green, se elige en tapa blanda y en libro de bolsillo de Penguin Bolsillo. Sus 304 páginas forman un volumen para llevar en mochila o bolso, leer en trayectos y prestar o regalar en papel, con la presentación de edición limitada · Black Friday que lo distingue de una edición corriente. Para quien lee romance juvenil fuera de casa, el dato decisivo es ese formato físico manejable, pensado para abrirlo y retomarlo sin depender de una pantalla.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Un final, de Hollywood, de John Green, porque comparte autor y se presenta con historias de amor. Se diferencia de 10 citas a ciegas (Ficción), de Ashley Elston, en la autoría, aunque ambos títulos se mueven en el terreno romántico juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419514295",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96c4d27669b537cf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

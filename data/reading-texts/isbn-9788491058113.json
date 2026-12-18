@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Aristóteles en castellano en una edición de 320 páginas clasificada en filosofía, historia, ensayo. No encaja con quien busca narrativa contemporánea ligera o un álbum infantil, porque Ética a Nicómaco (Penguin Clásicos) es un clásico de pensamiento.",
+      "texto": "Encaja con quien quiere leer a Aristóteles sobre ética en 320 páginas, en libro de bolsillo y en castellano. La extensión da para una lectura de estudio sin el peso de un tomo grande. No encaja con quien busca consejos prácticos de autoayuda actual o ejemplos de la vida diaria de hoy.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, libro de bolsillo de Penguin Clásicos, las 320 páginas permiten subrayar y volver a pasajes concretos de Ética a Nicómaco (Penguin Clásicos). En Kindle, el mismo contenido se lleva entero en el móvil y facilita la búsqueda de términos.",
+      "texto": "La tapa blanda, en libro de bolsillo, facilita llevarlo y anotarlo. Kindle conviene si se prefiere leer en pantalla y buscar pasajes sin cargar papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se diferencia de Metafísica, del mismo Aristóteles, porque el título anuncia ética frente a metafísica y el foco pasa a cómo actuar. Frente a Acerca del alma: 027, también de Aristóteles, el centro se desplaza del alma a la conducta. Quien venga de esos títulos encontrará al mismo autor con otro asunto principal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788424939397",
+        "isbn-9791387896652",
+        "isbn-9791387896294"
       ]
     }
   ],

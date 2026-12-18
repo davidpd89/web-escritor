@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren abordar la ansiedad desde la neurociencia con Ferran Cases y Dra. Sara Teller en un libro de bolsillo de 336 páginas. No encaja con quien busca ficción, memorias personales o un manual técnico sin enfoque divulgativo sobre autoayuda y psicología.",
+      "texto": "Está orientado a lectores que desean comprender la ansiedad mediante conocimientos relacionados con el funcionamiento del cerebro. Su finalidad práctica lo diferencia de los tratados académicos de neurociencia destinados a la formación especializada o al estudio exclusivamente teórico.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cerebro de la gente feliz: Supera la ansiedad con la ayuda de la neurociencia (Best Seller | No Ficción) está en Tapa blanda, con 336 páginas en edición de Penguin Bolsillo. El bolsillo favorece la lectura por capítulos, el subrayado y llevarlo en el día a día.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 336 páginas en castellano y facilita el transporte durante los desplazamientos habituales. El ejemplar físico también permite subrayar explicaciones sobre la ansiedad y recuperar pasajes concretos en consultas posteriores.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y temática con Ansiedad. Héroes y villanos: Lecciones de ficción para la vida real. Ferran Cases aborda la ansiedad junto a Dra. Sara Teller desde la neurociencia, mientras que su obra con Dani Lagi establece conexiones entre personajes de ficción y experiencias de la vida cotidiana.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410428614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "98e2d53a79bb6559",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

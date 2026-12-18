@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los siete caballeros del reino Marronnier 9 (Ed. especial) se dirige a lectores adultos interesados en el manga josei, la fantasía y las tramas románticas. Su historia combina recuerdos ocultos, destinos entrelazados y un cambio de protagonista que abre una nueva etapa narrativa.",
+      "texto": "Encaja con lectores de manga de fantasía y romance que siguen a Hambriento y a Fraterno en el reino Marronnier. Quien busque un tomo autoconclusivo puede encontrarlo menos claro, porque el título lo identifica como el n.º 9 y se cierra un arco para abrir otro.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Este noveno volumen desarrolla una historia de fantasía centrada en los recuerdos recuperados del Señor Divino y en las consecuencias de un pasado oculto. El arco de Hambriento llega a su conclusión mientras Fraterno se marcha al País Sugerente y abre una nueva etapa de la historia.",
+      "texto": "Propone una lectura de cómic de fantasía centrada en recuerdos recuperados, destinos de países y el relevo entre Hambriento y Fraterno. El giro llega con el poder del Árbol del Mundo y con la búsqueda de asistente de caballero para Fraterno.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 192 páginas de esta novena entrega en un volumen físico de lectura y consulta. Su formato permite seguir la continuidad de la colección sin añadir el peso de una edición en tapa dura, y conserva el contenido gráfico del manga en castellano.",
+      "texto": "La edición disponible es en tapa blanda, con 192 páginas, un formato manejable para leer el tomo y guardarlo junto al resto de la serie. Al ser edición especial, conviene tratarla como pieza de colección si se conserva la colección completa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara de forma directa con Los siete caballeros del reino Marronnier 7 (Edición especial), de Iwamoto Nao, porque comparte autoría, reino y serie. Frente a Blood Bank 2 (Distrito Manhwa), de Silb, aquí el peso está en caballeros, recuerdos y destinos de países, no solo en la atracción entre dos personajes.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410126527",
+        "isbn-9788419819994"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5367fd4f529cf307",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788413988719",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca un ensayo de Brenda Zambrano titulado Supervivientes en España (SIN COLECCION). No encaja con quien busca una novela o un libro infantil.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, con 186 páginas. Sirve para leerlo en papel, subrayarlo y prestarlo sin depender de una pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con La vida es un ratito: 01 (Autoayuda), también de Brenda Zambrano, por compartir autoría. Se diferencia porque este se presenta como ensayo y aquel lleva autoayuda en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370542696"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "b39d9737ba454529",
+  "origen": "meta-web"
+}

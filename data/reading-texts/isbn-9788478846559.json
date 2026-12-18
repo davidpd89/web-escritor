@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren una historia general de la Segunda Guerra Mundial firmada por el Instituto de Historia Mundial de la Academia China de Ciencias Sociales. No encaja con quien busque una memoria personal o una novela bélica, porque el enfoque es historiográfico.",
+      "texto": "Encaja con lectores adultos interesados en la Segunda Guerra Mundial y en una obra de historia de 352 páginas. No encaja con quien busque una novela ambientada en ese periodo ni una lectura breve.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 352 páginas en edición de Editorial Popular. Ese volumen en tapa blanda permite consulta y transporte sin el peso de un formato mayor.",
+      "texto": "La única opción es la tapa blanda de Editorial Popular, así que la decisión no es entre formatos sino si ese ejemplar encaja con el uso previsto. Con 352 páginas se puede llevar y leer fuera de casa sin el peso de una edición rígida. Para consulta frecuente, subrayado continuo o regalo, la cubierta flexible se marcará antes y conviene guardarlo en vertical sin apretarlo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 años de Pulgarcito: La revista donde empezó todo por tratarse de historia, aunque aquel título se centra en una revista. Nueva historia de la Segunda Guerra Mundial, en cambio, pone el foco en un conflicto concreto.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

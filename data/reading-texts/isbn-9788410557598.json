@@ -4,34 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores muy pequeños que empiezan con libros sobre el océano. No encaja con quien busca capítulos largos, porque Océano consta de 10 páginas y la editorial lo incluye en infantil.",
+      "texto": "Océano, de Elena Selena, pertenece a la literatura infantil y tiene una extensión de 10 páginas. Su formato breve encaja con momentos de lectura cortos y con quienes prefieren libros de pocas páginas. No responde a la búsqueda de una narración infantil extensa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, edición de Ediciones SM en castellano con 10 páginas y fecha 2026-10-15. El cartón de tapa dura de Océano, de Elena Selena, soporta la manipulación diaria y la lectura en suelo o mesa baja. Con 10 páginas, es un álbum breve pensado para hojeo rápido y reconocimiento de imágenes.",
+      "texto": "Océano se presenta en tapa dura, con 10 páginas en castellano. Esta edición de Ediciones SM reúne una extensión muy breve en una encuadernación rígida, una combinación práctica para conservar el libro y manejarlo durante lecturas compartidas.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
         "titulo",
-        "autores"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La increíble casa del bosque (Álbumes ilustrados) comparte autoría con Océano: ambos son libros de Elena Selena. La diferencia identificable está en sus títulos: uno remite a una casa en el bosque y el otro al océano. Océano cuenta con 10 páginas y pertenece a la literatura infantil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788414065266"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: habla de las fuentes en vez de informar: la evidencia; valoración: increíble",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "994a400ad9463f4e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

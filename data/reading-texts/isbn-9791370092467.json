@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Historia y Política y actualidad interesados en la Segunda República y sus relaciones exteriores entre 1931 y 1937. No encaja con quien busca una obra de un solo autor o un relato sin el aparato de 456 páginas en tapa blanda.",
+      "texto": "Encaja con lectores adultos interesados en la historia política y en la política exterior de la Segunda República. No encaja con quien busque una lectura breve o una novela histórica, porque es un estudio de 456 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
         "numero_paginas",
-        "formato_edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el panislamismo, los nacionalismos árabes y la política exterior entre 1931 y 1937. Es una obra colectiva firmada, entre otros, por Francisco Veiga, Judith de Argila Blanco y Mourad Zarrouk.",
+      "evidencias": [
+        "titulo",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se encuentra en Tapa blanda y en Kindle, con 456 páginas en la edición de Alianza Editorial. La tapa blanda sirve para la consulta con marcas; el Kindle permite llevar las 456 páginas en el móvil y buscar términos.",
+      "texto": "Para trabajar el estudio en papel, la tapa blanda de Alianza Editorial facilita subrayar y anotar a lo largo de sus 456 páginas sobre panislamismo, nacionalismos árabes y política exterior de la Segunda República. Para llevarlo fuera de casa o buscar términos concretos durante la lectura, el Kindle evita cargar con ese grosor y mantiene todo el texto en el móvil o en un lector.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con A la sombra del imperio: Rusia, Occidente y el camino hacia el abismo, de Ricardo Marquina, por tratar política e historia con mirada geopolítica. Se diferencia en el periodo y el foco, centrados aquí en la Segunda República y los nacionalismos árabes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410648043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aab333481cf37b25",
+  "fuente_hash": "7d6b368b5f0f4c73",
   "origen": "meta-web"
 }

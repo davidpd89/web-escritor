@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que sigan la serie Vuelo Y Gloria de Rebecca Yarros y quieran continuar con su tercer libro. No encaja con quien empiece la serie por aquí sin conocer los volúmenes anteriores ni con quien busque un romance breve, porque esta edición tiene 528 páginas.",
+      "texto": "Encaja con lectores adultos de romance que siguen a Rebecca Yarros y la serie que indica el título. Sus 528 páginas lo alejan de quien prefiera novelas cortas o fantasía.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, práctica para una lectura larga de 528 páginas en casa o fuera. Su extensión la hace más cómoda en papel que en una lectura fragmentada, y funciona como continuación de la serie en la estantería.",
+      "texto": "Solo consta en tapa blanda, manejable pese a sus 528 páginas para leer en casa o en viajes largos. El formato impreso facilita marcar capítulos y retomar la serie.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada comparte autora, Rebecca Yarros. Más Intenso Que El Placer / Beyond What Is Given (Flight & Glory Book 3) (Vuelo Y Gloria) se sitúa en romance contemporáneo frente al volumen Empíreo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408310129"
       ]
     }
   ],

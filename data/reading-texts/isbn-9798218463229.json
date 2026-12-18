@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9798218463229",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de poesía que quieren un libro de David Cruz de 180 páginas. Quien busque una novela con trama continua encontrará otro tipo de lectura, marcada como Poesía en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Cine Fractal (07) (Poesía), de David Cruz, se compra en tapa blanda de New Aleph, en castellano y con 180 páginas. En poesía, el papel facilita abrir por cualquier punto, señalar poemas concretos y releerlos sin depender de la pantalla del móvil. Quien busque una lectura breve para llevar encima debe valorar que son 180 páginas en un solo ejemplar físico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el terreno poético. Cine Fractal (07) (Poesía) se distingue por la autoría de David Cruz y por la referencia al cine en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "8b1bbd47f95bea29",
+  "origen": "meta-web"
+}

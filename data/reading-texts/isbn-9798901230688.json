@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en historias que combinan fantasía, aventura y romance. El título sitúa las pruebas y el tarot en el centro de su propuesta, por lo que encaja menos con quien busque una novela realista sin componentes fantásticos.",
+      "texto": "Encaja con quien busca fantasía con romance y aventuras en una novela de 496 páginas de Katee Robert. Quien prefiera una lectura breve o sin componente romántico tendrá aquí una extensión considerable y ese cruce de géneros.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de Las Pruebas del Tarot (Edición Limitada Con Cantos Pintados) / The Tarot Trials (Limited Sprayed Edges Edition) se distingue por los cantos pintados anunciados en el título. Plaza & Janés la publica en castellano, en tapa blanda, con 496 páginas. Su fecha editorial es el 2026-12-22.",
+      "texto": "Esta edición se distingue por ser limitada y llevar cantos pintados, como indica el título Las Pruebas del Tarot (Edición Limitada Con Cantos Pintados) / The Tarot Trials (Limited Sprayed Edges Edition). Se publica en castellano, en tapa blanda y con 496 páginas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "idioma",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer una novela extensa sin el peso adicional habitual de una encuadernación rígida. En este caso, la elección también tiene una dimensión estética: los cantos pintados forman parte de la identificación de la edición limitada y se aprecian al conservar el ejemplar físico.",
+      "texto": "Solo consta en tapa blanda, así que la elección pasa por cuidar los cantos pintados de esta edición limitada. Sus 496 páginas piden un rato de lectura en casa o una bolsa amplia para transportarlo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación inmediata es Las Pruebas del Tarot, de Katee Robert, donde Kestrel ha entrenado toda su vida para competir en las Pruebas del Tarot. Frente a esa otra presentación, esta se reconoce por la edición limitada con cantos pintados que anuncia el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788401037917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "47ef4aed0373f18a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

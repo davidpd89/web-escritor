@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia romana y, en particular, en su presencia en Iberia. Sus 440 páginas se centran en ese ámbito geográfico, por lo que responde menos a quienes buscan una panorámica de todos los territorios romanos o una novela histórica.",
+      "texto": "Encaja con lectores de historia interesados en Roma en Iberia, en un volumen de 440 páginas de Rubén Montoya. Quien busque una síntesis breve o ficción histórica encontrará una obra extensa de no ficción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Crítica publica la obra en tapa dura, con una extensión de 440 páginas. La encuadernación rígida protege mejor el volumen durante las consultas repetidas y favorece su conservación en una biblioteca dedicada a la historia antigua.",
+      "texto": "Hispania. Una historia de Roma en Iberia: Una historia de Roma en Iberia (Tiempo de Historia), de Rubén Montoya, solo consta en tapa dura de Editorial Crítica, con 440 páginas de historia. Es un formato para leer en mesa, consultar capítulos sobre Roma en Iberia y conservarlo en la biblioteca. Quien quiera leerlo en el móvil no tiene opción digital entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, también mira al pasado, pero desde una revista. Hispania. Una historia de Roma en Iberia: Una historia de Roma en Iberia (Tiempo de Historia) se concentra en Roma en Iberia y es obra de Rubén Montoya.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97deddce1fe030b9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

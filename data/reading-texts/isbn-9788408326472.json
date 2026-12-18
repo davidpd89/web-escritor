@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alas de Hierro. Edición especial limitada con cantos decorados: Empíreo, 2 (Colección Especial) se dirige a lectores adultos de fantasía con componente romántico y aventuras. Rebecca Yarros combina estos géneros en una obra de 896 páginas. No responde a quien busque una novela breve o una historia ajena a la fantasía.",
+      "texto": "Encaja con quien ya ha empezado Empíreo y quiere seguir la historia de Rebecca Yarros en clave de fantasía, aventuras y romance, porque el título lo identifica como el n.º 2. No funciona igual como primera lectura de la serie ni como novela suelta para probar: son 896 páginas y la continuidad con el volumen anterior condiciona la comprensión. Quien busque una lectura breve, cerrada o sin componente romántico encontrará aquí una propuesta larga y seriada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Alas de Hierro. Edición especial limitada con cantos decorados: Empíreo, 2 (Colección Especial) se distingue por sus cantos decorados y su presentación limitada. Booket la publica como libro de bolsillo en tapa blanda, con 896 páginas. El título la identifica como el n.º 2 de Empíreo y la integra en la Colección Especial.",
+      "texto": "Esta edición de Booket se distingue por ser especial limitada, formar parte de Colección Especial y llevar cantos decorados, un detalle visible cuando el libro está cerrado en la estantería. A la vez es libro de bolsillo en tapa blanda y en castellano, no una edición grande de coleccionista. Mantiene las 896 páginas de Alas de Hierro, así que la diferencia está en la presentación y en el formato manejable.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de Booket, en formato de bolsillo y con 896 páginas. Esta edición de Alas de Hierro. Edición especial limitada con cantos decorados: Empíreo, 2 (Colección Especial) incorpora cantos decorados, por lo que también tiene interés como objeto de colección. Su extensión debe tenerse en cuenta para transportarla durante la lectura.",
+      "texto": "Está disponible en tapa blanda, en edición de bolsillo de Booket. Ese formato hace más manejable un volumen de 896 páginas, aunque los cantos decorados piden cuidarlo al transportarlo.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada, de Rebecca Yarros, continúa la misma serie que este título identifica como el n.º 2. Las cosas más preciosas (Novela), también de Rebecca Yarros, se diferencia porque su título no lo vincula a Empíreo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408310129",
+        "isbn-9788408326465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f2a5d79b42413b5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

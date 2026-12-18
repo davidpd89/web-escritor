@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer un clásico de Oscar Wilde en castellano y disfruta de la narrativa contemporánea con retrato de época. No encaja con quien busque una novedad actual o una trama de acción, porque la editorial lo sitúa entre los clásicos.",
+      "texto": "Encaja con lectores adultos que quieren leer a Oscar Wilde en una novela, El retrato de Dorian Gray (VINTAGE), sin pasar por una recopilación. Sus 288 páginas dan una lectura seguida de varias sesiones, distinta de alternar relatos sueltos. Quien prefiera cuentos para ratos cortos o un volumen amplio con varias piezas encontrará aquí un solo título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, una edición de Newton Compton Editores con 288 páginas. Esa encuadernación resulta cómoda para una lectura de menos de trescientas páginas y deja un ejemplar resistente para la estantería.",
+      "texto": "Solo consta en tapa dura, en Newton Compton Editores, con 288 páginas que se conservan bien en la estantería y aguantan préstamos y relecturas. Es el formato a elegir para regalar El retrato de Dorian Gray (VINTAGE) o guardarlo como ejemplar de fondo. Para llevarlo a diario pesa más que una tapa blanda, así que su ventaja está en durabilidad y presencia, no en ligereza.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se diferencia de Cuentos completos y novelas: 13 (Clásicos) porque aquel reúne varias piezas de Oscar Wilde. Cuentos completos también comparte autor, pero anuncia cuentos frente a esta novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387624019",
+        "isbn-9788408309543"
       ]
     }
   ],

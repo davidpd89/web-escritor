@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amor después del amor (Hispánica), de Laura Ferrero y Marc Pallarès, se dirige a lectores interesados en las memorias y en el arte. Su clasificación editorial combina biografías y memorias con arte y diseño, por lo que se aleja de las lecturas centradas en el misterio o la aventura.",
+      "texto": "Encaja con quien lee biografías y memorias vinculadas al arte, en un volumen de 240 páginas de Laura Ferrero y Marc Pallarès. La edición de Alfaguara lo sitúa también junto a narrativa contemporánea y arte y diseño. No encaja con quien busque una novela inventada, un manual práctico o ficción de género.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El amor después del amor (Hispánica) está disponible en tapa blanda, con 240 páginas en castellano. Esta edición de Alfaguara permite consultar el volumen en papel y transportarlo sin la rigidez de una cubierta dura.",
+      "texto": "Solo consta en tapa blanda, en la edición de Alfaguara de 240 páginas, sin opción para el móvil entre los formatos disponibles. El papel permite hojear, volver a un pasaje y dejarlo en la estantería junto a otros títulos de arte. Quien prefiera pantalla tendrá que asumir el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Amaia: Plano secuencia, de Luis Álvarez Borrero, como otro título centrado en una figura nombrada. Se diferencia en autoría, Laura Ferrero y Marc Pallarès frente a Luis Álvarez Borrero.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388205606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e22f5ad7726e3d72",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38ac2aa489a61f6f",
+  "origen": "meta-web"
 }

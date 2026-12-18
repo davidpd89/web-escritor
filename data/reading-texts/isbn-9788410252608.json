@@ -4,20 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil y juvenil que disfrutan del humor escatológico en formato cómic y novela gráfica. No encaja con quien busque una historia sin chistes sobre pedos, porque la misión del doctor Petardo y la científica Buscatruenos gira en torno a crear el pedo perfecto.",
+      "texto": "Encaja con lectores infantiles de humor y cómic a los que les divierte una misión imposible: crear el pedo perfecto, con el doctor Petardo y la científica Buscatruenos. Sus 144 páginas dan más recorrido que un álbum breve y permiten seguir la aventura con gag continuo. No encaja con quien evita el humor escatológico o busca un cuento tranquilo sin bromas de pedos.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 144 páginas que lo hacen ligero para llevar al colegio o dejar en la mochila. Ese formato de Carambuco Ediciones aguanta el uso repetido propio de una serie como Los Petardos 1.",
+      "texto": "La tapa blanda hace manejable un cómic de 144 páginas para leer, releer y llevar en la mochila sin el peso de una cubierta rígida. Su flexibilidad ayuda a abrirlo bien para seguir las viñetas sin forzar el lomo. Si va a circular mucho entre lectores infantiles, conviene asumir que las esquinas se marcarán antes.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición), de Anouk Ricard, por el humor infantil en viñetas. Se diferencia porque aquí la misión gira en torno a crear el pedo perfecto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154355"
       ]
     }
   ],

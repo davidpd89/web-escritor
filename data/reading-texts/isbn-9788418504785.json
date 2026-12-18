@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hasta aquí todo va bien: 101 (Candaya Narrativa) está dirigido a quienes buscan narrativa contemporánea en castellano. La obra de Estela Sanchis tiene 192 páginas y se distingue, por su clasificación editorial, de los títulos centrados específicamente en el misterio, la fantasía o el cómic.",
+      "texto": "Encaja con lectores de narrativa contemporánea que prefieren una extensión contenida, de 192 páginas. Quien busque un libro de consulta o una novela muy larga encontrará en Hasta aquí todo va bien: 101, de Estela Sanchis, otra medida.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hasta aquí todo va bien: 101 (Candaya Narrativa) se presenta en tapa blanda, con 192 páginas publicadas por Candaya. Su encuadernación flexible facilita transportarlo y sujetarlo abierto, mientras que la extensión permite calcular el tiempo de lectura según el hábito de cada persona.",
+      "texto": "La tapa blanda hace manejables sus 192 páginas para leer en casa o llevar en el bolso. Al no figurar Kindle entre los formatos disponibles, esta edición se lee solo en papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse junto a 25 últimos veranos (Memorias) para contrastar la obra de Estela Sanchis con un título presentado como memorias. Se diferencia también de 4 Pecados capitales en la autoría, ya que aquel es de Manuel Amores Torrijos.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023",
+        "isbn-9791388477720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "531af39f2e85c660",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cc36a15f5bbbe437",
+  "origen": "meta-web"
 }

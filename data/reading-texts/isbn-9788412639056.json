@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TIERRA DE MEIGAS: Cuentos de miedo, muerte y otros menesteres, de Amparo Montejano, se dirige a lectores de terror interesados en relatos sobre el miedo y la muerte. Su planteamiento como colección de cuentos se distancia de quienes buscan una novela extensa con una única trama continuada.",
+      "texto": "Encaja con quien busca cuentos de miedo y muerte en un libro de terror de Amparo Montejano. No encaja con quien evita la muerte como tema o prefiere una novela larga con una sola trama.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "TIERRA DE MEIGAS: Cuentos de miedo, muerte y otros menesteres se presenta en tapa blanda, con 176 páginas en castellano. La edición de Numak Ediciones reúne los cuentos en un volumen físico de extensión moderada, manejable para leer fuera de casa o conservar en una colección de terror.",
+      "texto": "Está en tapa blanda, en la edición de Numak Ediciones, con 176 páginas en castellano. Ese formato facilita leer un cuento de miedo, muerte y otros menesteres cada vez, marcar el siguiente y llevar el libro de Amparo Montejano en una bolsa. No consta en Kindle ni en audiolibro, así que no hay opción de escucharlo o llevarlo en el móvil desde esta ficha.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "idioma",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Profanación: y cuentos de cebolla, también de Amparo Montejano y también de cuentos. Frente a Dioses pequeños, de la misma autora, este se anuncia expresamente con miedo y muerte en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786072683594",
+        "isbn-9786072683525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7aca62edcaa7df63",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38b559177c6901f9",
+  "origen": "meta-web"
 }

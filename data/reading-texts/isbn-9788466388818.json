@@ -4,29 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que buscan novelas donde confluyen las relaciones familiares, el romance y la ficción histórica. Sus 624 páginas responden a un interés por las historias extensas, frente a quienes prefieren relatos breves e independientes de una saga.",
+      "texto": "Encaja con quien sigue a Lucinda Riley y busca el título que lo identifica como el n.º 5, con la historia de Tiggy. No encaja con quien quiere empezar la serie ni con quien evita libros de 624 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es una edición limitada de verano publicada por Penguin Bolsillo en mayo de 2026. Presenta la historia de Tiggy en castellano, con 624 páginas y encuadernación flexible; el título la identifica como el n.º 5 de Las Siete Hermanas.",
+      "texto": "Esta edición limitada de Verano viene en libro de bolsillo de Penguin Bolsillo, con 624 páginas. Recoge la historia de Tiggy y el título lo identifica como el n.º 5 de Las Siete Hermanas. Se reconoce por esa presentación frente a otras ediciones.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo permite transportar una novela de 624 páginas sin recurrir a una encuadernación rígida. Su extensión favorece una lectura repartida en varias sesiones, tanto en casa como durante desplazamientos.",
+      "texto": "Solo está en Tapa blanda, en libro de bolsillo, más ligera para llevar un volumen de 624 páginas. Aun así, es un libro grueso para leer en casa o en trayectos largos. Quien prefiera leer en pantalla tendrá que usar el ejemplar en papel.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
@@ -35,22 +31,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y universo narrativo con La hermana sombra (edición limitada) (Las Siete Hermanas 3): La historia de Star (Campaña | Ahora por menos). Ambas pertenecen a la serie de Lucinda Riley, pero se distinguen por la hermana cuya historia ocupa el centro de cada volumen: Tiggy frente a Star.",
+      "texto": "Se acerca a El secreto de Helena (Best Seller | Ficción), también de Lucinda Riley, por la autoría. Se diferencia de La hermana perla (edición limitada) (Las Siete Hermanas): La historia de CeCe (Campaña | Ahora por menos) porque aquí la historia es la de Tiggy.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466381147",
-        "isbn-9788466396493",
         "isbn-9788466396486",
-        "isbn-9788466381178"
+        "isbn-9788466387828",
+        "isbn-9788466353809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7ba7fdd3a4453303",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

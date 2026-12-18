@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que disfrutan de las aventuras y quieren comenzar una trilogía. El título lo identifica como el n.º 1, por lo que responde menos a los intereses de quienes prefieren evitar las series narrativas.",
+      "texto": "Encaja con lectores de ciencia ficción y aventuras dispuestos a empezar una trilogía, como indica el título. No encaja con quien busque una lectura breve, porque tiene 448 páginas.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 448 páginas en tapa blanda permiten iniciar una colección física de la trilogía. Kindle resulta práctico para continuar la lectura desde distintos dispositivos, mientras que el audiolibro permite seguir la narración durante desplazamientos o tareas cotidianas.",
+      "texto": "En tapa blanda se lee en papel el inicio de la trilogía que anuncia el título, con sus 448 páginas en un tomo flexible. En Kindle se evita cargar ese grosor y se puede retomar la lectura en el móvil. El audiolibro sirve para avanzar escuchando durante paseos o desplazamientos sin mirar una pantalla.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canciones de los muertos (Las Guerras de los Estratos 1) (Nova) comparte con esta obra la participación de Brandon Sanderson en una serie escrita en colaboración, aunque con Peter Orullian en lugar de Janci Patterson. El Hombre Iluminado: Una novela del Cosmere (Nova) ofrece una alternativa del mismo escritor con autoría individual.",
+      "texto": "Se compara con El Hombre Iluminado: Una novela del Cosmere, también de Brandon Sanderson. Se diferencia porque aquí firma además Janci Patterson y el título lo sitúa al inicio de otra trilogía.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410466555",
         "isbn-9788419260123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2be653f461fc4e0f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8dd42e7181f6816c",
+  "origen": "meta-web"
 }

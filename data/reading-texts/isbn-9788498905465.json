@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes de derecho que trabajan con la actividad administrativa y su control judicial. No encaja con quien busca una introducción divulgativa a la inteligencia artificial sin enfoque jurídico.",
+      "texto": "Encaja con lectores de derecho interesados en la actividad administrativa y su control judicial. No es una lectura generalista breve: suma 649 páginas y firman Diego RODRÍGUEZ CEMBELLÍN, Alejandro HUERGO LORA y Gustavo Manuel DÍAZ GONZÁLEZ.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato adecuado para consultar sus 649 páginas y subrayar. La extensión lo hace más práctico para el despacho o el estudio que para una lectura ligera.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el enfoque jurídico práctico con Acceso a la justicia e integración digital de las personas mayores (Estudios), de Ana Isabel Blanco García, aunque este trata otro tema dentro del derecho. Frente a Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, el libro de Diego RODRÍGUEZ CEMBELLÍN, Alejandro HUERGO LORA y Gustavo Manuel DÍAZ GONZÁLEZ se centra en la IA en la actividad administrativa.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda de Portal Derecho reúne 649 páginas sobre aplicaciones prácticas de la IA en la actividad administrativa y su control judicial. Es un volumen para mesa de trabajo, consulta repetida y lectura con notas al lado, más que para llevarlo a diario en la mochila. Quien necesite buscar pasajes en pantalla debe valorar que el formato disponible es el impreso en castellano.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, comparte el ámbito jurídico. Actas de derecho industrial y derecho de autor, de Anxo Tato Plaza y Julio Costas Comesaña, se diferencia por centrarse en derecho industrial y derecho de autor.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388078644",
-        "isbn-9791370610128"
+        "isbn-9791388286506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85f49b70d3f74fde",
+  "fuente_hash": "547902d2f752555b",
   "origen": "meta-web"
 }

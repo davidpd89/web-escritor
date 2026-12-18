@@ -3,33 +3,40 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de poesía épica y tradición clásica que buscan ILÍADA Liberada (edición portátil) de Homero en castellano. Resulta menos indicada para quien prefiere prosa breve o rechaza las obras de largo aliento, con 464 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda de 464 páginas, cómoda para anotar y llevar en bolsa, y también en Kindle para leer en móvil sin cargar peso. La tapa blanda sirve para lectura prolongada y regalo, el Kindle para búsquedas rápidas y lectura en tránsito.",
+      "texto": "En tapa blanda, esta edición de 464 páginas de Clásicos Liberados facilita el manejo cotidiano y el traslado. En Kindle, el texto completo cabe en el móvil o lector electrónico sin sumar peso en la mochila.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Ilíada (Austral Singular), de Homero, esta ILÍADA Liberada (edición portátil) (Clásicos Liberados) comparte autor y poema, pero se presenta como edición portátil de Clásicos Liberados de 464 páginas en tapa blanda. Se diferencia de Estuche Ilíada & Odisea. Edición limitada con cantos decorados, de Homero, que reúne dos obras en estuche, mientras esta trae solo un título en un único volumen.",
+      "texto": "Comparte autoría y base épica con La Ilíada, de Homero, aunque esta entrega se presenta como edición portátil frente a la referencia general. También dialoga con La Odisea (edición coleccionista) (Inolvidables), de Homero, si bien allí cambia el foco del poema y el planteamiento de edición.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408322610",
-        "isbn-9788467055214"
+        "isbn-9791387521455",
+        "isbn-9788427255982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b19a61c6e50ac8f",
-  "origen": "meta-web"
+  "fuente_hash": "52202a31d032c4d4",
+  "origen": "gemini-web"
 }

@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer tanto la trayectoria vital de Maria Montessori como su obra. Su planteamiento biográfico y ensayístico responde a un interés por la figura estudiada, frente a quienes buscan exclusivamente un manual de actividades educativas.",
+      "texto": "Encaja con lectores adultos interesados en la vida y la obra de Maria Montessori, contadas por E. M. Standing. Quien busque ficción o una lectura breve encontrará aquí un recorrido biográfico de 382 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 382 páginas mediante anotaciones, subrayados y marcadores físicos. La edición Kindle facilita la búsqueda de términos dentro del texto y el transporte del volumen en un dispositivo electrónico, especialmente cuando se utiliza como lectura de consulta.",
+      "texto": "En tapa blanda se lee como un libro de consulta y relectura en casa. En Kindle, sus 382 páginas se llevan en el móvil o en un lector sin cargar con el volumen impreso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, porque ambos miran vidas con una trayectoria propia. La diferencia es que Maria Montessori: su vida y su obra se concentra en una sola persona y en su obra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5197db83b9b894b4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

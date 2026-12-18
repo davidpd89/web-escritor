@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - El Titanic (Nuevos clásicos juveniles), de Olga M. Yuste, encaja con lectores que empiezan con clásicos adaptados y con interés por la historia del Titanic. No encaja con quien busca la crónica completa para adultos, porque son 96 páginas en tapa dura de Susaeta Ediciones dentro de infantil.",
+      "texto": "Quien busque un acercamiento histórico breve al naufragio del transatlántico encaja con este volumen infantil y juvenil. Resulta menos indicado para lectores que prefieran ficción pura o un tratado exhaustivo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas aguantan el uso infantil, el transporte en mochila y la lectura compartida. Es el único formato, pensado para biblioteca de aula y para regalo que dure.",
+      "texto": "Disponible únicamente en tapa dura con 96 páginas, editado por Susaeta Ediciones. Su encuadernación soporta consultas repetidas en casa o en clase, sin edición digital ni audiolibro en el catálogo.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Susaeta - El cascanueces, de Olga M. Yuste: Susaeta - El cascanueces, de Olga M coincide la autoría, pero cambia el foco hacia lo histórico frente a la fantasía. Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat: 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat comparte la temática histórica, aunque aquí el relato se centra en un único suceso.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370340247",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7761bad4a309cf5a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

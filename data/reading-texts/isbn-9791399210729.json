@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan narrativa de misterio en castellano y prefieren dedicar varias sesiones a una misma lectura. Sus 390 páginas encajan menos con quienes buscan resolver enigmas breves o prefieren historias de corta extensión.",
+      "texto": "Encaja con lectores adultos de misterio que buscan una novela extensa, de 390 páginas, firmada por Eva Zamora Zamora. Quien busque una lectura breve o un libro infantil, pese a la mención a los niños en el título, encontrará aquí otra propuesta.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 390 páginas en un volumen físico adecuado para repartir la lectura entre casa y los desplazamientos. Su encuadernación flexible resulta práctica para quienes acostumbran a transportar el libro durante varios días.",
+      "texto": "La edición de Imágica Ediciones viene solo en tapa blanda, un formato más llevadero que la tapa dura para sostener y transportar las 390 páginas de Donde callan los niños durante varias sesiones. Encaja mejor para leer en casa o llevar en la mochila que para quien busca leer en el móvil o escuchar, porque no figura edición en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 25 días hasta Navidad por situarse ambos en el terreno del misterio y el thriller. Se diferencia en la extensión y en el reclamo: este suma 390 páginas y pone el foco en Donde callan los niños, mientras que aquel anuncia 25 días hasta Navidad en su título.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d589cba1eadb880a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0a0c356d293d2572",
+  "origen": "meta-web"
 }

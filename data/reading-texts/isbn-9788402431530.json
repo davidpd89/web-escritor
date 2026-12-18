@@ -4,22 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores que desean organizar sus libros pendientes, conservar sus impresiones y registrar sus hábitos de lectura. Encaja menos con quienes buscan una obra para leer de principio a fin, porque buena parte de su contenido requiere la participación escrita del usuario.",
+      "texto": "Encaja con quien hace journaling y quiere dejar por escrito lo que sintió con cada historia leída. No encaja con quien busca una novela para leer de principio a fin, porque gran parte del espacio está pensado para completar reseñas y notas propias.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Funciona como un diario guiado para registrar la actividad lectora a lo largo del año. Incluye 50 páginas destinadas a reseñas, además de listas, desafíos literarios, herramientas de seguimiento y espacios donde escribir impresiones personales. Las ilustraciones de Raquel West están realizadas a dos tintas.",
+      "texto": "Propone una lectura activa y a ratos, combinando 50 páginas de reseñas con retos, listas y actividades sobre libros. También incluye un reading tracker y huecos para reflexiones, así que se usa a lo largo de todo el año más que en una sola sesión.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 152 páginas y una cubierta con stamping. Su encuadernación rígida aporta protección durante el uso continuado de un diario destinado a conservar anotaciones, reseñas y registros de lectura durante el año.",
+      "texto": "Solo consta en tapa dura, con 152 páginas y un acabado a dos tintas con stamping en cubierta. Ese formato favorece escribir sobre él, guardarlo como recuerdo de lecturas y regalarlo sin que se doble con facilidad.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -28,9 +27,10 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con All Black Cuaderno (LIBRETAS ARTÖSTICAS) la función de servir como soporte para anotaciones personales. La diferencia es que este diario orienta la escritura hacia una actividad concreta mediante espacios para reseñas, seguimiento de lecturas y retos literarios.",
+      "texto": "Se acerca a All Black Cuaderno (LIBRETAS ARTÖSTICAS), de Varios autores, en su uso como cuaderno para completar. Se diferencia porque Mi diario de lecturas: Un rincón para rememorar tus historias favoritas organiza ese espacio alrededor de reseñas, retos y seguimiento de lecturas.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -40,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "921bd83065f951d2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a9d4a144eba448e1",
+  "origen": "meta-web"
 }

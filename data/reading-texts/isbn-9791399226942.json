@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Inori se dirige al público juvenil interesado en historias que combinan fantasía, relaciones amorosas y aventuras. El título lo identifica como el n.º 3, una circunstancia relevante para quienes buscan comenzar una serie desde su primer volumen o prefieren una lectura autoconclusiva.",
+      "texto": "Encaja con lectores juveniles de fantasía y romance que siguen una serie, ya que el título lo identifica como el n.º 3. Quien no haya leído los volúmenes anteriores puede preferir empezar antes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 230 páginas en castellano que permite incorporar este volumen a una colección física. La versión Kindle facilita su lectura desde dispositivos compatibles y permite transportar la obra sin ocupar espacio adicional junto al resto de los libros.",
+      "texto": "Me enamoré de la villana: ¡qué plebeya tan descarada! Vol. 3, de Inori, está en tapa blanda de Sekai Editorial y en Kindle. El papel, con 230 páginas, se hojea para volver a escenas anteriores y se coloca junto a otros volúmenes de la serie. El Kindle se lleva en el móvil, ocupa menos espacio en casa y permite leer fuera sin cargar el tomo.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Adversaria del villano, de Hannah Nicole Maehrer, por el juego con figuras de villana y villano en clave romántica. Se diferencia porque este título es de Inori y el título lo identifica como el n.º 3.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "060fe4ce026f4852",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

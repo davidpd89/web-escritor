@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción breve en castellano y quiere probar a Alejandro González Serrano. Cóndor no encaja con quien necesita una novela larga o histórica, porque es un texto de 108 páginas encuadrado en Ciencia ficción por Editorial Autografía.",
+      "texto": "Cóndor encaja con lectores de ciencia ficción que buscan una obra de extensión reducida. Sus 108 páginas permiten abordar el género mediante una lectura contenida, frente a las preferencias de quienes buscan grandes sagas especulativas o narraciones realistas ajenas a la ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 108 páginas en castellano, por lo que constituye un volumen de poco grosor que puede transportarse durante los desplazamientos cotidianos. El formato físico permite alternar sesiones breves de lectura, señalar fragmentos y conservar el ejemplar sin depender de una pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cóndor encuentra un punto de comparación dentro de la ciencia ficción en 2.350, ¡El año del contacto!, de Carlos García Barbé, y 2037 Paraíso neuronal: 92 (Sueños de tinta), de Jose Maria de Teresa Nogueras. Ambos títulos anuncian escenarios temporales concretos, mientras que Alejandro González Serrano presenta su obra con un título simbólico y una extensión de 108 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cóndor ofrece 108 páginas ligeras para leer del tirón y llevar en cualquier bolso. Solo figura Tapa blanda entre los formatos disponibles, suficiente para una lectura corta sin necesidad de edición de regalo.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560809582",
+        "isbn-9788484655800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bfef045c424418a6",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

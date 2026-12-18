@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de José Gardener encaja con lectores interesados en la espiritualidad cristiana y la tradición monástica. La conversación entre maestro y discípulo constituye su planteamiento central, distinto del enfoque que busca quien prefiere una exposición académica sobre historia religiosa.",
+      "texto": "Resulta adecuada para lectores atraídos por la espiritualidad cristiana, los diálogos formativos y los relatos breves de corte contemplativo; encaja menos con quien busca tramas de acción o divulgación técnica. Escrita por José Gardener, reúne 94 páginas en castellano. Su extensión contenida favorece una lectura reflexiva en pocas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 94 páginas, una extensión reducida que facilita su transporte y la anotación de pasajes durante la lectura. La versión Kindle permite consultar los diálogos en dispositivos electrónicos y ajustar el tamaño de la letra.",
+      "texto": "La tapa blanda de La escalera del Reino: Diálogos de un monje anciano con su discípulo, a la luz de los Padres del desierto aporta la presencia física de sus 94 páginas editadas por Jose Alfonso Garre Contreras. La edición Kindle resulta práctica para llevar los diálogos en el móvil o lector electrónico y consultarlos en cualquier momento.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Me duele España: (y no quedan aspirinas), de José Gardener, y afinidad temática religiosa con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah. Se diferencia de ambos por su forma de diálogo entre un monje anciano y su discípulo, más cercana a la tradición contemplativa que al comentario de actualidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409959181",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf8c01d6282d7f7a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

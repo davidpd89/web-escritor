@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dormida: 372 (Libros del Asteroide) encaja con lectores de Narrativa contemporánea que siguen a Honor Jones y quieren una novela de 312 páginas. No encaja con quien busca manual o ensayo, porque su edición es de Libros del Asteroide en narrativa.",
+      "texto": "Honor Jones firma Dormida: 372 para quienes buscan narrativa contemporánea en castellano sin necesidad de una extensión desmesurada. Quien prefiera ensayos, manuales o sagas largas no encontrará aquí ese enfoque. Con 312 páginas y publicación fechada el 2026-09-21, encaja como lectura seguida de una sola obra.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 312 páginas aguantan la lectura reposada y el préstamo. En Kindle, se lleva entero en el móvil y permite ajustar letra para leer por la noche.",
+      "texto": "Tapa blanda y Kindle son las dos opciones disponibles para Dormida: 372, ambas sobre un volumen de 312 páginas. El formato en tapa blanda sirve para conservar el ejemplar en estantería, mientras que Kindle facilita llevar el texto en el móvil o lector digital durante desplazamientos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte la etiqueta de Narrativa contemporánea pero con autoría distinta y enfoque diferente. Con 25 últimos veranos (Memorias), de Stephan Schäfer, coincide en la forma narrativa, aunque este último parte de un relato memorialístico y no de la ficción firmada por Honor Jones.",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, Dormida: 372 comparte el espacio de catálogo en castellano, aunque se aparta del registro confesional de memorias que anuncia el título de Schäfer. Con 4 Pecados capitales, de Manuel Amores Torrijos, coincide en la brevedad de propuesta frente a obras enciclopédicas como 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "autores"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9788412983401",
+        "isbn-9791388136023",
+        "isbn-9791388477720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef5f01ae1f09b3dc",
-  "origen": "meta-web"
+  "fuente_hash": "9de44b93a2f58b9b",
+  "origen": "gemini-web"
 }

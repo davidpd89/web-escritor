@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Youth Group, de Jordan Morris, encaja con quien busca cómic y novela gráfica de fantasía y aventuras en edición juvenil. No encaja con quien evita el formato cómic o quiere novela juvenil solo en texto, sin viñetas.",
+      "texto": "Youth Group, de Jordan Morris, apunta a lectores juveniles que disfrutan de la fantasía y las aventuras en formato de cómic y novela gráfica. No encaja con quien busca narrativa realista para adultos o texto corrido sin ilustración.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Youth Group ofrece 256 páginas en el formato propio del cómic de Hachette, más cómodo para lectura en mesa y préstamo. En Kindle permite llevar las 256 páginas en el móvil y leer sin ocupar sitio.",
+      "texto": "Sus 256 páginas en tapa blanda funcionan bien para leer en papel o regalar a seguidores del cómic. Quien prefiera leer en el móvil o ahorrar espacio en viajes tiene también la alternativa en Kindle.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Albus cambia el mundo vol.1, de Akihisa Maki, Miki Yatsubo, Youth Group comparte la adscripción a cómic y novela gráfica y fantasía juvenil, pero el título de Albus indica serie con volúmenes numerados. Con Albus cambia el mundo vol. 3, de Akihisa Maki, Miki Yatsubo, la diferencia es de punto de entrada: Youth Group es título único dentro de Hachette COMICS - JUVENIL - Fantasy.",
+      "texto": "Albus cambia el mundo vol.1, de Akihisa Maki y Miki Yatsubo, comparte el enfoque juvenil de fantasía y aventura en viñetas. Frente al tono de esa serie japonesa, Youth Group ofrece una novela gráfica de Jordan Morris de volumen único.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388055898",
         "isbn-9791388055478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05d408ee0a9d570c",
-  "origen": "meta-web"
+  "fuente_hash": "2a30309c54ae04e1",
+  "origen": "gemini-web"
 }

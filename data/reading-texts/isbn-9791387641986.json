@@ -4,35 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan relatos de terror en castellano firmados por Jon Bilbao. Esta es tu casa (IMPEDIMENTA) reúne 268 páginas en tapa blanda y no encaja con quien busque un manual, ensayo o una novela sin elementos de relatos.",
+      "texto": "Encaja con lectores adultos de relatos y narrativa contemporánea que aceptan un clima de terror en 268 páginas de Jon Bilbao. No encaja con quien busque una novela unitaria o una lectura infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Esta es tu casa (IMPEDIMENTA) reúne 268 páginas de Impedimenta y permite conservar el volumen de relatos de terror de Jon Bilbao. En Kindle, el mismo texto de 268 páginas se lleva en el móvil y permite ajustar el tamaño de letra y buscar pasajes.",
-      "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se acerca a Ahí fuera gritando (Terror), de Jordan Peele, por compartir encuadre de terror en el catálogo, y a Anatomía del miedo por reunir cuentos donde la normalidad se desmorona ante lo macabro. Esta es tu casa (IMPEDIMENTA) se diferencia por ser obra de autor único, Jon Bilbao, y no una antología de varios autores.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, Esta es tu casa se presta y se deja en la mesilla con facilidad: son 268 páginas de Jon Bilbao para leer relato a relato y marcar los que se quieran comentar. El papel también facilita hojear hacia atrás cuando un cuento remite a un clima anterior de narrativa contemporánea y terror. En Kindle se gana portabilidad para avanzar en el móvil o en un lector sin cargar el volumen, a cambio de perder el ejemplar físico para prestar.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Ahí fuera gritando (Terror), de Jordan Peele, por la etiqueta de terror visible en el título. Frente a Anatomía del miedo, de Rubin Editorial, Esta es tu casa es obra de Jon Bilbao y no una antología editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788445018347",
@@ -42,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d9a5b69e219ed58",
+  "fuente_hash": "3e524189e789d0cb",
   "origen": "meta-web"
 }

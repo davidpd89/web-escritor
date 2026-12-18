@@ -1,41 +1,39 @@
 {
   "id": "isbn-9791399142365",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jayber Crow (CHAI EDITORA) encaja con quienes buscan una obra extensa de narrativa contemporánea. Sus 512 páginas requieren mayor disponibilidad de tiempo que una lectura breve, por lo que se ajusta menos a quienes prefieren terminar un libro en pocas sesiones.",
+      "texto": "Encaja con lectores de narrativa contemporánea dispuestos a una lectura larga de 512 páginas. Quien busque un libro breve para terminar en pocos días encontrará aquí una extensión mayor.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 512 páginas, la edición en tapa blanda de Jayber Crow (CHAI EDITORA) tiene una extensión considerable. La cubierta flexible permite prescindir de la rigidez de una encuadernación dura durante sesiones prolongadas de lectura.",
+      "texto": "Se ofrece en tapa blanda, opción en papel para un volumen de 512 páginas que se lee por sesiones. No consta alternativa digital, así que conviene a quien prefiere el ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jayber Crow (CHAI EDITORA) y 1+1 Clásicos POP constituyen alternativas de narrativa contemporánea con distinta autoría. El primero corresponde a Wendell Berry, mientras que el segundo está firmado por Varios autores.",
+      "texto": "Puede ponerse junto a 25 últimos veranos (Memorias), de Stephan Schäfer, para contrastar narrativa contemporánea con un texto de memorias. Se diferencia en autoría, ya que Jayber Crow es de Wendell Berry.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387788476"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47a55431afb166cf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3dfc16df6f60d3c4",
+  "origen": "meta-web"
 }

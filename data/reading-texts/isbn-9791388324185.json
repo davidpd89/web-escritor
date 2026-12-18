@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer la historia de los romanos a través de 20 tesoros enterrados contada por Bettany Hughes. No encaja con quien busca novela, porque consta de 224 páginas y la editorial la incluye en historia, infantil y juvenil, con enfoque divulgativo.",
+      "texto": "Encaja con lectores infantiles interesados en la historia y en los romanos, a través de 20 tesoros enterrados. Sus 224 páginas piden más constancia que un álbum breve o un libro de primeras lecturas.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Había un romano en tu jardín: Una historia de los romanos a través de 20 tesoros enterrados, de Bettany Hughes, viene en tapa blanda con Atico de los Libros. Sus 224 páginas en flexible se llevan a clase o se leen en casa volviendo a cada tesoro sin un lomo rígido. Para un lector infantil, el papel permite señalar, marcar capítulos y retomar la historia por partes.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda, con 224 páginas en castellano. Con esa extensión en tapa blanda funciona bien para lectura en casa y para llevar a biblioteca o clase.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, que repasa momentos históricos diversos y no solo romanos a través de 20 tesoros. Y con Antigua Roma (Civilizaciones antiguas para niños), de DK, que describe cómo era la vida en uno de los imperios más poderosos, con enfoque más visual y general que el recorrido de Bettany Hughes por hallazgos enterrados.",
+      "texto": "Se acerca a Antigua Roma (Civilizaciones antiguas para niños) por centrarse en el mundo romano para público infantil. Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), Había un romano en tu jardín: Una historia de los romanos a través de 20 tesoros enterrados se concentra en los romanos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788427218062",
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a033dde4dd3ace9",
+  "fuente_hash": "fbe975ad126345e9",
   "origen": "meta-web"
 }

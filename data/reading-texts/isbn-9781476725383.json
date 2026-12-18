@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos que buscan una reflexión práctica sobre el perdón desde la fe cristiana. No encaja con quienes prefieren ficción, ficción fantástica o lecturas juveniles, ya que su contenido es devocional y espiritual en el sentido religioso.",
+      "texto": "Encaja con lectores adultos interesados en el perdón desde un planteamiento espiritual, como indica el título de T.D. Jakes. Sus 272 páginas lo sitúan como lectura de desarrollo personal con fondo religioso, no como novela.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro tiene 272 páginas, una extensión manejable para leerlo en una o varias sesiones. Está disponible en tapa blanda y en formato digital para dispositivos como el móvil o tablet.",
+      "texto": "En tapa blanda permite subrayar y volver a pasajes de sus 272 páginas con facilidad. En Kindle se lleva entero en el móvil para leer en ratos sueltos sin cargar el volumen.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Toma decisiones que no lamentarás (Making Great Decisions): Para alcanzar una vida sin límites, de T.D. Jakes, por compartir autor. Se diferencia en el tema, porque El poder del perdón: Perdona y serás perdonado se centra en perdonar y tiene 272 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781439138724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5053d8da64361243",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "a88bbaa6db36abeb",
+  "origen": "meta-web"
 }

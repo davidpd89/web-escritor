@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - El principito (Nuevos clásicos juveniles) está destinado a lectores infantiles interesados en la fantasía y los clásicos literarios. Su condición de adaptación lo distingue de las ediciones destinadas a quienes desean leer el texto original íntegro.",
+      "texto": "Lectores infantiles y juveniles atraídos por la fantasía encuentran aquí una versión breve de un clásico conocido. No encaja con quien busque el texto íntegro original ni con adultos que esperen un desarrollo extenso.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta adaptación en castellano cuenta con 96 páginas y una encuadernación en tapa dura. La cubierta rígida ofrece protección para conservar el volumen como regalo o incorporarlo a una colección doméstica de clásicos.",
+      "texto": "Solo se ofrece en tapa dura de Susaeta Ediciones, repartida en 96 páginas. Es una opción manejable para regalar o guardar en biblioteca infantil, sin variante de bolsillo ni lectura electrónica.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La bella durmiente, de Adaptación de Sara Torrico: La bella durmiente, de Adaptación de Sara Torrico y Pinocho, de Adaptación de Sara Torrico: Pinocho, de Adaptación de Sara Torrico, mantiene la misma autoría de adaptación y el enfoque de fantasía. Se distingue porque parte de un referente distinto al cuento tradicional europeo de hadas o marionetas.",
+      "evidencias": [
         "autores",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467729658",
+        "isbn-9788467729702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9d5dcbd4b7a16bf",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -1,35 +1,37 @@
 {
   "id": "isbn-9791387896348",
-  "familia": "no_ficcion",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Geografía. Libros V-VII (Biblioteca Clásica Gredos) de Estrabón. La editorial lo incluye en historia y consta de 432 páginas de texto clásico. No encaja con quien busque novela actual o introducción breve.",
+      "texto": "Geografía. Libros V-VII se dirige a lectores adultos interesados en la geografía histórica y en los textos de Estrabón. Sus 432 páginas reúnen los libros identificados en el título, dentro de una edición vinculada editorialmente con la historia y el ensayo. No responde a la búsqueda de una guía turística actual ni de una novela de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y Kindle. La tapa dura de Gredos, con 432 páginas, aguanta mejor la consulta y el regalo de biblioteca. En Kindle se lleva entero en el móvil para consulta y búsqueda de pasajes.",
+      "texto": "Geografía. Libros V-VII puede leerse en tapa dura o en Kindle. La edición física de Gredos reúne 432 páginas en castellano y ofrece una encuadernación rígida para conservar el volumen y consultarlo repetidamente. Kindle permite llevar la obra en un dispositivo de lectura compatible sin transportar el libro físico.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Geografía de Iberia (Ars Brevis), de Estrabón, comparte autor y materia geográfica clásica, pero Geografía. Libros V-VII se centra en los libros V-VII de la colección Gredos. Frente a Geografía II. Libros III-IV (Biblioteca Clásica Gredos), de Estrabón, ambos son de la misma Biblioteca Clásica Gredos y mismo autor, cambia el tramo de libros incluidos.",
+      "texto": "Geografía II. Libros III-IV, de Estrabón, es una comparación directa para Geografía. Libros V-VII porque ambos títulos pertenecen a la obra geográfica del mismo autor. La diferencia está en los libros identificados: uno corresponde a III-IV y el otro a V-VII. También figura Geografía de Iberia (Ars Brevis), de Estrabón, cuyo título delimita expresamente el ámbito geográfico a Iberia.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410989801",
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eacd4b0b6ac1dec",
-  "origen": "meta-web"
+  "fuente_hash": "b9c874b310400faf",
+  "origen": "copilot-web"
 }

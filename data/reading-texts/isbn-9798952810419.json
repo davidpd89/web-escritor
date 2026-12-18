@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere novela en castellano de 366 páginas que combine ciencia ficción y novela histórica según la editorial. No encaja con quien busca relato corto o infantil, por extensión y por el sello de Shanti Nilaya Editorial en tapa blanda.",
+      "texto": "Amor Lejano, de Marco Antonio Albanés Santana, reúne ciencia ficción y novela histórica en una obra de 366 páginas. Por esa combinación, puede interesar a lectores que buscan ficción con elementos históricos y especulativos. No es una elección orientada a quien busca exclusivamente narrativa histórica sin componentes de ciencia ficción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. En tapa blanda, las 366 páginas de Amor Lejano sirven para lectura continuada y préstamo; en Kindle se lleva entero en el móvil y permite buscar nombres de Marco Antonio Albanés Santana.",
+      "texto": "Las 366 páginas de Amor Lejano pueden leerse en tapa blanda o en Kindle. La primera opción permite conservar una edición física de Shanti Nilaya Editorial, mientras que Kindle facilita llevar el texto completo en un dispositivo de lectura o en el móvil. Ambas opciones corresponden a una obra en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Codex Yuso: El libro que rompe el tiempo, de Juanca Romero Hasmen, por el juego temporal que sugiere el título y la mezcla de historia y especulación. Se diferencia de El secreto de la reina, de M.ª Concepción Regueiro Digón, que aunque también está en novela histórica, no comparte la vertiente de ciencia ficción de Amor Lejano.",
+      "texto": "Codex Yuso: El libro que rompe el tiempo, de Juanca Romero Hasmen, permite comparar Amor Lejano con otra obra cuyo título introduce una cuestión temporal. Amor Lejano combina ciencia ficción y novela histórica, mientras que Codex Yuso: El libro que rompe el tiempo anuncia esa dimensión temporal desde su propio título. Son obras de distinta autoría.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409925599",
-        "isbn-9788419879738"
+        "isbn-9788409925599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "88e97086451c3176",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

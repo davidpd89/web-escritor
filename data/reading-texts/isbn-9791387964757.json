@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la narrativa que combina elementos fantásticos, históricos y de misterio. Encaja menos con quienes buscan una ficción estrictamente realista o prefieren historias alejadas de lo sobrenatural.",
+      "texto": "Treguas: 403 se dirige a lectores que buscan una obra de Helen Oyeyemi vinculada a la fantasía y al misterio. Quienes prefieran narrativa realista o tramas centradas en un único género pueden encontrar un registro distinto al habitual.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Acantilado contiene 256 páginas en castellano. Su extensión permite llevar el ejemplar durante los desplazamientos y abordar la lectura en sesiones relativamente breves, sin cargar con un volumen de gran tamaño.",
+      "texto": "Solo está disponible en tapa blanda, con 256 páginas en castellano. Es una extensión manejable para llevar en mochila o regalar en formato impreso sin alternativa electrónica ni de audio.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Una jaula salió en busca de un pájaro: Diez historias kafkianas: 2 (Tremebundas), donde Helen Oyeyemi participa junto a otros escritores. La diferencia está en la posibilidad de explorar distintas voces narrativas mediante una recopilación colectiva o centrarse en una obra firmada exclusivamente por Helen Oyeyemi.",
+      "texto": "Treguas: 403 coincide con Una jaula salió en busca de un pájaro: Diez historias kafkianas: 2 (Tremebundas), de Ali Smith, Joshua Cohen, Elif Batuman, Naomi Alderman, Tommy Orange, Helen Oyeyemi, Keith Ridgway, Yiyun Li, Leone Ross, Charlie Kaufman en la presencia de Helen Oyeyemi. Se diferencia de Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes, por su propuesta de misterio y fantasía de autora.",
       "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788412979817"
+        "isbn-9788412979817",
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "297590042a7b2190",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a9622911fbba5531",
+  "origen": "gemini-web"
 }

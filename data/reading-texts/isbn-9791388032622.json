@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388032622",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de los libros ilustrados y de las lecturas compartidas con adultos. Sus 48 páginas responden a un formato breve, alejado de las preferencias de quienes buscan novelas infantiles extensas.",
+      "texto": "Shibu es así: 55 pertenece al ámbito de la lectura infantil y tiene 48 páginas. Tess Thomas y Kamwei Fong firman esta obra publicada por Ediciones Siruela, cuya extensión permite abordarla en sesiones breves. Por su clasificación editorial, no está orientada a quien busque narrativa adulta o un ensayo extenso.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor las 48 páginas frente a la manipulación frecuente durante la lectura infantil. Es un formato pensado para conservar el ejemplar, compartirlo en familia y facilitar las sucesivas relecturas.",
+      "texto": "Shibu es así: 55 se presenta en tapa dura, con 48 páginas y edición de Ediciones Siruela. Este formato proporciona una cubierta rígida para conservar el libro y manipularlo durante las lecturas infantiles. También permite regalar un ejemplar físico sin depender de un dispositivo electrónico.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 cuentos cortos y Shibu es así: 55 pertenecen al ámbito de los libros infantiles. El primero reúne cuentos y cuenta con varios autores, mientras Shibu es así: 55 está firmado por Tess Thomas y Kamwei Fong y tiene 48 páginas. La comparación distingue una recopilación de relatos de una obra infantil presentada como título individual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ada67755a0e6f8e3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "747c7b07ef4e2448",
+  "origen": "copilot-web"
 }

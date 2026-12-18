@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ContraHistoria del mundo en 25 mitos de Fernando Díaz Villanueva encaja con quien disfruta Historia y quiere contrastar relatos muy extendidos con hechos. No encaja con quien espera una monografía de un solo periodo, porque recorre veinticinco mitos de la historia universal.",
+      "texto": "Resulta adecuado para lectores que buscan revisar tópicos habituales de la historia universal con un enfoque divulgativo; no encaja con quien prefiera narraciones de ficción o monografías académicas especializadas. Fernando Díaz Villanueva reúne 25 mitos en una edición de 288 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata veinticinco grandes mitos, desde si resistieron solo 300 en las Termópilas hasta si eran los vikingos simples saqueadores o si vivió la Edad Media sumida en oscuridad. Los aborda desmontando tópicos y rescatando hechos para devolver a sus protagonistas su dimensión.",
+      "texto": "Revisa veinticinco creencias extendidas sobre el pasado, como los espartanos en las Termópilas, los vikingos, la Edad Media o Napoleón. El enfoque parte de la divulgación histórica para contrastar esos relatos con los hechos documentados.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 288 páginas, también en Kindle y audiolibro. La tapa blanda de Harpercollins sirve para consulta y préstamo; Kindle lleva las 288 páginas en el móvil, y el audiolibro permite escuchar el recorrido por los veinticinco mitos.",
+      "texto": "Tapa blanda se adapta a una lectura pausada de 288 páginas en papel; Kindle permite llevar el ejemplar en el móvil o en un e-reader, y Audiolibro sirve para escuchar el repaso de mitos en trayectos. Harpercollins edita el título en castellano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, prioriza el desmentido de mitos amplios frente a un estudio diplomático acotado. Frente a 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, abarca un espectro cronológico y temático mucho más amplio.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cdf35887e5979325",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

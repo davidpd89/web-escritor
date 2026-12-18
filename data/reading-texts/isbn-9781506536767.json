@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo en castellano interesados en política y actualidad que siguen a Lic. Alberto Gomez. No encaja con quien busca poesía o narrativa breve, porque son 246 páginas de ensayo articulado como Libro 1 de 3.",
+      "texto": "Encaja con quien busca ensayo y política y actualidad de Lic. Alberto Gomez, en un volumen de 246 páginas cuyo título lo identifica como Libro 1 de 3. Es lectura adulta de no ficción en castellano, edición de Palibrio. No encaja con quien busca ficción infantil, novela breve o un texto cerrado sin continuación anunciada en el título.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 246 páginas de La Absurdocracia: Con: El viejo y el mal (...y no es el de Ernest Hemingway) Libro 1 de 3: Absurdoenamoramiento aguantan el subrayado. En Kindle se lleva completo para consultar y continuar con la serie.",
+      "texto": "En tapa blanda, la edición de Palibrio de 246 páginas se lee en papel, se subraya y se presta. En Kindle se lleva en el móvil o en un lector y evita cargar el volumen en trayectos. Para anotar a mano conviene el papel; para leer fuera de casa, el digital.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 99 fraudes: Así nos engañan, de Rubén Sánchez, como lectura de asunto público. Se diferencia porque este firma Lic. Alberto Gomez y su título empieza por La Absurdocracia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409929818"
       ]
     }
   ],

@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Historia sobre el origen de la nobleza de España, su antigüedad y diferencias, a partir de Asturias. Asturias Ilustrada: Origen De La Nobleza De España, Su Antigüedad, Y Diferencias: Dividida En Tres Tomos: Tomo Primero, de José Manuel Trelles Villademoros, no encaja con quien quiere novela o una introducción breve.",
+      "texto": "Responde al interés de lectores que estudian los antecedentes históricos de la nobleza y las distinciones dentro de este grupo social. Se aparta de las lecturas de ficción histórica y de los panoramas generales sobre acontecimientos políticos o militares.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el origen de la nobleza de España y sus diferencias, con Asturias como punto de partida, estructurado en tres tomos según el propio título. Se presenta como Tomo Primero y la editorial lo incluye en historia, obra de José Manuel Trelles Villademoros.",
+      "texto": "El estudio aborda la formación histórica de la nobleza, sus antecedentes y las diferencias existentes dentro de ella. El título identifica este volumen como el tomo primero de una obra distribuida en tres tomos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 536 páginas en la edición de Legare Street Press. El formato blando permite manejarlo como volumen de consulta genealógica y llevarlo sin el peso de una encuadernación rígida.",
+      "texto": "Este tomo cuenta con 536 páginas encuadernadas en tapa blanda. La cubierta flexible permite disponer de un ejemplar físico para alternar la lectura continuada con consultas puntuales sobre la historia de la nobleza.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) comparte el interés por las estructuras sociales e institucionales del pasado. El estudio de la nobleza se centra en sus orígenes y distinciones, mientras que aquel volumen aborda la documentación municipal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c3c286777690e302",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

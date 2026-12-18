@@ -4,26 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos que buscan un libro de cocina centrado en la preparación de comidas y en las propuestas de Anna Recetas Fáciles. Su temática culinaria lo diferencia de los libros dedicados exclusivamente a nutrición, dietética o estudios sobre alimentación.",
+      "texto": "Encaja con lectores adultos que buscan recetas fáciles para comer bien en casa, como anuncia el título de Anna Recetas Fáciles. Quien busque cocina infantil o un recetario de un solo ingrediente encontrará un planteamiento más general.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne en 352 páginas la propuesta de Anna Recetas Fáciles para comer bien con recetas fáciles, en una edición en castellano de Editorial Espasa. Está pensado como recetario de consulta en casa, dentro de la cocina y el tiempo libre, para quien quiere resolver comidas sin complicarse. Su extensión permite tenerlo como referencia habitual y no solo para una ocasión concreta.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece las 352 páginas en un volumen físico que puede conservarse y consultarse en la cocina. Kindle permite acceder al libro desde un dispositivo compatible y evita tener que manejar el ejemplar impreso mientras se buscan propuestas culinarias.",
+      "texto": "En tapa dura, la edición de Editorial Espasa tiene 352 páginas y aguanta mejor el uso repetido junto a la encimera, además de prestarse al regalo. En Kindle, las recetas de Anna Recetas Fáciles se consultan en el móvil o en un lector al hacer la compra o al cocinar fuera de casa. Para dejarlo fijo en la cocina encaja el papel; para llevarlo encima, el digital.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 101 recetas de pasta (SABORES), porque ambos son recetarios para cocinar en casa. Se diferencian en el alcance: Jeni Wright se centra en la pasta y Anna Recetas Fáciles plantea comer bien con recetas fáciles en general.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59ddbda8c4b4cb0f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ccad299698a3f903",
+  "origen": "meta-web"
 }

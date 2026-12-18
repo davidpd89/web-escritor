@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y en la descripción de Iberia por Estrabón. Con 152 páginas, es una edición breve de un autor clásico, no una novela histórica ni un libro infantil sobre geografía.",
+      "texto": "Encaja con lectores adultos interesados en Iberia y en la geografía de Estrabón en un volumen breve de 152 páginas. Encaja menos con quien quiera la obra completa en varios libros, porque aquí el foco es Iberia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 152 páginas forman un volumen breve para conservar junto a otros clásicos. En Kindle se lleva en el móvil y permite consultar el texto de Estrabón fuera de casa sin cargar el ejemplar.",
+      "texto": "En tapa dura, Geografía de Iberia (Ars Brevis) queda como un volumen breve de 152 páginas, cómodo para conservar, regalar y consultar sobre Iberia sin que se deteriore la cubierta. En Kindle se lleva con facilidad para leer pasajes de Estrabón fuera de casa o en un viaje. Quien lo quiera como libro de consulta en papel tiene más sentido en tapa dura; quien lo lea en desplazamientos, en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Geografía II. Libros III-IV, también de Estrabón, por compartir autor y materia geográfica. Se diferencia por el alcance que anuncia el título: Geografía de Iberia (Ars Brevis) se centra en Iberia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387896317"
       ]
     }
   ],

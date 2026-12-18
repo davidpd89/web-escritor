@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en biografías y memorias y en política y actualidad que siguen a Andrea Aldana y Khadija Amin. No encaja con quien busca ficción o un análisis académico extenso.",
+      "texto": "Exilio y palabra: 11 (Voces 5W) encaja con lectores interesados en las experiencias personales vinculadas al exilio y sus implicaciones políticas. Se dirige a quienes buscan una lectura de no ficción, más que una aventura imaginaria o una historia romántica.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Exilio y palabra: 11 (Voces 5W) tiene 146 páginas que caben en un bolso y se leen en dos tardes. Al ser el único formato listado, es el que vale para préstamo, nota al margen y lectura reposada.",
+      "texto": "Sus 146 páginas en tapa blanda permiten abordar el libro en pocas sesiones de lectura. El formato físico facilita señalar fragmentos y recuperar pasajes para reflexionar sobre las cuestiones políticas tratadas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de irme comparte con Exilio y palabra: 11 (Voces 5W) la relación entre las experiencias personales y la política. El primero se centra en la perspectiva personal de un político, mientras que el segundo reúne a dos autoras alrededor del tema del exilio.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467085044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0b3e073a8aa331f9",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

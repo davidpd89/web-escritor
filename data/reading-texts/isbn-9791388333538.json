@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de Justino Zapatero Gómez publicada por Sial Ediciones y dispone de tiempo para 334 páginas en tapa blanda. No encaja con quien quiere alejarse de la novela histórica o busca otro tipo de relato distinto al que la editorial indica para este título.",
+      "texto": "Encaja con lectores adultos de novela histórica que aceptan una extensión de 334 páginas. No encaja con quien busca un relato breve o un texto religioso de consulta, porque Justino Zapatero Gómez lo presenta como novela.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este libro consta solo como Tapa blanda, en edición de Sial Ediciones con 334 páginas. Ese formato facilita llevarlo, anotar y guardarlo sin exigir un atril, y concentra toda la lectura en papel.",
+      "texto": "La tapa blanda es la opción disponible y resulta práctica para una novela de 334 páginas que se lee en varias sesiones. Su peso contenido facilita llevarla fuera de casa frente a un volumen rígido.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 1898-El padre ausente por el interés por el pasado que sugieren ambos títulos. Se diferencia de 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja en que Santo, santo, santo es una novela de Justino Zapatero Gómez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985542",
+        "isbn-9791387643850"
       ]
     }
   ],

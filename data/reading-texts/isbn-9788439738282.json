@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El instituto Topeka (Random House) encaja con lectores de narrativa contemporánea que siguen a Ben Lerner y temas de familia y crianza en ficción. No encaja con quien busca manual práctico de crianza o novela de género con trama policial, porque es una novela de 304 páginas en tapa blanda.",
+      "texto": "Encaja con quien sigue la narrativa contemporánea de Ben Lerner y acepta una novela de 304 páginas. No es la opción de quien busque ensayo breve o poesía, aunque el autor cultive también esos terrenos.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 304 páginas de Random House se sostienen bien para lectura en casa y anotaciones. En Kindle pesa poco en el móvil y facilita retomar la lectura entre capítulos.",
+      "texto": "En tapa blanda, las 304 páginas de El instituto Topeka quedan en un volumen manejable para casa y trayectos. En Kindle se lleva en el móvil y facilita leer a ratos la narrativa de Ben Lerner sin cargar el libro. Para subrayar y prestar, el papel resulta más directo; para viajar ligero, la edición digital evita peso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Saliendo de la estación de Atocha (Random House), de Ben Lerner es del mismo autor y sello que El instituto Topeka (Random House), con tono más autoficcional y urbano frente al enfoque familiar de Topeka. El odio a la poesía: 90 (Héroes Modernos), de Ben Lerner comparte autor pero es ensayo breve, no novela de 304 páginas.",
+      "texto": "La comparación directa es Saliendo de la estación de Atocha, también de Ben Lerner. El instituto Topeka se presenta como narrativa contemporánea, mientras que El odio a la poesía: 90 (Héroes Modernos), del mismo autor, se acerca al ensayo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788439739258",
@@ -40,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f541bcc811c5f77",
+  "fuente_hash": "7cfd224444898f50",
   "origen": "meta-web"
 }

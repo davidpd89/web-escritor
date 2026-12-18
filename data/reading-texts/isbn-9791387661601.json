@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano La prehistoria en la provincia de ciudad real: 3 (Ensayo General), de Miguel Torres, un volumen de 412 páginas incluido por Serendipia Editorial en ensayo e Historia. No encaja con quien quiere una guía breve o ficción histórica, porque su enfoque es expositivo sobre un territorio concreto.",
+      "texto": "La prehistoria en la provincia de ciudad real: 3 (Ensayo General), de Miguel Torres, responde al interés por el pasado prehistórico de un territorio concreto. Sus 412 páginas apuntan a una lectura extensa sobre historia local. Quien busque una panorámica de toda la historia universal o una novela de aventuras encontrará aquí un enfoque diferente.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en Tapa blanda, con 412 páginas en la edición de Serendipia Editorial. Ese grosor en tapa blanda funciona para consulta en mesa y para subrayar, y pesa menos que la tapa dura para llevarlo a clase o a biblioteca.",
+      "texto": "Las 412 páginas de La prehistoria en la provincia de ciudad real: 3 (Ensayo General) se presentan en tapa blanda. La edición de Serendipia Editorial permite mantener el volumen en una biblioteca dedicada a historia y consultarlo por interés territorial. Su extensión favorece la lectura pausada frente al transporte cotidiano.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) comparte con La prehistoria en la provincia de ciudad real: 3 (Ensayo General) el interés por el pasado de un territorio delimitado. Miguel Torres se centra en la prehistoria provincial, mientras que el título afín identifica unas actas municipales de otra época. La diferencia principal es el periodo histórico y el tipo de materia tratada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "601a8bc54d0ccaba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

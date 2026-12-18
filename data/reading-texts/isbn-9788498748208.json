@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a aficionados al bordado que buscan patrones para personalizar labores mediante letras, cifras y motivos ornamentales. Su especialización en abecedarios lo aleja de quienes necesitan una obra centrada en otras modalidades de costura.",
+      "texto": "Encaja con personas aficionadas a las labores y al bordado a mano que buscan repertorios de letras y números con diagramas, y no encaja con quienes esperen lectura literaria. Reúne 128 páginas editadas por Editorial el Drac.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Funciona como un repertorio práctico de diseños para bordar caracteres y consultar las técnicas necesarias para reproducirlos. Reúne más de 1.000 motivos acompañados de fotografías, esquemas e indicaciones sobre materiales y puntadas, por lo que admite una consulta selectiva según cada labor.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 128 páginas que pueden consultarse junto a los materiales de bordado. El formato impreso permite mantener a la vista los diagramas y las fotografías mientras se trabaja sobre la tela.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una consulta práctica de abecedarios y números bordados a mano, acompañada de fotografías, materiales, técnicas y puntos explicados. Sus 128 páginas funcionan como catálogo de referencia para proyectos de costura.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible únicamente en tapa blanda de Editorial el Drac, práctica para abrir sobre la mesa de trabajo y revisar sus 128 páginas con diagramas. No ofrece tapa dura, Kindle ni audiolibro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Bloc de Crucigramas 20 y Bloc de Sudokus 12 (\"Desafío\") su orientación hacia actividades de ocio que requieren participación activa. A diferencia de los pasatiempos de resolución, este volumen proporciona modelos gráficos para reproducir diseños mediante una labor textil.",
+      "texto": "En comparación con Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores: Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores., comparte la firma de Varios autores y el uso de pasatiempos o ejercicios, pero aquí el contenido gira en torno a diagramas de bordado. Con Bloc de Crucigramas 20, de Varios autores: Bloc de Crucigramas 20, de Varios autores. se diferencia por ofrecer un repertorio visual de letras y números en lugar de cuadrículas de palabras.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789493361928",
-        "isbn-9789493482067"
+        "isbn-9789493361850",
+        "isbn-9789493361928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be63f0020f513d25",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Arte y diseño que buscan conversaciones con coleccionistas; Los guardianes del arte.: Conversaciones con grandes coleccionistas. (Libros de autor) es de Dani Levinas. No encaja con quien busca novela o infantil, porque la editorial lo incluye en arte y diseño.",
+      "texto": "Encaja con quien busca conversaciones con grandes coleccionistas reunidas por Dani Levinas. Quien prefiera ficción o una lectura de arte sin entrevistas encontrará aquí otro tipo de libro, de 176 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 176 páginas que se leen en ratos cortos y se subrayan con comodidad. La edición de La Fábrica Editorial en tapa blanda facilita llevarlo a exposiciones y consultas.",
+      "texto": "La edición de La Fábrica Editorial es en tapa blanda y suma 176 páginas de conversaciones con grandes coleccionistas, un grosor cómodo para leer por partes y volver a una entrevista concreta. Al no constar otra presentación entre los formatos disponibles, quien lo quiera para regalar o para consultar en papel tiene esta misma edición como referencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 fotografías que remueven la conciencia por el interés visual, aunque aquel reúne fotografías y este conversaciones con coleccionistas. También difiere de 100 historias breves sobre diseño, centrado en diseño frente al coleccionismo de arte.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],

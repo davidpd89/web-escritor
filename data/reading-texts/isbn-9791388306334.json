@@ -1,44 +1,43 @@
 {
   "id": "isbn-9791388306334",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la fantasía y en las historias de carácter imaginativo. La editorial la sitúa en el ámbito infantil, mientras que su adscripción a la fantasía la distingue de los libros centrados en experiencias cotidianas o contenidos formativos.",
+      "texto": "Pensado para lectores de público infantil y juvenil que disfrutan con relatos de fantasía de largo aliento, pues alcanza las 336 páginas. No encaja con quien busca libros muy cortos de iniciación o textos informativos sin ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 336 páginas en un volumen físico para quienes prefieren leer en papel y conservar el libro en la estantería. La edición Kindle permite llevar el texto completo en un dispositivo electrónico, una alternativa para leer sin transportar el ejemplar físico.",
+      "texto": "La canción del saltamontes se ofrece en tapa blanda y en Kindle. La tapa blanda de Nórdica Libros funciona bien para tener el ejemplar en papel o regalar, mientras que la versión Kindle permite llevar sus 336 páginas en el móvil o en un lector electrónico.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, comparte con este libro su orientación hacia el público infantil y la temática fantástica. Aquel título vincula la fantasía con el baile, mientras que el libro de Julia Kahrs pertenece a la colección Nórdica Infantil y tiene 336 páginas.",
+      "texto": "Se acerca a Abril Abremundos 1 - El bosque susurrador, de Mar Benegas, por combinar fantasía y público infantil, aunque aquella se presenta como una serie middle grade con humor y aventuras. Frente a 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn), de Sophie Escabasse, que apuesta por el cómic de magia, La canción del saltamontes, de Julia Kahrs, es una novela en prosa de 336 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410558595"
+        "isbn-9788468382968",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bff07688f2f7087f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b8da3fd75fa77470",
+  "origen": "gemini-web"
 }

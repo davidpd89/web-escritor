@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que desean acercarse a Arthur Rimbaud mediante una traducción acompañada de materiales de contextualización. Su naturaleza poética responde a intereses distintos de los de quien busca una novela con una trama convencional.",
+      "texto": "Encaja con lectores adultos de poesía clásica europea que buscan un texto acompañado de prólogo y notas para contextualizar la obra. Quien prefiera una antología extensa o una edición bilingüe tiene otras opciones del mismo autor en formato más amplio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,42 +13,42 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición es la participación de Pedro Gandía como traductor, prologuista y responsable de las notas. Averso Poesía publica el volumen en junio de 2026, con 136 páginas en castellano y encuadernación en tapa blanda.",
+      "texto": "Reúne Una estación en el infierno con traducción, prólogo y notas de Pedro Gandía en un volumen de 136 páginas publicado por Averso Poesía. Es una edición en castellano en tapa blanda, con fecha de publicación editorial del 18 de junio de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "formato_edicion"
+        "formato_edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y sus 136 páginas permiten manejar el volumen durante lecturas pausadas o sucesivas relecturas. El soporte físico facilita alternar el texto poético con las notas de Pedro Gandía y marcar los pasajes que se quieran consultar de nuevo.",
+      "texto": "La edición se ofrece únicamente en tapa blanda, adecuada para transportar sus 136 páginas con comodidad en el bolso o la mochila. Es un volumen breve de Averso Poesía pensado para una lectura directa y manejable en cualquier momento.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la poesía con 100 poemas para matar el tiempo, de Manuel Vivanco. La diferencia está en la propuesta editorial: frente a un volumen identificado por su conjunto de poemas, la obra de Arthur Rimbaud incorpora una traducción, un prólogo y notas a cargo de Pedro Gandía.",
+      "texto": "Comparte autoría con Obra reunida: Edición bilingüe de Miguel Casado (POESÍA), de Arthur Rimbaud, aunque esta se centra en un solo título en 136 páginas traducidas por Pedro Gandía. Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, ofrece una obra clásica con aparato crítico de prólogo y notas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9791387605773",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b2c7c3c88ab992f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "70d3a9be2f1d9984",
+  "origen": "gemini-web"
 }

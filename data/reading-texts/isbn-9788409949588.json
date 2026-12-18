@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia local centrada en Villanueva de la Jara y en la figura de Fray Andrés de la Madre de Dios, carmelita e historiador. Origen y formación de Villanueva de la Jara: Fray Andrés de la Madre de Dios, carmelita e historiador, de Ignacio de la Rosa Ferrer, con 191 páginas en tapa blanda, no encaja con quien busque novela o una visión general sin foco conventual.",
+      "texto": "Encaja con lectores adultos interesados en el origen y la formación de Villanueva de la Jara y en Fray Andrés de la Madre de Dios como carmelita e historiador. Quien busque una novela histórica o una lectura general sin foco local encontrará un alcance más concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 191 páginas que facilitan la consulta y el subrayado. Al ser la única edición de Ignacio de la Rosa Ferrer, no hay versión en Kindle o audiolibro para este título.",
+      "texto": "La única opción es la tapa blanda de Ignacio de la Rosa Ferrer, con 191 páginas sobre el origen y la formación de Villanueva de la Jara. Al ser papel, permite marcar pasajes sobre Fray Andrés de la Madre de Dios, volver a un capítulo concreto y prestarlo a otra persona interesada en la historia local. No hay edición para leer en el móvil, así que la lectura queda ligada al ejemplar físico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 100 años de Pulgarcito: La revista donde empezó todo por su interés por reconstruir un pasado concreto. La diferencia está en el objeto: aquí el centro es Villanueva de la Jara y Fray Andrés de la Madre de Dios, no una revista.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

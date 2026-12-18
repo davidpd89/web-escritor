@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788412496604",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un curso de formación técnica sobre hidrógeno verde con ejercicios prácticos resueltos de Antonio Madrid Vicente. No encaja si busca divulgación general sobre energía sin trabajo práctico, porque El hidrógeno verde. Manual técnico: Curso de formación con ejercicios prácticos resueltos (SIN COLECCION) es un manual de 202 páginas.",
+      "texto": "Encaja con quien busca formación técnica sobre hidrógeno verde, con ejercicios prácticos resueltos, en 202 páginas de Antonio Madrid Vicente. No encaja con quien busca divulgación general sin ejercicios.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo Tapa blanda, con 202 páginas en edición de Antonio Madrid Vicente, Editor. Ese formato facilita subrayar esquemas y resolver ejercicios en papel, sin versión Kindle ni audiolibro.",
+      "texto": "Solo consta en tapa blanda, en la edición de Antonio Madrid Vicente, Editor de 2022-01-10, con 202 páginas en castellano. En papel facilita consultar el manual técnico sobre hidrógeno verde y trabajar sobre los ejercicios prácticos resueltos que anuncia el título, marcando páginas o volviendo a un ejercicio. No constan Kindle ni audiolibro, así que no sirve para estudiar en el móvil ni para escuchar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Carpintería de PVC: Con ejercicios prácticos resueltos (SIN COLECCION), también de Antonio Madrid Vicente, por el mismo planteamiento de curso con ejercicios. Se diferencia en la materia: hidrógeno verde frente a carpintería de PVC.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412643350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca6033b2248cb1c6",
+  "fuente_hash": "a252b0db8e87decd",
   "origen": "meta-web"
 }

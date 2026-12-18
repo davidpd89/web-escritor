@@ -4,43 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a docentes y estudiantes que trabajan las destrezas necesarias para traducir del alemán al español. Su orientación metodológica encaja menos con quienes buscan aprender vocabulario cotidiano sin abordar técnicas de traducción.",
+      "texto": "Está dirigida a docentes que preparan actividades para desarrollar destrezas básicas de traducción del alemán al español. Encaja menos con quienes buscan aprender alemán de manera general o practicar la traducción sin centrarse en su enseñanza.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Funciona como material de apoyo para organizar el aprendizaje de la traducción. Explica cómo desarrollar las actividades, plantea soluciones y reúne recursos destinados a consolidar una metodología de trabajo profesional.",
+      "texto": "Propone una lectura de carácter didáctico centrada en la organización de la enseñanza de la traducción. Su contenido aborda la planificación de las unidades de trabajo y complementa el material destinado al aprendizaje activo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Este volumen de 96 páginas corresponde a la guía didáctica que acompaña al manual de cuarta edición. Incluye orientaciones para organizar las unidades, resolver ejercicios y consultar bibliografía especializada.",
+      "texto": "Esta cuarta edición de la guía didáctica reúne 96 páginas en castellano y pertenece a Publicacions de la Universitat Jaume I. Se publicó en tapa blanda el 2 de noviembre de 2026 y se identifica mediante el ISBN 9791387886929.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "editorial",
+        "formato_edicion",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 96 páginas en un volumen manejable para llevar a clase o consultar durante la preparación de actividades. Su presentación física permite mantener abiertas las orientaciones mientras se trabaja con el manual complementario.",
+      "texto": "La edición en tapa blanda permite consultar sus 96 páginas durante la preparación de las clases. Su extensión facilita el transporte junto al material principal de aprendizaje y la incorporación de anotaciones durante la planificación docente.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Su complemento directo es Traducción alemán-español. Aprendizaje activo de destrezas básicas (4ª ed.): 2 (Universitas), también de Silvia Gamero Pérez. Ambos títulos trabajan la adquisición de destrezas de traducción, pero la guía didáctica se ocupa específicamente de organizar su enseñanza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387886912"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cc58028b27443db",
+  "fuente_hash": "749cefbdee7f624a",
   "origen": "chatgpt-web"
 }

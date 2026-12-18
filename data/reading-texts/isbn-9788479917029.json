@@ -1,37 +1,43 @@
 {
   "id": "isbn-9788479917029",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes, estudiantes y profesionales interesados en deporte, educación y sociedad que busquen perspectivas e investigaciones actuales. Con 346 páginas y cuatro autorías académicas, pide lectura atenta; no encaja con quien busque manual de entrenamiento o anecdotario de competición.",
+      "texto": "Orienta a estudiantes, docentes y lectores de manuales y formación interesados en la relación entre deporte, educación y sociedad. Quien busque ficción o divulgación ligera puede encontrar densas sus 346 páginas. Lo firman Reyna Guadalupe Euán Ramírez, María del Pilar Jiménez Martínez, Carmen Peinado García y Francisco Soriano Nicolás.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda deporte, educación y sociedad desde perspectivas, investigaciones y desafíos contemporáneos, como indica Deporte, educación y sociedad: perspectivas, investigaciones y desafíos contemporáneos. El tratamiento se encuadra en ensayo y ocio y aficiones, con enfoque analítico y colectivo de Reyna Guadalupe Euán Ramírez, María del Pilar Jiménez Martínez, Carmen Peinado García y Francisco Soriano Nicolás.",
+      "modulo": "que_formato_elegir",
+      "texto": "Disponible en tapa blanda por Editorial Universitas, un formato funcional para subrayar, estudiar o consultar en clase. Sus 346 páginas piden un espacio de lectura estable más que el bolsillo. Carece de tapa dura, Kindle y audiolibro.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 346 páginas, formato habitual para subrayar y llevar a clase o a reuniones. Al no haber Kindle ni audiolibro, la consulta se hace sobre papel.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, Deporte, educación y sociedad: perspectivas, investigaciones y desafíos contemporáneos comparte el vínculo con el ámbito educativo, pero reúne a cuatro autores y alcanza 346 páginas. Con Anatomía funcional basada en la biomecánica para amantes del movimiento, de Blanca Romero Moraleda, se separa del enfoque anatómico específico hacia una perspectiva social.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399267525",
+        "isbn-9788418655616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc412fa45d72cc02",
-  "origen": "meta-web"
+  "fuente_hash": "d0da16db5bbdb660",
+  "origen": "gemini-web"
 }

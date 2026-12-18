@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Colleen Hoover y busca una historia de amor con intriga, en una novela de 384 páginas. Quien busque una novela histórica o un thriller policial sin trama romántica no es su lector.",
+      "texto": "Encaja con lectores de romance con elementos de fantasía y misterio, en una novela de 384 páginas de Colleen Hoover. Quien busque romance sin componente fantástico puede preferir otra obra de la autora.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas sirven para una lectura tranquila en casa y para prestarlo después. En Kindle se lleva entero en el móvil, y el audiolibro permite seguir la historia sin tener las manos ocupadas.",
+      "texto": "La tapa blanda sirve para leer en papel sus 384 páginas y el Kindle para llevarlas en el móvil. El audiolibro permite escucharla sin mirar la pantalla, en desplazamientos o tareas domésticas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Verity. La sombra de un engaño, de Colleen Hoover, se presenta como thriller psicológico, frente al componente de fantasía y romance de Layla: Por la autora de Romper el círculo. Hopeless. Tocando el cielo: Por la autora de Romper el círculo: 1 comparte autora y referencia en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408333517",
+        "isbn-9788408325475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ee959acaab6710e",
+  "fuente_hash": "65cf0ed12aa964df",
   "origen": "meta-web"
 }

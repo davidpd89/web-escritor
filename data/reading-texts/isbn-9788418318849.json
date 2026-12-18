@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a Anna Ortiz y buscan biografías y memorias ligadas a familia y crianza en formato breve. No encaja con quien espere una novela de fantasía o un manual técnico, ya que es un relato personal.",
+      "texto": "Encaja con lectores de biografías y memorias de Anna Ortiz que busquen un relato personal breve, porque Mi luz (Lo más visto) suma 192 páginas. La edición en tapa dura de Montena apunta a lectura pausada y a conservar el ejemplar. No encaja con quien busque ficción o una biografía extensa de consulta.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Mi luz (Lo más visto) presenta 192 páginas de Montena con cubierta resistente, más adecuada para conservar y regalar. Al estar solo en Tapa dura entre los formatos disponibles, no hay versión en tapa blanda ni en formato digital en esta ficha.",
-      "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, Mi luz (Lo más visto) protege sus 192 páginas de Montena en un volumen rígido apto para regalo y relectura. El formato físico breve se deja en mesilla, se presta con cuidado o se guarda sin que la cubierta se doble. Quien lo quiera en pantalla no tiene esa opción entre los formatos ofrecidos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1 de 700. Mi historia, de Rocío Ortega López, por el relato personal que anuncian ambos títulos. Se diferencia porque Mi luz (Lo más visto) lo firma Anna Ortiz frente a aquella otra autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388202933"
       ]
     }
   ],

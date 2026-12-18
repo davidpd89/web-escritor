@@ -1,19 +1,20 @@
 {
   "id": "isbn-9791387925864",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita consultar el texto de la Ley de enjuiciamiento criminal en su 15ª edición, con el respaldo de Lefebvre-El Derecho. No encaja con quien busca una novela o una introducción divulgativa al derecho, porque se trata de un Código Básico.",
+      "texto": "Ley de enjuiciamiento criminal 15ª edc.: Código Básico, de Lefebvre-El Derecho, es para lectores adultos que necesitan consultar derecho procesal penal en un código básico. No encaja como lectura general ni como novela: son 536 páginas de consulta jurídica.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultarlo en el despacho o llevarlo a clase. Sus 536 páginas lo hacen un volumen de consulta completo sin la rigidez de la tapa dura.",
+      "texto": "Solo consta en tapa blanda, más ligera que una edición rígida para llevarla a clase, despacho o juzgado. Sus 536 páginas siguen exigiendo espacio en la bolsa y un apoyo firme al consultar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -21,20 +22,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Claves Prácticas Herencias sin fronteras. Jurisprudencia europea sobre el Reglamento de Sucesiones, del mismo autor, porque ambos son obras jurídicas de Lefebvre-El Derecho. Se diferencia de Crisis financieras, cambio social y derecho de sociedades, también de Lefebvre-El Derecho, porque esta última se centra en sociedades y no en el proceso penal.",
+      "texto": "Se diferencia de Código Penal Comentado 13ª edición: Colección Tribunal Supremo, de Lefebvre-El Derecho, porque este título se centra en enjuiciamiento criminal y aquel anuncia un código penal comentado. Código Civil Comentado 13ª EDICIÓN: Colección Tribunal Supremo, de Lefebvre-El Derecho, cambia el ámbito al civil.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388366277",
-        "isbn-9791388366109"
+        "isbn-9791388366000",
+        "isbn-9791387925437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a293c6316b4d536",
+  "fuente_hash": "5d38cc055e6c5e41",
   "origen": "meta-web"
 }

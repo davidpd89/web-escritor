@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de libros de historia centrados en figuras terribles de dioses, demonios y reyes, como propone Rannel Báez. Quien no busque un volumen de historia con esa temática de 666: Los 6 dioses, los 6 demonios y los 6 reyes más terribles del mundo encontrará otras lecturas más afines.",
+      "texto": "Encaja con lectores adultos interesados en historia y en figuras presentadas como terribles, en 368 páginas de Rannel Báez. Quien busque una novela o un libro infantil breve encontrará aquí un planteamiento distinto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, formato en el que sus 368 páginas ofrecen lectura seguida y manejo cómodo para consulta. Al ser la edición de La Portela Editorial en tapa blanda, resulta práctico para anotar y guardar en estantería.",
+      "texto": "Se ofrece en tapa blanda, manejable para leer en casa o llevar encima pese a sus 368 páginas. Para conservarlo o regalarlo, la cubierta flexible es menos resistente que una rígida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, por su enfoque histórico. Se diferencia en el asunto: aquí el título anuncia dioses, demonios y reyes, frente a una revista en aquel otro libro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

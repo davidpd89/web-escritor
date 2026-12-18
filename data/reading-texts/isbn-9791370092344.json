@@ -4,18 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que buscan una obra de Sally Carson centrada en 1934. Sus 368 páginas piden una lectura continuada, así que deja fuera a quien prefiera textos breves o historias ambientadas en la actualidad.",
+      "texto": "Encaja con quienes buscan novela histórica de 368 páginas editada por Alianza Editorial en castellano. No es la opción más directa para quien prefiera ensayos breves o lecturas centradas en otros géneros fuera de la ficción histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "afines_catalogo"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda ofrece un volumen físico de 368 páginas de Alianza Editorial, práctico para anotar o conservar en estantería. En Kindle facilita la lectura digital en el móvil o en lector electrónico sin cargar con el ejemplar impreso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La cruz torcida, también de Sally Carson, porque ambas remiten al mismo momento de 1934. Frente a 1898-El padre ausente, de Alfonso De Sas, cambia la autoría y el año que marca el título, de 1898 a 1934.",
+      "texto": "Comparte autora con La cruz torcida, de Sally Carson, a la que el catálogo vincula como referencia cercana en el tiempo histórico de su trama. Se diferencia de 1898-El padre ausente, de Alfonso De Sas, en la autoría y en el episodio histórico que toma como punto de partida.",
       "evidencias": [
         "autores",
         "afines_catalogo"
@@ -28,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5111763f5ac2a76",
-  "origen": "meta-web"
+  "fuente_hash": "78bc7c9d152f099a",
+  "origen": "gemini-web"
 }

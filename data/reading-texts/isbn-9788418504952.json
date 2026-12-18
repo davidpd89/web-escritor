@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos y narrativa contemporánea que prefieren formatos breves de 160 páginas en castellano. No encaja con quien busca novela extensa, porque Los expatriados: 112 (Candaya Narrativa) de Miguel Serrano Larraz se presenta como libro corto de la colección Candaya Narrativa.",
+      "texto": "Los expatriados: 112 interesa a quien busca relatos y narrativa contemporánea en castellano publicados por Candaya, en un volumen breve de 160 páginas. No es la opción para quien prefiere novelas extensas o ensayo de no ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 160 páginas de la edición de Candaya. Ese volumen ligero facilita llevarlo en el bolso y leerlo en trayectos cortos.",
+      "texto": "Disponible únicamente en tapa blanda de Candaya, sus 160 páginas conforman un ejemplar ligero para leer en papel o llevar en el bolso o la mochila. Quien prefiera lectura en pantalla o escucha en audio tendrá que optar por otro título, ya que no cuenta con esas versiones.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede contrastar con 30 relatos de amor y 1 poema desesperado porque ambos son colecciones de relatos breves en castellano, aunque Los expatriados: 112 (Candaya Narrativa) es de Miguel Serrano Larraz y con otro enfoque temático. Frente a 24 historias para enamorarte en navidad: Relatos navideños, comparte formato de antología corta, pero difiere en marco temporal y autoría.",
+      "texto": "Frente a 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, o 29 minutos y medio, de Ana Francés De Velasco, Los expatriados: 112 comparte el espacio de los relatos breves en castellano. Se diferencia por la firma de Miguel Serrano Larraz y por la línea de narrativa contemporánea de Candaya frente a los enfoques románticos o poéticos de otros títulos del listado.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "sinopsis_editorial",
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9788409929177",
+        "isbn-9788412445268",
         "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42e8ba34746071a1",
-  "origen": "meta-web"
+  "fuente_hash": "d9f93f5dee394acc",
+  "origen": "gemini-web"
 }

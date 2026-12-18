@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ética y en el cuidado desde la reflexión filosófica. Quien busque una novela o un manual de instrucciones prácticas no encontrará aquí ese tipo de texto.",
+      "texto": "Guia comares de etica del cuidado se dirige a lectores interesados en la filosofía moral y en el cuidado como cuestión ética. Su enfoque ensayístico responde a intereses distintos de los de quien busca una narración de ficción o un manual de cuidados sanitarios.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato práctico para subrayar y consultar durante la lectura. Sus 199 páginas lo hacen manejable para leer por capítulos y volver sobre las ideas.",
+      "texto": "La edición en tapa blanda permite consultar y anotar sus 199 páginas durante la lectura. Por su extensión, resulta manejable para alternar el estudio individual con sesiones de lectura fuera de casa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guia comares de etica del cuidado comparte con Construir un enemigo. Discursos e imaginarios sociales de legitimación de la violencia (Plural) el interés por cuestiones éticas y la participación de Agustín Domingo Moratalla. El primero aborda la ética del cuidado, mientras que el segundo centra su atención en los mecanismos sociales de legitimación de la violencia y reúne a varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370384289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c44ec9836e3435b2",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

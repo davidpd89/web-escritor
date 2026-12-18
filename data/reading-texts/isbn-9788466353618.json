@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conversaciones entre amigos, de Sally Rooney, encaja con quien busca narrativa contemporánea centrada en relaciones personales. No encaja con quien espera misterio, fantasía o aventuras como eje.",
+      "texto": "Encaja con quien busca narrativa contemporánea de Sally Rooney en una novela de 336 páginas. No encaja con quien prefiere ensayo o historia, aunque el título ponga las conversaciones en primer plano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con sus 336 páginas, en Tapa blanda resulta manejable para llevar y subrayar; ocupa poco en la mochila. En Kindle, esas mismas 336 páginas se llevan completas en el móvil para leer a ratos.",
+      "texto": "En tapa blanda se lee como libro de bolsillo y se presta o se guarda en papel. En Kindle, las 336 páginas se llevan en el móvil o en el lector sin cargar el ejemplar.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación directa es Gente normal (edición limitada · Verano) (Campaña | Ahora por menos), de la misma autora, Sally Rooney. Se diferencia en el título y en la edición, pero comparte autoría y terreno de narrativa contemporánea.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466388801"
       ]
     }
   ],

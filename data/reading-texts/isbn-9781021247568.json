@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021247568",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en la conducta moral desde una perspectiva religiosa. La obra trata la virtud y el cumplimiento de los mandamientos divinos, de modo que no se dirige a quienes buscan una explicación histórica de las creencias religiosas.",
+      "texto": "Encaja con lectores adultos interesados en una exhortación a la virtud y a la guarda de los mandamientos divinos. No encaja con quien busca un texto breve o una lectura sin orientación moral religiosa.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press consta de 546 páginas en tapa blanda y está publicada en castellano. Su extensión permite una lectura repartida en varias sesiones y el formato impreso facilita señalar fragmentos para consultas posteriores.",
+      "texto": "La Tapa blanda suma 546 páginas de exhortación a la virtud y a la guarda de los mandamientos divinos. Ese grosor lo convierte en lectura por partes, con marcas para retomar un consejo sin empezar de nuevo. Conviene leerlo apoyado en casa; para llevarlo a diario resultará voluminoso.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley dentro de la lectura religiosa. La diferencia está en el planteamiento: este se anuncia como guía y exhortación a la virtud.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c2968955db659ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f4dc438a436092ce",
+  "origen": "meta-web"
 }

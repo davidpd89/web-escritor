@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arzan Cuernoscuro (Valkiria), de Nacho Ruiz Hens, encaja con lectores interesados en fantasía, aventuras y relatos. Sus 566 páginas corresponden a una obra extensa, por lo que se aleja de quien busca una lectura breve o centrada exclusivamente en situaciones realistas.",
+      "texto": "Encaja con lectores de fantasía y aventuras que aceptan una novela extensa, de 566 páginas. Quien busque una lectura breve o relatos sueltos encontrará aquí un único título de Nacho Ruiz Hens, Arzan Cuernoscuro (Valkiria).",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arzan Cuernoscuro (Valkiria) se presenta en tapa blanda, con 566 páginas en castellano. La edición de Valhalla Ediciones reúne la lectura en un volumen físico que puede llevarse de un lugar a otro, aunque su extensión conviene tenerla en cuenta para el transporte y el espacio en la estantería.",
+      "texto": "La edición disponible es en tapa blanda, con 566 páginas. Es el formato a elegir para leerla en papel y guardarla en casa, ya que no figura otra opción entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con El guardián de Chamberí: Relatos de terror y misterio, donde también figura Nacho Ruiz Hens entre varios autores. La diferencia es clara: aquel reúne relatos de terror y misterio, mientras que Arzan Cuernoscuro (Valkiria) se presenta como fantasía y aventuras de un solo autor.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8962eab9fece1160",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf93a4a3b44c4343",
+  "origen": "meta-web"
 }

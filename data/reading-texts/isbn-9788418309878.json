@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en cuestionar los modelos de amor romántico y su relación con el sufrimiento de las mujeres. Por su temática reflexiva y su clasificación como cómic y novela gráfica, se aparta de las historias románticas centradas en desarrollar una relación sentimental ficticia.",
+      "texto": "Pensado para público juvenil y adulto interesado en el cómic y en el ensayo gráfico sobre el amor romántico. No encaja con quien busque una novela de ficción convencional ni un libro sin componente visual.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el sufrimiento asociado al amor y la transformación del mito romántico desde una perspectiva centrada en las mujeres. Su planteamiento se sitúa en la reflexión sobre las ideas del amor, dentro de una obra clasificada como cómic y novela gráfica.",
+      "texto": "Ada Alonso, Coral Herrera Gómez y Alicia Palmer abordan el mito romántico desde un enfoque crítico y en formato de cómic y novela gráfica. El título propone transformar esa idea del amor para quienes buscan reflexionar sobre las relaciones de pareja.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta obra de 136 páginas publicada por Ponent MON Comics. Permite conservar y consultar físicamente un libro clasificado como cómic y novela gráfica, cuyo tema central es la transformación del mito romántico.",
+      "texto": "La edición de Ponent MON Comics se publica únicamente en Tapa blanda, con 136 páginas en castellano. Ese volumen contenido facilita llevarlo en mochila y leerlo en papel para seguir las páginas ilustradas sin depender de pantalla. No cuenta con edición digital ni audiolibro entre las opciones disponibles, por lo que conviene si se busca ejemplar físico para consulta o regalo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "categorias",
-        "titulo"
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima en propósito divulgativo a Asexualidad: Una guía fácil y rápida: 69 (La pasión de Mary Read), de Molly Muldoon, Will Hernandez, aunque Mujeres que ya no sufren por amor: Transformando el mito romántico se centra en el amor romántico. Frente a El secreto de la fuerza sobrehumana, de Alison Bechdel, esta obra está firmada por tres autoras y pone el foco en los mitos amorosos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419323835",
+        "isbn-9788418052125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45d1f23deab41dd6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9381af469e5e95cb",
+  "origen": "gemini-web"
 }

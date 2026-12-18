@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue obra de arquitectura contemporánea y quiere ver proyectos de 6a architects entre 2018 y 2026. No es para quien busca novela con personajes, porque 6a architects 2018-2026: una puntada en el tiempo / a stitch in time: 236 (EL CROQUIS) reúne 304 páginas sobre arte y diseño.",
+      "texto": "Encaja con quien sigue la arquitectura y busca un volumen de 304 páginas sobre el periodo 2018-2026 que indica el título. No encaja con quien busque narrativa o una introducción breve al diseño.",
       "evidencias": [
         "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda. Con 304 páginas, es un volumen para mesa de trabajo, donde se aprecian mejor planos y fotos.",
+      "texto": "La tapa blanda permite hojear las 304 páginas sobre una mesa y abrir el volumen de arquitectura sin la rigidez de una tapa dura. Al abarcar el periodo 2018-2026 que indica el título, se consulta más por partes que en una lectura seguida, y el papel flexible ayuda a pasar de una sección a otra. Para guardarlo entre otros volúmenes de arte y diseño, conviene proteger las esquinas al transportarlo.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias breves sobre diseño comparte el interés por el diseño, pero su título anuncia historias breves. Frente a eso, 6a architects 2018-2026: una puntada en el tiempo / a stitch in time: 236 se centra en un estudio y un periodo concretos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19648610624a608c",
+  "fuente_hash": "1d4401b9883045c1",
   "origen": "meta-web"
 }

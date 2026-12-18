@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Novela histórica que siguen a Bibiana Candia en relatos de largo aliento. No encaja con quien busca infantil o aventuras ligeras, por el encuadre y las 328 páginas.",
+      "texto": "Encaja con lectores de ficción histórica interesados en historias de carácter trágico. Su planteamiento se aleja de las preferencias de quienes buscan principalmente comedia o lecturas de entretenimiento desenfadado.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, formato que aligera las 328 páginas de Lar: Una tragedia (Hispánica) para llevar en bolso y subrayar. La edición de Alfaguara en tapa blanda facilita la lectura seguida sin el peso de la tapa dura.",
+      "texto": "La edición en tapa blanda de Alfaguara contiene 328 páginas. Este formato permite leer en papel, utilizar marcadores físicos y conservar el ejemplar en una biblioteca personal sin el peso adicional de una encuadernación rígida.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) comparte con Lar: Una tragedia (Hispánica) el interés por la ficción de carácter histórico. La diferencia está en la forma de contar la historia: la obra de Bibiana Candia es una novela, mientras que el otro título emplea el lenguaje del cómic.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d7a0649f1fc9dbf",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

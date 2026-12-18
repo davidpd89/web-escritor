@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro vacío / Los años falsos (SIN COLECCION), de Josefina Vicens, encaja con lectores interesados en la narrativa contemporánea y juvenil. Sus 308 páginas ofrecen una extensión mayor que la de una lectura breve, por lo que se aleja de quienes buscan libros de pocas páginas.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan un volumen de 308 páginas con dos títulos reunidos. Quien busque una sola novela breve o lectura juvenil encontrará aquí otro planteamiento.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El libro vacío / Los años falsos (SIN COLECCION) contiene 308 páginas en castellano. Su cubierta flexible permite transportarlo en una mochila o bolso sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "La edición de Editorial Tránsito en tapa blanda reúne El libro vacío / Los años falsos (SIN COLECCION) en 308 páginas que se pueden leer por partes sin el peso de una tapa dura. En papel resulta sencillo marcar dónde termina un título y empieza el otro y volver a pasajes de Josefina Vicens con separadores. No consta edición digital, así que quien quiera llevarlo en el móvil o buscar una frase en pantalla tendrá que quedarse con el ejemplar físico.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 25 últimos veranos (Memorias) como lectura narrativa para adultos, aunque este volumen reúne El libro vacío / Los años falsos (SIN COLECCION) de Josefina Vicens. Frente a (A)típicas, la diferencia está en esa doble reunión de títulos y en su extensión de 308 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a5cb31a7f45e9a8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "da7e83a64c4138b8",
+  "origen": "meta-web"
 }

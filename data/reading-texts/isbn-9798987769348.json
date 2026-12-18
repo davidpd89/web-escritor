@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9798987769348",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con público infantil que busca un libro muy breve, Antaño, de Kenneth Bourne, con 28 páginas. No encaja con quien espera una novela infantil larga o un álbum de muchas páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda hace de Antaño un ejemplar de solo 28 páginas, ligero para manos infantiles, para llevar en una mochila o para leer en voz alta en casa. Al no constar tapa dura, conviene tener en cuenta que resistirá peor el uso diario repetido que un álbum reforzado. Tampoco consta formato digital, así que la compra es para quien quiere el libro físico y breve, no para leerlo en pantalla.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 cuentos cortos, dirigido también a lectores infantiles pero con una colección amplia de relatos. Antaño se diferencia por su título único y por constar de 28 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370343132"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2da6460603eba29c",
+  "origen": "meta-web"
+}

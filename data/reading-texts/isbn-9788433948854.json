@@ -1,12 +1,11 @@
 {
   "id": "isbn-9788433948854",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nunca muere (La Bella Varsovia), de Miriam Reyes, está dirigido a lectores de poesía que prefieren una obra breve frente a una novela extensa. Sus 72 páginas lo sitúan en una extensión reducida, aunque su género no responde a quienes buscan una narración de aventuras o una trama de misterio.",
+      "texto": "Encaja con quien lee poesía y busca un libro breve de 72 páginas de Miriam Reyes. Quien prefiera novela o ensayo extenso encontrará aquí otro tipo de lectura.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -14,17 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nunca muere (La Bella Varsovia) puede leerse en tapa blanda o en Kindle. La edición física reúne 72 páginas y permite conservar el poemario en papel, mientras que Kindle facilita llevarlo en un lector electrónico o en el móvil sin ocupar espacio en el equipaje.",
+      "texto": "En tapa blanda, Nunca muere resulta un ejemplar ligero de 72 páginas para llevar, abrir por cualquier poema y releer sin peso. En Kindle se consulta en el móvil en esperas o trayectos y se lleva junto a otros libros en el mismo dispositivo. El papel encaja mejor para regalar poesía o dejarlo en la mesilla; la pantalla, para tenerlo siempre encima.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 poemas para matar el tiempo, de Manuel Vivanco, por reunir poemas en un solo volumen. Se diferencia de 12 sones para 12 poetas, de Anthony Geist, Paco Díez, porque Nunca muere es obra de Miriam Reyes en solitario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0099e78a0a8abc2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "93904bf5d52c810e",
+  "origen": "meta-web"
 }

@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una lectura breve de 248 páginas en narrativa contemporánea firmada por Nathacha Appanah. No encaja con quien espera una guía práctica o un relato de fantasía, porque su encuadre editorial es otro.",
+      "texto": "Encaja con lectores de biografías y memorias y de ensayo que busquen un libro de Nathacha Appanah de 248 páginas, de extensión media. También encaja con quien prefiera una lectura reflexiva frente a una trama de género. No encaja con quien busque ficción de aventuras, misterio o una novela construida alrededor de una intriga.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 248 páginas, resulta manejable para subrayar y guardar en estantería. En Kindle, de Adn Editorial Grupo Anaya, se lleva entero en el móvil y permite ajustar el tamaño de letra.",
+      "texto": "La tapa blanda de La noche en el corazón facilita anotar, subrayar y releer en papel sus 248 páginas. En Kindle se lleva en pantalla, ocupa menos espacio y permite leer en el móvil fuera de casa. Para trabajar el texto con marcas conviene el papel; para transportarlo, la pantalla.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, por el tono reflexivo que sugiere su título. Se diferencia en autoría, con Nathacha Appanah, y en su clasificación entre memorias y ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410415836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f7a57ee918d68ce",
+  "fuente_hash": "09cb404340c28ce6",
   "origen": "meta-web"
 }

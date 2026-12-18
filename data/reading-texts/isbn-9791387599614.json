@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien escucha cine o televisión doblada y quiere leer sobre el doblaje con argumentos a favor y también con reparos. No encaja con quien busque un manual técnico de doblaje, porque Elogio (Y algún vituperio) del doblaje de Emilio Pascual se plantea como ensayo.",
+      "texto": "Encaja con lectores adultos interesados en el doblaje desde el ensayo, en una obra de Emilio Pascual de 312 páginas. El título, Elogio (Y algún vituperio) del doblaje: 13, anuncia valoración y crítica, no solo explicación técnica. No encaja con quien busque una novela, un manual práctico de locución o una lectura breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Elogio (Y algún vituperio) del doblaje, de Emilio Pascual, reúne 312 páginas en castellano de Reino de Cordelia S.l., un volumen con cuerpo para leer el ensayo por capítulos y volver sobre los pasajes sobre el doblaje. Su encuadernación de tapa blanda lo hace manejable en casa y en trayectos, sin el peso de una edición de mayor tamaño. Al ser el único formato disponible, no hay que elegir entre tapa dura, Kindle o audiolibro.",
+      "texto": "Solo consta en tapa blanda, en la edición de Reino de Cordelia. Con 312 páginas se puede llevar, anotar y subrayar sin el peso de una edición rígida. Para consulta frecuente o préstamo repetido, la cubierta flexible exigirá más cuidado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El cuento de don Quijote (Álbum ilustrado. Obras de autor/a), aunque aquel se acerca al clásico como álbum ilustrado y este trata el doblaje en forma de ensayo. Frente a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, ambos son ensayos, pero el de Emilio Pascual gira en torno a un oficio concreto del mundo audiovisual.",
+      "texto": "Frente a El cuento de don Quijote (Álbum ilustrado. Obras de autor/a), también de Emilio Pascual, este título se ocupa del doblaje. Se diferencia de Abrazar al monstruo. (Blow Up), cuyo título no anuncia ese tema.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,12 +31,12 @@
       ],
       "enlaces": [
         "isbn-9788413434711",
-        "isbn-9791399263213"
+        "isbn-9791387960407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94751b2c6f8f7897",
+  "fuente_hash": "f39647f88954cc1d",
   "origen": "meta-web"
 }

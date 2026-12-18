@@ -1,33 +1,41 @@
 {
   "id": "isbn-9791387697976",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales de la enseñanza acuática y lectores de ensayo sobre ocio y tiempo libre que buscan un método estructurado. No encaja con quien quiere una novela o una guía breve de natación recreativa.",
+      "texto": "Se dirige a lectores interesados en la formación relacionada con las actividades acuáticas y el tiempo libre. Su orientación metodológica responde a intereses educativos antes que a la búsqueda de una lectura de ficción o entretenimiento narrativo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Método acuático comprensivo. MAC: 5 (Aidea), de Juan Antonio Moreno Murcia, solo figura en tapa blanda en Sb Editorial. Son 376 páginas en castellano, la extensión mayor de este lote, pensada para desarrollar progresiones y ejemplos. El formato impreso permite consultar esquemas sin pantalla.",
+      "texto": "La edición en tapa blanda de Sb Editorial contiene 376 páginas en castellano. El formato permite trabajar sobre el ejemplar físico, incorporar anotaciones y recuperar apartados concretos durante las sesiones de estudio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formato_edicion",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Actividades de ocio y tiempo libre (CFGS ENSEÑANZA Y ANIMACIÓN SOCIODEPORTIVA) comparte su orientación formativa, pero aborda el ocio desde una perspectiva más amplia. Método acuático comprensivo. MAC: 5 (Aidea) centra su atención en el ámbito acuático.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417872038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a0c2f794f33f910",
-  "origen": "meta-web"
+  "fuente_hash": "536dd757e06ec208",
+  "origen": "chatgpt-web"
 }

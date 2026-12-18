@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021290151",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la oratoria religiosa y los textos de devoción dedicados al arcángel San Miguel. Por su carácter de oración panegírica, se aleja de los estudios históricos generales y de las narraciones de ficción.",
+      "texto": "Encaja con lectores adultos interesados en una oración panegírica del Arcangel San Miguel. No encaja con quien busca un devocionario amplio o un tratado extenso, porque es una pieza breve y concreta.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press se presenta en tapa blanda y contiene 28 páginas en castellano. Su extensión permite leer el texto completo en una sesión breve y consultar después pasajes concretos en papel.",
+      "texto": "La Tapa blanda tiene solo 28 páginas, propias de una oración panegírica breve que se lee de una vez. Ese tamaño permite guardarla con otros folletos, llevarla a una celebración o releerla sin reservar una tarde entera. Quien espere un libro devocional amplio debe fijarse en esa extensión antes de elegirlo.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley como lectura religiosa. Se diferencian en la forma: este es una oración panegírica, no una guía de estudio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dd42f0af0870c18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dc346cc90b7fb3ec",
+  "origen": "meta-web"
 }

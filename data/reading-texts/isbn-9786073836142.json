@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la trayectoria vital de Gustavo Cerati y en las biografías de figuras artísticas. Sus 608 páginas corresponden a una lectura extensa, alejada de lo que busca quien prefiere una introducción biográfica breve.",
+      "texto": "Encaja con lectores adultos que buscan la vida de Gustavo Cerati contada por Sergio Marchi en un volumen extenso. Sus 608 páginas lo alejan de quien quiere una lectura breve o una novela.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Sergio Marchi aborda la figura de Gustavo Cerati desde una perspectiva biográfica. El centro de la obra es la trayectoria personal de su protagonista, en lugar del estudio aislado de una creación artística.",
+      "texto": "Trata la vida de Gustavo Cerati, como indica el subtítulo La vida de Gustavo Cerati. El enfoque es biográfico y lo firma Sergio Marchi, con una extensión de 608 páginas que permite un recorrido amplio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grijalbo publica esta biografía en tapa blanda, con una extensión de 608 páginas. La edición física permite distribuir la lectura en varias sesiones, utilizar marcadores y señalar los pasajes biográficos que se quieran recuperar posteriormente.",
+      "texto": "Solo consta en tapa blanda, un formato manejable para un libro de 608 páginas que se lee en casa o se transporta en una bolsa. Al no figurar Kindle entre los formatos disponibles, la lectura es en el ejemplar impreso de Grijalbo.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción), de Fernando Navarro, por ocuparse también de una trayectoria contada como historia. Se diferencia de 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano e Inge Kloepfer, cuyo título plantea lecciones personales frente a la vida de Gustavo Cerati.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4bef8f3515e46f78",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica con humor de Jonas Jonasson y disfruta de las aventuras con tono ligero. No encaja con quien prefiera un relato histórico sobrio o centrado solo en el drama.",
+      "texto": "Encaja con lectores adultos de novela histórica con humor de Jonas Jonasson, con Algot y Anna Stina en el centro que nombra el título. Sus 432 páginas en la edición de Salamandra piden una lectura seguida, no un libro de ratos sueltos. No encaja con quien busque historia sin humor o una novela corta.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda de Salamandra, en castellano, con 432 páginas. Esa extensión pide sesiones largas o lectura por capítulos, y el papel se presta a marcar pasajes y prestarlo. Quien quiera leer en el móvil o escuchar el texto no tiene aquí otra presentación entre los formatos disponibles.",
+      "texto": "En tapa blanda, sus 432 páginas forman un volumen manejable para leer en casa o transportar. Quien lo quiera para regalar encontrará un ejemplar físico único, sin alternativa digital en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El abuelo que saltó por la ventana y se largó (Best Seller | Ficción), del mismo Jonas Jonasson, comparte autor y humor, mientras este título se sitúa en la novela histórica. El abuelo que volvió para salvar el mundo (Best Seller | Ficción), también de Jonas Jonasson, mantiene esa misma voz, con otra aventura y otros personajes.",
+      "texto": "Se acerca a El abuelo que volvió para salvar el mundo (Best Seller | Ficción), de Jonas Jonasson, por compartir autor. Se distingue de Los hermanos Sisters, de Patrick Dewitt, porque aquí la autoría y el planteamiento histórico con humor son de Jonas Jonasson.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788466377775",
-        "isbn-9788418173530"
+        "isbn-9788418173530",
+        "isbn-9788410439399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f6c3c3c19bfb38e",
+  "fuente_hash": "3c1a939094f15efe",
   "origen": "meta-web"
 }

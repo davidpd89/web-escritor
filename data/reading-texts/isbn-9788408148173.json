@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores juveniles interesados en la ciencia ficción, según la clasificación de la editoria Austral Editorial. No encaja con quienes busquen terror o ficción contemporánea sin elementos futuristas o distópicos.",
+      "texto": "Encaja con público juvenil interesado en ciencia ficción que busca una novela de Manuel de Pedrolo de 256 páginas, una extensión asumible para leer por sesiones sin enfrentarse a un volumen muy grueso. No encaja con quien busca fantasía, un cómic o una lectura de no ficción, porque la propuesta aquí es narrativa de ciencia ficción.",
       "evidencias": [
         "categorias",
-        "edicion",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la tapa blanda. Con sus 256 páginas, ofrece una extensión manejable para lectura en cualquier lugar, aunque carece de la rigidez de una portada dura para uso intensivo.",
+      "texto": "Se ofrece solo en tapa blanda, en la edición de Austral Editorial de 256 páginas de Mecanoscrito del segundo origen (Contemporánea). Es un formato ligero para llevar en una mochila, leer en trayectos y avanzar por sesiones, con papel para marcar páginas sin cargar un volumen rígido.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Mecanoscrito del segundo origen: 1 (Novela gráfica) en compartir título base y a Manuel de Pedrolo. Se diferencia porque este es la novela en tapa blanda, mientras el otro se presenta como novela gráfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788411615907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "57f3f4fe219cf927",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "meta-web"
 }

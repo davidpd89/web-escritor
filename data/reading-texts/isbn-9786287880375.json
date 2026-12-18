@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la narrativa contemporánea y los relatos de Álvaro Cepeda Samudio. Su carácter conmemorativo responde mejor al interés por la producción literaria de un autor que a la búsqueda de una novela independiente.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 392 páginas en un volumen físico adecuado para alternar sesiones de lectura y relectura. Su carácter conmemorativo también le da sentido como regalo para lectores interesados en conservar la obra del autor.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la narrativa de autor con Al otro lado: 10 (Centellas), de Can Xue, y Anfitrión cero: 17 (Quasar), de Antonio Arteaga. La diferencia está en el carácter conmemorativo de la edición de Álvaro Cepeda Samudio, frente a los títulos individuales de los otros autores.",
+      "texto": "Obra Literaria / Literary Work (Commemorative Edition) encaja con lectores interesados en la narrativa contemporánea y los relatos de Álvaro Cepeda Samudio. Se ajusta menos a quienes buscan exclusivamente novelas de género o prefieren una lectura breve frente a un volumen de 392 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición conmemorativa se presenta en tapa blanda y reúne 392 páginas en castellano. Este formato permite alternar sesiones de lectura en casa con desplazamientos y facilita el manejo de un volumen de cierta extensión.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con El corazón de cuarzo: Leyendas, rimas y ensayo por su interés en distintas formas de expresión literaria. Mientras Bella Roz presenta una obra que combina leyendas, poesía y ensayo según su título, Álvaro Cepeda Samudio cuenta con una edición conmemorativa vinculada a la narrativa y los relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419550132",
-        "isbn-9788412985993"
+        "isbn-9788410904583"
       ]
     }
   ],

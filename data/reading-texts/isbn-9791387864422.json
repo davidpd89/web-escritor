@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance interesados en las segundas oportunidades, el resentimiento amoroso y las relaciones condicionadas por la fama. La historia parte de una ruptura dolorosa y concede espacio al deseo de revancha, por lo que se aleja de las historias sentimentales centradas en relaciones sin conflictos previos.",
+      "texto": "Se dirige a lectores de romance que disfrutan de los reencuentros sentimentales, las rupturas sin resolver y las historias ambientadas en la industria musical. Encaja menos con quienes prefieren relaciones amorosas sin resentimientos previos o novelas románticas de extensión reducida.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un romance de reencuentro en el entorno profesional de la música. La convivencia durante una gira de ocho semanas obliga a afrontar una relación marcada por el abandono y las diferencias entre los protagonistas. El conflicto sentimental enfrenta la atracción pasada con el resentimiento acumulado.",
+      "texto": "Es una novela romántica de reencuentro marcada por el resentimiento y el deseo de revancha. La convivencia durante una gira de cuarenta conciertos a lo largo de ocho semanas establece un marco de proximidad forzada, mientras que la trayectoria musical de Phoenix Walker condiciona el conflicto sentimental.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,32 +21,33 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El título identifica esta publicación de Siren Books como una edición especial limitada. Se presenta en castellano, en tapa blanda y con 716 páginas, una extensión que corresponde a una novela romántica de largo recorrido.",
+      "texto": "Siren Books publicó esta edición especial limitada en castellano en noviembre de 2026. El volumen consta de 716 páginas en tapa blanda, una extensión que conviene tener presente al elegir entre el ejemplar físico y la versión Kindle.",
       "evidencias": [
         "titulo",
         "editorial",
+        "fecha_publicacion",
         "idioma",
-        "formato_edicion",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite conservar la edición especial limitada de 716 páginas como ejemplar físico o destinarla a regalo. Kindle facilita la lectura durante desplazamientos y permite llevar la novela en un dispositivo electrónico sin cargar con el volumen impreso.",
+      "texto": "La tapa blanda permite disponer de la edición especial limitada como volumen físico de 716 páginas, tanto para lectura personal como para regalo. Kindle evita transportar un ejemplar de esa extensión y facilita continuar la lectura en el móvil o en un lector electrónico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte la temática sentimental, pero distribuye la lectura entre relatos de ambientación navideña. Ashley Jade desarrolla una única relación amorosa a lo largo de 716 páginas, con una ruptura anterior y una gira musical como elementos centrales del conflicto.",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte el interés por las relaciones sentimentales, pero distribuye su propuesta entre relatos de temática navideña. La novela de Ashley Jade concentra el desarrollo romántico en una relación marcada por una ruptura anterior y utiliza una gira musical como escenario del reencuentro.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -55,6 +57,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16093456b7da06a3",
+  "fuente_hash": "0de58413b71cab7b",
   "origen": "chatgpt-web"
 }

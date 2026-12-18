@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo arde, de Nuria Barrios, encaja con quien busca narrativa contemporánea en castellano publicada por Penguin Bolsillo. No encaja con quien evita ediciones en libro de bolsillo de 304 páginas y prefiere otro género.",
+      "texto": "Está orientado a lectores adultos que busquen ficción literaria dentro de la narrativa contemporánea. Todo arde (Best Seller | Ficción), de Nuria Barrios, cuenta con 304 páginas y una edición de bolsillo, por lo que se ajusta a quien prefiera una novela de extensión intermedia frente a una obra de consulta, un manual o un volumen especialmente largo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,17 +15,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 304 páginas se llevan fácil y ocupan poco en la bolsa; edición de Penguin Bolsillo en libro de bolsillo. En Kindle, el mismo texto de Todo arde se lee entero en el móvil sin cargar peso.",
+      "texto": "La edición de bolsillo en tapa blanda reúne las 304 páginas de Todo arde (Best Seller | Ficción) en un volumen pensado para transportar y leer en papel. Kindle permite llevar la misma obra en formato digital sin cargar con el libro físico. La edición impresa corresponde a Penguin Bolsillo y está publicada en castellano.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo arde (Best Seller | Ficción), de Nuria Barrios, puede compararse con (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, como otra referencia literaria del catálogo. La diferencia identificable está en la autoría: Todo arde es una obra de Nuria Barrios, mientras que (A)típicas está firmada conjuntamente por dos autoras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc1ac6e3514aecb0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,48 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la rumba catalana y la historia musical de Barcelona desde Peret hasta Rosalía. No encaja con quien busca partituras o un cancionero práctico.",
+      "texto": "Está dirigido a lectores adultos interesados en la historia de la música popular, especialmente en la rumba catalana y su relación con Barcelona. También trata los vínculos culturales entre las comunidades gitana y paya y las influencias musicales internacionales. No responde a quien busque una novela musical o un método para aprender a tocar la guitarra.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 306 páginas incluyen fotos y se sostienen bien como libro de consulta de Editorial Comanegra. Es el único formato de los formatos disponibles, pensado para lectura lineal con imágenes.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, que reúne imágenes de historia contemporánea, este título se centra en un género musical ligado a Barcelona. Con A pesar de todo.Otros imaginarios para una Guerra Civil 1936-1952, comparte el interés por cultura y memoria, pero uno desde la Guerra Civil y otro desde la rumba catalana.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9791399084313"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro examina los orígenes y la evolución de la rumba catalana, sus conexiones con otras tradiciones musicales y su relación con la ciudad de Barcelona. También aborda los encuentros de las comunidades gitana y paya y la transformación del género desde los primeros discos de Peret hasta las fusiones de artistas contemporáneos.",
+      "texto": "Reconstruye la historia de la rumba catalana a través de sus orígenes, sus conexiones internacionales y su evolución artística. Jordi Barrachina examina las relaciones con el blues del Misisipi y el son cubano, así como el contexto social de Barcelona y la convivencia entre comunidades. El recorrido abarca desde las primeras grabaciones de Peret hasta las fusiones musicales asociadas a Rosalía, con fotografías de Jordi Oliver.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las mil y una rumbas: Barcelona a ritmo de rumba catalana está disponible en tapa blanda, con 306 páginas. La edición en papel reúne el recorrido histórico de Jordi Barrachina y las fotografías de Jordi Oliver, por lo que permite consultar el material gráfico junto al texto. Editorial Comanegra publica esta versión en castellano.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958, de Juan Antonio Prieto, porque ambos títulos se centran en manifestaciones musicales vinculadas a un territorio. Jordi Barrachina reconstruye la evolución social y artística de la rumba catalana en Barcelona, mientras que el libro de Juan Antonio Prieto delimita su materia a las zarzuelas montañesas de un periodo histórico concreto. La elección depende de si interesa la música popular urbana o el repertorio de zarzuela.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399183030"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: copia 8 palabras seguidas de la sinopsis; valoración: ritmo",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "8589d30641a0dc63",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

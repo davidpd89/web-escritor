@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una novela de familia y crianza y narrativa contemporánea firmada por Luisa Castro. No encaja con quien evita las historias centradas en dinámicas familiares contemporáneas.",
+      "texto": "Encaja con lectores de narrativa contemporánea con interés por familia y crianza, según la clasificación editorial. No encaja con quien busque género fantástico o una lectura de pocas páginas, porque suma 216.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 216 páginas de Sangre de horchata (Hispánica) se leen cómodas en mano y se guardan fácil en la estantería. En Kindle, el mismo texto viaja entero en el móvil para consultas rápidas.",
+      "texto": "En tapa blanda, la edición de Alfaguara se lleva bien para leer fuera de casa y prestar después. En Kindle, las 216 páginas quedan en el móvil o en el lector, sin peso añadido en el bolso. Para quien subraya o marca pasajes en papel, la tapa blanda da esa opción física.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa junto a 25 últimos veranos (Memorias), de Stephan Schäfer, en el mismo catálogo de narrativa. Frente a 4 Pecados capitales, de Manuel Amores Torrijos, cambia la autoría, aquí Luisa Castro.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388136023",
+        "isbn-9791388477720"
       ]
     }
   ],

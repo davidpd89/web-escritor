@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan un libro de cartón sobre límites, con autoría de Alba Castellví y Albert Arrayás, para leer en voz alta y nombrar lo que pasa cuando se dice que no. Quien espere narrativa con capítulos o texto largo encontrará una propuesta distinta por formato y extensión.",
+      "texto": "Encaja con peques que empiezan a manejar libros y con familias que trabajan el no en casa. Su extensión de 24 páginas y el cartón lo orientan a lecturas breves y repetidas, no a niños que ya buscan capítulos largos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formato_edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro de cartón de 24 páginas, pensado para manos pequeñas y lectura compartida. La edición de Timun Mas Infantil plantea pases cortos, con apoyo visual y pausas para conversar sobre salud y bienestar.",
-      "evidencias": [
-        "formato_edicion",
         "numero_paginas",
-        "editorial",
+        "edicion",
         "categorias"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Se usa como libro de cartón para mirar, pasar páginas resistentes y conversar sobre lo que ocurre cuando llega un no. Alba Castellví y Albert Arrayás lo firman dentro de Salud y bienestar para peques, pensado para leerlo en compañía adulta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo está en Tapa dura como libro de cartón, con 24 páginas. Ese soporte resiste el uso repetido, el transporte en bolsa y la manipulación autónoma propia de la etapa infantil.",
+      "texto": "La tapa dura protege un libro de cartón de 24 páginas pensado para manos pequeñas y uso repetido. Es el único formato disponible, así que prima la resistencia en casa, en la mochila o en el rincón de lectura.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte firma de Albert Arrayás con Gran Hotel Monstruoso, descrito como álbum con solapas y humor para los más pequeños. Frente a Mil abrazos y un pellizco largo, también de Albert Arrayás, este título se presenta ligado a Salud y bienestar para peques y al momento de decir que no.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408322580",
+        "isbn-9788448852894"
       ]
     }
   ],

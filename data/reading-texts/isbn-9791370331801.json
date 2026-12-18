@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Erasmo de roterdam. Razon, escritura y vida cristiana, de Carlos Gomez Rodriguez, encaja con quien lee ensayo y filosofía y quiere acercarse a Erasmo desde la razón, la escritura y la vida cristiana. Sus 192 páginas lo hacen abordable para una lectura pausada, no para quien busque una novela o una biografía novelada.",
+      "texto": "El libro de Carlos Gomez Rodriguez encaja con lectores interesados en la relación entre el pensamiento filosófico, la escritura y la vida cristiana. Su orientación ensayística se aparta de las preferencias de quienes buscan ficción histórica o lecturas exclusivamente recreativas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Editorial Comares. Con 192 páginas, resulta manejable para leer en casa o llevar en la bolsa y para subrayar y volver a pasajes concretos.",
+      "texto": "La edición en tapa blanda reúne 192 páginas en castellano y facilita su manejo durante la lectura de estudio. El formato físico permite subrayar conceptos filosóficos, añadir anotaciones y señalar fragmentos para consultas posteriores.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afectividad y cristianismo. Fenomenología de la religión comparte con el libro de Carlos Gomez Rodriguez el interés filosófico por el cristianismo. Paul Gilbert aborda la dimensión afectiva y fenomenológica de la religión, mientras que Carlos Gomez Rodriguez relaciona la razón y la escritura con la vida cristiana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399254525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "642e67155793d6cc",
-  "origen": "meta-web"
+  "fuente_hash": "ede885e26a212910",
+  "origen": "chatgpt-web"
 }

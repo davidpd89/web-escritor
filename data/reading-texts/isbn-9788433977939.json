@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien quiere una novela breve de Amélie Nothomb para leer en una tarde. Son 160 páginas en libro de bolsillo de Editorial Anagrama. No es para quien busque saga extensa o libro infantil.",
+      "texto": "El sabotaje amoroso: 689 (Compactos) encaja con lectores de narrativa contemporánea que buscan una obra de extensión breve. Amélie Nothomb firma este libro de 160 páginas, publicado en castellano por Editorial Anagrama. Su clasificación literaria lo aleja de los manuales prácticos y de los libros concebidos para ofrecer instrucciones sobre relaciones personales.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El sabotaje amoroso: 689 (Compactos) está disponible en tapa blanda, concretamente en una edición de bolsillo de Editorial Anagrama. Sus 160 páginas permiten llevarlo en el bolso o la mochila sin el volumen de una novela extensa. El formato resulta práctico para leer fuera de casa y conservar una copia física.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, en este caso libro de bolsillo. Sus 160 páginas pesan poco y caben en cualquier bolso para leer en transporte. La edición de Editorial Anagrama se presta a subrayar y prestar.",
+      "modulo": "lecturas_afines",
+      "texto": "Antichrista: 754 (Compactos) es una comparación directa para El sabotaje amoroso: 689 (Compactos): ambos títulos pertenecen a la colección Compactos y están firmados por Amélie Nothomb. Atentado (Narrativa (Circe)) ofrece otra lectura de la misma autora, pero vinculada a una colección editorial distinta. La afinidad comprobable reside en la autoría y, en el primer caso, también en la colección.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433960788",
+        "isbn-9788477653288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7cb7c055199a5066",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

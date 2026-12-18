@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781409290537",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para docentes o estudiantes que trabajan la lengua gallega en primaria y quieren material en castellano. A lingua galega en primara., de Lorena Piquero Pérez, consta de 82 páginas y la editorial la incluye en ensayo, por lo que no encaja con quien busque literatura gallega o un manual de gallego para adultos.",
+      "texto": "Encaja con quien trabaja la lengua galega en primaria y busca un material formativo breve. Lorena Piquero Pérez firma un volumen de 82 páginas, pensado más para consulta docente que para lectura narrativa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A lingua galega en primara. se ofrece en tapa blanda, edición de Lulu Press en castellano, con 82 páginas. Con esa extensión entra en una carpeta de aula y se consulta entre clases; al ser el único formato listado, es la opción para quien quiere el material en papel y no en pantalla.",
+      "texto": "A lingua galega en primara. está en tapa blanda, con 82 páginas de Lorena Piquero Pérez. Su poco peso ayuda a moverlo entre aula y sala de profesores, abrirlo para preparar una sesión y dejar notas adhesivas en las páginas de trabajo. Para uso diario con fotocopias y cuadernos, la cubierta flexible se dobla con facilidad si se mete sin carpeta.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa junto a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, solo como material formativo de consulta. Se diferencia claramente en tema, porque A lingua galega en primara. se centra en la lengua galega y es de Lorena Piquero Pérez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30b5b5bcc759fa21",
+  "fuente_hash": "4824cd1e4688452b",
   "origen": "meta-web"
 }

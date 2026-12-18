@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788408304081",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles que buscan aventuras de Los Pitufos en un libro breve de 64 páginas. Quien prefiera una lectura larga o sin relación con la película encontrará aquí una propuesta muy distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en tapa dura, un formato que protege mejor sus 64 páginas ante el uso repetido y el regalo. Al ser breve, también se transporta sin que el peso de la cubierta resulte un problema.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Los Pitufos. Papá Pitufo abandona el nido: Cuento, también de Los Pitufos, por compartir personajes y público infantil. Se diferencia porque este volumen se presenta como el libro de la película, frente al formato de cuento del otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408309017"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f1d360ca8fe5cb50",
+  "origen": "meta-web"
+}

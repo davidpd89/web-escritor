@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la filosofía de Platón y en leer un diálogo clásico sin una edición extensa. Sus 88 páginas permiten una primera lectura completa en una tarde. No encaja con quien busque una novela ni una introducción divulgativa con ejemplos actuales.",
+      "texto": "El banquete: Ediciones icónicas, de Platón, encaja con lectores adultos interesados en la filosofía y en las cuestiones relacionadas con el pensamiento y el poder. Sus 88 páginas permiten abordar un texto filosófico de extensión breve. No responde a la búsqueda de una novela de ficción ni de un manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 88 páginas resultan fáciles de llevar y de anotar. En Kindle se lleva entero en el móvil para releer pasajes en cualquier momento. Quien lo quiera para subrayar con calma tiene en el papel la opción más cómoda.",
+      "texto": "Las 88 páginas de El banquete: Ediciones icónicas pueden leerse en tapa blanda o en Kindle. La edición de bolsillo de Penguin Clásicos permite llevar el volumen físico sin ocupar demasiado espacio, mientras que Kindle facilita la lectura digital desde el móvil o un lector electrónico. Ambas opciones corresponden a una obra breve de filosofía.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El banquete, de Platón, es el mismo diálogo en otra edición, útil para quien solo busque el texto. La República (Penguin Clásicos), de Platón, comparte autor y forma de diálogo, pero aborda la justicia con una extensión y un recorrido mucho mayores que estas 88 páginas.",
+      "texto": "Sobre el amor (Los secretos de Diotima) es una referencia cercana a El banquete: Ediciones icónicas por su autoría compartida, Platón, y su relación temática con el amor. La República, también de Platón, permite ampliar la lectura hacia cuestiones de justicia y pensamiento político, mientras que esta edición de 88 páginas ofrece una aproximación más breve.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786078738656",
-        "isbn-9791387833480",
-        "isbn-9788491056966"
+        "isbn-9788491056966",
+        "isbn-9791387789602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "425b5e3fab5fb6f7",
-  "origen": "meta-web"
+  "fuente_hash": "0490787d8f057e8a",
+  "origen": "copilot-web"
 }

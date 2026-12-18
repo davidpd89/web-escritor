@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788433947116",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee poesía contemporánea y quiere un libro breve, de 120 páginas, de Alberto Santamaría. No encaja con quien busca una historia continuada o un ensayo sobre otro tema.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda se lee como objeto físico breve y fácil de transportar, con 120 páginas. En Kindle se lleva en el móvil o en el lector electrónico sin ocupar espacio en la estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Una distorsión narrativa por compartir autor, Alberto Santamaría, aunque ese otro título no se presenta con el mismo título poético. Se diferencia de (B)andadas, de David Rejas Plazas, en autoría y en planteamiento editorial.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745479",
+        "isbn-9791388532122"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7b4cf5268548bd2c",
+  "origen": "meta-web"
+}

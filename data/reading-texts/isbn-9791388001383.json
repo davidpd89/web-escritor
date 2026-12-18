@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía romántica que disfrutan de las alianzas incómodas, los poderes ocultos y las relaciones marcadas por la desconfianza. Se aleja de las historias sentimentales realistas y puede resultar menos afín a quienes prefieren evitar situaciones de cautiverio, amenazas y violencia.",
+      "texto": "Encaja con lectores adultos de fantasía con romance, prisionera en un reino enemigo y habilidades mágicas usadas para curar soldados. No encaja con quien busque un romance contemporáneo sin magia ni con quien evite monstruos, traiciones de la realeza y un rey cruel.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,37 +12,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina fantasía romántica con una trama de supervivencia en territorio enemigo. Las habilidades curativas de Arwen Valondale condicionan su situación como prisionera, mientras que la necesidad de confiar en un aliado introduce tensión interpersonal. El dominio de sus poderes constituye otro de los conflictos centrales.",
+      "texto": "Amanecer de Onyx, de Kate Golden, plantea una huida desde el Reino de Onyx con ayuda de otro prisionero. El conflicto combina un bosque peligroso, magia negra y un poder latente en Arwen Valondale que todavía debe dominar.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda corresponde a una edición de bolsillo de 480 páginas, pensada para quienes prefieren leer en papel y transportar el ejemplar. Kindle permite llevar la novela completa en un dispositivo compatible y ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
+      "texto": "La tapa blanda reúne 480 páginas en libro de bolsillo, un volumen grueso para leer en casa o llevar en la mochila. El Kindle reduce ese grosor a la pantalla y permite retomar la lectura en el móvil en trayectos cortos.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ciudad fracturada (Umbriel narrativa) permite continuar explorando la producción literaria de Kate Golden. Ambas obras comparten autora, aunque Amanecer de Onyx (Books4pocket narrativa) presenta un conflicto específico basado en el cautiverio, la magia curativa y la búsqueda de libertad mediante una alianza entre prisioneros.",
+      "texto": "Ciudad fracturada, también de Kate Golden, es la comparación más directa por autoría. Frente a A siete años de ti, de Ashley Poston, Amanecer de Onyx se diferencia por situar el vínculo dentro de una prisión, con soldados heridos, un castillo y una fuga por territorio enemigo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387749217"
+        "isbn-9791387749217",
+        "isbn-9788410391154",
+        "isbn-9789566402756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a55c8e8fa8e4043d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1dad8d52441a0d86",
+  "origen": "meta-web"
 }

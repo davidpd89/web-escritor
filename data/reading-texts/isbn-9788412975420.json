@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788412975420",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles y con adultos que buscan un libro corto para leer con niños. El equívoco (Grandes Momentos), de Erich Fried, tiene 40 páginas, por lo que no encaja con quien busca una novela juvenil larga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El equívoco (Grandes Momentos), de Erich Fried, consta solo en tapa dura en la edición de Lóguez Ediciones. La cubierta rígida protege mejor un libro infantil de 40 páginas que se abre muchas veces y pasa de unas manos a otras. Pese a la tapa dura, su escasa extensión lo mantiene ligero para llevarlo en la mochila.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa, por dirigirse también a público infantil. Frente a esa recopilación de muchos cuentos, El equívoco (Grandes Momentos) se presenta como un único título breve de Erich Fried.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370343132"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "4ae5ec46543df519",
+  "origen": "meta-web"
+}

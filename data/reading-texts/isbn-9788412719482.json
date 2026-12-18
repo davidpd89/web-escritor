@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perverso, de Ivan Mourin, se dirige a lectores de misterio y thriller que buscan una obra de 264 páginas. Por su clasificación, encaja menos con quienes prefieren narrativa contemporánea ajena al misterio.",
+      "texto": "Encaja con quien busca misterio en una novela de 264 páginas de Ivan Mourin. No encaja igual con quien prefiera fantasía, romance o una lectura infantil, porque su planteamiento se sitúa en el misterio.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perverso puede leerse en tapa blanda, Kindle o audiolibro. La edición física de Fabula Nova tiene 264 páginas y permite conservar el ejemplar en papel; Kindle facilita llevar la lectura en el móvil, mientras que el audiolibro permite escucharla sin mantener la vista en el texto.",
+      "texto": "La tapa blanda sirve para leer las 264 páginas en papel y llevar el ejemplar encima. Kindle permite leerlo en pantalla y el audiolibro permite escucharlo sin tener el libro en las manos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 25 días hasta Navidad, de Per Jacobsen, porque ambos se mueven en el thriller. Se diferencia en la autoría, ya que Perverso es de Ivan Mourin y aquel título es de Per Jacobsen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a154461bf476613b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a60ad0b1bb55b2a9",
+  "origen": "meta-web"
 }

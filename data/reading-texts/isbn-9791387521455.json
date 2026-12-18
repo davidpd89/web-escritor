@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieran leer La Ilíada de Homero en una edición extensa de 1200 páginas. Queda fuera quien busque un resumen breve o una introducción corta al poema.",
+      "texto": "Encaja con quien busca La Ilíada de Homero en una edición extensa de 1200 páginas. No encaja con quien quiere una versión corta o una lectura rápida.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 1200 páginas aguantan mejor la lectura prolongada y la consulta en casa. En Kindle se transporta sin cargar el volumen físico, y el audiolibro permite escucharla sin seguir el texto.",
+      "texto": "En tapa dura sirve para conservar y consultar sus 1200 páginas en casa, con lectura en mesa. En Kindle se transporta sin peso y permite buscar pasajes en pantalla, mientras que en audiolibro se escucha sin leer. Para una obra tan extensa, el formato decide si se lee en casa, en trayectos o de oído.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ilíada (Austral Singular) ofrece el mismo texto de Homero en otra edición, frente a esta de Abada Editores en tapa dura. Estuche Ilíada & Odisea. Edición limitada con cantos decorados añade la Odisea y un estuche, para quien quiera las dos obras juntas.",
+      "texto": "Se compara con Ilíada (Austral Singular), también de Homero, por compartir la obra nombrada en el título. Esta edición se presenta como La Ilíada, de Abada Editores, y alcanza 1200 páginas. La diferencia práctica para decidir es esa extensión frente a otra presentación de la misma obra.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
+        "titulo",
         "editorial",
-        "formato_edicion",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408322610",
         "isbn-9788467055214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21a69a7e4f115ea9",
+  "fuente_hash": "ecb45fb7c254e3cd",
   "origen": "meta-web"
 }

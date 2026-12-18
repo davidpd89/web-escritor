@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere narrativa breve en castellano de Camillo Boito con sello de clásico. El color en Venecia (Gadir Bolsillo) consta de 148 páginas. No encaja con quien busca poesía o ensayo extenso.",
+      "texto": "Encaja con quien busca relatos breves y clásicos, con el color y Venecia como centro del título de Camillo Boito. Sus 148 páginas permiten leer un texto, detenerse y retomarlo otro día sin seguir una trama larga. No encaja con quien busca una novela extensa, literatura infantil o una historia única desarrollada durante cientos de páginas.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 148 páginas de Gadir Editorial, S.l., la edición en tapa blanda resulta manejable para lectura seguida y para guardar en bolsillo.",
+      "texto": "Solo consta en tapa blanda, ligera para llevar sus 148 páginas y leer un relato cada vez en casa o en un trayecto. En papel se marca el final de cada texto y se vuelve a El color en Venecia sin abrir una aplicación. Quien prefiera Kindle o audiolibro no los encontrará entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, por reunir historias breves. El color en Venecia, de Camillo Boito, se diferencia porque su título centra el color y Venecia, sin anunciar un tema navideño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21ff771f72a03d9b",
+  "fuente_hash": "0d253299556c59df",
   "origen": "meta-web"
 }

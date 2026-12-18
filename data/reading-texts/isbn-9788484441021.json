@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia Derecho y busca un manual sobre protección de derechos fundamentales firmado por Ana Salinas de Frías. No encaja con quien espera ficción o lectura ligera, porque Proteccion derechos fund.Union europea (Sin coleccion) remite a contenido técnico y especializado.",
+      "texto": "Ana Salinas de Frías firma Proteccion derechos fund.Union europea (Sin coleccion), un estudio jurídico para quien trabaja la protección de derechos fundamentales en ese ámbito; no encaja con quien busca narrativa o una introducción general sin base jurídica. Sus 368 páginas indican una lectura extensa y especializada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 368 páginas que permiten subrayar y llevar el volumen a clase o a la biblioteca. Ese formato facilita la consulta repetida y el manejo del texto sin depender de pantalla.",
+      "texto": "Tapa blanda es el formato disponible para sus 368 páginas, útil para consultar y subrayar en papel durante el estudio; no consta una opción digital en los formatos disponibles. Ana Salinas de Frías queda así en una edición física única para llevar a clase o al despacho.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de Derecho de la Unión Europea comparte materia y la autoría de Ana Salinas de Frías, aunque se organiza en quince lecciones y con más firmantes; Bases de Derecho Comunitario Europeo: 81 (Manuales) también comparte autora y ámbito europeo. Proteccion derechos fund.Union europea (Sin coleccion) se centra, por su título, en derechos fundamentales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788497471794",
+        "isbn-9788430979639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "367e68374615c7ca",
+  "fuente_hash": "48bd01f391528ae3",
   "origen": "meta-web"
 }

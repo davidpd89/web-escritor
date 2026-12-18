@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan reflexionar sobre la vida desde una perspectiva filosófica. Su naturaleza ensayística responde a un interés por las cuestiones vitales, frente a la búsqueda de entretenimiento mediante una historia de ficción.",
+      "texto": "Encaja con lectores adultos interesados en filosofía y ensayo sobre vivir, como plantea el título de Manuel Alinque. Quien busque una novela o una lectura breve puede encontrar largas sus 361 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 361 páginas de Manuel Alinque se pueden subrayar, prestar y dejar marcadas para volver a un pasaje sobre vivir. En Kindle, ese mismo ensayo de filosofía cabe en el móvil, útil para leer en trayectos sin cargar un volumen grueso. La elección depende de si se va a trabajar sobre el papel o a leer en ratos sueltos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 361 páginas en las que el lector puede subrayar reflexiones y añadir comentarios personales. La versión Kindle facilita distribuir la lectura en sesiones breves y recuperar fragmentos mediante las herramientas de búsqueda digital.",
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, por el terreno del ensayo filosófico. Frente a ese título, este se centra en vivir según su propio subtítulo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "033055b670a9a508",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

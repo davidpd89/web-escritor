@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a niños interesados en aprender a dibujar mascotas de estética kawaii y practicar sus habilidades artísticas. Su especialización en este tipo de personajes lo aleja de quienes buscan aprender técnicas de representación realista de animales o leer una historia de ficción.",
+      "texto": "Encaja con lectores infantiles y aficionados al dibujo que buscan propuestas visuales centradas en personajes kawaii. Resulta menos adecuada para quienes esperan una novela o un relato extenso, ya que su planteamiento es práctico y breve. La edición en castellano de JAPE se mueve entre el dibujo, las aficiones y el diseño.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda, de 80 páginas y formato bunko, facilita transportar el libro junto con un cuaderno de dibujo. El soporte físico permite mantener las referencias visuales a mano mientras se practica el dibujo de mascotas kawaii sobre papel.",
+      "texto": "La única opción disponible es la tapa blanda, en edición bunko de Panini Comics con 80 páginas. Su tamaño y encuadernación encajan con el uso cotidiano o un detalle sencillo para quien practica dibujo. No cuenta con edición Kindle ni audiolibro para lectura en pantalla o escucha.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la estética de dibujo adorable con Universo kawaii: Más de 100 ideas y dibujos adorables paso a paso (Lettering y caligrafía). La propuesta de JAPE se concentra en aprender a representar mascotas, mientras que el otro título abarca un repertorio más amplio de ideas y dibujos.",
+      "texto": "Se compara con Cómo dibujar cualquier cosa para niños: 365 animales, personajes, comida y mucho más para dibujar paso a paso y con Dibujos adorables paso a paso (Dibujos adorables paso a paso): Más de 600 dibujitos súper monos. Coinciden en el enfoque de dibujo dirigido, aunque Jape y botwaii: aprende a dibujar mascotas kawaii concentra su propuesta en 80 páginas firmadas por JAPE. Los títulos afines amplían el repertorio con volúmenes más extensos o enfoques de otros autores.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387695422"
+        "isbn-9788498748239",
+        "isbn-9780241821305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c8baf97541c08e0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

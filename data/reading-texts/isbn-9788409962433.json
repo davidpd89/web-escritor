@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano una aproximación dialogada a la filosofía para aprender a pensar, dentro de ensayo y filosofía. No encaja con quien busque ficción o recetario, porque Conversaciones filosóficas con ChatGPT: Aprende a pensar, de Chano Calvo, consta de 240 páginas de reflexión ensayística.",
+      "texto": "Encaja con lectores adultos interesados en la filosofía y el ensayo que quieran pensar a partir de conversaciones con ChatGPT. No encaja con quien busca ficción ni con quien prefiere un tratado filosófico sin ese interlocutor tecnológico en el centro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas permiten subrayar y volver a los diálogos con calma. Al ser el único entre los formatos disponibles, es el que concentra la lectura completa de la edición de Santiago Miguel Calvo Osorio.",
+      "texto": "Se ofrece en tapa blanda, adecuada para subrayar y volver sobre las 240 páginas de Conversaciones filosóficas con ChatGPT: Aprende a pensar. Es un formato manejable para leer por partes y llevarlo fuera de casa.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, por situarse también entre el ensayo y la filosofía. El libro de Chano Calvo se diferencia porque plantea el pensamiento como conversaciones con ChatGPT, mientras el otro título anuncia un alfabeto natural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],

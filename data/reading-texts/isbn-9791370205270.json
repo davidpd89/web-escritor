@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el Opus Dei y en cuestiones relacionadas con la religión y la espiritualidad. Su delimitación temática responde a un interés por esta institución concreta, más que a la búsqueda de una introducción general a las distintas tradiciones religiosas.",
+      "texto": "Encaja con lectores interesados en religión y espiritualidad y en el tema que anuncia el título de Jack Valero. Quien busque ficción o un asunto ajeno a ese ámbito no encontrará aquí lo que pretende leer.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 176 páginas y permite realizar anotaciones directamente sobre el papel. La edición Kindle facilita la consulta desde dispositivos compatibles, el ajuste del tamaño de letra y la búsqueda de términos dentro del texto.",
+      "texto": "En tapa blanda se lee como volumen físico de 176 páginas, útil para subrayar y consultar. En Kindle se lleva en el móvil o en un lector electrónico sin cargar con el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, comparte el interés religioso. Se diferencia de este libro en la autoría, de Jack Valero, y en el foco concreto que señala cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9044c540477b1f5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

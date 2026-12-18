@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en arte y diseño que quieren un recorrido por pintores desde la mirada ensayística de Rafael Argullol. No encaja con quien busca manual técnico o biografía de un solo artista, porque el libro se encuadra en ensayo y arte y diseño con 375 páginas.",
+      "texto": "Pinacoteca soñada: Caminando entre pintores: 535 encaja con lectores adultos de ensayo, arte y filosofía. Quien busque una guía práctica de museos encontrará una lectura más reflexiva, con 375 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 375 páginas de Editorial Acantilado resultan manejables para leer por capítulos y volver a pasajes sobre pintores. Es el formato recogido para esta edición.",
+      "texto": "Pinacoteca soñada: Caminando entre pintores: 535, de Rafael Argullol, consta solo en tapa blanda. Sus 375 páginas forman un volumen amplio para leer con calma, marcar pasajes sobre pintores y volver a ellos sin la rigidez de la tapa dura. Quien prefiera pantalla debe contar con que no figura Kindle entre los formatos disponibles en esta edición de Editorial Acantilado.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Algo Barroco por el interés en arte y mirada sobre obras. Se diferencia porque Pinacoteca soñada: Caminando entre pintores: 535 es de Rafael Argullol y se presenta caminando entre pintores, según su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370331146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c59d25d60c191c0d",
+  "fuente_hash": "77edae4b6705d9a6",
   "origen": "meta-web"
 }

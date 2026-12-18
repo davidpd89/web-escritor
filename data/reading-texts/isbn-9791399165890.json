@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde la adolescencia que buscan fantasía con aventura protagonizada por jóvenes, como propone Hijas de la Sierpe de Marta Gadrián. No encaja con quien evita mundos con magia y criaturas fantásticas. Sus 354 páginas piden una lectura seguida de novela.",
+      "texto": "Hijas de la Sierpe encaja con lectores juveniles interesados en las aventuras fantásticas con elementos de humor. Se aleja de las preferencias de quienes buscan historias realistas o lecturas centradas exclusivamente en conflictos cotidianos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Hijas de la Sierpe resulta cómodo para llevar a clase o de viaje con sus 354 páginas. En Kindle se lleva entero en el móvil y permite retomar la lectura en cualquier momento.",
+      "texto": "La tapa blanda permite disfrutar de sus 354 páginas en papel sin el peso adicional de una cubierta rígida. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hijas de la Sierpe comparte con Aliada del villano (Romantasy), de Hannah Nicole Maehrer, la combinación de fantasía y humor. La diferencia está en la orientación juvenil y aventurera de la obra de Marta Gadrián frente al enfoque de comedia romántica del otro título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387739645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "055ac28c5261efcb",
-  "origen": "meta-web"
+  "fuente_hash": "0c056a4463c57579",
+  "origen": "chatgpt-web"
 }

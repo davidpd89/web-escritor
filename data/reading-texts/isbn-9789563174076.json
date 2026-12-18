@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee biografías y memorias centradas en política y actualidad y quiere el testimonio de Roberto Santana Ulloa en Itinerarios de un militante crítico. No encaja con quien busca novela o un manual breve, porque son 426 páginas de recorrido militante.",
+      "texto": "Itinerarios de un militante crítico, de Roberto Santana Ulloa, se dirige a lectores adultos interesados en las biografías, las memorias y la actividad política. Por su clasificación temática, encaja menos con quienes buscan ficción, aventuras o una novela de intriga. Sus 426 páginas corresponden a una obra de extensión considerable dentro de la lectura de no ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 426 páginas que permiten llevarlo y marcar fragmentos con facilidad. Ese formato resulta práctico para una lectura por capítulos y para consulta de episodios concretos.",
+      "texto": "Itinerarios de un militante crítico está disponible en tapa blanda, en una edición de Mago Editores. Sus 426 páginas hacen aconsejable tener en cuenta el volumen físico para leerlo durante desplazamientos o transportarlo habitualmente. La encuadernación flexible permite manejarlo sin la rigidez de una cubierta dura y conservarlo como ejemplar de consulta.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Itinerarios de un militante crítico puede ponerse junto a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, por su vinculación con las biografías y la política. La diferencia es que el segundo identifica expresamente a su protagonista, mientras que el primero destaca en su título la perspectiva de un militante crítico. También comparte el ámbito biográfico con \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi y Frédéric Lejeal, aunque este último señala una experiencia personal concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9782315023707",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c7d1b9b5dc63d29",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

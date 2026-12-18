@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blood Bank 2 (Distrito Manhwa) encaja con lectores interesados en la fantasía romántica, las relaciones sentimentales entre personajes masculinos y los mundos dominados por criaturas sobrenaturales. Su trama incorpora amenazas, secretos familiares y conflictos sobre los orígenes, por lo que se aleja de un romance centrado únicamente en la vida cotidiana.",
+      "texto": "Encaja con quien sigue manhwa vampírico con atracción entre Shell y One y encuentros en secreto. No encaja con quien busque empezar desde el principio, porque el título lo identifica como el n.º 2.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra combina romance y fantasía vampírica en una sociedad donde los vampiros ocupan una posición dominante. La relación entre Shell y One se desarrolla entre amenazas externas, tensiones familiares y preguntas sobre el pasado de uno de ellos.",
+      "texto": "Propone continuar la relación de Shell y One mientras los enemigos salen de las sombras en un mundo dominado por vampiros. Shell intenta librarse de su familia y One busca respuestas sobre sus orígenes.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra sus 432 páginas en una edición física de Distrito Manga. Es la opción disponible para quien prefiere leer el manhwa en papel y conservar el volumen completo.",
+      "texto": "La tapa blanda de Distrito Manga concentra 432 páginas en un tomo grueso para leer de una sentada o por capítulos en papel. Al ser el único formato disponible, no hay opción de llevarlo en el móvil ni de escucharlo. Para quien colecciona la serie de Shell y One, este ejemplar se guarda junto al tomo anterior en la estantería.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "edicion",
-        "formatos_disponibles"
+        "editorial",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con El dios de la muerte no puede matar (BL), donde también hay un vínculo con una figura ligada a la muerte. Se diferencia porque Blood Bank 2 (Distrito Manhwa) continúa una historia de vampiros con Shell y One ya en marcha.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8594f47f89243135",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

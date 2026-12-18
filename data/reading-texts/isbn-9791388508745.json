@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la historia de un lugar concreto y quiere conocer el relato de Montearenas. No encaja con quien busque una novela o una guía de viaje, porque el libro de Lines y Cinín Rodríguez Blanco se presenta como historia.",
+      "texto": "Encaja con quien busca una lectura breve de historia en castellano, con 64 páginas publicadas en octubre de 2026. Quienes esperen un tratado extenso o una novela larga encontrarán aquí una obra contenida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, así que la elección es tenerlo en papel o esperar a otra edición. Montearenas: El monte de los gigantes tiene 64 páginas en castellano, una extensión que se lee en dos o tres sesiones y que cabe en una bolsa junto a otros libros de historia. Su publicación es de 2026-10-23 y su contenido se sitúa en historia, por lo que la tapa blanda encaja con quien lo lee en casa y lo consulta después por un dato o un pasaje concreto.",
+      "texto": "Solo figura disponible en tapa blanda, una encuadernación ligera para sus 64 páginas. Resulta práctica para llevar en mochila o leer de una sentada sin el peso de una edición voluminosa.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Engañadores, fieles y prudentes\": Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, Montearenas: El monte de los gigantes comparte el enfoque histórico, aunque cambia por completo de firma y de extensión. Con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, la diferencia está en el asunto concreto: aquí pesa más la brevedad de 64 páginas que el recorrido por una publicación periódica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d8cc89fc43087dd2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

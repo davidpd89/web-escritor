@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los relatos de ciencia ficción y en particular de la ficción climática, en formato antología coral. No encaja con quien busque una novela única de un solo autor o un ensayo sobre clima, porque son varios autores y la editorial la incluye en relatos.",
+      "texto": "Resulta adecuada para lectores que prefieren piezas breves de ciencia ficción centradas en escenarios climáticos antes que una novela extensa. Quien espere una trama continua de un solo protagonista o un estudio técnico sobre meteorología no encontrará aquí ese formato.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una antología de ficción climática con varios relatos, como indica el título Clima futuro: Antología de ficción climática (Pluma futura). Es una obra coral de Víctor Valenzuela, Dioni Arroyo Merino, Francisco Guerrero y otros, reunida por Apache Libros en tapa blanda con 192 páginas.",
+      "texto": "Reúne piezas breves centradas en escenarios climáticos desde la ficción especulativa y el relato corto. Participan Víctor Valenzuela, Dioni Arroyo Merino, Francisco Guerrero, Cristina Martínez, María Belén Montoro, Bruno Puelles, María Concepción Regueiro Digón y Miguel Santander bajo el sello Apache Libros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en la edición de Apache Libros, con 192 páginas. Ese volumen en papel facilita leer un relato y dejarlo, volver a otro, subrayar nombres de autores como Víctor Valenzuela o Bruno Puelles y prestar el ejemplar, sin depender de cargador.",
+      "texto": "La tapa blanda de 192 páginas permite leer la antología por tandas, entre trayectos o en sesiones breves. Editada por Apache Libros en castellano desde el 2021-07-05, no ofrece alternativas digitales ni de audio en este catálogo, por lo que encaja mejor en mochila o préstamo que en lectura en pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Ende interminable: Edición con ilustraciones en blanco y negro, de Héctor Martínez Sanz, Cristina del Toro, Bruno Puelles, Javi Fernández Mata, Covadonga González-Pola, Alba Quintas Garciandia, Gloria T. Dauden, Josué Ramos, Marina Tena Tena por su estructura colectiva y la presencia de Bruno Puelles. En cambio, Clima futuro: Antología de ficción climática (Pluma futura) acota el foco a la ficción climática frente a otras propuestas del catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412079296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f49fc32be3b09588",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

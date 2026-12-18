@@ -4,33 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en novelas sobre la insatisfacción cotidiana, las obsesiones y la posibilidad de cambiar de vida. Aunque el encuentro entre Ramona y Faust articula la historia, su curiosidad mutua no nace de la atracción amorosa o sexual, por lo que se aparta de las expectativas habituales de una novela romántica.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea interesados en personajes que revisan su trabajo, su pareja y sus ilusiones. Quien busque una historia de amor convencional encontrará una curiosidad entre Ramona y Faust que no nace del amor ni del sexo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los páramos propone una novela de exploración psicológica con elementos de crítica y humor. La sequía proporciona el contexto ambiental de una historia que contrapone la existencia cotidiana de sus protagonistas con las vidas que podrían imaginar para sí mismos. El conflicto gira alrededor del inconformismo personal y la dificultad de abandonar hábitos arraigados.",
+      "texto": "Propone una novela de encuentro fortuito en el parador de Sau, con la sequía y la niebla como fondo. Ramona pasa dos noches sola y Faust dirige la presa vecina, y ese contraste sostiene un juego entre vidas reales e imaginadas.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 248 páginas de la edición en tapa blanda permiten leer la novela en varias sesiones sin manejar un ejemplar especialmente voluminoso. Kindle ofrece una alternativa para quienes prefieren leer en el móvil o en un lector electrónico y ajustar el tamaño de la letra durante los pasajes de reflexión psicológica.",
+      "texto": "En tapa blanda, sus 248 páginas se leen bien en papel y permiten volver a los diálogos entre Ramona y Faust. En Kindle resulta más práctico para llevarlo en el móvil y leerlo en trayectos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Biografía del fuego: 301, de Carlota Gurt, porque comparten autoría. Este título se concentra en Ramona y Faust durante un encuentro en el parador de Sau, así que la comparación ayuda a ver otro registro de Carlota Gurt fuera de ese escenario cerrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419089625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c9d409726dfde32f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -3,36 +3,38 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 96 páginas en castellano editadas por Kómikids el 2023-03-29. La edición en tapa blanda de Kómikids, con formato de Cómic y novela gráfica, pesa poco, cabe en la mochila y se abre bien para leer viñetas. Al ser de 96 páginas y estar en tapa blanda, se guarda fácil en casa y en el colegio.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles que disfrutan del cómic con fantasía, humor y monstruos. El título lo identifica como el n.º 3, así que quien empieza la serie puede buscar antes los volúmenes previos.",
       "evidencias": [
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Kómikids es en tapa blanda, con 96 páginas de cómic infantil con fantasía y humor. Es un tomo ligero para leer de una vez o repartir en sesiones cortas, y un niño puede llevarlo en la mochila sin cargar demasiado. Al guardarlo con el resto de la serie ocupa poco, aunque la cubierta flexible necesita más cuidado que una rígida si se usa a diario.",
+      "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
-        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte equipo creativo y lector con Emilio y Margot 4 ¡Gracias monstruos!, de Anne Didier, Olivier Muller, que continúa la misma serie. Frente a Anatol Lapifia Vol.3 ¡Nadie A La Vista!, de Anne Didier, Olivier Muller, mantiene la autoría y el cómic de aventuras, pero cambia de colección y protagonistas.",
+      "texto": "Emilio y Margot 4 ¡Gracias monstruos! continúa la misma serie de Anne Didier y Olivier Muller y mantiene a los monstruos en el centro del título. Emilio y Margot 3 Un jaleo monstruoso va justo antes, así que sirve para seguir el orden antes de pasar al cuarto tomo. La diferencia para decidir no es de autores ni de planteamiento, sino de momento de lectura dentro de la colección.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "categorias",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788412399721",
         "isbn-9788419183422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b382bb1abafd9685",
+  "fuente_hash": "753ed330abafed49",
   "origen": "meta-web"
 }

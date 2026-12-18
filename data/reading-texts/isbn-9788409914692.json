@@ -3,17 +3,27 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 398 páginas según la edición de Ediciones Conversaciones. Ese volumen en tapa blanda facilita la lectura pausada y la relectura de capítulos.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de desarrollo personal y filosofía dispuestos a una lectura de 398 páginas. Quien busque consejos rápidos en pocas páginas o una novela encontrará aquí una propuesta distinta.",
       "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La vida buena: Ver de otra manera, de Silvia Caselles, está en tapa blanda y suma 398 páginas. Ese grosor en flexible se maneja mejor por tramos, con marcadores en los pasajes de desarrollo personal y filosofía que se quieran repasar. Al figurar solo este formato, la decisión es leerlo en papel y asumir un volumen que ocupa espacio en la mochila.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, que propone cinco pilares de sabiduría frente a las conversaciones familiares de Silvia Caselles. Y con Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer, que plantea cincuenta reglas desde la filosofía clásica, distinto tono que Ver de otra manera.",
+      "texto": "Se acerca a A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio por el interés en cómo vivir. Frente a Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), La vida buena: Ver de otra manera no anuncia reglas numeradas.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
@@ -26,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "981cd1f0fb7eccc1",
+  "fuente_hash": "6b866585ccbbd5cb",
   "origen": "meta-web"
 }

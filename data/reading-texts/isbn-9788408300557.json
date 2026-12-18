@@ -4,39 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance juvenil que disfrutan de las historias sentimentales desarrolladas a lo largo de varios libros. Por su pertenencia a una serie, resulta menos adecuado para quienes buscan una novela romántica independiente o prefieren empezar una historia desde el principio.",
+      "texto": "Resulta adecuado para seguidores del romance juvenil que deseen cerrar el recorrido con 400 páginas en tapa dura. Quien busque una puerta de entrada aislada o un tono no romántico no obtendrá lo que necesita. La edición de Editorial Planeta está en español.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Planeta publicó esta edición especial en castellano el 26 de marzo de 2025, con 400 páginas y encuadernación en tapa dura. El título la identifica como el n.º 3 de Maxton Hall y su ISBN es 9788408300557, datos que permiten distinguirla de otras ediciones de la serie.",
+      "texto": "Se identifica como Maxton Hall 3 (Edición especial): Save Us, de Mona Kasten, en tapa dura de Editorial Planeta. El título lo identifica como el n.º 3 y abarca 400 páginas fechadas el 2025-03-26. Conserva la presentación especial uniforme de la serie.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "idioma",
+        "autores",
+        "edicion",
+        "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "isbn13"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar las 400 páginas de esta edición especial. Su formato responde tanto a la lectura doméstica como al interés por reunir los volúmenes de Maxton Hall en una colección física.",
+      "texto": "Disponible en tapa dura con 400 páginas, pensada para conservar el cierre de la serie en formato físico. Su encuadernación encaja bien como regalo para quien ya tiene los volúmenes anteriores. Tampoco dispone de edición Kindle ni audiolibro en los datos registrados.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se empareja de forma natural con Maxton Hall 1 (Edición especial): Save Me, de Mona Kasten y con Maxton Hall 2 (Edición especial): Save You, de Mona Kasten. A diferencia de esos dos títulos, Maxton Hall 3 (Edición especial): Save Us actúa como desenlace de la misma firma. Respecto a 31 días para enamorarte: Cada día, una carta, de Sophie Jomain, difiere en autoría.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408300533",
+        "isbn-9788408300540",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "189d67eb8ed68e0f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "124f6e4aa062d3a4",
+  "origen": "gemini-web"
 }

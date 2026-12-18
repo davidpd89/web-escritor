@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el capitaloceno y en las relaciones entre economía, política y transformación social. Su planteamiento conceptual se aleja de las lecturas orientadas a gestionar las finanzas personales o adquirir conocimientos empresariales prácticos.",
+      "texto": "Conecta con lectores interesados en el cruce entre economía, política y diseño para pensar el capitaloceno; no encaja con quien busque un informe técnico sectorial o una guía de inversión. Antonio Calleja-López y Ekaitz Cancela abordan el problema desde una perspectiva crítica y panorámica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 260 páginas en tapa blanda permiten abordar el ensayo mediante sesiones de lectura repartidas a lo largo de varios días. La edición física facilita subrayar conceptos relacionados con el capitaloceno y recuperar argumentos durante una segunda lectura.",
+      "texto": "En tapa blanda y con 260 páginas, mantiene un peso contenido para lecturas pausadas con notas al margen. Es una edición práctica para uso cotidiano, menos orientada a regalo de vitrina que una cubierta rígida.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global, de Laleh Khalili, coincide en examinar dinámicas económicas de alcance global, pero Planear la salida: Coordenadas para transitar el capitaloceno (GENERAL) incorpora un marco de transición ligado al diseño. A diferencia de 99 fraudes: Así nos engañan, de Rubén Sánchez, se aleja del inventario de casos puntuales para proponer coordenadas conceptuales.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409929818",
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8376ea0edc6ff22c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

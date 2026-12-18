@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vaca que quería ser un pez, de Nery Santos Gómez y Pedro Gabriel Gómez Santos, está dirigida al público infantil y juvenil. Sus 32 páginas permiten una lectura breve, distinta de las novelas extensas y de los libros de ensayo para adultos.",
+      "texto": "Encaja con público infantil que disfruta de cuentos con animales, a partir de una vaca que quería ser un pez. No encaja con quien busca una novela larga, porque tiene 32 páginas y firman Nery Santos Gómez y Pedro Gabriel Gómez Santos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vaca que quería ser un pez cuenta con una edición en tapa blanda de 32 páginas, publicada por Grupo Editorial Sial Pigmalión. Es un volumen físico breve que puede guardarse y transportarse con facilidad, además de utilizarse para lecturas compartidas.",
+      "texto": "Consta en tapa blanda de Grupo Editorial Sial Pigmalión, en castellano y con solo 32 páginas de Nery Santos Gómez y Pedro Gabriel Gómez Santos. Esa extensión breve lo hace ligero para leerlo de una sentada con público infantil, llevarlo en una mochila pequeña o guardarlo junto a otros cuentos. La tapa blanda pide algo más de cuidado que una tapa dura si se va a manosear a diario.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Yo, animal, de Nery Santos Gómez, por compartir autoría y la presencia animal que sugiere el título. Se diferencia porque aquí el centro es La vaca que quería ser un pez, con Pedro Gabriel Gómez Santos también en la firma.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388333507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9bbfd06ebd0be4c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "62cfceaf6616ae7d",
+  "origen": "meta-web"
 }

@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9791387689971",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos que siguen esta revista de ocio y quieren el número indicado en el título, con 192 páginas para leer por partes. No exige seguir una trama ni terminarlo de una vez. Quien busque una novela o, pese a una de sus clasificaciones, un texto de economía aplicada, encontrará una publicación de otro tipo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en tapa blanda, adecuada para hojear sus 192 páginas, marcar una sección y retomarla después. Es ligera para llevarla y consultarla fuera de casa. Al constar solo en papel, no hay opción de leerla en el móvil según los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación natural es Revista manual 15, el número anterior de la misma cabecera. Frente a GTA V. Vida de gangster virtual (No Ficción), este es un número de revista y no un libro centrado en un solo juego.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370316549",
+        "isbn-9791387689056"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a2c7902c57488e7e",
+  "origen": "meta-web"
+}

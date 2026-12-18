@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de ensayo sobre fútbol que quieren mirar el juego desde la historia y el tiempo libre, según la edición de José Luis Ibáñez Salas. No es para quien busca crónica de partidos o biografía de jugadores.",
+      "texto": "Encaja con quien busca un ensayo sobre fútbol desde la experiencia de verlo y sentirlo, en 162 páginas. No encaja con quien espera una crónica de partidos o una guía práctica de entrenamiento.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 162 páginas se leen en pocas sesiones y se llevan fácilmente. Al ser un ensayo breve de Marcial Pons Ediciones de Historia, el papel facilita el subrayado y la vuelta a capítulos concretos.",
+      "texto": "La única opción es la tapa blanda de Marcial Pons Ediciones de Historia, así que la decisión no es entre formatos sino si ese acabado encaja con el uso previsto. Con 162 páginas, Ver fútbol, sentir el fútbol (Confluencias) se lleva bien en mochila o bolso y se abre sin rigidez para leer por tramos. Para quien subraya o vuelve a pasajes concretos, la cubierta flexible resulta más práctica que una edición pensada solo para estantería.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Antimadridismo, de Carlos Agrasar Celemín, también centrado en el fútbol. La diferencia está en el enfoque del título: aquí manda ver y sentir el fútbol, allí una postura frente a un equipo concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409916955"
       ]
     }
   ],

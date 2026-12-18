@@ -4,51 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren las novelas de misterio y suspense a las historias centradas en las relaciones románticas. Sus 336 páginas permiten distribuir la lectura en varias sesiones sin abordar una novela especialmente extensa.",
+      "texto": "El aviso (edición limitada · Verano) (Campaña | Ahora por menos) se dirige a lectores adultos interesados en novelas de misterio. La obra de Paul Pen tiene 336 páginas y pertenece a una línea editorial de ficción de suspense. No encaja con quien busque una lectura centrada en el romance o alejada de los enigmas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publicó esta edición limitada de verano en mayo de 2026. El ejemplar reúne 336 páginas en castellano y combina la encuadernación en tapa blanda con el formato de bolsillo.",
+      "texto": "El aviso (edición limitada · Verano) (Campaña | Ahora por menos) corresponde a una edición de bolsillo publicada por Penguin Bolsillo en mayo de 2026. Reúne 336 páginas en castellano y utiliza encuadernación de tapa blanda. La denominación del título la distingue como edición limitada de verano dentro de la campaña Ahora por menos.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
         "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "formato_edicion",
-        "edicion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un ejemplar de bolsillo de 336 páginas para quienes prefieren leer en papel. Kindle permite llevar la novela en un dispositivo electrónico, ajustar el tamaño de letra y continuar la lectura durante los desplazamientos.",
+      "texto": "El aviso (edición limitada · Verano) (Campaña | Ahora por menos) puede leerse en tapa blanda o en Kindle. La edición física de Penguin Bolsillo reúne 336 páginas en un volumen de bolsillo, adecuado para transportar y conservar en una estantería. Kindle permite llevar la lectura en un dispositivo compatible sin cargar con el ejemplar de papel.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El aviso (Best Seller | Ficción) corresponde a otra presentación de la misma obra de Paul Pen, frente a esta edición limitada de verano. El canto de los grillos (Serie Luciérnagas 2) (Best Seller | Ficción) permite continuar con el mismo autor, aunque su título lo identifica como el n.º 2 de una serie.",
+      "texto": "El aviso (edición limitada · Verano) (Campaña | Ahora por menos) comparte autoría con El canto de los grillos (Serie Luciérnagas 2) (Best Seller | Ficción) y Trece historias (Best Seller | Ficción), ambas de Paul Pen. La diferencia está en el enfoque identificado: El aviso pertenece al misterio, El canto de los grillos se vincula también al terror y Trece historias reúne relatos sobre la cercanía de lo extraño. Así, la comparación permite distinguir una novela de misterio de una colección de historias.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466378888",
         "isbn-9788466389891",
-        "isbn-9788466391412"
+        "isbn-9788466395670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "04e1218778ba5b2e",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

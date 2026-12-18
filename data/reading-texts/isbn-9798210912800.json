@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ensayo y Divulgación científica interesados en arte y diseño y en reflexiones científicas contadas por Chelín Always. No encaja si busca una novela larga, porque Una cita con las células: Reflexiones ciéntificas de una mujer artista y libre de 1900 tiene 114 páginas y formato de ensayo breve.",
+      "texto": "El libro de Chelín Always, de 114 páginas, encaja con quienes buscan un cruce breve entre ensayo, divulgación científica y arte y diseño; no es la mejor elección para quien espere una novela tradicional.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 114 páginas y edición de Blurb en castellano. Una cita con las células: Reflexiones ciéntificas de una mujer artista y libre de 1900 de Chelín Always resulta ligero en mano, fácil de subrayar y de consultar en mesa por su extensión breve.",
+      "texto": "Tapa blanda de Blurb concentra sus 114 páginas en una edición física breve, adecuada para leer de una sentada o conservar como pieza de consulta. No cuenta con Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
-        "autores",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede cotejarse con Euskal Herriko zuhaitz monumentalak / Árboles monumentales de Euskal Herria (Ensayo), de Vicente Guinea González de Artaza, que también es ensayo con foco en naturaleza. A diferencia de La condición urbana: 180 (¿Que sabemos de?), de Francisco Colom González, aquí la autora Chelín Always cruza ciencia con mirada artística desde 1900.",
+      "texto": "Frente a Palabras y algoritmos: Cómo la inteligencia artificial transformará la escritura (INFORMATICA), de Camilo Chacón Sartori, se aleja del enfoque tecnológico para centrarse en reflexiones ligadas al arte y a las células. Con La condición urbana: 180 (¿Que sabemos de?), de Francisco Colom González, comparte la vocación de lectura breve, pero cambia el objeto de estudio.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387673383",
-        "isbn-9788400116224"
+        "isbn-9788400116224",
+        "isbn-9788426739551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e548831aadf1f4b3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

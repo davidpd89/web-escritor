@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guerra de los huesos: 3 (El imperio hundido), de Andrea Stewart, se dirige a lectores de fantasía y aventuras. El título lo identifica como el n.º 3 de El imperio hundido, un dato relevante para quienes siguen una serie por orden. No corresponde a una búsqueda de narrativa realista ajena a la fantasía.",
+      "texto": "Encaja con lectores adultos de fantasía que ya siguen El imperio hundido y aceptan un volumen de 560 páginas de Andrea Stewart. El título lo identifica como el n.º 3, así que quien empiece por aquí entra en una serie avanzada y puede encontrarse con referencias a entregas anteriores. Quien busque una novela autoconclusiva o una lectura corta debe valorar antes esa extensión y ese lugar en la serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La guerra de los huesos: 3 (El imperio hundido) cuenta con una edición en tapa dura de 560 páginas. La cubierta rígida aporta protección al volumen durante su conservación y la extensión exige espacio para transportarlo. Gamon Fantasy publica esta edición en castellano.",
+      "texto": "La guerra de los huesos: 3 (El imperio hundido), de Andrea Stewart, se edita en tapa dura de Gamon Fantasy, con 560 páginas. La cubierta rígida protege un volumen grueso pensado para conservar junto al resto de la serie y para releer con el libro apoyado. A cambio, pesa más en la mochila y resulta menos cómodo para leer de pie o en trayectos largos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una comparación posible es A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, por el componente mágico que anuncia su serie. La guerra de los huesos: 3 (El imperio hundido) se presenta como fantasía de Andrea Stewart y suma 560 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "574d25abbb5579dd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "583271d635e730c8",
+  "origen": "meta-web"
 }

@@ -1,28 +1,27 @@
 {
   "id": "isbn-9791388376139",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes y profesionales del movimiento interesados en diseñar experiencias motrices inclusivas desde una mirada ética. No encaja con quien busca ficción o un manual deportivo centrado solo en rendimiento, porque la obra se sitúa en el ensayo sobre inclusión.",
+      "texto": "Encaja con lectores adultos vinculados a la educación y al diseño de experiencias motrices inclusivas. No encaja con quien busque una novela o un manual de ejercicios sin marco ético, porque el subtítulo anuncia una mirada ética.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata el Diseño Universal para la Motricidad (DUM) para diseñar experiencias motrices inclusivas. El enfoque es el de la colección Actium: Movimiento y Desarrollo, con autoría de Coral Elizondo Carmona, Olga Rodriguez Ferrán, Ingrid Lafuente i Fons.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de formación sobre Diseño Universal para la Motricidad (DUM) y experiencias motrices inclusivas. Coral Elizondo Carmona, Olga Rodriguez Ferrán e Ingrid Lafuente i Fons lo presentan en 99 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 99 páginas, formato ligero para llevar a clase o a reuniones y consultar entre sesiones. Al ser breve, se lee de una sentada y sirve como material de referencia rápida.",
+      "texto": "Está disponible en tapa blanda, un formato ligero para sus 99 páginas y para llevarlo a sesiones de formación. Al no figurar otro formato, la elección se reduce a esta edición en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -30,7 +29,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y planteamiento con Neuropedagogía y DUA 3.0 (Recursos educativos), de Coral Elizondo Carmona, pues ambos aplican el Diseño Universal al aprendizaje, pero este volumen acota el DUM a la motricidad y a experiencias inclusivas, no al marco general del DUA.",
+      "texto": "Se compara con Neuropedagogía y DUA 3.0 (Recursos educativos), de Coral Elizondo Carmona, por compartir autoría y orientación educativa. Se diferencia porque este libro se centra en la motricidad y en diseñar experiencias motrices inclusivas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -43,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "475fd17940cec06d",
+  "fuente_hash": "f1b6619c484dacc3",
   "origen": "meta-web"
 }

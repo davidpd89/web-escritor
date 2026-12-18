@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cosas más preciosas (Novela) encaja con quien sigue a Rebecca Yarros en Romance y narrativa contemporánea. Al ser novela de 512 páginas centrada en romance, no encaja con quien busca ensayo histórico o fantasía épica.",
+      "texto": "Encaja con lectores de romance que buscan seguir a Rebecca Yarros en Las cosas más preciosas (Novela), una novela de 512 páginas en la edición de Booket. Su presentación la sitúa también en narrativa contemporánea, así que el interés principal está en la relación y no en una trama breve de género. Quien prefiera lecturas cortas, busque fantasía o quiera terminar un libro en pocas sesiones encontrará una extensión considerable. La fecha de publicación indicada es 2026-09-30.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda, con 512 páginas. Esa extensión en tapa blanda sirve para lectura continuada y para llevarlo fuera de casa.",
+      "texto": "Solo consta en tapa blanda, en la edición Libro de bolsillo · Booket. Para 512 páginas, el bolsillo reduce el volumen en la mochila frente a una tapa dura, aunque exige más cuidado si se va a releer o prestar. La fecha de publicación indicada es 2026-09-30.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada, también de Rebecca Yarros. La diferencia está en el planteamiento: Las cosas más preciosas (Novela) se presenta como romance, mientras el título afín se identifica con Empíreo 3.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408310129"
       ]
     }
   ],

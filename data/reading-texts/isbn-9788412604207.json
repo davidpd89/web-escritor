@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bicho hambriento se dirige a lectores que buscan fantasía, aventuras y relatos en una misma obra. Carlton Mellick III firma este volumen de 302 páginas, menos afín a quienes prefieren exclusivamente narrativa realista o historias sin elementos fantásticos.",
+      "texto": "Encaja con quien busca fantasía de Carlton Mellick III en una novela de 302 páginas editada por Orciny Press. El título, Bicho hambriento, ya avisa de una criatura central y de un tono alejado del realismo cotidiano. No encaja con quien prefiere historias realistas, fantasía juvenil convencional o una lectura muy breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bicho hambriento se presenta en tapa blanda, con 302 páginas en castellano. La edición de Orciny Press reúne su contenido en un volumen de papel flexible, que puede transportarse y colocarse en una estantería sin el espacio adicional de una cubierta rígida.",
+      "texto": "La edición de Orciny Press es en tapa blanda y es el único formato disponible para sus 302 páginas. Es un volumen de novela para leer en papel en casa o llevar en una bolsa, sin la protección extra de una tapa dura. No consta versión para móvil o lector electrónico, así que no hay forma de aligerar el peso en pantalla.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Caníbales de caramelandia, también de Carlton Mellick III, porque en ambos casos el título pone una criatura extraña en el centro. En aquel aparecen caníbales hechos de caramelo; aquí el foco es un bicho hambriento, así que cambia el tipo de amenaza fantástica. Comparten autoría y fantasía, pero no el mismo planteamiento de partida.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412837278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9062e07df75ea9a4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b2af3636c5e24b4a",
+  "origen": "meta-web"
 }

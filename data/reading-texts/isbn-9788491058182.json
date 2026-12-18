@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes desean ampliar su conocimiento de Fiódor M. Dostoievski mediante varias de sus obras. Las 1401 páginas del conjunto plantean una lectura prolongada, menos adecuada para quien busca acercarse a los clásicos mediante un único volumen de extensión reducida.",
+      "texto": "Conviene a lectores adultos que quieran abordar un conjunto amplio de Fiódor M. Dostoievski, con 1401 páginas reunidas en un estuche. No es la mejor opción para quien desee empezar por una obra corta o evitar volúmenes de gran extensión.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche en tapa blanda permite conservar juntas las obras y disponer de una presentación física para regalar. La alternativa en Kindle facilita la lectura de un conjunto cuya edición impresa alcanza las 1401 páginas, especialmente fuera de casa.",
+      "texto": "En tapa blanda, el conjunto de 1401 páginas ofrece presencia física de colección, aunque resulta pesado para llevar a diario. Kindle reduce el espacio en mochila o bolso para leer en dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El idiota: Ediciones icónicas, comparte autoría de Fiódor M. Dostoievski pero integra más material en un mismo estuche. Con Humillados y ofendidos mantiene el mismo autor, con un encuadre de obra individual frente a este conjunto.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058175",
+        "isbn-9788491058564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b95c0f8bd8869b28",
-  "origen": "chatgpt-web"
+  "fuente_hash": "37ed7a54a497a567",
+  "origen": "gemini-web"
 }

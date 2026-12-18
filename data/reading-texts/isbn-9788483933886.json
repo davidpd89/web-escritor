@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano los cuentos de Hermanos Grimm completos en una sola edición de referencia. No encaja con quien busque una selección breve ilustrada para primera lectura; son 1152 páginas en tapa dura.",
+      "texto": "Cuentos completos: 395 (Voces / Literatura) encaja con lectores adultos que quieren reunir cuentos de Hermanos Grimm en un solo volumen. Sus 1152 páginas lo alejan de quien busca una selección breve para niños pequeños.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura de Páginas de Espuma, las 1152 páginas aguantan mejor la relectura, la consulta y el regalo. Al ser el único formato disponible, es la opción para tener los 395 cuentos reunidos sin depender de pantalla.",
+      "texto": "Consta en tapa dura, una opción resistente para un volumen de 1152 páginas que se consulta muchas veces. Ese formato ayuda a conservarlo en estantería y a regalarlo como edición completa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona directamente con Blancanieves y otros cuentos, también de Hermanos Grimm. La diferencia está en el alcance: Cuentos completos: 395 (Voces / Literatura) anuncia una recopilación completa y suma 1152 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408299837"
       ]
     }
   ],

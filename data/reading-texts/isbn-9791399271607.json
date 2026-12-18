@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en la vida en comunidad desde una mirada de religión y espiritualidad. Quien busque una novela o un texto ajeno a ese ámbito puede no encontrar aquí lo que busca.",
+      "texto": "Encaja con quien busca religión y espiritualidad en un texto breve de Dietrich Bonhoeffer sobre la vida en comunidad. No encaja con quien busque ficción o una lectura sin contenido religioso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Nicodemo Ediciones tiene 110 páginas en castellano, una extensión que se lee en pocas sesiones. En Kindle, ese mismo texto de Dietrich Bonhoeffer se lleva entero en el móvil para aprovechar ratos cortos. La tapa blanda queda en papel y el Kindle queda en el móvil, así que la elección depende de dónde se lea Vida en comunidad.",
+      "texto": "En tapa blanda, la edición de Nicodemo Ediciones reúne 110 páginas en castellano de Dietrich Bonhoeffer. Es ligera para llevar, subrayar y anotar ideas sobre la vida en comunidad. En Kindle se lee en el móvil y sirve para consultas breves fuera de casa sin cargar el ejemplar.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "sinopsis_editorial",
+        "idioma",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, por el interés religioso. Difiere porque Dietrich Bonhoeffer se centra en la vida en comunidad en 110 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo",
-        "autores"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],

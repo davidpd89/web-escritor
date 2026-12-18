@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de fantasía en cómic breve que prefieren historias de 48 páginas. La cueva cercana al cafe, de Mikey Please, se mueve entre lo infantil y juvenil y no cuadra con quien busca novela extensa o relato histórico.",
+      "texto": "Con 48 páginas de fantasía ilustrada firmadas por Mikey Please, resulta accesible para lectores jóvenes o para una sesión breve; no encaja con quien busca una novela larga ni tramas de adultos. La edición de Norma Editorial mantiene el castellano como idioma de lectura.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, que es el formato disponible y el de su edición de Norma Editorial. Con 48 páginas, La cueva cercana al cafe, de Mikey Please, resiste el uso infantil y se presta al regalo y a la lectura compartida en una sentada. Al ser tapa dura con fecha de publicación 2026-09-04, mantiene el álbum protegido en mochila y estantería.",
+      "texto": "La cueva cercana al cafe se ofrece en Tapa dura, un acabado resistente para 48 páginas que soporta bien el uso repetido y el regalo. No dispone de edición en tapa blanda, Kindle ni audiolibro en el catálogo actual.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador, de Mar Benegas, que abre una serie con magia, humor y aventuras, La cueva cercana al cafe se presenta como una pieza breve de 48 páginas. A diferencia de A la luz de la oscuridad, de Aitor Saraiba, aquí la autoría corresponde a Mikey Please en Norma Editorial.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "fecha_publicacion"
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387906023",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0060cb3d0c5f41f3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

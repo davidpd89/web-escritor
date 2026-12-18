@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788497840439",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un ensayo de psicología sobre comunicación en seres vivos, de la mano de Boris Cyrulnik. Del gesto a la palabra: La etología de la comunicación en los seres vivos: 100559 (Psicología) tiene 160 páginas y está editado por Gedisa. No encaja con quien quiere novela, poesía o recetario de cocina.",
+      "texto": "Encaja con lectores adultos interesados en psicología y en la comunicación en los seres vivos, como anuncia el subtítulo. No encaja con quien busca ficción, porque el libro se presenta como un trabajo de Boris Cyrulnik sobre etología.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 160 páginas de Gedisa se leen en una tarde y permiten subrayar términos de comunicación. El volumen de 160 páginas resulta ligero para llevar en bolsa y deja espacio para notas al margen mientras se lee Del gesto a la palabra: La etología de la comunicación en los seres vivos: 100559 (Psicología).",
+      "texto": "Solo consta en tapa blanda de Gedisa, un formato ligero para un texto de 160 páginas de Boris Cyrulnik. Permite subrayar, poner notas al margen y llevarlo a clase, biblioteca o consulta sin el peso de una cubierta rígida. Al no constar en pantalla, la lectura y las anotaciones quedan ligadas al ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El Amor Que Nos Cura porque ambos son de Boris Cyrulnik. Se diferencian en el foco del título: este trata la comunicación en los seres vivos y el otro pone el acento en el amor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497840859",
+        "isbn-9788425453380"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca91ceff64a52d46",
+  "fuente_hash": "fca6ffa82330b4fa",
   "origen": "meta-web"
 }

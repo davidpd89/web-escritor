@@ -1,43 +1,41 @@
 {
   "id": "isbn-9791388406478",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca desarrollo personal, psicología y ensayo sobre intimidad en un mundo hiperconectado. No encaja con quien quiere novela o manual técnico, porque El algoritmo no te quiere: Intimidad humana en un mundo hiperconectado es un ensayo de 200 páginas.",
+      "texto": "Encaja con lectores de ensayo y psicología interesados en la intimidad humana en un mundo hiperconectado, tema que anuncia el subtítulo de Begoña Albalat. No encaja con quien busque ficción o un manual técnico sobre algoritmos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 200 páginas, la tapa blanda resulta cómoda para lectura de ensayo y para anotar. Al tratarse de un texto sobre intimidad humana en entorno digital, el formato ligero favorece la lectura continuada.",
+      "texto": "El algoritmo no te quiere: Intimidad humana en un mundo hiperconectado se ofrece en tapa blanda, práctica para un volumen de 200 páginas que se lee en papel. No hay opción en Kindle entre los formatos disponibles para leerlo en el móvil.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El síndrome de la impostora (edición especial): ¿Por qué las mujeres siguen sin creer en ellas mismas? (FEMINISMO), de Elisabeth Cadoche, Anne de Montarlot, ambos son ensayos de psicología en tapa blanda con 200 páginas. El algoritmo no te quiere: Intimidad humana en un mundo hiperconectado, de Begoña Albalat, centra el foco en intimidad humana en mundo hiperconectado. Difieren en autoría y tema, uno sobre impostora y otro sobre algoritmo",
+      "texto": "Se acerca a A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento), de Casilda Sánchez Varela, por tratar vínculos y soledad desde el ensayo. Se diferencia de Crisis ecológica, cambio climático y psicología humana, de Antoni Talarn, porque Begoña Albalat pone el foco en el algoritmo y la hiperconexión.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411005616"
+        "isbn-9788418967931",
+        "isbn-9791387970437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f48aee3125949bd",
+  "fuente_hash": "003c8e3351996ee6",
   "origen": "meta-web"
 }

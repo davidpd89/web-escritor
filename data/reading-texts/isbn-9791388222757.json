@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un diario contado por Ada, con cero filtros, sobre sobrevivir sola en un campamento de verano sin su mejor amiga Riley y haciendo el ridículo. No encaja si quiere aventura sin humor de vergüenza ni entorno de colegio y campamento.",
+      "texto": "Encaja con lectores de edad escolar que disfrutan del humor cotidiano, las historias de amistad y las situaciones embarazosas. Su conflicto gira alrededor de la convivencia en un campamento, por lo que se aleja de las aventuras centradas en grandes peligros o amenazas sobrenaturales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto) suma 240 páginas y resiste mejor el trote diario y el préstamo entre lectoras. En Kindle se lee entero en el móvil y ocupa poco para llevar al propio campamento.",
+      "texto": "La tapa dura ofrece una encuadernación resistente para las 240 páginas del libro y su consulta repetida. La edición Kindle permite llevar la historia completa en un dispositivo electrónico sin añadir peso a la mochila.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición), de Anouk Ricard, comparte el interés por las relaciones entre amigos y las situaciones disparatadas. Maddie Frost sitúa el conflicto en un campamento de verano y lo presenta mediante el diario de una protagonista que debe desenvolverse sin su mejor amiga.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388154355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc7fe531aeac94b2",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

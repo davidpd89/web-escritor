@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cambios de estación, de Carmen Serrano Coello, se dirige a quienes buscan poesía en castellano y prefieren libros de extensión reducida. Sus 104 páginas permiten acercarse al género mediante un volumen breve. No responde a la búsqueda de una novela con una trama narrativa extensa.",
+      "texto": "Encaja con lectores de poesía que buscan un volumen breve, de 104 páginas, firmado por Carmen Serrano Coello. Quien espere una novela con trama seguida encontrará en Cambios de estación un libro de otro género.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cambios de estación se publica en tapa blanda, con 104 páginas en castellano. La edición de Editorial Letras Cubanas reúne el contenido en un volumen físico relativamente breve, manejable para llevar en el bolso o consultar en distintos momentos. Su encuadernación permite incorporarlo a una colección de poesía en papel.",
+      "texto": "La edición en tapa blanda reúne sus 104 páginas en un ejemplar manejable para leer a ratos y volver a páginas concretas. Al ser el único formato disponible, no hay opción de lectura en pantalla para esta edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 poemas para matar el tiempo porque ambos títulos se mueven en el terreno del poema. Se diferencia en la autoría, Carmen Serrano Coello frente a Manuel Vivanco, y en que aquel anuncia una cifra cerrada de poemas.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d702f8c08b973dd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f73aad91a535b4b5",
+  "origen": "meta-web"
 }

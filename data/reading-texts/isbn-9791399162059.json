@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Diario de obra, de Lucila Bodelón, un título de 60 páginas que la editorial sitúa entre arte y diseño y ensayo. No encaja con quien busca novela o relato largo, porque es un registro breve en tapa blanda.",
+      "texto": "Atrae a quien sigue el trabajo de Lucila Bodelón y busca piezas breves vinculadas a arte y diseño. Quien espere una novela de trama extensa o un manual paso a paso quedará fuera de su terreno.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda entre los formatos disponibles, con 60 páginas en la edición de Non Finito Ediciones en castellano. Ese formato pesa poco y permite subrayar y llevar Diario de obra, de Lucila Bodelón, a la obra sin depender de pantalla. No hay versión en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Editado en tapa blanda por Non Finito Ediciones, Diario de obra concentra 60 páginas fáciles de consultar de una sentada. Su encuadernación flexible encaja bien en carpetas de estudio, sin alternativa en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma",
         "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga de forma inmediata con Vacío y Espesura, de Lucila Bodelón, por autoría, y con 100 historias breves sobre diseño, de Cristóbal Páez, por su vínculo con el diseño. A diferencia del recorrido panorámico de Cristóbal Páez, aquí el foco recae en la firma de Lucila Bodelón.",
+      "evidencias": [
         "autores",
-        "formato_edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399162042",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f90cade9a1687124",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

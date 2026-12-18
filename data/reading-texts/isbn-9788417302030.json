@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia con intriga y resolución de caso, de 176 páginas, para lectura en tapa blanda. No encaja si espera una novela larga con muchos personajes o tramas secundarias, porque es un volumen corto de 176 páginas centrado en un caso.",
+      "texto": "Encaja con quien busca misterio y thriller breve de Antonio Sarabia, con 176 páginas en la edición de Libros del Lince. Esa extensión permite terminarlo en pocas sesiones sin comprometerse con una novela larga. No encaja con quien quiera una trama extensa o una lectura alejada del suspense.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No tienes perdón de Dios (SIN COLECCION) en Tapa blanda, con 176 páginas en edición de Libros del Lince, se abre bien y pesa poco para leer en trayectos. Al ser el formato disponible en Tapa blanda, permite marcar pistas y volver atrás sin depender de batería.",
+      "texto": "En tapa blanda, sus 176 páginas forman un volumen ligero para llevar a diario y leer en ratos cortos. La edición de Libros del Lince se guarda con facilidad en un bolso sin el peso de una cubierta rígida. Para quien alterna varios libros, su grosor reducido ayuda a no cargar de más.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 25 días hasta Navidad por compartir el terreno del thriller que anuncia ese título en el catálogo. Se diferencia en la autoría y en la extensión de este volumen, 176 páginas de Antonio Sarabia frente a Per Jacobsen en el otro. Quien busque una lectura breve de suspense tiene aquí el dato de páginas como criterio claro.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],

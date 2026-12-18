@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sus 66 páginas encajan con lectores que buscan una aventura breve dentro de la ciencia ficción. Quienes prefieren historias de largo recorrido o narrativa estrictamente realista encontrarán aquí una propuesta de otro género y extensión.",
+      "texto": "Las aventuras de Bella, en casa M encaja con lectores de ciencia ficción que buscan una lectura breve de 66 páginas. Se aleja de las preferencias de quienes disfrutan de obras extensas del género.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 66 páginas conforman un volumen ligero para llevar fuera de casa. Su reducida extensión permite plantear la lectura en pocas sesiones sin cargar con un libro voluminoso.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 66 páginas en castellano. Su reducida extensión facilita llevar el libro durante los desplazamientos y leerlo en sesiones cortas sin recurrir a dispositivos electrónicos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Bella, en casa M y 257: Camino a la Inmortalidad ofrecen propuestas afines dentro de la ficción especulativa. El título de Ricardo Jose Aponte Torres apunta hacia la inmortalidad, mientras que el de Alba Lorente sitúa las aventuras de su protagonista en un entorno doméstico.",
+      "texto": "Las aventuras de Bella, en casa M comparte el ámbito de la ciencia ficción con 1984, de George Orwell, y 2.350, ¡El año del contacto!, de Carlos García Barbé. La obra de Alba Lorente ofrece una alternativa de 66 páginas y permite explorar el género desde una autoría diferente.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9798951264879"
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72557ad95ba063fa",
+  "fuente_hash": "f7f5070365e9e5ed",
   "origen": "chatgpt-web"
 }

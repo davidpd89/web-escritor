@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan de mesa 1583 1627, de Ignacio Cano Rivero, encaja con lectores de arte y diseño interesados en imaginería y en la figura de Juan de Mesa entre 1583 y 1627. No encaja con quien busque fantasía o novela contemporánea, porque es un volumen en tapa blanda de 256 páginas publicado por Agencia Andaluza de Instituciones Cultur.",
+      "texto": "Se dirige a lectores interesados en el arte desde una perspectiva histórica y centrada en una figura concreta. Sus 256 páginas ofrecen una extensión adecuada para quien busca una lectura monográfica, frente a quienes prefieren una introducción general al diseño o una obra de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo está en Tapa blanda, con 256 páginas, formato ligero para consulta en sala o biblioteca. Al ser tapa blanda, permite llevarlo a exposiciones y manejar imágenes y notas sin el peso de la dura.",
+      "texto": "La edición en tapa blanda contiene 256 páginas en castellano. La cubierta flexible permite manejar el volumen durante sesiones de consulta, alternar la lectura con la toma de apuntes y conservarlo como parte de una biblioteca especializada en arte.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juan de mesa 1583 1627 comparte el interés por la cultura visual con 100 fotografías que remueven la conciencia, aunque este último se centra en imágenes de la historia contemporánea. Frente a 100 historias breves sobre diseño, presenta un asunto más delimitado en torno a una figura y un periodo histórico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "477120e03affcc33",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

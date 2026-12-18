@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan en El Manto del Dios: Una novela, de Luis Rousset, una historia de misterio y aventuras en 228 páginas. No encaja con quien quiere ensayo histórico o no ficción documentada.",
+      "texto": "El Manto del Dios: Una novela encaja con lectores adultos que buscan ficción centrada en el misterio y las aventuras. La obra de Luis Rousset tiene 228 páginas, una extensión relativamente contenida; resulta menos afín a quienes prefieren novelas históricas documentales o relatos centrados exclusivamente en relaciones románticas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda mantiene la edición de Authorhouse en castellano con sus 228 páginas para lectura seguida y para prestar. En Kindle pesa poco, entra en el bolsillo del móvil y deja ajustar letra de El Manto del Dios: Una novela.",
+      "texto": "El Manto del Dios: Una novela puede leerse en tapa blanda o en Kindle, dos opciones para sus 228 páginas. La edición física de Authorhouse permite conservar el volumen en papel, mientras que Kindle facilita la lectura desde un dispositivo electrónico o el móvil sin transportar el libro impreso.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado y Bárbara Montes, comparte con El Manto del Dios: Una novela su vinculación con el misterio y las aventuras. La diferencia identificable está en la autoría y la presentación: la primera lleva un número de entrega en el título, mientras que la obra de Luis Rousset se identifica simplemente como una novela de 228 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "757b421d88175f3e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

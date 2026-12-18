@@ -1,33 +1,36 @@
 {
   "id": "isbn-9788412837230",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Damien Wayne Echols y Lorri Davis se dirige a lectores interesados en los rituales, la espiritualidad y el desarrollo personal. Su orientación hacia las prácticas mágicas la diferencia de las novelas de fantasía y de los estudios científicos sobre religión.",
+      "texto": "Encaja con lectores adultos de religión y espiritualidad que buscan un grimorio firmado por Damien Wayne Echols y Lorri Davis. No encaja con quien quiere una novela, porque RITUAL: Un grimorio imprescindible: 5 (Fnord) tiene 258 páginas de ese tipo de libro.",
       "evidencias": [
-        "autores",
         "categorias",
-        "afines_catalogo"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Orciny Press está disponible en tapa blanda y contiene 258 páginas en castellano. Su encuadernación permite consultar el contenido en papel, volver a determinados apartados y transportar el volumen sin necesidad de dispositivos electrónicos.",
+      "texto": "Solo consta en tapa blanda de Orciny Press, en castellano y con 258 páginas de Damien Wayne Echols y Lorri Davis. Como grimorio, el papel permite abrirlo por una sección, marcar páginas y consultarlo durante la práctica sin pantalla de por medio. La cubierta flexible ayuda a transportarlo, aunque sus 258 páginas ya forman un tomo que pide bolso.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esta obra comparte con ÁNGELES Y ARCÁNGELES: Una guía para practicantes de magia: 4 (Fnord) el interés por las prácticas espirituales y la autoría de Damien Wayne Echols. La primera se presenta como un grimorio escrito junto a Lorri Davis, mientras que la segunda aborda específicamente los ángeles y arcángeles desde una perspectiva vinculada a la magia.",
+      "texto": "Se parece a ÁNGELES Y ARCÁNGELES: Una guía para practicantes de magia: 4 (Fnord), de Damien Wayne Echols, por compartir autor y serie. Se diferencia porque aquí firman Damien Wayne Echols y Lorri Davis y el título centra el ritual.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788412837223"
@@ -36,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8a8081dc04d317b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "608886e663055622",
+  "origen": "meta-web"
 }

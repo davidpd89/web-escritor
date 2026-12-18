@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9789870566175",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee poesía en castellano de Nicolás Rey y prefiere volúmenes muy breves de 74 páginas. No encaja con quien busca narrativa extensa o una antología de varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa blanda, con 74 páginas en la edición de Lulu.com. Ese formato delgado de Conflicto de Poderes se guarda fácil y permite releer poemas sueltos sin cargar con un tomo grande.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Ballotage, de Nicolás Rey, comparte autoría de Nicolás Rey y el sello de poesía breve, pero son títulos distintos. Con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en género poético, aunque cambia de autor y de extensión respecto a Conflicto de Poderes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789870566182",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "630bcef08bf1a032",
+  "origen": "meta-web"
+}

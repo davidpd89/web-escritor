@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788425236198",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a comunicadores, creativos y emprendedores interesados en utilizar recursos narrativos en su trabajo. Su orientación hacia la comunicación estratégica lo aleja de una lectura centrada exclusivamente en la ficción o el entretenimiento literario.",
+      "texto": "Encaja con comunicadores, creativos y emprendedores que buscan herramientas narrativas, como dice el subtítulo. No encaja con quien quiera leer ficción ni con quien busque teoría sin aplicación profesional.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 264 páginas en un volumen físico que permite consultar y revisar las herramientas narrativas durante el trabajo. Kindle ofrece el mismo título en formato digital, apropiado para llevar la lectura en el móvil o acceder a ella sin transportar el ejemplar impreso.",
+      "texto": "En tapa blanda se consulta y se anota bien en sus 264 páginas; en Kindle se lleva en el móvil para revisar ideas fuera del escritorio. El papel facilita volver a páginas concretas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más, de Irina MONTES Montes de Oca, por el carácter práctico y formativo. Se diferencia porque este libro trata de storytelling como estrategia de comunicación.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ef28b417290725c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "99ee82dd22cbadc7",
+  "origen": "meta-web"
 }

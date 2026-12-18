@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de las novelas románticas ambientadas en épocas pasadas y con quienes buscan ampliar sus lecturas de Julia Quinn. Resulta menos acorde con los intereses de quienes prefieren la ficción histórica centrada exclusivamente en acontecimientos políticos o sociales.",
+      "texto": "Encaja con lectores de romance histórico de Julia Quinn que aceptan una novela de 320 páginas. No encaja con quien prefiera ambientes actuales o relatos cortos independientes.",
       "evidencias": [
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 320 páginas y ofrece una encuadernación apropiada para conservar el volumen o regalarlo. Kindle permite ajustar el tamaño de letra y continuar la lectura desde distintos dispositivos. El audiolibro facilita seguir la novela durante desplazamientos o actividades cotidianas.",
+      "texto": "La tapa dura protege mejor las 320 páginas si se va a regalar o releer. El Kindle facilita llevarlo en el móvil, mientras que el audiolibro permite escucharlo sin leer en pantalla.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con A Sir Phillip con amor (Titania época) y El duque y yo (Bridgerton 1) (Titania época). Los tres títulos permiten ampliar la lectura de la producción literaria de Julia Quinn. El segundo identifica expresamente su posición inicial dentro de Bridgerton, mientras que Por culpa de Miss Bridgerton (Titania época) presenta una denominación diferente.",
+      "texto": "A Sir Phillip con amor comparte autora y romance histórico con Por culpa de Miss Bridgerton. El duque y yo (Bridgerton 1) se diferencia porque su título lo identifica como el n.º 1.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f757666f0f24fb7f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eb7ac8116d3dd0c5",
+  "origen": "meta-web"
 }

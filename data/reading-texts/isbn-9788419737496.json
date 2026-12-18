@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hail Satan Redux (IMPRONUNCIABLES), de Simon Hanselmann, se dirige a lectores de cómic y novela gráfica que prefieren obras en castellano. Sus 132 páginas encajan con una lectura de extensión contenida, pero no con quien busca una novela exclusivamente en prosa o un volumen de muchas páginas.",
+      "texto": "Encaja con lectores adultos de cómic y humor que buscan un volumen breve de Simon Hanselmann, de 132 páginas. No encaja con quien prefiera humor infantil o una novela gráfica extensa.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hail Satan Redux (IMPRONUNCIABLES) se publica en tapa dura, con 132 páginas y edición de Fulgencio Pimentel. La encuadernación rígida protege las cubiertas durante la manipulación y el almacenamiento, mientras que su extensión permite consultar el cómic sin manejar un volumen especialmente grueso.",
+      "texto": "Se ofrece en tapa dura, con 132 páginas, un formato resistente para un cómic breve que se hojea y se relee. La cubierta rígida lo protege mejor si se guarda junto a otros tomos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con A calzón quitado (La Volátil), de Agustina Guerrero, porque ambos se sitúan en el cómic de humor. Se diferencia por la autoría de Simon Hanselmann y por su título en inglés.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64b3faeed2e8dac3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b48242a30e7a6197",
+  "origen": "meta-web"
 }

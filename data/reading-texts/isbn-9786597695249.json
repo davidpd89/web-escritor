@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción en castellano que buscan una novela extensa; sus 632 páginas piden tiempo y seguimiento. No encaja con quien evita lo especulativo o prefiere historias breves y cerradas en pocas horas.",
+      "texto": "Epoptes: A-1 - Libro -1: 2 se dirige a lectores interesados en obras extensas de ciencia ficción con espacio para el ensayo y los relatos. No encaja con quien busca lecturas breves, novela romántica o narrativa infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 632 páginas de Epoptes: A-1 - Libro -1: 2, de Anderson MacArthur, se manejan mejor para subrayar y volver atrás. En Kindle se lleva completo en el móvil y permite ajustar el tamaño de letra, sin edición en tapa dura ni audiolibro entre los formatos disponibles.",
+      "texto": "En tapa blanda ofrece 632 páginas en papel, una opción pensada para lectura reposada en casa o para regalar el volumen físico. En Kindle permite llevar las 632 páginas en el móvil o en el lector electrónico sin cargar con el peso del libro de Bertoli Editorial.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 1984, de George Orwell, Epoptes: A-1 - Libro -1: 2 es una obra de Anderson MacArthur publicada en castellano por Bertoli Editorial que mezcla ensayo, relatos y ciencia ficción. Frente a 2.350, ¡El año del contacto!, de Carlos García Barbé, ofrece una extensión de 632 páginas en edición de tapa blanda.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b2cc7306b57e8f5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

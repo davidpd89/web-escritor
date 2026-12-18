@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sentido y sensibilidad (VINTAGE) está orientado a lectores interesados en los clásicos de temática romántica y en la obra de Jane Austen. Se aparta de las preferencias de quienes buscan exclusivamente novelas románticas de autores actuales o ficción de suspense.",
+      "texto": "Encaja con lectores adultos de romance que buscan Sentido y sensibilidad, de Jane Austen, en una edición de 416 páginas. Quien prefiera escuchar o leer en pantalla no encontrará aquí esa opción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 416 páginas en castellano, la edición en tapa dura ofrece un volumen pensado para la lectura física y su conservación. La rigidez de las cubiertas protege las páginas exteriores durante el almacenamiento y las sucesivas consultas.",
+      "texto": "Sentido y sensibilidad (VINTAGE), de Jane Austen, solo consta en tapa dura de Newton Compton Editores. Sus 416 páginas quedan protegidas por una cubierta rígida adecuada para regalo, estantería y relectura sin marcar tanto el lomo. No hay opción flexible para aligerar el transporte ni formato digital para leer en el móvil.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Emma, también de Jane Austen, porque ambas opciones mantienen la misma autoría para quien quiera seguir leyendo a la escritora. Sentido y sensibilidad (VINTAGE) se diferencia por su tapa dura de Newton Compton Editores y sus 416 páginas. Emma aparece como título independiente en el catálogo, mientras que esta edición se elige por presencia física y conservación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399290813",
+        "isbn-9788491057345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a72ebd61d4ba2037",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

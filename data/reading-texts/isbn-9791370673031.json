@@ -1,40 +1,41 @@
 {
   "id": "isbn-9791370673031",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perfumes Medicinales. Arte y Misterio, de Manuela Plasencia Cano, encaja con quien tiene curiosidad por los perfumes, su historia y su dimensión medicinal. Con 254 páginas, pide una lectura atenta; quien busque una novela o una guía rápida de uso no encontrará ese tipo de texto aquí.",
+      "texto": "Se dirige a lectores interesados en la dimensión medicinal y artística de la perfumería. Su planteamiento temático se aleja de los libros de bienestar centrados exclusivamente en la alimentación, el ejercicio físico o la gestión de las emociones.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para un libro de 254 páginas. Sirve para leer en casa con calma y para volver a apartados concretos sobre perfumes, arte y misterio.",
+      "texto": "La edición en tapa blanda contiene 254 páginas en castellano. La cubierta flexible permite transportar el volumen con mayor comodidad y alternar sesiones de lectura continuada con consultas puntuales sobre perfumería medicinal.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1927: La revolución de la cultura (Historia), de José-Carlos Mainer, comparte el interés por la cultura y su historia. Perfumes Medicinales. Arte y Misterio, de Manuela Plasencia Cano, se centra en los perfumes medicinales, mientras el libro de José-Carlos Mainer recorre un año concreto de la vida cultural.",
+      "texto": "Comparte el interés por el bienestar con 100 alimentos para mantenerse joven: 100 remedios para detener la edad (VIVIR MEJOR), de Sarah Merson. Mientras este último aborda los alimentos y su relación con el envejecimiento, Manuela Plasencia Cano centra su obra en la dimensión medicinal y artística de los perfumes.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788430631100"
+        "isbn-9788425340796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e44ec231b5293adb",
-  "origen": "meta-web"
+  "fuente_hash": "9b42bdabed9d24d5",
+  "origen": "chatgpt-web"
 }

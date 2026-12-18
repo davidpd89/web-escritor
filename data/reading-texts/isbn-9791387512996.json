@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien ya lee misterio y thriller y quiere continuar con la Saga Inspector Ander Crespo 3, de Unai Goikoetxea. El título lo identifica como el n.º 3, con 408 páginas, por lo que no encaja con quien busca un caso autoconclusivo para empezar desde cero.",
+      "texto": "Está dirigido a lectores de misterio que disfrutan siguiendo a un mismo inspector a lo largo de varias novelas. El título lo identifica como el n.º 3 de la saga, una circunstancia relevante para quienes prefieren comenzar las series policiales desde su primera entrega.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, de Suma de Letras, las 408 páginas dan para lectura continuada en casa. En Kindle, el mismo texto de 408 páginas se lleva entero en el móvil y permite buscar nombres del caso.",
+      "texto": "La edición en tapa blanda de Suma de Letras reúne 408 páginas en castellano y permite incorporar el volumen a una colección física de la saga. Kindle facilita la lectura durante desplazamientos y permite continuar una novela de esta extensión sin cargar con el ejemplar ni depender de una iluminación externa si el dispositivo dispone de luz propia.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "idioma",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oscuridad sin sombras (Saga Inspector Ander Crespo 2) (Best Seller | Ficción), de Unai Goikoetxea, es la entrega inmediatamente anterior del mismo autor e inspector. Solsticio de invierno (Saga Inspector Ander Crespo 1) (Best Seller | Ficción), de Unai Goikoetxea, es el inicio, con el mismo protagonista, útil para quien quiera el orden completo.",
+      "texto": "Solsticio de invierno (Saga Inspector Ander Crespo 1) (Best Seller | Ficción) y Oscuridad sin sombras (Saga Inspector Ander Crespo 2) (Best Seller | Ficción) pertenecen a la misma serie de Unai Goikoetxea. Sus títulos los identifican como los volúmenes iniciales, mientras que MalaEspera (Saga Inspector Ander Crespo 3) ocupa el n.º 3 según su título. Esta numeración permite establecer el orden de lectura de la saga.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466393591",
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07eb68e9535e85b6",
-  "origen": "meta-web"
+  "fuente_hash": "87fd6764ff171bf0",
+  "origen": "chatgpt-web"
 }

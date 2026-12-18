@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peter Pank: Edición Integral. (VIBORA COMIX) encaja con lectores de cómic interesados en la obra de MAX y en las ediciones integrales. Sus 172 páginas ofrecen una alternativa a la adquisición de entregas independientes y responden a gustos distintos de quienes prefieren novelas en prosa.",
+      "texto": "MAX reúne en Peter Pank: Edición Integral. (VIBORA COMIX) 172 páginas de cómic y novela gráfica que cruzan fantasía y humor. Quien busque una novela de texto corrido o literatura infantil encontrará un formato gráfico distinto.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta la edición integral en un volumen físico de 172 páginas. Permite disfrutar de la lectura gráfica sobre papel, conservar el ejemplar junto a otros cómics de MAX y recuperarlo para posteriores relecturas.",
+      "texto": "Disponible en tapa blanda, este tomo de 172 páginas editado por Ediciones la Cúpula permite apreciar las viñetas en papel. Su extensión resulta manejable para guardar en la estantería o regalar a lectores de cómic.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bardín el superrealista: ED. 30o aniversario (Novela grafica) y La biblioteca de Turpín comparten con esta obra la firma de MAX y el formato gráfico. Frente a esos dos títulos del mismo autor, Babs nº 01: 1 (Humor) de Garth Ennis, Jacen Burrows, Andy Troy y Lee Loughridge aporta el humor desde un equipo creativo distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410264625",
+        "isbn-9788410264021",
+        "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "912183c05f2889e6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f6a21d237b078e38",
+  "origen": "gemini-web"
 }

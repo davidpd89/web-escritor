@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a Sócrates en 144 páginas de cómic, con tono cercano y humor, desde el oráculo de Delfos hasta el juicio en Atenas. No encaja con quien busca una biografía exhaustiva sin dibujo ni preguntas sobre placer, fuerza o justicia.",
+      "texto": "Encaja con quien quiere acercarse a Sócrates mediante dibujo, conversaciones en Atenas y un tono cercano con humor. No encaja con quien busque un tratado académico extenso, porque son 144 páginas y la indagación avanza a través de encuentros y preguntas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda qué significa vivir bien a partir del oráculo de Delfos y las conversaciones de Sócrates en Atenas sobre placer, fuerza y justicia. El enfoque es de Barbara Stok, con dibujo y recorrido hasta el juicio y la muerte del filósofo.",
+      "texto": "Aborda qué hace buena una vida y si la respuesta está en el placer, la fuerza o la justicia. Barbara Stok sigue a Sócrates desde el oráculo de Delfos hasta su juicio y su muerte para plantear cómo pensar por cuenta propia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 144 páginas permiten ver el dibujo en papel y volver a las conversaciones con facilidad. En Kindle se lee en pantalla y se transporta junto a otros libros, aunque el tamaño de lectura depende del dispositivo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Aristóteles, de Alecos Papadatos, comparte el formato de cómic sobre filosofía antigua, pero este se centra en Sócrates y la pregunta por la vida buena. Frente a Confesiones, de San Agustin, difiere en autoría y época, ya que Barbara Stok trabaja desde Atenas y no desde la autobiografía cristiana.",
+      "texto": "Se acerca a Aristóteles, de Alecos Papadatos, por poner a un filósofo griego en el centro. Se diferencia de Confesiones, de San Agustin, en que Barbara Stok usa dibujo y humor para seguir las conversaciones de Sócrates en Atenas.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388003332",
@@ -38,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25f452d32146fa0c",
+  "fuente_hash": "e550c7ef295c21c7",
   "origen": "meta-web"
 }

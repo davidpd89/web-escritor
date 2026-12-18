@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788496871991",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca historia del cómic centrada en superhéroes y otros géneros, en 208 páginas de Antoni Guiral. No encaja con quien quiera leer historietas en vez de un recorrido histórico.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 208 páginas quedan en un ejemplar más resistente para consulta y relectura. Es también el formato que consta para regalarlo a quien colecciona libros sobre cómic.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 años de Pulgarcito: La revista donde empezó todo porque ambos firman Antoni Guiral y miran la historia del cómic. Se diferencia en el foco: aquí manda el comic-book de superhéroes y allí una revista concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "8e7b45da6eb29a6b",
+  "origen": "meta-web"
+}

@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo breve sobre La Palma, con foco en historia, arte y diseño, viajes y divulgación científica. No encaja con quien busca ficción o un volumen extenso, porque consta de 112 páginas.",
+      "texto": "La Palma bonita. Un viaje por las cenizas (ENSAYO Y BIOGRAFIAS), de David Rabadà Vives, encaja con lectores de viajes e historia interesados en La Palma en un texto breve de 112 páginas. No encaja con quien busca ficción ni con quien necesita una guía práctica extensa de servicios. Se lee en pocas sesiones y sirve para preparar o recordar el destino.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 112 páginas editadas por Editorial Amarante. Esa extensión cabe en mochila y permite lectura seguida durante un viaje.",
+      "texto": "Está en tapa blanda y suma 112 páginas, así que se lleva sin apenas peso en casa, en transporte o durante un desplazamiento. Ese formato facilita prestarlo y guardarlo junto a otros libros de viajes. La cubierta flexible se marca antes si va suelto en la mochila.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a La Mirada de Islandia, de David Rabadà Vives, por compartir autoría y mirada viajera. Se diferencia en el destino que anuncia el título, aquí La Palma frente a Islandia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412637373"
       ]
     }
   ],

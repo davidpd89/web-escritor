@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Historia centrada en las Indias y Tierrafirme del Mar Océano a partir de una crónica extensa. Historia General Y Natural De Las Indias, Islas Y Tierrafirme Del Mar Océano: Tomo Segundo de la Segunda Parte, Tercero de la Obra, de Gonzalo Fernández de Oviedo Y Valdés y Amador de Los Ríos, no encaja con quien espera una síntesis breve o una lectura de ficción.",
+      "texto": "Está dirigido a lectores adultos interesados en la historia de las Indias, las islas y la tierra firme del mar Océano. Sus 674 páginas y su identificación como tomo de una obra más amplia lo sitúan en el terreno de la lectura histórica extensa. Encaja menos con quien busca una introducción breve al tema o una narración de ficción.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 674 páginas en esta edición de Legare Street Press. Ese volumen se presta a consulta en mesa y subrayado, y sigue siendo transportable como libro único de referencia.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen aborda la historia general y natural de las Indias, sus islas y los territorios del mar Océano. El título lo identifica como el tomo segundo de la segunda parte y tercero de la obra, por lo que corresponde a una sección concreta de un conjunto histórico más amplio.",
+      "texto": "La obra se ocupa de la historia general y natural de las Indias, las islas y la tierra firme del mar Océano. El título combina una dimensión histórica con otra dedicada al mundo natural, sin limitar su ámbito a un territorio concreto. También identifica este volumen como el segundo tomo de la segunda parte y el tercero del conjunto de la obra.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Legare Street Press está disponible en tapa blanda y tiene 674 páginas. Es un volumen físico extenso, por lo que conviene tener en cuenta su tamaño de lectura al transportarlo o consultarlo fuera de casa. El formato permite utilizar marcadores para localizar pasajes y retomar consultas sin depender de un dispositivo electrónico.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), por su relación temática con los territorios coloniales. La diferencia está en el enfoque anunciado: aquel título se centra en la palabra y el territorio en textos coloniales, mientras que Historia General Y Natural De Las Indias, Islas Y Tierrafirme Del Mar Océano: Tomo Segundo de la Segunda Parte, Tercero de la Obra plantea un ámbito histórico y natural más amplio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491925422"
+      ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "7a1d5e2fe502f246",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

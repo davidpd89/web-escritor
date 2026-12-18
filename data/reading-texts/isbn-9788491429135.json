@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del humor y de los enredos en la ciudad, la escuela o las vacaciones. Magalí cuestiona las normas de los adultos y convierte lo cotidiano en una fiesta descontrolada. Quien busque una historia seria o tranquila no encontrará aquí ese tono.",
+      "texto": "Encaja con lectores infantiles que disfrutan del humor irreverente, los problemas escolares y las situaciones familiares que terminan en disparates. La sátira de las normas y del comportamiento adulto tiene más peso que los conflictos propios de las aventuras fantásticas o de misterio.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 136 páginas aguantan mejor la relectura y el regalo. El formato da cuerpo a un cómic pensado para hojear y releer escenas. Es una edición para tener en casa y compartir en familia.",
+      "texto": "La edición en tapa dura contiene 136 páginas y permite conservar la recopilación de aventuras en un único volumen físico. Al tratarse de un cómic infantil, la encuadernación rígida resulta práctica para el uso frecuente, las relecturas y el préstamo entre pequeños lectores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto) comparte el protagonismo de una niña inconformista, pero utiliza el formato de diario y sitúa su aventura en un campamento. En Vaya Festival, Magali! (Tinta), el humor surge de los enfrentamientos cotidianos entre niños y adultos en distintos entornos familiares y escolares.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388222757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8cfa34db788a1cf8",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

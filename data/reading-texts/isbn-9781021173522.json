@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021173522",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la devoción religiosa y en recursos para la práctica espiritual, especialmente desde la perspectiva de fieles y párrocos. No responde al enfoque de una historia general de las religiones, pues su título plantea una finalidad de perfeccionamiento y santificación.",
+      "texto": "Encaja con fieles y párrocos adultos que buscan un devocionario con medios para la perfección y recursos para la parroquia. No encaja con quien quiere una lectura religiosa breve y sin uso pastoral.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Legare Street Press ofrece esta edición en tapa blanda, con 698 páginas en castellano. Su extensión la convierte en un volumen considerable para lectura y consulta, mientras que la encuadernación flexible permite manejarlo sin la rigidez de una cubierta dura.",
+      "texto": "El devocionario tiene 698 páginas en Tapa blanda, el volumen más extenso de este conjunto y claramente de consulta. Está pensado para fieles y párrocos que busquen un medio concreto o un recurso para la parroquia, no para leerlo seguido. Su sitio es una mesa o una estantería cercana, abierto por apartados según la necesidad del momento.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley como libro religioso de consulta. Se diferencian en la función: este se presenta como devocionario para fieles y párrocos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "faa4b71d1befe5a1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d0cb1b77bad8c3f9",
+  "origen": "meta-web"
 }

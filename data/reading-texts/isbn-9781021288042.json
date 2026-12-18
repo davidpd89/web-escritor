@@ -1,28 +1,40 @@
 {
   "id": "isbn-9781021288042",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en las técnicas de grabado artístico y en el trabajo sobre cobre. Su contenido instructivo sobre buril y aguafuerte encaja menos con quien busque una historia general del arte o un libro centrado en la interpretación de obras.",
+      "texto": "Encaja con lectores que quieren instrucción para grabar en cobre, a buril, al aguafuerte y al humao, como anuncia Manuel De Rueda. No encaja con quien busca historia del arte sin práctica de grabado.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 292 páginas en castellano dedicadas a las técnicas de grabado. El soporte impreso permite consultar las instrucciones mientras se estudian procedimientos como el trabajo a buril o al aguafuerte, y regresar a apartados concretos.",
+      "texto": "La tapa blanda reúne 292 páginas de instrucción para grabar en cobre, a buril, al aguafuerte y al humao, de Manuel De Rueda. Tenerlo en papel permite dejarlo abierto junto a la mesa de trabajo y consultar un paso sin tocar una pantalla con las manos ocupadas. Para estudiar la técnica lejos del taller, su extensión también permite leerlo por capítulos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Acabados para cerámica: Óxidos. Guía práctica del lavado con óxidos. Más de 740 fórmulas para ceramistas porque ambos son guías de taller. Se diferencia porque este trata el grabado en cobre y aquel la cerámica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410650688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "614cb1eb535bfe7d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "10a7de0e674bb30e",
+  "origen": "meta-web"
 }

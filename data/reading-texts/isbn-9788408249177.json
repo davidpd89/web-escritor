@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Iván Ledesma García, Juan Bermúdez Romero y busca misterio y aventuras en infantil y juvenil con formato de cómic y novela gráfica. El título lo identifica como el n.º 4, así que no encaja con quien quiere empezar sin conocer la saga ni con quien evita series numeradas.",
+      "texto": "Encaja con lectores infantiles que buscan cómic de aventuras y misterio de Iván Ledesma García y Juan Bermúdez Romero. El título lo identifica como el n.º 4, así que quien empiece la serie puede preferir un volumen anterior.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 208 páginas de Destino Infantil & Juvenil. En tapa blanda funciona para lectura compartida y colección; en Kindle se lleva en el móvil para viajes cortos.",
+      "texto": "En tapa blanda se leen sus 208 páginas en papel con un ejemplar flexible para llevar. En Kindle se lleva en el móvil o en un lector electrónico sin ocupar espacio en la mochila.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Brigada Felina 1 - Los guardianes de isla Brumosa (Mi primer cómic), de Susanna Isern, por ser también cómic infantil de aventuras. Se diferencia en la autoría y en el punto de la serie: este título es el n.º 4, frente al n.º 1 de aquel.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788448873226"
       ]
     }
   ],

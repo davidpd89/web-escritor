@@ -1,33 +1,42 @@
 {
   "id": "isbn-9781304417442",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Historia de un Tesoro, de Ángel R. Maldonado Núñez, encaja con quien busca ensayo en castellano con una extensión media. No encaja con quien evita los textos de 260 páginas que mezclan ensayo, relatos y ciencia ficción según la editorial.",
+      "texto": "Encaja con quien busque ciencia ficción en 260 páginas y un tesoro como centro del título. La Historia de un Tesoro, de Ángel R. Maldonado Núñez, es una edición de 2013. No encaja con quien prefiera realismo contemporáneo, una lectura muy breve o una novedad del género.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, el formato de su edición de Lulu.com en castellano. Con 260 páginas, da para lectura seguida de ensayo, relatos y ciencia ficción sin resultar pesado y deja margen para anotaciones.",
+      "texto": "La única opción es la tapa blanda, que reúne sus 260 páginas en un ejemplar en papel de peso medio. Sirve para leer en casa o llevarlo en bolsa durante varios días. No hay formato digital entre los disponibles para leerlo en el móvil o en un lector.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984, de George Orwell, sirve como comparación dentro de la ciencia ficción. La Historia de un Tesoro se diferencia por poner un tesoro en el título y por la autoría de Ángel R. Maldonado Núñez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "080debc422ac3f03",
+  "fuente_hash": "55ed5fafa5eea352",
   "origen": "meta-web"
 }

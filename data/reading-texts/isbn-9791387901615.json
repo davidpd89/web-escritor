@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que conocen a los juguetes de Disney y disfrutan de las aventuras en libros cortos. Sus 80 páginas lo hacen manejable para la lectura acompañada, mientras que no encaja con quien busque una novela juvenil extensa.",
+      "texto": "Encaja con lectores infantiles de aventuras que quieren acercarse a Toy Story 5 en un libro de 80 páginas. No encaja con quien busca una actividad breve o una lectura de muy pocas páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 80 páginas se manejan con facilidad en casa, en el colegio o de viaje. En Kindle, el mismo texto se lleva en el móvil o la tableta para leer en cualquier parte.",
+      "texto": "En tapa blanda es más ligero para llevar y leer fuera de casa, con 80 páginas manejables. En Kindle se guarda en el móvil o en un lector electrónico y no ocupa espacio en la mochila.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -22,19 +21,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Agente Stitch 4. Doble desafío: Narrativa (Disney. Lilo & Stitch), de Disney, en el público infantil y en las aventuras con personajes de Disney. Se diferencia de ese título porque este libro de Disney sigue a los juguetes de Toy Story 5 y aquel a Stitch.",
+      "texto": "Comparte universo con Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), de Disney. La diferencia es el planteamiento: aquel es un cómic para primeros lectores y Toy Story 5. Disney presenta tiene 80 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901493"
+        "isbn-9788419487889",
+        "isbn-9788419487704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9990c2998a1c248",
+  "fuente_hash": "0167ed1b3c7a61e6",
   "origen": "meta-web"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791387779818",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de manga Josei que empiecen una serie, porque el título lo identifica como nº 01/04. No encaja con quien busque tomo único, ya que Ami Uozumi firma una entrega numerada de 176 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, el tomo de 176 páginas se guarda junto a los siguientes de la serie. En Kindle, se lee en pantalla y ocupa menos espacio si se siguen las cuatro entregas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Vidas en Luna creciente nº 02/04: 2 (Manga Josei), de Ami Uozumi, continuación directa por numeración y autoría. Frente a ese segundo tomo, Vidas en luna creciente nº 01/04: 1 (Manga Josei) es el punto de entrada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387918231"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7ee595ff7b0479f9",
+  "origen": "meta-web"
+}

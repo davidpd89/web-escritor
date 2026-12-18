@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de Novela histórica con misterio familiar y con jardines iniciáticos. No encaja con quien busque una trama actual sin siglo XVIII, sin la IX Duquesa de Osuna y sin la relación con Goya y El Capricho.",
+      "texto": "Encaja con lectores adultos interesados en los secretos familiares, la aristocracia del siglo XVIII y las tradiciones vinculadas a la magia. Se aleja de quienes buscan una novela histórica exclusivamente centrada en acontecimientos políticos o militares.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,16 +12,15 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura que alterna la investigación actual sobre una maldición familiar con el siglo XVIII. El jardín de las brujas (Grandes novelas), de Clara Tahoces, centra la trama en la IX Duquesa de Osuna, su refugio en un jardín a las afueras de la capital y los seis cuadros oscuros encargados a Goya.",
+      "texto": "Combina novela histórica y misterio mediante una investigación familiar que conecta distintas épocas. El diseño de El Capricho y las pinturas encargadas a Goya forman parte de una búsqueda en la que confluyen historia, creencias esotéricas y ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas sostienen bien la relectura de detalles del jardín privado y de las dependencias donde se exponen los cuadros. En Kindle se consulta en cualquier sitio y en audiolibro, incluido entre los formatos disponibles, permite avanzar por la investigación sin tener el libro delante.",
+      "texto": "La tapa blanda reúne 384 páginas en un volumen físico que permite marcar pasajes durante la investigación narrativa. Kindle facilita la lectura en dispositivos electrónicos, mientras que el audiolibro permite seguir la historia durante desplazamientos o tareas cotidianas.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
@@ -30,14 +29,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El jardín de las brujas (Best Seller | Ficción), es el mismo texto de Clara Tahoces en otra edición. Frente a Estuche Lo esencial de grafología y Sueños (PRÁCTICA), también de Clara Tahoces, este título se mantiene en novela histórica con misterio familiar y no en manual práctico.",
+      "texto": "Estuche Lo esencial de grafología y Sueños (PRÁCTICA) comparte la autoría de Clara Tahoces y el interés por interpretar significados ocultos. Mientras ese estuche aborda los sueños y la escritura desde una perspectiva práctica, esta novela integra el misterio en una investigación histórica y familiar.",
       "evidencias": [
+        "autores",
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466396905",
         "isbn-9791388414114"
       ]
     }
@@ -45,5 +43,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "c966711914d10e7e",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

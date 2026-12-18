@@ -1,28 +1,40 @@
 {
   "id": "isbn-9781021291172",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en las disposiciones legales históricas y en la actividad normativa del Consejo Real durante el reinado de Carlos III. Su contenido documental encaja menos con quien prefiere biografías de monarcas o relatos históricos centrados en acontecimientos y personajes.",
+      "texto": "Encaja con lectores que consultan pragmáticas, cedulas, provisiones y autos acordados expedidos por el Consejo Real. No encaja con quien busca un manual comentado, porque es una colección de providencias generales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición en tapa blanda contiene 688 páginas de documentación jurídica histórica. Su extensión favorece la consulta pausada de las distintas clases de disposiciones y hace más práctico utilizarla como volumen de referencia que como lectura de una sola sesión.",
+      "texto": "Está en tapa blanda, con 688 páginas de pragmáticas, cedulas, provisiones y autos acordados del Consejo Real en el reinado de Don Carlos Iii. Es un volumen de consulta en casa para localizar una disposición concreta y contrastarla con otras del mismo reinado. Para lectura seguida o transporte diario, su extensión exige planificar sesiones y espacio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Acceso a la justicia e integración digital de las personas mayores (Estudios) porque ambos se sitúan en derecho. Se diferencia porque este recopila providencias del Consejo Real y aquel trata acceso a la justicia.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63ab068e7156e036",
-  "origen": "chatgpt-web"
+  "fuente_hash": "06b9e3386a2a9062",
+  "origen": "meta-web"
 }

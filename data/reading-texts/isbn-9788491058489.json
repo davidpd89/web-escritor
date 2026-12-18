@@ -4,53 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil y juvenil que disfrutan de clásicos de aventuras con jardín, casa y familia, a los que Penguin Clásicos sitúa también en familia y crianza. No encaja con quien busca ensayo, terror o narrativa contemporánea para adultos.",
+      "texto": "Encaja con lectores infantiles interesados en las aventuras literarias y las historias de temática familiar. Sus 360 páginas requieren afrontar una lectura más extensa que la de los cuentos breves, por lo que se ajusta menos a quienes están iniciándose en la lectura autónoma.",
       "evidencias": [
         "categorias",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la edición especial conmemorativa en tapa dura de Penguin Clásicos, en castellano, de El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas). Con 360 páginas, recoge íntegro el texto de Frances Hodgson Burnett con presentación conmemorativa.",
+      "texto": "Penguin Clásicos presenta la obra de Frances Hodgson Burnett en una edición especial conmemorativa. El volumen contiene 360 páginas en castellano y cuenta con una encuadernación en tapa dura, un rasgo físico que distingue esta presentación editorial.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "formato_edicion",
-        "editorial",
-        "numero_paginas",
         "autores",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura de Penguin Clásicos, las 360 páginas de El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas) aguantan mejor el uso compartido y el regalo. Al ser el único formato de esta conmemorativa, prioriza la conservación en estantería frente al bolsillo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), ambos son para público infantil, pero aquel es no ficción histórica y este es ficción clásica de aventuras. Con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) comparte el sello infantil ilustrado, aunque aquel es repertorio biográfico y este una novela completa.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura protege las 360 páginas mediante una cubierta rígida, apropiada para conservar el ejemplar en una biblioteca familiar o entregarlo como regalo. Su encuadernación favorece la conservación frente al desgaste derivado de las relecturas.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 cuentos cortos comparte la orientación hacia el público infantil, pero permite repartir la lectura entre historias breves en lugar de seguir una narración extensa. 1.100 preguntas, respuestas y curiosidades se diferencia por su estructura de consulta, frente al carácter narrativo de la obra de Frances Hodgson Burnett.",
+      "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788427218062",
-        "isbn-9788427215023"
+        "isbn-9791370342135",
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "79ec801155bc7dfe",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror y ciencia ficción que siguen el hilo zombi de Manel Loureiro y quieren la continuación. No encaja con quien busca volumen autoconclusivo infantil, porque el título lo identifica como el n.º 2 y consta de 384 páginas.",
+      "texto": "Apocalipsis Z. Los días oscuros: 2 (Literatura fantástica), de Manel Loureiro, encaja con lectores de ciencia ficción y terror interesados en historias de temática apocalíptica. No es una elección orientada a quien busca romance o narrativa realista. Sus 384 páginas permiten abordar una lectura de extensión media dentro de estos géneros.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas se llevan fácil y acompañan la lectura seguida de Apocalipsis Z. Los días oscuros: 2 (Literatura fantástica). El libro de bolsillo de Editorial Planeta resulta cómodo para leer a ratos y guardar en mochila.",
+      "texto": "Apocalipsis Z. Los días oscuros: 2 (Literatura fantástica) se presenta en tapa blanda, concretamente en una edición de bolsillo de Editorial Planeta. Sus 384 páginas ofrecen una lectura de extensión media en papel, con un formato pensado para transportar el libro y leerlo fuera de casa. La encuadernación flexible también facilita guardarlo en una mochila.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apocalipsis Z. Los días oscuros: 2 (Literatura fantástica) puede compararse con Antes de que todo cambie (Autores Españoles e Iberoamericanos), también de Manel Loureiro, por compartir autoría. La diferencia comprobable es que el primero se clasifica como ciencia ficción y terror y su título remite a un escenario apocalíptico. Otra referencia es Aniquilación III: La Isla de los Elegidos - Volumen II, de Domingo Sáez Romero, cuyo título también identifica una entrega numerada, aunque pertenece a otro autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319962",
+        "isbn-9788409947324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21868697d9a5f9ea",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de ficción histórica interesados en los conflictos fronterizos. Encaja menos con quienes buscan un estudio documental del pasado en lugar de una recreación narrativa.",
+      "texto": "Encaja con lectores de novela histórica interesados en crónicas de la frontera, como indica el subtítulo. No encaja con quien prefiera narrativa contemporánea o una lectura de menos de 282 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de FCE de España reúne 282 páginas en castellano, una extensión moderada para una novela histórica. Su cubierta flexible favorece el transporte en una mochila o bolso durante los desplazamientos habituales. El formato físico también permite marcar pasajes, señalar referencias históricas y volver a fragmentos anteriores durante la lectura.",
+      "texto": "Solo consta en tapa blanda, en la edición de FCE de España. Sus 282 páginas dan un ejemplar transportable para leer fuera de casa sin cargar un tomo rígido. Quien priorice conservarlo en la estantería o prestarlo varias veces no tiene opción en tapa dura y deberá proteger la cubierta.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1898-El padre ausente, cuyo título apunta a una ausencia familiar, La guerra de la Sal: Crónicas de la frontera (Tezontle) anuncia un conflicto y un espacio fronterizo. Ambos se mueven en el pasado, pero con focos distintos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e0ad19c57981da0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

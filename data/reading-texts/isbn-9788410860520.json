@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa juvenil, novela histórica y aventuras en castellano y siguen a Chiara Carminati; con 160 páginas, En tu piel (Grandes Lectores) pide lector que disfrute de historias centradas en personajes. No encaja si busca infantil ilustrado, manual o thriller adulto.",
+      "texto": "La narrativa juvenil con componentes históricos define el público de En tu piel (Grandes Lectores), de Chiara Carminati. Sus 160 páginas encajan con quien busca una novela de extensión contenida, mientras que su orientación juvenil la aleja de las obras históricas de carácter académico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, edición de Editorial Bambú con 160 páginas fácil de transportar para clase. Al no figurar Kindle ni audiolibro, no hay opción de lectura en móvil ni de escucha para este título.",
+      "texto": "En tu piel (Grandes Lectores) cuenta con una edición de 160 páginas en tapa blanda. Editorial Bambú la publica en castellano, en un volumen físico que permite transportar la lectura y volver a sus páginas sin utilizar una pantalla.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A flor de piel comparte autoría con En tu piel (Grandes Lectores): ambos títulos son de Chiara Carminati. Ahora que estamos juntos (Ficción), de Roc Casagran Casañas, ofrece otra referencia narrativa del catálogo, aunque cambia la autoría; En tu piel (Grandes Lectores) se distingue por su clasificación juvenil e histórica y sus 160 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410407947",
+        "isbn-9788408214854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71ec1dd41429507e",
-  "origen": "meta-web"
+  "fuente_hash": "e8f2c7586304bced",
+  "origen": "copilot-web"
 }

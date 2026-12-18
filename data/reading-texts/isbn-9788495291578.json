@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788495291578",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Una costilla sobre la mesa: 14 (Libros Inútiles), de Angélica Liddell, encaja con lectores de poesía que siguen la serie Libros Inútiles. Quien espere teatro acotado o manual encontrará un libro de 239 páginas con registro poético.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa blanda, con 239 páginas, formato habitual de la colección. La tapa blanda permite lectura pausada y marcas personales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Guerra interior: 38 (Libros robados), de Angélica Liddell, Una costilla sobre la mesa: 14 (Libros Inútiles) comparte autora pero pertenece a Libros Inútiles y no a Libros robados. Con Dicen que nevers es mas triste: 31 (Libros robados), de Angélica Liddell, coincide en autoría y en poesía, cambiando de serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788495291790",
+        "isbn-9788495291905"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2af87a678582df10",
+  "origen": "meta-web"
+}

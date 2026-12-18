@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que prefieren obras de extensión reducida. Sus 160 páginas se ajustan menos a quienes buscan una narración extensa o prefieren géneros alejados del miedo y la inquietud.",
+      "texto": "Encaja con lectores de terror que prefieren un libro breve de Stephen Graham Jones, de 160 páginas. No encaja con quien busque una novela extensa o evite el terror como género principal.",
       "evidencias": [
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas en castellano. Su extensión facilita llevar el libro durante desplazamientos y permite distribuir la lectura en sesiones relativamente cortas.",
+      "texto": "Cartografía interior (DEMETER), de Stephen Graham Jones, se ofrece en tapa blanda con 160 páginas, un grosor que cabe en una bolsa pequeña y se lee en pocas sesiones. La cubierta flexible facilita abrirlo en transporte o en la cama, aunque pide más cuidado si se presta o se guarda entre libros pesados. Quien busque leerlo en pantalla tendrá que esperar a otra edición, porque aquí la opción es el papel.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El Ángel del lago Indian, también de Stephen Graham Jones, por la autoría compartida. Se diferencia por su brevedad, con 160 páginas, frente a títulos afines más extensos del mismo autor.",
+      "evidencias": [
+        "autores",
         "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399008623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "447b23b984328e19",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

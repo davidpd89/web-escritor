@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vieja sangre: 17 (Tar) se dirige a lectores de fantasía que también buscan elementos de terror y aventuras. Sus 212 páginas reúnen esos géneros en una obra de Alfredo Álamo Marzo; encaja menos con quienes prefieren historias alejadas de lo fantástico y lo terrorífico.",
+      "texto": "Encaja con quien busca terror de Alfredo Álamo Marzo en un volumen contenido de 212 páginas, publicado por Orciny Press. El título, La vieja sangre: 17 (Tar), lo sitúa dentro de una línea numerada, un dato a tener en cuenta si se colecciona. No encaja con quien evite el terror o prefiera empezar por una obra sin esa numeración visible.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vieja sangre: 17 (Tar) está disponible en tapa blanda, con 212 páginas en castellano. Esta edición de Orciny Press permite leer la obra en papel y transportarla sin la rigidez de una cubierta dura; también puede guardarse en una estantería junto a otros títulos de la colección.",
+      "texto": "La tapa blanda de Orciny Press mantiene ligeras sus 212 páginas para leer fuera de casa o en varias sesiones cortas. Al ser flexible, se adapta mejor a la mochila que una edición rígida del mismo grosor. También facilita colocarlo junto a otros tomos numerados sin que destaque por tamaño.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El detective que tenía mariposas en el estómago (Midian), también de Alfredo Álamo Marzo. La diferencia visible está en el foco del título, aquí ligado a la sangre y allí a un detective.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788494756542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c89aeab4ff0d7565",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5b19bec7e773399b",
+  "origen": "meta-web"
 }

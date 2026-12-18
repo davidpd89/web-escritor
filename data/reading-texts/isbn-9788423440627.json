@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Economía y empresa y Poder y política que quieren un manual escrito desde el sentido común como Economía básica: Un manual de economía escrito desde el sentido común (Deusto). No encaja con quien busque novela o lectura breve, porque son 704 páginas de Thomas Sowell en Deusto.",
+      "texto": "Economía básica: Un manual de economía escrito desde el sentido común, de Thomas Sowell, se orienta a adultos que quieren estudiar cuestiones económicas desde una perspectiva general. Sus 704 páginas plantean una lectura extensa, más cercana al estudio continuado que a una consulta breve. No responde al perfil de quien busca una novela o un libro exclusivamente dedicado a técnicas de inversión.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 704 páginas permiten subrayar y volver atrás sin batería y aguantan la consulta prolongada. En Kindle lleva el mismo texto de Thomas Sowell en el móvil para leer por partes y buscar términos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Hechos económicos y falacias, de Thomas Sowell, comparte autor y enfoque en economía y empresa, mientras Economía básica: Un manual de economía escrito desde el sentido común (Deusto) funciona como manual más extenso de 704 páginas. Frente a Falacias de la Justicia Social: El Idealismo de la Agenda Social Frente a la Realidad de Los Hechos / Social Justice Fallacies, de Thomas Sowell, mantiene el planteamiento de economía desde el sentido común y no el debate sobre justicia social.",
-      "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 704 páginas de Economía básica: Un manual de economía escrito desde el sentido común pueden leerse en tapa blanda o en Kindle. El papel permite trabajar con un volumen físico durante el estudio, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro. Ambas opciones corresponden a una obra de Thomas Sowell publicada en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hechos económicos y falacias comparte autor con Economía básica: Un manual de economía escrito desde el sentido común: ambos son de Thomas Sowell. El primero anuncia un tratamiento de los errores de interpretación económica, mientras que el segundo se presenta como un manual general de economía. La elección depende de si interesa examinar falacias concretas o abordar la disciplina desde sus fundamentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399020083",
-        "isbn-9786076393048"
+        "isbn-9791399020083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c0d86f19061459b",
-  "origen": "meta-web"
+  "fuente_hash": "c9c753ce0b2e869c",
+  "origen": "copilot-web"
 }

@@ -1,43 +1,46 @@
 {
   "id": "isbn-9788410391680",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue el romance contemporáneo de Iñigo Aguas y busca una historia larga en tapa blanda. Cómo matar a un cisne 1 (Titania fresh) entra dentro de romance y, con 480 páginas, pide tiempo para leer. No encaja si buscas historia o manuales.",
+      "texto": "Cómo matar a un cisne 1, de Iñigo Aguas, pertenece al romance y cuenta con 480 páginas. Su extensión encaja con quien busca una novela romántica larga, frente a quien prefiere relatos breves o una lectura centrada en otros géneros. El título la identifica con el número 1, aunque esa numeración por sí sola no establece su posición dentro de una saga.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en edición de Titania. Las 480 páginas se llevan con marcapáginas y aguantan subrayado. Para llevarlo entero en el móvil haría falta otra edición.",
+      "texto": "Cómo matar a un cisne 1 se presenta en tapa blanda, con 480 páginas y edición de Titania. Este formato permite leer una novela romántica extensa en papel y conservarla sin recurrir a una encuadernación rígida. Es una opción física tanto para la lectura continuada como para incorporarla a una biblioteca personal.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con La teoría del odio (Ficción), del mismo Iñigo Aguas, que comparte autor y estante de romance. Frente a 10 citas a ciegas (Ficción), de Ashley Elston, mantiene el romance pero cambia de autoría y de enfoque de citas. El primero ayuda a seguir al autor; el segundo a variar de voz dentro del mismo género.",
+      "texto": "La teoría del odio (Ficción) es la comparación más directa por autoría: también está firmada por Iñigo Aguas. Frente a ese título, Cómo matar a un cisne 1 aparece identificado como romance y presenta una extensión de 480 páginas. La coincidencia de autor permite explorar ambas obras sin presuponer que compartan personajes, argumento o continuidad narrativa.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408316534",
-        "isbn-9788408234401"
+        "isbn-9788408316534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63a40e087dce16e6",
-  "origen": "meta-web"
+  "fuente_hash": "5681a104c25bf3ac",
+  "origen": "copilot-web"
 }

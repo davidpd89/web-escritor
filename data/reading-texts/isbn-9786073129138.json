@@ -1,28 +1,40 @@
 {
   "id": "isbn-9786073129138",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que quieren trabajar su capacidad para hablar ante otras personas, especialmente en situaciones de comunicación personal o profesional. Su orientación hacia técnicas de expresión oral encaja menos con quienes buscan ficción o estudios exclusivamente teóricos sobre economía.",
+      "texto": "encaja con quien necesita técnicas para hablar en público y busca una guía práctica de 224 páginas. no encaja con quien busca una novela o un texto de ficción, porque el planteamiento es formativo.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Debolsillo se presenta en tapa blanda y tiene 224 páginas. Permite llevar el libro a sesiones de estudio o trabajo y volver a consultar sus contenidos sobre expresión oral sin depender de un dispositivo electrónico.",
+      "texto": "consta solo en tapa blanda, con 224 páginas de técnicas para hablar en público. ese grosor permite llevarlo a una presentación, repasarlo en el trayecto y marcar pasajes sin cargar un tomo pesado. si se busca escucharlo o leerlo en pantalla, esta ficha no ofrece esa alternativa.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, este libro se centra en hablar en público y no en gestión del talento. también se diferencia de (ADGD352PO) Transformación digital de la empresa, cuyo título apunta a la empresa y a lo digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19642f20c0e655b5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cf3a5b69278c798b",
+  "origen": "meta-web"
 }

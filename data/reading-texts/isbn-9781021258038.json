@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021258038",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el derecho civil aragonés, la tradición foral y la jurisprudencia. Su extensión y enfoque doctrinal corresponden a una lectura de estudio o consulta, mientras que quienes buscan una introducción breve a la historia regional encontrarán un tratamiento más especializado.",
+      "texto": "El derecho civil aragonés, la doctrina foral y la jurisprudencia son los asuntos que reúne Derecho Civil Aragones Ilustrado Con La Doctrina De Los Autores Forales: Con El Derecho Comun Y Con La Jurisprudencia Aragonesa Del Tribunal Supremo De Justicia.... Sus 520 páginas encajan con lectores de formación jurídica o interesados en la tradición legal aragonesa, no con quienes busquen una introducción breve al derecho.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,18 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 520 páginas en tapa blanda forman un volumen extenso, pensado para una lectura pausada o consultas jurídicas recurrentes. La edición en castellano de Legare Street Press permite señalar pasajes y contrastar las referencias a doctrina foral, derecho común y jurisprudencia sin cambiar de soporte.",
+      "texto": "El volumen jurídico de 520 páginas está editado en tapa blanda por Legare Street Press. Derecho Civil Aragones Ilustrado Con La Doctrina De Los Autores Forales: Con El Derecho Comun Y Con La Jurisprudencia Aragonesa Del Tribunal Supremo De Justicia... puede consultarse en papel para localizar y revisar pasajes relativos a la doctrina foral y la jurisprudencia aragonesa.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
         "editorial",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, comparte el ámbito jurídico con Derecho Civil Aragones Ilustrado Con La Doctrina De Los Autores Forales: Con El Derecho Comun Y Con La Jurisprudencia Aragonesa Del Tribunal Supremo De Justicia.... La primera aborda, desde su título, la dimensión internacional de la profesión; la obra atribuida a Aragon (Kingdom) se concentra en el derecho civil aragonés y sus fuentes jurídicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83f36ba27a3dc25f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4a32bcf965eb04a",
+  "origen": "copilot-web"
 }

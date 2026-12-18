@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en cómo se pasa de la verdad al relato, que es el tema de Cuéntame un cuento: De la verdad al relato: 1 de Carmen Domingo. No encaja con quien busque un libro de cuentos para leer en voz alta, porque la editorial lo incluye en ensayo.",
+      "texto": "Se dirige a lectores interesados en el ensayo, la reflexión sobre la verdad y su relación con los relatos. Su planteamiento pertenece a la no ficción, por lo que responde a intereses distintos de quienes buscan una novela o una colección de cuentos.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 200 páginas. Ese formato hace manejable Cuéntame un cuento: De la verdad al relato: 1 de Carmen Domingo para una lectura reflexiva y para releer pasajes concretos.",
+      "texto": "Círculo de Tiza publica este ensayo de Carmen Domingo en tapa blanda, con 200 páginas en castellano. Su extensión moderada permite distribuir la lectura en varias sesiones sin transportar un volumen demasiado abultado. El formato impreso también facilita subrayar argumentos, marcar pasajes sobre la relación entre la verdad y el relato y recuperar fragmentos para comentarlos en un club de lectura.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "autores",
+        "titulo",
+        "categorias",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, Cuéntame un cuento: De la verdad al relato: 1 de Carmen Domingo se centra en la relación entre verdad y relato, no en la revisión de mitos históricos. Frente a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, comparte el registro ensayístico, pero aborda la filosofía trascendental y no el paso de la verdad al relato.",
+      "texto": "99 fraudes: Así nos engañan, de Rubén Sánchez, comparte el interés por cuestiones relacionadas con la verdad y el engaño. Mientras este aborda los fraudes, Carmen Domingo plantea la relación entre la verdad y el relato desde el ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788431340995",
-        "isbn-9786073848442"
+        "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81286035f55124b3",
-  "origen": "meta-web"
+  "fuente_hash": "26ccb1a06c92650e",
+  "origen": "chatgpt-web"
 }

@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791387764289",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnos de CICLOS FORMATIVOS y cuidadores que necesitan pautas sobre apoyo emocional y cuidados cognitivos a personas mayores y dependientes. No encaja con quien busca un libro de psicología general o de autoayuda, porque Cuidados cognitivos y apoyo emocional a personas mayores y dependientes (CICLOS FORMATIVOS) se centra en el contexto del cuidado profesional.",
+      "texto": "Es para estudiantes de ciclos formativos que trabajan cuidados cognitivos y apoyo emocional a personas mayores y dependientes. Quien busque consejos familiares breves encontrará un manual de 302 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sale en Tapa blanda, con 302 páginas, publicado por Ra-ma S.a. Editorial y Publicaciones. El formato permite llevarlo a clase y a prácticas, marcar técnicas de comunicación y consultar ejercicios de estimulación.",
+      "texto": "Solo está en tapa blanda, con 302 páginas. El papel facilita consultarlo durante el estudio y marcar los contenidos de cuidados cognitivos y apoyo emocional.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación directa es Big data e inteligencia artificial. Fundamentos, tecnologías y aplicaciones reales solo por compartir autoría de Beatriz Coronado García. En tema se aleja: este libro trata de personas mayores y dependientes, no de datos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387764111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a4e7469c590618b",
+  "fuente_hash": "c908810470b1a386",
   "origen": "meta-web"
 }

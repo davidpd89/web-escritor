@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la ciencia ficción en castellano y de novelas de 290 páginas con un héroe en apuros. Quien no lea ciencia ficción o busque un relato corto encontrará aquí una propuesta alejada de sus gustos.",
+      "texto": "Las miserias del héroe se dirige a lectores interesados en la ciencia ficción y en historias que sitúan la figura del héroe en primer plano. Sus 290 páginas corresponden a una lectura narrativa de extensión media, frente a quienes prefieren los cuentos breves o la ficción exclusivamente realista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para leer sus 290 páginas en casa o fuera sin cargar con un volumen pesado. Su extensión media lo hace adecuado para una lectura seguida durante varios días.",
+      "texto": "La tapa blanda ofrece las 290 páginas de Las miserias del héroe en un volumen flexible para transportar. Es un formato práctico para distribuir la lectura entre varias jornadas y continuarla fuera de casa.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las miserias del héroe y 25 últimos veranos (Memorias), de Stephan Schäfer, ofrecen referencias narrativas con enfoques diferentes. Germán Temprano se sitúa en la ciencia ficción, mientras que el título de Stephan Schäfer remite a la memoria y al transcurso del tiempo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5f27b31a6a6f12b",
-  "origen": "meta-web"
+  "fuente_hash": "ae3884eafe3b265f",
+  "origen": "chatgpt-web"
 }

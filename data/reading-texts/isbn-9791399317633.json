@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último vuelo: Tragedia en la mujer muerta encaja con quien busca novela histórica de 246 páginas en tapa blanda. De Edwin Winkels, con sello de Ediciones Derviche, pide lector que siga una tragedia localizada; no encaja si se busca álbum infantil o relato muy breve.",
+      "texto": "El último vuelo: Tragedia en la mujer muerta encaja con lectores interesados en la narrativa de carácter histórico y los acontecimientos trágicos que anuncia su título. Se aleja de las preferencias de quienes buscan lecturas centradas en el humor o historias de evasión fantástica.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "autores",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El último vuelo: Tragedia en la mujer muerta está en Tapa blanda, con 246 páginas y edición de Ediciones Derviche del 2026-12-17. La tapa blanda aligera el bloque para llevarlo en el bolso y leer seguido, y con 246 páginas permite avanzar por capítulos sin forzar el lomo.",
+      "texto": "La edición en tapa blanda de la obra de Edwin Winkels contiene 246 páginas en castellano. La combinación de una extensión moderada y cubiertas flexibles facilita transportarla durante los desplazamientos y repartir su lectura entre distintos momentos del día.",
       "evidencias": [
-        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El último vuelo: Tragedia en la mujer muerta y 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) comparten el interés por acontecimientos trágicos anunciado en sus títulos. La diferencia está en el medio narrativo: la obra de Edwin Winkels pertenece a la narrativa, mientras que la segunda adopta el formato de cómic europeo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4afe92ac70a52d06",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

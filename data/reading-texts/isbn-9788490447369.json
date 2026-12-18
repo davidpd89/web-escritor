@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga historia moderna, instituciones punitivas y trabajo forzado en Almadén y busca un estudio académico. No encaja con quien quiere una novela histórica sobre esclavos o una visita guiada breve, porque el título Las Reales cárceles de esclavos y forzados de Almadén: 181 (ESTUDIOS) indica monografía.",
+      "texto": "Está dirigido a lectores adultos interesados en la historia penitenciaria, la esclavitud y los trabajos forzados. Su concentración en las cárceles de Almadén lo diferencia de una introducción panorámica a la historia de las prisiones.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el funcionamiento de las cárceles reales ligadas a la minería de Almadén y la situación de quienes cumplían allí condena como esclavos y forzados. Lo hace desde la historia, como estudio monográfico de 330 páginas en castellano.",
+      "texto": "El libro aborda el encarcelamiento de esclavos y forzados desde una perspectiva histórica centrada en Almadén. Su objeto de estudio permite aproximarse a la privación de libertad y al trabajo impuesto dentro de un ámbito penitenciario concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 330 páginas de Las Reales cárceles de esclavos y forzados de Almadén: 181 (ESTUDIOS) permiten lectura de fondo y consulta con notas. Al estar solo en ese formato, es la edición para biblioteca y trabajo académico en papel.",
+      "texto": "La tapa blanda presenta las 330 páginas del estudio en un volumen físico adecuado para la consulta de escritorio. Permite señalar pasajes y volver a ellos durante una lectura centrada en cuestiones históricas concretas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) comparte el interés por instituciones históricas vinculadas a una localidad concreta. La diferencia está en el objeto de estudio: las actas municipales en ese volumen y las cárceles de esclavos y forzados de Almadén en este.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cfcc3b2c5c398dbe",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

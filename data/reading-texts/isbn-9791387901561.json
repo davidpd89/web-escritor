@@ -1,43 +1,41 @@
 {
   "id": "isbn-9791387901561",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que conocen a Stitch y disfrutan de los libros para destrozar, jugar y completar. Quien busque una novela con historia seguida no encontrará aquí ese tipo de lectura, porque el libro se orienta al ocio y las aficiones.",
+      "texto": "Encaja con público infantil que busca un libro de actividades vinculado a Stitch, de Disney, más que una historia seguida. Sus 224 páginas plantean una propuesta extensa para usar por partes; quien prefiera leer un cuento cerrado encontrará aquí otro tipo de uso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato resistente para manipular las 224 páginas de Stitch. Destroza este libro (Disney. Lilo & Stitch). La edición de Libros Disney se presta a usarlo en casa, con mesa libre para escribir y romper páginas según proponga cada actividad.",
+      "texto": "Solo consta en tapa blanda, así que la elección es esa edición física de Libros Disney. Con 224 páginas, la tapa blanda resulta más manejable para llevarlo y abrirlo sobre una mesa que un volumen rígido del mismo grosor.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Ice Age. ¿Dónde está Scrat?, de Disney, que propone ayudar a Scrat a encontrar su ansiada bellota, este libro cambia la búsqueda por actividades para destrozar y completar. Sus 224 páginas en tapa blanda, con Stitch como protagonista, lo orientan al ocio y las aficiones más que a la lectura seguida.",
+      "texto": "Se compara con Disney. ¿Dónde está? Especial Navidad, también de Disney, porque ambos se usan mirando y participando en las páginas. La diferencia está en el foco: aquel propone buscar personajes de Disney y Pixar en Navidad, mientras Stitch. Destroza este libro se centra en Stitch.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387902353"
+        "isbn-9791387902254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1624229b8ef3faaa",
+  "fuente_hash": "9a7d60e1c9e210a8",
   "origen": "meta-web"
 }

@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a aficionados al baloncesto interesados en las figuras que han marcado la evolución de la NBA y en el funcionamiento de los equipos ganadores. Encaja menos con quienes buscan ejercicios prácticos para aprender a jugar o un manual de entrenamiento deportivo.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina la historia del baloncesto profesional mediante las trayectorias de 75 jugadores. Phil Jackson y Sam Smith combinan sus perspectivas de entrenador y periodista para abordar las rivalidades deportivas, el liderazgo y la influencia de las relaciones personales en el rendimiento colectivo.",
+      "texto": "Encaja con quien sigue la NBA y quiere contrastar épocas a través de 75 jugadores, de Bill Russell a Kevin Durant. Phil Jackson y Sam Smith aportan recuerdos y debates, así que no encaja con quien busque una biografía única o un manual técnico de baloncesto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,8 +12,16 @@
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina rivalidades, ambiciones y contradicciones de 75 jugadores para explicar cómo cambia una liga con el paso de las generaciones. Phil Jackson y Sam Smith contrastan recuerdos y juicios, y ponen el foco en dirigir un vestuario, sostener una dinastía y encajar talentos distintos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 432 páginas y permite consultar físicamente los perfiles de los jugadores durante la lectura. Kindle facilita llevar el libro completo en el móvil y localizar referencias concretas mediante la búsqueda de texto.",
+      "texto": "En tapa blanda, sus 432 páginas se prestan a consultar jugadores concretos y a dejar el libro a mano para retomarlo por partes. En Kindle, el mismo recorrido por 75 leyendas se lleva en el móvil sin cargar el volumen impreso.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
@@ -30,19 +30,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con ATP No. 1 Club. Iconos del tenis masculino (CONOCIMIENTO) el interés por las grandes figuras del deporte profesional. Mientras Mark Hodgkinson se centra en tenistas que alcanzaron el primer puesto de la clasificación mundial, Phil Jackson y Sam Smith estudian la influencia individual y colectiva de 75 jugadores de baloncesto.",
+      "texto": "Frente a 366 futbolistas de todos los tiempos que han hecho historia, de Alfredo Relaño, comparte el repaso por figuras de un deporte, pero aquí el eje es la NBA y hablan un entrenador y un periodista. ATP No. 1 Club. Iconos del tenis masculino (CONOCIMIENTO), de Mark Hodgkinson, también se centra en nombres destacados, aunque en tenis y en torno al primer puesto de la ATP.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788467081947",
         "isbn-9791387934248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4cd8a2957248947",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f75e92f6a0d33519",
+  "origen": "meta-web"
 }

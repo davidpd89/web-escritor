@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Venganza de dragones (La orden de Hereshia 2) (Colección Salamandra Juvenil) encaja con lectores de fantasía juvenil que buscan también una vertiente romántica. Sus 512 páginas apuntan a una lectura extensa, menos adecuada para quien prefiere novelas breves o historias ajenas a la fantasía. El título lo identifica como el n.º 2 de La orden de Hereshia.",
+      "texto": "Encaja con lectores jóvenes de fantasía y romance que acepten seguir una serie en un volumen de 512 páginas. No encaja con quien quiera empezar por el primer libro, porque el título lo identifica como el n.º 2.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Venganza de dragones (La orden de Hereshia 2) (Colección Salamandra Juvenil) es de tapa blanda y pertenece al catálogo de Salamandra. Con 512 páginas, ofrece una lectura larga en un volumen flexible, más cómodo de transportar que una encuadernación rígida de tamaño equivalente. Es una edición física para quienes prefieren leer y conservar sus novelas en papel.",
+      "texto": "Solo consta en tapa blanda, para leer en papel las 512 páginas de este volumen que el título identifica como el n.º 2. El tomo flexible se lleva mejor en una mochila que uno rígido, aunque sigue siendo grueso. Es la opción disponible para quien siga la serie en papel y quiera guardarlo junto al anterior.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Adversaria del villano, de Hannah Nicole Maehrer, por el conflicto con un villano que anuncia su título. Se diferencia en autoría, con C.A. Todorova, y en los dragones que nombra su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54ca22603fe0ec18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e4f8a0837c08b673",
+  "origen": "meta-web"
 }

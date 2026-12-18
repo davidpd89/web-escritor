@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia centrada en arqueología del Valle de Ruda. Observaciones Arqueológicas en el Valle de Ruda. Estructuras megalíticas, de Arantzazu Arregui Uriarte, consta de 85 páginas y figura en historia. No encaja si se busca novela o guía general de prehistoria sin foco territorial.",
+      "texto": "Encaja con lectores adultos interesados en arqueología, estructuras megalíticas y el Valle de Ruda. Sus 85 páginas lo hacen concreto y local, así que encaja menos con quien busque una historia general.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda. Con 85 páginas, la edición en tapa blanda de Sociedad de Ciencias Aranzadi resulta manejable para consulta en campo y para llevar en mochila. No hay versión en tapa dura ni Kindle registrada.",
+      "texto": "En tapa blanda, Observaciones Arqueológicas en el Valle de Ruda. Estructuras megalíticas es un estudio de 85 páginas que se lleva bien al terreno o se consulta sobre la mesa junto a mapas y notas. Es el único formato disponible, para uso en papel y para subrayar datos sobre las estructuras megalíticas. Su brevedad lo hace práctico como consulta local, no como volumen de estantería grueso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), porque ambos trabajan sobre un lugar y unas fuentes concretas. Aquí el objeto son las estructuras megalíticas del Valle de Ruda, no actas municipales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413195520"
       ]
     }
   ],

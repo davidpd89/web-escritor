@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cancer, Amor y Fe, de Magda Lorenzo Kruse, encaja con lectores de biografías y memorias interesados en testimonios personales. La obra consta de 219 páginas en tapa blanda. No encaja con quien busque ficción o manual clínico.",
+      "texto": "Encaja con quien busca biografías y memorias donde el título une cáncer, amor y fe. No encaja con quien busca ficción o información médica, porque son 219 páginas en clave biográfica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo tapa blanda, que es la edición de Lulu.com de 219 páginas. Ese formato permite conservar notas al margen y prestarlo. No hay edición en Kindle ni en tapa dura.",
+      "texto": "Solo consta en tapa blanda, un formato manejable para sus 219 páginas y para marcar pasajes. El ejemplar en papel permite retomarlo en casa o llevarlo en un bolso sin depender de una pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1 de 700. Mi historia, de Rocío Ortega López, por presentarse también como historia personal. Cancer, Amor y Fe, de Magda Lorenzo Kruse, se diferencia porque su título nombra el cáncer junto al amor y la fe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388202933"
       ]
     }
   ],

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El método Smirnoff: Alcohol, sexo y estrellas de cine, de Juan Tejero García-Tejero, encaja con quien sigue Arte y diseño desde el cine y la cultura popular. No encaja con quien busque una historia de ficción al uso o evite los contenidos sobre alcohol y sexo.",
+      "texto": "Su temática encaja con adultos interesados en las figuras del cine y su relación con el alcohol y la sexualidad. Resulta menos acorde con quienes buscan una aproximación al cine centrada exclusivamente en sus aspectos técnicos o visuales.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De momento solo está en Tapa blanda, con 428 páginas. Ese volumen en tapa blanda permite subrayar y llevarlo en la mochila para consulta, y al ser edición de Cult Boks mantiene el formato de libro de mesa sin necesidad de dispositivo.",
+      "texto": "La tapa blanda reúne 428 páginas en castellano. Por su extensión, permite distribuir la lectura sobre las estrellas cinematográficas en varias sesiones, con una cubierta flexible que facilita el transporte frente a una encuadernación rígida.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El método Smirnoff: Alcohol, sexo y estrellas de cine comparte el interés por la cultura visual con 100 fotografías que remueven la conciencia. La obra de Juan Tejero García-Tejero aborda figuras cinematográficas, mientras que el otro título reúne fotografías conocidas de la historia contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "02160d32d2ef7c44",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

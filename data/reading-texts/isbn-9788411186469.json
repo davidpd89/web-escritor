@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788411186469",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la diversidad y en la capacidad de los relatos para configurar nuestra interpretación del mundo. Sus 500 páginas encajan menos con quien busca una introducción breve al tema o una obra de ficción.",
+      "texto": "Miquel Rodrigo-Alsina desarrolla Las narrativas de la diversidad: Construyendo mundos con relatos: 48 (Aldea Global) en 500 páginas. Conviene a quien estudia relatos y diversidad con enfoque ensayístico; quien busque una lectura breve o aplicada paso a paso encontrará un volumen extenso.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite abordar sus 500 páginas en un volumen físico destinado a una lectura prolongada. El papel facilita el subrayado y la incorporación de anotaciones durante el estudio de los conceptos.",
+      "texto": "500 páginas en tapa blanda de Publicacions de la Universitat de València se consultan mejor en mesa de estudio. Es el formato disponible para Las narrativas de la diversidad: Construyendo mundos con relatos: 48 (Aldea Global).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consultoría Política. El marco jurídico de los procesos electorales en España (SIN COLECCION), de Miguel Ángel De Lucas Postigo, se centra en procesos electorales. Las narrativas de la diversidad: Construyendo mundos con relatos: 48 (Aldea Global), de Miquel Rodrigo-Alsina, pone en cambio los relatos y la diversidad en el centro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494417979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "884cf6723a4f1f71",
-  "origen": "chatgpt-web"
+  "fuente_hash": "47e43c95f3718404",
+  "origen": "meta-web"
 }

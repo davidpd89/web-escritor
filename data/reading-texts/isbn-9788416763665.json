@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer Angela Davis: 0 (La otra h) como biografía en cómic de 144 páginas, de Mel Zohar. No encaja con quien busca una novela o un ensayo sin imágenes, porque la editorial la incluye en biografías y memorias y cómic y novela gráfica.",
+      "texto": "Encaja con lectores adultos de cómic y novela gráfica vinculados a biografías y memorias, con Angela Davis: 0 de Mel Zohar. No encaja con quien busque solo texto ensayístico, porque la propuesta es gráfica y suma 144 páginas.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 144 páginas, un peso ligero para llevar Angela Davis: 0 (La otra h) y subrayar. La edición de La Otra H en ese formato facilita la lectura seguida del relato biográfico.",
+      "texto": "En tapa blanda, Angela Davis: 0 reúne 144 páginas de La Otra H en un volumen breve de cómic y novela gráfica. El ejemplar físico se presta a leerlo seguido, prestarlo o regalarlo sin el peso de un tomo grande. Quien busque lectura en pantalla queda limitado al papel entre los formatos ofrecidos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, por el interés biográfico que anuncia el título. Se diferencia porque Angela Davis: 0 es de Mel Zohar y se presenta como cómic y novela gráfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29e11b4058607797",
+  "fuente_hash": "f2e9e8bfdb78be85",
   "origen": "meta-web"
 }

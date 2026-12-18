@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía juvenil con un departamento gubernamental de brujas como telón de fondo, como propone Las brujas de su majestad: Más te vale no confrontar a este departamento del gobierno (Ficción crossover) de Juno Dawson. No encaja con quien evita las novelas de 496 páginas centradas en aventuras y fantasía juvenil.",
+      "texto": "Encaja con lectores de fantasía juvenil interesados en las brujas y en historias que relacionan elementos mágicos con instituciones gubernamentales. Las brujas de su majestad: Más te vale no confrontar a este departamento del gobierno (Ficción crossover), de Juno Dawson, no se presenta como una novela realista ni como una obra de divulgación sobre el funcionamiento del gobierno.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda entre los formatos disponibles, con 496 páginas en la edición de Molino publicada el 2022-11-03. Con ese volumen, Las brujas de su majestad: Más te vale no confrontar a este departamento del gobierno (Ficción crossover) de Juno Dawson ocupa poco fondo de estantería y se transporta sin la rigidez de la tapa dura.",
+      "texto": "La tapa blanda es el formato disponible para leer las 496 páginas de Las brujas de su majestad: Más te vale no confrontar a este departamento del gobierno (Ficción crossover). La edición de Molino está publicada en castellano y reúne la obra en un único volumen físico, una opción para quien prefiera la lectura en papel y pueda transportar un libro de esta extensión.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "titulo",
-        "autores"
+        "edicion",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las brujas de su majestad: Más te vale no confrontar a este departamento del gobierno (Ficción crossover) puede compararse con Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, por su vinculación con la fantasía. La obra de Juno Dawson sitúa las brujas en relación con un departamento gubernamental, mientras que el título de Carlos Rubio Palao plantea la figura de un aprendiz y la combinación de acero y magia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1fddea27b1c1d23a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

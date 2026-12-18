@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bodas de sangre: 1 (Los esenciales) se dirige a lectores de teatro y de la obra de Federico García Lorca. Sus 126 páginas permiten abordar el texto en una edición breve; no responde a la búsqueda de una novela narrativa convencional.",
+      "texto": "Encaja con quien quiere leer teatro de Federico García Lorca en una edición breve de 126 páginas. Quien busque narrativa contemporánea en forma de novela debe tener en cuenta que Bodas de sangre: 1 (Los esenciales) pertenece al teatro, con lectura pensada para seguir escenas y diálogos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Bodas de sangre: 1 (Los esenciales) se presenta en tapa blanda y reúne 126 páginas. Su extensión facilita llevar el ejemplar en papel y volver a pasajes concretos durante la lectura o el estudio, sin depender de una pantalla.",
+      "texto": "Está en tapa blanda, un formato ligero para sus 126 páginas y práctico para subrayar o llevar a clase o a un ensayo de lectura. No figura Kindle entre los formatos disponibles, así que esta edición de Wallace & Co. Ediciones es la opción en papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es Bodas de sangre (Contemporánea | Narrativa), de Federico García Lorca, porque comparte título principal y autoría. Se diferencia de Bodas de sangre y Mariana Pineda: 85 (NUEVA FONTANA), de Federico García Lorca, porque aquel volumen reúne dos títulos en el propio nombre del libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466337878",
+        "isbn-9788416827848",
+        "isbn-9791370093549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80346a8a56a9fda5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los doce / The Twelve: El comienzo de una nueva era para la humanidad / A New Beginning for Humanity de William Gladstone encaja con quien busca Aventuras en tapa blanda. No encaja con quien quiere otro género o una lectura en otro idioma distinto de es.",
+      "texto": "Los doce / The Twelve: El comienzo de una nueva era para la humanidad / A New Beginning for Humanity se dirige a lectores adultos interesados en las aventuras vinculadas a cambios de alcance humano. William Gladstone firma esta obra de 245 páginas, publicada por Editorial Diana S.a. de C.v. Su clasificación como aventuras la aleja de quienes buscan un manual técnico o un ensayo académico sobre la humanidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Circula en Tapa blanda, con 245 páginas que caben en mochila y permiten lectura continuada. Al ser el único formato, no hay alternativa en Kindle o audiolibro para este título.",
+      "texto": "La obra de William Gladstone está disponible en tapa blanda, con 245 páginas. Este formato permite leerla sin dispositivos electrónicos y conservarla para futuras consultas. La edición está publicada en castellano por Editorial Diana S.a. de C.v.",
+      "evidencias": [
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los doce / The Twelve: El comienzo de una nueva era para la humanidad / A New Beginning for Humanity puede compararse con 257: Camino a la Inmortalidad por sus títulos relacionados con transformaciones de la existencia humana. La obra de William Gladstone alude a una nueva era para la humanidad, mientras que la de Ricardo Jose Aponte Torres sitúa la inmortalidad en el centro de su título. Ambas figuran entre las lecturas de aventuras del catálogo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8037e87cc8904edc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

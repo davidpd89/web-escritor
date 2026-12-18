@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance con fondo de aventuras y narrativa contemporánea en Desafiando la tormenta: 2 (VeRa), de Elliot Rose, de 448 páginas. No encaja con quien evita el romance o quiere una entrega autoconclusiva sin continuidad, porque el título lo identifica como el n.º 2.",
+      "texto": "Con 448 páginas entre romance, narrativa contemporánea y aventuras, Desafiando la tormenta: 2 encaja con quien busca historias largas con componente aventurero; el título lo identifica como el n.º 2. La obra de Elliot Rose encaja menos con lectores de relatos breves o sin interés en el romance.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 448 páginas de Desafiando la tormenta: 2 (VeRa) aguantan la lectura prolongada y el regalo dentro de saga. En Kindle pesa menos para llevar la serie y retomar donde se deja, con el texto completo en el móvil.",
+      "texto": "La tapa blanda de Vera respalda las 448 páginas para quien prefiere papel y biblioteca física, mientras que Kindle permite llevar la novela entera en el móvil o lector electrónico. No figura edición en tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Persiguiendo lo salvaje, de Elliot Rose, comparte autoría y cercanía en el catálogo, aunque varía el título y la numeración del libro. Frente a Eres el brillo en una noche de estrellas, de Sara Andaluz, se mantiene el cruce con el romance con un enfoque y una firma diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387601652",
+        "isbn-9788409934027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7b7a2fa45509f3c",
-  "origen": "meta-web"
+  "fuente_hash": "c34996118b8104a5",
+  "origen": "gemini-web"
 }

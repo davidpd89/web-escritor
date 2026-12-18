@@ -1,33 +1,42 @@
 {
   "id": "isbn-9791387745455",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la poesía y en la producción literaria de Gabriele D'Annunzio. Su naturaleza poética encaja con quienes disfrutan de la lectura pausada y la relectura, más que con quienes buscan una narración centrada en el desarrollo de una trama.",
+      "texto": "Es para lectores adultos de poesía interesados en Gabriele D'Annunzio y en un volumen de 238 páginas, más extenso que una antología breve. Canto nuevo: 1315 pide lectura pausada y relectura. No encaja con quien busque una novela, poemas infantiles o textos de actualidad.",
       "evidencias": [
-        "autores",
         "categorias",
+        "autores",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la expresión poética con 100 poemas para matar el tiempo, de Manuel Vivanco, y 12 sones para 12 poetas, de Anthony Geist y Paco Díez. Frente al planteamiento plural de este último título, Canto nuevo: 1315 (Visor de Poesía) se centra en la producción de un único autor, Gabriele D'Annunzio.",
+      "modulo": "que_formato_elegir",
+      "texto": "Consta solo en tapa blanda, en un volumen de 238 páginas para leer en papel. Ese formato favorece volver sobre los poemas y marcar páginas.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 poemas para matar el tiempo, de Manuel Vivanco, por reunir poesía en un solo volumen. Aquí la autoría es de Gabriele D'Annunzio y el título es Canto nuevo: 1315.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9789560116741",
-        "isbn-9791387753689"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da17d9c47e0c6df1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7d1dc5bc83b25037",
+  "origen": "meta-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles y familias que disfrutan de los poemas navideños y de la lectura compartida en voz alta. Su composición en verso y sus grabados históricos lo distinguen de los cuentos navideños escritos en prosa.",
+      "texto": "Encaja con lectores interesados en poesía navideña e historia literaria del siglo XIX, y no convence a quienes buscan prosa narrativa extensa o ficción contemporánea. El texto de Clement Clarke Moore se acompaña en esta edición de grabados originales de 1862 asociados a la figura de Santa Claus. Su brevedad y tono festivo pueden resultar escasos para adultos que esperen un ensayo crítico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 64 páginas en castellano e incorpora los grabados de una edición de 1862. El soporte impreso permite alternar la lectura del poema en voz alta con la observación de las imágenes, especialmente durante una lectura compartida en familia.",
+      "texto": "En tapa blanda, sus 64 páginas facilitan una lectura ligera y manejable para épocas señaladas o para llevar en una bolsa. Al no figurar tapa dura, Kindle ni audiolibro, no ofrece opción de formato electrónico ni de escucha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antonio Machado. Poemas, de Antonio Machado, comparte el terreno del verso, pero cambia el registro hacia una pieza navideña concreta con grabados históricos en lugar de un recorrido amplio por la lírica española. Con 9 Ventanas de Antonio Machado (CLASI QUE SI), de Antonio Machado, la distancia está en el autor y en el planteamiento editorial de cada selección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388310515",
+        "isbn-9788467760149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "026100c45cbc9669",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

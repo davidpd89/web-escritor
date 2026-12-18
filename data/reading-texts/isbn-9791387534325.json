@@ -4,36 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Mo Yan en castellano y busca relatos cortos en un volumen de 184 páginas de Kailas Editorial en tapa blanda. La editorial lo incluye en narrativa contemporánea dentro de Relatos, con edición de 2026-10-01. No encaja con quien busca novela infantil larga, manual de instrucciones o lectura fuera del formato breve.",
+      "texto": "Encaja con lectores adultos que prefieren relatos y textos breves frente a una novela larga, en 184 páginas de Mo Yan. Quien busque una única trama continuada encontrará aquí otra estructura.",
       "evidencias": [
-        "autores",
-        "idioma",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "categorias",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "titulo"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 184 páginas de La prostitución divina (Kailas Literatura) de Kailas Editorial facilitan la lectura lineal y el préstamo. En Kindle, el mismo texto se lleva entero en el móvil y permite ajustar letra.",
+      "texto": "En tapa blanda de Kailas Editorial, La prostitución divina se lee por piezas: sus 184 páginas de relatos de Mo Yan permiten terminar un texto, dejarlo marcado y retomar otro día sin recordar una trama larga. Es la opción para quien quiere subrayar, prestar el ejemplar o guardarlo junto a otros libros del autor. En Kindle, la ventaja es llevarlo en el móvil y leer un relato suelto en un trayecto corto, en una espera o antes de dormir, sin cargar ningún volumen. Si se busca lectura fragmentada siempre a mano, encaja el Kindle; si se prefiere papel para marcar y releer, la tapa blanda resuelve mejor.",
       "evidencias": [
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La flor de algodón blanco (Kailas Literatura) comparte autor Mo Yan y sello Kailas Literatura con La prostitución divina (Kailas Literatura), con otro volumen de relatos del mismo autor. 24 historias para enamorarte en navidad: Relatos navideños coincide en formato breve de relatos, pero con antología temática navideña y autoría distinta.",
+      "texto": "La flor de algodón blanco, de Mo Yan, comparte autoría, pero se presenta como novela frente a estos relatos. 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, coincide en cambio en la forma breve.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387534134",
@@ -43,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c183c67d701ea2ca",
+  "fuente_hash": "1292ef00ec3f91d7",
   "origen": "meta-web"
 }

@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca El terco de santurce de Eralides E. Cabrera, una historia larga en castellano incluida por la editorial en historia, narrativa contemporánea. Encaja con lectores que disfrutan de Romance extenso; no encaja con quien quiera lectura breve o infantil.",
+      "texto": "Encaja con lectores adultos de romance que quieran una novela larga, porque El terco de santurce suma 444 páginas. La edición en tapa blanda de Authorhouse apunta a lectura seguida en casa más que a ratos breves. No encaja con quien prefiera relatos cortos o historias sin eje romántico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. En tapa blanda, sus 444 páginas se prestan a lectura reposada; en Kindle ocupa poco en el móvil y permite llevar las 444 páginas sin peso.",
+      "texto": "En tapa blanda, sus 444 páginas quedan en un ejemplar físico voluminoso para leer en casa. En Kindle, esa extensión se lleva en el móvil sin el peso del papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 10 citas a ciegas (Ficción), de Ashley Elston, por el romance que comparten como reclamo. Se diferencia de 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, porque El terco de santurce es una novela extensa frente a relatos y un poema.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791388234095"
       ]
     }
   ],

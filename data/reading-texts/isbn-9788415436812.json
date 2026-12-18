@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788415436812",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien siga debates de poder y política y quiera leer Salvar Europa, de Irene González. No encaja con quien busque ficción o un texto breve, porque suma 288 páginas de ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La única opción es la tapa blanda, manejable para un volumen de 288 páginas. Permite leer en papel, doblar esquinas y subrayar sin cargar un libro rígido.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con A toda máquina: China y la gran carrera por el futuro, de Dan Wang, por su mirada política. La diferencia está en el territorio del título: Irene González pone el foco en Europa y Dan Wang, en China.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410424470"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2dc9ecc240613928",
+  "origen": "meta-web"
+}

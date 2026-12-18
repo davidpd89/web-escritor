@@ -1,27 +1,26 @@
 {
   "id": "isbn-9791388465055",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender la esgrima cuando se estaba consolidando como deporte a principios del siglo XX en España. Esgrima: 9 (Minor), de Manuel F. Creus, no encaja con quien busca manual moderno de técnica o reglamento actual.",
+      "texto": "Encaja con lectores adultos interesados en la historia del deporte y en los orígenes de la esgrima organizada. Manuel F. Creus sitúa la obra a principios del siglo XX, cuando se formaban las primeras federaciones. No encaja con quien busque un manual práctico para aprender a practicar esgrima hoy.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone lectura breve sobre el momento en que la esgrima empieza a estructurarse como práctica reglada en España, a comienzos del siglo pasado. El foco está en cómo surgen las primeras entidades, los torneos y la conexión con el impulso olímpico, con autor y editor implicados en ese proceso.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la consolidación de la esgrima como deporte y la organización de competiciones en España. También aborda la formación de federaciones de fútbol y esgrima y el movimiento olímpico. El enfoque es histórico y se concentra en 106 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda, con 106 páginas, extensión corta que se lee en una tarde y se consulta como apunte histórico. El formato blando de Agea Editora lo hace ligero para llevar a sala de armas o biblioteca.",
+      "texto": "Está disponible en Tapa blanda, suficiente para una lectura breve de 106 páginas y para guardarlo junto a otros títulos deportivos. Al no figurar otro formato, esta edición de Agea Editora es la opción en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -30,20 +29,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y materia con Esgrima, de Manuel F. Creus, por lo que mantiene el mismo periodo y objeto de estudio sobre principios del siglo XX. Frente a títulos como 100 motivos para que te guste el rugby: 38 (Cien x 100), de Fernando Castán, ambos son divulgación de aficiones, pero Esgrima: 9 (Minor) se centra en el origen federativo y no en motivos actuales para aficionarse.",
+      "texto": "Se puede comparar con 366 (y más) historias de los Juegos Olímpicos que deberías conocer (NO FICCIÓN), de Alfredo Relaño, por el interés por la historia olímpica. Se diferencia de 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, porque Esgrima: 9 (Minor) se centra en la organización temprana de un deporte concreto.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781470900328",
-        "isbn-9788418735837"
+        "isbn-9788418735479",
+        "isbn-9788467072419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "420a12e3e7f6d8b8",
+  "fuente_hash": "a6f9ea7da9f6d131",
   "origen": "meta-web"
 }

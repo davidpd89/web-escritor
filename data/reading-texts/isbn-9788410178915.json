@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El americano tranquilo: 361 (Libros del Asteroide), de Graham Greene, se dirige a lectores interesados en el misterio y la narrativa contemporánea. Sus 264 páginas ofrecen una extensión intermedia; encaja menos con quien busca relatos breves o una lectura centrada exclusivamente en el romance.",
+      "texto": "El americano tranquilo: 361 encaja con lectores interesados en la narrativa de misterio y en la producción novelística de Graham Greene. Su propuesta de ficción se aparta de las preferencias de quienes buscan testimonios personales, literatura de viajes o textos de consulta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El americano tranquilo: 361 (Libros del Asteroide) cuenta con una edición en tapa blanda de 264 páginas. Publicada en castellano por Libros del Asteroide, permite leer la obra en papel y transportarla sin el volumen propio de una novela mucho más larga.",
+      "texto": "La edición en tapa blanda reúne 264 páginas en un volumen físico que puede llevarse durante los desplazamientos habituales. Su extensión permite repartir la lectura de la novela entre varias jornadas y utilizar un marcapáginas para retomarla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En busca de un personaje: Dos diarios africanos: 4 (Lateral) comparte autoría con El americano tranquilo: 361, aunque permite conocer la escritura personal de Graham Greene mediante el diario en lugar de la ficción de misterio. La diferencia entre ambas obras reside en la forma literaria desde la que el autor se acerca al lector.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399163681"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "439549410e36eea9",
+  "fuente_hash": "da3865357597d161",
   "origen": "chatgpt-web"
 }

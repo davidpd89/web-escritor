@@ -4,48 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el desarrollo personal que prefieren aprender mediante historias y metáforas. Su planteamiento de fábula sobre la prosperidad se aleja de los manuales técnicos de economía y gestión financiera.",
+      "texto": "Encaja con lectores que prefieren aprender mediante una fábula, con Merlín, caballeros y la búsqueda del Trébol Mágico en el Bosque Encantado. Quien busque instrucciones directas sobre dinero o hábitos encontrará una historia sobre las diez claves de la prosperidad.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición incorpora ilustraciones de Laura Agustí (Lalauri) al relato sobre la prosperidad de Álex Rovira y Fernando Trías de Bes. Se presenta en tapa dura, con 176 páginas, y combina la narración con el acompañamiento visual.",
+      "texto": "Esta edición se distingue por estar ilustrada por Laura Agustí (Lalauri) y presentarse en tapa dura con 176 páginas. La autoría reúne a Álex Rovira y Fernando Trías de Bes junto a la ilustradora.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite disfrutar de las ilustraciones en papel y conservar el volumen como libro de consulta o regalo. Kindle facilita llevar sus 176 páginas en un dispositivo electrónico y retomar la lectura en distintos momentos del día.",
-      "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, las ilustraciones de Laura Agustí (Lalauri) se aprecian en papel y el volumen funciona mejor como regalo. En Kindle, sus 176 páginas se llevan en el móvil o en un lector, con menos peso para leer fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El buen dinero: Cómo dejar de sufrir por lo que se tiene, se gana o se debe (Autoayuda y superación) comparte con esta obra la enseñanza mediante fábulas y la autoría de Fernando Trías de Bes. La diferencia está en el propósito de cada relato: la prosperidad en esta edición ilustrada y la relación personal con el dinero en el otro título.",
+      "texto": "La comparación más directa es La buena suerte (tapa blanda): Claves de la prosperidad (Autoayuda y superación), versión en español, de Álex Rovira y Fernando Trías de Bes, frente a esta edición ilustrada en tapa dura. El buen dinero: Cómo dejar de sufrir por lo que se tiene, se gana o se debe (Autoayuda y superación), de Fernando Trías de Bes, usa otra fábula y se centra en la relación con el dinero.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788408330509"
+        "isbn-9788408330509",
+        "isbn-9788408222422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29675ec9206bb1be",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f89098ff03b025f5",
+  "origen": "meta-web"
 }

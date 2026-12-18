@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien investiga la inmigración desde la historia y quiere casos concretos como Carlos Beck Bernard, Karl Oenike, Paul Zech, Maria Bamberg. Quien busque una novela migratoria actual o un manual general de viajes no encaja, porque el enfoque es historiográfico.",
+      "texto": "Encaja con lectores interesados en la historia de la inmigración y en las figuras de Carlos Beck Bernard, Karl Oenike, Paul Zech y Maria Bamberg. No es la opción indicada para quien busca divulgación ligera, ficción o lectura recreativa rápida.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda aspectos varios de la inmigración a partir de cuatro figuras nombradas en el título. El volumen, de Regula Rohland de Langbehn, Karl Beck-Bernard y otros autores, reúne estudios incluidos en historia, con 196 páginas.",
+      "texto": "Reúne aportaciones de varios autores, entre ellos Regula Rohland de Langbehn, Karl Beck-Bernard y Ines Yujnovsky, en torno a procesos migratorios. El enfoque se apoya en el marco histórico de los nombres citados en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aspectos varios de la inmigración: Carlos Beck Bernard, Karl Oenike, Paul Zech, Maria Bamberg solo figura en tapa blanda. Con 196 páginas, es un volumen de Lulu.com que se lee en mesa y deja anotar al margen los nombres y fechas que estudian Regula Rohland de Langbehn y otros autores.",
+      "texto": "Está disponible en tapa blanda, con 196 páginas publicadas por Lulu.com. Es un volumen de extensión contenida para consulta o subrayado en papel, sin alternativas en tapa dura, Kindle o audio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el terreno documental e histórico con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, aunque se centra en trayectorias migratorias y no en diplomacia bajomedieval. Frente a 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, deja a un lado la historia editorial y de prensa.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70d24d36b70938cb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

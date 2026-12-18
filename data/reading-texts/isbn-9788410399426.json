@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de las reinterpretaciones de cuentos tradicionales, los romances sobrenaturales y los conflictos relacionados con profecías. Se aparta de quienes prefieren historias sentimentales realistas o aventuras independientes de una trilogía.",
+      "texto": "Encaja con lectores juveniles que buscan fantasía con romance, magia y cuentos clásicos reinventados. Quien prefiera una historia cerrada o sin boda, profecía y amenaza sobre el mundo encontrará aquí una segunda entrega, no un inicio.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una fantasía romántica que convierte las convenciones de los cuentos tradicionales en elementos de amenaza. Las consecuencias de una profecía y el coste de alterar el destino articulan una aventura en la que las decisiones sentimentales tienen repercusiones sobre el mundo.",
+      "texto": "Propone una aventura de fantasía donde Rain White intenta cambiar un destino ligado a su boda con Black. El conflicto mezcla humor, acción y romance con Rumpelstiltskin y un precio por desafiar las reglas de los cuentos.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,27 +20,39 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados caracterizan esta presentación en tapa dura de Inlov, que tiene una extensión de 656 páginas. El volumen contiene la segunda novela de una trilogía que reinterpreta los cuentos tradicionales mediante la fantasía y el romance.",
+      "texto": "Esta edición de Inlov es en tapa dura, en castellano y con cantos tintados, como indica el título Ever and after 2. La boda oscura: Edición con cantos tintados. Tiene 656 páginas y fecha de publicación 2026-11-04.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 656 páginas y cuenta con cantos tintados. Su presentación física responde tanto al uso como ejemplar de colección o regalo como a una lectura repartida en varias sesiones debido a su extensión.",
+      "texto": "El formato disponible es tapa dura. Con 656 páginas, esa encuadernación ayuda a conservar el volumen en relecturas y a presentarlo como regalo, aunque pesa más para llevarlo a diario.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Edición LEGACY Muerte a la oscuridad- Black Bird Academy: Black Bird Academy: 1, también de Stella Tack, porque ambas plantean una amenaza sobrenatural sobre la protagonista. Difieren en el escenario: aquí mandan los cuentos clásicos y una boda, allí una academia y demonios.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410399518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65de86f9e3822527",
-  "origen": "chatgpt-web"
+  "fuente_hash": "61b49ceff200ddaf",
+  "origen": "meta-web"
 }

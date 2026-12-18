@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791399151169",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Presumida se dirige al público infantil y pertenece al ámbito de los libros para niños. Sus 28 páginas permiten una lectura de extensión reducida, frente a las obras juveniles de mayor longitud. No responde a la búsqueda de una novela extensa para adultos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Presumida se presenta en tapa dura, con 28 páginas en castellano. La encuadernación rígida facilita conservar el libro y manejarlo durante lecturas compartidas. Su extensión permite incorporarlo a una biblioteca infantil sin ocupar el espacio de un volumen largo.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Presumida puede compararse con Me llaman Caperucita, también de Demelsa Hernández. La coincidencia principal es la autoría, mientras que los títulos anuncian referentes distintos: uno utiliza el calificativo Presumida y el otro menciona a Caperucita. La comparación permite localizar otra obra de la misma autora sin asumir que ambas desarrollan el mismo argumento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412967449"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "84c70356aafeaedd",
+  "origen": "copilot-web"
+}

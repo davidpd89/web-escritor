@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cuentos breves chilenos reunidos en un solo volumen de 176 páginas. Antología del cuento chileno, de Max G. Saéz, se mueve en relatos, así que no es para quien espera novela larga o poesía.",
+      "texto": "Antología del cuento chileno se dirige a quienes prefieren leer cuentos y buscan una recopilación vinculada a la narrativa chilena. El volumen de Max G. Saéz reúne 176 páginas en castellano. Por su condición de antología, encaja menos con lectores que desean seguir una única trama novelesca a lo largo de todo un libro.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antología del cuento chileno solo está en Tapa blanda, en la edición Tapa blanda · Mago Editores de Mago Editores. Son 176 páginas en formato tapa blanda, en castellano, manejables para subrayar y llevar. Al ser el único formato, es la opción para consulta y préstamo.",
+      "texto": "Antología del cuento chileno cuenta con una edición en tapa blanda de 176 páginas, publicada por Mago Editores. El formato físico permite alternar la lectura de los cuentos y volver a ellos sin utilizar una pantalla. Su extensión facilita llevar el volumen para leer durante desplazamientos o en sesiones breves.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños y Antología del cuento chileno comparten la forma breve del relato. La primera obra, de Patricia Bonet, anuncia historias vinculadas al amor y la Navidad; la segunda, de Max G. Saéz, se identifica por su relación con el cuento chileno. La elección depende de si interesa más una temática sentimental y estacional o una antología de ámbito literario chileno.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "632fc8c3d3ad9b10",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

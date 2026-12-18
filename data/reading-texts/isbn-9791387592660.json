@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de las investigaciones criminales ambientadas en comunidades pequeñas, donde las relaciones personales condicionan las sospechas. Se aleja de las novelas centradas en persecuciones, grandes operaciones policiales o amenazas internacionales.",
+      "texto": "Encaja con lectores de misterio que prefieren un pueblo pequeño, sospechas cruzadas y disputas entre vecinos antes que una investigación policial al uso. El reverendo Daniel Clement conoce a sus feligreses en Champton, y ese conocimiento marca el caso. Quien busque acción continua o un thriller urbano encontrará una historia centrada en secretos, cotilleos y rencores.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un misterio criminal de ámbito local, con un sacerdote encargado de esclarecer un asesinato. Las relaciones entre feligreses, las disputas religiosas y los asuntos familiares forman parte del entramado de sospechas que sostiene la investigación.",
+      "texto": "Propone una novela de misterio en una parroquia inglesa donde un asesinato altera la vida de Champton. La reorganización de la diócesis, las tensiones con parroquias vecinas y el secreto de Audrey añaden conflictos paralelos al crimen. Daniel Clement debe averiguar quién está tras el asesinato entre viejos rencores.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,19 +22,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 336 páginas y permite alternar la lectura en casa con los desplazamientos cotidianos. El formato físico también facilita volver a conversaciones anteriores para revisar posibles pistas durante la investigación.",
+      "texto": "Está disponible en tapa blanda, en una edición de 336 páginas de Atico de los Libros. Ese formato resulta manejable para leer en casa o llevarlo en un bolso sin el peso de un volumen mayor. Para regalarlo, conviene tener en cuenta que la cubierta es flexible.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Muerte antes de vísperas: 117 (Ático de los Libros) comparte autoría con esta novela de Richard Coles y presenta también referencias religiosas en su título. El elemento distintivo de esta lectura es la investigación de un asesinato entre disputas parroquiales y secretos familiares.",
+      "texto": "La comparación más directa es Muerte antes de vísperas: 117, también de Richard Coles, porque comparte autoría y el entorno parroquial de Daniel Clement. Frente a ese título, Muerte en la parroquia: 124 sitúa el conflicto en la reorganización de la diócesis y en un nuevo asesinato en Champton. El título lo identifica como el n.º 124.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -42,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3880092d8fee4d04",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6a7e6f007947217d",
+  "origen": "meta-web"
 }

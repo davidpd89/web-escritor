@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan testimonio en primera persona sobre el oficio docente, como propone Memorias de un profesor de Carlos Bonilla. No encaja con quien espera manual pedagógico o ensayo teórico sobre educación.",
+      "texto": "Encaja con quien busca memorias de un profesor, como anuncia el título, en 178 páginas. No encaja con quien busca ficción o un tratado sobre educación, porque es un relato biográfico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, con 178 páginas de lectura contenida para llevar en bolso o leer por ratos. La edición de Lulu.com en castellano se maneja como libro de memoria personal, no como volumen de consulta pesado.",
+      "texto": "Solo consta en tapa blanda, con 178 páginas de memorias de un profesor para leer, anotar nombres y prestar a quien trabaje en enseñanza. En papel se marcan recuerdos concretos y se vuelve a una etapa sin buscar en una pantalla. Quien prefiera Kindle o audiolibro no los encontrará entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1 de 700. Mi historia, de Rocío Ortega López, por presentarse también como historia personal. Memorias de un profesor, de Carlos Bonilla, se diferencia porque su título centra la experiencia de un profesor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388202933"
       ]
     }
   ],

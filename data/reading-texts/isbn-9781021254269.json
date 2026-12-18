@@ -1,28 +1,41 @@
 {
   "id": "isbn-9781021254269",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la asistencia espiritual a enfermos y en las prácticas religiosas relacionadas con el final de la vida. Por su carácter instructivo y su atención a un ministerio religioso, se aleja de las lecturas sobre cuidados médicos o de las narraciones de ficción.",
+      "texto": "Encaja con lectores interesados en la visita de enfermos y en ayudar a bien morir desde un ministerio sagrado, como indica el título de Antonio Arbiol ((O F M )). No encaja con quien busca narrativa o una lectura devocional breve sin instrucciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 260 páginas en castellano y permite consultar las instrucciones en soporte impreso. Su extensión ofrece espacio para una lectura continuada o para volver a apartados concretos relacionados con la visita de enfermos y la asistencia espiritual.",
+      "texto": "Está en tapa blanda, con 260 páginas, en la edición de Legare Street Press de Antonio Arbiol ((O F M )). Ese tamaño permite tenerlo cerca cuando se consultan las instrucciones para la visita de enfermos y para ayudar a bien morir. También se puede llevar a una visita concreta sin cargar un tomo de consulta grande.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ceremonial Manual De Todo Lo Perteneciente Al Santo Sacrificio De La Misa Rezada Y Cantada...... por su carácter de manual religioso. Se diferencia porque este se centra en enfermos y en bien morir, no en la misa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021255303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dd801241b9cbaf5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0a37bc37f1c2e4f0",
+  "origen": "meta-web"
 }

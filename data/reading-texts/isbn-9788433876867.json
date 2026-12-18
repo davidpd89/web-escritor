@@ -1,28 +1,38 @@
 {
   "id": "isbn-9788433876867",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia Física del Cosmos y quiere practicar con más de 100 ejercicios resueltos. No encaja con quien busca divulgación sin cálculos ni con lectores de otras ramas ajenas a la astrofísica.",
+      "texto": "Almudena Zurita Muñoz recopila más de 100 ejercicios resueltos de astrofísica para estudiantes que desean iniciarse en la Física del Cosmos. Quien busque divulgación sin problemas ni cálculo encontrará un libro de práctica.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 230 páginas. Ese formato facilita subrayar, llevarlo a clase y consultar los enunciados mientras se resuelven.",
+      "texto": "Problemas de astrofísica: más de 100 ejercicios resueltos (una recopilación para estudiantes que desean iniciarse en la Física del Cosmos) (Manuales Major) suma 230 páginas en tapa blanda. El papel permite trabajar con cuaderno al lado, marcar ejercicios y volver a las soluciones; no hay formato en pantalla para consultar en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte carácter formativo y de estudio. Se diferencia por materia: fiscalidad frente a problemas de astrofísica con ejercicios resueltos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33e8d7f17be2a973",
+  "fuente_hash": "8ac56b8318a83295",
   "origen": "meta-web"
 }

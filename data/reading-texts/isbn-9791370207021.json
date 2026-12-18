@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Momentos estelares del Ejército español (Historia) encaja con lectores interesados en el pasado militar y los acontecimientos destacados de las instituciones armadas españolas. Su enfoque temático es más específico que el de una historia general y responde menos a quienes buscan ficción ambientada en conflictos bélicos.",
+      "texto": "Encaja con lectores adultos interesados en la historia del Ejército español y en episodios concretos de su pasado. No encaja con quien busca ficción, una biografía personal o una lectura breve, porque tiene 320 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 320 páginas para una lectura continuada o repartida en varias sesiones. El soporte impreso también permite marcar pasajes y recuperar fragmentos durante consultas posteriores.",
+      "texto": "La edición disponible es en tapa blanda, con 320 páginas. Ese formato resulta manejable para leer y transportar, aunque ofrece menos protección que una encuadernación rígida si se consulta con frecuencia.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Vírgenes de Córdoba (Arte y patrimonio), también de Juan José Primo Jurado, por compartir autoría y atención al patrimonio español. Se diferencia de \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), centrado en embajadores y diplomacia, frente al foco militar de este título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370201357",
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c2a45486bf93866",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

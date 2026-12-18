@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el poder y la política a través de una fábula breve de George Orwell. Sus 136 páginas permiten leerla de una sentada y releer pasajes con calma. No encaja con quien busque una novela larga de personajes ni una lectura ligera sin fondo político.",
+      "texto": "Encaja con lectores adultos que quieran una obra corta de George Orwell, de 136 páginas, en edición de Penguin Clásicos. Se lee en pocas sesiones y sirve para acercarse al autor sin un volumen extenso. No es para quien busque un ensayo ni una edición larga de consulta.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda en esta edición de Penguin Clásicos. Sus 136 páginas la hacen fácil de llevar en el bolso o la mochila y de subrayar. Quien la quiera para consulta frecuente tiene en el libro de bolsillo un formato manejable.",
+      "texto": "Es libro de bolsillo en tapa blanda de Penguin Clásicos, ligero para llevar sus 136 páginas en un bolso o en el bolsillo de una chaqueta amplia. Resulta práctico para leer en transporte y prestarlo. Solo consta este formato en papel.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rebelión en la granja. Edición especial con cantos decorados (Colección Especial) es el mismo texto de George Orwell, pero con una presentación distinta pensada para conservar y regalar. 1984 (Áncora & Delfín) comparte autor y preocupación por el poder, aunque con una historia más extensa y sombría que esta fábula de granja.",
+      "texto": "Comparte obra y autor con Rebelión en la granja: Edición conmemorativa 80.º aniversario (Áncora & Delfín), que se presenta como edición conmemorativa. Frente a 1984 (Áncora & Delfín), cambia la obra de George Orwell.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788445022993",
         "isbn-9788466362344",
         "isbn-9788423367771",
         "isbn-9788423365050"
@@ -39,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65a8e33e072d6d43",
+  "fuente_hash": "c0ccd4f1747dd685",
   "origen": "meta-web"
 }

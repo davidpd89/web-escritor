@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "REIGN - Ed. Coleccionista 3D encaja con lectores juveniles interesados en la fantasía de ambientación medieval, la magia prohibida y los conflictos sentimentales en escenarios de guerra. Combina una protagonista que oculta su identidad, enfrentamientos con criaturas y una relación complicada con un príncipe; su trama bélica y sus sentimientos prohibidos la alejan de quienes buscan una historia romántica sin conflictos de supervivencia.",
+      "texto": "Encaja con lectores adultos de fantasía con guerra, magia prohibida y tensión romántica en un campamento militar. No encaja con quien evite combates, bestias aterradoras o una protagonista que oculta que es una mujer tras disfrazarse de hombre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "REIGN - Ed. Coleccionista 3D desarrolla una fantasía de guerra en la que la magia está perseguida y puede castigarse con la muerte. Niamh oculta su condición de mujer mientras combate bajo las órdenes del príncipe Fitzroy, y debe decidir entre proteger su identidad, establecer alianzas y recurrir a los poderes prohibidos. El conflicto incorpora sentimientos enfrentados y una disputa por el trono.",
+      "texto": "Propone una lectura de fantasía y romance en el reino de Lyonesse, donde la magia se castiga con la muerte. Niamh queda entre obedecer al príncipe Fitzroy, confiar en Bash o abrazar la magia prohibida mientras la guerra se cierra sobre el reino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 640 páginas de REIGN - Ed. Coleccionista 3D en un volumen físico de considerable extensión. Es el formato disponible de esta edición de Void, que concentra la historia en un único libro encuadernado en tapa dura, sin alternativa en tapa blanda dentro de esta edición.",
+      "texto": "Solo consta en tapa dura, en una edición coleccionista de 640 páginas de Void. Ese formato favorece conservar y regalar el volumen, aunque su extensión lo hace menos cómodo para llevarlo a diario.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Adversaria del villano, de Hannah Nicole Maehrer, por situar el conflicto junto a una figura antagonista según anuncia su título. REIGN - Ed. Coleccionista 3D se distingue por la guerra en Lyonesse, el disfraz de Niamh y la elección entre Fitzroy y Bash.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e55eee42dfe08eb1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

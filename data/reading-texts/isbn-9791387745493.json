@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Poesía de Visor Libros y sigue a Jaime Siles en formato breve. No encaja con quien busca novela extensa, porque Colvmnae: 1319 (Visor de Poesía), de 92 páginas, es un poemario en tapa blanda.",
+      "texto": "Encaja con lectores de poesía que quieren un libro corto de Jaime Siles, de 92 páginas, para leerlo entero y luego volver a textos sueltos. Colvmnae: 1319 pide atención al lenguaje, no seguimiento de una historia. No encaja con quien espera un ensayo que explique la obra ni con quien prefiere narrativa con escenas y personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Visor Libros lo ofrece en tapa blanda, un formato ligero para transportar Colvmnae: 1319 y consultarlo a ratos. Sus 92 páginas hacen que se abra con facilidad y que no ocupe mucho en bolso o mochila. Para quien lo quiera como ejemplar de conservación, conviene asumir que la cubierta flexible se marca más con el uso continuado.",
+      "evidencias": [
+        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Himnos tardíos: 1320 (Visor de Poesía), también de Jaime Siles, comparte colección y autor, pero son títulos distintos con numeración diferente, 1319 frente a 1320. Respecto a 100 poemas para matar el tiempo, aquel es antología para pasar el rato y este es un libro de autor único centrado en Colvmnae: 1319 (Visor de Poesía).",
+      "texto": "Su par más claro es Himnos tardíos: 1320, de Jaime Siles, porque la numeración, 1319 y 1320, los sitúa uno junto al otro. Compararlos ayuda a decidir si se prefiere empezar por este título o continuar con el siguiente número del mismo autor. La diferencia visible está en el título y en el enfoque que cada nombre sugiere antes de abrirlos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387745660",
-        "isbn-9789560116741"
+        "isbn-9791387745660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86486da2e064a984",
+  "fuente_hash": "5c5024a46e18026b",
   "origen": "meta-web"
 }

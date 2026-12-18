@@ -4,47 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores de fantasía y romance que buscan inicio de saga en castellano. La diosa de la ilusión (edición especial con cantos tintados): Las Islas Verran: Libro 1 (Faeris Editorial), de Madeline Taylor, se alinea con fantasía, romance y novela juvenil; no encaja con quien evita romantasy o sagas abiertas.",
+      "texto": "Está dirigida a lectores juveniles que buscan novelas donde convivan la fantasía y el romance. Sus 528 páginas encajan con quienes prefieren lecturas extensas, más que con lectores interesados en historias breves o exclusivamente realistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial con cantos tintados en tapa dura de Faeris, con 528 páginas. El título lo identifica como el n.º 1 de Las Islas Verran, lo que la distingue de una edición suelta sin marca de serie.",
-      "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 528 páginas aguantan mejor la relectura y lucen como regalo por los cantos tintados. En Kindle se lleva entero en el móvil y facilita continuar la serie sin peso.",
+      "modulo": "esta_edicion",
+      "texto": "Los cantos tintados y la encuadernación en tapa dura distinguen esta edición especial de 528 páginas. El título identifica la obra como el n.º 1 de Las Islas Verran, un dato relevante para quienes desean comenzar la serie por su primera entrega.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura permite conservar la edición especial con sus cantos tintados y disfrutar de sus características físicas. El formato Kindle facilita transportar una novela de 528 páginas sin cargar con el volumen impreso y permite ajustar el tamaño del texto durante la lectura.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Donde nace la noche (Romantasy), que también mezcla fantasía y romance, este título arranca serie identificada como Libro 1. Frente a Despertar (Crónicas Vampíricas, 1) (Novela), que es primer volumen de crónicas vampíricas, comparte estructura de inicio de saga juvenil pero cambia criaturas y mundo por Las Islas Verran.",
+      "texto": "Donde nace la noche (Romantasy), de Emily Rath, comparte con la novela de Madeline Taylor la combinación de fantasía y romance. El fin del amanecer: Etérlume libro 1 (Romantasy), de Mei Segura, ofrece además otro punto de entrada a una serie distinta, identificada en su propio título.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408316329",
-        "isbn-9788445018798"
+        "isbn-9788445018798",
+        "isbn-9791387739409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe4c0bf8352a2909",
-  "origen": "meta-web"
+  "fuente_hash": "e269aa8e494ee5b9",
+  "origen": "chatgpt-web"
 }

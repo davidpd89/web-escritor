@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la literatura de viajes abordada desde el ensayo y que prefieren obras breves. Sus 82 páginas ofrecen una alternativa a los libros de viajes extensos y a las lecturas centradas en la ficción.",
+      "texto": "Este título de Pedro García Martín encaja con lectores que busquen ensayo y viajes en un recorrido compacto de 82 páginas; el título lo identifica como el n.º 1. No resulta adecuado para quien desee novelas largas, manuales prácticos o guías de consulta exhaustivas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 82 páginas, una extensión reducida para un volumen de ensayo. La cubierta rígida protege el contenido durante las consultas y favorece su conservación como ejemplar de biblioteca personal o regalo.",
+      "texto": "Solo figura en tapa dura de Bohodón Ediciones S.l. en castellano, con 82 páginas que favorecen la conservación en estantería y el regalo. No contempla en este catálogo edición en rústica económica, e-book ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en autoría y registro con Panorámicas, de Pedro García Martín: Panorámicas, de Pedro García Martín, aunque Río Cuerpo de Hombre: 1 (Autor) lleva marca de serie en el título y menor extensión. Frente a Descifrando Washington (Ciudades contadas), de Sara Canals Serra: Ciudades llenas de historias y periodistas que saben contarlas En Descifrando Washington, Sara Canals se adentra en la capital estadounidense para descubrir qué se esconde detrás de su imagen oficial, se distancia del reportaje centrado en una ciudad concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413203850",
+        "isbn-9788408321491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f493fbc73d164d1",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles aficionados al manga que combina humor y ciencia ficción. Su propuesta se aleja de los intereses de quienes buscan historias realistas, novelas exclusivamente en prosa o relatos de ciencia ficción con un tratamiento adulto.",
+      "texto": "El humor y la ciencia ficción de Doraemon 05/15 (Catala) (Manga Kodomo) se orientan al público infantil que lee manga en catalán. Sus 568 páginas exigen más tiempo que una lectura corta y pueden resultar poco prácticas para quien prefiere libros breves. El título lo identifica como el n.º 05/15.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 568 páginas, por lo que constituye un volumen de considerable extensión para la lectura infantil. Las cubiertas flexibles reducen el peso frente a una encuadernación rígida y permiten leer el manga por sesiones.",
+      "texto": "Con 568 páginas, Doraemon 05/15 (Catala) (Manga Kodomo) se publica en tapa blanda bajo el sello Planeta Cómic. Este formato permite tener el manga completo en papel y consultarlo sin dispositivos, aunque su extensión supone un volumen considerable para transportar.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Doraemon 05/15 (Manga Kodomo) comparte autoría y numeración con este volumen, aunque su título carece del distintivo Catala. Doraemon nº 07/15 (català): 7 (Manga Kodomo) pertenece a la misma colección y presenta una numeración posterior, con aventuras relacionadas con los inventos del protagonista.",
+      "texto": "Doraemon nº 07/15 (català): 7 (Manga Kodomo) comparte autor, personaje y orientación infantil con Doraemon 05/15 (Catala) (Manga Kodomo). Los dos pertenecen al terreno del manga humorístico y de ciencia ficción; la diferencia más clara para quien elige entre ellos es el número que identifica cada título.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387919498",
-        "isbn-9791388102103",
-        "isbn-9791388102080"
+        "isbn-9791388102103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92fcb8249653ab3e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dd6eda66c4643730",
+  "origen": "copilot-web"
 }

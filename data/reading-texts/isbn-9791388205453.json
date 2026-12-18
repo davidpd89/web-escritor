@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue historia del siglo XX y quiere un trabajo centrado en el franquismo sin Franco en Euskal Herria, firmado por Javier Buces, Unai Belaustegi. Su título bilingüe Frankismoa francorik gabe Euskal herrian/ el franquismo sin Franco en Euskal Herria acota territorio y periodo. No encaja con quien busca ficción o una introducción general sin foco territorial.",
+      "texto": "Encaja con lectores interesados en la historia del franquismo y su etapa posterior en Euskal Herria. Quienes busquen ficción, novelas o un enfoque introductorio ajeno a los estudios históricos no encontrarán aquí lo que esperan.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda en Sílex Ediciones, con 320 páginas. El libro en papel permite una lectura seguida con notas al margen.",
+      "texto": "Solo se ofrece en tapa blanda, una opción manejable para consultar y subrayar un volumen de 320 páginas. En este catálogo no figura edición digital ni audiolibro para leer o escuchar en el móvil.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque documental con \"Engañadores, fieles y prudentes\": Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González y 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral. Se distingue de Frankismoa francorik gabe Euskal herrian/ el franquismo sin Franco en Euskal Herria por el periodo y el asunto, centrado aquí en la historia vasca del siglo XX que firman Javier Buces y Unai Belaustegi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "95450f3167d1934a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

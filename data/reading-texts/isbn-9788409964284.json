@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una historia donde coincidan la fantasía y las relaciones románticas. Se ajusta menos a quienes prefieren una novela sentimental realista o quieren evitar el componente amoroso en sus lecturas fantásticas.",
+      "texto": "Pensada para quienes buscan fantasía con componente romántico y un desarrollo extenso, de 424 páginas; no encaja con lectores que rechazan el romance o prefieren relatos breves. Lleva la firma de A.m Nicola y se edita en castellano por Andreea Modrea. Su extensión favorece una inmersión prolongada en el mundo de la obra.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite incorporar a la biblioteca personal una novela de 424 páginas. Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra sin cargar con el ejemplar físico.",
+      "texto": "La tapa blanda de Ninguna bruja elige dos veces (Saga Morthwick) sostiene sus 424 páginas en formato físico para estantería o regalo. La versión Kindle resulta cómoda para leer en el móvil o tableta sin cargar con un volumen amplio. No figura edición en tapa dura ni en audiolibro.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa en el mismo terreno de fantasía y romance que Adversaria del villano, de Hannah Nicole Maehrer, y Academia selentia, de Judith Camacho. A diferencia de propuestas centradas en una dinámica más acotada o en el drama contemporáneo de A siete años de ti, de Ashley Poston, combina el elemento mágico con el vínculo romántico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410391154",
+        "isbn-9791399059663",
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3820e7c781ae3b46",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

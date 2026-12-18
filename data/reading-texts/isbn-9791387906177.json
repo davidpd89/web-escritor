@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las termas (Colección Salamandra Juvenil) encaja con lectores juveniles que buscan fantasía sobrenatural, romance y relaciones de amistad en una historia de iniciación personal. También incorpora misterio y folclore; quienes prefieran una historia romántica realista, sin elementos fantásticos ni situaciones inquietantes, encontrarán una propuesta diferente.",
+      "texto": "Encaja con lectores jóvenes que buscan romance, amistad y folclore en un pueblo misterioso. No encaja con quien quiera fantasía de grandes batallas, porque el conflicto nace de unas pozas, unas leyendas locales y una transformación en pájaros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las termas (Colección Salamandra Juvenil) combina romance juvenil y fantasía folclórica con un misterio sobrenatural. La transformación de cinco personas tras entrar en unas aguas termales convierte las leyendas de un pueblo en el centro del conflicto, mientras la relación entre Lexie y Chester introduce el componente sentimental.",
+      "texto": "Propone una historia de empezar de nuevo marcada por la atracción entre Lexie y Chester. Una mañana de invierno, cinco personas entran en las aguas termales y al día siguiente despiertan transformadas en pájaros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, una opción ligera para llevar y leer fuera de casa. Sus 352 páginas dan una extensión media, suficiente para desarrollar el pueblo, las leyendas y la relación entre Lexie y Chester.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) comparte la combinación de fantasía, romance y misterio sobrenatural. Las termas (Colección Salamandra Juvenil) sitúa ese cruce en un entorno de leyendas locales y transformaciones, con una historia de iniciación juvenil alrededor de sus protagonistas.",
+      "texto": "Se compara con Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras), de Anaís Serrada, por unir romance y misterio sobrenatural. Se diferencia porque aquí el elemento extraño se concentra en las termas y en cinco personas convertidas en pájaros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788409912780"
@@ -39,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "418192611392315b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "79577da2e81fee79",
+  "origen": "meta-web"
 }

@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jubilado del amor, de Alberto José Sobrino Romero, encaja con quien busca cómic y novela gráfica en formato corto. No encaja con quien espera una novela extensa o un ensayo, por su enfoque gráfico y su brevedad.",
+      "texto": "Jubilado del amor encaja con quienes buscan una obra breve dentro del cómic y la novela gráfica. Sus 60 páginas permiten plantearse una lectura de poca extensión; quien prefiera libros largos o una novela exclusivamente en prosa encontrará una propuesta distinta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jubilado del amor, de Alberto José Sobrino Romero, está solo en Tapa blanda, con edición de Ediciones Tal Cual en castellano. Consta de 60 páginas, un cuaderno corto que se lee en una sentada, se guarda en cualquier bolsillo y pesa poco para llevar. La tapa blanda lo hace práctico para prestar y releer sin cuidado de archivo.",
+      "texto": "Jubilado del amor está disponible en tapa blanda, con 60 páginas en castellano. Es una edición física de extensión reducida, que ocupa menos espacio que un volumen de varios cientos de páginas y permite consultar el libro sin depender de un dispositivo electrónico.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jubilado del amor puede compararse con 1984 (novela gráfica): Basado en la obra de George Orwell por su pertenencia al ámbito del cómic y la novela gráfica. La diferencia comprobable está en la autoría: Alberto José Sobrino Romero firma Jubilado del amor, mientras que el otro título reúne a George Orwell, Jean-Christophe Derrien y Rémi Torregrossa.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1aafc9925adaf6cf",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

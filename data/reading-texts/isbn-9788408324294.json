@@ -4,57 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan fantasía con romance y dos protagonistas que empiezan sin dinero ni familia en el mundo mortal. La editorial la incluye en juvenil, por lo que quien busque una novela sin elementos románticos ni mundo fantástico la encontrará alejada de sus gustos.",
+      "texto": "Se dirige a lectores juveniles interesados en la fantasía romántica, las sagas y las relaciones entre hermanas protagonistas. La combinación de elementos sobrenaturales y dificultades familiares encaja menos con quienes buscan una historia romántica estrictamente realista o una narración independiente de una serie.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de fantasía romántica que parte de la precariedad económica y la ausencia de apoyo familiar de Darcy y Tory Vega. La condición de gemelas y su experiencia compartida en el mundo mortal establecen el punto de partida emocional de una historia con componentes fantásticos y sentimentales.",
+      "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de fantasía con romance centrada en dos hermanas gemelas. Las protagonistas llegan sin recursos ni apoyo familiar y deben abrirse paso en un entorno que no conocen.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "Se trata de la edición especial publicada por Crossbooks, en tapa dura con sobrecubierta. Tiene 480 páginas y salió el 2026-08-26, datos que permiten distinguirla de otras ediciones del mismo título.",
+      "texto": "La edición especial de Crossbooks presenta una encuadernación en tapa dura protegida por una sobrecubierta. Contiene 480 páginas en castellano y su publicación corresponde a agosto de 2026. El título identifica el volumen como el n.º 1 de la saga.",
       "evidencias": [
+        "editorial",
         "edicion",
         "numero_paginas",
+        "idioma",
         "fecha_publicacion",
-        "editorial"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 480 páginas se prestan a la relectura y al regalo. En Kindle se lleva entero en el móvil, mientras que el audiolibro permite seguir la historia sin tener el libro en las manos.",
+      "texto": "La tapa dura con sobrecubierta ofrece una presentación física destinada a quienes desean conservar el volumen o regalarlo. Kindle permite llevar sus 480 páginas en un dispositivo compatible sin añadir peso al equipaje. El audiolibro facilita seguir la historia durante desplazamientos o actividades que impiden leer en papel.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Zodiac Academy 1. El despertar, de Caroline Peckham, Susanne Valenti, esta edición especial comparte historia y autoría. Se diferencia por su presentación en tapa dura con sobrecubierta, pensada para conservar y regalar el primer volumen.",
+      "texto": "Zodiac Academy 2. Despiadados: Edición rústica (Ficción) comparte universo narrativo y autoría con este volumen de fantasía romántica. Corresponde a la segunda entrega de la saga y presenta una encuadernación en rústica, frente a la tapa dura con sobrecubierta del volumen cuyo título lo identifica como el número inicial.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
+        "categorias",
+        "titulo",
         "edicion"
       ],
       "enlaces": [
-        "isbn-9788408324317"
+        "isbn-9788408327981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ea94b746a73d1c82",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

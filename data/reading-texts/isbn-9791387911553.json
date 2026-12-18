@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que sigan una historia de disidencia dentro del Proyecto Alborada. Quien busque narrativa contemporánea sin elementos especulativos encontrará otro tipo de relato.",
+      "texto": "La ciencia ficción de Enrique Palomo Atance se dirige a lectores dispuestos a afrontar 384 páginas dentro de un conjunto seriado. Quien prefiera relatos breves o una obra independiente sin numeración previa puede encontrar menos afinidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda en castellano de Editorial Nazarí S.l., pensada para leer la novela de principio a fin sin cargar con un volumen rígido. Sus 384 páginas la sitúan como una lectura de ciencia ficción de extensión media, que se puede llevar en la mochila y retomar en cualquier momento. Quien busque tapa dura, Kindle o audiolibro no encontrará aquí esa alternativa.",
+      "texto": "Sus 384 páginas en Tapa blanda ofrecen un volumen intermedio para sesiones de lectura continuadas en casa o en desplazamientos. La publicación de Editorial Nazarí S.l. no figura con edición electrónica ni audiolibro en el catálogo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con 1984, de George Orwell, coincide en el terreno de la ciencia ficción, pero se distingue por la autoría de Enrique Palomo Atance y su extensión de 384 páginas. Se separa de 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, por tratarse de una publicación reciente de 2026.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789871129492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5496764ca350f60",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

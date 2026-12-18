@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la ficción histórica combinada con el misterio y desean reunir varias novelas de Paloma Sánchez-Garnica. Sus 1772 páginas representan un compromiso de lectura prolongado, menos adecuado para quienes buscan una única novela breve.",
+      "texto": "Estuche Trilogía Berlín: Incluye Últimos días en Berlín + Victoria + La sospecha de Sofía (Novela) está dirigido a lectores adultos interesados en la novela histórica y el misterio. Reúne tres obras de Paloma Sánchez-Garnica en una edición de 1772 páginas. No encaja con quien busque una novela independiente y breve, ya que se trata de un conjunto de tres títulos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche de Booket reúne en formato de bolsillo Últimos días en Berlín, Victoria y La sospecha de Sofía, con 1772 páginas en conjunto. La presentación en tapa blanda permite transportar cada novela por separado y conservar la colección reunida en la estantería.",
+      "texto": "Este estuche se ofrece en tapa blanda, en edición de bolsillo de Booket. Sus 1772 páginas corresponden al conjunto de Últimos días en Berlín, Victoria y La sospecha de Sofía, por lo que permite reunir las tres novelas en una misma compra. El formato resulta práctico para regalar la trilogía completa o conservar sus títulos juntos.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Trilogía de Berlín: (Últimos días en Berlín + Victoria + La sospecha de Sofía) (Autores Españoles e Iberoamericanos) reúne las mismas novelas de Paloma Sánchez-Garnica en otra presentación editorial. Victoria: Premio Planeta 2024 (Novela) permite adquirir por separado una de las obras incluidas en ambos estuches.",
+      "texto": "Victoria: Premio Planeta 2024 (Autores Españoles e Iberoamericanos), de Paloma Sánchez-Garnica, permite comparar una novela individual con el conjunto que la incluye. Ambos comparten autora y la obra Victoria, pero este estuche añade Últimos días en Berlín y La sospecha de Sofía. La diferencia práctica es adquirir un solo título frente a reunir tres novelas en una edición de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -33,14 +34,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408295853",
-        "isbn-9788408319757",
-        "isbn-9788408307891"
+        "isbn-9788408295853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3a89eff97cd1109",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

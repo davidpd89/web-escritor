@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a Beyoncé y lectores interesados en la composición musical, la producción discográfica y la evolución del pop. Quienes busquen una biografía centrada exclusivamente en la vida privada de la cantante encontrarán aquí un enfoque dedicado principalmente a su repertorio.",
+      "texto": "Encaja con lectores que quieran recorrer la trayectoria de Beyoncé a través de sus 381 canciones, desde Destiny’s Child hasta Cowboy Carter. Quien busque solo una biografía sin detenerse en el repertorio encontrará un planteamiento más centrado en las canciones.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -12,25 +12,33 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la trayectoria musical de Beyoncé a partir de sus 381 canciones, prestando atención a los colaboradores que intervienen en su creación. El recorrido comprende desde las grabaciones de Destiny’s Child hasta Cowboy Carter y permite observar los cambios de género musical y planteamiento artístico durante su carrera.",
+      "texto": "Trata la construcción del repertorio de Beyoncé Knowles y el trabajo con productores, autores y compositores. El recorrido va de Houston al Festival de Coachella en 2018 e incluye temas como Survivor y Texas Hold ‘Em.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 528 páginas dedicadas al repertorio de la cantante. Su extensión y encuadernación favorecen la consulta recurrente de canciones concretas mientras se escuchan sus grabaciones, además de su conservación como libro de referencia musical.",
+      "texto": "Está disponible en tapa dura, adecuada para conservar y consultar sus 528 páginas. Por ese volumen, encaja mejor como libro de consulta en casa que como lectura para llevar a diario.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Diccionario Sabina: 37, de Pablo L.T. Noval, porque ambos se organizan en torno a la obra musical de una figura concreta. La diferencia está en el alcance: este recorre 381 canciones de Beyoncé, mientras que el otro se presenta como diccionario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387745646"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b48fdb2ccab164e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

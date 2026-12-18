@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves de terror en formato bolsillo. No encaja con quien quiere una novela larga o una historia sin elementos inquietantes.",
+      "texto": "Lo que no se ve, de Cristina Fernández Cubas, encaja con lectores adultos de relatos y terror que prefieren un volumen breve. No encaja con quien busque una novela larga: son 176 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda como libro de bolsillo de Maxi-tusquets, con 176 páginas repartidas en relatos. Ese tamaño cabe en el bolsillo y permite leer un cuento de Lo que no se ve (MAXI) por trayecto sin cargar con un volumen grande.",
+      "texto": "Lo que no se ve, de Cristina Fernández Cubas, solo consta en tapa blanda, y sus 176 páginas hacen que quepa en bolso o mochila sin convertirse en carga. Ese tamaño encaja con relatos y terror leídos en sesiones cortas, en transporte o antes de dormir, sin necesidad de apoyar un volumen grande. Para conservarlo junto a otros libros breves, la cubierta flexible ocupa menos que una edición rígida.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte tono con Ahí fuera gritando (Terror), de Jordan Peele, pues ambos reúnen historias donde irrumpe lo extraño, pero Lo que no se ve (MAXI) es obra de una sola autora, Cristina Fernández Cubas. Frente a Anatomía del miedo, que reúne más de 80 cuentos en antología, aquí la selección es más breve y concentrada.",
+      "texto": "Ahí fuera gritando (Terror), de Jordan Peele, anuncia el terror ya en el título, mientras este volumen se presenta con un título más indirecto. Anatomía del miedo, de Rubin Editorial, reúne cuentos según su descripción afín, frente a la autoría única de Cristina Fernández Cubas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788445018347",
@@ -38,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec4abbbc0eaad5b3",
+  "fuente_hash": "7938b367c3e0752e",
   "origen": "meta-web"
 }

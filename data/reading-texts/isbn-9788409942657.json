@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca fantasía con romance y una historia larga de 616 páginas. Tus alas, mi condena de C. Pili entra en fantasía y romance; no encaja con quien evite tramas románticas con elementos fantásticos.",
+      "texto": "Tus alas, mi condena se dirige a lectores que buscan combinar fantasía y romance en una misma lectura. Con 616 páginas, encaja menos con quienes prefieren historias románticas exclusivamente realistas o novelas que puedan terminar en pocas sesiones.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda sostiene mejor una novela de 616 páginas para relectura; en Kindle se lleva completa en el móvil y permite ajustar letra.",
+      "texto": "La edición en tapa blanda de 616 páginas permite disponer de un ejemplar físico para la biblioteca personal o para regalar. El formato Kindle evita transportar un volumen de esa extensión y permite ajustar el tamaño de letra durante las sesiones prolongadas de lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tus alas, mi condena puede compararse con Al oeste de la maldad (DARK ROMANCE) por su componente romántico. Este último anuncia expresamente una vertiente oscura del romance, mientras que la obra de C. Pili se presenta desde la combinación de fantasía y romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "47efd93b3544039c",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791388023293",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde al interés de lectores que quieren acercarse a la mitología a través de sus criaturas, héroes y divinidades. Encaja menos con quienes buscan exclusivamente una lectura devocional o instrucciones para la práctica de una religión concreta.",
+      "texto": "Encaja con lectores interesados en mitos, monstruos, héroes y dioses, en 160 páginas de historia y religión. No encaja con quien busque una novela de fantasía con personajes inventados para la ocasión.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 160 páginas y ofrece una cubierta rígida para proteger el ejemplar durante las consultas. Es un formato físico adecuado para conservar en la biblioteca doméstica o entregar como regalo a lectores interesados en la mitología.",
+      "texto": "La tapa dura de Blume protege bien sus 160 páginas y encaja con un libro de mitos para consultar por capítulos, dejar en la mesa y regalar sin que se marque la cubierta. Su extensión permite hojear monstruos, héroes y dioses sin cargar un volumen pesado. Es el formato disponible, sin edición ligera en tapa blanda para llevar en la mochila ni en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El Corán por el terreno compartido de la religión y los relatos sagrados, aunque aquí el foco son los mitos con monstruos, héroes y dioses en 160 páginas. Se diferencia de Escuchar, un título breve que no anuncia ese repertorio mitológico ni el enfoque de historia y religión de este volumen. Quien busque mitología comparada encontrará aquí el tema declarado; quien busque un texto sagrado concreto, no.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491050728",
+        "isbn-9788419797568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30b5f3823213732b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d71d6f1239d3532",
+  "origen": "meta-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias y primeros lectores que buscan Great and Mighty Nikko: A Bilingual Counting Book, de Xavier Garza, un libro de 32 páginas encuadrado en Infantil y juvenil. No encaja si se busca una novela juvenil extensa o un texto solo para adultos, porque su propuesta es bilingüe y de conteo.",
+      "texto": "Encaja con lectores infantiles que están con los números y con un libro bilingüe de 32 páginas. No encaja con quien busca un cuento largo, porque Great and Mighty Nikko: A Bilingual Counting Book se anuncia como libro para contar.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 32 páginas que se pasan con facilidad en lectura compartida. Esa edición en tapa blanda de Cinco Puntos PR resulta manejable para manos pequeñas y para llevar en mochila.",
+      "texto": "La tapa blanda deja las 32 páginas de Xavier Garza en un formato ligero para contar, señalar números y repetir la lectura con un adulto. En papel el niño puede pasar páginas y volver atrás sin tocar una pantalla. Para llevarlo en una tableta durante un viaje haría falta otra edición.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Charro Claus and the Tejas Kid porque ambos son de Xavier Garza y para lectores infantiles. Se diferencia porque este se anuncia como libro bilingüe para contar y el otro como aventura con personajes en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781933693873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a30f4066bf88d05",
+  "fuente_hash": "652ea3b7eac0e7af",
   "origen": "meta-web"
 }

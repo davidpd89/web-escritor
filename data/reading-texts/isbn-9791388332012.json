@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieran acercarse a Goya con un texto de divulgación firmado y accesible. No encaja con quien busque una biografía novelada extensa o un catálogo de reproducciones.",
+      "texto": "Encaja con lectores adultos que desean acercarse a Goya mediante una obra de divulgación artística de 154 páginas. Su propósito de facilitar la comprensión del artista responde menos a los intereses de quienes buscan una novela o una lectura centrada en personajes ficticios.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Goya, claves para comprender a un genio, de Felíx Teira Cubel, propone una lectura de divulgación sobre la figura de Goya dentro de una colección de textos firmados por autores conocidos. El enfoque es explicar claves, no narrar una ficción sobre el pintor.",
+      "texto": "Goya, claves para comprender a un genio propone una lectura divulgativa centrada en la comprensión del artista. Felíx Teira Cubel firma un volumen perteneciente a una colección que apuesta por transmitir conocimientos mediante textos de autoría reconocible.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 154 páginas se leen en pocas sesiones y se consultan con facilidad. Es el único formato disponible entre los recogidos, así que la elección pasa por ese ejemplar en papel.",
+      "texto": "La edición en tapa blanda tiene 154 páginas, una extensión manejable para llevar el libro fuera de casa. El soporte físico permite alternar la lectura con anotaciones personales sobre las cuestiones artísticas que aborda.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias breves sobre diseño comparte con este libro el interés por acercar al lector a disciplinas artísticas. Cristóbal Páez aborda el diseño mediante historias breves, mientras que Felíx Teira Cubel concentra su propuesta divulgativa en la comprensión de Goya.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cff6018179b35600",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

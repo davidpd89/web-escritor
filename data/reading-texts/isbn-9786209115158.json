@@ -1,28 +1,40 @@
 {
   "id": "isbn-9786209115158",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes y profesionales interesados en la nutrición porcina y en la composición mineral de los alimentos para animales. Su objeto de estudio es específico de la alimentación ganadera, por lo que queda fuera de las necesidades de quienes buscan información sobre nutrición humana.",
+      "texto": "Encaja con quien busca un texto técnico sobre dietas con alto contenido de Ca, paraqueratosis y análisis de Zn en premezclas para cerdos, en 72 páginas. No encaja con quien busque nutrición humana o divulgación general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 72 páginas en castellano dedicadas a un problema específico de nutrición porcina. Su extensión reducida facilita el transporte del volumen y permite combinar su lectura con otras consultas sobre alimentación animal.",
+      "texto": "El análisis de MSc.DMV. Héctor Dumont Ferrer sobre dietas con alto contenido de Ca, paraqueratosis y Zn en premezclas minero-vitamínicas para cerdos consta solo en tapa blanda, en la edición de Editorial Académica Española de 72 páginas. Es un texto técnico breve en papel para consultar datos concretos y citar la página exacta en un trabajo. No consta edición digital para buscar Ca o Zn dentro del documento.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, solo por ser también formación especializada. Se diferencia en el tema: aquí se estudian premezclas minero-vitamínicas para cerdos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a30946174c66dcd7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ba35458198e55cb0",
+  "origen": "meta-web"
 }

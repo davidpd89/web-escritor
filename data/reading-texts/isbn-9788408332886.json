@@ -4,35 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue sagas de misterio donde nada es lo que parece y quiere continuar con Victor Dixen en Eversand. No encaja con quien busca novela autoconclusiva, porque el título lo identifica como el n.º 3.",
+      "texto": "Encaja con quien ya ha leído los volúmenes anteriores de Victor Dixen y quiere continuar la historia de Eversand. Quien empiece por este tercer volumen puede perderse antecedentes de la saga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone lectura de saga por entregas ambientada en un lugar donde entrar es fácil y salir no. El título lo identifica como el n.º 3 de Los misterios de Eversand, de Victor Dixen, con estructura de misterio y thriller y continuidad respecto a los volúmenes anteriores.",
+      "texto": "Es el tercer volumen de la saga de Victor Dixen y deja todavía un cuarto por delante, por lo que funciona como continuación y no como cierre. La editorial lo incluye en misterio, narrativa contemporánea y aventuras, con Eversand como lugar del que escapar resulta problemático. Sus 448 páginas exigen conocer la entrega anterior para seguir la progresión de la historia.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 448 páginas, resulta manejable para lectura seguida de la saga. En Kindle permite llevar el volumen y continuar la trama sin cargar peso, útil si se releen los anteriores antes.",
+      "texto": "En tapa blanda se suma en papel a una colección de la saga, aunque sus 448 páginas ocupan y pesan en una bolsa pequeña. En Kindle se lleva entero en el móvil, una ventaja si se lee en trayectos o se quiere seguir con el cuarto volumen sin cargar dos libros. Para sesiones largas en casa, el papel evita depender de la batería o de una pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Los misterios de Eversand 2. La prometida, el volumen anterior de Victor Dixen, y con Los misterios de Eversand 4. La hereje, que cierra la saga. Comparten escenario y autoría; cambia el punto de la historia en el que se encuentra el lector.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408332862",
+        "isbn-9788408332909"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac64732f75486057",
+  "fuente_hash": "9c8863a9dff94ec9",
   "origen": "meta-web"
 }

@@ -4,25 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan del romance con tensión y misterio en clave de aventuras. Quien busque una novela adulta o una historia sin componente romántico encontrará aquí otro tipo de lectura.",
+      "texto": "Conecta con público juvenil atraído por historias de romance con tensión y componentes de misterio y thriller; el título lo identifica como el n.º 1 de DARKS. Quienes busquen relatos breves o tramas alejadas del registro juvenil pueden descartarlo.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la revisada por la autora, en tapa blanda de Montena, con 448 páginas. El título lo identifica como el n.º 1 de DARKS, lo que la distingue de otras entregas y ediciones de la misma serie.",
+      "texto": "Esta entrega de Montena corresponde a la edición revisada por la autora, Ariana Godoy, publicada en 2021-05-06. Reúne 448 páginas en castellano con el sello Wattpad y abre la serie DARKS en este catálogo. Convendrá a quien busque el texto corregido frente a versiones previas o en otros idiomas, disponible tanto en tapa blanda como en Kindle.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 448 páginas se prestan a la lectura seguida en casa o fuera de ella. En Kindle se lleva entero en el móvil y permite retomar la historia sin cargar con el volumen.",
+      "texto": "En tapa blanda, sus 448 páginas ofrecen una presencia física clásica para quienes disfrutan pasar papel o regalar el volumen. En Kindle permite llevar la novela completa en el móvil o lector electrónico sin sumar volumen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -30,7 +34,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Fleur. Mi desesperada decisión (edición revisada por la autora) (DARKS 0) (Wattpad), de Ariana Godoy, comparte autora y serie, pero el título de este libro lo identifica como el n.º 1 y abre otra entrega. Frente a Mi amor de Wattpad (Ficción), de Ariana Godoy, coincide en la autora y en el origen en Wattpad, aunque aquí el peso del misterio y la caza cambia el tipo de conflicto.",
+      "texto": "Comparte universo, tono juvenil y la firma de Ariana Godoy con Fleur. Mi desesperada decisión (edición revisada por la autora) (DARKS 0) (Wattpad) y Black & Blue: No debí retarlo (Lo más visto). Se diferencia de ellos por ocupar el primer tramo numerado de la serie DARKS frente al prólogo o a otras entregas de la autora.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -38,13 +42,12 @@
       ],
       "enlaces": [
         "isbn-9788418798719",
-        "isbn-9791387871697",
-        "isbn-9788408253426"
+        "isbn-9791387724153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91619b71f029725c",
-  "origen": "meta-web"
+  "fuente_hash": "aae221d3e1a459ee",
+  "origen": "gemini-web"
 }

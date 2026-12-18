@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción contemporánea corta y directa como El precio de nacer: Toda vida nueva exige otra a cambio (Historias de hoy) de Laura Gost. No encaja con quien busca manual o ensayo, porque son 208 páginas de narrativa en tapa blanda con foco en el dilema de nacer.",
+      "texto": "Conviene a lectores atraídos por la ciencia ficción y la narrativa contemporánea en ediciones breves de 208 páginas. Resulta menos indicada para quienes busquen un desarrollo extenso o tramas ajenas a la especulación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda de 208 páginas, manejable para una lectura de una tarde, y en Kindle para llevarlo entero en el móvil. La tapa blanda queda bien para préstamo y subrayado ligero, el Kindle para leer sin peso extra.",
+      "texto": "Tapa blanda reúne las 208 páginas de Temas de Hoy en un volumen ligero para estantería o traslado diario. Kindle facilita llevar El precio de nacer: Toda vida nueva exige otra a cambio (Historias de hoy) en el móvil o lector electrónico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1984, de George Orwell, este título comparte el terreno de la ciencia ficción, aunque la obra de Laura Gost se presenta dentro de la colección Historias de hoy y con 208 páginas. Con 2.350, ¡El año del contacto!, de Carlos García Barbé, coincide en el marco especulativo sin compartir autoría ni enfoque de edición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fc03e79224ea2237",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de fantasía urbana con romance oscuro que buscan una protagonista humana en una ciudad habitada por criaturas sobrenaturales. No encaja con quien evita tramas de secuestro, cazarrecompensas y secretos que amenazan con destruir un mundo.",
+      "texto": "Se dirige a lectores adultos que buscan fantasía urbana con tensión romántica, criaturas sobrenaturales y alianzas peligrosas. Se aleja de quienes prefieren romances realistas o historias sentimentales en las que la violencia y las amenazas externas tienen poca presencia.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,25 +13,37 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ciudad de dioses y monstruos (DARK ROMANCE) de Kayla Edwards propone una lectura de fantasía con romance en Angelthene, urbe donde conviven vampiros, hombres lobo y brujas. Sigue a Loren Calla, humana que tras sufrir un ataque de cazarrecompensas y perder a su amiga decide pedir ayuda a Darien Cassel para recuperarla.",
+      "texto": "Ciudad de dioses y monstruos (DARK ROMANCE) combina fantasía urbana y romance oscuro dentro de una trama de rescate e investigación. El contraste entre una protagonista humana y una sociedad sobrenatural condiciona tanto los peligros de la aventura como el desarrollo de la relación amorosa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 720 páginas, volumen extenso que ocupa sitio en estantería y aguanta el uso continuado. En Kindle permite llevar completo el texto de 720 páginas en el móvil y continuar la lectura de una trama larga sin cargar peso.",
+      "texto": "Con 720 páginas, la edición en tapa blanda corresponde a una novela de considerable extensión física, pensada para una lectura prolongada. El formato Kindle permite llevar la obra completa en un dispositivo electrónico y ajustar el tamaño de letra sin cargar con el volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al oeste de la maldad (DARK ROMANCE) comparte con Ciudad de dioses y monstruos (DARK ROMANCE) su orientación hacia el romance oscuro. La obra de Kayla Edwards concreta ese enfoque en una ciudad poblada por criaturas sobrenaturales, con una relación sentimental condicionada por una misión de rescate.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ccb66d585ee6472a",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

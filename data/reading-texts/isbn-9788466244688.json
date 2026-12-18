@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788466244688",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores interesados en preparar recetas relacionadas con sus series favoritas y combinar cocina con entretenimiento. Por su temática, resulta menos adecuado para quien busque un tratado de nutrición o un recetario centrado en una alimentación específica.",
+      "texto": "Encaja con público infantil interesado en cocinar recetas vinculadas a series, como indica el título 25 Recetas de tus Series Favoritas: 2 (Recetas Animadas). No encaja con quien busque una novela o un recetario extenso, porque tiene 64 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Libsa se presenta en tapa dura y tiene 64 páginas en castellano. Su encuadernación rígida facilita conservar el recetario y utilizarlo como libro físico de consulta durante la preparación de las recetas.",
+      "texto": "La única opción es la tapa dura de Libsa, pensada para abrir y cerrar muchas veces un recetario infantil de 64 páginas sin que la cubierta se resienta. Para cocinar con menores o para regalar 25 Recetas de tus Series Favoritas: 2 (Recetas Animadas), esa rigidez ayuda a apoyarlo y a conservarlo mejor que una edición flexible.",
       "evidencias": [
+        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 25 Recetas de tus Pelis Favoritas: 1 (Recetas Animadas), también de María Mañeru Cámara, por compartir autoría y el planteamiento de recetas que anuncian ambos títulos. La diferencia está en la palabra que cambia en el título: Series en 25 Recetas de tus Series Favoritas: 2 (Recetas Animadas) y Pelis en el otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466244671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d91c300d21c812e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e7f5e83b32d47213",
+  "origen": "meta-web"
 }

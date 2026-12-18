@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien quiere leer a Lev Tolstói en formato breve de 160 páginas centrado en la vida conyugal. No resulta adecuado para quien busca una novela extensa o un texto de formación actual, porque la extensión y el enfoque íntimo piden otro tipo de lectura.",
+      "texto": "Encaja con quien busca una historia breve de Lev Tolstói sobre la felicidad conyugal, en 160 páginas. No encaja con quien espera una novela larga o un romance actual.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La felicidad conyugal (Clásica), con 160 páginas, se lee en una tarde y se guarda fácil en el bolso. Al ser el único formato disponible entre los listados, no hay alternativa Kindle o tapa dura para este isbn en los datos manejados.",
+      "texto": "La tapa blanda hace manejable La felicidad conyugal (Clásica) para leerla en pocos días, llevarla en el bolso o meterla en una maleta pequeña. Con 160 páginas no exige atril ni mesa, y se puede prestar sin miedo a perder un tomo voluminoso. Para regalar, es un ejemplar discreto frente a una edición dura.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a La felicidad familiar: 233, de Lev Tolstói, porque ambos títulos giran en torno a la felicidad en la pareja o la familia. Se diferencia en que La felicidad conyugal (Clásica) pone el acento en lo conyugal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387599652",
+        "isbn-9788410907904"
       ]
     }
   ],

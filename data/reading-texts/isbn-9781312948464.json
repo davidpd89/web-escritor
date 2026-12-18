@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9781312948464",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee poesía en castellano de Magali Solorza y busca un libro corto de 161 páginas. No encaja con quien espera novela o relato largo, porque la editorial lo incluye en poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda de Lulu.com, con 161 páginas en castellano, publicado el 25 de febrero de 2015 como El clamor de mi alma de Magali Solorza. La blanda deja abrirlo plano para recitar, subrayar versos y marcar estrofas, y su peso ligero lo hace cómodo en bolso para lecturas breves entre trayectos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 100 poemas para matar el tiempo comparte el género poético en castellano con autoría distinta. Frente a 12 sones para 12 poetas mantiene la poesía como eje, pero cambia de voz única a propuesta colectiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "dfe98fa3cc17131f",
+  "origen": "meta-web"
+}

@@ -3,31 +3,39 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien prefiere cuentos a una novela larga y quiere leer por piezas en 176 páginas de Álvaro Pombo. No encaja con quien busca una sola trama continuada, con los mismos personajes de principio a fin. Es lectura de sesiones cortas, con cierre en cada relato.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, con 176 páginas de Editorial Anagrama. Esa encuadernación protege mejor el ejemplar para estantería, regalo y relectura que una rústica.",
+      "texto": "Solo consta en tapa dura, adecuada para conservar y regalar un volumen de relatos de 176 páginas. Se lee por piezas, así que la rigidez no estorba en sesiones cortas ni al dejarlo en la mesilla. No hay opción digital para llevar un cuento en el móvil.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Aparición del eterno femenino contada por S.M. el Rey: 385 (Compactos) y con El héroe de las mansardas de Mansard: 28 (Otra vuelta de tuerca), ambos de Álvaro Pombo. Frente a ellos, Cuentos reciclados: 232 (Narrativas hispánicas) se presenta como conjunto de relatos breve, mientras los otros dos títulos remiten a novelas.",
+      "texto": "Frente a Cuentos autobiográficos: Volumen I (Narrativas hispánicas), también de Álvaro Pombo, comparte el cuento como forma. Este se anuncia como reciclados y aquel como autobiográficos, según sus títulos.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788433968166",
-        "isbn-9788433976093"
+        "isbn-9788433947840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f9e23f90540d2cd",
+  "fuente_hash": "2c87aa08944660ef",
   "origen": "meta-web"
 }

@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción juvenil firmada por Sadira Oren y publicada como El velo. Su encuadre en Juvenil y Narrativa juvenil lo sitúa con lectores que siguen tramas de género en formato novela. Quien no busque ciencia ficción no encontrará aquí su registro.",
+      "texto": "Responde al perfil de lectores juveniles atraídos por la ciencia ficción y las tramas con trasfondo filosófico. Quienes prefieran no ficción especializada o relatos breves encontrarán una propuesta distinta en esta obra de 316 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El velo reúne 316 páginas en un volumen manejable para subrayar y prestar. En Kindle se lleva entero en el móvil y permite ajustar letra y buscar términos sin añadir peso.",
+      "texto": "Entre tapa blanda y Kindle, la elección depende del uso cotidiano: la edición impresa reúne 316 páginas en castellano para estantería o regalo. El formato Kindle facilita leer en el móvil o en tablet durante desplazamientos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G. comparte con El velo la ciencia ficción juvenil y la firma de saga, mientras El velo es un título único de Sadira Oren en 316 páginas. Divergente (estuche con: Divergente | Insurgente | Leal | Cuatro) (Best Seller | Ficción), de Veronica Roth también se mueve en ciencia ficción juvenil, pero se presenta como estuche de varios libros frente al volumen individual de El velo.",
+      "texto": "Comparte espacio en el catálogo con Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., dentro de la lectura imaginativa. Se diferencia en que El velo es un título unitario según su ficha, mientras que el otro pertenece a una trilogía.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781953540522",
-        "isbn-9791388147999"
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5e729bd7688fba27",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

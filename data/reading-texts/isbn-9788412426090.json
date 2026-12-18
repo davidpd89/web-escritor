@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño que siguen vivienda contemporánea y quieren profundizar en Casa Arteaga / House in Arteaga con sus autores Emiliano López, Mónica Rivera y Jesús Vasallo. No encaja con quien busca novela o guía práctica, porque es un volumen de 126 páginas en tapa dura centrado en un proyecto de arquitectura.",
+      "texto": "Encaja con lectores adultos de arte y diseño interesados en una casa concreta, Casa Arteaga / House in Arteaga. No encaja con quien busque novela o un manual general de decoración.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 126 páginas se abren bien como libro de consulta visual y resisten el uso continuado en mesa. Es el único formato disponible en Fabulatorio para Casa Arteaga / House in Arteaga, pensado para conservar, regalar y ver imágenes a buen tamaño.",
+      "texto": "La tapa dura es el único formato y conviene para un libro de arte y diseño de 126 páginas centrado en Casa Arteaga / House in Arteaga. Se hojea, se conserva y se regala mejor que una edición blanda si se va a consultar a menudo. No hay versión digital para verlo en pantalla.",
       "evidencias": [
         "titulo",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 historias breves sobre diseño por el interés por el diseño. Se diferencia porque aquí el centro es una sola casa y firman Emiliano López, Mónica Rivera y Jesús Vasallo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],

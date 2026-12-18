@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil que busca Fantasía sobre las pantallas, con Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas de Matías Núñez como puerta al tema. La extensión de 61 páginas permite lecturas cortas. No encaja con quien busque una novela juvenil larga o un manual técnico sobre crianza.",
+      "texto": "Encaja con familias y lectores infantiles que buscan un relato breve con fantasía en torno al uso de pantallas, menos indicado para adultos que esperen una novela extensa. Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas, de Matías Núñez, ocupa 61 páginas. Quienes prefieran obras técnicas o de investigación no encontrarán aquí ese formato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 61 páginas de Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas se manejan bien en manos pequeñas y para lectura compartida. En Kindle se lleva entero en el móvil y permite ajustar letra para leerlo fuera de casa.",
+      "texto": "En tapa blanda, sus 61 páginas facilitan una lectura compartida en voz alta o un regalo sencillo de Krearte. Kindle resulta práctico para tener Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas a mano en viajes cortos desde el móvil.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador, de Mar Benegas, Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas se presenta como cuento unitario y no como arranque de serie. También se separa de A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, por no articularse como entrega numerada de una colección.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410558595",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e913e07b594fbdb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

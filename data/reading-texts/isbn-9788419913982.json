@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El caballero Nacho y el príncipe feliz (Fora de col·lecció), de Rafa Soler, encaja con familias que quieren hablar de respeto, aceptación y neurodivergencia con un relato de 48 páginas. No encaja con quien busca novela larga de fantasía con batallas, porque aquí el príncipe se refugia en una habitación completamente azul y el conflicto se resuelve sin exigencias.",
+      "texto": "Conecta con público infantil y familiar que busca una fantasía breve sobre la aceptación y la neurodivergencia. Quien espere una novela extensa o un drama adulto con tramas complejas quedará fuera de su registro.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 48 páginas de Andana Editorial que facilitan la lectura compartida en voz alta y el transporte en mochila. Al ser tapa blanda de pocas páginas, se hojea rápido y se presta bien para releer con el dragón azul que ni ruge ni vuela.",
+      "texto": "La tapa blanda de Andana Editorial, con 48 páginas, facilita la lectura compartida y encaja como detalle de regalo. Al no figurar en digital ni audio, no ofrece lectura en el móvil ni escucha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador, de Mar Benegas, comparte el terreno fantástico dirigido a lectores jóvenes, pero Rafa Soler concentra la historia en un relato breve de 48 páginas. Con 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn), de Sophie Escabasse, se acerca en el tono mágico y difiere en autoría y formato.",
+      "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468382968",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f212a155f0e759df",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

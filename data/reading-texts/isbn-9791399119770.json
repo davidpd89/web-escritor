@@ -1,30 +1,41 @@
 {
   "id": "isbn-9791399119770",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere Noche púrpura (Gribaudo) de Keiz Noyers y busca fantasía con romance y aventuras en libro largo. No encaja con quien evita novelas de 512 páginas o no quiere historias encuadradas en aventuras, fantasía, romance.",
+      "texto": "Encaja con lectores adultos de fantasía y romance que aceptan una novela larga de 512 páginas. Encaja menos con quien busque fantasía sin componente romántico, porque el romance forma parte de su clasificación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Noche púrpura (Gribaudo) de Keiz Noyers aguanta mejor las 512 páginas para relectura y regalo y queda firme en estantería. En Kindle se lleva entero en el móvil y facilita la lectura seguida de una historia extensa.",
+      "texto": "En tapa dura, Noche púrpura se conserva mejor como volumen de 512 páginas y funciona como objeto de regalo para quien lee fantasía y romance en papel. En Kindle se evita el peso de una novela larga y se lee con una mano en trayectos o en la cama. Quien lo vaya a releer o colocar en la estantería tiene motivo para la tapa dura; quien priorice comodidad, para el Kindle.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Adversaria del villano, otro título de fantasía con romance en su entorno de catálogo. Noche púrpura se distingue por su extensión de 512 páginas y por presentarse en tapa dura.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56d2de4d936bc0df",
+  "fuente_hash": "c19e79ecca5f1981",
   "origen": "meta-web"
 }

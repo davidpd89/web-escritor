@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica en castellano de lectura rápida. Puca (Galo Pinto BD), de Travis Chen, tiene 66 páginas en tapa blanda, así que no encaja si buscas novela de texto largo o manual de dibujo.",
+      "texto": "Travis Chen firma Puca (Galo Pinto BD), cómic y novela gráfica de 66 páginas, también vinculado a arte y diseño. Encaja con quien lea cómic breve y busque una lectura visual corta. No encaja con quien prefiera solo texto, una novela extensa o un álbum infantil.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, edición de Antela Editorial. Con 66 páginas se sostiene abierto con una mano y se guarda fácil; al ser rústica, protege las esquinas si lo llevas en mochila.",
+      "texto": "Tapa blanda es el formato disponible para Puca (Galo Pinto BD), de Travis Chen. Las 66 páginas en papel permiten ver cada página completa, pasarlas con calma y compartir el ejemplar sin ampliar en pantalla. Quien lea cómic en tableta tendrá que asumir la versión física.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes del Incal, de Alejandro Jodorowsky y Zoran Janjetov, sirve como comparación para quien ya lee cómic y novela gráfica y quiere cambiar de autores. Puca (Galo Pinto BD), de Travis Chen, se sitúa también en cómic y novela gráfica y arte y diseño, pero con una extensión cerrada de 66 páginas. Esa brevedad lo hace más fácil de probar en una sesión corta frente a una opción con dos nombres en la autoría. La decisión queda entre mantener el formato gráfico cambiando de firma o apostar por el volumen breve de Travis Chen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788418052613"
       ]
     }
   ],

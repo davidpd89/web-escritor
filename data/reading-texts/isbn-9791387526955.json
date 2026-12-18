@@ -1,41 +1,42 @@
 {
   "id": "isbn-9791387526955",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a niños que disfrutan de las actividades con pegatinas y los personajes de princesas de Disney. Su propuesta se orienta al entretenimiento manipulativo más que a quienes buscan una historia para leer de principio a fin.",
+      "texto": "Encaja con público infantil interesado en Princesas y en un libro de Superstickers de 56 páginas, más de actividad que de lectura seguida. Quien busque cuentos de Disney para leer o escuchar antes de dormir no encontrará aquí ese planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 56 páginas y permite manipular el cuaderno durante las actividades con pegatinas. Su extensión facilita utilizarlo en distintas sesiones de entretenimiento infantil.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 56 páginas resultan ligeras para llevar Princesas. Superstickers de un sitio a otro y usarlo sobre una mesa. Es el único formato disponible, sin Kindle, algo coherente con un libro de pegatinas para manipular en papel.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y público infantil con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos (Disney. Lilo & Stitch). La diferencia está en la actividad propuesta: uno reúne cuentos para leer y el otro se centra en las pegatinas de princesas.",
+      "texto": "Comparte autoría de Disney con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, pero este título se centra en Princesas y en Superstickers frente a una recopilación de cuentos. También se diferencia de Agente Stitch 5. Los roedores de Roswell, planteado como misterio de Stitch y no como libro de pegatinas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901516"
+        "isbn-9791387901516",
+        "isbn-9791387901943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4688ea55da624c5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be21c6fae86c4d67",
+  "origen": "meta-web"
 }

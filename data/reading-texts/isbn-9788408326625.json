@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Romance y Aventuras en la novela Emma bajo el cielo de Omán (Novela) de Jean Reno. No encaja si evita las historias centradas en el vínculo romántico o en desplazamientos largos fuera de casa.",
+      "texto": "Es para quien busque aventuras y narrativa contemporánea de Jean Reno en edición de bolsillo, con Emma bajo el cielo de Omán (Novela). Tiene 384 páginas en la edición de Booket de 2026-09-23. No encaja con quien prefiera tapa dura, una lectura corta o leer en pantalla.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 384 páginas para lectura seguida en papel. Ese formato de Emma bajo el cielo de Omán (Novela) resulta cómodo para transportar y prestar.",
+      "texto": "Solo consta en tapa blanda como libro de bolsillo de Booket, más fácil de llevar que un tomo rígido de 384 páginas. Sirve para leer en papel fuera de casa sin cargar una edición dura. No hay Kindle entre los formatos disponibles de esta edición para leer en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se pone junto a Astur (Saga de la Reconquista) (Éxitos), de Isabel San Sebastián, como narrativa de aventura. Se diferencia en autoría, Jean Reno, y en que su título sitúa a Emma bajo el cielo de Omán.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401039539"
       ]
     }
   ],

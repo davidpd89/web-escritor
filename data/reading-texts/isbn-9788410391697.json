@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y novela histórica que siguen a Julia Quinn y a la familia Bridgerton y buscan una entrega centrada en La otra Miss Bridgerton (Titania época). No encaja con quien evita el romance de época y prefiere intriga contemporánea sin cortejo.",
+      "texto": "La otra Miss Bridgerton se dirige a lectores que disfrutan de la ficción sentimental situada en épocas pasadas. Por su combinación de romance e historia, encaja menos con quienes buscan una lectura histórica de carácter documental o centrada en hechos reales.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 352 páginas de La otra Miss Bridgerton (Titania época) de Julia Quinn aguantan bien la relectura y sirven para regalo; la tapa blanda pesa menos en bolso. En Kindle se lleva entera en el móvil y en audiolibro se avanza sin necesidad de sostener el libro.",
+      "texto": "El audiolibro permite escuchar la obra durante desplazamientos o actividades cotidianas, mientras que Kindle facilita la lectura en pantalla. La edición de 352 páginas en tapa dura ofrece una cubierta rígida para conservar el ejemplar. La tapa blanda proporciona una alternativa física más flexible para llevar fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bridgerton: Felices para siempre y El duque y yo (Bridgerton 1) permiten continuar leyendo a Julia Quinn y comparten con La otra Miss Bridgerton la referencia a Bridgerton en sus títulos. El duque y yo (Bridgerton 1) se identifica expresamente como el n.º 1, mientras que los otros títulos carecen de numeración.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410391710",
+        "isbn-9788410391581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffbf8dd4029d52e0",
-  "origen": "meta-web"
+  "fuente_hash": "d178a0089655c418",
+  "origen": "chatgpt-web"
 }

@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de la medicina, la delincuencia y las prácticas relacionadas con la obtención de cadáveres. Su tratamiento de actividades criminales vinculadas a la anatomía puede resultar incómodo para quienes prefieren evitar asuntos relacionados con la muerte y los restos humanos.",
+      "texto": "Encaja con lectores adultos interesados en historia y en el lado criminal de la medicina, con cirujanos, anatomistas y resurreccionistas en el centro. Quien evite los cadáveres o busque ficción de terror no encontrará aquí ese tipo de lectura, porque James Moores Ball firma una obra de historia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda dos siglos de relación criminal entre cirujanos, anatomistas y resurreccionistas, según anuncia su subtítulo. El enfoque es histórico y se concentra en ese vínculo, no en una biografía individual ni en un manual de anatomía.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "James Moores Ball examina los vínculos históricos entre el ejercicio de la anatomía, la cirugía y el robo de cadáveres. El estudio abarca dos siglos y aborda la participación de profesionales médicos y personas dedicadas a conseguir cuerpos mediante actividades delictivas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, en la edición de El Desvelo con 208 páginas. Es un volumen manejable para leer y transportar, sin alternativa en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 208 páginas dedicadas a las relaciones históricas entre la medicina y el robo de cadáveres. Su extensión permite distribuir la lectura en varias sesiones y utilizar el ejemplar físico para señalar pasajes relacionados con las prácticas criminales estudiadas.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, también centrado en un recorrido histórico, este se ocupa de cirujanos, anatomistas y resurreccionistas. Y frente a 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos), de Pablo Javier Davoli, su terreno es la historia criminal vinculada a la medicina.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388375002",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "81553a8642746a6e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

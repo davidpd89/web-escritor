@@ -1,26 +1,30 @@
 {
   "id": "isbn-9791399238983",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia contada en cómic y novela gráfica, que prefieren un volumen recopilatorio en un solo pack. No encaja con quien busca novela de ficción o un ensayo extenso, porque su enfoque es visual e histórico.",
+      "texto": "Pack dragones de cuera se orienta a lectores adultos interesados en el cómic histórico y las aventuras. Combina una clasificación vinculada a la historia con el formato de cómic y novela gráfica. Quien busque una novela histórica escrita exclusivamente en prosa encontrará aquí una propuesta editorial de otra naturaleza.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, que protege mejor las 192 páginas y lo hace más adecuado para conservar y regalar. Su extensión contenida permite leerlo en pocas sesiones sin que resulte pesado de manejar.",
+      "texto": "Pack dragones de cuera se presenta en tapa dura, con 192 páginas en castellano. La encuadernación rígida ofrece mayor protección a las cubiertas durante la manipulación y el almacenamiento. Es una opción física para quienes quieren conservar el volumen en una colección de cómics o entregarlo como regalo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la presentación en pack y la autoría coral con Pack heroes de leyenda, aunque Pack dragones de cuera se orienta a la historia. Frente a Pack historia de españa en africa, que aborda otro episodio histórico, este pack mantiene el mismo formato de recopilación en cómic.",
+      "texto": "Pack dragones de cuera puede compararse con Pack la manga roja y La llamada del oeste. 5 historias de lucky luke, títulos vinculados al cómic y firmados por varios autores. El primero comparte la presentación como pack, mientras que el segundo reúne historias relacionadas con Lucky Luke. Pack dragones de cuera se distingue por su clasificación histórica y de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
@@ -28,13 +32,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399295221",
-        "isbn-9791399295245"
+        "isbn-9791388136337",
+        "isbn-9788467981421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a86b9277328932f6",
-  "origen": "meta-web"
+  "fuente_hash": "4d468c2a0e2850ed",
+  "origen": "copilot-web"
 }

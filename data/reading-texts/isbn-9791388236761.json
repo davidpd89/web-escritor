@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una narrativa de 272 páginas firmada por Marilynne Robinson, incluida por la editorial en Narrativa contemporánea. No encaja con quien no quiera ese registro ni Gilead- rústica (Narrativa) en tapa blanda.",
+      "texto": "Narrativa contemporánea con resonancias espirituales y familiares, escrita por Marilynne Robinson para lectores adultos que buscan prosa reposada. Quien espere acción rápida o divulgación técnica se quedará fuera de su propuesta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, la edición de Galaxia Gutenberg de 272 páginas permite llevar Gilead- rústica (Narrativa) y leerla seguida. Ese acabado en castellano facilita las marcas al margen y la relectura.",
+      "texto": "Galaxia Gutenberg edita Gilead- rústica (Narrativa) en tapa blanda con 272 páginas, una extensión intermedia cómoda para viajes y sesiones continuadas. La encuadernación en rústica prioriza la ligereza frente a un estuche de colección.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Lectura del Génesis (Ensayo), de Marilynne Robinson, comparte autoría y horizonte espiritual, pero se sitúa en la ficción en vez del comentario ensayístico. Con Agua viva (Contemporánea | Narrativa), de Clarice Lispector, coincide en la narrativa contemporánea aunque adopta una voz literaria distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387605780",
+        "isbn-9788466381703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7c254df3f719a3bb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

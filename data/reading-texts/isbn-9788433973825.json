@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa contemporánea que busquen una obra de 176 páginas. No encaja con quien espere historia o desarrollo personal, porque Ni de Eva ni de Adán: 525 (Compactos), de Amélie Nothomb, consta de 176 páginas y está incluida en narrativa contemporánea.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que siguen a Amélie Nothomb en novelas de 176 páginas. No encaja con quien busca una saga larga, porque Ni de Eva ni de Adán: 525 (Compactos) se presenta como volumen independiente de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, en Libro de bolsillo de Editorial Anagrama. Con 176 páginas, la edición en tapa blanda resulta manejable para llevar y para anotar, sin alternativa digital listada aquí.",
+      "texto": "El libro de bolsillo en tapa blanda de Editorial Anagrama reúne 176 páginas de Amélie Nothomb en un tamaño pensado para bolso, tren y lectura por capítulos cortos. En papel se marca el punto con facilidad y se presta sin depender de una cuenta. Para llevarlo en el móvil haría falta otra edición, porque esta es impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Antichrista: 754 (Compactos) porque ambos son de Amélie Nothomb y comparten colección anunciada en el título. Se diferencia de El sabotaje amoroso: 689 (Compactos) por el título y el asunto que este sugiere frente a Ni de Eva ni de Adán: 525 (Compactos).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433960788",
+        "isbn-9788433977939"
       ]
     }
   ],

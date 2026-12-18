@@ -1,30 +1,38 @@
 {
   "id": "isbn-9781021226846",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Destinado a niños que reciben formación en la doctrina cristiana, especialmente en contextos de enseñanza religiosa. Su contenido confesional y su extensión de 524 páginas lo alejan de los libros infantiles de entretenimiento y de las introducciones breves a distintas religiones.",
+      "texto": "Encaja con niños que reciben enseñanza de doctrina cristiana y con adultos que buscan un catecismo explicado y adaptado a su capacidad. No encaja con quien busca cuentos o una lectura infantil sin contenido doctrinal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 524 páginas en castellano, publicadas por Legare Street Press. Su volumen favorece la consulta por partes y el trabajo continuado con las explicaciones doctrinales y las estampas anunciadas en el título.",
+      "texto": "Aunque es un catecismo adaptado a los niños, la Tapa blanda tiene 524 páginas y forma un volumen grueso. Su sitio natural es la casa o la clase, abierto sobre la mesa para seguir explicaciones y estampas con un adulto. Para un niño que lo manipule solo, conviene tener en cuenta ese peso antes de comprarlo como libro de mano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Catecismo Histórico O Compendio De La Historia Sagrada Y De La Doctrina Cristiana ...... por compartir el formato de catecismo. Este se distingue porque declara estar adaptado a la capacidad de los niños y adornado con estampas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021294067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d00f1b6453535eeb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "da97e230377c4094",
+  "origen": "meta-web"
 }

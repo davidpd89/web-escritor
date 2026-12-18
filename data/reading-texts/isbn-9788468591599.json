@@ -1,27 +1,30 @@
 {
   "id": "isbn-9788468591599",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la investigación académica desde distintas disciplinas, incluidos estudiantes universitarios e investigadores. Su orientación temática queda alejada de quienes buscan narrativa de ficción o lecturas recreativas.",
+      "texto": "Es para lectores adultos vinculados a la investigación universitaria multidisciplinaria. Quien busque divulgación general o ficción no encaja con un título firmado por Arturo Magaña Contreras y otros tres autores.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 231 páginas en un soporte físico manejable para el estudio. Permite subrayar contenidos, incorporar anotaciones personales y recuperar pasajes durante las consultas académicas.",
+      "texto": "Investigación Universitaria Multidisciplinaria, de Arturo Magaña Contreras, Eloisa Mendoza Vázquez, José Adolfo Pérez De la Rosa y Román Jiménez Vera, viene en tapa blanda de Bubok Publishing, con 231 páginas para consultar en papel y anotar al margen. Es el formato para trabajo de mesa o aula. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ciencia e Innovación Multidisciplinarias comparte varios autores con Investigación Universitaria Multidisciplinaria y el interés por abordar el conocimiento desde distintas disciplinas. El primero vincula la ciencia con la innovación, mientras que el segundo sitúa la investigación en el contexto universitario.",
+      "texto": "Se parece a Ciencia e Innovación Multidisciplinarias, firmado por Román Jiménez Vera, Arturo Magaña Contreras, Eloisa Mendoza Vázquez y José Adolfo Pérez De la Rosa. Comparten equipo y enfoque multidisciplinario, con distinto foco en el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cabaea1b1b16dccc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a057c199d879e308",
+  "origen": "meta-web"
 }

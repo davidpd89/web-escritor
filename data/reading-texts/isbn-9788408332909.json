@@ -4,32 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido especialmente a quienes han seguido los misterios de Eversand y buscan el desenlace de la saga. Encaja menos con lectores que prefieren comenzar una serie desde su planteamiento inicial o buscan una historia independiente.",
+      "texto": "Encaja con quien sigue la saga de Victor Dixen y quiere cerrarla con este cuarto y último volumen. Quien busque una historia independiente puede encontrar referencias a lo ocurrido antes en Eversand.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es el cuarto y último volumen de una saga de misterio construida alrededor de un escenario engañoso del que resulta difícil escapar. Su posición dentro de la serie orienta la lectura hacia el desenlace de los conflictos desarrollados en las entregas anteriores.",
+      "texto": "Es el cuarto y último volumen de la saga de Victor Dixen, así que la lectura se orienta a resolver lo planteado en Eversand y no a abrir una nueva etapa. La editorial lo sitúa entre el misterio, la narrativa contemporánea y las aventuras, con la dificultad de escapar como conflicto central. Sus 464 páginas piden haber seguido la serie para aprovechar el desenlace.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 464 páginas, una extensión que permite organizar la lectura en varias sesiones. La cubierta flexible facilita su transporte durante desplazamientos y su incorporación a una colección física de la saga.",
+      "texto": "La única opción recogida es la tapa blanda de Editorial Planeta, así que la decisión es leer el cierre de la saga en papel o esperar a que exista otra edición. Con 464 páginas es un volumen grueso para un bolso pequeño, aunque cabe en una mochila y se maneja bien apoyado en casa. Si es para regalar, conviene confirmar que ya se tienen los tres volúmenes anteriores de Victor Dixen, porque este es el cuarto y último.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Los misterios de Eversand 1. La doncella y Los misterios de Eversand 3. La esposa, también de Victor Dixen y situados en el mismo lugar. La diferencia es su posición: este título cierra la saga, mientras que los otros la abren o la continúan.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408331506",
+        "isbn-9788408332886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fb2a19b6309b715",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2ad00ab72efea35c",
+  "origen": "meta-web"
 }

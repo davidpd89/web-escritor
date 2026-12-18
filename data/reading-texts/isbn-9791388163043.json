@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en posguerra, secretos familiares y diferencias de clase en cortijos. No encaja con quien busque una historia centrada solo en Córdoba actual o en romance sin trasfondo histórico.",
+      "texto": "Encaja con lectores adultos de novela histórica y secretos familiares entre generaciones. No encaja con quien busque acción bélica, porque el centro está en la clase social, el abandono y una fotografía que reabre el pasado.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,26 +12,34 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Hacia otro lugar (SUMA), de Mónica Rocha, propone una saga familiar que arranca tras la represión con Antonia Galván y sus hijos Vicente, Manuel y María Rosa. La narración avanza de ese traslado al cortijo al embarazo de María Rosa tras la desaparición de Luis Gutiérrez y a la investigación de Remedios años después a partir de una fotografía.",
+      "texto": "La lectura sigue a Antonia Galván cuando deja atrás la represión y se instala en Córdoba con Vicente, Manuel y María Rosa. Mucho después, Remedios usa una fotografía antigua para reconstruir lo que su madre y su abuela callaron.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 448 páginas dan recorrido para seguir tres generaciones de Antonia a Remedios. En Kindle permite saltar entre capítulos del cortijo y la búsqueda de la verdad sin cargar el volumen.",
+      "texto": "En tapa blanda, sus 448 páginas se pueden leer y prestar con facilidad, aunque pesan más que una novela breve. En Kindle resulta más cómodo llevarla de viaje y ajustar la lectura en pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1898-El padre ausente, de Alfonso De Sas, por mirar al pasado desde una ausencia familiar. Se diferencia porque Mónica Rocha sigue a Antonia Galván, María Rosa y Remedios entre Córdoba, un cortijo y una vieja fotografía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2e46d664874477d",
+  "fuente_hash": "f181600c612e7735",
   "origen": "meta-web"
 }

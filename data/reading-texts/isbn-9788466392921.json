@@ -4,52 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de misterio y thriller con tesoro oculto en la ría de Vigo y un secreto guardado desde hace más de tres siglos. No encaja con quien prefiera una trama sin muertes inexplicables ni investigación patrimonial y de buceo.",
+      "texto": "Encaja con lectores de misterio que disfrutan de las investigaciones policiales relacionadas con acontecimientos históricos y hallazgos arqueológicos. Se aleja de quienes prefieren casos criminales desarrollados exclusivamente en el presente o historias sin elementos de investigación histórica.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una investigación sobre la muerte de Lucía Pascal, historiadora naval, y la pista de un tesoro de la batalla de Rande de 1702, con Pietro Rivas y Nagore Freire. Alterna Vigo actual con la historia de Miranda de Quiroga en 1700 y el galeón Albatros Negro.",
+      "texto": "Combina una investigación criminal contemporánea con una trama histórica vinculada al patrimonio marítimo. La resolución de las muertes exige relacionar el trabajo policial con conocimientos de arqueología, historia naval y acontecimientos ocurridos siglos atrás.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial firmada por la autora de El albatros negro (edición especial firmada por la autora) (Campaña | Libros firmados), en tapa dura de Penguin Bolsillo. Fecha de publicación editorial 2027-03-11, en castellano, incluida en historia, misterio y novela histórica.",
+      "texto": "El elemento distintivo de esta edición especial es la firma de María Oruña, incorporada al ejemplar físico en tapa dura. Penguin Bolsillo publica esta versión en castellano con fecha del 11 de marzo de 2027. Frente a las opciones en Kindle y audiolibro, su particularidad reside en el valor material del ejemplar firmado para quienes coleccionan libros de la autora o buscan un regalo que conserve su firma.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
+        "editorial",
+        "formato_edicion",
         "fecha_publicacion",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura se maneja mejor para consulta de detalles del caso y regalo a lectores de misterio; en Kindle se lleva entero para leer a ratos. El audiolibro permite seguir la investigación de Pietro y Nagore sin tener el libro a mano.",
+      "texto": "La tapa dura ofrece el ejemplar firmado por la autora, adecuado para conservar la firma en una colección personal. Kindle permite consultar la novela desde un dispositivo electrónico y el audiolibro facilita seguir la investigación sin lectura visual.",
       "evidencias": [
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El albatros negro (Best Seller | Ficción), de María Oruña, es el mismo texto con otra presentación, por lo que mantiene la investigación del tesoro de la batalla de Rande y el galeón Albatros Negro. El camino del fuego: Los libros del Puerto Escondido 5 (Crimen y misterio), de la misma autora, conserva el crimen y misterio pero dentro de la serie del Puerto Escondido, con otro caso y equipo.",
+      "texto": "El camino del fuego: Los libros del Puerto Escondido 5 (Crimen y misterio) comparte autora y género de misterio con esta novela. A diferencia de aquel título, identificado como parte de Los libros del Puerto Escondido, esta investigación gira alrededor de un galeón y un tesoro submarino.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466388740",
         "isbn-9788423363308"
       ]
     }
@@ -57,5 +56,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "c556281a4602ef20",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

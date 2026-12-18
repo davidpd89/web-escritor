@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan El titanic de rusia La Trágica Historia del SS Berlin y del Almirante Nakhímov como relato histórico sobre un naufragio, escrito por Stefan Rosenburg. No encaja con quien quiere ficción naval o un manual técnico de navegación, porque la obra se encuadra en historia.",
+      "texto": "Encaja con lectores adultos de historia interesados en el SS Berlin y en el Almirante Nakhímov, en 214 páginas. Quien busque ficción encontrará un relato histórico en la obra de Stefan Rosenburg.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 214 páginas hacen manejable la lectura seguida y el subrayado; la edición de Artia en castellano se guarda sin ocupar mucho en la estantería. Solo está disponible en tapa blanda, por lo que no hay versión Kindle ni audiolibro para este título en el catálogo.",
+      "texto": "El titanic de rusia La Trágica Historia del SS Berlin y del Almirante Nakhímov, de Stefan Rosenburg, viene en tapa blanda en la edición de Artia en castellano. Sus 214 páginas permiten seguir el relato histórico en papel y volver atrás para revisar nombres y datos. No aparece una edición digital para consultarla en el móvil ni tapa dura para una conservación más rígida.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, por ocuparse también de un asunto del pasado. Frente a ese título, El titanic de rusia La Trágica Historia del SS Berlin y del Almirante Nakhímov se centra en esos dos nombres.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

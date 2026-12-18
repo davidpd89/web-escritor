@@ -1,41 +1,42 @@
 {
   "id": "isbn-9781021255884",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la espiritualidad cristiana y las virtudes asociadas a la vida religiosa femenina. Su atención específica al estado monástico lo diferencia de las obras sobre historia general o de los textos religiosos destinados a cualquier público.",
+      "texto": "Encaja con lectores adultos de espiritualidad clásica que quieren empezar por la primera parte. El título lo identifica como el n.º 1. No encaja con quien busque una lectura corta o contemporánea.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press se presenta en tapa blanda, con 512 páginas en castellano. Su extensión permite dedicar sesiones de lectura a las distintas virtudes religiosas, mientras que el formato impreso facilita volver a pasajes concretos durante la consulta.",
+      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, con 512 páginas de Alfonso Maria de Ligorio que piden lectura pausada y con apoyo. Sirve para estudio en casa, con marcas y separadores, más que para llevarlo a diario. Al no constar en Kindle, el grosor en papel no tiene alternativa digital.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Visitas Al Santmo. Sacramento Y A Maria Santisima Para Todas Los Dias Del Mes ... comparte autoría con esta obra de Alfonso Maria de Ligorio y aborda la devoción religiosa, mientras que el presente volumen centra su atención en las virtudes propias de la vida monástica femenina.",
+      "texto": "Su continuación natural es La Verdadera Esposa De Jesucristo Ó Sea La Monja Santa En El Ejercicio De De Las Virtudes Peculiares A Su Estado ..., 2, del mismo autor. Se diferencia de Visitas Al Santmo. Sacramento Y A Maria Santisima Para Todas Los Dias Del Mes ..., organizado por días del mes.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9781021245199",
         "isbn-9781021300256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2e1ce5798df791d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c98f8ca7193f551c",
+  "origen": "meta-web"
 }

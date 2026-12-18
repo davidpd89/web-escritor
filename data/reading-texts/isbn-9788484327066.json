@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia y ensayo que quieran las 800 páginas de Berlín. La caída: 1945: 2 (Biblioteca Antony Beevor) de Antony Beevor. No encaja con quien busca ficción breve o manual ligero, porque es un volumen extenso de no ficción histórica.",
+      "texto": "Encaja con lectores adultos de historia interesados en Berlín y en el año 1945 que señala el título. No encaja con quien busque una lectura corta, porque el libro de Antony Beevor alcanza las 800 páginas.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 800 páginas en libro de bolsillo de Booket aguantan la lectura prolongada y el transporte. En Kindle, ese mismo texto de 800 páginas se lleva entero en el móvil y permite búsquedas y subrayados.",
+      "texto": "En tapa blanda se maneja como libro de bolsillo, aunque sus 800 páginas pesan en la mochila. En Kindle, ese mismo volumen se lleva en el móvil o en un lector sin cargar el ejemplar impreso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ardenas 1944: La última apuesta de Hitler y con El Día D (Biblioteca Antony Beevor), ambos de Antony Beevor. La diferencia está en el episodio que anuncia cada título, frente a la caída de Berlín de este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416771202",
+        "isbn-9788408105947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d69df1a82323985",
+  "fuente_hash": "bb89f72fcbd384dc",
   "origen": "meta-web"
 }

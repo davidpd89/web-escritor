@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil interesado en las aventuras visuales, los escenarios subterráneos y la exploración de lugares desconocidos. La experiencia incorpora imágenes tridimensionales que se observan con gafas 3D, por lo que responde a un tipo de lectura diferente al de las novelas infantiles en prosa.",
+      "texto": "Encaja con lectores atraídos por el cómic visual y la exploración subterránea de Matthias Picard, con un planteamiento en 3D que también puede interesar a adultos aficionados a la puesta en escena. Quienes busquen prosa tradicional o una lectura puramente textual encontrarán un recorrido centrado en lo gráfico a lo largo de 64 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 64 páginas y está concebida para disfrutar de imágenes con efecto 3D. La encuadernación rígida facilita la conservación del ejemplar durante las sucesivas observaciones de sus escenarios subterráneos y composiciones visuales.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el formato narrativo gráfico y la orientación infantil con Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids). La particularidad de la obra de Matthias Picard reside en la exploración subterránea mediante composiciones fotográficas y efectos tridimensionales.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo se ofrece en tapa dura, una encuadernación pensada para conservar el volumen y resistir el uso repetido o el regalo. Sus 64 páginas mantienen un tamaño compacto y manejable para hojear con calma.",
       "evidencias": [
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en el terreno del cómic y la lectura visual con 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril), de Atolonia y 4 cobayas mutantes. La bestia de las profundidades (4 guinea pigs. The beast of the deep - Spanish Edition), de Artur Laperla. Se diferencia de esas propuestas por su autoría de Matthias Picard y por articular el recorrido subterráneo mediante escenografías construidas y recurso en 3D.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427223516"
+        "isbn-9788468377667",
+        "isbn-9788418279614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8730648835c9b737",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6e6a2def39055470",
+  "origen": "gemini-web"
 }

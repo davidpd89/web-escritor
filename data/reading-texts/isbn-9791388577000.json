@@ -4,53 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca el relato navideño de Charles Dickens estructurado en estrofas, con Marley y tres espíritus. No encaja con quien busque una historia nueva de Navidad sin fantasmas ni estructura clásica.",
+      "texto": "Encaja con lectores de clásicos literarios que buscan una historia navideña con elementos sobrenaturales y una extensión contenida. Sus 156 páginas permiten abordar una obra de Charles Dickens sin afrontar una novela extensa, aunque las apariciones fantasmales pueden alejar a quienes prefieren relatos navideños realistas.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura breve y episódica: cada estrofa avanza con un espíritu distinto hasta el final de la historia. El prólogo de Óscar J. Barroso acompaña esa estructura en cinco partes.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Ediciones Danto es en tapa blanda, en castellano y consta de 156 páginas. Incluye prólogo de Óscar J. Barroso, dato que permite distinguirla de otras ediciones del mismo título.",
-      "evidencias": [
-        "editorial",
-        "edicion",
+        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura fantástica de estructura episódica, organizada en cinco estrofas que funcionan como divisiones narrativas. La aparición del fantasma de Marley precede a las visitas de tres espíritus, que marcan la progresión de la historia hasta su desenlace.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Ediciones Danto incorpora un prólogo firmado por Óscar J. Barroso y presenta el relato dividido en cinco estrofas. Publicada en noviembre de 2026, reúne estos contenidos en un volumen de 156 páginas, encuadernado en tapa blanda y escrito en castellano.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es la tapa blanda, ligera para leer sus 156 páginas en casa o llevarla en un bolso. No consta opción en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "La tapa blanda ofrece una presentación física manejable para una narración de 156 páginas. Su extensión facilita llevar el libro durante desplazamientos o repartir la lectura entre las cinco estrofas que componen la historia.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Canción de Navidad, de Charles Dickens, por ser la misma historia con otro título en castellano. Canción de Navidad (Clasicos), también de Charles Dickens, nombra a Ebenezer Scrooge en su presentación, mientras esta edición destaca el prólogo de Óscar J. Barroso.",
+      "texto": "Canción de Navidad y Cuento de Navidad: 46 (Pequeños Placeres) son otras publicaciones de Charles Dickens vinculadas a la misma historia navideña. Frente a estas alternativas, la edición de Ediciones Danto se distingue por su prólogo de Óscar J. Barroso y su presentación en 156 páginas.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788408292074",
-        "isbn-9791388398025"
+        "isbn-9789361909955",
+        "isbn-9791370192709",
+        "isbn-9791399221107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4eb3780bf561d2d0",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

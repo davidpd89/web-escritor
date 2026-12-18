@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una lectura breve de historia, con 156 páginas, y que prefieren un volumen manejable de HRM Ediciones. No encaja con quien busque una novela histórica extensa ni con quien espere un tratado académico amplio, porque la extensión y la edición apuntan a una aproximación concentrada.",
+      "texto": "Encaja con lectores adultos interesados en historia y en cómo cambian las formas de combatir. Quien busque una novela de aventuras encontrará un enfoque distinto, centrado en conflictos recientes y factores decisivos para la victoria.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Carrhae, 53 A.C., de Juan Campos Ferreira, se sitúa en historia y aborda el pasado desde una edición en castellano de HRM Ediciones. Su enfoque se apoya en un formato breve, con 156 páginas, que concentra la materia en un solo volumen. La lectura queda así orientada a quien quiere situar el tema sin recorrer una obra extensa.",
+      "texto": "Examina cómo combaten hoy los ejércitos, con atención a los drones y a la inteligencia artificial. También trata la guerra electrónica, los conflictos híbridos y el dominio cognitivo a partir de enfrentamientos recientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 156 páginas se llevan con facilidad y se guardan sin ocupar mucho espacio. Es la única opción recogida, así que la decisión no es entre soportes, sino entre llevar este volumen o esperar a otra edición. Para la lectura en casa o en desplazamientos, el peso contenido resulta práctico.",
+      "texto": "Carrhae, 53 A.C. se ofrece en tapa blanda de HRM Ediciones, con 156 páginas. Su brevedad encaja con una lectura seguida sobre drones, inteligencia artificial y guerra electrónica, o con consultas puntuales marcando páginas. Al no figurar Kindle entre los formatos, quien prefiera pantalla tendrá que optar por el ejemplar en papel.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, porque ambos miran al pasado desde un tema concreto. Se diferencia en el asunto: Carrhae, 53 A.C. se orienta a la guerra y su evolución, no a una revista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

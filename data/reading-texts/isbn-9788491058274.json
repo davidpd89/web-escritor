@@ -4,37 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los clásicos del terror y la tradición literaria gótica que prefieren obras de extensión reducida. Sus 128 páginas permiten abordar una lectura completa sin dedicarle el tiempo que requiere una novela extensa. Se aleja de las preferencias de quienes buscan narrativa ajena al género de terror.",
+      "texto": "Encaja con lectores adultos de terror y clásicos que quieran leer a Joseph Sheridan Le Fanu en una edición especial conmemorativa de Penguin Clásicos. Sus 128 páginas en castellano lo hacen asumible en pocas sesiones. No encaja con quien busque una novela larga ni con público infantil.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta publicación de Penguin Clásicos se presenta como una edición especial conmemorativa integrada en su colección de literatura gótica. El volumen contiene 128 páginas en castellano y adopta el formato de bolsillo, que combina su presentación conmemorativa con una configuración física pensada para ocupar poco espacio.",
+      "texto": "Esta edición especial conmemorativa la publica Penguin Clásicos en castellano como libro de bolsillo. Se distingue por ese sello y por reunir la obra en 128 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo permite transportar las 128 páginas de la obra durante desplazamientos o periodos de lectura fuera de casa. Su extensión también facilita completar el texto en pocas sesiones y conservar el ejemplar junto a otros volúmenes de literatura gótica sin ocupar demasiado espacio.",
+      "texto": "La única opción entre los formatos disponibles es la tapa blanda de Penguin Clásicos, como libro de bolsillo. Con 128 páginas cabe mejor en bolso o mochila que una edición grande y se sostiene con una mano. Quien prefiera leer en móvil o escuchar no tiene Kindle ni audiolibro en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "edicion",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Terrores ancestrales: Cuentos espeluznantes de la noche de los tiempos, donde también figura Joseph Sheridan Le Fanu entre varios autores. Frente a esa recopilación de cuentos, Carmilla (edición especial conmemorativa) se presenta como un único título breve.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388412066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb1021dd564e4807",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f615c25c713f13b8",
+  "origen": "meta-web"
 }

@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Mi libro de yoga (Lumen Gráfica), de Belén Segarra, en formato cómic para acercarse al yoga desde la experiencia personal. No encaja con quien espera un manual técnico de posturas sin componente autobiográfico.",
+      "texto": "Encaja con lectores interesados en el yoga, el bienestar personal y la expresión de experiencias personales mediante el lenguaje del cómic. Su combinación de narrativa gráfica y autoayuda responde a un interés diferente del de quien busca exclusivamente un manual técnico de posturas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 216 páginas en edición de Lumen. La tapa dura protege mejor el dibujo y la relectura frecuente, y resulta más sólido como regalo que un cuaderno flexible.",
+      "texto": "Lumen presenta Mi libro de yoga en tapa dura, con 216 páginas en castellano. La cubierta rígida aporta protección al conjunto de páginas gráficas durante la manipulación frecuente y permite conservar el ejemplar para sucesivas lecturas o entregarlo como regalo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic), ambos son novela gráfica pero aquel adapta una distopía literaria y este parte de la vivencia del yoga. Respecto a #drcl midnight children, vol.7, comparten el soporte gráfico y difieren en tema y autora.",
+      "texto": "1984 (novela gráfica): Basado en la obra de George Orwell comparte con Mi libro de yoga el lenguaje de la narrativa gráfica. La diferencia está en su orientación temática: Belén Segarra aborda el yoga desde una perspectiva vinculada al bienestar personal, mientras que el otro título parte de una obra literaria de ficción.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388495007",
         "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05f49afcde3dfe8e",
-  "origen": "meta-web"
+  "fuente_hash": "3acff1b88fb70130",
+  "origen": "chatgpt-web"
 }

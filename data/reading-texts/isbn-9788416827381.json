@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo mejor de George Orwell: 10 (UNIVERSO), de George Orwell, encaja con quien quiere una antología amplia del autor en un solo volumen. Con 769 páginas, no encaja con quien busque una lectura breve ni con quien prefiera empezar por una sola obra de Orwell.",
+      "texto": "Es para lectores adultos de George Orwell que busquen un volumen muy extenso, de 769 páginas, de Olmak Trade. El título lo presenta como una selección amplia, para leer por partes y volver a él. Quien quiera una sola obra breve o llevarlo a diario encontrará un grosor poco práctico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Olmak Trade. Sus 769 páginas lo hacen un volumen de consulta y lectura en casa, más que un libro para llevar en el bolsillo o leer de un tirón.",
+      "texto": "Se ofrece en tapa blanda, que reduce algo el peso de un libro de 769 páginas frente a una cubierta rígida. Aun así, por extensión encaja mejor en casa, sobre una mesa, que en transporte diario. Solo consta este formato en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1984, también de George Orwell, este título se presenta como una selección amplia. Se distingue de Dentro de la ballena: Escritos sobre política y literatura (1936-1946) porque ese otro acota años y temas en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788434440494"
       ]
     }
   ],

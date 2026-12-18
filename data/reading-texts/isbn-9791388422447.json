@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9791388422447",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de novela histórica y aventuras dispuestos a seguir una historia extensa de 438 páginas. No encaja igual con quien busque una lectura breve o una novela centrada en el presente.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda, más ligera para transportar un libro de 438 páginas. Ese formato conviene para leerlo por tandas en casa o de viaje sin el peso añadido de una cubierta rígida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Roma contra Roma, de Juan Torres Zalba, es la comparación más cercana por el peso de la historia en el título, mientras que Forja de un Emperador, de Juan Chamorro, pone el foco en la formación de un emperador. Suseia, de Francisco Narla, comparte vecindad en el catálogo, pero cambia la autoría y el asunto anunciado por el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387714451",
+        "isbn-9791387714321"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7fd49a2320f7057b",
+  "origen": "meta-web"
+}

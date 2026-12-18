@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue publicaciones colectivas de arte y diseño y de ensayo, firmadas por Varios autores y editadas por La Fabrica en castellano. Con 6 páginas, esta entrega se consulta en una sola sentada y sirve para ponerse al día con un tema concreto. Quien busque un libro extenso o un desarrollo largo no encontrará aquí esa profundidad.",
+      "texto": "Esta revista encaja con lectores interesados en publicaciones breves sobre arte y diseño, con relación también al ensayo. Sus 6 páginas permiten una lectura puntual, alejada de la extensión habitual de un tratado o un manual especializado. No está orientada a quienes buscan una novela de ficción o un estudio artístico desarrollado en varios capítulos.",
       "evidencias": [
         "categorias",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de La Fabrica, con 6 páginas en castellano. Esa brevedad permite consultarla en poco tiempo y guardarla junto a otras publicaciones sin ocupar espacio. El papel funciona bien para hojearla y volver a una página concreta, en lugar de leerla como un libro largo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se acerca a Momentum, de Varios autores, por ser también una obra colectiva. Se diferencia de Andalucía: Pueblo, cultura y conciencia: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI, de Varios autores, que aborda un ámbito cultural concreto.",
+      "modulo": "que_formato_elegir",
+      "texto": "La publicación está disponible en tapa blanda y tiene 6 páginas. Su extensión facilita transportarla, consultarla de una vez o archivarla junto a otras revistas. La edición en castellano corresponde a La Fábrica Editorial y ofrece un soporte físico para quienes prefieren leer publicaciones de arte y diseño en papel.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esta publicación puede compararse con Revista de occidente 537: La locura del arte, de Varios autores, porque ambas se relacionan con el ámbito artístico. La primera reúne 6 páginas y está clasificada en arte y diseño y ensayo; la segunda identifica expresamente la locura del arte como tema. La comparación distingue una revista de extensión reducida de otra cuyo título anuncia un asunto artístico concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370201562",
-        "isbn-9789878272467"
+        "isbn-9788409821914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c792679e8665b46d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

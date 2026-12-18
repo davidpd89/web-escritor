@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9798656057806",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien quiere acercarse a Adam Smith en 386 páginas, una extensión menor que otras ediciones extensas de la misma obra. No encaja con quien busca ficción ni con quien necesita el texto repartido por libros en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda se maneja mejor para estudiar y anotar sus 386 páginas. En Kindle resulta más cómodo para llevarlo y buscar pasajes en pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación natural es La riqueza de las naciones: Libros I-II-III y selección de los Libros IV y V (El libro de bolsillo - Ciencias sociales), que detalla su contenido en el título. Esta versión se presenta como ampliada y comparte autor con La teoría de los sentimientos morales (Anotada y ampliada), de asunto distinto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798174107830",
+        "isbn-9788420650968",
+        "isbn-9798665795041"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "5709100fbe039a80",
+  "origen": "meta-web"
+}

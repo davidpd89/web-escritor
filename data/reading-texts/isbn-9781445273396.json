@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Novela histórica, El Apóstol Caído de José María García Molina entra por su encuadre en historia y sus 228 páginas de desarrollo. No encaja con quien quiere otro género o una lectura muy breve.",
+      "texto": "Encaja con lectores adultos de novela histórica que quieren una obra de 228 páginas de José María García Molina. Quien busque un ensayo de historia encontrará una propuesta narrativa, según su clasificación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El Apóstol Caído conserva sus 228 páginas en un volumen manejable para subrayar y prestar. En Kindle ocupa poco y se lee en el móvil sin cargar con el papel.",
+      "texto": "El Apóstol Caído, de José María García Molina, se ofrece en tapa blanda y en Kindle, con 228 páginas en papel. La tapa blanda encaja para leer fuera de casa, marcar páginas y prestar el ejemplar sin depender de una pantalla. El Kindle permite llevarlo en el móvil, ajustar la lectura a ratos cortos y retomarlo donde se dejó sin cargar el volumen.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa junto a 1898-El padre ausente, de Alfonso De Sas, dentro de lecturas de fondo histórico. Se diferencia en autoría y formato disponible, ya que El Apóstol Caído es de José María García Molina y también está en Kindle.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],

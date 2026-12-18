@@ -1,41 +1,41 @@
 {
   "id": "isbn-9791388510151",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el derecho y en la vida de un despacho de abogados, con el edificio de La Pedrera de Gaudí como marco. Con 268 páginas, se lee como un texto de fondo, no como una novela de trama. No encaja con quien busque ficción ligera o un manual breve de consulta rápida.",
+      "texto": "Un despacho de abogados en La Pedrera de Gaudí. se orienta hacia lectores adultos interesados en el derecho, la historia y el entorno profesional de la abogacía. Su temática jurídica queda fuera de las preferencias de quienes buscan una novela de entretenimiento.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Un despacho de abogados en La Pedrera de Gaudí. se consulta y se lee con facilidad en el despacho o en casa. Sus 268 páginas lo hacen un volumen manejable para subrayar y volver sobre pasajes concretos. No hay otros formatos en la oferta recogida para este título.",
+      "texto": "La edición en tapa blanda contiene 268 páginas en castellano. El formato físico permite marcar pasajes, incorporar anotaciones en los márgenes y conservar el volumen para posteriores consultas relacionadas con su temática jurídica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, comparte el interés por la profesión de abogado. Se diferencia en que el libro de Francisco Ramos Méndez se centra en un despacho concreto ligado a La Pedrera de Gaudí. Quien compare ambos puede elegir entre la mirada internacional y la mirada centrada en un despacho.",
+      "texto": "Un despacho de abogados en La Pedrera de Gaudí. y Breve historia del Derecho Romano (LIBROS TECNICOS Y DE CONSULTA) comparten el interés por el ámbito jurídico. El primero sitúa su referencia temática en un despacho de abogados concreto, mientras que el segundo aborda la historia del derecho romano.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388078644"
+        "isbn-9788412474770"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ecb29b2fc856a34",
-  "origen": "meta-web"
+  "fuente_hash": "846ab416a5566ecc",
+  "origen": "chatgpt-web"
 }

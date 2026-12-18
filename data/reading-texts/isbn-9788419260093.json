@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere empezar ciencia ficción de Frederik Pohl con Pórtico (La Saga de los Heechee 1) (Nova); el título lo identifica como el n.º 1. Quien no disfrute de ciencia ficción con aventuras o de inicio de saga encontrará otras opciones en el catálogo.",
+      "texto": "Pórtico (La Saga de los Heechee 1) encaja con quienes buscan ciencia ficción y aventuras firmadas por Frederik Pohl, mientras que puede quedarse corto para lectores que exijan una sinopsis argumental detallada antes de empezar. El título lo identifica como el n.º 1 dentro de la serie, por lo que sirve como punto de partida en Nova.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 344 páginas resultan manejables para lectura continuada y para llevar fuera de casa. Es el formato listado para la edición de Nova.",
+      "texto": "En esta ficha solo figura la edición en tapa blanda de Nova, con 344 páginas en castellano. Al no constar edición digital ni audiolibro, es la opción pensada para lectura física en papel y estantería.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La plaga de Midas y otras distopías contra el capitalismo: 133, de Frederik Pohl comparte autoría y un enfoque de ciencia ficción en el catálogo. A diferencia de 1984, de George Orwell, Pórtico (La Saga de los Heechee 1) figura publicado por Nova en 2026-07-22 y el título lo identifica como el n.º 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9788498891744",
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be77eb3784b7ee7f",
-  "origen": "meta-web"
+  "fuente_hash": "b8b8c65af59a518d",
+  "origen": "gemini-web"
 }

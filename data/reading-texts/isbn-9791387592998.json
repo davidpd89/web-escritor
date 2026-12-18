@@ -4,41 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la cultura escrita medieval y su dimensión artística. Por su temática histórica y sus 688 páginas, responde a una búsqueda distinta de la ficción ambientada en la Edad Media.",
+      "texto": "Grandes manuscritos medievales (edición limitada con cantos pintados): 27 encaja con lectores adultos interesados en historia, arte y diseño y en la Edad Media. Christopher de Hamel firma 688 páginas, así que no encaja con quien busca una introducción breve o una lectura ligera para llevar encima.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Grandes manuscritos medievales (edición limitada con cantos pintados): 27 se distingue por ser edición limitada con cantos pintados, según indica el título. Atico de los Libros la publica en tapa dura y en castellano, con 688 páginas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura es el formato disponible para Grandes manuscritos medievales (edición limitada con cantos pintados): 27, con 688 páginas. Tapa dura protege mejor un volumen extenso pensado para consultar en casa, regalar o conservar en una estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 el interés por el patrimonio cultural del pasado. Christopher de Hamel centra su atención en los manuscritos medievales, mientras que Juan Antonio Prieto aborda las composiciones teatrales y musicales.",
+      "texto": "100 fotografías que remueven la conciencia, de Varios autores, comparte el interés por la imagen y la historia contemporánea que anuncia su descripción. Grandes manuscritos medievales (edición limitada con cantos pintados): 27, de Christopher de Hamel, se centra en cambio en manuscritos medievales y en una edición limitada con cantos pintados.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399183030"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 688 páginas, con cantos pintados como elemento distintivo. Su presentación física permite conservar el volumen como parte de una biblioteca dedicada a la historia y el arte, sin recurrir a una versión digital.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "isbn-9791388023989"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "f4299945b00843ae",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7d9345301096d4a5",
+  "origen": "meta-web"
 }

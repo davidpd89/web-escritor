@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en historias que combinan fantasía y relaciones románticas. Su planteamiento se aleja tanto del romance realista como de las novelas fantásticas destinadas a quienes prefieren prescindir del componente sentimental.",
+      "texto": "Encaja con público juvenil que busca fantasía con romance, las tres líneas que reúne El malvado y la maldita: Edición con cantos tintados: 2 (BestiesBooks). Quien prefiera una historia sin componente romántico o busque lectura para adultos encontrará aquí otra propuesta, firmada por Rebecca Robinson.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen esta presentación de las ediciones convencionales. Ediciones Martínez Roca publica el volumen en tapa dura, con 488 páginas, dentro de BestiesBooks. El título lo identifica como el n.º 2.",
+      "texto": "Esta edición se distingue por los cantos tintados y por presentarse en tapa dura con Ediciones Martínez Roca. El título lo identifica como el n.º 2 dentro de BestiesBooks y suma 488 páginas en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura combina una encuadernación rígida con el acabado decorativo de los cantos tintados. Con 488 páginas, es una presentación orientada a la conservación del ejemplar físico y a quienes tienen en cuenta su aspecto al comprarlo para regalo.",
+      "texto": "Solo consta en tapa dura, así que la elección es esa edición física de 488 páginas. Su encuadernación y los cantos tintados lo orientan a conservarlo en estantería o a regalarlo, más que a llevarlo a diario en un bolsillo.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Adversaria del villano, de Hannah Nicole Maehrer, por el cruce entre fantasía y romance que sugiere también su título. Frente a Academia selentia, de Judith Camacho, este libro se presenta además como edición con cantos tintados y el título lo identifica como el n.º 2.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399059663",
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2a18a0b03b91d6de",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

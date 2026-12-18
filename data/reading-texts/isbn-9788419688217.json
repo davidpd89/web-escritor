@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las riquísimas recetas repulsivas de Roald Dahl: ¡38 recetas deliciosas para hacer juntos! (Alfaguara Clásicos) se dirige a lectores infantiles y juveniles interesados en cocinar acompañados. Su contenido de recetas y actividades de tiempo libre lo diferencia de una novela de aventuras o de un libro pensado exclusivamente para leer una historia.",
+      "texto": "Encaja con lectores infantiles que cocinan en compañía y conocen a Roald Dahl. No encaja con quien busca solo leer relatos, porque el título anuncia 38 recetas para hacer juntos y tiene 144 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las riquísimas recetas repulsivas de Roald Dahl: ¡38 recetas deliciosas para hacer juntos! (Alfaguara Clásicos) está disponible en tapa dura, con 144 páginas. La encuadernación rígida facilita conservar el volumen y consultarlo repetidamente mientras se preparan sus recetas en compañía.",
+      "texto": "Las riquísimas recetas repulsivas de Roald Dahl: ¡38 recetas deliciosas para hacer juntos! solo consta en tapa dura de Alfaguara, con 144 páginas de cocina infantil. La tapa dura se apoya mejor en la encimera, se consulta mientras se cocina en compañía y sirve como regalo. No constan Kindle ni audiolibro, así que las 38 recetas se siguen en papel.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cuentos completos, de Roald Dahl, porque ambos llevan el nombre del autor y se dirigen a lectores que ya lo conocen. La diferencia es el uso: este título anuncia 38 recetas para hacer juntos en 144 páginas, mientras Cuentos completos anuncia cuentos para leer. Frente a Juan y la habichuela mágica, también de Roald Dahl, aquí manda la cocina compartida y no un cuento concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388277030",
+        "isbn-9788420425290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02d939057db97603",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eb66330357afbe8e",
+  "origen": "meta-web"
 }

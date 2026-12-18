@@ -4,43 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles y juveniles que empiezan a acercarse a los clásicos literarios, así como a adultos interesados en recuperar estas lecturas. Sus 104 páginas ofrecen una extensión reducida frente a quienes buscan una novela larga o una saga.",
+      "texto": "Resulta adecuada para lectores infantiles y familiares que quieran acercarse a la obra de Antoine de Saint-Exupéry en un formato manejable. No encaja con quien busque una edición de colección con acabados ornamentados ni una lectura de largo aliento. Son 104 páginas en castellano.",
       "evidencias": [
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda y formato de bolsillo contiene 104 páginas en castellano. Su extensión reducida facilita llevar el libro durante los desplazamientos, utilizarlo en lecturas compartidas o conservarlo como ejemplar de uso frecuente.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
         "idioma"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Disponible en tapa blanda como libro de bolsillo, pensada para llevar en mochila o viaje sin castigar el presupuesto. Sus 104 páginas se leen con comodidad en trayectos cortos, aunque no ofrece tapa dura ni Kindle en este catálogo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El Principito (edición de lujo con cantos pintados): Con las acuarelas del autor (Biblioteca Saint-Exupéry) presenta la misma obra con acabados especiales y las acuarelas de Antoine de Saint-Exupéry. El Principito (edición ilustrada y animada por MinaLima) (Biblioteca Saint-Exupéry) ofrece otra presentación visual, frente al formato de bolsillo de esta edición.",
+      "texto": "Comparte autoría y base textual con El Principito (edición de lujo con cantos pintados): Con las acuarelas del autor (Biblioteca Saint-Exupéry) y con El Principito para los más pequeños (Castellano - A PARTIR DE 0 AÑOS - PERSONAJES - El Principito). Se distingue por su formato de bolsillo de 104 páginas frente a propuestas de lujo o de iniciación para bebés.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491429050",
-        "isbn-9788412901177",
         "isbn-9788418797453",
-        "isbn-9788419868725",
-        "isbn-9788498381498"
+        "isbn-9788469624722",
+        "isbn-9788408317449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c139349f5ca8adf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "766eb80f3c8fcbec",
+  "origen": "gemini-web"
 }

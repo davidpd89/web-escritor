@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de 176 páginas sobre amistad en el destierro, con Henriette saliendo de Bélgica en 1937 hacia México con sus dos hermanos menores. No encaja si quiere historia sin viaje infantil ni preguntas sobre cuánto tiempo estarán allí, dónde vivirán o si podrán volver.",
+      "texto": "Encaja con quien busca novela histórica breve sobre una niña desplazada y la amistad en el destierro. Henriette parte de Bélgica rumbo a México junto a sus hermanos pequeños y otros menores españoles desconocidos. No encaja igual con quien prefiera combates narrados en primer plano, porque aquí pesan el miedo y la espera.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es novela histórica situada en 1937, con Henriette en tránsito hacia México junto a sus dos hermanos menores y otros niños españoles. El relato sigue sus dudas sobre duración del destierro, alojamiento, lo que encontrarán y la posibilidad de regreso mientras la guerra queda atrás.",
+      "texto": "Propone una lectura histórica situada en 1937, con el viaje como eje y la vuelta como pregunta abierta. El conflicto aparece a distancia, en la guerra que Henriette ha dejado atrás y en no saber dónde vivirá. Sus 176 páginas concentran esa incertidumbre en una extensión corta.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Tinta Viva Ediciones, con 176 páginas, se lee en pocas sentadas y pesa poco para llevar la historia de Henriette en mochila. En Kindle se lleva entero en el móvil, sin cargar libro físico, para continuar el viaje hacia México de 1937 en el trayecto.",
+      "texto": "En tapa blanda, las 176 páginas forman un volumen ligero para leer en casa o llevar en una bolsa. En Kindle, el mismo texto se lleva en el móvil sin cargar el ejemplar físico. Para regalar a quien colecciona papel, la tapa blanda deja el libro visible en la estantería.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 36-39: Malos tiempos: Edición total, de Carlos Giménez, por el periodo de guerra que sugiere el título. Se diferencia porque Henriette: una historia de amistad en el destierro sigue a una niña que viaja hacia México en 1937. También se acerca a 1898-El padre ausente, de Alfonso De Sas, como relato de época, aunque aquí el eje es el desplazamiento infantil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieran leer La Odisea (edición coleccionista), de Homero, en una edición pensada para conservar. Sus 456 páginas y su condición de clásico la orientan a quien ya disfruta de las aventuras de largo recorrido. No encaja con quien busque una lectura breve o una novela contemporánea.",
+      "texto": "Encaja con quienes buscan relatos de aventuras y épica clásica en La Odisea (edición coleccionista) (Inolvidables), firmada por Homero. Quien prefiera lecturas breves o evite volúmenes extensos encontrará un reto en sus 456 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, la edición de Molino. Ese formato protege las 456 páginas y se presta al regalo y a la estantería. Quien prefiera tapa blanda, Kindle o audiolibro no encontrará aquí esa opción.",
+      "texto": "En tapa dura, el sello Molino reúne 456 páginas pensadas para resistir consultas repetidas, estantería y regalo. Al no figurar edición digital ni audio en el catálogo, la consulta depende del ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Estuche Ilíada & Odisea. Edición limitada con cantos decorados, de Homero, mantiene el mismo autor pero se centra en un solo título en lugar de un conjunto doble. Con Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas), de Homero, la diferencia está en el emparejamiento de obras frente a la edición individual.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408322610",
+        "isbn-9788408322108",
+        "isbn-9788491058144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e888d0aafff33c52",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

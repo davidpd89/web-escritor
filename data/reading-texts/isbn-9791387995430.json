@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la ciencia ficción clásica en cómic y de las historietas de EC con crítica social y reflexión sobre el futuro. No encaja con quien busca una novela escrita o un relato único, porque reúne varios números de Weird Science-Fantasy y de Incredible Science Fiction.",
+      "texto": "Incredible science fiction. ED castellano encaja con lectores adultos interesados en el cómic clásico de ciencia ficción y las historias que plantean conflictos sociales mediante futuros imaginados. Reúne historietas de EC publicadas entre 1955 y 1956, con temas relacionados con la humanidad y su futuro. Encaja menos con quien busca una novela de ciencia ficción escrita en prosa o una narración continua.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Incredible science fiction. ED castellano ofrece una colección de cómics de ciencia ficción que utilizan escenarios imaginarios para tratar cuestiones sociales y el porvenir humano. Entre sus contenidos figura Yo, robot, versión en viñetas de textos de Eando Binder dibujada por Joe Orlando. También aparecen El elegido, Adaptabilidad, Empezar de cero y Barrera, por lo que la lectura se organiza en historias diferenciadas y no alrededor de una trama única.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,53 +22,46 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la de tapa dura de Diabolo Ediciones, con 240 páginas en castellano y fecha de publicación 2026-12-04. Aporta material de Weird Science-Fantasy del 27 al 29 y de Incredible Science Fiction del 30 al 33, con prólogo de Mark Evanier.",
+      "texto": "Incredible science fiction. ED castellano agrupa siete números de revistas de EC: tres de Weird Science-Fantasy, del 27 al 29, y cuatro de Incredible Science Fiction, del 30 al 33. El material procede de publicaciones fechadas desde enero de 1955 hasta febrero de 1956 y va acompañado de un prólogo de Mark Evanier. Diabolo Ediciones presenta la recopilación en castellano, con 240 páginas, tapa dura e ISBN 9791387995430.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "sinopsis_editorial",
         "editorial",
         "numero_paginas",
+        "edicion",
+        "formato_edicion",
         "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 240 páginas que se benefician del formato grande para viñeta y rotulación. Ese volumen en tapa dura aguanta mejor la relectura y el regalo que una edición más ligera.",
+      "texto": "Incredible science fiction. ED castellano está disponible en tapa dura, un formato pensado para conservar y consultar físicamente sus historietas. Sus 240 páginas reúnen en un solo volumen los números finales de dos publicaciones de EC, por lo que permite leer la recopilación sin manejar entregas separadas. La encuadernación rígida también resulta práctica para mantener el libro en una colección de cómics.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Star Wars Boba Fett: Blanco, negro y rojo (Star Wars: Cómics Tomo Marvel), de Varios autores, ambos son cómics de antología de Varios autores, pero este se centra en ciencia ficción clásica de EC y no en el universo Star Wars. Frente a Nano Machine nº 01: 1 (Manhwa), de Varios autores, coincide en formato gráfico y autoría múltiple, pero cambia las artes marciales y la nanotecnología por relatos de los años cincuenta con imaginación y crítica social.",
+      "texto": "Incredible science fiction. ED castellano puede compararse con Two-fisted tales volumen 4: ambos reúnen relatos gráficos asociados a la tradición del cómic estadounidense. La diferencia principal es temática: Incredible science fiction. ED castellano aborda futuros imaginados y crítica social, mientras que Two-fisted tales volumen 4 se centra en historias de guerra y aventura. Ambos títulos figuran vinculados a Varios autores.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388102509",
-        "isbn-9791388100932"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura antológica de ciencia ficción en formato de historieta, con diferentes relatos y planteamientos sobre el futuro humano. Incluye una adaptación de Yo, robot realizada por Joe Orlando a partir de los relatos de Eando Binder.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "isbn-9791387995423"
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: repite otro bloque",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "5a7131791df9fafd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan una narración extensa y disponen de tiempo para dedicarle varias sesiones de lectura. Sus 495 páginas se alejan de las preferencias de quienes buscan relatos breves o novelas de corta extensión.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La versión Kindle resulta práctica para transportar una obra de 495 páginas sin cargar con el volumen físico. La edición en tapa blanda permite disfrutar de la lectura en papel, utilizar marcapáginas y conservar el ejemplar en una colección de ciencia ficción.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse por su pertenencia a la ciencia ficción con 1984 (Platino Clásicos Ilustrados), de George Orwell. Frente a esa edición de una distopía publicada en 1949, Séptimo Muro (HELION), de Jm Ruiz, constituye una propuesta editorial contemporánea publicada en 2026 y con una extensión de 495 páginas.",
+      "texto": "Resulta adecuado para lectores atraídos por la ciencia ficción y las historias extensas en castellano. No encaja con quien prefiera relatos breves, no ficción o géneros alejados de la especulación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda conviene a quienes prefieren el papel físico en un libro de 495 páginas o piensan regalarlo en estantería. Kindle es la alternativa práctica para llevar toda la extensión en el móvil o en un lector electrónico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte espacio de ciencia ficción con 1984, de George Orwell y con 2.350, ¡El año del contacto!, de Carlos García Barbé. Se distingue por su autoría, Jm Ruiz, y por una extensión de 495 páginas que exige un seguimiento sostenido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387952860"
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd64307db2262603",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

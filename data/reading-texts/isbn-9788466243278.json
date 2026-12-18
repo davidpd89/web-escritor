@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788466243278",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien busca casos criminales sin resolver contados en formato divulgativo. Con 224 páginas, funciona para lectura por capítulos. No encaja con quien quiere ficción o tratado legal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa dura. Con 224 páginas, resiste la consulta repetida y el préstamo. No existe en tapa blanda ni en Kindle en los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El paralelo más directo es Asesinos en Serie: 1 (Criminología), del mismo Alberto Jiménez García y misma edición en tapa dura. Frente a La Ciencia Forense de Agatha Christie: 2 (Investigación Criminal), que analiza ficción, Crímenes sin Resolver: 2 (Criminología) trata casos reales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788466246118",
+        "isbn-9788466242745"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "94c88cca2a22ef5a",
+  "origen": "meta-web"
+}

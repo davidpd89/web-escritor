@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Glosas del escribano, de Carlos X. Ardavín Trabanco, encaja con lectores de textos breves y anotaciones literarias. Con 112 páginas y edición en tapa blanda de Lulu.com, no es material para quien busca manual extenso o novela larga.",
+      "texto": "Glosas del escribano se orienta a lectores adultos interesados en textos vinculados con la escritura y los géneros literarios. Su clasificación entre poesía y ensayo permite situarlo en ese ámbito, pero no como una novela de argumento continuo ni como una obra infantil. Carlos X. Ardavín Trabanco firma este volumen de 112 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Glosas del escribano, de Carlos X. Ardavín Trabanco, solo está en Tapa blanda, edición de Lulu.com en castellano. Con 112 páginas, es un libro corto que cabe en bolso y se consulta por entradas sueltas. El formato blando lo hace práctico para lectura intermitente y para anotar al margen.",
+      "texto": "Glosas del escribano está editado en tapa blanda y reúne 112 páginas en castellano. La edición de Lulu.com permite leerlo en papel, conservarlo en una biblioteca personal y volver a consultar sus páginas. Su extensión es menor que la de muchos volúmenes literarios extensos, por lo que resulta manejable para una lectura distribuida en sesiones.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Glosas del escribano puede compararse con (Prosa) Primeras prosas. Impresiones y paisajes. Conferencias. Alocuciones. Homenajes. Varia (Poesía) Libro de poemas. Primeras canciones. Suites. ... Poeta en Nueva Yo: 286 (Biblioteca Castro), ya que ambos se sitúan en un contexto literario relacionado con la poesía y la prosa. La diferencia está en la autoría y el alcance anunciado: Carlos X. Ardavín Trabanco firma el primero, mientras que el volumen de Federico García Lorca reúne en su título distintas modalidades de escritura.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399023169"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c62ee41292fa5601",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

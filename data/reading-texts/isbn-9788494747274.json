@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de 36 páginas que buscan una historia corta en tapa blanda; Una aventura plumosa, de Ramón Rodríguez Vázquez, entra en Infantil y juvenil por extensión y edición. No encaja con quien espera novela larga o ensayo, porque su formato es de cuento breve.",
+      "texto": "Encaja con lectores infantiles y familias que buscan una lectura breve de 36 páginas en castellano. No responde a lo que pide quien busca novelas largas, análisis histórico o tratados especializados.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
         "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Una aventura plumosa, con 36 páginas, se hojea con facilidad y funciona bien para lectura compartida y para llevar en mochila. Es el único formato disponible, pensado para uso infantil y no para Kindle o audiolibro.",
+      "texto": "Una aventura plumosa está disponible en Tapa blanda con 36 páginas, pensada para sesiones cortas y lectura compartida. Es un formato físico sencillo de manipular, sin variantes digitales ni de audio en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, que también se dirige a público infantil, pero Una aventura plumosa, de Ramón Rodríguez Vázquez, plantea una aventura narrativa y no un repertorio de preguntas. Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, el primero es ficción breve y el segundo es no ficción informativa.",
+      "texto": "En comparación con 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa, se acerca por el terreno de la lectura breve, pero se presenta como una pieza unitaria. Frente a 100 juegos divertidos- princesas y unicornios, de BALLON, prescinde del formato de pasatiempos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788353755235",
-        "isbn-9788427218062"
+        "isbn-9791370343132",
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6611a0534cae18f4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

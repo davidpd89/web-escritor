@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan cómic infantil protagonizado por animales, en una historia corta. No encaja con quien quiere una novela larga sin imágenes o un ensayo sobre cómic.",
+      "texto": "Encaja con lectores infantiles que disfrutan del cómic y de historias breves, en 64 páginas de Carla Gracia Mercadé. Quien busque una novela solo de texto o una lectura para adultos encontrará otro tipo de propuesta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura de La Galera, con 64 páginas. Ese cartoné aguanta mejor el uso infantil, el manoseo y el regalo que una rústica.",
+      "texto": "Capibara y un día patas arriba, de Carla Gracia Mercadé, viene en tapa dura en la edición de La Galera, con 64 páginas. La cubierta rígida aguanta mejor aperturas repetidas, el paso de mano en mano y la colocación en una estantería infantil. Su extensión breve facilita terminarlo en una sentada y releerlo sin que el ejemplar se doble con facilidad.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "4 cobayas mutantes. La bestia de las profundidades (4 guinea pigs. The beast of the deep - Spanish Edition), de Artur Laperla, comparte el público infantil y el tono de aventura animal. Se diferencia en la autoría y en el animal protagonista que anuncia cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418279614"
       ]
     }
   ],

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias vinculadas a arte y diseño y una lectura corta de 126 páginas; El clavo solitario., de Javier Castro Florez, entra en esa intersección. No encaja con quien busque novela o ensayo extenso.",
+      "texto": "El clavo solitario. encaja con lectores interesados en publicaciones relacionadas con el arte y las biografías. La obra de Javier Castro Florez tiene 126 páginas y se presenta en una edición de Newcastle. Su orientación temática se aleja de la ficción de aventuras y de los manuales técnicos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 126 páginas en edición de Newcastle en castellano; es un volumen ligero para consulta, subrayado y transporte. Al ser tapa blanda, se guarda fácil y no abulta en estantería.",
+      "texto": "El clavo solitario. está disponible en tapa blanda, con 126 páginas en castellano. Su extensión facilita llevarlo en una bolsa y distribuir la lectura en sesiones breves. La edición de Newcastle ofrece un volumen físico manejable para consultar o guardar en una biblioteca personal.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "idioma",
-        "titulo"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El clavo solitario. comparte su vinculación con el ámbito artístico y biográfico con Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad). La diferencia está en que este último título identifica expresamente una trayectoria vinculada al cine y la academia. También puede compararse con Amaia: Plano secuencia, otra obra del catálogo relacionada por su orientación hacia las figuras y la cultura artística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466939782",
+        "isbn-9791388205606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f802446d4c1dcde3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

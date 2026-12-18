@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791399071337",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee cómic de terror y misterio en volúmenes largos, porque suma 440 páginas. El título lo identifica como el n.º 1, así que no encaja con quien busque una historia cerrada en un solo tomo breve.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda concentra 440 páginas en un solo volumen para leer en casa. Es un formato para apoyar sobre una mesa o leer por sesiones, más que para llevar en un bolsillo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sweet home 02 comparte a Carnby Kim y Youngchan Hwang, pero pertenece a otra serie. Bastard vol.2 continúa la numeración que anuncia este título, mientras que aquí empieza el recorrido.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467978063",
+        "isbn-9791399071399"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7f263cd2aaabbee4",
+  "origen": "meta-web"
+}

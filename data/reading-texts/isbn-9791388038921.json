@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vortibooks: Expediente Pesadilla está dirigido a lectores adultos que disfrutan resolviendo acertijos, reorganizando información y creando sus propias soluciones. No sigue la estructura de una novela tradicional: exige observar, detectar elementos incorrectos y participar activamente en la resolución de cada desafío.",
+      "texto": "Encaja con quien busca participar en vez de seguir una trama cerrada, resolviendo desafíos sobre sueños que se vuelven pesadillas. Quien prefiera una novela lineal, sin ordenar piezas ni buscar elementos falsos, encontrará aquí otro tipo de propuesta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Vortibooks: Expediente Pesadilla convierte situaciones relacionadas con los sueños y las pesadillas en desafíos de observación, ordenación y deducción. El libro plantea 100 retos en los que hay que identificar elementos falsos y reorganizar cada situación para desbloquear una nueva propuesta de sueño que el lector puede desarrollar.",
+      "texto": "Es un librojuego de David Velasco con 100 pesadillas para observar, reordenar y transformar. Cada respuesta modifica el sueño desbloqueado, de modo que la lectura avanza mediante decisiones y deducción.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta sus 224 páginas en un volumen físico para resolver los desafíos y volver sobre ellos durante la lectura. Es el formato disponible para esta edición de Vergara, por lo que la elección se centra en quienes prefieren trabajar con el libro en papel.",
+      "texto": "La edición disponible es en tapa blanda y tiene 224 páginas, un formato manejable para volver atrás, comparar páginas y anotar soluciones. Para regalarlo o llevarlo de un sitio a otro, ese tamaño facilita consultarlo sin pantalla.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vortibooks: Expediente Nexus (Vergara), de David Velasco, es el título más cercano dentro del catálogo por su planteamiento de librojuego y la participación del lector. Ambos trabajan la observación y la deducción, aunque Expediente Pesadilla se centra en situaciones oníricas y Expediente Nexus propone reconstruir casos mediante mapas e información fragmentada.",
+      "texto": "La comparación más directa es Vortibooks: Expediente Nexus, también de David Velasco y presentado como librojuego. Frente a ese título, Vortibooks: Expediente Pesadilla centra sus desafíos en pesadillas y sueños que el lector reconstruye.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388038914"
@@ -47,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e8dead5ccd0f9fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "68924bfdb7a4c800",
+  "origen": "meta-web"
 }

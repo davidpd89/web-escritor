@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica breve firmada por Maite Aragonés; Las seis letras que cambiaron mi vida tiene 152 páginas en tapa blanda. No encaja si se quiere una saga larga o un cómic histórico ilustrado.",
+      "texto": "Las seis letras que cambiaron mi vida se ajusta a lectores de ficción histórica que prefieren obras de extensión contenida. Sus 152 páginas encajan menos con quienes buscan una saga extensa o un libro de historia destinado a la consulta académica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Las seis letras que cambiaron mi vida se lee en 152 páginas con la edición de Avant Editorial, manejable para subrayar y para regalo. No hay edición en Kindle ni audiolibro entre los formatos disponibles, así que la elección es el papel.",
+      "texto": "Las 152 páginas de la edición en tapa blanda permiten distribuir la lectura en sesiones breves y llevar el ejemplar durante los desplazamientos. Se trata de un volumen en castellano que también puede conservarse como parte de una colección personal de novela histórica.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las seis letras que cambiaron mi vida puede compararse con 1898-El padre ausente por su proximidad a la ficción histórica. Los títulos presentan enfoques distintos: Maite Aragonés alude a una transformación personal, mientras que Alfonso De Sas sitúa una fecha concreta y una ausencia familiar en el centro de su título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "52f73be9e29b3c91",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

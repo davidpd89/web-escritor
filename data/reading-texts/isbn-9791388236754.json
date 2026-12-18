@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que afrontan a James Joyce y buscan narrativa contemporánea de largo recorrido, como Ulises- rústica (Narrativa). Encaja con quien quiere un clásico en edición en castellano de 816 páginas; no encaja con quien necesita una lectura breve o introductoria.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea clásica dispuestos a una lectura de 816 páginas. Quien busque un libro breve o de avance rápido tiene aquí el obstáculo principal en la extensión de la obra de James Joyce.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -14,11 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 816 páginas que convierten Ulises- rústica (Narrativa) en un volumen de mesa y estantería. En ese formato permite subrayar y volver atrás sin depender de batería.",
+      "texto": "Solo consta la tapa blanda de Galaxia Gutenberg, con 816 páginas. Es más ligera que una edición rígida del mismo grosor, pero sigue siendo un volumen para leer sobre todo en casa y con apoyo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación inmediata es Dublineses, de James Joyce, por la autoría compartida. Ulises- rústica (Narrativa) se separa por su extensión de 816 páginas y por presentarse como narrativa, frente a la otra obra del mismo autor.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408309475"
       ]
     }
   ],

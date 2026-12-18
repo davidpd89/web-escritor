@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los secretos del pasado, la memoria de la infancia y el papel de la literatura en la vida de las personas. Resulta menos adecuada para quienes buscan cuentos de hadas infantiles o prefieren evitar historias que abordan episodios de violencia.",
+      "texto": "Encaja con lectores adultos que buscan una novela larga sobre libros, infancia y un secreto guardado durante años. No encaja con quien prefiera una lectura breve o una historia sin misterio del pasado.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de narrativa contemporánea en la que el misterio nace de la recuperación de un cuento olvidado. La negativa de una escritora a ceder sus derechos introduce un conflicto editorial que conecta la literatura con un antiguo episodio de violencia.",
+      "texto": "Kate Morton plantea el viaje de una editora australiana a los Cotswolds para conseguir los derechos de un cuento de hadas olvidado. La negativa de Iris Archer abre el conflicto, ligado a una casita abandonada y a un acto violento.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 580 páginas ofrece una encuadernación rígida para conservar el libro en la biblioteca personal o regalarlo. El formato Kindle permite leer una novela de esta extensión sin cargar con el volumen físico y ajustar el tamaño de la letra.",
+      "texto": "En tapa dura, sus 580 páginas aguantan mejor la relectura y el regalo. En Kindle, ese mismo volumen se lleva en el móvil sin cargar el ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los lazos invisibles (SUMA) comparte con 25 últimos veranos (Memorias) el interés por la dimensión retrospectiva de la experiencia humana. Kate Morton aborda los recuerdos de la infancia mediante una ficción articulada alrededor de un secreto, mientras que el título de Stephan Schäfer remite expresamente a las memorias.",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, este libro es una novela con editora, escritora y secreto, no un texto presentado como memorias. También se distingue de (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, por la autoría única de Kate Morton y por sus 580 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791399148749",
         "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d7551a61fe012db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "afe35e7ab6304286",
+  "origen": "meta-web"
 }

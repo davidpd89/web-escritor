@@ -1,43 +1,40 @@
 {
   "id": "isbn-9788403524804",
-  "familia": "practico",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el desarrollo personal y la psicología desde el ámbito de la autoayuda. Su orientación temática es distinta de la de quienes buscan ficción narrativa o entretenimiento novelesco.",
+      "texto": "Encaja con lectores de desarrollo personal que buscan inspiración en un volumen de 240 páginas de Dan Renville. No encaja con quien busca ficción ni un manual técnico con pasos cerrados.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Aguilar contiene 240 páginas en castellano dedicadas al ámbito del desarrollo personal y la psicología. El soporte físico permite alternar la lectura con anotaciones sobre las propias reflexiones, señalar fragmentos y volver a ellos sin depender de un dispositivo electrónico. Su extensión permite repartir la lectura en sesiones de pocas páginas y reservar tiempo entre ellas para reflexionar sobre lo leído.",
+      "texto": "Solo consta en tapa blanda, apta para leer a ratos y llevar en la mochila sin rigidez. Las 240 páginas de Dan Renville piden varias sesiones, pero el peso se mantiene contenido. Quien prefiera leer en el móvil no tiene aquí opción digital y debe contar con el volumen físico.",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, comparte el ámbito del desarrollo personal. Este último delimita su contenido al desarrollo de la inteligencia, mientras que Controversial book (Inspiración) se presenta dentro de la autoayuda con un enfoque temático más general.",
+      "texto": "Se acerca a El arte de leer la mente: Cómo entender a los demás e influir en ellos sin que lo noten (No Ficción) en el interés por la conducta, aunque este se presenta como inspiración. Aquel apunta a entender a otros; este, al trabajo personal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467082128"
+        "isbn-9788408325208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c9eaf1ed9f1c804",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5f79d9078432d356",
+  "origen": "meta-web"
 }

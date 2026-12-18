@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer el sur de África desde una perspectiva histórica y política. Se orienta hacia quienes prefieren las crónicas geográficas a las aventuras de ficción ambientadas en otros países.",
+      "texto": "Encaja con lectores adultos interesados en crónicas vinculadas al sur de África y en una lectura de 196 páginas. Quien busque una guía práctica de viaje o una novela encontrará un libro de crónicas de Francesc Castanyer Castellví.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La segunda edición de Crónicas desde el sur de África incorpora una revisión y ampliación respecto a la versión anterior. Publicada por Editorial Alas el 13 de noviembre de 2026, consta de 196 páginas en castellano y tiene encuadernación en tapa blanda. Para distinguir esta versión actualizada de otras ediciones al comprarla, su identificador ISBN es 9788420307404.",
+      "texto": "Esta es la segunda edición revisada y ampliada de Crónicas desde el sur de África. Se distingue por esa revisión y ampliación declaradas en el título, en tapa blanda de Editorial Alas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "isbn13"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 196 páginas, una extensión manejable para llevar el libro durante un desplazamiento. El soporte físico permite marcar pasajes y añadir anotaciones durante la lectura.",
+      "texto": "Está en tapa blanda, un formato ligero para 196 páginas de lectura seguida o para llevar en un desplazamiento. Para conservar esta segunda edición revisada y ampliada en casa, el papel permite volver a pasajes concretos con facilidad.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Israel en 1957: Un reportaje, de Josep Pla, también se presenta como texto sobre un lugar, pero referido a Israel en 1957. Apuntes sobre México (fuera de colección), de Conde Harry Kessler, cambia el territorio por México, frente a las crónicas del sur de África de Francesc Castanyer Castellví.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423368907",
+        "isbn-9788425440397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f86b92ad9a02647f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

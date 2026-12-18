@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo y filosofía de la estética y quiere una lectura de 304 páginas de A. Zis sobre fundamentos de la estética marxista con introducción crítica. No encaja con quien busca ficción o un manual práctico de creación, porque Fundamentos de la estética marxista: Con una introducción crítica está incluido por la editorial en historia, arte y diseño.",
+      "texto": "Está dirigido a lectores interesados en la teoría estética, la filosofía marxista y la reflexión sobre el arte. Su planteamiento conceptual, acompañado de una introducción crítica, se aleja de los intereses de quien busca aprender técnicas de creación artística.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 304 páginas de Fundamentos de la estética marxista: Con una introducción crítica, de A. Zis, se sostienen para lectura con anotaciones y consulta; en Kindle se lleva completo en el móvil y permite buscar conceptos. Ambos formatos recogen la edición de Editorial Progreso en castellano.",
+      "texto": "La tapa blanda permite trabajar sobre las 304 páginas de la edición impresa mediante subrayados y anotaciones. La versión Kindle facilita la consulta desde dispositivos electrónicos y evita transportar el ejemplar físico durante los desplazamientos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El enredo: Cómo el arte y la filosofía nos hacen ser como somos comparte el interés por las relaciones entre pensamiento y creación artística. Mientras que ese título vincula ambas disciplinas con la identidad personal, la obra de A. Zis delimita su estudio a los fundamentos de la estética marxista.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477747413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d87d58897a99ad36",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

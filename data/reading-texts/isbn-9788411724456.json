@@ -1,51 +1,46 @@
 {
   "id": "isbn-9788411724456",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en arte abstracto que quieran entender cómo funcionan el punto, la línea y el plano en una composición. No encaja con quien busca una biografía de Wassily Kandinsky o un manual de técnicas de pintura paso a paso.",
+      "texto": "Encaja con lectores adultos interesados en cómo se construye una composición pictórica desde elementos básicos. No encaja igual con quien busque una biografía de Wassily Kandinsky o una historia general del arte, porque el centro está en el punto, la línea y el plano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de teoría del arte centrada en punto, línea y plano como fuerzas que crean tensiones y direcciones. Punto y línea sobre el plano (ESTUDIOS Y DOCUMENTOS), de Wassily Kandinsky, conecta ese análisis con música, danza, arquitectura, poesía y naturaleza para entender la composición abstracta.",
-      "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examino? No. Examina cómo una marca mínima, un trazo y una superficie pueden sostener equilibrio o movimiento dentro de una obra. Después traslada esas tensiones a otros ámbitos creativos y naturales, con atención a lo que se percibe antes de convertirlo en regla.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Circula en Tapa blanda con 224 páginas, un volumen breve que cabe en la mochila para consultar en el museo o en clase. Al estar solo en ese soporte, sirve para lectura anotada y para llevarlo a exposiciones.",
+      "texto": "Consta en tapa blanda, con 224 páginas, un tamaño manejable para leerlo seguido o consultarlo por partes. Al ser un texto para volver sobre conceptos y relaciones entre formas, el papel facilita marcar pasajes y retomarlos sin depender de una pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 100 historias breves sobre diseño, de Cristóbal Páez, porque ambos tratan forma y composición desde ejemplos concretos, pero el de Wassily Kandinsky se centra en el lenguaje abstracto del punto y la línea. Se diferencia de 100 fotografías que remueven la conciencia, de Varios autores, que trabaja con imagen documental, mientras Punto y línea sobre el plano (ESTUDIOS Y DOCUMENTOS) analiza la estructura interna de la forma.",
+      "texto": "Puede compararse con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos), de Richard Wagner y Miguel Ángel González Barrio, por tratar la creación desde dentro. Se diferencia porque Wassily Kandinsky se concentra en elementos visuales de la pintura, mientras que aquel título pone el acento en la creatividad y la música.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "534063829ded8424",
+  "fuente_hash": "f5c8a7d1fed4797a",
   "origen": "meta-web"
 }

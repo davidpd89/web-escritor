@@ -4,34 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías musicales y en las relaciones personales que sostienen una trayectoria artística. La amistad y la convivencia con el éxito y la tragedia ocupan el centro del relato, por lo que responde menos a quienes buscan un estudio exclusivamente técnico de la música.",
+      "texto": "Se dirige a lectores atraídos por las biografías vinculadas a la trayectoria de Supersubmarina y por el cruce entre memoria y creación cultural. Fernando Navarro reúne en 384 páginas el recorrido de cuatro amigos marcado por el éxito y la tragedia. Quien prefiera manuales técnicos o ensayos teóricos ajenos a la crónica vital quedará fuera de su terreno.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Fernando Navarro aborda la trayectoria de Supersubmarina desde una perspectiva biográfica colectiva. El relato vincula el reconocimiento artístico con la amistad entre sus cuatro protagonistas y las circunstancias trágicas que marcan su historia compartida.",
+      "texto": "La obra recorre la historia de cuatro amigos en torno a Supersubmarina, atendiendo tanto al auge como al golpe trágico. Está firmada por Fernando Navarro y publicada en castellano por Penguin Bolsillo el 16 de abril de 2026. Su planteamiento combina el registro biográfico con la atención a las artes.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 384 páginas y permite transportar una biografía de extensión considerable en un formato compacto. Su encuadernación flexible favorece la lectura durante desplazamientos y el seguimiento de la historia en sesiones sucesivas.",
+      "texto": "Solo figura en tapa blanda, como libro de bolsillo de Penguin Bolsillo con 384 páginas. Es una opción manejable para leer en trayectos o conservar en estantería sin ocupar demasiado espacio. No se listan ediciones en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer comparte el interés por las trayectorias vitales ligadas a la creación, aunque aquí el relato gira en torno a Supersubmarina y no a un balance en diez lecciones. Respecto a Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad), de María del Pilar García Herrador, ambos abordan figuras del ámbito cultural, pero este volumen se centra en la historia de cuatro amigos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b6fab5df6259dedf",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

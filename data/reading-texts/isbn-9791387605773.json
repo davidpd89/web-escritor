@@ -4,37 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que quieren tener reunida la obra de Arthur Rimbaud en un solo volumen. Obra reunida: Edición bilingüe de Miguel Casado (POESÍA) ofrece esa reunión en edición bilingüe. No encaja con quien busca solo una selección breve o una introducción.",
+      "texto": "Encaja con lectores adultos de poesía y estudiosos que desean reunir la producción de Arthur Rimbaud en un solo volumen bilingüe. No resulta la opción más manejable para quien busque una lectura breve de viaje o un solo poema suelto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa dura de Galaxia Gutenberg, con 608 páginas y traducción bilingüe de Miguel Casado. Se distingue por presentar la obra reunida completa en dos lenguas frente a ediciones de un solo título.",
+      "texto": "Presenta la obra reunida en edición bilingüe de Miguel Casado, publicada por Galaxia Gutenberg en tapa dura con 608 páginas. El volumen salió con fecha editorial del 13 de mayo de 2026 en castellano.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 608 páginas aguantan la relectura y permiten tener el libro abierto para cotejar las dos lenguas. Esta edición bilingüe de Miguel Casado funciona como volumen de consulta y regalo que conserva el texto en ambos idiomas.",
+      "texto": "Solo cuenta con versión en tapa dura, un acabado resistente que protege sus 608 páginas frente al uso continuado y resulta adecuado para biblioteca personal o regalo. Por su extensión y encuadernación, se disfruta mejor en casa sobre una mesa o escritorio.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se empareja directamente con Una estación en el infierno: Traducción, prólogo y notas de Pedro Gandía: 60, también de Arthur Rimbaud, que es un volumen individual más breve frente a esta compilación bilingüe de 608 páginas. También se puede cotejar con (B)andadas, de David Rejas Plazas, que representa una propuesta poética contemporánea distinta.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388327353",
+        "isbn-9791388532122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d21e941befb60c9a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

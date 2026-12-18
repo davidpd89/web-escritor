@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores interesados en el romance histórico contado mediante narrativa gráfica. Sus 768 páginas encajan menos con quienes buscan un cómic breve o prefieren historias narradas exclusivamente en prosa.",
+      "texto": "Encaja con lectores de cómic y novela gráfica que buscan un pack para varias sesiones: Pack la manga roja suma 768 páginas en tapa blanda, de Maeva Ediciones, y se sitúa entre romance y novela histórica. Es una elección para quien quiere seguir una historia gráfica larga sin comprar tomos sueltos y acepta un volumen grueso para leer en casa. No encaja con quien prefiera una novela solo en texto, una lectura breve para el transporte o un cómic ligero para llevar en el bolso.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda ofrece una edición física de 768 páginas que permite apreciar la composición gráfica sobre papel. El formato de pack favorece su conservación como conjunto y su uso como regalo.",
+      "texto": "La tapa blanda de Maeva Ediciones aligera un pack de 768 páginas frente a una edición rígida del mismo grosor y facilita abrirlo por la mitad para seguir las viñetas. Aun así, es un volumen grueso para leer apoyado en casa o en una mesa, más que de pie en transporte. Es el formato disponible, sin alternativa en tapa dura para coleccionar ni en pantalla para fragmentar la lectura.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "As Old as Time nº 01: 1 (Disney Manga) comparte con este pack el medio de expresión gráfico y la autoría colectiva. Mientras aquella obra se identifica en su título como una entrega numerada, este libro se presenta como un conjunto de temática romántica e histórica.",
+      "texto": "Se compara con Pack dragones de cuera por presentarse también como pack de Varios autores. Se diferencia de La sombra del odio, cuyo arranque sitúa la acción en 1936 con Alfonso Perea como médico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387920753"
+        "isbn-9791399238983",
+        "isbn-9791399232462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfe0d533b57b2baf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "359711d4cb6a7535",
+  "origen": "meta-web"
 }

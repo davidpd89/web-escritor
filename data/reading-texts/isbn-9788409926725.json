@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un ensayo breve de arte y diseño centrado en geometría, materia y vacío firmado por Francisco Javier Arias Santos. No encaja con quien espera una novela o un manual extenso, porque consta de 66 páginas y se incluye en arte y diseño.",
+      "texto": "Encaja con lectores de arte y diseño interesados en geometría, materia y vacío. Su extensión de 66 páginas lo aleja de quien busque un manual amplio o una historia general del diseño.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 66 páginas que se hojean rápido y permiten ver imágenes y esquemas sin depender de pantalla. Ese formato en tapa blanda de Autor-editor facilita llevarlo a taller o exposición y conservarlo como objeto.",
+      "texto": "Solo consta en tapa blanda, con 66 páginas sobre geometría, materia y vacío, un tamaño breve que se lee sin cargar un tratado de arte y diseño. Se lleva bien a clase, a una exposición o a una lectura corta, y permite anotar al margen con facilidad. Al ser tan corto, su ventaja es la consulta rápida y el transporte, no la conservación como volumen de referencia pesado.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 historias breves sobre diseño por el interés en el diseño, pero aquel anuncia historias breves y este se centra en geometría, materia y vacío. 100 fotografías que remueven la conciencia pone el foco en fotografías, no en esos tres conceptos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],

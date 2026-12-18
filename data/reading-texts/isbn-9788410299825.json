@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo empieza con la sangre (Hispánica) se dirige a lectores de narrativa contemporánea en castellano. Sus 224 páginas permiten situarlo entre las novelas de extensión moderada; quienes busquen cómic o novela gráfica encontrarán aquí otro tipo de lectura.",
+      "texto": "Encaja con lectores de narrativa contemporánea que buscan una extensión media, de 224 páginas. Quien prefiera un manual o una novela muy larga encontrará en Todo empieza con la sangre (Hispánica), de Aixa de la Cruz, otro tipo de libro.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todo empieza con la sangre (Hispánica) está disponible en tapa blanda, con 224 páginas en su edición de Alfaguara. Es una opción física que puede transportarse y guardarse en una estantería sin el peso habitual de un volumen de tapa dura.",
+      "texto": "Todo empieza con la sangre (Hispánica), de Aixa de la Cruz, se ofrece en tapa blanda con Alfaguara, con 224 páginas manejables para el bolso, la mochila o la mesilla. Es una extensión media de narrativa contemporánea que en papel se presta y se marca sin depender de un dispositivo. Al no constar Kindle entre los formatos disponibles, quien prefiera leer en pantalla no tiene esa opción en la edición de 2025-03-27.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "categorias",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede contrastar con 25 últimos veranos (Memorias), presentado como memorias frente a la obra de Aixa de la Cruz. También se diferencia de 4 Pecados capitales en la autoría, ya que aquel es de Manuel Amores Torrijos.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023",
+        "isbn-9791388477720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84aa5f1890fb80e9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "127ab84574bc0d8a",
+  "origen": "meta-web"
 }

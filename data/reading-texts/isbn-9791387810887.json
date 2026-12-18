@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio con toques de ciencia ficción en castellano y una novela de 432 páginas de Miguel Aute. No encaja con quien quiere ensayo puro o romance, pese a que la editorial lo lista también en ensayo y narrativa contemporánea.",
+      "texto": "Encaja con lectores que buscan narrativa de misterio con elementos vinculados a la ciencia ficción. Su combinación de géneros se aparta de las preferencias de quienes buscan historias estrictamente realistas o lecturas centradas exclusivamente en las relaciones sentimentales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Umbral (Contraluz) está en Tapa dura, con 432 páginas, y también en Kindle dentro de los formatos disponibles. La tapa dura de Contraluz aguanta mejor la relectura y el regalo; en Kindle se lleva entero en el móvil para leer por capítulos.",
+      "texto": "La tapa dura ofrece un volumen de 432 páginas en castellano, con una cubierta rígida que protege el ejemplar durante su conservación y uso continuado. La edición Kindle permite leer esa obra sin transportar el volumen físico y ajustar el tamaño de letra a las preferencias del lector.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El componente de misterio permite establecer una comparación con Anna en la cueva: Anna Dédalus detective: 4. La obra de Miguel Aute combina misterio y ciencia ficción, mientras que Miguel Ángel Giner Bou presenta una investigación protagonizada por una detective con conocimientos de anatomía y balística.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419605528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "320ed04a2619cfd1",
-  "origen": "meta-web"
+  "fuente_hash": "fd92e86507beb7db",
+  "origen": "chatgpt-web"
 }

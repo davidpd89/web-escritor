@@ -4,48 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan acercarse a la poesía de Carilda Oliver Labra mediante una selección de su obra. Su naturaleza poética responde a intereses distintos de los de quien prefiere una narración con argumento continuado.",
+      "texto": "Encaja con lectores de poesía que quieran acercarse a Carilda Oliver Labra mediante una selección. No es para quien busque narrativa seguida, porque el volumen reúne poemas escogidos en 128 páginas.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición es la intervención de Bibiana Collado Cabrera, responsable tanto del prólogo como de la selección poética. Rosita y Amparo Editores publica el volumen en tapa blanda, con 128 páginas.",
+      "texto": "Esta edición de Rosita y Amparo Editores se distingue por la selección y el prólogo de Bibiana Collado Cabrera indicados en el título. Se publica en tapa blanda y en castellano, con 128 páginas.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "formato_edicion",
+        "titulo",
+        "edicion",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 128 páginas, una extensión manejable para llevar el libro fuera de casa. El soporte impreso permite marcar poemas y regresar a ellos durante lecturas sucesivas.",
+      "texto": "La única opción es la tapa blanda de Rosita y Amparo Editores, así que la decisión no es entre formatos sino si encaja un volumen en papel de 128 páginas. Esa extensión permite leer la selección de Carilda Oliver Labra a ratos, volver al prólogo de Bibiana Collado Cabrera y llevarlo en un bolso sin cargar con un tomo grueso. Para regalar, conviene tener en cuenta que la cubierta flexible se marca con más facilidad en el transporte.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con esta obra la lectura en verso. La diferencia está en que el volumen de Carilda Oliver Labra presenta una selección realizada por Bibiana Collado Cabrera, quien también firma el prólogo.",
+      "texto": "Se compara con 100 poemas para matar el tiempo, de Manuel Vivanco, por reunir piezas breves, aunque aquí hay una sola autora, Carilda Oliver Labra. Frente a 12 sones para 12 poetas, de Anthony Geist, Paco Díez, esta selección se concentra en una voz.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "autores",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bd954c2b06f7cf1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ab1518df15adcf14",
+  "origen": "meta-web"
 }

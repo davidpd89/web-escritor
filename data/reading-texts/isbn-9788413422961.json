@@ -4,40 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Star Wars en cómic y busca ciencia ficción en tapa dura de 136 páginas. No encaja con quien quiere novela en prosa extensa, porque es un tomo de Star Wars. The High Republic nº 01 (Star Wars: Cómics Tomo Marvel).",
+      "texto": "Encaja con lectores de cómic y novela gráfica interesados en la ciencia ficción y las aventuras. Quien busque una novela sin viñetas o una lectura infantil breve encontrará aquí un formato distinto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura, con 136 páginas en la edición de Planeta Cómic. Ese acabado protege el tomo y funciona bien para colección y préstamo entre lectores de la saga.",
+      "texto": "La edición disponible es en tapa dura, adecuada para conservar el tomo y releerlo. Sus 136 páginas se manejan como un volumen único de cómic.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Star Wars. The High Republic nº 02: 2 (Star Wars: Cómics Tomo Marvel), de Cavan Scott, comparte autor y cabecera y continúa la numeración. Con Star Wars. Yoda (Star Wars: Cómics Tomo Marvel), de Cavan Scott, Marc Guggenheim, mantiene el universo Star Wars y cambia el protagonista.",
+      "texto": "Se compara con Star Wars. The High Republic nº 02: 2 (Star Wars: Cómics Tomo Marvel) por compartir autor, Cavan Scott, y serie. Se diferencia porque el título lo identifica como el n.º 01 frente al n.º 02 del otro tomo.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388100253"
+        "isbn-9788411121354",
+        "isbn-9788411121156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "445f171bad9a9054",
+  "fuente_hash": "feda49e0f24c6f04",
   "origen": "meta-web"
 }

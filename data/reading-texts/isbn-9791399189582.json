@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en historias con trasfondo histórico. No encaja con quien busca ficción o un manual práctico, porque se presenta como relato biográfico.",
+      "texto": "Encaja con lectores atraídos por las biografías, las memorias y la historia en español, firmadas por Víctor Chamorro calzón. No es la elección adecuada para quien busca manuales técnicos o relatos de ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda en Vizarco Editorial, con 274 páginas. El volumen resulta manejable para lectura continuada y para anotaciones.",
+      "texto": "Sin Raíces está disponible en tapa blanda, con 274 páginas publicadas por Vizarco Editorial. Es un formato cómodo para lectura continuada en papel, sin edición electrónica ni audiolibro en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, ambos pertenecen a biografías y memorias, pero Sin Raíces, de Víctor Chamorro calzón, no se centra en una figura política concreta según lo indicado. Respecto a Agustín penón y Federico García Lorca, de Juan Carlos García de Polavieja, coincide en el enfoque memorialístico, con diferente protagonista y contexto.",
+      "texto": "Frente a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, comparte el cruce entre vida e historia, pero centra su mirada en la obra de Víctor Chamorro calzón. Con 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, se diferencia por el recorte cronológico y el personaje tratado.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430628537",
-        "isbn-9788418567933"
+        "isbn-9791388032813",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87046719e7192331",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

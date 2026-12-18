@@ -1,43 +1,44 @@
 {
   "id": "isbn-9788493819330",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca cómic y novela gráfica sobre Madrid con lectura breve de 84 páginas y autoría colectiva de Canal de Isabel II, Ignacio de Marcos, Cuatro Tuercas. No encaja con quien quiere novela extensa de ficción, porque la obra se incluye en biografías y memorias y cómic y novela gráfica.",
+      "texto": "Madrid, una ciudad puesta en pie se dirige a lectores interesados en la historia de Madrid y en los libros de divulgación con formato de cómic. Sus 84 páginas permiten abordar el tema en una extensión contenida. No responde a la búsqueda de una novela de aventuras ni de una obra histórica extensa.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa dura en los formatos disponibles, con 84 páginas en la edición de Canal de Isabel II. Ese acabado protege el dibujo y facilita la lectura compartida y el regalo.",
+      "texto": "Madrid, una ciudad puesta en pie está disponible en tapa dura, con 84 páginas en castellano. Esta edición de Canal de Isabel II permite conservar el volumen como libro físico y consultarlo por partes. Su extensión también facilita una lectura completa sin afrontar un tratado histórico largo.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 200 de psa, de Javier Marquina, Vicente Benavent, que también es memoria gráfica en primera persona sobre el cáncer de próstata, coincide en formato de cómic y enfoque memorial. Con Almudena. Una biografía: Una biografía / A Biography (Lumen Gráfica), de Ana Jarén, Aroa Moreno Durán, comparte biografía en viñetas pero cambia de sujeto, de ciudad a figura literaria.",
+      "texto": "Antiguas Civilizaciones en Cómic: 2 (Mi Primer Cómic) comparte con Madrid, una ciudad puesta en pie la combinación de historia y cómic. La diferencia está en el ámbito: el primero se centra en civilizaciones antiguas, mientras que el segundo identifica Madrid como asunto principal. Ambos permiten acercarse a contenidos históricos desde una propuesta distinta de la novela convencional.",
       "evidencias": [
         "titulo",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467985665",
-        "isbn-9788426426536"
+        "isbn-9788466242660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c63777c916506419",
-  "origen": "meta-web"
+  "fuente_hash": "21993bca867c1cd1",
+  "origen": "copilot-web"
 }

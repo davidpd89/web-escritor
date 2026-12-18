@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño que siguen vivienda social y quieren ver el proyecto 85 VPO / 85 Social Housing Units contado por Marta Peris, José Toral y Rafael Gómez- Moriana. No encaja con quien busca novela o guía de decoración rápida, porque es un volumen de 130 páginas en tapa dura centrado en promoción pública.",
+      "texto": "Se orienta a lectores de arte y diseño que busquen una publicación concisa de 130 páginas firmada por Marta Peris, José Toral y Rafael Gómez- Moriana. No encaja con quien espere narrativa de ficción ni con quienes prefieran volúmenes extensos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 130 páginas de 85 VPO / 85 Social Housing Units aguantan la consulta de plantas y fotos y funcionan como libro de referencia. Es el único formato disponible en Fabulatorio para este título, concebido para conservar y prestar en estudio.",
+      "texto": "Disponible en tapa dura de Fabulatorio, con 130 páginas. El formato protege mejor el lomo en consultas repetidas o como regalo de mesa, sin contar con tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo figura cerca de 100 historias breves sobre diseño, de Cristóbal Páez, y de 100 fotografías que remueven la conciencia, de Varios autores. A diferencia de 100 historias breves sobre diseño, de Cristóbal Páez, reúne la firma de tres autores en un título bilingüe.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d671fc876ecfde35",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,26 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de humor y cómic y novela gráfica que siguen a Bill Watterson y a Calvin y Hobbes. No encaja con quien busque economía y empresa o biografías y memorias, porque El último libro de Calvin y Hobbes (Sillón Orejero), de Bill Watterson, lo incluye Astiberri Ediciones en cómic y novela gráfica, infantil.",
+      "texto": "Encaja con lectores infantiles y juveniles de cómic y novela gráfica y de humor que busquen un volumen de 208 páginas de Bill Watterson. También encaja con quien prefiera leer en viñetas y volver a páginas sueltas. No encaja con quien busque una novela en prosa sin dibujos o una historia larga con capítulos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "editorial"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, así que la elección es directa. Son 208 páginas en castellano en la edición de Astiberri Ediciones del 2026-09-17, y la tapa dura de El último libro de Calvin y Hobbes (Sillón Orejero) protege las tiras en la relectura y queda bien como regalo duradero.",
+      "texto": "Solo consta en tapa dura, que protege sus 208 páginas ante relecturas frecuentes y el manejo por manos infantiles. La cubierta rígida también sirve para conservarlo o regalarlo con mejor presencia. A cambio, pesa más que un tomo blando para llevar en la mochila.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición), de Anouk Ricard, por ser también un tomo de cómic. Se diferencia en autoría, con Bill Watterson, y en los personajes que nombra su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388154355"
       ]
     }
   ],

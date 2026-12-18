@@ -1,40 +1,43 @@
 {
   "id": "isbn-9791388536533",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren novelas breves en castellano, como Postdromía de Sara Llorente Valbuena. No encaja con quien busca manual, ensayo o una historia larga con trama extensa.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una lectura breve de 124 páginas de Sara Llorente Valbuena. No encaja con quien espera una biografía extensa o una novela de varios cientos de páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda, con 124 páginas en la edición de Talón de Aquiles. El volumen ligero cabe en bolso o mochila y se lee en pocas sesiones, con buen manejo para transporte y regalo.",
+      "texto": "Postdromía, de Sara Llorente Valbuena, viene en tapa blanda de Talón de Aquiles con 124 páginas. Es un volumen ligero para leer en una o dos sesiones, llevar en el bolso y terminar sin la carga de una novela larga. Quien busque tapa dura para regalo o edición digital no la encontrará entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de 25 últimos veranos (Memorias), de Stephan Schäfer, que parte del recuerdo autobiográfico, Postdromía es una obra de ficción contemporánea en castellano. Ambas pueden interesar a lectores de relatos centrados en la experiencia personal, pero una se mueve en memoria y la otra en narrativa inventada.",
+      "texto": "Se puede comparar con 1 de 700. Mi historia por la brevedad y el tono personal que sugiere su título. Se diferencia de (Historias) Bajo cero: De Barcelona a la Costa Brava: 28 (Narrativa) en que Postdromía lo firma Sara Llorente Valbuena.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388136023"
+        "isbn-9788482169446",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e428629d3add0e90",
+  "fuente_hash": "ebec2c01bf1ff93a",
   "origen": "meta-web"
 }

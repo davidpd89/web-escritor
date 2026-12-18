@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lamento: 61 (Tour de force), de Madame Nielsen, encaja con quien busca narrativa contemporánea breve en castellano. No encaja con quien evita relatos de 144 páginas en tapa blanda centrados en un solo hilo.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren libros breves, de 144 páginas, como Lamento: 61 (Tour de force), de Madame Nielsen. Se lee en pocas sesiones y no exige seguir una saga. Queda fuera quien busque fantasía, misterio o una trama larga con muchos personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, la misma que indica edición como Tapa blanda · editorial minúscula. Con 144 páginas, resulta manejable para llevar y para anotar.",
+      "texto": "Solo consta en tapa blanda, así que se lee en papel en sus 144 páginas. Su brevedad lo hace manejable para llevarlo encima sin peso.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Lamento: 61 (Tour de force) mantiene un único autor, Madame Nielsen, y no la coautoría. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, comparte la edición en castellano pero se sitúa en narrativa contemporánea y no en memorias.",
+      "texto": "Se acerca a 25 últimos veranos (Memorias), de Stephan Schäfer, como lectura contemporánea de extensión contenida. Se diferencia en que Madame Nielsen firma narrativa contemporánea y el título es Lamento: 61 (Tour de force).",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "autores",
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
         "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94ccdf7ce08d3ec6",
+  "fuente_hash": "039896a0f705fa04",
   "origen": "meta-web"
 }

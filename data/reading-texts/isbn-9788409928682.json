@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que buscan historias sentimentales dentro de la narrativa contemporánea. Sus 532 páginas encajan menos con quienes prefieren romances breves o lecturas que puedan completar en pocas sesiones.",
+      "texto": "Encaja con quien busca romance juvenil y narrativa contemporánea en una lectura larga, de 532 páginas. El título lo identifica como el n.º 2 de Un amor de verano, así que quien prefiera empezar una serie por el principio o busque otro género quedará fuera.",
       "evidencias": [
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite abordar las 532 páginas en una encuadernación flexible, adecuada para repartir la lectura durante varios días. Por su extensión, requiere más espacio de transporte que una novela breve en el mismo formato.",
+      "texto": "Está disponible en tapa blanda, el formato de esta edición de 532 páginas. Es la opción para leerlo en papel y llevarlo de un sitio a otro sin el peso añadido de una cubierta rígida.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Altitud: No dejes que el pasado te corte las alas (Romántica), de Ema Dinkel, comparte la orientación sentimental de la novela de Tatiana C.R. Sus títulos apuntan a preocupaciones distintas: la influencia del pasado en el primero y la expresión abierta del amor en el segundo, que se identifica en su título como el n.º 2 de Un amor de verano.",
+      "texto": "Se puede comparar con La mentira que nos separa (Verdades y mentiras) por situarse también en el terreno de las relaciones y los conflictos personales. Frente a ese título, Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano) se presenta expresamente como romance juvenil y como entrega de una serie.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419831798"
+        "isbn-9788409960910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b28c4e78e2a3b1a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

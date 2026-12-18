@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ciencia ficción en formato infantil de la mano de Laetitia Thollot y con la extensión contenida de No soy Robot / I Am Not a Robot. No encaja con quien busca romance adulto o novela extensa, por su enfoque en ciencia ficción, infantil y sus 168 páginas.",
+      "texto": "Encaja con público infantil interesado en ciencia ficción y en un protagonista robot, como anuncia No soy Robot / I Am Not a Robot, de Laetitia Thollot. Sus 168 páginas piden ya una lectura sostenida, más cercana a novela corta que a álbum. No encaja con quien busque un cuento breve para antes de dormir o una historia sin elementos de ciencia ficción.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 168 páginas de extensión breve que cabe en una mochila. Al ser la versión en castellano publicada por Montena, resulta práctica para llevar a clase o leer en casa.",
+      "texto": "Solo consta en tapa blanda, en la edición de Montena. Con 168 páginas es ligero para la mochila escolar o para un viaje, y se puede leer sin apoyar un tomo rígido. Si va a pasar por muchas manos, la cubierta flexible necesitará funda o cuidado extra.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antares, de título breve y sin subtítulo, No soy Robot / I Am Not a Robot declara en el título su asunto robótico. También se diferencia de Antoine y su aventura en el tiempo: Libro 1, centrado en un viaje temporal según su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399126266",
+        "isbn-9788409806065",
+        "isbn-9791399267556"
       ]
     }
   ],

@@ -1,39 +1,42 @@
 {
   "id": "isbn-9788412894837",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en comunicación, marketing o salud y quiere bases de neurocomunicación aplicadas a la era digital. No encaja con quien busca novela, ensayo literario o lectura infantil de entretenimiento.",
+      "texto": "Encaja con adultos de comunicación, psicología o empresa que estudian neurocomunicación y neuromarketing en la era digital, con Ubaldo Cuesta y Almudena Barrientos-Báez como autores. Sus 496 páginas y el n.º 7 de la serie que indica el título apuntan a lectura de estudio, no a divulgación rápida. No encaja con quien busque ficción, consejos breves de marketing o un manual corto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 496 páginas permiten una lectura de estudio con marcas y esquemas, y se transporta mejor que una edición voluminosa de tapa dura. Ese formato único sirve para consulta continua y trabajo en clase.",
+      "texto": "Está en tapa blanda de Editorial Fragua, lo que aligera un volumen de 496 páginas pensado para mesa, subrayado y consulta por capítulos. Aun así, no es libro de bolsillo: conviene mochila o despacho, no llevarlo suelto a diario. Para estudiar con anotaciones en papel resulta más práctico que para leer en trayectos cortos.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Neurocomunicación y neuromarketing: nuevos desarrollos y avances en el siglo XXI: 5 (Comunicación, Neurocomunicación y Salud) comparte autores, Ubaldo Cuesta y Almudena Barrientos-Báez, y temática; este volumen se presenta como teorías y aplicaciones en la era digital. Con Caer en la red con Inteligencia (Artificial) (Sociedad y comunicación) coincide en comunicación y tecnología, pero aquel se centra en inteligencia artificial y este en bases neuro de la comunicación.",
+      "texto": "La comparación natural es Neurocomunicación y neuromarketing: nuevos desarrollos y avances en el siglo XXI: 5 (Comunicación, Neurocomunicación y Salud), de los mismos autores. Se diferencia por el enfoque en teorías y aplicaciones en la era digital que anuncia su título.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788413817934",
-        "isbn-9788412853919"
+        "isbn-9788412853919",
+        "isbn-9788470749919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de27f33eb13e92b0",
+  "fuente_hash": "4d7059cb1d828a1a",
   "origen": "meta-web"
 }

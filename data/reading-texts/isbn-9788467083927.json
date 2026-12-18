@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere a Edgar Allan Poe reunido en 384 páginas de relatos dentro de Terror y Clásicos. No encaja con quien busca una sola novela corta o una edición ilustrada concreta.",
+      "texto": "Encaja con lectores de cuentos de terror de Edgar Allan Poe que quieran una recopilación amplia, de 384 páginas. Quien busque una lectura muy breve o una novela única encontrará una extensión y una estructura distintas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,29 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Cuentos de terror (Biblioteca Austral de Terror) con 384 páginas se sostiene bien para lectura continuada en casa. Al figurar solo Tapa blanda, no hay opción Kindle o audiolibro.",
+      "texto": "Cuentos de terror, de Edgar Allan Poe, está disponible solo en tapa blanda en la edición de Austral Editorial. Son 384 páginas en castellano, una recopilación amplia que en papel se puede leer por cuentos y marcar con separadores. No figura una edición digital para reducir el volumen en viajes largos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas), de Edgar Allan Poe, que reúne trece relatos de terror del mismo autor. Se diferencia de La máscara de la muerte roja y otros cuentos góticos (Penguin Clásicos | Góticos), de Edgar Allan Poe, por editorial y por presentar selección gótica dentro de otra colección.",
+      "texto": "Se parece a La máscara de la muerte roja y otros cuentos góticos en la autoría de Edgar Allan Poe y en los cuentos de terror. Se diferencia de La máscara de la muerte roja y otros relatos, que incorpora ilustraciones de Ismael Pinteño Visuara.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058458",
         "isbn-9788414073575",
-        "isbn-9788491057659"
+        "isbn-9788491057659",
+        "isbn-9788445023273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb1d33fb5856a623",
+  "fuente_hash": "f97611d9b74995a7",
   "origen": "meta-web"
 }

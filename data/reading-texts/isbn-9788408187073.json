@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788408187073",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de romance que siguen la Serie After de Anna Todd. El título lo identifica como Serie After, 2, así que no encaja como inicio ni con quien busca pocas páginas, porque tiene 640.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, como libro de bolsillo de 640 páginas para leer en papel. No consta edición digital entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con After. Almas perdidas (Serie After 3), de Anna Todd, por compartir serie. Se diferencia de After. Antes de ella: Serie After, 0: 2 (Bestseller) por el lugar que indica cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408135678",
+        "isbn-9788408187059"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "bd89fade2a3f9952",
+  "origen": "meta-web"
+}

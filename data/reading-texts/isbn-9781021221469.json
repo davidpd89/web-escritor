@@ -1,29 +1,37 @@
 {
   "id": "isbn-9781021221469",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la botánica gallega, la identificación de especies vegetales y sus aplicaciones medicinales. Por su enfoque descriptivo y sus 456 páginas, encaja mejor con una consulta detenida que con la búsqueda de una introducción breve a las plantas.",
+      "texto": "Encaja con quien busca una flora fanerogámica gallega con indicaciones sobre usos médicos de las especies descritas. No encaja con quien busca una guía actual de campo con claves rápidas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 456 páginas en castellano y permite consultar las descripciones botánicas directamente sobre papel. Es una opción física para mantener el volumen a mano, señalar pasajes o volver a las indicaciones medicinales de distintas especies durante el estudio.",
+      "texto": "Está en tapa blanda, con 456 páginas. Su tamaño pide lectura de consulta, con espacio para comparar especies y usos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con #Sistema fiscal español II_2026: Impuesto sobre Sociedades. Tributación de no residentes. Imposición indirecta. Otros impuestos (ECONOMIA Y EMPRESA), de Varios autores, este libro de José Planellas Giralt trata de flora. Coinciden en su uso como consulta y difieren por completo en materia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fed2084f3080c17",
-  "origen": "chatgpt-web"
+  "fuente_hash": "86a62f0c0f10e009",
+  "origen": "meta-web"
 }

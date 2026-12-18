@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender los relatos fundacionales de la ciudad de Ávila y distinguir realidad de ficción. No encaja con quien busca una novela o una guía turística general, porque el foco es el análisis de nueve relatos de José Antonio Bernaldo de Quirós Mateo.",
+      "texto": "Encaja con lectores de historia interesados en analizar nueve relatos fundacionales de la ciudad de Ávila. Quien busque una novela o una lectura breve se alejará de este análisis de 374 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo consta solo en Tapa blanda de Uno Editorial, con 374 páginas. Ese formato de ¿Realidad o ficción?: Análisis de nueve relatos fundacionales de la ciudad de Ávila facilita subrayar, hacer anotaciones al margen y transportarlo a archivo o biblioteca. Al no existir tapa dura ni Kindle en los formatos disponibles, es la opción para consulta y estudio continuado.",
+      "texto": "En tapa blanda, sus 374 páginas se prestan a una lectura de trabajo: subrayar, marcar pasajes y volver al análisis de los nueve relatos fundacionales de Ávila. El ejemplar en papel facilita comparar apartados sin cambiar de pantalla. Es el único formato disponible, sin tapa dura para archivo ni edición digital para buscar texto.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 comparte el interés por relatos e historia. Se diferencia en el territorio y la escala, aquí nueve relatos fundacionales de Ávila.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f4c0ee3967d36e3",
+  "fuente_hash": "a85316a5350f837a",
   "origen": "meta-web"
 }

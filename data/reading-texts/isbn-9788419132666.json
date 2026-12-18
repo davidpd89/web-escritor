@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores interesados en la poesía de Julia Uceda y en su presentación mediante una edición ilustrada. Su carácter antológico permite alternar la lectura de poemas con la contemplación de las imágenes, en lugar de seguir una narración continua.",
+      "texto": "Está dirigido a lectores adultos interesados en la poesía y en los libros que combinan textos literarios e ilustraciones. A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección), de Julia Uceda y Francisco Uceda, reúne ambas formas de expresión. No responde a quien busca una novela con una trama narrativa continuada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta antología reúne poesía de Julia Uceda acompañada de ilustraciones de Francisco Uceda. La Fundación José Manuel Lara publicó el volumen en octubre de 2025, con 160 páginas en castellano y encuadernación flexible.",
+      "texto": "Esta edición de A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección) se distingue por presentar una antología de Julia Uceda ilustrada por Francisco Uceda. Fundación José Manuel Lara la publicó el 22 de octubre de 2025 en castellano. Tiene 160 páginas, encuadernación en tapa blanda y figura como obra fuera de colección.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 160 páginas que permite hojear los poemas y detenerse en las ilustraciones. El formato Kindle facilita la lectura digital en dispositivos compatibles y permite retomar los textos sin transportar el ejemplar impreso.",
+      "texto": "A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección) puede elegirse en tapa blanda o Kindle. La edición física reúne sus 160 páginas en un volumen que permite consultar los poemas y las ilustraciones sobre papel. Kindle facilita llevar la antología en un dispositivo compatible y leerla sin transportar el libro impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección) puede compararse con Vientos verdes Genias de la poesía Antología ilustrada. Ambas reúnen poesía e ilustración y comparten la presencia de Julia Uceda. La primera se centra en su obra, con ilustraciones de Francisco Uceda; la segunda incorpora textos de numerosas autoras, por lo que ofrece una selección de voces más amplia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399026931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48712b58e6f927de",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

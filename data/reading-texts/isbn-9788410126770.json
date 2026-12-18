@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pop Team Epic 2 encaja con aficionados al cómic que buscan una lectura humorística antes que una narración dramática. El título lo identifica como el n.º 2, un dato relevante para quienes organizan sus colecciones por volúmenes.",
+      "texto": "Pop Team Epic 2 encaja con lectores de cómic de humor que ya conocen la serie o aceptan entrar por el segundo volumen. Quien busque una historia larga y continua encontrará un formato más fragmentado, con 224 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 224 páginas de cómic en castellano. El soporte físico permite seguir la distribución original de las viñetas, detenerse en los detalles gráficos y conservar el ejemplar junto a otros volúmenes.",
+      "texto": "Pop Team Epic 2, de Bkub Okawa, consta solo en tapa blanda, con 224 páginas. El tomo se hojea bien para leer viñetas en sesiones cortas, llevarlo en la mochila y dejarlo junto al primer volumen si se sigue la serie. Al no figurar Kindle entre los formatos disponibles, la lectura queda ligada al ejemplar en papel de Fandogamia Editorial, C.b.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona con A calzón quitado (La Volátil) por el tono de humor gráfico que sugiere el catálogo afín. Se diferencia porque Pop Team Epic 2 es de Bkub Okawa y aquel título es de Agustina Guerrero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6648861a1f08b60e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

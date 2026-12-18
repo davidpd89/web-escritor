@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oveja Y Vaca 2 - patas Arriba! (Tinta), de Mikel Valverde, encaja con niños que disfrutan de las aventuras en viñetas y de las historias con animales. No encaja con quien busque una novela larga ni con lectores que prefieran relatos sin dibujos.",
+      "texto": "Oveja Y Vaca 2 - patas Arriba! (Tinta) está orientado al público infantil que disfruta del humor y las aventuras en formato de cómic. La obra de Mikel Valverde tiene 48 páginas y se publica en tapa dura. Encaja menos con lectores que buscan novelas extensas o historias dirigidas principalmente a adultos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas resisten el uso repetido y se guardan bien como ejemplar de colección. Solo está disponible en ese formato, pensado para la lectura en papel y para compartir las viñetas en casa.",
+      "texto": "Oveja Y Vaca 2 - patas Arriba! (Tinta) está disponible en tapa dura, con 48 páginas en castellano. La encuadernación rígida protege mejor el volumen durante las lecturas repetidas y resulta práctica para una biblioteca infantil. Su extensión permite manejarlo y compartir su lectura sin cargar con un libro voluminoso.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "categorias",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Oveja Y Vaca 2 - patas Arriba! (Tinta) puede compararse con Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición) por su relación con el humor y las aventuras protagonizadas por personajes de nombres reconocibles. La primera obra presenta a Oveja y Vaca, mientras que la segunda gira alrededor de Ana y Froga. También guarda afinidad con Anatol Lapifia Vol.1 ¡Allá Vamos!, otra propuesta del catálogo vinculada al humor infantil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154355",
+        "isbn-9788412257168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2495d00b2d1830ef",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

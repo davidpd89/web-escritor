@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021247797",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que buscan estudiar textos bíblicos con apoyo de comentarios y explicaciones. Su presentación en latín y español, acompañada de notas críticas e históricas, responde mejor a una lectura de consulta que a quien busca una narración religiosa sin aparato explicativo.",
+      "texto": "Encaja con lectores adultos que buscan la Sagrada Biblia en Latin y Español con notas, prefacios y disertaciones. No encaja con quien quiere solo el texto en español sin aparato de notas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Legare Street Press se presenta en tapa blanda y tiene 480 páginas. El formato impreso facilita la consulta de las notas y el seguimiento de los textos en latín y español, especialmente durante una lectura de estudio.",
+      "texto": "Con 480 páginas en Tapa blanda, esta Sagrada Biblia en Latin y Español con notas pide mesa y tiempo de consulta. El papel ayuda a seguir el texto junto a notas literales, críticas e históricas sin perder la referencia. Es un volumen para estudiar en casa, donde se pueda dejar abierto junto a otros materiales.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley como lectura religiosa de estudio. Se diferencian en el contenido: este presenta la Sagrada Biblia en Latin y Español con notas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62b2c9b2e26764a1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d3eef57ec5edca58",
+  "origen": "meta-web"
 }

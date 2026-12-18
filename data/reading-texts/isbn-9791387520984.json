@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en preparar dulces y bebidas calientes dentro de una cocina doméstica de carácter acogedor. El enfoque de Marine Girez se concentra en estas elaboraciones, por lo que se diferencia de los recetarios generales de comidas saladas o de técnicas culinarias profesionales.",
+      "texto": "Encaja con quien cocina en casa y busca dulces y bebidas calientes para momentos tranquilos. No encaja con quien necesite platos salados, menús completos o recetas pensadas específicamente para niños.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El libro reúne recetas de dulces y bebidas calientes en 144 páginas, con una orientación práctica hacia preparaciones para disfrutar en casa. Su contenido permite consultar elaboraciones según el tipo de receta que se quiera preparar, dentro de una edición ilustrada de gastronomía.",
+      "texto": "Reúne recetas de dulces y bebidas calientes en 144 páginas, según indica el título Recetas cozy para días bonitos: Dulces y bebidas calientes para saborear. Sirve como recetario de consulta para preparar ese tipo de elaboraciones en casa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 144 páginas del recetario en un volumen físico que puede mantenerse en la cocina para consultar las preparaciones. La encuadernación rígida también permite conservarlo en una colección de libros gastronómicos o utilizarlo como regalo relacionado con la repostería y las bebidas calientes.",
+      "texto": "La edición de Larousse es en Tapa dura, en castellano y tiene 144 páginas, pensada para quedarse en la cocina mientras se preparan los dulces y las bebidas calientes de Marine Girez. La cubierta rígida ayuda a apoyarlo abierto sobre la encimera, pasar páginas con las manos ocupadas y resistir mejor el uso repetido que una cubierta flexible. También se conserva bien en una estantería de recetarios y sirve como regalo para quien cocina repostería en casa.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se diferencia de 100 recetas especial niños: En un plis plas porque su título apunta a dulces y bebidas calientes, no a cocina infantil. También se aparta de 101 recetas de pasta (SABORES), centrado en pasta frente a esta propuesta dulce.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387520885",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32a877c13dec79a7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "135fb397345f11af",
+  "origen": "meta-web"
 }

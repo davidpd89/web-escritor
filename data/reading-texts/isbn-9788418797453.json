@@ -4,51 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y adultos interesados en los clásicos fantásticos acompañados de ilustraciones. Sus 96 páginas y su componente visual responden mejor a ese interés que a la búsqueda de una novela fantástica extensa.",
+      "texto": "Encaja con público infantil y familiar que busca un relato breve de fantasía clásica firmado por Antoine de Saint-Exupéry. También atrae a adultos que relean la obra por su componente visual. Quien busque una novela extensa o un desarrollo complejo de trama encontrará aquí solo 96 páginas.",
       "evidencias": [
+        "autores",
         "categorias",
-        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Salamandra se distingue por los cantos pintados, la encuadernación en tapa dura y las acuarelas de Antoine de Saint-Exupéry. Reúne 96 páginas en castellano y combina la lectura del clásico con una presentación ornamental.",
+      "texto": "Destaca por su presentación de lujo con cantos pintados e ilustraciones en acuarela del propio Antoine de Saint-Exupéry dentro de Biblioteca Saint-Exupéry. Salamandra publicó esta edición en castellano el 2022-10-13 con 96 páginas. Su ISBN es 9788418797453.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formato_edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "isbn13",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite apreciar los cantos pintados y conservar el volumen como objeto de regalo o colección. Kindle facilita la lectura en dispositivos electrónicos, aunque prescinde de los acabados físicos que distinguen esta edición.",
+      "texto": "En tapa dura aprovecha mejor los cantos pintados y las acuarelas, por lo que funciona bien para regalo o biblioteca. En Kindle permite llevar el texto en el móvil o lector electrónico sin el peso físico de sus 96 páginas.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Principito (edición original con las acuarelas del autor) comparte con este volumen la obra y las ilustraciones de Antoine de Saint-Exupéry. El Principito (edición ilustrada y animada por MinaLima) (Biblioteca Saint-Exupéry) ofrece otra interpretación visual, frente a las acuarelas del autor y los cantos pintados de esta edición.",
+      "texto": "Comparte autoría y núcleo argumental con El Principito (Pop-up Edition) / The Little Prince: Con ilustraciones desplegables y el texto íntegro de la obra (Biblioteca Saint-Exupéry) y con El Principito. Edición original con las acuarelas del autor. La diferencia está en el acabado: aquí priman los cantos pintados frente al desplegable o la edición original.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491429050",
-        "isbn-9788412901177",
-        "isbn-9788419868725",
-        "isbn-9788498381498"
+        "isbn-9788498386707",
+        "isbn-9788410346925",
+        "isbn-9788408317449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bdd5df6db6cdb194",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

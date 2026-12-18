@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan Detrás de las Murallas, de Eduardo Rodríguez Martínez, en castellano. Quien prefiera no ficción histórica o contemporánea no encaja tanto, porque la editorial la incluye en novela histórica y cuenta con 143 páginas en tapa blanda.",
+      "texto": "Conviene a quienes buscan novela histórica en un formato contenido de 143 páginas, sin el compromiso de un tomarrío kilométrico. Quienes prefieran ensayo académico, divulgación técnica o relatos infantiles no encontrarán aquí su registro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 143 páginas editadas por Bubok Publishing. Esa edición ligera facilita la lectura seguida y el transporte, sin otras variantes como Kindle o audiolibro.",
+      "texto": "En tapa blanda, Detrás de las Murallas reúne 143 páginas en un formato ligero que cabe bien en mochila o bolso para leer en trayectos. La edición de Bubok Publishing en castellano se adapta a una lectura seguida de principio a fin, aunque su cubierta flexible exige algo más de cuidado si se presta o se regala. No cuenta con edición en tapa dura ni versión electrónica para llevar en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "idioma",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona con 1898-El padre ausente, de Alfonso De Sas, por el cruce entre memoria y ambientación histórica. Se separa de 36-39: Malos tiempos: Edición total, de Carlos Giménez, en su planteamiento de lectura al no presentarse como obra de viñetas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b06baf748a9afa39",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

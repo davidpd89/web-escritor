@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788436241297",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes universitarios de psicología y lectores que buscan una aproximación académica a los procesos psicológicos fundamentales. Su enfoque formativo y funcional responde a necesidades distintas de las de quien busca consejos de autoayuda o pautas terapéuticas personales.",
+      "texto": "Procesos psicológicos básicos desde un análisis funcional: ese planteamiento de grado marca el lector. Quien estudie psicología tiene un texto de asignatura; quien busque divulgación breve o autoayuda hallará un registro académico.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,20 +12,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición universitaria en tapa blanda consta de 325 páginas. Su formato permite organizar el estudio en sesiones, subrayar conceptos psicológicos y recuperar explicaciones concretas durante la preparación de asignaturas o evaluaciones.",
+      "texto": "Procesos psicológicos básicos. Un análisis funcional (GRADO) llega en Tapa blanda de Uned, con 325 páginas para un curso completo. Ese papel admite subrayado, pestañas y vuelta rápida a definiciones antes de un examen; al no haber edición digital, quien estudie en tren o biblioteca sin cargar peso tendrá que llevar el volumen entero.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito de la formación psicológica con Aceptar, sostener y cuidar. Manual de intervención con cuidadores informales desde la Terapia de Aceptación y Compromiso (Manuales humanidades y ciencias sociales). Este último aborda una intervención terapéutica destinada a cuidadores, mientras que el manual universitario se ocupa del estudio funcional de los procesos psicológicos fundamentales.",
+      "texto": "Aceptar, sostener y cuidar. Manual de intervención con cuidadores informales desde la Terapia de Aceptación y Compromiso (Manuales humanidades y ciencias sociales) también es un manual aplicado. Difiere en foco: cuidadores informales frente a procesos psicológicos básicos en clave funcional.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370384241"
@@ -34,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5402b6cbc778d166",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e92339fdeea6b076",
+  "origen": "meta-web"
 }

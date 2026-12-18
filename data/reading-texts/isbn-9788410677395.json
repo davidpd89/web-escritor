@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue economía y empresa y política y actualidad desde la sostenibilidad y los conflictos. No encaja con quien busca narrativa o guía práctica inmediata. ¿De quién es el futuro?: Cómo afrontar los conflictos en torno a la sostenibilidad (INVESTIGACION Y DEBATE), de Anja Baumeister, Klaus-W. West, se sitúa ahí.",
+      "texto": "Resulta adecuado para lectores que buscan debatir los conflictos ligados a la sostenibilidad desde una perspectiva económica y política. Quienes prefieran relatos narrativos o introducciones muy breves sin desarrollo argumental encontrarán una propuesta menos alineada. Lo firman Anja Baumeister y Klaus-W. West dentro de la colección INVESTIGACION Y DEBATE.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 224 páginas. Volumen medio que resiste anotaciones y lectura por capítulos para trabajo sobre sostenibilidad y conflictos. Lo publica Los Libros de la Catarata en castellano con el título ¿De quién es el futuro?: Cómo afrontar los conflictos en torno a la sostenibilidad (INVESTIGACION Y DEBATE), de Anja Baumeister, Klaus-W. West.",
+      "texto": "En tapa blanda, sus 224 páginas ofrecen una extensión manejable para subrayar y transportar en mochila o bolso. Al no figurar edición digital ni audiolibro en el catálogo, no cubre la lectura en lector electrónico ni la escucha.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con A toda máquina: China y la gran carrera por el futuro, de Dan Wang, comparte el peso de los debates contemporáneos sobre desarrollo y futuro, aunque se centra en los conflictos en torno a la sostenibilidad. Frente a Adios capitalismo: 9 (Papeles de Trabajo), de Agustin V Startari, mantiene la dimensión económica y política, pero con un planteamiento distinto.",
+      "evidencias": [
         "titulo",
         "autores",
-        "edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424470",
+        "isbn-9798215871898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb95432223687a7a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

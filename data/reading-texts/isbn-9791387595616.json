@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores habituales de novela histórica que buscan una lectura de cierta extensión. Sus 480 páginas encajan menos con quienes prefieren narraciones breves o buscan ficción ambientada en la actualidad.",
+      "texto": "Encaja con lectores de novela histórica que aceptan una lectura larga de 480 páginas de Emily Howes. Quien prefiera libros breves o ambientación contemporánea encontrará otra propuesta.",
       "evidencias": [
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite disfrutar de sus 480 páginas en papel sin la rigidez de una encuadernación en tapa dura. La versión Kindle resulta más manejable para leer durante desplazamientos y permite ajustar el tamaño de la letra.",
+      "texto": "En tapa blanda, La señora Dickens queda como novela extensa en papel, con 480 páginas para leer en casa y marcar el avance. En Kindle, esa misma extensión se lleva en el móvil o en un lector sin cargar un volumen grueso en la bolsa. La elección depende de si se prefiere papel para una lectura larga o pantalla para transportarla.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 1898-El padre ausente comparte una mirada hacia el pasado anunciada desde el propio título, con una fecha en aquel caso y una figura familiar en este. Se diferencia en el centro: La señora Dickens nombra a una mujer concreta y se extiende a 480 páginas de Emily Howes. Quien compare ambos puede decidir entre una referencia fechada y una protagonista señalada por su apellido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f56b3313f7a1cb4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

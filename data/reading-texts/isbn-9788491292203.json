@@ -1,41 +1,41 @@
 {
   "id": "isbn-9788491292203",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la novela histórica que también disfrutan del misterio y las relaciones sentimentales. Por su combinación de géneros, responde a una búsqueda de ficción narrativa antes que a la de un estudio histórico documental.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 500 páginas en castellano. La encuadernación flexible permite manejar una novela de considerable extensión durante sesiones prolongadas de lectura, tanto en casa como fuera de ella.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Salvar a Rafael (SUMA) comparte autor con Estuche Jesús de Nazaret (Best Seller | Ficción), de Christian Gálvez. Ambas propuestas se relacionan con la ficción histórica, pero el estuche reúne una saga completa de temática bíblica, mientras que Salvar a Rafael (SUMA) combina misterio y romance en una edición individual.",
+      "texto": "Encaja con quien lee novela histórica y acepta una lectura larga de 500 páginas de Christian Gálvez en torno a Rafael. No encaja con quien busca una novela breve o contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La opción disponible es Tapa blanda, con 500 páginas en papel. Conviene si se va a leer en casa o en trayectos largos sin depender de una pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con He vencido al mundo (Saga Jesús de Nazaret 2), también de Christian Gálvez. Este título se centra en Rafael; el otro se identifica en su título como parte de la saga Jesús de Nazaret.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466393485"
+        "isbn-9791387512682",
+        "isbn-9788466392877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e63eaacebc8265a9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e73f9e8f7ca3a1de",
+  "origen": "meta-web"
 }

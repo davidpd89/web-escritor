@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gato bajo la lluvia y otros cuentos (Láurea) encaja con lectores de literatura clásica que prefieren la narrativa breve. Su estructura de cuentos responde peor a quienes buscan una novela extensa con una única trama continuada.",
+      "texto": "Encaja con lectores adultos que prefieren cuentos clásicos y lecturas que se pueden interrumpir entre relatos. No encaja con quien busca una novela larga y continuada de Ernest Hemingway.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 152 páginas se presentan en tapa dura, una encuadernación rígida que protege el volumen durante el uso habitual. Su extensión permite alternar la lectura de los cuentos con otras obras sin asumir una lectura demasiado larga.",
+      "texto": "La edición de Lumen es en tapa dura, con 152 páginas de cuentos de Ernest Hemingway. Al ser un volumen breve, la cubierta rígida no lo vuelve inmanejable y sí lo protege para releer relatos sueltos, prestarlo o regalarlo. Si se lleva en una bolsa, resiste mejor el roce que una tapa blanda, aunque sigue pesando más que un libro de bolsillo equivalente.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gato bajo la lluvia y otros cuentos (Láurea) comparte autor con El viejo y el mar (edición especial) (Best Seller | Ediciones Conmemorativas) y Fiesta: El sol también se levanta (Narrativa). La particularidad de este volumen dentro de la obra de Ernest Hemingway es que reúne cuentos, frente a los otros títulos presentados como obras individuales.",
+      "texto": "Fiesta: El sol también se levanta (Narrativa) comparte la autoría de Ernest Hemingway, pero se presenta como narrativa novelesca. Gato bajo la lluvia y otros cuentos (Láurea) se diferencia por reunir cuentos en 152 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788499089980",
-        "isbn-9788466346849",
         "isbn-9788426432544"
       ]
     }
@@ -38,5 +39,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "ddb6dbd1df7936fe",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

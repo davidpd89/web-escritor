@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ismael Serrano que buscan relatos breves en castellano, con etiqueta de crecimiento personal. No encaja con quien quiera una novela larga o un poemario cantado, porque la edición se presenta como 208 páginas de relatos.",
+      "texto": "Encaja con quien busca relatos de Ismael Serrano vinculados al crecimiento personal. Tiene 208 páginas; quien quiera una novela con una sola trama seguida puede preferir otra lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 208 páginas que se leen por piezas independientes. El viento me lleva (Crecimiento personal) se lleva bien en bolso para lecturas cortas.",
+      "texto": "La tapa blanda sirve para leer los relatos en papel y marcar páginas. El Kindle facilita llevar las 208 páginas en el móvil y el audiolibro permite escucharlas sin mirar una pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 24 historias para enamorarte en navidad: Relatos navideños por reunir piezas breves, aunque aquel título apunta a la navidad. Frente a 30 relatos de amor y 1 poema desesperado, este volumen se vincula al crecimiento personal y lleva la firma de Ismael Serrano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c650206814babde9",
+  "fuente_hash": "a737215de099ca1d",
   "origen": "meta-web"
 }

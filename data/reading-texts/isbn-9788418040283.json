@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Chica Bona: ¡Siempre se repite la misma historia! (Random Cómics) se orienta a lectores de cómic y narrativa contemporánea. Con 160 páginas, puede encajar con quienes buscan una extensión moderada, pero se aleja de quienes prefieren novelas extensas de varios cientos de páginas.",
+      "texto": "Se dirige a lectores que prefieran el humor en formato cómic y las historias relacionadas con situaciones cotidianas. La Chica Bona: ¡Siempre se repite la misma historia! (Random Cómics), de Mercè Bona, pertenece al ámbito de la narrativa gráfica, por lo que no encaja con quien busque una novela extensa escrita exclusivamente en prosa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Chica Bona: ¡Siempre se repite la misma historia! (Random Cómics), de Mercè Bona, se presenta en tapa blanda y tiene 160 páginas. Su encuadernación flexible facilita llevar el ejemplar en el bolso o la mochila y guardarlo sin ocupar el espacio de una edición rígida.",
+      "texto": "La tapa blanda permite leer las 160 páginas de La Chica Bona: ¡Siempre se repite la misma historia! (Random Cómics) en papel, mientras que Kindle ofrece una alternativa digital. Para una obra publicada por Random Cómic, el formato físico permite consultar las páginas directamente; Kindle resulta más práctico si se prefiere llevar la lectura en un dispositivo y adaptar la visualización a su pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Chica Bona: ¡Siempre se repite la misma historia! (Random Cómics) puede ponerse junto a A calzón quitado (La Volátil), de Agustina Guerrero, dentro de una selección de narrativa gráfica. La obra de Mercè Bona se presenta desde el humor y la repetición de situaciones, mientras que el título de Agustina Guerrero identifica una propuesta distinta vinculada a La Volátil.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eac171f8e25a8e50",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d9fef8d3d8c1f07d",
+  "origen": "copilot-web"
 }

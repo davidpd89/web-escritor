@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores que buscan un anuario de ciclos bajo el enfoque de Religión y espiritualidad y firmado por Varios autores. No encaja con quien espera una novela o un ensayo de historia general; 2027: Cielo y Tierra: Anuario de Ciclos se presenta como recopilación anual.",
+      "texto": "2027: Cielo y Tierra: Anuario de Ciclos se dirige a lectores adultos interesados en publicaciones sobre espiritualidad y ciclos anuales. Su planteamiento como anuario lo distingue de una novela o de un manual de ejercicios. Con 150 páginas, ofrece una extensión relativamente breve para quienes prefieren consultar una publicación temática en papel.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 150 páginas permiten consultarlo como anuario en mesa y subrayar fechas. Al ser el único formato, la elección es entre llevarlo encima o dejarlo de referencia en casa.",
+      "texto": "2027: Cielo y Tierra: Anuario de Ciclos se publica en tapa blanda, con 150 páginas en castellano. Es una edición física que permite consultar el contenido y volver a sus páginas sin depender de un dispositivo electrónico. Su extensión facilita llevarlo en una bolsa o mantenerlo a mano como publicación de consulta.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2027: Cielo y Tierra: Anuario de Ciclos puede compararse con El camino de la corresponsabilidad y Corintios XIII - num.199 (julio-septiembre 2026), ambos de Varios autores. Comparten el ámbito de las publicaciones colectivas vinculadas a cuestiones espirituales o religiosas. La diferencia está en el enfoque: el primero se presenta como anuario de ciclos, mientras que Corintios XIII aborda la teología de la caridad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484407874",
+        "isbn-9788419797513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d29c71ba958f435",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

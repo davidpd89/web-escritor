@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788433949325",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que ya leen poesía en castellano y quieren seguir a Andrés Neuman en un libro breve, Vengo de ver (La Bella Varsovia), de 80 páginas. También sirve para quien prefiere leer por sesiones cortas y volver sobre poemas sueltos sin comprometerse con una novela. No encaja con quien busca narrativa, una historia continuada o un título pensado para público infantil.",
+      "texto": "Encaja con quien busca poesía de Andrés Neuman en un libro corto, de 80 páginas, para leer por piezas y volver a ellas. Vengo de ver es una edición de 2026, dato relevante frente a títulos anteriores del autor. No encaja con quien prefiera narrativa continuada o un poemario extenso.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de La Bella Varsovia reúne las 80 páginas en un ejemplar ligero para llevar, marcar versos y releer poemas concretos en papel. El Kindle conviene si se lee sobre todo en el móvil o en un lector electrónico y se quiere tener Vengo de ver (La Bella Varsovia) junto a otros libros sin ocupar sitio. Para regalar o conservar en la estantería, el papel deja ver la edición; para leer en trayectos, pesa menos la versión digital.",
+      "texto": "La tapa blanda de La Bella Varsovia conviene a quien quiera tener Vengo de ver en papel, hojear sus 80 páginas y volver a un poema concreto con marcapáginas. Kindle conviene a quien lea poesía en el móvil o en un lector, en ratos cortos y sin llevar el ejemplar físico. Al tratarse de un libro breve de Andrés Neuman, el peso apenas decide entre ambos formatos. Decide más si se prefiere subrayar y releer en papel o llevarlo siempre en pantalla.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bariloche (Hispánica), de Andrés Neuman, comparte autoría con Vengo de ver. Se diferencian en que este último se presenta como poesía, mientras que el título afín no anuncia ese género.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788420403663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9662374038b0dba2",
+  "fuente_hash": "434a7c98c0e59594",
   "origen": "meta-web"
 }

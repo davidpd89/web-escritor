@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y juvenil seguidor de la franquicia que quiere la edición oficial en español; KPop Demon Hunters - Fan Book oficial: Edición OFICIAL en español (Montena), de Netflix, se incluye en arte y diseño e infantil. No encaja con quien busca novela completa, porque consta de 64 páginas de formato fan book.",
+      "texto": "Los seguidores infantiles de KPop Demon Hunters que busquen una publicación oficial en español encontrarán ese enfoque en KPop Demon Hunters - Fan Book oficial: Edición OFICIAL en español, de Netflix. Sus 64 páginas lo distinguen de las publicaciones más extensas; quien quiera una narración completa en viñetas deberá buscar otro tipo de libro.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda y tiene 64 páginas en la edición de Montena. Ese volumen corto se hojea rápido, se transporta sin peso y se guarda junto a otros títulos de la misma franquicia. Para consulta visual resulta manejable por su extensión reducida.",
+      "texto": "El formato de KPop Demon Hunters - Fan Book oficial: Edición OFICIAL en español es tapa blanda, con 64 páginas publicadas por Montena. Su extensión facilita manejarlo y transportarlo como libro físico, mientras que su presentación como fan book lo diferencia de una edición narrativa extensa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con KPop Demon Hunters - El arte de la película (Montena) y KPop Demon Hunters - La película en viñetas: Retelling oficial (Montena), también de Netflix, el Fan Book oficial ofrece una edición oficial breve en español. Comparten franquicia y autoría, pero uno se centra en arte, otro en viñetas y este en formato fan book.",
+      "texto": "KPop Demon Hunters - El arte de la película comparte con KPop Demon Hunters - Fan Book oficial: Edición OFICIAL en español la autoría de Netflix y el universo de KPop Demon Hunters. El primero centra su propuesta en el arte, mientras que el segundo se presenta como un libro oficial para seguidores, con 64 páginas y edición en español.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388222283",
@@ -39,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "587e7c58dec2fa1f",
-  "origen": "meta-web"
+  "fuente_hash": "256e051eec3a2e9c",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores que disfrutan de tramas de misterio y de aventura, con giros psicológicos típicos de Alex Michaelides. Su estilo se adapta a adolescentes mayores y adultos que buscan tensión y puzzles narrativos. No resultará atractivo para quienes prefieren relatos ligeros, románticos o dirigidos a niños.",
+      "texto": "Resulta adecuado para lectores adultos que quieren reunir tres títulos de Alex Michaelides en un solo lote. Queda lejos de quien busca una novela aislada o un género ajeno al misterio y las aventuras.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, como libro de bolsillo de Penguin Bolsillo, facilita agrupar tres obras en estantería o equipaje. En Kindle permite llevar el conjunto en un lector digital sin sumar peso físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se asemeja a La furia (Best Seller | Ficción) de Alex Michaelides, ya que ambos forman parte de un pack del mismo autor y comparten el mismo tono de thriller psicológico. Difiere de La paciente silenciosa (Best Seller | Ficción) en que el primero está enfocado a la acción y la segunda profundiza en el suspense interno del protagonista.",
+      "texto": "Se relaciona con La paciente silenciosa (Best Seller | Ficción), de Alex Michaelides, y con La furia (Best Seller | Ficción), de Alex Michaelides, porque forman parte del propio lote. La diferencia está en el alcance: el pack reúne los tres títulos, mientras que cada referencia afín corresponde a una entrega suelta.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466381949",
-        "isbn-9788466396547",
-        "isbn-9788466351935",
-        "isbn-9788466387880",
-        "isbn-9788466376785"
+        "isbn-9788466351935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e9aca2a7b2687c6",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "fuente_hash": "9d8ffd41c638ee69",
+  "origen": "gemini-web"
 }

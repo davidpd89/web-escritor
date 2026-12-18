@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Plutarco en formato breve sobre liderazgo, desde Filosofía y Poder y política. No encaja con quien busca un manual actual de gestión empresarial, porque es un texto de Pensamiento Ilustrado de 144 páginas.",
+      "texto": "Con 144 páginas, Cómo ser un líder (Pensamiento Ilustrado) encaja con lectores atraídos por el cruce entre filosofía, poder y reflexión sobre el mando. Plutarco ofrece un texto breve que funciona para consultas puntuales, aunque puede quedarse corto para quien busque manuales operativos actuales o tratados extensos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 144 páginas, edición de Editorial Alma. Esa encuadernación aguanta mejor el uso repetido y el regalo que una rústica.",
+      "texto": "Editado en tapa dura por Editorial Alma, este ejemplar de 144 páginas resiste bien el manejo repetido y las estanterías. Su extensión contenida favorece una lectura seguida en pocas sesiones y un acabado sobrio para regalar. Carece de alternativas en tapa blanda o formato electrónico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Amigos, aduladores, charlatanes, de Plutarco, centrado en las conductas de corte y adulación, aquí el foco recae en la figura del liderazgo. Respecto a Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), de Miguel Anxo Bastos Boubeta, comparte el interés por el poder pero parte de la antigüedad clásica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788441445307",
+        "isbn-9791388182457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de54dfdb619cd304",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

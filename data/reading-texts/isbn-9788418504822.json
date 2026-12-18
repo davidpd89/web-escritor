@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las leyes de la caza: 103 (Candaya Narrativa), de Pilar Fraile Amador, se dirige a lectores que alternan el misterio con la narrativa contemporánea. Sus 224 páginas ofrecen una extensión contenida frente a novelas más largas, aunque no responde a quien busca específicamente fantasía o aventuras.",
+      "texto": "Encaja con quien lee misterio de Pilar Fraile Amador en una novela de 224 páginas, abordable en pocas sesiones. La edición de Candaya lo vincula también a narrativa contemporánea. No encaja con quien busque un thriller muy extenso, lectura infantil o un libro sin tensión.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las leyes de la caza: 103 (Candaya Narrativa) está editado en tapa blanda por Candaya y tiene 224 páginas. Su extensión permite llevar el ejemplar en papel sin cargar con un volumen de varios cientos de páginas adicionales, y conservarlo para posteriores consultas o relecturas.",
+      "texto": "Solo consta en tapa blanda, en la edición de Candaya de 224 páginas, sin opción de lectura en el móvil. Es manejable para llevar en bolsa, leer en trayectos y prestarlo al terminar. Quien prefiera pantalla tendrá que cargar el ejemplar en papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 25 días hasta Navidad, de Per Jacobsen, presentado como thriller. Se diferencia en autoría, Pilar Fraile Amador frente a Per Jacobsen, y en que aquel título marca un plazo navideño.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da956cf0da9f8b73",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dc1f52e8101f7d17",
+  "origen": "meta-web"
 }

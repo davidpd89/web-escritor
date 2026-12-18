@@ -4,35 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa detectivesca clásica que prefieren abordar el misterio mediante relatos independientes. Su estructura resulta menos adecuada para quienes buscan una novela extensa centrada en una única investigación.",
+      "texto": "Encaja con lectores de misterio y de relatos que quieren casos de Sherlock Holmes en una edición de 368 páginas. No encaja con quien busca una sola novela larga y continua, porque la ficha lo sitúa también entre los relatos.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos publica esta edición especial conmemorativa en castellano el 17 de marzo de 2026. El volumen reúne 368 páginas encuadernadas en tapa dura, con una presentación orientada también a la conservación en una biblioteca personal.",
+      "texto": "Esta es la edición especial conmemorativa de Penguin Clásicos, en tapa dura y en castellano, con fecha de publicación del 2026-03-17. Se distingue por esa presentación conmemorativa y por reunir el contenido en 368 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "sinopsis_editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura protege las 368 páginas durante las sucesivas consultas y relecturas. Su condición de edición conmemorativa también permite plantearla como regalo o ejemplar de colección, frente a la prioridad de llevar un libro ligero durante los desplazamientos.",
+      "texto": "Solo consta en tapa dura, así que la elección es esa edición de Penguin Clásicos de 368 páginas. La tapa dura conviene si se va a releer o regalar; para leer en el móvil no consta aquí una opción en pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Las memorias de Sherlock Holmes (edición ilustrada): 4 y con El perro de los Baskerville (edición especial en tapa dura) (Ediciones Conmemorativas), ambos de Sir Arthur Conan Doyle. Este volumen se presenta como edición especial conmemorativa, mientras que el primero se anuncia como edición ilustrada.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491056850",
+        "isbn-9788491055389",
+        "isbn-9788491055143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a7ad8b69f5ac6761",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

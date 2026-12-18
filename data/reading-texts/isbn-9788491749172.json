@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic infantil juvenil de fantasía que siguen series con animales, aquí con Enola y los animales extraordinarios nº 01: 1 de Joris Chamblain y Lucile Thibaudier. No encaja con quien busca novela histórica o narrativa sin viñetas, porque su estructura es de cómic.",
+      "texto": "Encaja con público infantil que lee cómic y fantasía, en un volumen de 104 páginas de Joris Chamblain y Lucile Thibaudier. No encaja con quien busca solo texto sin viñetas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 104 páginas de Planeta Cómic aguantan mejor el paso de manos y el regalo; la edición se publicó en tapa dura el 2022-04-06. En Kindle se lleva entero en el móvil y permite ampliar viñetas, útil para leer fuera de casa.",
+      "texto": "En Tapa dura, sus 104 páginas aguantan mejor el uso repetido y el regalo. En Kindle se lleva en una pantalla y se lee sin cargar el álbum.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Los diarios de Cereza 1 - El zoo petrificado, de Joris Chamblain y Aurélie Neyret, por compartir autor y cómic infantil. Se diferencia porque Enola y los animales extraordinarios nº 01: 1 (Cómic infantil juvenil) cuenta con Lucile Thibaudier.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420486291",
+        "isbn-9788419982445"
       ]
     }
   ],

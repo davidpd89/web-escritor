@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piedras y barro: Los desheradados de la tierra de Amable Pillado encaja con quien busca novela histórica larga en castellano. No encaja con quien quiere álbum ilustrado o lectura breve, porque son 672 páginas de relato histórico.",
+      "texto": "Encaja con lectores adultos de novela histórica dispuestos a una lectura larga, porque Piedras y barro: Los desheradados de la tierra suma 672 páginas. No encaja con quien busca una novela breve o contemporánea.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en la edición de El Club de la Niebla. Con 672 páginas, la tapa blanda aligera el peso para lectura prolongada y permite marcar páginas y transportarlo sin tapa rígida.",
+      "texto": "Piedras y barro: Los desheradados de la tierra, de Amable Pillado, se ofrece solo en tapa blanda. Con 672 páginas, la cubierta flexible ayuda a abrir el volumen, pero sigue siendo un libro grueso para leer apoyado en casa más que para llevar a diario. Sin edición digital, no hay forma de aligerar ese peso ni de seguirlo en el móvil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1898-El padre ausente, cuyo título fija un año, Piedras y barro: Los desheradados de la tierra pone el acento en los desheradados de la tierra. Ambos miran al pasado, pero uno se anuncia por fecha y el otro por sus protagonistas sociales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],

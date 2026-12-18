@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ondas de shock: 40 (Gigamesh Omnium) encaja con lectores que buscan terror en el ámbito del cómic y la novela gráfica. Es una edición en castellano de 272 páginas, alejada por su clasificación temática de las lecturas centradas exclusivamente en el realismo cotidiano o la divulgación.",
+      "texto": "Encaja con quien busca relatos de terror de Richard Matheson en 272 páginas, en la edición de Ediciones Gigamesh de 2022-01-19. Al ser relatos, permite leer piezas sueltas y parar entre una y otra, frente a quien busca seguir una sola trama. No encaja con quien prefiere una novela única y larga o una historia sin terror.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ondas de shock: 40 (Gigamesh Omnium) es de tapa blanda y pertenece a la colección de bolsillo de Ediciones Gigamesh. Con 272 páginas, puede transportarse como libro físico sin recurrir a un dispositivo de lectura; la encuadernación flexible también permite guardarlo en espacios reducidos.",
+      "texto": "Solo consta en tapa blanda, como libro de bolsillo de Ediciones Gigamesh publicado el 2022-01-19, con 272 páginas en castellano. Ese formato facilita llevar los relatos de terror de Richard Matheson y leer en papel fuera de casa sin un volumen rígido. Quien prefiera Kindle o audiolibro no los tiene entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Shock 3: 38, de Richard Matheson y Alejo Cuervo Rieger, por compartir a Richard Matheson. Se diferencia en que este título se firma solo con Richard Matheson, mientras que en aquel figura también Alejo Cuervo Rieger.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418701023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "179d85e8d1ee7dad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9f53cb7cfc5a6be7",
+  "origen": "meta-web"
 }

@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción en castellano y sigue a Anyuli González Oliver en Zona Restringida / Restricted Area. No encaja con quien evita las distopías o espera un manual técnico, porque la edición de Editorial Planeta se presenta como ficción especulativa de 288 páginas.",
+      "texto": "Encaja con lectores de ciencia ficción que buscan una novela de 288 páginas de Anyuli González Oliver. No encaja con quien busca un relato breve ni con quien evita el género, porque la edición se presenta dentro de la ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 288 páginas, resulta cómodo para lectura seguida y para préstamo. Al estar disponible solo en ese formato, no hay opción Kindle para llevarlo entero en el móvil ni audiolibro para escucha.",
+      "texto": "Zona Restringida / Restricted Area, de Anyuli González Oliver, se ofrece en tapa blanda en la edición en castellano de Editorial Planeta, con publicación el 24 de agosto de 2027. Con 288 páginas, ese formato resulta práctico para leer esta novela de ciencia ficción en trayectos o fuera de casa sin cargar un tomo rígido; quien prefiera leer en pantalla o escuchar el texto tendrá que valorar si le compensa pasarse al papel.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984, de George Orwell, por compartir el terreno de la ciencia ficción en el catálogo. Se diferencia en autoría y extensión de lectura: Zona Restringida / Restricted Area es de Anyuli González Oliver y tiene 288 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],

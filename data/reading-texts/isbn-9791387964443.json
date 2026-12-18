@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa literaria interesados en experiencias individuales y relatos cuyo título delimita un periodo concreto de la vida de un personaje. Su planteamiento se aleja de las lecturas buscadas principalmente por sus elementos fantásticos o de aventura.",
+      "texto": "Encaja con lectores atraídos por la narrativa en castellano firmada por Stefan Zweig en el sello Editorial Acantilado. No encaja con quien busque fantasía, ciencia ficción o manuales técnicos.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "idioma",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura se ajusta a quienes desean conservar el ejemplar o regalarlo, mientras que la tapa blanda facilita su transporte. Kindle permite leer la obra en dispositivos compatibles y ajustar el tamaño de letra. El audiolibro ofrece una alternativa para escuchar el texto durante desplazamientos o tareas cotidianas.",
+      "texto": "Tapa dura y tapa blanda cubren la lectura física, con la tapa dura más indicada para conservar o regalar y la blanda para el uso diario. Kindle permite llevarlo en lector o móvil, y el audiolibro sirve para escuchar en desplazamientos.",
       "evidencias": [
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Carta de una desconocida, de Stefan Zweig, y con Novela de ajedrez (Clásicos), de Stefan Zweig, por lo que mantiene el mismo pulso literario del autor. La diferencia para quien lee radica en el enfoque concreto de cada pieza frente a Veinticuatro horas en la vida de una mujer.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408331704",
+        "isbn-9791387833527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2ae3f1b9dd5facf1",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,51 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el ensayo filosófico y el pensamiento absurdista de Albert Camus. Su naturaleza reflexiva se distancia de las expectativas de quienes buscan una narración de ficción centrada en personajes y acontecimientos.",
+      "texto": "Encaja con quien busca ensayo y filosofía de Albert Camus en castellano, con 152 páginas y título El mito de Sísifo. Es no ficción adulta breve, para leer despacio y volver a pasajes. No encaja con quien busca una novela, lectura infantil o consejos prácticos.",
       "evidencias": [
-        "autores",
         "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta una edición especial en tapa dura, publicada el 17 de marzo de 2026. Sus 152 páginas en castellano reúnen el ensayo filosófico en una presentación conmemorativa de cubierta rígida.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una cubierta rígida que protege las 152 páginas del volumen durante su conservación y relectura. Su extensión contenida y su condición de edición especial permiten destinar el ejemplar tanto a una biblioteca personal como a un regalo.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El mito de Sísifo (Contemporánea | Narrativa) ofrece el mismo título de Albert Camus en otra presentación editorial. La diferencia identificable de esta edición especial reside en su encuadernación en tapa dura y su carácter conmemorativo, aspectos relevantes para quienes buscan conservar o regalar la obra.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición se distingue por ser edición especial en tapa dura, dentro de Best Seller | Ediciones Conmemorativas. Es edición de Penguin Bolsillo, con 152 páginas y publicación editorial de 2026-03-17. Frente a un bolsillo, apunta a conservar y regalar.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa dura, en la edición especial de Penguin Bolsillo de 152 páginas en castellano de El mito de Sísifo. Al tratarse de ensayo y filosofía de Albert Camus, la tapa dura conviene para releer, volver a pasajes y conservarlo en la estantería o regalarlo. No consta en Kindle, así que no es la opción para leerlo en el móvil en trayectos. Es un volumen breve pero pensado más para casa y consulta repetida que para llevarlo a diario sin cuidado.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con El hombre rebelde (Contemporánea | Narrativa), de Albert Camus, por compartir autor. Se diferencia porque este es El mito de Sísifo (edición especial en tapa dura) (edición especial) (Best Seller | Ediciones Conmemorativas).",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "formato_edicion",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466356145"
+        "isbn-9788466356169"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2a382a2beee7df53",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

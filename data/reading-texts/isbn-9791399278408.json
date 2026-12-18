@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piensa en lector de cómic y novela gráfica que busque Naturaleza barata: Episodios de renuncia y parsimonia, con 256 páginas y firma de Jason W. Moore, Xavier Soares de Almeida, Garikoitz Fraga Angoitia. No encaja con quien quiera solo relato en prosa, porque el libro combina viñeta y episodios breves y no prosa continua.",
+      "texto": "Encaja con lectores adultos de cómic y novela gráfica y de relatos, de Jason W. Moore, Xavier Soares de Almeida, Garikoitz Fraga Angoitia. Sus 256 páginas no encajan con quien busque un álbum breve.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 256 páginas que dan espacio a la lectura visual de Naturaleza barata: Episodios de renuncia y parsimonia. El formato blando de Belleza Infinita se abre bien en mesa y se transporta sin peso extra.",
+      "texto": "Solo consta en tapa blanda, manejable pese a sus 256 páginas de Jason W. Moore, Xavier Soares de Almeida, Garikoitz Fraga Angoitia. La cubierta flexible aligera un volumen de cómic y novela gráfica y relatos, pero el lomo sufre si se abre del todo. Guardarlo en vertical y sin peso encima ayuda a conservarlo para releer episodios sueltos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Animales domésticos, de Bianca Bagnarelli, también en cómic y novela gráfica. Naturaleza barata: Episodios de renuncia y parsimonia se diferencia por su autoría compartida de Jason W. Moore, Xavier Soares de Almeida, Garikoitz Fraga Angoitia y por anunciar episodios en el subtítulo. Sus 256 páginas también lo alejan de una lectura gráfica breve.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419981233"
       ]
     }
   ],

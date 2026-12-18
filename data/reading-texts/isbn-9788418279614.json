@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de cómic con fantasía y ciencia ficción y de historias de animales mutantes. No encaja con quien busca novela juvenil extensa sin ilustración, porque son 128 páginas en tapa blanda.",
+      "texto": "Encaja con lectores infantiles que buscan cómic de aventuras y ciencia ficción de Artur Laperla, con 128 páginas y cobayas mutantes en el título. Es lectura gráfica para avanzar con dibujo, no novela solo en texto. No encaja con quien busca narrativa adulta extensa.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 128 páginas de 4 cobayas mutantes. La bestia de las profundidades: (4 guinea pigs. The beast of the deep - Spanish Edition) (HARPERKIDS). Ese formato ligero de Harperkids facilita llevarlo en mochila y manejarlo para lectura autónoma.",
+      "texto": "Solo consta en tapa blanda, con 128 páginas. Es manejable para manos pequeñas y para llevarlo en la mochila.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Mínor el Brutolote nº 01. La maldición de Bahlfagor: 1 (Cómic infantil juvenil), de Artur Laperla, Gabriel Corbera, comparte autoría de Artur Laperla y tono de cómic infantil juvenil. Con Superpatata 10 - Viaje a la Edad Media (nueva edición), de Artur Laperla, también de Artur Laperla, coincide en humor y fantasía y cambia de protagonistas.",
+      "texto": "Se puede comparar con Superpatata 10 - Viaje a la Edad Media (nueva edición), de Artur Laperla, por compartir autor. Se diferencia porque este trata de cobayas mutantes según su título.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411409377",
         "isbn-9788448874926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01e8127a5554ce3c",
+  "fuente_hash": "1bd7c623bbfcb968",
   "origen": "meta-web"
 }

@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción en castellano, con una novela de 240 páginas de Sara García Rizzotto. No encaja con quien espera un ensayo académico o un libro de relatos exclusivamente, aunque la editorial la ubique también ahí.",
+      "texto": "Encaja con lectores de ciencia ficción abiertos a que la editorial lo sitúe también entre ensayo y relatos. Firmado por Sara García Rizzotto, suma 240 páginas, una extensión media para leer en varias sesiones. No encaja con quien busque solo narrativa realista o una novela muy larga de género.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 240 páginas, un tamaño cómodo para lectura seguida y para anotar. La edición de LiterUp Ediciones en tapa blanda facilita llevarlo y prestarlo sin volumen excesivo.",
+      "texto": "Solo consta en tapa blanda en la edición de LiterUp Ediciones. Sus 240 páginas se llevan bien a diario y permiten marcar páginas en papel sin depender de pantalla. Si se busca leer en el móvil, esta ficha no ofrece esa alternativa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 1984, de George Orwell, dentro del mismo terreno de ciencia ficción del catálogo. Se diferencia en autoría, aquí Sara García Rizzotto, y frente a 2.350, ¡El año del contacto!, de Carlos García Barbé, el título pone el acento en los recuerdos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],

@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Sergio V. Jodar y busca un ensayo sobre fútbol centrado en la segunda estrella de España que propone El mundial de todos: Anticrónicas de la segunda estrella de España (Fútbol). No encaja con quien no lee sobre deporte o espera manual técnico o anuario estadístico.",
+      "texto": "Encaja con lectores de ensayo sobre fútbol interesados en anticrónicas de la segunda estrella de España. Quien busque ficción o datos sin crónica encontrará otro tono en sus 184 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo hay tapa blanda para El mundial de todos: Anticrónicas de la segunda estrella de España (Fútbol). Con 184 páginas, la edición de Libros de Ruta de Sergio V. Jodar se lee en un fin de semana y cabe en mochila para llevar al bar o al campo. Al ser tapa blanda, permite subrayar anticrónicas y doblar esquina sin miedo a estropear lomo de coleccionista.",
+      "texto": "En tapa blanda, El mundial de todos se presta a leer las anticrónicas por entregas, con 184 páginas en un ejemplar cómodo de transportar. El papel permite volver a una crónica concreta y marcarla sin depender del móvil. Es el único formato disponible, sin tapa dura para conservar ni edición digital.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Antropología del fútbol: La cara oculta del jugador: 18 comparte el fútbol como objeto de reflexión. Se diferencia en el ángulo, aquí anticrónicas de un mundial frente a la cara oculta del jugador.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410043275"
       ]
     }
   ],

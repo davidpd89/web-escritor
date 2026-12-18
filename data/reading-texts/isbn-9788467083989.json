@@ -3,30 +3,42 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 192 páginas de Editorial Espasa aguantan mejor la relectura y el regalo. En Kindle, ese mismo contenido se lleva entero en el móvil y facilita la consulta rápida.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de política y actualidad interesados en la concordia, en un libro de 192 páginas de Adolfo Suárez Illana. Quien busque ficción o un análisis técnico extenso encontrará una obra breve y temática.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La concordia es posible, de Adolfo Suárez Illana, en tapa dura de Editorial Espasa, es un volumen de 192 páginas de política y actualidad que se conserva bien y se presta a regalo. El Kindle permite leerlo en el móvil en pausas cortas y buscar una frase sin hojear. Quien subraye o lo deje en la estantería sacará más partido a la tapa dura.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, comparte el foco en poder y política desde el testimonio personal. Con A la sombra del Estado, de Luis de la Corte Ibáñez, coincide en el análisis de dinámicas de poder, pero se diferencia en autoría y en ámbito geográfico.",
+      "texto": "99 fraudes: Así nos engañan, de Rubén Sánchez, también trata asuntos públicos, pero desde los fraudes. La concordia es posible, de Adolfo Suárez Illana, pone el acento en la concordia.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9782315023707",
-        "isbn-9788434441057"
+        "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78cb7399e521027c",
+  "fuente_hash": "42779dfebba9366a",
   "origen": "meta-web"
 }

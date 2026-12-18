@@ -4,50 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flush (edición ilustrada): Biografía de un perro (Lumen Gráfica) se dirige a lectores de narrativa literaria interesados en una biografía protagonizada por un animal y acompañada de ilustraciones. No responde al formato de un manual sobre perros ni al de una biografía documental de una persona real.",
+      "texto": "Encaja con lectores de literatura clásica interesados en historias centradas en animales y en ediciones ilustradas. Su planteamiento se aleja de los manuales sobre el cuidado de perros y de las guías prácticas sobre animales domésticos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Lumen se distingue por su presentación ilustrada, anunciada expresamente en el título, y por su encuadernación en tapa dura. Reúne 168 páginas en castellano y está firmada por Virginia Woolf e Iratxe López de Munáin, dentro de la colección Lumen Gráfica.",
+      "texto": "Esta edición ilustrada de Lumen reúne 168 páginas encuadernadas en tapa dura. La edición está firmada por Virginia Woolf e Iratxe López de Munáin y presenta el texto en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
+        "formato_edicion",
+        "autores",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición ilustrada de 168 páginas. Su encuadernación rígida permite conservar el volumen como libro físico de consulta y regalo, mientras que las ilustraciones se contemplan directamente en las páginas impresas.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar esta edición ilustrada o destinarla a regalo. Sus 168 páginas permiten reunir texto e ilustraciones en un volumen de extensión moderada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Flush (FICCIÓN) comparte con Flush (edición ilustrada): Biografía de un perro (Lumen Gráfica) el nombre de la obra y la autoría de Virginia Woolf; la segunda se identifica expresamente como edición ilustrada. Al faro: Nueva traducción al español: 82 (Clásicos en español) también pertenece a Virginia Woolf, pero presenta otra obra y destaca su nueva traducción en lugar del componente gráfico.",
+      "texto": "Comparte autoría con Flush (FICCIÓN), que también presenta la historia de Flush, mientras que este volumen se distingue por su edición ilustrada. La señora Dalloway (edición especial limitada con cantos tintados) comparte la firma de Virginia Woolf, pero centra su atención en una jornada de la vida de una mujer.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781836472568",
-        "isbn-9788419990921"
+        "isbn-9788419990921",
+        "isbn-9788491057031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a669dd86d5b3efb1",
+  "fuente_hash": "74d691d0dc2b28d1",
   "origen": "chatgpt-web"
 }

@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en el debate sobre inmigración, cualificación profesional y sostenibilidad del estado de bienestar. Encaja con quienes desean conocer una posición concreta sobre política migratoria, más que con quienes buscan una introducción neutral al fenómeno de las migraciones.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Eduardo Arriero examina la relación entre política migratoria, cualificación de los inmigrantes y mantenimiento del estado de bienestar. El ensayo parte de la tesis del autor de que determinadas características de los flujos migratorios pueden comprometer dicho sistema, desde una perspectiva económica y política.",
+      "texto": "Encaja con lectores adultos interesados en inmigración, cualificación laboral y estado de bienestar. Quien busque ficción o un texto neutral sin tesis marcada encontrará aquí una postura explícita desde el título de Eduardo Arriero.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,17 +12,38 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 192 páginas y permite trabajar sobre los argumentos del ensayo mediante subrayados y anotaciones manuscritas. La edición Kindle facilita la lectura durante desplazamientos, el ajuste del tamaño de letra y la recuperación de pasajes mediante búsquedas de texto.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda por qué una inmigración desordenada, masiva y de baja cualificación pondría en riesgo el estado de bienestar. El enfoque parte de defender la inmigración cualificada, como indica el propio título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Deusto en tapa blanda tiene 192 páginas, un grosor cómodo para leer en transporte y subrayar argumentos de Eduardo Arriero. En Kindle el mismo texto se lleva en el móvil, útil para buscar términos como inmigración o estado de bienestar y retomar la lectura sin el ejemplar. Para regalar o prestar, el papel deja ver de inmediato el título completo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 99 fraudes: Así nos engañan por tratar un asunto público desde una denuncia concreta. Se diferencia de A toda máquina: China y la gran carrera por el futuro, centrado en China, mientras este se centra en inmigración y estado de bienestar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929818",
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8f20cdf8fe4676b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c33f1a97c42ba77d",
+  "origen": "meta-web"
 }

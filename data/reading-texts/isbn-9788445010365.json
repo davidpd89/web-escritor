@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Las Hijas de Tara (Ciencia Ficción), de Laura Laura Gallego, dentro de fantasía, ciencia ficción y aventuras. La editorial la sitúa en Juvenil; no encaja con quien evita ese tramo y prefiere narrativa adulta contemporánea.",
+      "texto": "Encaja con lectores juveniles de fantasía, aventuras y ciencia ficción de Laura Laura Gallego. No encaja con quien busque narrativa realista, porque Las Hijas de Tara (Ciencia Ficción) suma 320 páginas de ese registro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 320 páginas en libro de bolsillo de Booket. Ese formato facilita llevarlo y guardarlo como edición de bolsillo para lectura seguida.",
+      "texto": "En tapa blanda, Las Hijas de Tara (Ciencia Ficción) se ofrece como libro de bolsillo de Booket con 320 páginas para llevar en mochila. El ejemplar físico facilita prestarlo a otro lector juvenil o guardarlo tras la lectura. Quien lo quiera en móvil no tiene esa opción entre los formatos ofrecidos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "edicion",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., por la fantasía juvenil que sugieren ambos títulos. Se diferencia de Crónicas de un viaje por la Atlántida, de Héctor Belmar Garrido, por autoría y por la marca de ciencia ficción de Las Hijas de Tara (Ciencia Ficción).",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781953540522",
+        "isbn-9791388449482"
       ]
     }
   ],

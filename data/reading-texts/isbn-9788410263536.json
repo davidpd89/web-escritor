@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410263536",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la arquitectura tradicional, el patrimonio construido y las relaciones entre cultura y territorio. Su atención al noroeste ibérico responde a una búsqueda de conocimiento cultural e histórico más que al interés por aprender técnicas de construcción o decoración contemporánea.",
+      "texto": "Encaja con quien estudia arquitectura vernácula y su relación con la cultura en el noroeste ibérico. No encaja con quien busque ficción o una introducción general sin enfoque académico.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 198 páginas, una extensión manejable tanto para la lectura continuada como para la consulta temática. Su presentación física facilita incorporar anotaciones durante el estudio del patrimonio arquitectónico y recuperar después los pasajes señalados.",
+      "texto": "En tapa blanda, con 198 páginas, se consulta y se transporta con facilidad para trabajo de estudio. Ese formato facilita llevarlo a clase o a una biblioteca sin cargar una edición rígida.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Esas cosas en mi vida: Prácticas, significados y representaciones en torno a los objetos cotidianos (Miscelánea), cercano por el enfoque cultural. Se diferencia porque este título se centra en la arquitectura vernácula.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788497445047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae095d41d0eb3a9d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "15e4a47893076f28",
+  "origen": "meta-web"
 }

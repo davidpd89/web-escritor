@@ -4,41 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde duermen las sombras encaja con lectores que buscan relaciones románticas condicionadas por maldiciones y poderes sobrenaturales. Se aleja de los gustos de quienes prefieren historias sentimentales realistas, sin magia ni desplazamientos entre dimensiones.",
+      "texto": "Encaja con lectores desde los 14 años que buscan romance con magia secreta y cruce de dimensiones. No encaja con quien prefiera fantasía sin romance o sin maldiciones ligadas a las sombras.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada comienza a los 14 años. La historia aborda una relación amorosa amenazada por una maldición, con elementos sobrenaturales que pueden inquietar a lectores sensibles a las situaciones de peligro mágico.",
+      "texto": "Está recomendado a partir de 14 años, con 368 páginas de Fantasía, Romantasy y Romance juvenil. Kaylin Aelis puede cruzar dimensiones donde la magia sobrevive en secreto. Frente a ella hay un personaje marcado por una maldición ligada a las sombras, al que ella podría salvar.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una novela de fantasía romántica ambientada en un entorno contemporáneo donde la magia permanece oculta. La capacidad de atravesar dimensiones y la existencia de una maldición vinculan el conflicto sobrenatural con el desarrollo de la relación amorosa.",
-      "evidencias": [
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Andrea Ornos plantea un romantasy contemporáneo en el que el amor cruza dimensiones y se enfrenta a las sombras. Kaylin Aelis posee un don único para pasar entre dimensiones en un mundo de magia secreta. La otra parte del conflicto es una maldición que condena a alguien a las sombras.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas reúne 368 páginas en una edición física que permite colocar marcadores y conservar el ejemplar en la biblioteca personal. Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra.",
+      "texto": "En tapa blanda, sus 368 páginas resultan manejables para llevar en la mochila. En Kindle se lee en el móvil sin añadir peso.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con A una traición de perdernos, de Lidia Castillo, por su proximidad en el catálogo de fantasía romántica. Donde duermen las sombras se distingue por el cruce de dimensiones de Kaylin Aelis y la maldición de las sombras.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3de4ae349ab5aeb2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

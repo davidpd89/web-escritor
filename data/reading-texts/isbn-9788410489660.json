@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De princesa a caballero (Sin límites), de Cait Jacobs, encaja con lectores que buscan fantasía combinada con romance y aventuras. Su clasificación como romantasy señala esa mezcla de intereses narrativos. Quien prefiera narrativa contemporánea sin elementos fantásticos encontrará aquí una orientación de género distinta.",
+      "texto": "Encaja con público juvenil que lee fantasía y romance y acepta una novela larga de 488 páginas de Cait Jacobs. Alfaguara la publica en castellano dentro de Sin límites. No encaja con quien busque lectura infantil breve, realismo contemporáneo o un libro para terminar en una tarde.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De princesa a caballero (Sin límites) tiene una edición en tapa blanda de 488 páginas, publicada por Alfaguara. La cubierta flexible facilita sujetar el volumen durante sesiones prolongadas, aunque sus páginas requieren cierto espacio en el bolso o la mochila. El texto está editado en castellano.",
+      "texto": "Viene en tapa blanda, lo que aligera una novela de 488 páginas para llevar en mochila. Se dobla mejor en lectura en transporte que una tapa dura del mismo grosor. Para colección o regalo con presencia, la cubierta flexible resulta más sencilla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Adversaria del villano, de Hannah Nicole Maehrer, De princesa a caballero (Sin límites) lleva la firma de Cait Jacobs. Son 488 páginas en tapa blanda de Alfaguara. La comparación sirve si se duda entre dos fantasías con romance y se valora la extensión antes de empezar.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fc78547adf95af1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7b9aaa8cb3ddcb2d",
+  "origen": "meta-web"
 }

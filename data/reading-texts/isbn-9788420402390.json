@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía y narrativa contemporánea que siguen a Agustín Fernández Mallo y su título Yo siempre regreso a los pezones y al punto 7 del Tractatus (Hispánica). No encaja con quien busca manual o novela histórica extensa, porque son 128 páginas de poesía.",
+      "texto": "Encaja con quien lee poesía de Agustín Fernández Mallo en un volumen de 128 páginas con un título extenso y referencial. No encaja con quien busca una novela seguida o poesía infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo Tapa blanda, con 128 páginas en edición de Alfaguara. Esa brevedad se lleva bien con la tapa blanda para lectura en trayectos y relectura por fragmentos.",
+      "texto": "Yo siempre regreso a los pezones y al punto 7 del Tractatus (Hispánica), de Agustín Fernández Mallo, se ofrece en tapa blanda de Alfaguara. Con 128 páginas, el papel facilita marcar poemas, volver a una página concreta y leerlo a ratos sin cargar un volumen grueso. La cubierta flexible encaja con ese uso de consulta frecuente, aunque se marca antes si viaja suelto en la mochila.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ya nadie se llamará como yo + Poesía reunida (1998-2012) (Los Tres Mundos), también de Agustín Fernández Mallo, por compartir autoría poética. Se diferencia en el alcance anunciado: aquel título se presenta como poesía reunida y este es un libro concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432225086"
       ]
     }
   ],

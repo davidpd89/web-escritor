@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores adultos que siguen a José Manuel Ruiz Lorenzo y quieren leer sobre luz, alimentos y funcionamiento del cuerpo en 304 páginas. No encaja con quien busca solo ficción, porque la editorial lo incluye en autoayuda y el libro plantea la pérdida de hábitos biológicos.",
+      "texto": "Se dirige a adultos interesados en revisar sus hábitos cotidianos desde una perspectiva crítica con el estilo de vida moderno. Aborda la alimentación, la exposición a la luz, el ejercicio y la salud hormonal, por lo que su planteamiento excede el de un recetario o un programa exclusivamente deportivo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda con solapas, sus 304 páginas aguantan subrayado y relectura; edición de Grijalbo. En Kindle se lleva entero en el móvil y en audiolibro permite escuchar mientras camina.",
+      "texto": "La tapa blanda con solapas contiene 304 páginas y facilita las anotaciones y la consulta de pasajes sobre hábitos cotidianos. Kindle permite acceder al texto desde dispositivos compatibles y ajustar el tamaño de letra. El audiolibro ofrece una alternativa para escuchar su planteamiento sobre bienestar durante paseos o desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Resistencia biológica y El mito de la normalidad: Trauma, enfermedad y sanación en una cultura tóxica examinan la influencia de la sociedad sobre la salud. José Manuel Ruiz Lorenzo aborda los hábitos alimentarios, la exposición a la luz y la autonomía en las decisiones sobre el bienestar. Gabor Maté estudia la relación entre el trauma, la enfermedad y el entorno cultural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388001314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3364ce1cbc907866",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

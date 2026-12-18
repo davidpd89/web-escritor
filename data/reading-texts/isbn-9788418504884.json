@@ -1,32 +1,44 @@
 {
   "id": "isbn-9788418504884",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Papel de arroz: 33 (Candaya Poesía), de Bernardita Maldonado, se dirige a lectores interesados en poesía escrita en castellano. Su extensión de 126 páginas responde a una lectura de poesía en formato breve, distinta de la que busca quien prefiere narrativa extensa o libros de ensayo.",
+      "texto": "Papel de arroz: 33, de Bernardita Maldonado, es poesía en 126 páginas. Quien busca un poemario de extensión media encaja; quien espera cien poemas numerados o varios poetas a la vez tiene alternativas cercanas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Papel de arroz: 33 (Candaya Poesía) está publicado en tapa blanda por Candaya y reúne 126 páginas. Esta presentación permite llevar el volumen en papel, consultar sus páginas y volver a determinados textos sin depender de un dispositivo electrónico.",
+      "texto": "Bernardita Maldonado publica en Candaya 126 páginas de poesía en tapa blanda. Es una extensión media para leer en papel con pausas, marcar poemas y volver a ellos sin que el libro resulte voluminoso. Al no haber formato digital entre los disponibles, la lectura queda ligada al ejemplar físico.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte poesía pero anuncia cien poemas, frente al 33 de Papel de arroz: 33. 12 sones para 12 poetas, de Anthony Geist y Paco Díez, reparte la autoría entre varios nombres.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31f44a993036a1f4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e561ece32fb40628",
+  "origen": "meta-web"
 }

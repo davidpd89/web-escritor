@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788467909517",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien busca cómic y novela gráfica en castellano en formato corto. Nom 56 donde la tierra arde, de Giuseppe Galeani, tiene 128 páginas en tapa dura y se incluye en biografías y memorias; quien no quiera cómic de no ficción o prefiera texto sin imágenes no encajará.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición es tapa dura de Norma Editorial con 128 páginas. La cubierta rígida protege mejor el dibujo y aguanta relecturas. Funciona bien como ejemplar de colección y regalo.",
+      "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 200 de psa, de Javier Marquina, Vicente Benavent, que según su descripción cuenta en primera persona el declive por enfermedad de próstata, Nom 56 donde la tierra arde, de Giuseppe Galeani, aborda materia biográfica en cómic. Uno es testimonio en prosa y el otro es novela gráfica de 128 páginas, con distinto tono y público por el uso de la imagen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788467985665"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "eeb57872ecea7767",
+  "origen": "meta-web"
+}

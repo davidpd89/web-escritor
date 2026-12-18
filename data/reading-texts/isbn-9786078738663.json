@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias vinculadas a arte y diseño, en un volumen de 300 páginas en castellano. No encaja con quien quiere ficción o un relato breve, porque Diego el rojo, de Guadalupe Rivera Marín, se centra en una vida real contada desde Editorial Atrament.",
+      "texto": "Diego el rojo encaja con quien busca biografías y memorias vinculadas también al arte y diseño. Guadalupe Rivera Marín firma una obra de 300 páginas, por lo que no encaja con quien prefiera ficción breve o lectura infantil.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "idioma",
         "titulo",
         "autores",
-        "editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en la edición de Editorial Atrament en castellano, con 300 páginas y publicación del 2026-09-03. Para Diego el rojo, de Guadalupe Rivera Marín, ese formato da superficie para notas al margen y marcadores sobre biografías y memorias y arte y diseño. Resulta más manejable que un volumen de referencia grande para consulta prolongada.",
+      "texto": "Tapa blanda es el formato disponible para Diego el rojo, de Guadalupe Rivera Marín, así que la elección es leerlo en papel. Sus 300 páginas forman un volumen intermedio para biografías y memorias y arte y diseño, cómodo para llevar en una bolsa y para prestar. Quien prefiera leer en el móvil tendrá que asumir ese ejemplar físico como única opción.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un río dos riveras comparte autoría con Diego el rojo, porque ambos son de Guadalupe Rivera Marín. La diferencia está en el título y el enfoque que anuncia cada uno, mientras que 10 lecciones en mi vida: Lo que de verdad importa cambia de autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786078738670",
+        "isbn-9791370092962"
       ]
     }
   ],

@@ -4,31 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige especialmente a investigadores de ciencias sociales y humanidades interesados en la ética profesional. También encaja con quienes desean comprender las presiones del ámbito universitario, pero no con quienes buscan instrucciones técnicas para redactar artículos científicos.",
+      "texto": "Resulta pertinente para investigadores en ciencias sociales y humanas y para quienes reflexionan sobre la ética en la actividad académica. Ramón Andrés Feenstra plantea 144 páginas con un recorrido narrativo sobre decisiones cotidianas en la universidad. Quienes busquen un tratado sistemático sin trama o una guía de pasos cerrados para publicar no hallarán ese formato.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina los conflictos éticos relacionados con la firma de artículos, la evaluación científica, las métricas académicas y las jerarquías universitarias. Utiliza las experiencias ficticias de un investigador durante una semana para plantear decisiones profesionales que admiten distintas interpretaciones morales.",
+      "texto": "Expone las tensiones morales de hacer ciencia a diario siguiendo la rutina ficticia de un investigador durante una semana. Pone el foco en la autoría, los procesos de publicación, la revisión entre pares, el peso de las métricas y las jerarquías universitarias. Su enfoque cruza ensayo y filosofía en castellano, editado por Editorial Universidad de Granada.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "idioma",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 144 páginas y permite consultar el ensayo durante desplazamientos o jornadas de trabajo. Su presentación en papel facilita el subrayado de argumentos y la anotación de cuestiones para debatir en el entorno académico.",
+      "texto": "Está disponible en tapa blanda, con 144 páginas publicadas por Editorial Universidad de Granada. Su extensión breve y su encuadernación permiten leerlo de una tirada o consultarlo en el escritorio. No figuran opciones en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes comparte el marco filosófico, aunque aquí el eje es la ética en la práctica científica. Con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte coincide el gusto por el ensayo de ideas, pero este título se centra en la vida universitaria.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f05b37839d314870",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan una novela en castellano de 424 páginas de Ana G. Herráez. No encaja con quien espera ensayo histórico breve o infantil, por extensión y por enfoque narrativo.",
+      "texto": "Donde habita tu reflejo, de Ana G. Herráez, pertenece a la novela histórica y cuenta con 424 páginas. Su clasificación la sitúa entre las lecturas de ficción vinculadas a la historia, frente a los ensayos que estudian directamente acontecimientos del pasado. Encaja con adultos que buscan narrativa histórica, pero no con quienes necesitan una obra académica de consulta.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en tapa blanda y Kindle. La tapa blanda de Editorial Espasa con 424 páginas es manejable para una lectura larga; en Kindle las 424 páginas se llevan en el móvil y facilita la búsqueda de nombres y fechas.",
+      "texto": "Las 424 páginas de Donde habita tu reflejo están disponibles en tapa blanda y Kindle. La edición física de Editorial Espasa permite conservar la novela en papel, mientras el formato digital facilita llevarla en el móvil o en un lector electrónico. Para una lectura prolongada fuera de casa, Kindle evita transportar el volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1898-El padre ausente y Donde habita tu reflejo pueden compararse desde su relación con la narrativa de trasfondo histórico. El título de Alfonso De Sas incorpora una referencia temporal concreta, 1898, mientras la obra de Ana G. Herráez está clasificada como novela histórica sin identificar una época en su título. Esta diferencia importa a quien elige sus lecturas por el periodo histórico anunciado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "909e52d37b1fd966",
-  "origen": "meta-web"
+  "fuente_hash": "428116efbb60f04d",
+  "origen": "copilot-web"
 }

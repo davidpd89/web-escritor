@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca diez historias cortas de terror reunidas en un solo tomo de 288 páginas. No encaja con quien evita lo macabro o quiere novela larga de un solo autor, porque son diez voces distintas.",
+      "texto": "Encaja con quien busca diez relatos macabros y prefiere leer terror en piezas separadas, con varias firmas reunidas en 288 páginas. Noches oscuras: Diez relatos macabros permite parar entre relato y relato sin seguir una única trama larga. No encaja con quien evite lo macabro, busque una novela continua o prefiera un solo autor durante todo el libro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 288 páginas, cómodo para leer un relato por noche y compartir. Al ser antología de Umbriel, permite saltar entre Belén Martínez, Tiffany Calligaris y el resto sin perder el hilo.",
+      "texto": "La tapa blanda de Umbriel facilita llevar las 288 páginas y leer un relato cada vez, en casa o en un trayecto. Al ser una antología, el ejemplar en papel ayuda a volver a un relato concreto y a marcar dónde se dejó cada pieza. Para quien lee de noche a ratos cortos, ese manejo por relatos pesa más que tenerlo en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "autores"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Ilusiones que matan (Umbriel narrativa), de Tiffany Calligaris, comparte autora y sello, pero aquel es novela y este es antología de diez relatos. Con Lockdust II, de Álvaro Paris, comparte autor y tono oscuro, pero cambia la estructura coral por una obra de autor único.",
+      "texto": "Ilusiones que matan, de Tiffany Calligaris, comparte una autora con esta antología y un título de amenaza. Espíritu salvaje, de Adriana Criado, también comparte autoría, pero su título no anuncia relatos macabros.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387749149",
-        "isbn-9788412967203"
+        "isbn-9791388001369",
+        "isbn-9791387749149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1faa2a26fa82f503",
+  "fuente_hash": "b89fbd3c06f56152",
   "origen": "meta-web"
 }

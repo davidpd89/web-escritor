@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Detectives de barrio 2 - ¿Quién ha mangado el Quijote? (Montena), de Isaac Palmiola, encaja con quien quiere misterio y aventuras en clave infantil y juvenil con casos cortos. No encaja con quien busca intriga adulta o novelas largas, porque consta de 128 páginas.",
+      "texto": "Aventuras y misterio marcan Detectives de barrio 2 - ¿Quién ha mangado el Quijote?, de Isaac Palmiola, un título infantil de 128 páginas. No resulta adecuado para quien busque tramas complejas para adultos o lecturas de larga duración. Montena lo publicó en castellano el 2026-09-03.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 128 páginas de la edición de Montena en castellano resisten mejor el trote de la mochila y el préstamo; en Kindle se lleva entero en el móvil para leer por el barrio. Para colección a la vista, la tapa dura conserva mejor el lomo.",
+      "texto": "Entre tapa dura y Kindle, sus 128 páginas se adaptan a dos rutinas de lectura. La tapa dura de Montena soporta mejor el préstamo o la estantería infantil; Kindle ofrece acceso inmediato en dispositivos compatibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Detectives de barrio 1 - ¿Quién es el loro Culo? (Montena) comparte serie, autor y tono de misterio barrial, pero cada entrega cambia de caso. Frente a El detective Sopapo y tú 1. El caso del cuadro misterioso, también de Isaac Palmiola, el primero es narrativo y el segundo propone participación directa del lector.",
+      "texto": "Enlaza directamente con Detectives de barrio 1 - ¿Quién es el loro Culo?, de Isaac Palmiola, por compartir autoría y título de serie. Frente a Perrock Holmes 22 - La caza de Lord Monty: El final de la serie Perrock Holmes (Jóvenes lectores), de Isaac Palmiola, mantiene la firma del autor pero cambia de cabecera y de posición dentro de su colección.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408298359",
-        "isbn-9791387809508"
+        "isbn-9791387809508",
+        "isbn-9791388222092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ab970bca14f411b",
-  "origen": "meta-web"
+  "fuente_hash": "0b202b6698814fc7",
+  "origen": "gemini-web"
 }

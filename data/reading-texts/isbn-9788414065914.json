@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El perro más grande (Patas), de Ben Lerwill, encaja con niños que disfrutan de los álbumes sobre animales y de la lectura compartida. Quien busque un libro extenso con capítulos largos encontrará aquí un texto breve de 34 páginas.",
+      "texto": "Encaja con público infantil que empieza con libros breves y se fija en un animal protagonista, como plantea El perro más grande, de Ben Lerwill. Sus 34 páginas y la edición de Patas apuntan a una lectura corta, para compartir o releer. No encaja con quien busque divulgación extensa, capítulos largos o un texto pensado para adultos.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato resistente para la relectura y para pasar las páginas con cuidado. Sus 34 páginas lo hacen un volumen breve, adecuado para una sesión de lectura compartida.",
+      "texto": "En tapa dura de Patas, las 34 páginas de El perro más grande aguantan mejor el manoseo infantil, las relecturas y el traslado en la mochila. Ese acabado también lo hace más presentable para regalar a un niño. Al no haber Kindle ni tapa blanda entre los formatos disponibles, la lectura se hace siempre con el ejemplar físico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los animales cuentan: 50 seres extraordinarios que hicieron historia (CONOCIMIENTO), de Ben Lerwill, comparte autor y público infantil, pero aquel reúne cincuenta animales con un hilo histórico. Frente a La vuelta al mundo en 80 árboles (Fuera de Colección), de Ben Lerwill, coincide en la mirada sobre la naturaleza, mientras que El perro más grande (Patas) se centra en un solo animal.",
+      "texto": "Comparte autor con El mundo de noche: Descubre el mundo que despierta cuando duermes, de Ben Lerwill. Este se centra en el perro más grande y aquel en el mundo nocturno, con un planteamiento distinto.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411206457",
-        "isbn-9788413184005"
+        "isbn-9788414065167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4aad5479291d176",
+  "fuente_hash": "301b6aadb2785977",
   "origen": "meta-web"
 }

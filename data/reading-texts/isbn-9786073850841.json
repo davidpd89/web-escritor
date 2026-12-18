@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen temas de poder y política y quieren un libro de J. Jesús Lemus sobre Gertz Manero. El fiscal imperial / Gertz Manero. The Imperial Prosecutor; quien busque ficción ajena a la política no encontrará aquí su lectura.",
+      "texto": "Encaja con lectores adultos interesados en poder y política que buscan un libro sobre Gertz Manero. No encaja con quien prefiere ficción o lecturas cortas, porque J. Jesús Lemus firma una obra de 368 páginas.",
       "evidencias": [
+        "categorias",
         "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, en la edición en castellano de Penguin Random House Grupo Editorial, con 368 páginas de J. Jesús Lemus. Es un tomo ya grueso para leer por partes: la cubierta flexible ayuda a abrirlo y transportarlo, pero ocupará más que un libro de bolsillo breve. Encaja mejor para lectura en casa o en desplazamientos con bolso, marcando páginas sobre poder y política.",
+      "evidencias": [
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 368 páginas en casa o en trayecto. La edición de Penguin Random House Grupo Editorial se maneja bien para la lectura continuada y para subrayar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por el poder y la política con A la sombra del Estado, de Luis de la Corte Ibáñez. Este libro se centra en Gertz Manero. El fiscal imperial / Gertz Manero. The Imperial Prosecutor, mientras aquel aborda espionaje, operaciones encubiertas, guerra híbrida, desinformación y poder clandestino.",
+      "texto": "Se compara con García Luna. El licenciado. La historia delictiva que más ha dolido al país / García Luna. The Graduate: La historia delictiva que más ha dolido al país, del mismo J. Jesús Lemus. Ambos miran al poder y la política, pero cada título pone en el centro a una persona distinta.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788434441057"
+        "isbn-9786073855013"
       ]
     }
   ],

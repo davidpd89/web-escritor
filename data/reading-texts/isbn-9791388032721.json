@@ -3,37 +3,51 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Está dirigido a lectores adultos interesados en cómo la tecnología ha cambiado los libros, la lectura y el trabajo editorial. Sus 120 páginas combinan reflexión cultural y experiencia profesional, por lo que encaja menos con quien busque una novela o instrucciones prácticas para utilizar herramientas digitales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda, publicada por Ediciones Siruela, con 120 páginas en castellano. Su extensión permite leer el ensayo en varias sesiones breves y volver a los apartados sobre cultura digital y transformación editorial sin manejar un volumen especialmente largo. El formato físico también permite subrayar y consultar pasajes durante la lectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con \"Palabra silente\": música, retórica y ritmo en la poesía de Luis Alberto de Cuenca: 185 (Iluminaciones), de Pablo Núñez Díaz y Adrián J. Sáez, el estudio de cuestiones relacionadas con los textos y la cultura escrita. El aleph digital: Del libro impreso a la lectura total: 165 (Biblioteca de Ensayo / Serie mayor) examina los cambios tecnológicos en la lectura y la edición, mientras que la otra obra estudia aspectos musicales y retóricos de la poesía de Luis Alberto de Cuenca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387939724"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
       "texto": "Aborda los debates sobre cultura digital a partir de hitos vitales y profesionales de la autora. Propone dos fenómenos para entender el presente: la lectura total y el Aleph digital, con recapitulación de su trayectoria en la industria editorial.",
       "evidencias": [
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 120 páginas, es una lectura breve que se presta a llevar en bolso y anotar; el formato impreso conserva la referencia a Biblioteca de Ensayo / Serie mayor.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "para_quien",
-      "texto": "El aleph digital: Del libro impreso a la lectura total: 165 (Biblioteca de Ensayo / Serie mayor) encaja con lectores interesados en la evolución del libro, la lectura y la industria editorial ante los cambios tecnológicos. También aborda la presencia de las mujeres en ese ámbito, por lo que se dirige a quienes buscan ensayo cultural y reflexión sobre la lectura, no una narración de ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
     }
   ],
   "descartados": [
-    "para_quien: habla de las fuentes en vez de informar: la fuente",
-    "faltan módulos: para_quien"
+    "temas_y_enfoque: habla de las fuentes en vez de informar: la fuente",
+    "faltan módulos: temas_y_enfoque"
   ],
   "version": 3,
   "fuente_hash": "4988fd3fba442303",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

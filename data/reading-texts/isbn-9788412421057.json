@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias interesados en arte y diseño que buscan un relato en castellano sobre una figura vinculada a Cassen. No encaja con quien busca novela histórica o ficción, porque la obra se encuadra en ensayo y biografias y consta de 314 páginas.",
+      "texto": "Encaja con quien busca biografías y memorias relacionadas con el arte, escritas por Sonia Sendra Crespo. No encaja con quien espera ficción, porque el título lo presenta como ensayo y biografías y ocupa 314 páginas.",
       "evidencias": [
         "categorias",
+        "autores",
         "titulo",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en Tapa blanda, con 314 páginas editadas por Editorial Amarante. Esa presentación permite una lectura seguida y el transporte habitual de un libro de biografía.",
+      "texto": "La edición de Editorial Amarante, de 2021-11-01, es en tapa blanda y tiene 314 páginas en castellano. Para un libro de biografías y memorias de Sonia Sendra Crespo, ese formato facilita llevarlo fuera de casa, leer en trayectos y guardarlo en un bolso o una mochila sin cargar con unas cubiertas rígidas. Si el destino principal es regalarlo o conservarlo mucho tiempo en una estantería, habrá que asumir que la tapa blanda se marca antes en esquinas y lomo con el uso repetido.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano e Inge Kloepfer, por el componente biográfico. Se diferencia en que aquí Sonia Sendra Crespo escribe sobre su padre, mientras que aquel título anuncia lecciones de vida en primera persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],

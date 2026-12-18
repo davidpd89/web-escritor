@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788478084784",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en filosofía y ensayo esotérico que siguen la obra de Alice Bailey y su serie sobre los siete rayos. No encaja con quien espera manual práctico o ficción, porque el título Tratado sobre 7 rayos 4 -curacion esoterica- (2006) remite a doctrina de escuela.",
+      "texto": "Alice Bailey desarrolla la curacion esoterica dentro de un tratado sobre rayos, para lectores adultos interesados en esa línea espiritual; no encaja con quien busca una introducción breve o literatura narrativa. Sus 907 páginas exigen lectura continuada y consultas repetidas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 907 páginas, un volumen extenso que ocupa y pesa para lectura en mesa. Esa extensión hace que la edición en papel sirva mejor para estudio continuado que para transporte ligero.",
+      "texto": "Tapa blanda es el formato disponible para un volumen de 907 páginas, pensado para leer en casa y marcar pasajes; no consta edición digital entre los formatos disponibles. Alice Bailey se presenta así en un tomo físico voluminoso, poco práctico para llevar a diario.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espejismo (Glamour) (Escuela arcana), de Alice Bailey, comparte autoría y marco de Escuela arcana, pero cambia el asunto tratado; Iniciación humana y solar (Escuela arcana) también es de Alice Bailey y se centra en la iniciación. Tratado sobre 7 rayos 4 -curacion esoterica- (2006) se distingue por la curacion esoterica anunciada en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494673443",
+        "isbn-9788412776508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02394d170a2dff7b",
+  "fuente_hash": "50aa7d313da60b5e",
   "origen": "meta-web"
 }

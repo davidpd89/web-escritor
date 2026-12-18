@@ -3,30 +3,41 @@
   "familia": "practico",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectoras y lectores de desarrollo personal interesados en un libro breve de Sárah Bruelle titulado La mujer que no soy. No encaja con quien busca una novela extensa o un manual práctico con ejercicios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo Tapa blanda en formatos disponibles, edición de Lulu Press con 116 páginas. Ese formato se lee en una tarde y se presta bien, sin versión Kindle o audiolibro recogida aquí.",
+      "texto": "Se ofrece solo en tapa blanda, en la edición de Lulu Press de 116 páginas de La mujer que no soy. Su brevedad y ligereza permiten llevarlo en un bolso, leerlo en pocas sesiones y anotar en los márgenes pasajes de Sárah Bruelle para releerlos después.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con #Quiérete Mucho: Y otros clichés, de Daniela Ginestar, comparte el territorio del desarrollo personal, pero uno trabaja clichés de autoestima y este parte de La mujer que no soy. Frente a 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), ambos son breves y de corte práctico, aunque aquel se centra en longevidad y este en identidad.",
+      "texto": "Se parece a La Femme Fatale en la autoría de Sárah Bruelle. Se diferencia en el planteamiento que anuncia cada título, centrado aquí en la mujer que no soy frente a la figura de la femme fatale en el otro.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789561238459",
-        "isbn-9791387852290"
+        "isbn-9781300001416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a6a0e218d86edc3",
+  "fuente_hash": "0430bb4516b3dfd9",
   "origen": "meta-web"
 }

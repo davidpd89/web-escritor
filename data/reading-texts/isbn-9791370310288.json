@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los clásicos románticos y de la narrativa de Jane Austen. No encaja con quien busque una novela actual, porque Persuasión (Clásicos románticos) pertenece a los clásicos.",
+      "texto": "Persuasión (Clásicos románticos), de Jane Austen, encaja con lectores adultos de romance que quieren una sola novela de 304 páginas. Es una extensión manejable para sesiones repartidas y para alternar papel, pantalla o escucha según el formato. No encaja igual con quien busque varias obras reunidas en un estuche o una lectura mucho más larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 304 páginas aguantan bien la relectura y el regalo. En Kindle se lleva entera en el móvil, y en audiolibro Persuasión (Clásicos románticos) se puede escuchar sin tener el libro delante.",
-      "evidencias": [
-        "titulo",
+        "categorias",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autora y época con Mansfield Park (Clásicos), de Jane Austen, aunque Persuasión (Clásicos románticos) desarrolla otra historia dentro de los clásicos románticos. Frente a La abadía de Northanger (Austral Singular), de Jane Austen, la comparación ayuda a elegir entre dos novelas de la misma autora con distinto argumento.",
+      "modulo": "que_formato_elegir",
+      "texto": "Hay tapa dura de RBA Libros, Kindle y Audiolibro para Persuasión (Clásicos románticos). La tapa dura de 304 páginas sirve para conservar y regalar sin resultar excesiva; Kindle permite llevarla en el móvil; Audiolibro encaja para escuchar en desplazamientos. Elegir depende de si prima el objeto físico, la lectura en pantalla o avanzar sin abrir el libro.",
       "evidencias": [
+        "formatos_disponibles",
+        "editorial",
         "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Emma, de Jane Austen, por compartir autora y ofrecer otra novela suya como paso siguiente. Persuasión (Clásicos románticos) se diferencia por reunir tapa dura, Kindle y Audiolibro, con 304 páginas en la edición de RBA Libros. Emma consta como título independiente, así que la decisión aquí incluye leer en papel, en pantalla o escuchar.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788408293910",
-        "isbn-9788410481206"
+        "isbn-9791399290813",
+        "isbn-9788491057345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53cb044397c73932",
+  "fuente_hash": "a5845d99ad6a4c2c",
   "origen": "meta-web"
 }

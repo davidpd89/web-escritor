@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la escritura, la literatura y el trabajo creativo de los novelistas. También puede interesar a quienes siguen la novela negra y quieren conocer las reflexiones de sus autores, pero no a quienes buscan una nueva investigación protagonizada por Salvo Montalbano o Pepe Carvalho.",
+      "texto": "Encaja con lectores de Andrea Camilleri y Manuel Vázquez Montalbán que quieran escucharlos hablar del oficio de escribir. Quien busque una nueva investigación de Salvo Montalbano o de Pepe Carvalho no encontrará aquí una trama, sino una conversación sobre esos personajes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda el oficio de escribir mediante una conversación entre Andrea Camilleri y Manuel Vázquez Montalbán. Sus reflexiones pasan por la construcción de personajes como Salvo Montalbano y Pepe Carvalho, además de cuestiones relacionadas con la literatura, la sociedad y la vida.",
+      "texto": "Trata cómo se construyen las historias y qué lugar ocupan la literatura, la sociedad y la vida en ese trabajo. El enfoque es dialogado, con la espontaneidad de una conversación entre amigos y referencias a su universo ficcional y personal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las conversaciones en 96 páginas, en una edición física de extensión reducida. Kindle ofrece la alternativa digital para leer el texto desde el móvil o cualquier dispositivo compatible, sin transportar el ejemplar.",
+      "texto": "En tapa blanda, sus 96 páginas se leen como una conversación breve y se guardan bien junto a las novelas de ambos autores. En Kindle resulta práctico para leerlo en trayectos cortos o consultar una respuesta concreta en el móvil.",
       "evidencias": [
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con El olor de la noche (Comisario Montalbano 8) (Best Seller | Ficción), de Andrea Camilleri, porque comparte autor y personaje de fondo. La diferencia es clara para quien lee: aquel título es una novela de la serie, mientras que Conversaciones sobre la escritura: 10 (Tascabili) recoge un diálogo con Manuel Vázquez Montalbán sobre escribir.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418173578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ca41626a911d3c8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

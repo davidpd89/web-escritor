@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la fantasía con romance y de las historias con remedios y elixires, en Elixir de amor y otros medicamentos homeopáticos: 12 (Ciencia ficción | Fantasía), de Celia Añó Espí. No encaja con quien busca fantasía sin trama romántica ni con quien prefiere una novela larga, porque tiene 212 páginas.",
+      "texto": "Encaja con lectores que disfrutan de la combinación de fantasía y temática amorosa. Se aleja de las preferencias de quienes buscan historias románticas sujetas exclusivamente a las reglas del mundo real.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 212 páginas y fácil de llevar en el bolso o la mochila. Esa extensión permite leerlo en pocos días y prestarlo sin un ejemplar pesado.",
+      "texto": "Sus 212 páginas en tapa blanda permiten disponer de un ejemplar físico de extensión moderada. Este formato facilita llevar el libro durante los desplazamientos y conservarlo en una biblioteca personal.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elixir de amor y otros medicamentos homeopáticos: 12 (Ciencia ficción | Fantasía) comparte el componente romántico con Al oeste de la maldad (DARK ROMANCE), de Nikki St. Crowe. Mientras este último se identifica con el romance oscuro, el título de Celia Añó Espí sitúa el amor dentro de un marco fantástico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8deef7cd1e0992a8",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

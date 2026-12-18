@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Miguel de Cervantes Saavedra en formato corto y acercarse a los Clásicos sin afrontar una novela larga. No encaja con quien busca narrativa actual extensa o una trama contemporánea, porque es un texto de 64 páginas de 2004-01-01 en la colección Narrativa.",
+      "texto": "Miguel de Cervantes Saavedra firma La ilustre fregona: 82 (Narrativa), para lectores adultos de clásicos en formato breve; no encaja con quien busca narrativa actual o una novela extensa. Sus 64 páginas se leen en una o dos sesiones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sus 64 páginas se llevan en el bolsillo y sirven para una lectura de clase o para subrayar. Es el único formato, sin Kindle ni audiolibro para esta edición.",
+      "texto": "Tapa blanda es el formato disponible para sus 64 páginas y resulta ligera para llevar y anotar; no consta edición digital entre los formatos disponibles. Miguel de Cervantes Saavedra queda en un volumen físico corto.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1+1 Clásicos POP, de Varios autores, comparte la referencia a clásicos, aunque reúne a varios autores frente a Miguel de Cervantes Saavedra en solitario; La ilustre fregona: 82 (Narrativa) se centra en una sola pieza. Miguel de Cervantes Saavedra aporta autoría única y título concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],

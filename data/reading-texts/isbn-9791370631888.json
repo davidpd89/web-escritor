@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Iridium está dirigido a lectores de ciencia ficción interesados en sociedades tecnológicamente avanzadas, inteligencia artificial y conflictos por los recursos. Su planteamiento combina un entorno distópico con una protagonista perseguida por las autoridades, por lo que se aleja de la fantasía basada en sistemas de magia o de la ciencia ficción centrada exclusivamente en avances tecnológicos.",
+      "texto": "Encaja con lectores de ciencia ficción centrada en una ciudad cerrada, inteligencia artificial y escasez energética. Quien busque una historia sin ejército ni infiltración encontrará otro conflicto, porque Rastas pasa de soldado exiliada a fuera de la ley.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Iridium plantea un conflicto de supervivencia y rebelión dentro de una sociedad dependiente de la inteligencia artificial y de un recurso energético. La historia sigue a Rastas, una antigua integrante del ejército que intenta infiltrarse en La Ciudad después de convertirse en una fugitiva. El entorno exterior, la fauna evolucionada y la atmósfera nociva completan el escenario de esta distopía.",
+      "texto": "Iridium propone una lectura de ciencia ficción sobre La Ciudad como último refugio frente a una atmósfera nociva. El conflicto gira en torno a buscar Iridio fuera y a descubrir una mentira tras años de servicio.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 216 páginas de Iridium en una edición física de Letrame Grupo Editorial. Kindle permite acceder a la misma obra en formato digital, como alternativa al ejemplar impreso para quienes prefieren leer en dispositivos electrónicos.",
+      "texto": "En tapa blanda, sus 216 páginas forman un volumen manejable para leer en casa o llevar en una bolsa. En Kindle se lleva entero en el móvil y permite cambiar el tamaño de letra durante la lectura.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 1984, de George Orwell, por el peso de un sistema que organiza la vida de los ciudadanos. Iridium se diferencia porque el control pasa por las IA y por la necesidad de salir a buscar Iridio.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96d14880a9670791",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

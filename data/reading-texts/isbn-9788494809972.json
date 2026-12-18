@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca ciencia ficción breve en castellano, Gamusinos (Wyser) de Raquel Froilán ofrece una historia en 172 páginas. No encaja con quien quiere ensayo o biografía, porque la editorial lo incluye solo en ciencia ficción.",
+      "texto": "Encaja con lectores de ciencia ficción que buscan una novela de 172 páginas de Raquel Froilán. Quien busque otro género encontrará aquí una propuesta clasificada solo en ciencia ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 172 páginas que se leen en pocas sentadas y se llevan fácil. Al ser una edición ligera de Editorial Cerbero, resulta cómoda para transporte y préstamo.",
+      "texto": "Gamusinos (Wyser) se ofrece en tapa blanda, con 172 páginas de ciencia ficción de Raquel Froilán en un volumen ligero. Ese formato facilita llevarlo en el bolso o la mochila y leerlo fuera de casa sin el peso de una edición mayor. A cambio, la cubierta flexible exige más cuidado si se quiere conservar el ejemplar en buen estado.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984, de George Orwell, es la referencia afín más conocida por título y autoría distinta a Raquel Froilán. 2.350, ¡El año del contacto!, de Carlos García Barbé, comparte el terreno de la ciencia ficción desde otro autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],

@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio y thriller en formato breve. A contraluz, de Fernando Lalana Josa, tiene 220 páginas y se edita en tapa blanda por Mira Editores, S.a. No encaja con quien busca un manual o un cómic europeo de náufragos.",
+      "texto": "Encaja con lectores juveniles que buscan misterio y narrativa juvenil en Fernando Lalana Josa, con una novela de 220 páginas para varias sesiones. A contraluz (Sueños de tinta) no es un cuento infantil breve ni una lectura para primeros lectores. Tampoco encaja con quien busca solo romance o fantasía sin componente de misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 220 páginas. Es un tamaño ligero para llevar en la mochila y leer en trayectos. No consta en la ficha edición en tapa dura ni en digital para este título.",
+      "texto": "A contraluz (Sueños de tinta) consta solo en tapa blanda de Mira Editores, ligera para llevar sus 220 páginas en la mochila o leer fuera de casa. El papel facilita prestarlo y retomarlo por donde se dejó. No consta Kindle ni audiolibro entre los formatos disponibles para leerlo en el móvil o escucharlo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Alis, protones y secretos, de Guillermo J. Caamaño, por el componente de secretos que anuncia ese título. Frente a Buscando lo Invisible, de Alondra Chavarría, cambia la autoría, que aquí es de Fernando Lalana Josa.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388079931",
+        "isbn-9789709630725"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3c19b210ea3b054",
+  "fuente_hash": "4f768286b1bdfe40",
   "origen": "meta-web"
 }

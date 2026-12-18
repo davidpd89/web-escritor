@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a aficionados a The Cure interesados en consultar información sobre el grupo mediante un planteamiento enciclopédico. Su dedicación a una formación concreta encaja menos con quienes buscan una introducción general a la historia de la música.",
+      "texto": "Encaja con quien busca una obra de consulta ordenada de la A a la Z, con 576 páginas de Simon Price para entrar por una letra, un nombre o un término concreto. Curepedia: The Cure de la A a la Z, en la edición en castellano de Realidades, se usa a saltos y como referencia en estantería, no como una historia seguida. No encaja con quien quiera una novela, una biografía narrada en orden cronológico o una lectura breve para terminar en una tarde.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona protección a un volumen de 576 páginas destinado a la lectura y la consulta. Su extensión y encuadernación favorecen el uso en una biblioteca doméstica y su conservación como libro de referencia musical.",
+      "texto": "La tapa dura de Realidades protege un volumen grueso de 576 páginas pensado para consultar, abrir por cualquier punto y guardar en estantería. Ese peso y esa extensión encajan peor en un bolso diario que en una mesa o junto a otros libros de referencia. Para regalar a quien colecciona libros de consulta, la encuadernación rígida aguanta mejor el uso repetido.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Beyoncé: La historia detrás de sus 381 canciones la dedicación a una figura concreta de la música. Simon Price adopta un planteamiento alfabético centrado en The Cure, mientras que Benoit Clerc organiza el interés de su obra alrededor del repertorio de canciones de Beyoncé.",
+      "texto": "Beyoncé: La historia detrás de sus 381 canciones también se centra en música y canciones, aunque su título anuncia un recorrido por un repertorio concreto. Curepedia: The Cure de la A a la Z se diferencia por su orden alfabético.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d50f907b25182326",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a0beccbbe0b5df26",
+  "origen": "meta-web"
 }

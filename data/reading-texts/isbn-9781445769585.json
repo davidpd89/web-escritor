@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9781445769585",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de relatos románticos breves de Alberte Momán Noval, con 80 páginas en castellano. No encaja con quien espere una novela larga de misterio, porque la editorial lo encuadra en romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en tapa blanda de Lulu.com, con 80 páginas en castellano de romance y relatos. Al ser tan breve se termina en una tarde, se guarda en cualquier cajón y sirve para probar el tono del autor sin compromiso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Rojo cochinilla, del mismo Alberte Momán Noval, mantiene autor y línea breve pero cambia de romance a terror y ciencia ficción. Con La efímera edad de las manos comparte autor y brevedad, con tono más cercano al misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781326921422",
+        "isbn-9781470940287"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "627e782e2f63a33e",
+  "origen": "meta-web"
+}

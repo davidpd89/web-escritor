@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la poesía clásica, la representación literaria del mundo rural y las reflexiones sobre la condición humana. Se aleja de quienes buscan una novela de aventuras con protagonistas definidos y una acción narrativa continua.",
+      "texto": "Se dirige a lectores interesados en la poesía antigua, la tradición literaria occidental y la representación de la existencia rural mediante el verso. Su combinación de composiciones pastoriles y didácticas se distancia de las expectativas de quien busca una narración histórica con una trama continua.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,25 +12,49 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El volumen permite alternar entre poesía pastoril, composiciones didácticas sobre el trabajo agrícola y textos de temática diversa. Las diferencias de estilo entre las obras reunidas favorecen una lectura centrada tanto en sus asuntos como en las distintas formas de expresión poética.",
+      "texto": "Reúne distintas formas de poesía clásica, desde las composiciones pastoriles hasta los versos de orientación didáctica. El amor, la muerte y las labores agrícolas permiten apreciar diferentes maneras de representar la experiencia humana y su relación con el entorno rural.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Gredos reúne en un volumen de 472 páginas las Bucólicas, las Geórgicas y el Apéndice Virgiliano. Publicada en castellano y encuadernada en tapa dura, permite consultar conjuntamente composiciones de temática pastoril, didáctica y de diversa tradición poética.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para conservar y consultar un volumen de 472 páginas. Sus características favorecen el uso como ejemplar de biblioteca personal, la relectura de composiciones concretas y la presentación como regalo.",
+      "texto": "La tapa dura resulta adecuada para conservar el volumen como libro de consulta y someterlo a relecturas frecuentes. Sus 472 páginas reúnen composiciones de distinta naturaleza que pueden consultarse por separado, sin necesidad de mantener una lectura continuada de principio a fin.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la autoría de Virgilio con ENEIDA Liberada. Frente a ese título, este volumen reúne las Bucólicas, las Geórgicas y el Apéndice Virgiliano, por lo que permite explorar otras vertientes de su producción poética, especialmente las relacionadas con la tradición pastoril y las actividades agrícolas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388154690"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26d1c68cdf81c1f7",
+  "fuente_hash": "b95c802b98ad7af5",
   "origen": "chatgpt-web"
 }

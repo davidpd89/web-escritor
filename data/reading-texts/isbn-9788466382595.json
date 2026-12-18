@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en los clásicos narrativos y en obras relacionadas con la espiritualidad. Por su clasificación literaria, encaja menos con quien busca un tratado religioso o un manual de ejercicios de desarrollo personal.",
+      "texto": "Encaja con lectores adultos de Hermann Hesse y con quienes buscan narrativa vinculada a la religión y la espiritualidad. Quien prefiera una trama de misterio o una novela extensa tiene aquí 216 páginas en un solo volumen.",
       "evidencias": [
+        "autores",
         "categorias",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Siddhartha (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas) se publica en tapa dura dentro de una presentación conmemorativa. Esta edición de Penguin Bolsillo, fechada el 12 de noviembre de 2025, contiene 216 páginas en castellano.",
+      "texto": "Esta es la edición especial conmemorativa de Siddhartha publicada por Penguin Bolsillo. Se distingue por la tapa dura y por formar parte de Best Seller | Ediciones Conmemorativas, con fecha de publicación de 2025-11-12.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura agrupa las 216 páginas de esta edición conmemorativa en una encuadernación rígida. Su extensión permite leerla en un volumen relativamente breve y su presentación física facilita conservarla junto a otros clásicos.",
+      "texto": "La opción es la tapa dura de Penguin Bolsillo, la de la edición especial conmemorativa de Siddhartha dentro de Best Seller | Ediciones Conmemorativas. Con 216 páginas queda un volumen corto de guardar en la estantería o de regalar tal cual, sin el grosor de una novela larga, y la encuadernación rígida aguanta mejor abrirlo muchas veces por la misma página que una tapa blanda de bolsillo. Para leer en el móvil o en un lector electrónico habría que buscar otra edición, porque aquí el formato ofrecido es solo este.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El Alquimista. Edición especial con cantos decorados (Colección Especial), de Paulo Coelho, por tratarse también de una edición especial de un título narrativo muy difundido. Agua viva (Contemporánea | Narrativa), de Clarice Lispector, comparte el terreno de la narrativa, aunque cambia la autoría y la colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466381703",
+        "isbn-9788408310488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "00594c63a3d8ec0d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

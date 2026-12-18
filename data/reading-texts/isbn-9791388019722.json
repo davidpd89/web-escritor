@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia de la música, las vidas de los compositores y las relaciones entre creación artística y pensamiento político. Se aleja de las novelas históricas centradas principalmente en aventuras o conflictos militares.",
+      "texto": "Encaja con lectores adultos interesados en la música contemporánea y en la vida privada de Arnold Schönberg. Quien busque aventuras sin debates musicales, políticos y familiares encontrará escenas de Viena, estrenos discutidos y conversaciones con discípulos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una reconstrucción novelada de acontecimientos reales en la que la innovación musical convive con los conflictos familiares y las controversias públicas. Es el cuarto y último volumen del Cuarteto de la guerra, de Xavier Güell, dedicado en esta ocasión a Arnold Schönberg.",
+      "texto": "Propone una novela histórica sobre Arnold Schönberg, entre conflictos de familia, abucheos en estrenos y su apoyo al sionismo. Xavier Güell cierra aquí su Cuarteto de la guerra, después de ocuparse de Béla Bartók, Richard Strauss y Dmitri Shostakóvich.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 248 páginas en un volumen pensado para la lectura en papel. Su encuadernación favorece la conservación y permite incorporarlo a una colección de narrativa histórica o regalarlo a lectores interesados en la música.",
+      "texto": "Solo consta en tapa dura, en la edición de Galaxia Gutenberg de 248 páginas. Conviene si se quiere guardar junto a los volúmenes sobre Béla Bartók, Richard Strauss y Dmitri Shostakóvich, o regalar el cierre del Cuarteto de la guerra sin depender de una pantalla. Para leer en trayectos cortos habrá que cargar el volumen físico.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, comparte el interés por un pasado reconstruido en forma narrativa. Se diferencia en el centro: aquí manda Arnold Schönberg y la historia de la música occidental, no un año concreto como eje del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f165d029e0de5a87",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

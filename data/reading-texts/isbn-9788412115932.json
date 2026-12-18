@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela extensa en castellano de Rosa Tomás. No encaja con quien quiere poesía o lecturas breves, porque la edición en tapa blanda consta de 468 páginas de narrativa.",
+      "texto": "Encaja con quien busca narrativa contemporánea extensa en castellano de Rosa Tomás: La circunstancia de Gloria tiene 468 páginas. Pide tiempo de novela larga y lectura seguida en casa. No encaja con quien quiere algo muy breve, infantil o para terminar en una tarde.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en Ed. Xavier Mollà I Revert, con 468 páginas que piden marcapáginas y lectura en mesa. Al no figurar Kindle ni audiolibro entre los formatos disponibles, no hay alternativa digital para llevarla en el móvil.",
+      "texto": "Solo consta en tapa blanda, pese a sus 468 páginas. Conviene para leer en papel en casa y avanzar por sesiones largas.",
       "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, por moverse en narrativa contemporánea en castellano. Se diferencia de 25 últimos veranos (Memorias), de Stephan Schäfer, porque La circunstancia de Gloria es ficción narrativa y no memoria autobiográfica.",
+      "texto": "Se puede comparar con 4 Pecados capitales, de Manuel Amores Torrijos, como otra opción narrativa del catálogo. Se diferencia en la autoría, Rosa Tomás, y en el título La circunstancia de Gloria.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9791388477720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "452e0a88c8834336",
+  "fuente_hash": "1120f7e0886e38f7",
   "origen": "meta-web"
 }

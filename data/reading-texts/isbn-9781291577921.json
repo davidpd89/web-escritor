@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica en castellano de Antonio Colombi y quiere una lectura de extensión media. Quien busque cómic y novela gráfica como formato principal o un ensayo histórico documentado no coincidirá con lo que ofrece La lluvia del seis de enero.",
+      "texto": "La lluvia del seis de enero, de Antonio Colombi, aparece vinculada a la novela histórica y al cómic y la novela gráfica en su clasificación editorial. Sus 205 páginas ofrecen una extensión contenida para quien busca una obra de estas modalidades. No es la elección más ajustada para quien busca un manual técnico o un ensayo de divulgación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La lluvia del seis de enero tiene 205 páginas, manejable para llevar y leer del tirón, editado por Lulu.com. Al estar disponible solo en tapa blanda, esa es la vía para tenerlo en papel y anotar.",
+      "texto": "Las 205 páginas de La lluvia del seis de enero están disponibles en tapa blanda, en una edición de Lulu.com. El soporte físico permite consultar sus páginas directamente y conservar el ejemplar en papel. Por extensión, resulta más corto que un volumen de varios centenares de páginas adicionales.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "36-39: Malos tiempos: Edición total, de Carlos Giménez, es una referencia para comparar La lluvia del seis de enero, de Antonio Colombi, con otro título del catálogo. La segunda aparece clasificada como novela histórica y descrita editorialmente dentro del cómic y la novela gráfica. La primera incorpora una delimitación numérica y la indicación de edición total en su título, mientras que La lluvia del seis de enero no presenta esas características.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387740245"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "148d8ce67f7ac883",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }
