@@ -36,12 +36,12 @@ async function liveSuperseded({base, expected, compareUrlFn, timeoutMs, fetchFn=
     if(!/^[0-9a-f]{40}$/.test(live)||live===expected) return null;
     if(seen.has(live)) return seen.get(live);
     seen.set(live,null);
-    const m=await fetchFn(`${base}/_release/${live}.json?qa_release=live`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
+    const m=await fetchFn(`${base}/_release/${encodeURIComponent(live)}.json?qa_release=live`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
     if(m.status!==200) return null;
     assert.deepEqual(await m.json(),{schemaVersion:1,sha:live});
     const headers={'user-agent':'david-porto-production-release-marker/1.0',accept:'application/vnd.github+json'};
     if(process.env.GITHUB_TOKEN) headers.authorization=`Bearer ${process.env.GITHUB_TOKEN}`;
-    const c=await fetchFn(compareUrlFn(expected,live),{headers,signal:AbortSignal.timeout(timeoutMs)});
+    const c=await fetchFn(compareUrlFn(encodeURIComponent(expected),encodeURIComponent(live)),{headers,signal:AbortSignal.timeout(timeoutMs)});
     if(c.status!==200) return null;
     const status=String((await c.json()).status||'');
     const result=status==='ahead'?live:null;
@@ -69,7 +69,7 @@ export async function assertProductionRelease({origin, sha, label='release', att
   if(prior) return unavailable({label,expected,detail:prior,strict,exitOnUnavailable,remembered:true});
   let lastError=null;
   const repoName=process.env.GITHUB_REPOSITORY;
-  const compare=compareUrlFn||(repoName?(a,b)=>`https://api.github.com/repos/${repoName}/compare/${a}...${b}`:null);
+  const compare=compareUrlFn||(repoName?(a,b)=>`https://api.github.com/repos/${repoName}/compare/${encodeURIComponent(a)}...${encodeURIComponent(b)}`:null);
   const seen=new Map();
   const startedAt=nowFn();
   let attempt=0;
