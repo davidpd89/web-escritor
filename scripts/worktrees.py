@@ -426,7 +426,12 @@ def main(argv: list[str] | None = None) -> int:
         print(nuevo(a.nombre, a.rama, a.desde))
         return 0
     if a.orden == 'ligero':
-        ligero(BASE / a.nombre)
+        ruta = Path(a.nombre) if Path(a.nombre).is_absolute() else BASE / a.nombre
+        if not ruta.is_dir():
+            # 18/12: un nombre inexistente daba NotADirectoryError (WinError 267) desde subprocess.
+            print(f'ligero: no existe el worktree {ruta}. Para crearlo ya en parcial: nuevo <nombre> <rama>', file=sys.stderr)
+            return 2
+        ligero(ruta)
         return 0
     if a.orden == 'node':
         ruta = Path(a.ruta) if Path(a.ruta).is_absolute() or Path(a.ruta).exists() else BASE / a.ruta
