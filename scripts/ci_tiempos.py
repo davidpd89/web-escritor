@@ -28,6 +28,7 @@ import os
 import statistics
 import subprocess
 import sys
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -109,7 +110,7 @@ def gh_api(ruta: str):
     cache = os.environ.get('CI_TIEMPOS_CACHE')
     fichero = None
     if cache and any(x in ruta for x in _INMUTABLE):
-        fichero = Path(cache) / (hashlib.sha1(ruta.encode()).hexdigest() + '.json')
+        fichero = Path(cache) / (hashlib.sha256(ruta.encode()).hexdigest() + '.json')
         if fichero.exists():
             return json.loads(fichero.read_text(encoding='utf-8'))
     p = subprocess.run(['gh', 'api', ruta], capture_output=True, text=True, encoding='utf-8')
@@ -703,6 +704,15 @@ def markdown_inventario(inv: list[dict]) -> str:
     return '\n'.join(L) + '\n'
 
 
+def _ruta_segura(valor: str) -> Path:
+    """Ruta de un argumento de línea de órdenes, solo dentro de la carpeta actual o de la temporal."""
+    real = os.path.realpath(valor)
+    for base in (os.path.realpath(os.getcwd()), os.path.realpath(tempfile.gettempdir())):
+        if os.path.commonpath([real, base]) == base:
+            return Path(real)
+    raise SystemExit(f'ruta fuera de la carpeta actual o de la temporal: {valor}')
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--dias', type=int, default=7)
@@ -715,11 +725,11 @@ def main(argv=None) -> int:
     ap.add_argument('--md-inventario', help='tabla markdown del inventario (- = stdout); implica --inventario')
     a = ap.parse_args(argv)
     if a.desde_datos:
-        datos = json.loads(Path(a.desde_datos).read_text(encoding='utf-8'))
+        datos = json.loads(_ruta_segura(a.desde_datos).read_text(encoding='utf-8'))
     else:
         datos = recolectar(a.dias)
         if a.datos:
-            Path(a.datos).write_text(json.dumps(datos, ensure_ascii=False), encoding='utf-8')
+            _ruta_segura(a.datos).write_text(json.dumps(datos, ensure_ascii=False), encoding='utf-8')
     analisis = analizar(datos)
     inv = inventario(datos, analisis) if (a.inventario or a.md_inventario) else None
     if inv is not None:
@@ -730,13 +740,13 @@ def main(argv=None) -> int:
             p.pop('esperas_nivel', None)
     if a.json:
         txt = json.dumps(analisis, ensure_ascii=False, indent=1)
-        sys.stdout.write(txt + '\n') if a.json == '-' else Path(a.json).write_text(txt + '\n', encoding='utf-8')
+        sys.stdout.write(txt + '\n') if a.json == '-' else _ruta_segura(a.json).write_text(txt + '\n', encoding='utf-8')
     if a.md_inventario:
         txt = markdown_inventario(inv)
-        sys.stdout.write(txt) if a.md_inventario == '-' else Path(a.md_inventario).write_text(txt, encoding='utf-8')
+        sys.stdout.write(txt) if a.md_inventario == '-' else _ruta_segura(a.md_inventario).write_text(txt, encoding='utf-8')
     if a.md:
         txt = markdown(analisis, inv if a.inventario else None)
-        sys.stdout.write(txt) if a.md == '-' else Path(a.md).write_text(txt, encoding='utf-8')
+        sys.stdout.write(txt) if a.md == '-' else _ruta_segura(a.md).write_text(txt, encoding='utf-8')
     return 0
 
 
