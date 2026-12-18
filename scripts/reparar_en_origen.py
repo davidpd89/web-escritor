@@ -36,6 +36,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
 from reading_amazon_market import precio_de_socio_audible  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
+import reading_sinopsis_idioma  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, sin_basura_de_fuente,  # noqa: E402
                             sin_editorial_en_titulo, tidy_title, titulo_legible)
@@ -472,6 +473,8 @@ REGLAS = {
                      _repara_con(reading_normalizar.normalizar_autores)),
     'sinopsis_cortada': Regla('sinopsis_cortada', reading_sinopsis_corte.detecta_sinopsis_cortada,
                               reading_sinopsis_corte.repara_sinopsis_cortada),
+    'sinopsis_idioma': Regla('sinopsis_idioma', reading_sinopsis_idioma.detecta_sinopsis_idioma,
+                             reading_sinopsis_idioma.repara_sinopsis_idioma),
     'isbn': Regla('isbn', _detecta_con(reading_normalizar.normalizar_isbn),
                   _repara_con(reading_normalizar.normalizar_isbn)),
     'fechas_urls': Regla('fechas_urls', _detecta_con(lambda b: reading_normalizar.normalizar_fechas(b) + reading_normalizar.normalizar_urls(b)),
@@ -501,6 +504,7 @@ CONTRATOS = {
     'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',
     'test_reading_text_encoding': 'mojibake',
     'test_reading_sinopsis_cortada': 'sinopsis_cortada',
+    'test_reading_sinopsis_idioma': 'sinopsis_idioma',
     'test_reading_author_split': 'autores',
     'test_published_book_author_parity': 'autores',
     'test_published_isbn_schema_parity': 'isbn',
