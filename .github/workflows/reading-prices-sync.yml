@@ -71,9 +71,9 @@ jobs:
           npm ci --ignore-scripts
       - name: Open the cover store (READING_COVERS_STORE=true)
         # Igual que en la carga: las portadas que trae Amazon van al almacén externo si está activo; cualquier fallo
-        # al abrirlo deja el almacén apagado y las portadas se guardan en este repositorio.
+        # al abrirlo deja el almacén apagado y las portadas se guardan en este repositorio. Sin continue-on-error
+        # (política de workflows): el trap convierte cualquier fallo en aviso y el paso sale con 0.
         if: ${{ !inputs.dry_run && vars.READING_COVERS_STORE == 'true' }}
-        continue-on-error: true
         env:
           COVERS_KEY: ${{ secrets.COVERS_STORE_DEPLOY_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -82,6 +82,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          trap 'echo "::warning::No se pudo abrir el almacén $STORE_REPO (línea $LINENO); este barrido guarda las portadas en el repositorio."; exit 0' ERR
           kb="$(gh api "repos/$OWNER/$STORE_REPO" -q .size 2>/dev/null || true)"
           estado="$(python3 scripts/almacen_portadas.py cupo "$kb")"
           echo "Almacén $STORE_REPO: ${kb:-?} KB ($estado)"
