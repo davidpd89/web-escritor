@@ -237,6 +237,20 @@ class ReadingTextsTest(unittest.TestCase):
                  'texto': 'Quien haya seguido Diario de Greg 21, de Jeff Kinney, encontrará aquí otro diario escolar con humor y torpezas cotidianas.'}
         self.assertEqual(texts.validate_block(p, block), [])
 
+    def test_cited_titles_neither_count_as_sentences_nor_as_copied_words(self):
+        # 18/12: Copilot quedaba atrapado en correcciones por títulos de afines con puntos internos
+        # o que aparecen en la sinopsis (otro volumen de la misma obra).
+        afin = 'Traducción alemán-español. Aprendizaje activo de la traducción (4ª ed.). Guía didáctica: 2'
+        ev = {**self.payload['evidencias'],
+              'sinopsis_editorial': f'Segundo volumen de la serie; continúa {afin} con ejercicios nuevos.',
+              'afines_catalogo': [f'«{afin}», de Varios: manual práctico.']}
+        p = {**self.payload, 'afines_ids': {afin: 'trad2'}, 'evidencias': ev}
+        block = {'modulo': 'lecturas_afines', 'evidencias': ['categorias'],
+                 'texto': f'Quien trabajó con {afin} encontrará aquí la misma práctica guiada. Sirve para el aula. Y para estudiar solo.'}
+        self.assertEqual(texts.validate_block(p, block), [])
+        largo = {**block, 'texto': block['texto'] + ' Una. Dos. Tres.'}
+        self.assertIn('más de cuatro frases', texts.validate_block(p, largo))
+
     def test_git_output_is_read_as_utf8_whatever_the_console_codepage(self):
         # Un trozo del catálogo troceado: lo que se prueba es la decodificación de la salida de git, no la forma.
         shard = texts.git('show', 'HEAD:data/reading-catalogue/libros/00.json', capture=True)
