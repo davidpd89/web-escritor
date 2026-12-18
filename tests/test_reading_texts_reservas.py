@@ -45,6 +45,21 @@ class Reservas(unittest.TestCase):
         self.assertTrue(texts.reservar(self.out, 'a'))
         self.assertFalse(texts.reservar(self.out, 'a'))
 
+    def test_la_caducidad_cubre_varias_renovaciones_y_no_horas(self):
+        # 18/12: con 2 h, reiniciar los carriles dejaba fuera de todos los bucles los autores de los hijos cerrados.
+        import inspect
+        intervalo = inspect.signature(texts.mantener_reservas).parameters['intervalo'].default
+        self.assertGreaterEqual(texts.RESERVA_TTL, 5 * intervalo)
+        self.assertLessEqual(texts.RESERVA_TTL, 15 * 60)
+
+    def test_una_reserva_renovada_no_caduca(self):
+        with texts.mantener_reservas(self.out, ['a'], intervalo=0.05):
+            self.assertTrue(texts.reservar(self.out, 'a'))
+            viejo = time.time() - texts.RESERVA_TTL + 5
+            os.utime(self.out / '.reservas' / 'a', (viejo, viejo))
+            time.sleep(0.3)
+            self.assertFalse(texts.reservar(self.out, 'a'))
+
     def test_los_apartados_solo_si_no_queda_otro(self):
         cola = libros('a', 'b', 'c')
         self.assertEqual([b['id'] for b in texts.next_batch(cola, {'a'}, 5, out=self.out)], ['b', 'c'])
