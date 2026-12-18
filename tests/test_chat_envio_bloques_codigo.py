@@ -20,8 +20,6 @@ _rt = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_rt)
 extract_json = _rt.extract_json
 
-sync_api = pytest.importorskip('playwright.sync_api')
-
 FICHAS = {'fichas': [{'id': 'x1', 'bloques': [{'modulo': 'a', 'texto': 'hola'}]}]}
 CRUDO = json.dumps(FICHAS, ensure_ascii=False)
 
@@ -42,6 +40,8 @@ BLOQUE_NORMAL = f'''<model-response><message-content><div>
 
 
 def _leer(html):
+    # Por prueba y no al importar: sin Playwright el fichero sigue ejecutando la prueba sin navegador.
+    sync_api = pytest.importorskip('playwright.sync_api')
     with sync_api.sync_playwright() as pw:
         try:
             browser = pw.chromium.launch()
@@ -67,3 +67,11 @@ def test_bloque_visible_no_se_duplica():
     leido = _leer(BLOQUE_NORMAL)
     assert leido['text'].count(CRUDO) == 1
     assert extract_json(leido['text']) == FICHAS['fichas']
+
+
+def test_la_lectura_toma_el_codigo_oculto_de_los_visores():
+    """Sin navegador: el JS de lectura recorre los bloques de código y usa textContent (que incluye lo oculto)."""
+    js = chat_envio.RESPUESTAS_JS
+    assert "querySelectorAll('code-block, pre')" in js
+    assert 'code[data-code-language]' in js
+    assert 'textContent' in js
