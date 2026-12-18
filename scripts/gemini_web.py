@@ -2,7 +2,10 @@
 
 Contrato send(question, port, wait_min, follow_up) de reading-texts.converse.
 Cada lote abre y cierra su pestaña. Las pausas de Gemini están separadas de Meta.
+Sin sesión, Gemini sigue mostrando el editor (modo anónimo) y solo un botón «Iniciar sesión» lo delata: el
+18/12 el carril pasó horas fallando con «no envió el mensaje» en vez de pedir la sesión.
 """
+import re
 import time
 
 from chat_envio import abrir_pagina, cerrar, enviar, esperar_respuesta, ultima_respuesta
@@ -14,6 +17,13 @@ RESPONSE = 'model-response message-content'
 STOP = 'button[aria-label*="Detener" i]:visible, button[aria-label*="Stop" i]:visible'
 SEND = ('button.send-button:visible, button[aria-label="Enviar mensaje" i]:visible, '
         'button[aria-label="Send message" i]:visible')
+ENTRAR = 'a:visible, button:visible'
+ENTRAR_TEXTO = re.compile(r'^\s*(Iniciar sesión|Sign in)\s*$', re.I)
+
+
+def sin_sesion(page):
+    return bool(page.locator('a[href*="accounts.google.com/ServiceLogin"]:visible').count()
+                or page.locator(ENTRAR).filter(has_text=ENTRAR_TEXTO).count())
 
 
 class SinSesion(RuntimeError):
@@ -58,10 +68,11 @@ def make_send(puerto):
             try:
                 page.goto(URL, wait_until='domcontentloaded', timeout=timeout_ms)
                 comprobar_pausa(control)
-                if page.locator('a[href*="accounts.google.com/ServiceLogin"]:visible').count():
-                    raise SinSesion('Gemini pide iniciar sesión')
                 editor = page.locator(EDITOR).first
                 editor.wait_for(state='visible')
+                page.wait_for_timeout(1500)  # el botón de la cabecera llega después que el editor
+                if sin_sesion(page):
+                    raise SinSesion('Gemini sin sesión de Google: hay que iniciarla a mano en el Edge del carril')
                 message, turn = question, 0
                 while message:
                     comprobar_pausa(control)

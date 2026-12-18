@@ -45,6 +45,7 @@ class GeminiWebTests(unittest.TestCase):
                 browser.contexts = [Mock()]
                 browser.contexts[0].new_page.return_value = page
                 page.locator.return_value.count.return_value = 0
+                page.locator.return_value.filter.return_value.count.return_value = 0
                 fake_api = ModuleType('playwright.sync_api')
                 fake_api.sync_playwright = lambda: factory
                 fake_package = ModuleType('playwright')
