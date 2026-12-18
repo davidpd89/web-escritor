@@ -71,6 +71,18 @@ class SnapshotPipelineTests(unittest.TestCase):
         m = {n["id"]: n for n in self.read()["networks"]}["mastodon"]
         self.assertEqual((m["followers"], m["observed_at"]), (23, "2026-10-22T08:00:00Z"))
 
+    def test_partial_source_without_count_keeps_unexpired_last_good_value(self):
+        """Codex en #2433: una respuesta válida pero sin cifra (followers=None) borraba el último valor bueno."""
+        snap.main(self.args())
+        raw = json.loads((FX / "mastodon_search.fixture.json").read_text(encoding="utf-8"))
+        del raw["accounts"][0]["followers_count"]
+        partial = self.dir / "partial.json"
+        partial.write_text(json.dumps(raw), encoding="utf-8")
+        a = self.args(now="2026-10-22T20:00:00Z", **{"--mastodon-fixture": 1}) + ["--mastodon-fixture", str(partial)]
+        self.assertEqual(snap.main(a), 0)
+        m = {n["id"]: n for n in self.read()["networks"]}["mastodon"]
+        self.assertEqual((m["followers"], m["observed_at"]), (23, "2026-10-22T08:00:00Z"))
+
     def test_expired_last_good_is_not_resurrected(self):
         snap.main(self.args())
         bad = self.dir / "bad.json"
