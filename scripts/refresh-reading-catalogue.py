@@ -560,8 +560,8 @@ def refresh(*, publish=False):
                 print(f'Datos de #{replaced} trasladados a main sin nueva consulta: {len(carried)} libros nuevos', flush=True)
                 if not barrido_vencido(ultimo_barrido(), ahora_utc()):
                     chain_report(len(carried), trasladada_de=current, new_books=carried)
-                    return assemble({'new_books': carried, 'updated_books': [], 'stats': {}}, changed=True,
-                                    replaced=replaced, source=current)
+                    return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}},
+                                               replaced=replaced, source=current)
                 # Reanudar evita repetir trabajo del mismo día, no dejar los precios en el de ayer (13→17/12).
                 heredado = {'new_books': carried, 'replaced': replaced, 'source': current}
                 anunciar_barrido_vencido(current)
@@ -595,7 +595,7 @@ def refresh(*, publish=False):
                 break
             # La cadena nocturna lee el informe: un lote recuperado también encadena el siguiente.
             chain_report(len(carried), consumed=saved, recuperado_de=saved, new_books=carried)
-            return assemble({'new_books': carried, 'updated_books': [], 'stats': {}}, changed=True, checkpoint=saved)
+            return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}}, checkpoint=saved)
     amazon = config.get('amazon_catalogo', {}).get('enabled')
     failure = None
     if amazon and publish:
@@ -773,6 +773,32 @@ def degrade(phase, exc, kept):
                    f'{text}\n\nRun: {run}\n\n```\n{trace}\n```')
     except Exception as issue_exc:  # noqa: BLE001 - R3-09 GPT (26/11): sin issue, el aviso queda en el log y el resumen
         print(f'::warning::No se pudo abrir la issue de carga degradada: {type(issue_exc).__name__}: {issue_exc}', flush=True)
+
+
+def fichas_de_autor_y_sello():
+    """Autores y sellos para un lote recuperado o trasladado sin nueva consulta. Esas rutas publicaban con `assemble`
+    sin pasar por estas fases: del 15/12 al 18/12 la noche acabó en recuperaciones y ningún autor nuevo se buscó en
+    Wikidata (2.522 sin mirar). Misma regla que en la carga normal: si una falla, se deshace solo lo suyo.
+    Devuelve las fases caídas, para avisar con `degrade` tras publicar."""
+    caidas = []
+    for fase, paso in (('fichas de autor', autores_refresh), ('fichas de sello', sellos_refresh)):
+        antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+        try:
+            paso()
+        except (Exception, SystemExit) as exc:  # noqa: BLE001
+            caidas.append((fase, exc))
+            print(f'::error::{fase} fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
+            git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+    return caidas
+
+
+def publicar_recuperado(report, **kwargs):
+    """`assemble` de un lote recuperado, con sus fases de autor y sello antes y su aviso de fase caída después."""
+    caidas = fichas_de_autor_y_sello()
+    result = assemble(report, changed=True, **kwargs)
+    for fase, exc in caidas:
+        degrade(fase, exc, 'el resto de la carga siguió')
+    return result
 
 
 def anotar_fase(phase):
