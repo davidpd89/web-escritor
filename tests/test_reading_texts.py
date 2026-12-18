@@ -68,7 +68,7 @@ class ReadingTextsTest(unittest.TestCase):
                      'texto': 'Propone una historia con un conflicto central claro y personajes obligados a elegir qué están dispuestos a arriesgar.'}
         cls.others = [
             {'modulo': 'para_quien', 'evidencias': ['categorias'],
-             'texto': 'Encaja con lectores adultos que buscan un relato de género con conflicto claro; quien prefiera lecturas tranquilas tiene opciones más serenas en el catálogo.'},
+             'texto': 'Pensado para lectores adultos que buscan un relato de género con conflicto claro; quien prefiera lecturas tranquilas tiene opciones más serenas en el catálogo.'},
             {'modulo': 'que_formato_elegir', 'evidencias': ['formatos_disponibles'],
              'texto': 'La edición impresa sirve para regalar y releer con calma, mientras que la versión digital cabe en el móvil y pesa menos en un viaje largo.'},
             {'modulo': 'lecturas_afines', 'evidencias': ['afines_catalogo'],
@@ -93,6 +93,21 @@ class ReadingTextsTest(unittest.TestCase):
         block = copy.deepcopy(self.block)
         block.update(changes)
         return texts.validate_text(self.payload, {**self.good, 'bloques': [block, *self.others]})
+
+    def test_formula_gastada_se_rechaza_al_escribir_y_lo_guardado_se_conserva(self):
+        gastado = {**self.others[0], 'texto': 'Encaja con quien' + self.others[0]['texto'][len('Pensado para'):]}
+        blocks, errors = texts.validate_text(self.payload, {**self.good, 'bloques': [self.block, gastado, *self.others[1:]]})
+        self.assertNotIn('para_quien', [x['modulo'] for x in blocks])
+        self.assertTrue(any('fórmula gastada («Encaja con quien»)' in e for e in errors), errors)
+        # En mitad del texto no es apertura; y lo ya guardado no se retira (valid_blocks no la aplica).
+        self.assertFalse(texts.APERTURA_GASTADA.match(self.others[0]['texto']))
+        self.assertEqual(texts.validate_block(self.payload, gastado), [])
+        self.assertEqual(len(texts.valid_blocks(self.payload, [gastado])), 1)
+        # El prompt lista exactamente las mismas fórmulas que el validador rechaza.
+        prompt = texts.build_prompt([self.payload])
+        self.assertNotIn('{{APERTURAS_GASTADAS}}', prompt)
+        for apertura in texts.APERTURAS_GASTADAS:
+            self.assertIn(f'«{apertura}»', prompt)
 
     def test_families_and_modules_follow_the_evidence(self):
         self.assertEqual(texts.family({'cocina', 'narrativa'}, 'x' * 300), 'practico')
