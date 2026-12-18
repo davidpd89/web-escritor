@@ -99,6 +99,54 @@ def test_claves_de_un_modulo_de_paquete() -> None:
     assert puerta_previa.claves('data/expertos.json') == ['data/expertos.json', 'expertos.json']
 
 
+def test_umbral_se_calcula_con_hilos_y_duracion_media(tmp_path: Path) -> None:
+    """pp1 (17/12): #2425 listó 239 contratos y la puerta tardó >10 min; el umbral sale del tiempo, no es fijo."""
+    pp = puerta_previa
+    assert pp.umbral(8, 30.0) == pp.PRESUPUESTO_S * 8 // 30
+    assert pp.umbral(8, 10.0) > pp.umbral(8, 30.0) > pp.umbral(4, 30.0)
+    assert pp.umbral(1, 10_000.0) == pp.UMBRAL_MINIMO
+    assert pp.duracion_media(tmp_path / 'no_existe.json') == pp.DURACION_DEFECTO_S
+    pp.anotar_duraciones([10.0, 10.0], tmp_path / 'd.json')
+    assert pp.duracion_media(tmp_path / 'd.json') == 10.0
+    pp.anotar_duraciones([30.0], tmp_path / 'd.json')
+    assert pp.duracion_media(tmp_path / 'd.json') == 20.0
+    (tmp_path / 'roto.json').write_text('{', encoding='utf-8')
+    assert pp.duracion_media(tmp_path / 'roto.json') == pp.DURACION_DEFECTO_S
+
+
+def test_recortar_deja_lo_tocado_y_antes_de_cada_push(tmp_path: Path) -> None:
+    raiz = _repo(tmp_path, {'tests/test_git_rutas_nul.py': '', 'tests/test_gh_listas.py': ''})
+    elegidos = {f'tests/test_x{i}.py': 'nombra scripts/a.py' for i in range(7)}
+    elegidos['tests/test_propio.py'] = 'tocado'
+    elegidos['scripts/check-runtime-scoping.py'] = 'verificador tras fusionar (ADR 0003), toca assets/a.js'
+    propios, delegados = puerta_previa.recortar(elegidos, raiz)
+    assert set(propios) == {'tests/test_propio.py', 'scripts/check-runtime-scoping.py',
+                            'tests/test_git_rutas_nul.py', 'tests/test_gh_listas.py'}, propios
+    assert propios['tests/test_git_rutas_nul.py'] == 'ANTES DE CADA PUSH'
+    assert delegados == 7
+
+
+def test_main_delega_en_actions_por_encima_del_umbral(tmp_path: Path, monkeypatch, capsys) -> None:
+    """El mensaje y el recorte: con más contratos que el umbral solo se listan los propios; --completa lo fuerza."""
+    raiz = _repo(tmp_path, {'tests/test_git_rutas_nul.py': ''})
+    elegidos = {f'tests/test_x{i}.py': 'nombra scripts/a.py' for i in range(50)}
+    elegidos['tests/test_propio.py'] = 'tocado'
+    monkeypatch.setattr(puerta_previa, 'raiz_actual', lambda: raiz)
+    monkeypatch.setattr(puerta_previa, 'tocados', lambda base, cwd: (['scripts/a.py'], []))
+    monkeypatch.setattr(puerta_previa, 'elegir', lambda rutas, r, nuevos: dict(elegidos))
+    monkeypatch.setattr(puerta_previa, 'duracion_media', lambda fichero=None: 30.0)
+    assert puerta_previa.main(['--lista', '-j', '1']) == 0          # umbral = 480 // 30 = 16 < 51
+    salida = capsys.readouterr().out
+    assert 'RESTO DELEGADO A ACTIONS (50 contratos)' in salida, salida
+    assert 'tests/test_propio.py' in salida and 'tests/test_git_rutas_nul.py' in salida
+    assert 'tests/test_x1.py' not in salida
+    assert puerta_previa.main(['--lista', '-j', '1', '--completa']) == 0
+    completa = capsys.readouterr().out
+    assert 'DELEGADO' not in completa and 'tests/test_x1.py' in completa
+    assert puerta_previa.main(['--lista', '-j', '8']) == 0          # umbral = 128 > 51: todo en local
+    assert 'DELEGADO' not in capsys.readouterr().out
+
+
 if __name__ == '__main__':
     import tempfile
     for prueba in (test_workflow_nuevo_alcanza_registro_y_transversales, test_tocado_y_modulo_por_import,

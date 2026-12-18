@@ -26,8 +26,9 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
+from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre worktrees
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX
-from reading_intake_core import strip_shouting, decode_text_entities
+from reading_intake_core import strip_shouting, decode_text_entities, display_author, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
@@ -295,6 +296,17 @@ def valid_isbn(value):
     return isinstance(value, str) and bool(re.fullmatch(r"97[89][0-9]{10}", value)) and sum(int(n) * (1 if i % 2 == 0 else 3) for i, n in enumerate(value)) % 10 == 0
 
 
+def presentar_nombres(libros):
+    """Autor y sello de cada libro con el nombre que se muestra («osvaldo cibils» → «Osvaldo Cibils», «DOBBS.» → «DOBBS»).
+    Las fichas de autor y de sello pasan por las mismas funciones al leerse, así el nombre sigue uniendo libro y ficha.
+    Idempotente: la cuarentena vuelve a validar el mismo lote."""
+    for b in libros:
+        b['autores'] = [display_author(n) for n in b['autores']]
+        if b.get('editorial'):
+            b['editorial'] = display_publisher(b['editorial'])
+    return libros
+
+
 def con_libro(valida):
     """Un fallo dentro de la ficha de un libro sale con ese libro en `ValidationError.libro` (y su motivo en
     `regla`): `valida` anota en `actual['libro']` la ficha que está revisando."""
@@ -302,7 +314,7 @@ def con_libro(valida):
     def envuelta(data, root):
         actual = {}
         try:
-            return valida(data, root, actual)
+            return presentar_nombres(valida(data, root, actual))
         except ValidationError as exc:
             if exc.libro is None and exc.posicion is None and exc.relacion is None and not exc.general:
                 exc.libro = actual.get('libro')
@@ -1359,6 +1371,16 @@ def book_title(b, books=()):
 AUTHOR_CACHE = {}
 
 
+def presentar_registros(registros, mostrar):
+    """Fichas con el nombre que se muestra; si dos fichas acabaran con el mismo nombre se deja la grafía de origen."""
+    nuevos = [mostrar(r['nombre']) for r in registros]
+    repetidos = {n for n in nuevos if nuevos.count(n) > 1} if len(set(nuevos)) != len(nuevos) else set()
+    for r, nombre in zip(registros, nuevos):
+        if nombre not in repetidos:
+            r['nombre'] = nombre
+    return registros
+
+
 def author_records(root=ROOT):
     """Autores validados; se leen una vez por versión del archivo, no una por ficha."""
     path = root / 'data/reading-authors.json'
@@ -1368,7 +1390,7 @@ def author_records(root=ROOT):
     key = (str(path), stat.st_mtime_ns, stat.st_size)
     if key not in AUTHOR_CACHE:
         AUTHOR_CACHE.clear()
-        AUTHOR_CACHE[key] = sin_fotos_sin_fichero(load_author_records(path), root)
+        AUTHOR_CACHE[key] = sin_fotos_sin_fichero(presentar_registros(load_author_records(path), display_author), root)
     return AUTHOR_CACHE[key]
 
 
@@ -1466,7 +1488,7 @@ def publisher_records(root=ROOT):
     key = (str(path), stat.st_mtime_ns, stat.st_size)
     if key not in PUBLISHER_CACHE:
         PUBLISHER_CACHE.clear()
-        PUBLISHER_CACHE[key] = load_publisher_records(path)
+        PUBLISHER_CACHE[key] = presentar_registros(load_publisher_records(path), display_publisher)
     return PUBLISHER_CACHE[key]
 
 
@@ -1498,7 +1520,7 @@ def directory_publisher_records(root=ROOT):
         if d.get('publish') is not True:
             continue
         web = d.get('website_url') or ''
-        rows.append({'slug': d['slug'], 'nombre': d['name'], 'grupo': d.get('group') or d['name'],
+        rows.append({'slug': d['slug'], 'nombre': display_publisher(d['name']), 'grupo': d.get('group') or d['name'],
                      'fuentes': [{'titulo': 'Web de ' + d['name'], 'url': web}] if web.startswith('https://') else [],
                      'fecha_verificacion': d.get('verified_at') or ''})
     return rows
@@ -4917,26 +4939,31 @@ def main():
     global HOY  # skipcq: PYL-W0603 - parámetro del proceso, se fija una vez al arrancar
     HOY = dia_del_despliegue(args.hoy, os.environ)
     try:
-        data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
-        books, outputs = render_outputs(root, data)
-        comparar = _Fases('comparar con disco')
-        drift = []
-        for rel, text in outputs.items():
-            target = root / rel
-            current = None if not target.exists() else (target.read_bytes().decode('utf-8') if rel.endswith('.ics') else target.read_text(encoding='utf-8'))
-            if current != text:
-                drift.append(rel)
-                if not args.check:
-                    target.parent.mkdir(parents=True, exist_ok=True)
-                    (target.write_bytes(text.encode('utf-8')) if rel.endswith('.ics') else target.write_text(text, encoding='utf-8', newline='\n'))
-        comparar.marca(f'{len(outputs)} archivos')
-        comparar.cierra()
-        require(not args.check or not drift, 'Catálogo desactualizado: ' + ', '.join(drift))
-        print(f'Catálogo OK: {len(books)} libros publicados; {len(drift)} archivos {"pendientes" if args.check else "actualizados"}.')
-        return 0
+        with cerrojo('build-reading-catalogue ' + ('--check' if args.check else '')):
+            return _construir_y_comparar(args, root)
     except (ValidationError, ValueError, KeyError, TypeError) as exc:
         print(f'ERROR: {exc}', file=sys.stderr)
         return 1
+
+
+def _construir_y_comparar(args, root):
+    data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
+    books, outputs = render_outputs(root, data)
+    comparar = _Fases('comparar con disco')
+    drift = []
+    for rel, text in outputs.items():
+        target = root / rel
+        current = None if not target.exists() else (target.read_bytes().decode('utf-8') if rel.endswith('.ics') else target.read_text(encoding='utf-8'))
+        if current != text:
+            drift.append(rel)
+            if not args.check:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                (target.write_bytes(text.encode('utf-8')) if rel.endswith('.ics') else target.write_text(text, encoding='utf-8', newline='\n'))
+    comparar.marca(f'{len(outputs)} archivos')
+    comparar.cierra()
+    require(not args.check or not drift, 'Catálogo desactualizado: ' + ', '.join(drift))
+    print(f'Catálogo OK: {len(books)} libros publicados; {len(drift)} archivos {"pendientes" if args.check else "actualizados"}.')
+    return 0
 
 
 if __name__ == '__main__':

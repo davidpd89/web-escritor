@@ -21,6 +21,10 @@ Corre cada uno igual que scripts/run-python-contracts.sh (guion con python, subr
 run-unittest-contract.py, que usa pytest para los de estilo pytest), sin red y en paralelo.
 
   python scripts/puerta_previa.py             # elegir y correr
+Si la selección supera el umbral calculado (ver PRESUPUESTO_S), corre solo lo tocado directamente y ANTES DE CADA PUSH,
+imprime «RESTO DELEGADO A ACTIONS (N contratos)» y no espera al resto.
+
+  python scripts/puerta_previa.py --completa  # forzar todos los contratos elegidos, sin delegar
   python scripts/puerta_previa.py --lista     # solo decir qué correría y por qué
   python scripts/puerta_previa.py --instalar  # gancho pre-push en este clon (todos sus worktrees)
 """
@@ -28,6 +32,7 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
+import json
 import os
 import re
 import shutil
@@ -82,6 +87,20 @@ PIDE_RECOMENDACIONES = re.compile(r'No such file or directory: .{0,200}recomenda
 LEE_GENERADO = re.compile(r'recomendaciones/|editoriales/|pagefind', re.I)
 # La puerta da respuesta rápida; un contrato lento lo corre igual la CI. 900 s por contrato la hacía de >10 min.
 PLAZO_S = int(os.environ.get('CONTRATO_TIMEOUT_S', '300'))
+# Umbral de delegación (17/12, pp1): #2425 listó 239 contratos y la puerta tardó >10 min; los trabajadores se quedaban
+# esperando y no hacían push (h7c, h8b, b5). Criterio, calculado y no fijo: la puerta debe caber en PRESUPUESTO_S.
+#   umbral = PRESUPUESTO_S * trabajos_en_paralelo / duración_media_por_contrato
+# La duración media sale de las ejecuciones anteriores (media móvil en .local/puerta_duraciones.json, que escribe la
+# propia puerta); sin datos se usa DURACION_DEFECTO_S, medida en #2425 (>600 s con 239 contratos y ~8 hilos ≈ 20-30 s).
+# Con 8 hilos y la media por defecto: 480 * 8 / 30 = 128 contratos. Por encima, solo se corre lo tocado directamente
+# (contratos tocados y verificadores tras fusionar) y ANTES DE CADA PUSH; el resto lo cubre Actions. --completa fuerza todo.
+PRESUPUESTO_S = int(os.environ.get('PUERTA_PRESUPUESTO_S', '480'))
+DURACION_DEFECTO_S = 30.0
+UMBRAL_MINIMO = 10
+DURACIONES = RAIZ / '.local' / 'puerta_duraciones.json'
+# ANTES DE CADA PUSH (norma-corta): vigilantes rápidos que siempre se corren, también con la selección delegada.
+ANTES_DE_PUSH = ('tests/test_reparar_en_origen.py', 'tests/test_check_reading_data_cobertura.py',
+                 'tests/test_gh_listas.py', 'tests/test_git_rutas_nul.py')
 GANCHO = r"""#!/bin/sh
 # Instalado por scripts/puerta_previa.py --instalar. Corre en TODOS los worktrees del clon al hacer push.
 # Se salta en ramas de automatizacion y en main. Para saltarlo a mano: SKIP_PREPUSH=1 git push
@@ -221,6 +240,45 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
     return dict(sorted(elegidos.items()))
 
 
+def duracion_media(fichero: Path = DURACIONES) -> float:
+    """Segundos medios por contrato de las ejecuciones anteriores; sin datos (o ilegibles), DURACION_DEFECTO_S."""
+    try:
+        media = float(json.loads(fichero.read_text(encoding='utf-8'))['media'])
+    except (OSError, ValueError, KeyError, TypeError):
+        return DURACION_DEFECTO_S
+    return media if media > 0 else DURACION_DEFECTO_S
+
+
+def umbral(hilos: int, media: float | None = None) -> int:
+    """Cuántos contratos caben en PRESUPUESTO_S con `hilos` en paralelo (mínimo UMBRAL_MINIMO)."""
+    media = media if media and media > 0 else DURACION_DEFECTO_S
+    return max(UMBRAL_MINIMO, int(PRESUPUESTO_S * max(1, hilos) / media))
+
+
+def recortar(elegidos: dict[str, str], raiz: Path) -> tuple[dict[str, str], int]:
+    """(lo que se corre en local, contratos delegados a Actions): lo tocado directamente (contratos tocados y
+    verificadores tras fusionar) más ANTES_DE_PUSH. El resto de lo elegido es lo delegado."""
+    propios = {c: m for c, m in elegidos.items() if m == 'tocado' or m.startswith('verificador tras fusionar')}
+    for c in ANTES_DE_PUSH:
+        if (raiz / c).is_file():
+            propios.setdefault(c, 'ANTES DE CADA PUSH')
+    return dict(sorted(propios.items())), len(set(elegidos) - set(propios))
+
+
+def anotar_duraciones(segundos: list[float], fichero: Path = DURACIONES) -> None:
+    """Media móvil (peso 1/2 a lo anterior) de la duración por contrato; es la base del umbral siguiente."""
+    if not segundos:
+        return
+    media = sum(segundos) / len(segundos)
+    previa = duracion_media(fichero) if fichero.is_file() else media
+    try:
+        fichero.parent.mkdir(parents=True, exist_ok=True)
+        fichero.write_text(json.dumps({'media': round((previa + media) / 2, 2), 'contratos': len(segundos)}),
+                           encoding='utf-8')
+    except OSError:
+        pass                                  # solo afina el umbral; no puede tumbar la puerta
+
+
 def arbol_de_prueba(raiz: Path, destino: Path) -> Path:
     """Copia de trabajo temporal como la de la CI (todo menos recomendaciones/ y pagefind/) con los cambios sin
     confirmar del worktree. Los worktrees ligeros no traen data/ ni assets/, y muchos contratos los leen."""
@@ -271,9 +329,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument('--base', default='origin/main')
     ap.add_argument('--lista', action='store_true', help='solo mostrar qué correría y por qué')
     ap.add_argument('--instalar', action='store_true', help='instalar el gancho pre-push en este clon')
+    ap.add_argument('--completa', action='store_true', help='correr todos los contratos elegidos, sin delegar en Actions')
     ap.add_argument('--desde-gancho', action='store_true', help=argparse.SUPPRESS)
     ap.add_argument('-j', type=int, default=os.cpu_count() or 4)
     a = ap.parse_args(argv)
+    os.environ.setdefault('WEB_ESCRITOR_LLAMANTE', 'puerta_previa')   # cerrojo_build_pesado: delega en Actions al agotar el tope
     for flujo in (sys.stdout, sys.stderr):      # la consola de Windows no es UTF-8 y la salida de los tests sí
         flujo.reconfigure(encoding='utf-8', errors='replace')
 
@@ -294,12 +354,18 @@ def main(argv: list[str] | None = None) -> int:
     rutas, nuevos = tocados(a.base, raiz)
     elegidos = elegir(rutas, raiz, tuple(nuevos))
     print(f'puerta previa: {len(rutas)} ficheros cambiados, {len(elegidos)} contratos afectados')
+    limite = umbral(a.j, duracion_media())
+    if not a.completa and len(elegidos) > limite:
+        print(f'más de {limite} contratos (umbral: {PRESUPUESTO_S} s x {a.j} hilos / {duracion_media():.0f} s por '
+              'contrato); en local solo lo tocado directamente y ANTES DE CADA PUSH (--completa para todo)')
+        elegidos, delegados = recortar(elegidos, raiz)
+        print(f'RESTO DELEGADO A ACTIONS ({delegados} contratos)')
     for c, motivo in elegidos.items():
         print(f'  {c}  ({motivo})')
     if a.lista or not elegidos:
         return 0
 
-    fallos, sin_recomendaciones, lentos = [], [], []
+    fallos, sin_recomendaciones, lentos, duraciones = [], [], [], []
     with tempfile.TemporaryDirectory(prefix='puerta-previa-', ignore_cleanup_errors=True) as tmp:
         (Path(tmp) / 'pytest').mkdir()
         arbol = raiz
@@ -314,6 +380,8 @@ def main(argv: list[str] | None = None) -> int:
                 for contrato, rc, segundos, salida in pool.map(
                         lambda c: correr_uno(c, arbol, Path(tmp) / 'pytest'), elegidos):
                     print(f'{"ok " if rc == 0 else "FALLA"} {segundos:5.0f} s  {contrato}')
+                    if rc != 124:
+                        duraciones.append(segundos)
                     if rc == 124:
                         lentos.append(contrato)
                     elif rc and (arbol != raiz and PIDE_RECOMENDACIONES.search(salida)
@@ -324,6 +392,8 @@ def main(argv: list[str] | None = None) -> int:
         finally:
             if arbol != raiz:
                 git('worktree', 'remove', '--force', str(arbol), cwd=raiz)
+    if len(duraciones) >= 5:                  # con pocos contratos la media no dice nada del resto
+        anotar_duraciones(duraciones)
     for contrato, salida in fallos:
         print(f'\n===== {contrato} =====\n{salida[-4000:]}')
     if sin_recomendaciones:

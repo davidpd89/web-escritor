@@ -31,6 +31,7 @@ from __future__ import annotations
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+from cerrojo_build_pesado import cerrojo  # noqa: E402  (un solo build pesado a la vez entre worktrees)
 
 import argparse
 import hashlib
@@ -451,7 +452,8 @@ def main() -> int:
 
     if args.check:
         return check(root, out_dir)
-    return build(root, out_dir, src_dir)
+    with cerrojo('build-pagefind-index'):   # pagefind: 0,9-1,7 GB de RAM
+        return build(root, out_dir, src_dir)
 
 
 if __name__ == "__main__":
