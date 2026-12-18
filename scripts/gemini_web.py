@@ -13,6 +13,8 @@ from meta_control import Control, control_dir
 
 # Cargar la página tarda segundos: una navegación que no acaba en 90 s está colgada; no se espera el turno entero.
 NAVEGAR_MS = 90000
+# El editor corta en silencio lo que pase de 32.000 caracteres (medido 18/12/2026): el lote se ajusta antes.
+MAX_CHARS = 31000
 URL = 'https://gemini.google.com/app'
 EDITOR = '[contenteditable="true"][role="textbox"]'
 RESPONSE = 'model-response message-content'
@@ -92,4 +94,5 @@ def make_send(puerto):
                 cerrar(page)
 
     send.origen = 'gemini-web'
+    send.max_chars = MAX_CHARS
     return send
