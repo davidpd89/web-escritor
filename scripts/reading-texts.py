@@ -595,12 +595,15 @@ def validate_block(p, x):
         return ['marcado del chat o nombres internos de los datos: escribe para el lector, sin claves como formatos_disponibles']
     # 18/12: los puntos dentro de un título citado («Traducción alemán-español. Aprendizaje… (4ª ed.). Guía») no
     # cierran frase; contaban como tales y Copilot no salía de las correcciones.
-    errors = ['más de cuatro frases'] if len(re.findall(r'[.!?](?:\s|$)', sin_titulos(p, text).strip())) > 4 else []
-    if meta := META.search(text):
+    # Las comprobaciones de vocabulario miran el texto sin los títulos: «…música, retórica y ritmo en la poesía…» es
+    # el nombre de un afín, no una valoración, y ninguna corrección puede quitarlo (la ficha se perdía tras tres turnos).
+    plain = sin_titulos(p, text)
+    errors = ['más de cuatro frases'] if len(re.findall(r'[.!?](?:\s|$)', plain.strip())) > 4 else []
+    if meta := META.search(plain):
         errors.append('habla de las fuentes en vez de informar: ' + meta.group(0).lower())
-    if tell := AI_TELLS.search(text):
+    if tell := AI_TELLS.search(plain):
         errors.append('muletilla: ' + tell.group(0).lower())
-    if TAXONOMY.search(text):
+    if TAXONOMY.search(plain):
         errors.append('nombra las categorías del catálogo: explica el parecido para el lector (tema, tono, público, autoría)')
     if x['modulo'] == 'lecturas_afines' and not linked(p, text):
         errors.append('no nombra ningún título de afines_catalogo')
@@ -622,7 +625,7 @@ def validate_block(p, x):
     claims -= {m.group(0).lower() for m in CLAIMS.finditer(source)}
     if claims:
         errors.append('afirmaciones sin respaldo: ' + ', '.join(sorted(claims)))
-    if opinion := OPINION.search(text):
+    if opinion := OPINION.search(plain):
         errors.append('valoración: ' + opinion.group(0).lower())
     known = set(words(cited + ' ' + own))
     # Mayúscula a mitad de frase = nombre propio: tiene que venir de las evidencias citadas.
