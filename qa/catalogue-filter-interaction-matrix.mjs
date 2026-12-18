@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import {fichasDelIndice} from './lib/catalogo-indice.mjs';
 
 const origin = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const browser = await chromium.launch({
@@ -41,13 +42,14 @@ try {
   }, null, { timeout: 60000 });
   await page.waitForFunction(() => !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
 
-  const model = await page.locator('[data-catalogue-book]').evaluateAll(cards => {
+  // Modelo desde el índice completo: en el DOM solo está la página visible (#2383).
+  const model = (cards => {
     const monthEnd = month => new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).toISOString().slice(0, 10);
     return cards.map(card => {
       const d = card.dataset;
       const lower = d.published || (d.publishedMonth ? `${d.publishedMonth}-01` : d.year ? `${d.year}-01-01` : '');
       const upper = d.published || (d.publishedMonth ? monthEnd(d.publishedMonth) : d.year ? `${d.year}-12-31` : '');
-      const isbn = d.isbn || card.querySelector('[data-isbn]')?.dataset.isbn || '';
+      const isbn = d.isbn || '';
       return {
         id: d.bookId,
         group: d.group || '',
@@ -65,7 +67,7 @@ try {
         })),
       };
     });
-  });
+  })(await fichasDelIndice(page));
   catalogueSize = model.length;
   assert.ok(model.length > 100, `se esperaban las páginas completas, solo hay ${model.length} libros`);
   const today = await page.evaluate(() => new Intl.DateTimeFormat('sv-SE', {

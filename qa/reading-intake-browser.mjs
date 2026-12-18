@@ -19,7 +19,9 @@ try {
   await page.goto(base + '/recomendaciones/');
   await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
   await page.locator('[data-filter="q"]').waitFor({ state: 'visible' });
-  assert.equal(await page.locator('[data-catalogue-book]').count(), books.length);
+  // Solo la página visible tiene tarjetas en el DOM (buscador sin DOM, #2383); el total sale del dato de la raíz.
+  assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(books.length, 24));
+  assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'), String(books.length));
   // Todos los ISBN los cubre tests/test_reading_catalogue_isbn_search_smoke.py en lineal; aquí una muestra repartida
   // (primero, último y ~40 entre medias). Antes se tecleaban los 4945: cuadrático, no cabía en el job al crecer (15/11).
   const step = Math.max(1, Math.floor(imported.length / 40));
