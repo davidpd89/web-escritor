@@ -19,6 +19,13 @@ CARRILES = [('gemini', 'gemini-web', 9229, False), ('meta', 'meta', 9239, True),
 # Copilot usa el perfil con la sesión Business que abre el lanzador de Edge (9264): una sola sesión que renovar.
 # Las reservas de la carpeta out compartida reparten los libros (y con --agrupar-autor, los autores) entre carriles.
 PERFILES = {'copilot': Path.home() / '.edge-copilot-9264'}
+# 18/12: los carriles escribían en <base>/out, que nadie publica, con reservas propias: 4.144 fichas sin subir y
+# 13.837 repetidas con GPT/Meta 9265. Por defecto usan la salida que publica la tarea web-escritor-textos a las 21 h.
+SALIDA_PUBLICADA = Path(r'C:\GIT\wt-textos-bucle\.local\reading-texts\out')
+
+
+def salida(args):
+    return getattr(args, 'out', None) or args.base / 'out'
 
 
 def orden(args, name, provider, port, reverse):
@@ -26,7 +33,7 @@ def orden(args, name, provider, port, reverse):
     result = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u',
               str(ROOT / 'scripts/textos_web_bucle.py'), '--proveedor', provider,
               '--puerto', str(port), '--perfil', str(PERFILES.get(name, base / ('perfil-' + name))),
-              '--estado', str(base / (name + '-state.json')), '--out', str(base / 'out')]
+              '--estado', str(base / (name + '-state.json')), '--out', str(salida(args))]
     if reverse:
         result.append('--desde-final')
     if args.agrupar_autor:
@@ -60,7 +67,7 @@ def servir(args):
             (args.base / 'servicios.json').write_text(json.dumps({
                 'inicio_epoch': started, 'commit_codigo': commit, 'worktree': str(ROOT),
                 'supervisor': os.getpid(), 'hijos': {name: child.pid for name, child in children},
-                'salida': str(args.base / 'out'), 'publicacion': False,
+                'salida': str(salida(args)), 'publicacion': salida(args) == SALIDA_PUBLICADA,
                 'agrupar_autor': args.agrupar_autor, 'batch': args.batch,
             }, indent=2), encoding='utf-8')
             while all(child.poll() is None for _, child in children):
@@ -80,6 +87,8 @@ def main(argv=None):
     parser.add_argument('--base', required=True, type=Path)
     parser.add_argument('--agrupar-autor', action='store_true')
     parser.add_argument('--batch', type=int)
+    parser.add_argument('--out', type=Path, default=SALIDA_PUBLICADA,
+                        help='salida compartida con los demás bucles de textos (por defecto, la que se publica)')
     args = parser.parse_args(argv)
     if args.batch is not None and args.batch < 1:
         parser.error('--batch debe ser positivo')

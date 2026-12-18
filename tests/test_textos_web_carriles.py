@@ -33,6 +33,12 @@ class CarrilesTests(unittest.TestCase):
         with patch.object(carriles, 'servir', side_effect=BlockingIOError) as serve:
             self.assertEqual(carriles.main(['--base', 'servicio', '--agrupar-autor', '--batch', '20']), 0)
             self.assertEqual(serve.call_args.args[0].batch, 20)
+            self.assertEqual(serve.call_args.args[0].out, carriles.SALIDA_PUBLICADA)
+
+    def test_lanes_write_where_publication_reads_by_default(self):
+        args = SimpleNamespace(base=Path('servicio'), agrupar_autor=False, batch=None, out=carriles.SALIDA_PUBLICADA)
+        command = carriles.orden(args, *carriles.CARRILES[0])
+        self.assertEqual(command[command.index('--out') + 1], str(carriles.SALIDA_PUBLICADA))
 
 
 if __name__ == '__main__':
