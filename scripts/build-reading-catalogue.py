@@ -18,6 +18,7 @@ import os
 import re
 import unicodedata
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, quote, quote_plus, urlparse
@@ -25,6 +26,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
+from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre worktrees
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX
 from reading_intake_core import strip_shouting, decode_text_entities, display_author, display_publisher
 from reading_titles import display_title, etiqueta_paginas
@@ -2262,7 +2264,9 @@ def filter_panel(search, facets, controls, quick=''):
     """Un panel para libros, autores y sellos; los motores conservan sus propios filtros."""
     form_id = 'catalogue-search-form'
     attributes = 'data-catalogue-filters'
-    search = search.replace('<input ', f'<input form="{form_id}" ')
+    # El buscador vive fuera del <fieldset disabled>: sin JavaScript tiene que declararse deshabilitado él mismo
+    # (reading-catalogue.js lo habilita con el resto en enableControls) o aparenta buscar y solo recarga la página.
+    search = search.replace('<input ', f'<input form="{form_id}" disabled ')
     rail = ''.join(f'<button type="button" data-catalogue-unfold="{key}" aria-label="Abrir {label}" title="{label}">{icon}</button>'
                    for key, label, icon in [('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato', '▣'), ('precio', 'Precio', '€'), ('paginas', 'Páginas', '≡')]
                    if f'data-facet-group="{key}"' in facets or f'data-panel-section="{key}"' in facets + controls)
@@ -2659,30 +2663,59 @@ def _shingles5(texto):
     return {' '.join(palabras[i:i + 5]) for i in range(max(1, len(palabras) - 4))} if palabras else set()
 
 
+def _pilot_prefix(size):
+    """Cuántos shingles (los más raros primero) indexar y consultar de un bloque de `size` para no perder ningún par
+    con Jaccard >= PILOT_DUP_MAX (filtro por prefijo, Bayardo et al. 2007): un par así comparte al menos
+    ceil(t·size) shingles, así que sus prefijos de size - ceil(t·size) + 1 se cortan. Uno de margen frente al redondeo."""
+    return size - max(1, math.ceil(PILOT_DUP_MAX * size) - 1) + 1
+
+
 def pilot_blocks(data):
     """{id: html} del piloto: publicadas, sin textos propios y con la sinopsis más corta (orden estable), saltando los
-    bloques casi idénticos a uno ya elegido (tomos de una serie con las mismas fichas). Solo con índice activo."""
+    bloques casi idénticos a uno ya elegido (tomos de una serie con las mismas fichas). Solo con índice activo.
+
+    17/12: comparar cada bloque con todos los elegidos que comparten algún shingle costaba ~105 s del build (51 M
+    comparaciones: las frases fijas del bloque las comparten casi todos). Ahora solo se buscan los elegidos que
+    comparten un shingle del prefijo de rareza (`_pilot_prefix`) y a esos se les calcula el Jaccard exacto con la
+    misma división: mismos elegidos, mismo orden."""
     def pick():
         pool = [x for x in published_books(data) if x['id'] not in OWN_TEXTS]
         pool.sort(key=lambda x: (len(x.get('sinopsis_completa') or x.get('descripcion_breve') or ''), x['id']))
-        chosen, index = {}, {}
-        sizes = {}
-        for x in pool:
+        # Los PILOT_LIMIT primeros se pintan siempre (cada vuelta elige como mucho uno): de ellos sale el orden fijo
+        # de rareza de los shingles, igual para todos los bloques (lo exige el filtro por prefijo).
+        head = min(len(pool), PILOT_LIMIT)
+        blocks = [isbn_facts_block(data, x, _pilot=True) for x in pool[:head]]
+        shingles = [_shingles5(html) if html else set() for html in blocks]
+        freq = {}
+        for sh in shingles:
+            for h in sh:
+                freq[h] = freq.get(h, 0) + 1
+        chosen, index, kept = {}, {}, {}
+        for n, x in enumerate(pool):
             if len(chosen) >= PILOT_LIMIT:
                 break
-            html = isbn_facts_block(data, x, _pilot=True)
+            html = blocks[n] if n < head else isbn_facts_block(data, x, _pilot=True)
             if not html:
                 continue
-            sh = _shingles5(html)
-            common = {}
-            for h in sh:
+            sh = shingles[n] if n < head else _shingles5(html)
+            prefix = sorted(sh, key=lambda h: (freq.get(h, 0), h))[:_pilot_prefix(len(sh))]
+            seen, dup = set(), False
+            for h in prefix:
                 for j in index.get(h, ()):
-                    common[j] = common.get(j, 0) + 1
-            if any(c / (len(sh) + sizes[j] - c) >= PILOT_DUP_MAX for j, c in common.items()):
+                    if j in seen:
+                        continue
+                    seen.add(j)
+                    c = len(sh & kept[j])
+                    if c / (len(sh) + len(kept[j]) - c) >= PILOT_DUP_MAX:
+                        dup = True
+                        break
+                if dup:
+                    break
+            if dup:
                 continue
             chosen[x['id']] = html
-            sizes[x['id']] = len(sh)
-            for h in sh:
+            kept[x['id']] = sh
+            for h in prefix:
                 index.setdefault(h, []).append(x['id'])
         return chosen
     return cached(data, 'pilot_blocks', pick)
@@ -2762,7 +2795,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
@@ -2820,6 +2853,9 @@ def related_pool(data):
     if indexed:
         _RELATED_POOL.clear()
         _RELATED_POOL.update(pool, index=CATEGORY_INDEX)
+        # El mismo dict que las llamadas siguientes: devolver la copia local dejaba su pool['final'] fuera de la
+        # caché y related_reciprocal se calculaba dos veces por build (52.250 fichas para 26.125 libros, 16/12/2026).
+        return _RELATED_POOL
     return pool
 
 
@@ -2842,9 +2878,61 @@ RELATED_LIMIT = 6        # huecos del carrusel
 RELATED_RECIPROCAL = 5   # huecos como maximo que un libro cede a otros que lo tienen entre sus afines (de los 6)
 RELATED_WEAK = 2         # solo se refuerza a libros con 2 entrantes o menos
 RELATED_ROUNDS = 5       # pasadas de reparto: cada una cuenta con el reparto de la anterior
+RELATED_SHARED_TOP = 64  # filas ajenas guardadas por clave compartida (si no bastan, se calcula la ficha entera)
 
 
-def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
+def _related_shared_head(pool, shared, book, wanted, own_public, age, authors, weight):
+    """Las RELATED_LIMIT*4 primeras filas del orden de _related_base, con la puntuación compartida entre libros.
+
+    Dentro del pool, la puntuación de un candidato ajeno y el filtro de público y edad solo dependen de (categorías
+    buscadas, público, edad mínima): 26.125 libros comparten 1.996 claves (16/12/2026) y puntuar cada ficha por
+    separado era la fase dominante del build (941 s de 1.540 en local). Se guarda por clave el principio del orden
+    ajeno; los libros del mismo autor (siempre delante) se puntúan aparte con las mismas sumas en el mismo orden, así
+    que salen los mismos floats. None si las filas guardadas no bastan: entonces se calcula como siempre."""
+    books_,ties,order=pool['books'],pool['ties'],sorted(wanted)
+    key=(frozenset(wanted),own_public,age)
+    rows=shared.get(key)
+    if rows is None:
+        publics,ages=pool['publics'],pool['ages']
+        score={}
+        for c in order:
+            w=weight[c]
+            for n in pool['by_cat'].get(c,()):
+                score[n]=score.get(n,0)+w
+        ranked=[]
+        for n,s in score.items():
+            cid=books_[n]['id']
+            other,other_age=publics[cid],ages[cid]
+            if (own_public and other and own_public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
+                continue
+            ranked.append((0,-round(s,9),ties[n],n))
+        rows=shared[key]=(heapq.nsmallest(RELATED_SHARED_TOP,ranked),len(ranked)>RELATED_SHARED_TOP)
+    same=set()
+    for name in authors:
+        same.update(pool['by_author'].get(name,()))
+    head=[]
+    for n in same:
+        candidate=books_[n]
+        if candidate['id']==book['id']:
+            continue
+        theirs,s=pool['cats'][candidate['id']],0
+        for c in order:
+            if c in theirs:
+                s=s+weight[c]
+        head.append((-1,-round(s,9),ties[n],n))
+    head.sort()
+    del head[RELATED_LIMIT*4:]
+    top,truncated=rows
+    for row in top:
+        if len(head)>=RELATED_LIMIT*4:
+            return head
+        candidate=books_[row[3]]
+        if candidate['id']!=book['id'] and authors.isdisjoint(candidate['autores']):
+            head.append(row)
+    return head if len(head)>=RELATED_LIMIT*4 or not truncated else None
+
+
+def _related_base(data, book, wider=None, shared=None):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     # Cada categoría compartida pesa por lo rara que es («Hockey» dice más que «Romance») y no se cruzan públicos.
     mine=categories(data,book)
     own={c['id'] for c in mine}
@@ -2856,6 +2944,34 @@ def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refa
     own_public,age=audience(own),min_age(book)
     authors=set(book['autores'])
     weight={c:math.log(total/df[c]) for c in wanted}  # mismo valor y mismo orden de suma que antes
+    head=_related_shared_head(pool,shared,book,wanted,own_public,age,authors,weight) if shared is not None and inside else None
+    if head is None:
+        head=_related_head(pool,book,wanted,own_public,age,authors,weight)
+    # r30 (02/12): otra edición de la misma obra no es una recomendación (347 fichas se recomendaban a sí mismas
+    # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
+    # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
+    # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
+    books_=pool['books']
+    anchor=related_work(book)
+    seen=[]
+    picked=[]
+    for row in head:
+        candidate=books_[row[3]]
+        w=related_work(candidate)
+        if same_work_as(anchor,w) or w in seen:
+            continue
+        seen.append(w)
+        if wider is not None:
+            wider.append(candidate)
+        if len(picked)<RELATED_LIMIT:
+            picked.append(candidate)
+        if len(picked)==RELATED_LIMIT and wider is None:
+            break
+    return picked,(authors,weight,mine)
+
+
+def _related_head(pool, book, wanted, own_public, age, authors, weight):
+    """Las RELATED_LIMIT*4 primeras filas (autor propio primero, más puntuación, título, id) de una ficha, sin compartir."""
     # Puntuación acumulada por categoría en orden fijo: cada candidato suma sus categorías compartidas en el mismo
     # orden que sum(weight[c] for c in sorted(shared)), así que da los mismos floats sin intersecar un conjunto por
     # candidato (las categorías comunes traen miles: 308 s del build con 17.290 libros, 04/12/2026). Orden fijo y
@@ -2882,26 +2998,7 @@ def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refa
                 continue
         # Clave de orden ya montada: (autor propio primero, más puntuación, título, id), como la key de antes.
         ranked.append((-same_author,-round(score.get(n,0),9),ties[n],n))
-    # r30 (02/12): otra edición de la misma obra no es una recomendación (347 fichas se recomendaban a sí mismas
-    # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
-    # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
-    # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
-    anchor=related_work(book)
-    seen=[]
-    picked=[]
-    for row in heapq.nsmallest(RELATED_LIMIT*4,ranked):
-        candidate=books_[row[3]]
-        w=related_work(candidate)
-        if same_work_as(anchor,w) or w in seen:
-            continue
-        seen.append(w)
-        if wider is not None:
-            wider.append(candidate)
-        if len(picked)<RELATED_LIMIT:
-            picked.append(candidate)
-        if len(picked)==RELATED_LIMIT and wider is None:
-            break
-    return picked,(authors,weight,mine)
+    return heapq.nsmallest(RELATED_LIMIT*4,ranked)
 
 
 def related_work(b):
@@ -2955,10 +3052,10 @@ def related_reciprocal(data, pool):
     if 'final' in pool:
         return pool['final']
     books=pool['books']
-    base,wider={},{}
+    base,wider,shared={},{},{}
     for x in books:
         extra=[]
-        base[x['id']]=_related_base(data,x,wider=extra)
+        base[x['id']]=_related_base(data,x,wider=extra,shared=shared)
         wider[x['id']]=extra
     by_id={x['id']:x for x in books}
     work={x['id']:related_work(x) for x in books}
@@ -3140,6 +3237,8 @@ def _plain(title):
     return unicodedata.normalize('NFKD', title).encode('ascii', 'ignore').decode().casefold()
 
 
+# Funciones puras del título, memorizadas (17/12): el build las pedía ~850.000 veces para ~26.000 títulos (68 s).
+@functools.lru_cache(maxsize=None)
 def edition_key(title):
     """Misma obra en otra edición: título sin acentos, sin marcas de edición ni paréntesis («(Bolsillo)»,
     «(Biblioteca Agatha Christie)»). Los paréntesis que distinguen obras los separa `group_editions`."""
@@ -3152,6 +3251,7 @@ ADAPTATION_BRACKET = re.compile(r'\((?:comic|novela grafica|manga|graphic novel|
                                 r'version (?:libre|juvenil|infantil)|resumen)\)')
 
 
+@functools.lru_cache(maxsize=None)
 def adaptation_kind(title):
     """'comic', 'novela grafica'… si el título lo marca como adaptación; '' si es el texto de siempre."""
     hit = ADAPTATION_BRACKET.search(_plain(title))
@@ -3163,6 +3263,7 @@ def work_group_key(title):
     return edition_key(title), adaptation_kind(title)
 
 
+@functools.lru_cache(maxsize=None)
 def edition_subject(title):
     """Lo que dicen los paréntesis que no son marca de edición: «(Química)» → «quimica»; «(Bolsillo)» → ''."""
     parts = [a or b for a, b in BRACKETS.findall(ADAPTATION_BRACKET.sub(' ', _plain(title)))]  # la adaptación ya va en la clave
@@ -3256,9 +3357,25 @@ def work_year_label(year):
     return f'{-year} a. C.' if year < 0 else str(year)
 
 
+_AUTHOR_BY_NAME: dict = {}
+
+
+def _author_by_name(authors):
+    """{nombre: primer autor con ese nombre} de `authors`, como el next() que recorría la lista en cada ficha; se
+    rehace si cambia la lista (otro objeto u otra longitud)."""
+    hit = _AUTHOR_BY_NAME.get('v')
+    if hit and hit[0] is authors and hit[1] == len(authors):
+        return hit[2]
+    by_name = {}
+    for a in authors:
+        by_name.setdefault(a['nombre'], a)
+    _AUTHOR_BY_NAME['v'] = (authors, len(authors), by_name)
+    return by_name
+
+
 def book_saga(b, authors):
     """Saga del texto propio del primer autor que incluye esta obra (misma obra en otra edición cuenta), o None."""
-    a = next((a for a in authors if a['nombre'] == b['autores'][0]), None) if b.get('autores') else None
+    a = _author_by_name(authors).get(b['autores'][0]) if b.get('autores') else None
     key = edition_key(b['titulo'])
     for s in (AUTHOR_TEXTS.get(a.get('slug')) or {}).get('sagas', []) if a else []:
         if any(edition_key(x) == key for x in s['libros']):
@@ -4673,9 +4790,35 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, genre
     return original.replace('</main>', block + '</main>', 1)
 
 
+class _Fases:
+    """Tiempo por fase de render_outputs (16/12): una línea por fase en stderr y, en CI, en el resumen del paso."""
+
+    def __init__(self, nombre):
+        self.nombre, self.filas = nombre, []
+        self.inicio = self.ultimo = time.perf_counter()
+
+    def marca(self, fase):
+        ahora = time.perf_counter()
+        self.filas.append((fase, ahora - self.ultimo))
+        self.ultimo = ahora
+        print(f'[{self.nombre}] {fase}: {self.filas[-1][1]:.1f} s', file=sys.stderr, flush=True)
+
+    def cierra(self):
+        total = time.perf_counter() - self.inicio
+        print(f'[{self.nombre}] total: {total:.1f} s', file=sys.stderr, flush=True)
+        resumen = os.environ.get('GITHUB_STEP_SUMMARY')
+        if resumen:
+            with open(resumen, 'a', encoding='utf-8', newline='\n') as fh:
+                fh.write(f'### {self.nombre}: {total:.1f} s\n\n| fase | s |\n|---|---:|\n')
+                fh.writelines(f'| {f} | {t:.1f} |\n' for f, t in self.filas)
+                fh.write('\n')
+
+
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
+    fases = _Fases('render_outputs')
     books = validate(data, root)  # fija OFFERS_SWEEP
+    fases.marca('validar')
     OWN_TEXTS.clear()
     OWN_TEXTS.update(load_own_texts(root))
     AUTHOR_TEXTS.clear()
@@ -4693,34 +4836,42 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     WORK_OF.update(work_of)
     index_categories(data)
     authors = author_records(root)
+    fases.marca('cargar textos, obras y autores')
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hub_ctx = hub_context(data, books)
     hubs = render_hub_pages(data, books, template, hub_ctx)
     outputs = {'recomendaciones/index.html': hubs[0], CATALOGUE_INDEX_PATH: catalogue_index(data, hub_ctx)}
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
+    fases.marca('hubs y portada')
     for b in books:
         outputs[url(b).lstrip('/') + 'index.html'] = render_book(data, b, template)
+    fases.marca(f'fichas de libro ({len(books)})')
     active_authors = [a for a in authors if any(a['nombre'] in b['autores'] for b in books)]
     anchor = data_anchor(books)
     for a in active_authors:
         outputs[author_url(a).lstrip('/') + 'index.html'] = render_author(a, data, books, template, active_authors, anchor)
+    fases.marca(f'fichas de autor ({len(active_authors)})')
     catalogue_publishers = all_publisher_records(root)
     author_pages = max(1, math.ceil(len(author_rows(active_authors, books, data, catalogue_publishers, data_anchor(books))) / CATALOGUE_PAGE_SIZE))
     publisher_index_pages = max(1, math.ceil(len(publisher_rows(catalogue_publishers, books, data, data_anchor(books))) / hub_page_size(publisher_hub_spec())))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(active_authors, books, template, data, number, catalogue_publishers)
+    fases.marca(f'índice de autores ({author_pages} páginas)')
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
         outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, [c for c, _ in genre_hubs(data, books)], publisher_index_pages)
+    fases.marca('créditos y mapa')
     active_publishers = [p for p in catalogue_publishers if any(book_publisher_slug(b) == p['slug'] for b in books)]
     publisher_pages = {p['slug']: publisher_page_count(p, books) for p in active_publishers}
     for p in active_publishers:
         for number in range(1, publisher_pages[p['slug']] + 1):
             outputs[publisher_page_url(p, number).lstrip('/') + 'index.html'] = render_publisher(p, data, books, template, {a['nombre'] for a in authors}, active_authors, number)
+    fases.marca(f'fichas de sello ({len(active_publishers)})')
     for number in range(1, publisher_index_pages + 1):
         outputs[catalogue_page_url(number, PUBLISHERS_BASE).lstrip('/') + 'index.html'] = render_publishers_index(catalogue_publishers, books, template, data, number)
+    fases.marca(f'índice de sellos ({publisher_index_pages} páginas)')
     hubs = genre_hubs(data, books)
     for c, selected in hubs:
         outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors)
@@ -4728,6 +4879,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     for c, selected in hubs:
         outputs[genre_feed_path(c)] = render_feed('Novedades de ' + _genre_label(c) + ' · David Porto Díaz', genre_url(c), 'Últimos libros de ' + _genre_label(c) + ' publicados, con ficha de edición.', selected, anchor_day, genre_feed_path(c))
     outputs[NEWS_FEED_PATH] = render_feed('Novedades de libros · David Porto Díaz', '/recomendaciones/', 'Últimos libros publicados en el catálogo, con ficha de edición.', books, anchor_day, NEWS_FEED_PATH)
+    fases.marca(f'géneros y feeds ({len(hubs)})')
     if hubs:
         outputs[GENRES_BASE.lstrip('/') + 'index.html'] = render_genres_index(hubs, books, template)
     if week_page := render_week_page(books, data, template, hubs):
@@ -4736,6 +4888,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[DEALS_PATH] = render_deals(books)
     outputs[OFFERS_STATE_PATH] = json.dumps({'schema_version': 1, 'comprobado': OFFERS_SWEEP}) + '\n'
     outputs.update(render_llms(data, books, active_authors, active_publishers, root))
+    fases.marca('semana, ics, ofertas y llms')
     existing = root / 'recomendaciones/libros'
     orphans = [p for p in existing.glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/pagina').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
@@ -4748,6 +4901,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         if stale.relative_to(root).as_posix() not in outputs:
             outputs[stale.relative_to(root).as_posix()] = genre_redirect(stale.parent.name)
             outputs[stale.parent.relative_to(root).as_posix() + '/feed.xml'] = render_feed('Género sin página propia', '/recomendaciones/', 'Este género ya no tiene página propia.', [], data_anchor(books), stale.parent.relative_to(root).as_posix() + '/feed.xml')
+    fases.marca('huérfanas')
     require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas')
     # El registro versionado no entra en la huella de materializar: si solo cambia él, la caché de generados
     # devuelve el registro anterior. Un cambio a mano en el registro necesita tocar también una fuente.
@@ -4769,6 +4923,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id':f'reading-page-editorial-{p["slug"]}-{n}','url':publisher_page_url(p, n),'label':f'{p["nombre"]}: página {n}','shortLabel':f'{p["nombre"]} · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':publisher_page_url(p, n).lstrip('/')+'index.html'} for p in active_publishers for n in range(2, publisher_pages[p['slug']] + 1)]
     registry['entries'] = merge_registry(previous, registry['entries'])
     outputs['data/content-registry.json'] = json.dumps(registry, ensure_ascii=False, indent=2) + '\n'
+    fases.marca('registro')
+    fases.cierra()
     return books, outputs
 
 
@@ -4783,23 +4939,31 @@ def main():
     global HOY  # skipcq: PYL-W0603 - parámetro del proceso, se fija una vez al arrancar
     HOY = dia_del_despliegue(args.hoy, os.environ)
     try:
-        data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
-        books, outputs = render_outputs(root, data)
-        drift = []
-        for rel, text in outputs.items():
-            target = root / rel
-            current = None if not target.exists() else (target.read_bytes().decode('utf-8') if rel.endswith('.ics') else target.read_text(encoding='utf-8'))
-            if current != text:
-                drift.append(rel)
-                if not args.check:
-                    target.parent.mkdir(parents=True, exist_ok=True)
-                    (target.write_bytes(text.encode('utf-8')) if rel.endswith('.ics') else target.write_text(text, encoding='utf-8', newline='\n'))
-        require(not args.check or not drift, 'Catálogo desactualizado: ' + ', '.join(drift))
-        print(f'Catálogo OK: {len(books)} libros publicados; {len(drift)} archivos {"pendientes" if args.check else "actualizados"}.')
-        return 0
+        with cerrojo('build-reading-catalogue ' + ('--check' if args.check else '')):
+            return _construir_y_comparar(args, root)
     except (ValidationError, ValueError, KeyError, TypeError) as exc:
         print(f'ERROR: {exc}', file=sys.stderr)
         return 1
+
+
+def _construir_y_comparar(args, root):
+    data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
+    books, outputs = render_outputs(root, data)
+    comparar = _Fases('comparar con disco')
+    drift = []
+    for rel, text in outputs.items():
+        target = root / rel
+        current = None if not target.exists() else (target.read_bytes().decode('utf-8') if rel.endswith('.ics') else target.read_text(encoding='utf-8'))
+        if current != text:
+            drift.append(rel)
+            if not args.check:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                (target.write_bytes(text.encode('utf-8')) if rel.endswith('.ics') else target.write_text(text, encoding='utf-8', newline='\n'))
+    comparar.marca(f'{len(outputs)} archivos')
+    comparar.cierra()
+    require(not args.check or not drift, 'Catálogo desactualizado: ' + ', '.join(drift))
+    print(f'Catálogo OK: {len(books)} libros publicados; {len(drift)} archivos {"pendientes" if args.check else "actualizados"}.')
+    return 0
 
 
 if __name__ == '__main__':

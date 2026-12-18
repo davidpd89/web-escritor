@@ -154,8 +154,8 @@ def otro_vivo(pid_file=PID):
         return False
     if pid == os.getpid():
         return False
-    salida = subprocess.run(['tasklist', '/FI', f'PID eq {pid}', '/NH'], capture_output=True, text=True).stdout
-    return str(pid) in salida
+    from salida_windows import pid_en_tasklist
+    return pid_en_tasklist(pid)
 
 
 def main(argv=None):

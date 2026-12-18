@@ -145,7 +145,7 @@ def materializar_fichas() -> None:
         # El último paso impreso en stdout («  build-x.py») nombra el builder que falló; el final de stderr no lo dice.
         paso = (r.stdout or "").strip().splitlines()[-1:] or ["?"]
         log("materializar: ok" if r.returncode == 0 else
-            f"materializar falló rc={r.returncode} en {paso[0].strip()}: {r.stderr[-400:]}")
+            f"materializar falló rc={r.returncode} en {paso[0].strip()}: {r.stderr[-1200:]}")
     except (OSError, subprocess.SubprocessError) as exc:
         log(f"materializar falló: {exc}")
 

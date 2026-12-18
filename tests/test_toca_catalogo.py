@@ -77,7 +77,7 @@ class Cableado(unittest.TestCase):
         self.assertIn('exit 1', paso['run'])
 
     def test_previa_publica_el_modo_y_trae_el_padre(self):
-        previa = self.jobs['previa']
+        previa = self.jobs['construir']  # 17/12: la previa va dentro del job de nivel 1
         self.assertIn('catalogue_mode', previa['outputs'])
         # Se busca el checkout por su acción, no por posición: el paso de borrador (ADR 0008 F2) va antes.
         checkout = [p for p in previa['steps'] if str(p.get('uses', '')).startswith('actions/checkout')]
@@ -86,7 +86,7 @@ class Cableado(unittest.TestCase):
 
     def test_el_humo_corre_solo_con_modo_y_tras_construir(self):
         humo = self.jobs['catalogo-humo']
-        self.assertEqual(set(humo['needs']), {'previa', 'construir'})
+        self.assertEqual(humo['needs'], 'construir')
         self.assertIn("'full'", humo['if'])
         self.assertIn("'data'", humo['if'])
 

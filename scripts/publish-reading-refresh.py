@@ -298,8 +298,11 @@ def failed_checks(repo, sha):
     # propios un fallo del publicador podía quedar en la segunda página y no verse. Se pagina entero.
     pages = json.loads(publication.gh('api', '--paginate', '--slurp', f'repos/{repo}/commits/{sha}/status?per_page=100'))
     own = own_contexts()
+    # Un `error` «publicación interrumpida» (publish_generated salió sin veredicto) no es un rojo de la CI: la PR se
+    # reanuda y se valida de nuevo, no se cierra ni se regenera.
     return sorted({s['context'] for page in pages for s in page.get('statuses', [])
-                   if s['state'] in ('failure', 'error') and s['context'] in own})
+                   if s['state'] in ('failure', 'error') and s['context'] in own
+                   and s.get('description') != publication.INTERRUMPIDA})
 
 
 def plazo_ci():

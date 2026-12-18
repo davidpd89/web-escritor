@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {fillSearch} from './lib/catalogue-panel.mjs';
+import {enteroEs} from './lib/numero-es.mjs';
 
 // Cada opción de filtro publicada promete un número de libros en su etiqueta: al elegirla sola,
 // el contador, las tarjetas visibles y el enlace compartible tienen que cumplir esa promesa.
@@ -34,7 +35,7 @@ try {
     },option);
     const label=`${option.facet}=${option.value}`;
     assert.ok(result.checked,`${label}: el enlace no marca la opción`);
-    assert.equal(Number.parseInt(result.status,10),option.count,`${label}: la etiqueta promete ${option.count} y el contador dice «${result.status}»`);
+    assert.equal(enteroEs(result.status),option.count,`${label}: la etiqueta promete ${option.count} y el contador dice «${result.status}»`);
     assert.ok(result.visible>0&&result.visible<=option.count,`${label}: ${result.visible} tarjetas visibles para ${option.count}`);
     assert.deepEqual(result.wrong,[],`${label}: tarjetas que no cumplen el filtro`);
   }

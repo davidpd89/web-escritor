@@ -1111,7 +1111,15 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     publishers_out = PUBLISHER_OUT if out == OUT else out.parent / 'publisher-texts-none'
     verdicts_state = VEREDICTOS if out == OUT else out.parent / 'veredictos-none.json'
     pending_verdicts = any(isinstance(e, dict) and e.get('aceptado') for e in (read_json(verdicts_state, {}) or {}).values())
-    if not texts and not any(authors_out.glob('*.json')) and not any(publishers_out.glob('*.json')) and not pending_verdicts:
+    nada_nuevo = not texts and not any(authors_out.glob('*.json')) and not any(publishers_out.glob('*.json'))         and not pending_verdicts
+    interrumpida = recuperar_interrumpida(publisher)
+    if nada_nuevo and interrumpida:
+        # Sin textos nuevos la PR anterior no se sustituye: se retoma por el camino de siempre (regenerar y publicar).
+        numero, branch = interrumpida
+        regenerar_en_actions(publisher.publication.gh, numero)
+        publisher.run(branch)
+        return True
+    if nada_nuevo:
         print('Sin textos ni veredictos que publicar')
         return False
     batch = catalogue_in_ci(gh_listas.lista(
@@ -1220,6 +1228,24 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     regenerar_en_actions(publisher.publication.gh, numero_pr(url), rederivar=bool(verdicts_count))
     publisher.run(branch)
     return True
+
+
+def recuperar_interrumpida(publisher):
+    """Hueco 2 del 17/12: una publicación local cortada a mitad (PC apagado, proceso matado) dejaba la PR de textos
+    con estados `pending` que nadie cerraba. Los de más de plazo_ci() se cierran con `error` «publicación
+    interrumpida» (nunca success) y se devuelve (número, rama) de esa PR para retomarla; None si no hay ninguna."""
+    gh = publisher.publication.gh
+    repo = gh('repo', 'view', '--json', 'nameWithOwner', '--jq', '.nameWithOwner').strip()
+    for pr in gh_listas.lista(gh, 'pr', 'list', '--state', 'open', '--base', 'main',
+                              '--json', 'number,headRefName,headRefOid'):
+        if not pr['headRefName'].startswith('automation/reading-catalogue-textos-'):
+            continue
+        cerrados = publisher.publication.cerrar_pendientes_viejos(repo, pr['headRefOid'], publisher.plazo_ci())
+        if cerrados:
+            print(f'PR de textos #{pr["number"]}: publicación anterior interrumpida ({", ".join(cerrados)}); se retoma',
+                  flush=True)
+            return pr['number'], pr['headRefName']
+    return None
 
 
 # Regeneración en Actions (05/12): misma cadena materializar.construir + comprobar, sin ocupar el PC.

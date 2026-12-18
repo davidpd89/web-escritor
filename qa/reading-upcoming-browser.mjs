@@ -3,6 +3,7 @@
 // publicados, y la paginación avanza, retrocede y sobrevive a recargar la página.
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
+import {enteroEs} from './lib/numero-es.mjs';
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const limitMs = Number(process.env.UPCOMING_LIMIT_MS || 8000);
@@ -33,7 +34,7 @@ try {
     const elapsed = Date.now() - started;
     const first = await visible(page);
     const label = await countText(page);
-    const total = Number(label.match(/^(\d+)/)[1]), pages = Number(await page.locator('[data-catalogue-pagination] input[max]').getAttribute('max'));
+    const total = enteroEs(label), pages = Number(await page.locator('[data-catalogue-pagination] input[max]').getAttribute('max'));
     assert.ok(total > 24, `hay más de una página de próximos: ${label}`);
     assert.equal(first.length, 24, 'la primera página trae 24 libros');
     assert.ok(first.every(b => b.published >= today.slice(0, b.published.length)), 'ningún libro ya publicado: ' + JSON.stringify(first.filter(b => b.published < today).slice(0, 3)));
