@@ -6,14 +6,14 @@
 // Falsos positivos conocidos: <details> cerrado y dialogos modales cuentan como «no visible»: se mide con
 // ancestros abiertos y solo sobre elementos del flujo principal.
 import fs from 'node:fs';
-import path from 'node:path';
 import { chromium, devices } from 'playwright';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseNombre = process.argv[2] || 'publicada';
 if (!Object.hasOwn(BASES, baseNombre)) throw new Error('base: publicada | local');
 const BASE = BASES[baseNombre];
-const informe = process.argv[3] ? path.join('qa-artifacts', path.basename(process.argv[3])) : null;
+const informe = process.argv[3] ? rutaInforme(process.argv[3]) : null;
 const VERBOSO = process.env.QA_VERBOSO === '1';
 const DISPOSITIVOS = ['Pixel 7', 'iPhone 13'];
 const AFILIADO = 'davidporto-21';
@@ -320,7 +320,7 @@ async function recorrer(nombreDisp) {
         if (e.amazon && !e.tag) bug('enlace-amazon-sin-tag', 'alta', `enlace Amazon sin tag ${AFILIADO}: ${e.href.slice(0, 80)}`, `${LISTADO} caja «${c.titulo}»`);
         if (e.amazon && !/sponsored/.test(e.rel)) bug('enlace-amazon-sin-sponsored', 'media', `enlace Amazon sin rel=sponsored (${e.rel})`, `${LISTADO} caja «${c.titulo}»`);
         if (e.target === '_blank' && !/noopener/.test(e.rel)) bug('blank-sin-noopener', 'media', `target=_blank sin noopener: ${e.href.slice(0, 60)}`, `${LISTADO}`);
-        if (/€/.test(e.texto) && !/\d+,\d{2}\s?€/.test(e.texto)) bug('precio-formato', 'media', `precio con formato raro: «${e.texto}»`, `${LISTADO} caja «${c.titulo}»`);
+        if (/€/.test(e.texto) && !/\d,\d{2}\s?€/.test(e.texto)) bug('precio-formato', 'media', `precio con formato raro: «${e.texto}»`, `${LISTADO} caja «${c.titulo}»`);
         if (/NaN|undefined|null|0,00\s?€/.test(e.texto)) bug('precio-invalido', 'alta', `precio invalido: «${e.texto}»`, `${LISTADO} caja «${c.titulo}»`);
       }
     }
@@ -376,8 +376,6 @@ async function recorrer(nombreDisp) {
       paso(`casilla grupo=${g.v} -> ${marcada}`);
       if (!marcada) { bug(`casilla-no-cambia-${g.v}`, 'media', `la casilla grupo=${g.v} no se marca al tocarla (recuento ${antes.total} -> ${despues.total})`, `${LISTADO}, Filtrar, tocar «${g.v}» en ${nombreDisp}`); continue; }
       if (despues.total === antes.total && despues.total > 0) bug(`casilla-sin-efecto-${g.v}`, 'media', `grupo=${g.v} marcada pero el recuento sigue en ${antes.total}`, `${LISTADO}, Filtrar, marcar ${g.v}`);
-      const incoh = despues.n > 0 && despues.generosTarjeta.every((x) => x === '') ? 0 : 0;
-      void incoh;
       await caja2.locator('xpath=ancestor::label').tap().catch(() => null);
       await pausa(700);
       await esperar();
@@ -421,7 +419,6 @@ for (const d of DISPOSITIVOS) {
 const salida = hallazgos.map(({ clave, ...r }) => r);
 console.log(`\n${salida.length} hallazgo(s)`);
 if (informe) {
-  fs.mkdirSync('qa-artifacts', { recursive: true });
   fs.writeFileSync(informe, JSON.stringify({ base: baseNombre, fecha: new Date().toISOString(), hallazgos: salida }, null, 2));
 }
 process.exit(salida.length ? 1 : 0);
