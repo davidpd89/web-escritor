@@ -994,7 +994,12 @@ const readingOffers = (() => {
     });
     const count = root.querySelector('[data-catalogue-count]');
     if (count) count.textContent = 'Preparando la búsqueda en todo el catálogo…';
-    if (!await hydrate()) {
+    // Con red móvil lenta el índice tarda ~10 s: sin aviso la lista vieja seguía y el filtro parecía no funcionar.
+    // Se atenúa y se marca ocupada mientras llega (una precarga en reposo se midió y empeoraba, 18/12).
+    root.classList.add('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.setAttribute('aria-busy', 'true');
+    const hydratedOk = await hydrate();
+    root.classList.remove('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.removeAttribute('aria-busy');
+    if (!hydratedOk) {
       // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.
       // Si va a recargarse, los controles siguen vivos hasta cerrar el panel.
       if (!reloadPending) { enableControls(false); const open = document.querySelector('[data-catalogue-refine]'); if (open?.open) open.close(); }
