@@ -124,6 +124,9 @@ async function runCase(width,mode){
       await page.getByRole('button',{name:'Restablecer',exact:true}).click();
       await page.waitForFunction(n=>document.querySelectorAll('[data-catalogue-book]:not([hidden])').length===Math.min(24,n),books.length);
       assert.equal(new URL(page.url()).hash,'','Reset remains available after transport failure');
+      // En móvil el cajón de filtros es modal y tapa la paginación: se cierra con «Aplicar filtros», como haría el lector.
+      const toggle=page.locator('[data-catalogue-refine-toggle]');
+      if(await toggle.isVisible()&&await toggle.getAttribute('aria-expanded')==='true')await page.locator('[data-catalogue-apply]').click();
       if(books.length>24){
         await page.locator('.catalogue-pagination a',{hasText:'Siguiente'}).click();
         assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('pagina'),'2','Pagination remains available after transport failure');

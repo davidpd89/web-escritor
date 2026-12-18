@@ -181,3 +181,118 @@ def test_leer_origen_rechaza_ref_con_caracteres_peligrosos():
 def test_leer_origen_lee_fichero_del_repo_y_objeto_de_git():
     assert 'def leer_origen' in pi.leer_origen('scripts/pendientes_indice.py')
     assert 'def leer_origen' in pi.leer_origen('HEAD:scripts/pendientes_indice.py')
+
+
+# --- --estado: editar una fila existente (18/12/2026) ------------------------------------------------------------
+
+@pytest.fixture
+def repo_falso(monkeypatch):
+    base = carpeta_con({
+        'actions/_seccion.md': SECCION,
+        'actions/2026-12-17-fusion-015.md': VALIDA,
+        'actions/2026-12-17-p1.md': pi.contenido_entrada('[ ]', 'alta', 'Otra', '', 'Otra fila.'),
+        'otra/_seccion.md': pi.contenido_seccion('Otra', 20),
+        'otra/2026-12-18-p1.md': pi.contenido_entrada('[ ]', 'normal', 'Repetida', '', 'Misma id en otra sección.'),
+    })
+    carpeta = base / '.ci' / 'pendientes'
+    carpeta.parent.mkdir(parents=True)
+    for d in list(base.iterdir()):
+        if d.name != '.ci':
+            d.rename(carpeta / d.name) if carpeta.exists() else (carpeta.mkdir(), d.rename(carpeta / d.name))
+    monkeypatch.setattr(pi, 'RAIZ', base)
+    monkeypatch.setattr(pi, 'CARPETA', carpeta)
+    monkeypatch.setattr(pi, 'INDICE', base / '.ci' / 'PENDIENTES.md')
+    return base
+
+
+def campos_de(base, rel):
+    return pi.partir_frontmatter((base / '.ci' / 'pendientes' / rel).read_text(encoding='utf-8'))
+
+
+@pytest.mark.parametrize('valor,esperado', [('x', '[x]'), ('~', 'nota'), (' ', '[ ]'), ('[x]', '[x]'), ('nota', 'nota')])
+def test_estado_por_id_cambia_solo_el_estado(repo_falso, valor, esperado):
+    assert pi.main(['--estado', 'fusion-015', valor]) == 0
+    campos, cuerpo = campos_de(repo_falso, 'actions/2026-12-17-fusion-015.md')
+    assert campos['estado'] == esperado and campos['pr'] == '#2401' and cuerpo == 'Una tarea con texto.'
+
+
+def test_estado_regenera_el_indice(repo_falso):
+    assert pi.main(['--estado', 'fusion-015', 'x']) == 0
+    indice = (repo_falso / '.ci' / 'PENDIENTES.md').read_text(encoding='utf-8')
+    assert '- [x] Una tarea con texto.' in indice and '- [ ] Otra fila.' in indice
+
+
+def test_estado_por_ruta_relativa_y_absoluta(repo_falso):
+    assert pi.main(['--estado', '.ci/pendientes/actions/2026-12-17-p1.md', 'x']) == 0
+    assert campos_de(repo_falso, 'actions/2026-12-17-p1.md')[0]['estado'] == '[x]'
+    absoluta = repo_falso / '.ci' / 'pendientes' / 'actions' / '2026-12-17-fusion-015.md'
+    assert pi.main(['--estado', str(absoluta), '~']) == 0
+    assert campos_de(repo_falso, 'actions/2026-12-17-fusion-015.md')[0]['estado'] == 'nota'
+
+
+def test_estado_pr_y_nota_combinados(repo_falso):
+    assert pi.main(['--estado', 'fusion-015', 'x', '--pr', '2450', '--nota', 'Verificado  en main']) == 0
+    campos, cuerpo = campos_de(repo_falso, 'actions/2026-12-17-fusion-015.md')
+    assert campos['estado'] == '[x]' and campos['pr'] == '#2401, #2450'
+    assert cuerpo == 'Una tarea con texto.\n  - Verificado en main'
+    assert pi.main(['--estado', 'fusion-015', '--pr', '#2450']) == 0  # repetida: no se duplica
+    assert campos_de(repo_falso, 'actions/2026-12-17-fusion-015.md')[0]['pr'] == '#2401, #2450'
+
+
+def test_estado_solo_pr_o_solo_nota_no_toca_el_estado(repo_falso):
+    assert pi.main(['--estado', 'fusion-015', '--nota', 'Falta algo']) == 0
+    campos, cuerpo = campos_de(repo_falso, 'actions/2026-12-17-fusion-015.md')
+    assert campos['estado'] == '[ ]' and cuerpo.endswith('  - Falta algo')
+
+
+def test_estado_solo_modifica_el_fichero_de_la_fila(repo_falso):
+    antes = {f: f.read_bytes() for f in (repo_falso / '.ci' / 'pendientes').rglob('*.md')}
+    assert pi.main(['--estado', 'fusion-015', 'x']) == 0
+    cambiados = [f.name for f, b in antes.items() if f.read_bytes() != b]
+    assert cambiados == ['2026-12-17-fusion-015.md']
+
+
+def test_estado_id_inexistente_ambigua_o_sin_cambios(repo_falso, capsys):
+    assert pi.main(['--estado', 'no-existe', 'x']) == 1
+    assert 'no hay ninguna fila' in capsys.readouterr().out
+    assert pi.main(['--estado', 'p1', 'x']) == 1  # p1 existe en dos secciones
+    assert 'ambiguo' in capsys.readouterr().out
+    assert pi.main(['--estado', 'actions/2026-12-17-p1.md', 'x']) == 0  # desambiguada con sección
+    assert pi.main(['--estado', 'fusion-015']) == 1
+    assert 'sin cambios' in capsys.readouterr().out
+
+
+def test_estado_rechaza_estado_invalido_y_rutas_fuera(repo_falso):
+    with pytest.raises(SystemExit):
+        pi.main(['--estado', 'fusion-015', 'z'])
+    with pytest.raises(SystemExit):
+        pi.main(['--pr', '5'])  # --pr/--nota sin --nuevo ni --estado
+    fuera = repo_falso / 'fuera.md'
+    fuera.write_text(VALIDA, encoding='utf-8')
+    assert pi.main(['--estado', str(fuera), 'x']) == 1
+    assert fuera.read_text(encoding='utf-8') == VALIDA
+
+
+def test_nuevo_sigue_aceptando_estado(repo_falso):
+    assert pi.main(['--nuevo', 'actions', '--tarea', 'Hecha ya', '--estado', '[x]']) == 0
+    fichero = next((repo_falso / '.ci' / 'pendientes' / 'actions').glob('*-hecha-ya.md'))
+    assert pi.partir_frontmatter(fichero.read_text(encoding='utf-8'))[0]['estado'] == '[x]'
+
+
+def test_ruta_dentro_rechaza_salida_con_puntos():
+    with tempfile.TemporaryDirectory() as t:
+        base = Path(t) / 'pendientes'
+        (base / 'actions').mkdir(parents=True)
+        (Path(t) / 'fuera.md').write_text('x', encoding='utf-8')
+        with pytest.raises(SystemExit):
+            pi.ruta_dentro(base, base / 'actions' / '..' / '..' / 'fuera.md')
+        assert pi.ruta_dentro(base, base / 'actions') == (base / 'actions').resolve()
+
+
+def test_buscar_fila_no_devuelve_ficheros_fuera_de_la_carpeta():
+    with tempfile.TemporaryDirectory() as t:
+        base = Path(t) / 'pendientes'
+        (base / 'actions').mkdir(parents=True)
+        (Path(t) / 'fuera.md').write_text('x', encoding='utf-8')
+        fichero, error = pi.buscar_fila('../fuera.md', base)
+        assert fichero is None and error
