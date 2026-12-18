@@ -155,7 +155,7 @@ CAMPOS_SOBRANTES = ('resenas', 'autorizacion_o_base_uso', 'portada_fuente_url', 
 
 def aligerar(data):
     """Quita de cada libro los campos que la generación de textos no usa; devuelve el mismo catálogo."""
-    for b in data['libros']:
+    for b in data.get('libros', ()):
         for k in CAMPOS_SOBRANTES:
             b.pop(k, None)
     return data
