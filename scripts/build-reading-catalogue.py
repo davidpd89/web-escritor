@@ -1091,7 +1091,7 @@ def publisher_text_sections(p, t):
     return before, after
 
 
-def own_block_html(x, live):
+def own_block_html(x, live, own_title=''):
     """Un módulo; las comparaciones enlazan cada título a su ficha y desaparecen si un afín ya no está publicado.
 
     Las posiciones se resuelven sobre el texto ORIGINAL, no sobre el texto ya etiquetado: un reemplazo en cadena
@@ -1099,12 +1099,19 @@ def own_block_html(x, live):
     (p. ej. «Japón 2027-2028» dentro de «Explora Japón 2027-2028 (Guías Explora Lonely Planet)»), lo que test-dom-integrity.py
     rechaza como anidamiento interactivo inválido.
     """
-    text = esc(x['texto'])
+    if any(i not in live for i in x.get('enlaces', [])):
+        return ''
+    text = x['texto']
+    # 18/12: los modelos copian el título con la etiqueta de Amazon («(Campaña | Black Friday)», «(OZ MAXI)»); al
+    # publicar se cita como en la tarjeta (display_title). El más largo primero: un título puede contener a otro.
+    for raw in sorted({own_title, *(live[i]['titulo'] for i in x.get('enlaces', []))} - {''}, key=len, reverse=True):
+        shown = display_title(raw)
+        if shown != raw:
+            text = text.replace(raw, shown)
+    text = esc(text)
     spans = []  # (inicio, fin, i) resueltos sobre el texto original, sin solaparse entre sí
     for i in x.get('enlaces', []):
-        if i not in live:
-            return ''
-        title = esc(live[i]['titulo'])
+        title = esc(display_title(live[i]['titulo']))
         start = 0
         while True:
             pos = text.find(title, start)
@@ -1131,7 +1138,7 @@ def own_text_section(b, data=None):
     if not t:
         return ''
     live = cached(data, 'published_by_id', lambda: {x['id']: x for x in published_books(data)}) if data else {}
-    blocks = ''.join(own_block_html(x, live) for x in t['bloques']) if t else ''
+    blocks = ''.join(own_block_html(x, live, b['titulo']) for x in t['bloques']) if t else ''
     if not blocks:
         return ''
     return ('<section class="catalogue-own-text"><h2>Antes de elegir este libro</h2>' + blocks
