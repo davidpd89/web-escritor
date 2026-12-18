@@ -172,6 +172,32 @@ srv.close();
       assert.equal(r.superseded,true);
       assert.equal(r.tip,TIP2);
     }
+    // Producción ya sirve un SHA posterior (version.json + marcador + compare «ahead»): SUPERSEDED al primer
+    // 404, sin esperar el plazo, aunque la punta de main sea otra aún sin desplegar (18/12: 9/12 NO VERIFICADO).
+    {
+      const LIVE='6'.repeat(40), EXP='7'.repeat(40);
+      const {st,opts}=rig((u)=>u.includes('/version.json')?json(200,{sha:LIVE,hoy:'2026-12-18'})
+        :u.includes(`/_release/${LIVE}.json`)?json(200,{schemaVersion:1,sha:LIVE})
+        :u.startsWith('cmp:')?json(200,{status:'ahead'}):json(404));
+      const {r}=await capture(()=>assertProductionRelease({origin:'http://x',sha:EXP,label:'m7',exitOnSuperseded:false,
+        compareUrlFn:(a,b)=>`cmp:${a}...${b}`,...opts}));
+      assert.equal(r.superseded,true);
+      assert.equal(r.tip,LIVE);
+      assert.deepEqual(st.sleeps,[],'sin esperar');
+    }
+    // Producción sirve uno ANTERIOR (compare «behind»: el despliegue auditado aún no ha llegado): sigue esperando
+    // el plazo, y la API se consulta una sola vez por SHA servido.
+    {
+      const LIVE='8'.repeat(40), EXP='9'.repeat(40);
+      const {st,opts}=rig((u)=>u.includes('/version.json')?json(200,{sha:LIVE})
+        :u.includes(`/_release/${LIVE}.json`)?json(200,{schemaVersion:1,sha:LIVE})
+        :u.startsWith('cmp:')?json(200,{status:'behind'}):json(404));
+      const {r}=await capture(()=>assertProductionRelease({origin:'http://x',sha:EXP,label:'m8',exitOnUnavailable:false,
+        deadlineMs:10000,compareUrlFn:(a,b)=>`cmp:${a}...${b}`,...opts}));
+      assert.equal(r.unavailable,true);
+      assert.equal(st.t,10000);
+      assert.equal(st.urls.filter(u=>u.startsWith('cmp:')).length,1);
+    }
   }finally{
     for(const [k,v] of Object.entries(saved)){if(v===undefined) delete process.env[k]; else process.env[k]=v}
     fs.rmSync(tmp,{recursive:true,force:true});

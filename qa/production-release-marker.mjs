@@ -2,6 +2,17 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { cleanSha, rememberTip, rememberedTip, rememberUnavailable, rememberedUnavailable } from './lib/release-superseded-state.mjs';
 
+// SHA de 40 hex rehecho carácter a carácter desde un alfabeto fijo: lo que entra en una URL nunca es texto recibido
+// (Sonar jssecurity:S8476 no reconoce la validación por regex ni encodeURIComponent como saneado).
+const HEX='0123456789abcdef';
+function safeSha(value){
+  const s=String(value||'').trim().toLowerCase();
+  if(!/^[0-9a-f]{40}$/.test(s)) return '';
+  let out='';
+  for(let i=0;i<40;i++) out+=HEX[HEX.indexOf(s[i])];
+  return out;
+}
+
 // If the exact marker never appears, the release may simply have been superseded
 // (a newer deploy of main went live before this audit ran). In that case the newer
 // main tip's marker is live and auditing the stale SHA is a false positive. If the
@@ -22,6 +33,35 @@ async function tipSuperseded({base, expected, tipUrl, timeoutMs, fetchFn=fetch})
   }catch{return null}
 }
 
+// Producción ya sirve un SHA posterior al auditado (18/12, medido: 9 de 12 auditorías post-deploy terminaban en
+// NO VERIFICADO tras 5 min de 404 por job; 0 de 12 vieron aparecer el marcador tarde). Cada despliegue deja solo su
+// marcador y la auditoría arranca ~30 min después, cuando a menudo ya hay otro desplegado; la comprobación por la punta
+// de main falla si main avanzó otra vez y su despliegue aún no está. Aquí se mira lo que sirve producción
+// (/version.json), su marcador, y en la API de GitHub que sea descendiente del auditado (no uno anterior que aún no
+// se ha sustituido). Sin repositorio o sin respuesta: null y se sigue esperando como antes.
+async function liveSuperseded({base, expected, compareUrlFn, timeoutMs, fetchFn=fetch, seen}) {
+  try {
+    const v=await fetchFn(`${base}/version.json?qa_release=live`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
+    if(v.status!==200) return null;
+    const live=safeSha((await v.json()).sha);
+    const want=safeSha(expected);
+    if(!live||!want||live===want) return null;
+    if(seen.has(live)) return seen.get(live);
+    seen.set(live,null);
+    const m=await fetchFn(`${base}/_release/${live}.json?qa_release=live`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
+    if(m.status!==200) return null;
+    assert.deepEqual(await m.json(),{schemaVersion:1,sha:live});
+    const headers={'user-agent':'david-porto-production-release-marker/1.0',accept:'application/vnd.github+json'};
+    if(process.env.GITHUB_TOKEN) headers.authorization=`Bearer ${process.env.GITHUB_TOKEN}`;
+    const c=await fetchFn(compareUrlFn(want,live),{headers,signal:AbortSignal.timeout(timeoutMs)});
+    if(c.status!==200) return null;
+    const status=String((await c.json()).status||'');
+    const result=status==='ahead'?live:null;
+    seen.set(live,result);
+    return result;
+  }catch{return null}
+}
+
 // Espera a que /_release/<sha>.json dé 200: sondeo con backoff (1,5 s, 3, 6, 12 y 20 s después) hasta un plazo
 // (RELEASE_MARKER_DEADLINE_MS, 5 min por defecto) en vez de 8 reintentos fijos (~42 s). Deploy Pages publica el
 // marcador al final y a veces el origen tarda en propagarlo; esa lentitud no es un fallo de la web.
@@ -30,7 +70,7 @@ async function tipSuperseded({base, expected, tipUrl, timeoutMs, fetchFn=fetch})
 // (RELEASE_MARKER_STRICT=1 o ejecución nocturna `schedule`, donde el deploy terminó hace horas y la ausencia es real).
 export async function assertProductionRelease({origin, sha, label='release', attempts=Infinity, delayMs=1500, maxDelayMs=20000,
   deadlineMs=Number(process.env.RELEASE_MARKER_DEADLINE_MS)||300000, timeoutMs=15000, tipUrl, exitOnSuperseded=true,
-  exitOnUnavailable=true, strict=process.env.RELEASE_MARKER_STRICT==='1'||process.env.GITHUB_EVENT_NAME==='schedule',
+  exitOnUnavailable=true, compareUrlFn, strict=process.env.RELEASE_MARKER_STRICT==='1'||process.env.GITHUB_EVENT_NAME==='schedule',
   fetchFn=fetch, sleepFn=ms=>new Promise(resolve=>setTimeout(resolve,ms)), nowFn=Date.now}) {
   const expected=String(sha||'').trim().toLowerCase();
   if(!expected) return;
@@ -40,6 +80,9 @@ export async function assertProductionRelease({origin, sha, label='release', att
   const prior=rememberedUnavailable(expected);
   if(prior) return unavailable({label,expected,detail:prior,strict,exitOnUnavailable,remembered:true});
   let lastError=null;
+  const repoName=process.env.GITHUB_REPOSITORY;
+  const compare=compareUrlFn||(repoName?(a,b)=>`https://api.github.com/repos/${repoName}/compare/${encodeURIComponent(a)}...${encodeURIComponent(b)}`:null);
+  const seen=new Map();
   const startedAt=nowFn();
   let attempt=0;
   for(;;){
@@ -61,6 +104,10 @@ export async function assertProductionRelease({origin, sha, label='release', att
       lastError=new Error(`release marker HTTP ${response.status} (attempt ${attempt})`);
     }catch(error){
       lastError=error;
+    }
+    if(compare){
+      const live=await liveSuperseded({base,expected,compareUrlFn:compare,timeoutMs,fetchFn,seen});
+      if(live) return superseded({label,expected,tip:live,exitOnSuperseded});
     }
     const remaining=deadlineMs-(nowFn()-startedAt);
     if(attempt>=attempts||remaining<=0) break;
