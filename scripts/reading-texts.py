@@ -76,10 +76,30 @@ TAXONOMY = re.compile(r'\bcategor[ií]as?\b', re.I)
 AI_TELLS = re.compile(r'\ben definitiva\b|\bsin duda\b|sum[eé]rg|\bun viaje (a|por|hacia)\b|en un mundo (donde|en el que)|'
                       r'\bno solo\b[^.]{0,80}\bsino (también|que)\b|\bse erige\b|\bpromete\b|\bdescubre\b|a medida que avanza|'
                       r'\buna (lectura|obra|historia) que (nos )?invita|\bal fin y al cabo\b|\bcabe destacar\b|\bvale la pena\b', re.I)
+# Aperturas que valdrían para cualquier libro. El prompt las prohíbe desde el 02/11 (#1053), pero el 18/12 abrían el
+# 36 % de los 64.573 bloques guardados (38-44 % en lo escrito esa semana por Meta y ChatGPT): sin control, la regla no
+# se cumple. Se rechazan solo en las respuestas nuevas (validate_text), no en validate_block, porque valid_blocks
+# vuelve a pasar validate_block por lo guardado y retiraría de golpe un tercio de los textos publicados.
+APERTURAS_GASTADAS = (
+    'Encaja con lectores', 'Encaja con quien', 'Se dirige a', 'Está dirigido a', 'Está dirigida a', 'Está orientado a',
+    'Se orienta a', 'Es para lectores', 'La edición en', 'La edición de', 'La edición disponible', 'Esta edición de',
+    'La tapa blanda', 'La tapa dura', 'En tapa blanda', 'En tapa dura', 'Está en tapa', 'Solo está en',
+    'Solo está disponible', 'Está disponible en', 'Solo consta en', 'Propone una lectura', 'Se compara con',
+    'Puede compararse con', 'El libro aborda', 'La obra aborda',
+)
+APERTURA_GASTADA = re.compile(r'(?:%s)\b' % '|'.join(map(re.escape, APERTURAS_GASTADAS)), re.I)
 FAMILIES = (  # Precedencia: lo infantil y lo práctico se reconocen antes que la no ficción y la narrativa.
     ('infantil', {'infantil', 'edad-de-0-a-3-anos', 'edad-a-partir-de-4-anos', 'edad-a-partir-de-7-anos'}),
     ('practico', {'cocina', 'desarrollo-personal', 'familia-y-crianza', 'nutricion-y-bienestar'}),
     ('no_ficcion', {'ensayo', 'historia', 'biografias-y-memorias', 'divulgacion-cientifica', 'filosofia', 'guias-y-referencia'}),
+    # 18/12: un manual de psicología, un código civil o un temario salían «narrativa» (2.070 de 2.380 manuales). Un
+    # género de ficción manda sobre estas materias, que también etiquetan novelas («tema-poder-y-politica» en fantasía).
+    ('narrativa', {'narrativa', 'fantasia', 'romance', 'romantasy', 'juvenil', 'narrativa-juvenil', 'misterio-y-thriller',
+                   'aventuras', 'novela-historica', 'ciencia-ficcion', 'terror', 'relatos', 'clasicos', 'poesia', 'teatro',
+                   'comic-y-novela-grafica', 'humor', 'tema-novela-negra'}),
+    ('practico', {'manuales-y-formacion', 'derecho', 'tema-derecho', 'ocio-y-aficiones'}),
+    ('no_ficcion', {'psicologia', 'economia-y-empresa', 'tema-economia-y-empresa', 'politica-y-actualidad',
+                    'religion-y-espiritualidad', 'viajes', 'arte-y-diseno'}),
 )
 EDITION = re.compile(r'traduc|prólogo|epílogo|introducción de|edición (especial|ilustrada|conmemorativa|limitada|revisada|anotada|definitiva|aniversario)|'
                      r'ilustrad[oa] por|ilustraciones de|cantos|notas de|apéndice|texto íntegro|edición bilingüe', re.I)
@@ -227,6 +247,19 @@ def audience(cat_ids):
 
 
 AFFINE_INDEX = None
+# Palabras de contenido para desempatar afines: con categorías amplias empatan miles de candidatos y el desempate
+# por título ponía siempre los que empiezan por «100…», «1927…» o «A…» (51 % de los afines medidos el 18/12).
+CONTENT_WORD = re.compile(r'[a-z0-9]{5,}')
+CONTENT_STOP = frozenset('''sobre entre desde hasta hacia porque cuando donde aunque mientras tambien todos todas
+otros otras otra otro cada vida libro libros obra nueva nuevo edicion coleccion historia historias tiempo mundo parte
+primera primer segunda puede pueden hacer tiene tienen siempre ahora antes despues traves mucho muchos mismo misma
+gran grandes sido estos estas aquel ellos ellas nuestra nuestro vuestro donde quien quienes cual cuales'''.split())
+
+
+def content_words(b):
+    """Palabras propias de título y comienzo de sinopsis, plegadas: con qué se mide de qué va un libro."""
+    text = fold(f"{b.get('titulo') or ''} {source_text(b)[:600]}")
+    return frozenset(w for w in CONTENT_WORD.findall(text) if w not in CONTENT_STOP)
 
 
 def affine_index(data):
@@ -259,7 +292,8 @@ def affine_index(data):
     signature = (tuple((x['id'], frozenset(cats), age, public, authors, folded) for x, cats, age, public, authors, folded in rows),
                  tuple((c['id'], c['nombre'], c['tipo']) for c in data['categorias']))
     memo = AFFINE_INDEX[3] if AFFINE_INDEX is not None and AFFINE_INDEX[2] == signature else {}
-    result = (rows, counts, by_cat, by_author, position, memo)
+    words = [content_words(x) for x, *_ in rows]
+    result = (rows, counts, by_cat, by_author, position, memo, words)
     if key is not None and key[0] is data:
         AFFINE_INDEX = (key, result, signature, memo)
     return result
@@ -276,12 +310,23 @@ def affine_books(data, b, cat_ids):
     """
     names = {c['id']: c['nombre'] for c in data['categorias'] if c['tipo'] in ('genero', 'tematica')}
     wanted = cat_ids & set(names)
-    index, counts, by_cat, by_author, position, memo = affine_index(data)
+    index, counts, by_cat, by_author, position, memo, words = affine_index(data)
     # Se guardan posiciones, no libros: con un catálogo igual pero recargado, el afín es el dict actual (su sinopsis).
     memo_key = (b['id'], frozenset(cat_ids), frozenset(b['autores']), b.get('edad_recomendada'), MIN_AFFINITY, AFFINES)
     if memo_key not in memo:
-        memo[memo_key] = _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids)
+        memo[memo_key] = _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids, words)
     return [(index[i][0], list(labels)) for i, labels in memo[memo_key]]
+
+
+EDITION_TAIL = re.compile(r'\s*\bedicion\b.*$')
+
+
+def _affine_work(title):
+    """Clave de obra de los afines: la de `work_key` sin lo que sigue a «edición». La muestra del 18/12 tenía
+    «Alas de sangre. Edición coleccionista», «… Edición ampliada», «… Edición 2026» o «… Edición limitada a 500»
+    junto a su edición normal: `work_key` solo quita las marcas que conoce (es la agrupación pública y no se toca)."""
+    key = work_key(title or '', subtitle=False)
+    return EDITION_TAIL.sub('', key).strip() or key
 
 
 def _same_work(a, b):
@@ -293,7 +338,7 @@ def _one_per_work(index, rows, b):
     """Los AFFINES mejores sin repetir obra: cinco ediciones de «1984» ocupaban los cinco afines y el modelo no tenía
     con qué comparar (rechazos por «no nombra ningún título de afines_catalogo», 18/12). Tampoco vale otra edición
     del propio libro. Se mira un tramo creciente de los mejores para no ordenar todo el catálogo."""
-    seen = [(work_key(b.get('titulo') or '', subtitle=False), frozenset(b.get('autores') or ()))]
+    seen = [(_affine_work(b.get('titulo')), frozenset(b.get('autores') or ()))]
     n = AFFINES * 4
     while True:
         head = heapq.nsmallest(n, rows, key=lambda r: r[:3])
@@ -301,7 +346,7 @@ def _one_per_work(index, rows, b):
         picked = list(seen)
         for r in head:
             x = index[r[3]][0]
-            work = (work_key(x.get('titulo') or '', subtitle=False), frozenset(x.get('autores') or ()))
+            work = (_affine_work(x.get('titulo')), frozenset(x.get('autores') or ()))
             if any(_same_work(work, s) for s in picked):
                 continue
             picked.append(work)
@@ -313,11 +358,12 @@ def _one_per_work(index, rows, b):
         n *= 4
 
 
-def _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+def _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids, words=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     own = index[position[b['id']]][1] if b['id'] in position else set()
     df = {c: counts.get(c, 0) - (c in own) + 1 for c in wanted}
     total = len(index) - (b['id'] in position) + 1
     age, public = min_age(b), audience(cat_ids)
+    own_words = content_words(b) if words else frozenset()
     weight = {c: math.log(total / df[c]) for c in wanted}
     # Qué categorías buscadas comparte cada candidato, como máscara de bits acumulada por las listas invertidas: cruzar
     # conjuntos candidato a candidato costaba ~24 ms por libro (7 min el catálogo entero en el bucle de textos y en el
@@ -349,7 +395,8 @@ def _affine_positions(index, counts, by_cat, by_author, position, names, wanted,
             return None
         score = score_of(masks[i])
         if author or (strong and score >= MIN_AFFINITY) or (not strong and masks[i]):
-            return (not author, -score, folded, i, masks[i])
+            shared = len(own_words & words[i]) if words else 0
+            return (not author, -score, (-shared, folded), i, masks[i])
         return None
 
     # Primero los fuertes (autor o rareza suficiente). Los débiles, que solo comparten tema, valen si no hay ninguno.
@@ -672,6 +719,7 @@ def build_prompt(payloads, state=None):
         'No traslades módulos ni títulos afines entre libros del lote.\n\n'
         if len(payloads) > 5 else '')
     return control_lote + worn_section() + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
+            .replace('{{APERTURAS_GASTADAS}}', ', '.join(f'«{a}»' for a in APERTURAS_GASTADAS))
             .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False)))
 
 
@@ -811,6 +859,8 @@ def validate_text(p, t):
     accepted, errors = [], []
     for x in map(cleaned, blocks):
         problems = validate_block(p, x)
+        if not problems and (gastada := APERTURA_GASTADA.match(x['texto'].strip())):
+            problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
         if not problems and x['modulo'] in {y['modulo'] for y in accepted}:
             problems = ['módulo repetido']
         mine = set(words(x['texto'])) if not problems else set()

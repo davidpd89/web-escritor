@@ -33,6 +33,19 @@ class DiaSoloProgramado(unittest.TestCase):
         texto = yaml.safe_dump(self.jobs['build'])
         self.assertNotIn('needs.dia.outputs.hoy }}', texto.replace(hoy['env']['DIA_HOY'], ''))
 
+    def test_un_push_superado_se_cancela_antes_de_construir(self):
+        """18/12: un despliegue viejo en cola volvía a publicar un commit anterior tras el más nuevo."""
+        build = self.jobs['build']
+        pasos = build['steps']
+        nombres = [p.get('name') for p in pasos]
+        i = nombres.index('Un push superado por otro no publica')
+        paso = pasos[i]
+        self.assertEqual(paso['if'], "github.event_name == 'push'")
+        self.assertIn('merge-base --is-ancestor "$GITHUB_SHA"', paso['run'])
+        self.assertIn('gh run cancel "$GITHUB_RUN_ID"', paso['run'])
+        self.assertLess(i, next(j for j, p in enumerate(pasos) if p.get('id') == 'hoy'))
+        self.assertEqual(build['permissions']['actions'], 'write')
+
     def test_quien_depende_de_build_no_hereda_el_skipped(self):
         for nombre, job in self.jobs.items():
             if 'build' in ([job['needs']] if isinstance(job.get('needs'), str) else job.get('needs') or []):
