@@ -1101,28 +1101,58 @@ def agrupar_por_autor(books):
     """
     grupos = {}
     for book in books:
-        autores = tuple(sorted({fold(a).strip() for a in book.get('autores', []) if fold(a).strip()}))
-        serie = book.get('saga') or book.get('coleccion')
-        key = ('autor', autores) if autores else (
-            ('serie', fold(serie).strip()) if isinstance(serie, str) and serie.strip() else ('id', book['id']))
-        grupos.setdefault(key, []).append(book)
+        grupos.setdefault(clave_autor(book), []).append(book)
     return [book for grupo in grupos.values() for book in grupo]
+
+
+def clave_autor(book):
+    """Autor (conjunto completo de coautores) o, sin autor, saga/colección explícita; si no, el propio libro."""
+    autores = tuple(sorted({fold(a).strip() for a in book.get('autores', []) if fold(a).strip()}))
+    serie = book.get('saga') or book.get('coleccion')
+    return ('autor', autores) if autores else (
+        ('serie', fold(serie).strip()) if isinstance(serie, str) and serie.strip() else ('id', book['id']))
+
+
+def reservados_por_otros(out):
+    """Ids con reserva viva en `out`. Este proceso libera las suyas al acabar cada lote, así que al elegir el
+    siguiente todas las que quedan son de otro bucle (u otra IA)."""
+    carpeta = Path(out) / '.reservas'
+    ahora = time.time()
+    vivos = set()
+    try:
+        entradas = list(os.scandir(carpeta))
+    except FileNotFoundError:
+        return vivos
+    for entrada in entradas:
+        try:
+            if ahora - entrada.stat().st_mtime <= RESERVA_TTL:
+                vivos.add(entrada.name)
+        except FileNotFoundError:
+            pass
+    return vivos
 
 
 def next_batch(books, parked, size, out=None, agrupar_autor=False):
     """Siguiente lote sin los libros apartados; si no queda otro, se reintentan los apartados.
     02/12: un lote que agotaba el plazo de ChatGPT se repitió de 00:05 a 04:20 y no salió ningún otro libro.
-    Con `out`, solo entran los libros que este proceso logra reservar (ver `reservar`)."""
+    Con `out`, solo entran los libros que este proceso logra reservar (ver `reservar`).
+    18/12: la reserva era libro a libro y en 48 h 63 autores se repartieron entre dos IA a la vez (Meta 9265 en lotes
+    de 5 y ChatGPT o los carriles agrupando por autor): textos del mismo autor con voces distintas y el contexto
+    compartido del lote desaprovechado. Un autor (o serie) con algún libro reservado por otro bucle es de ese bucle."""
     fresh = [b for b in books if b['id'] not in parked]
     pool = fresh or books
     if agrupar_autor:
         pool = agrupar_por_autor(pool)
     if out is None:
         return pool[:size]
+    ocupados = reservados_por_otros(out)
+    ajenos = {clave_autor(b) for b in pool if b['id'] in ocupados}
     elegidos = []
     for b in pool:
         if len(elegidos) == size:
             break
+        if clave_autor(b) in ajenos:
+            continue
         if reservar(out, b['id']):
             elegidos.append(b)
     return elegidos

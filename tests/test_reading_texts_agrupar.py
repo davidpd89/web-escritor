@@ -58,6 +58,24 @@ class AgruparTest(unittest.TestCase):
             retry = rt.next_batch(cola, {b['id'] for b in cola}, 3, out, agrupar_autor=True)
             self.assertEqual([b['id'] for b in retry], ['a1', 'a2', 'b1'])
 
+    def test_autor_con_reserva_de_otra_ia_no_se_reparte(self):
+        cola = [libro('a1', 'Ana'), libro('b1', 'Bea'), libro('a2', 'ana'), libro('c1', 'Carla'),
+                libro('s1', coleccion='Serie X'), libro('s2', saga='serie x')]
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            otra_ia = rt.next_batch(cola, set(), 1, out)  # p. ej. Meta 9265 con lotes pequeños y sin agrupar
+            self.assertEqual([b['id'] for b in otra_ia], ['a1'])
+            for agrupar in (False, True):
+                with self.subTest(agrupar=agrupar):
+                    lote = rt.next_batch(cola, set(), 10, out, agrupar_autor=agrupar)
+                    self.assertNotIn('a2', [b['id'] for b in lote])
+                    rt.liberar(out, [b['id'] for b in lote])
+            otra_serie = rt.next_batch(cola[4:5], set(), 1, out)
+            lote = rt.next_batch(cola, set(), 10, out)
+            self.assertEqual([b['id'] for b in lote], ['b1', 'c1'])
+            rt.liberar(out, ['b1', 'c1', 'a1', 's1'] + [b['id'] for b in otra_serie])
+            self.assertEqual(len(rt.next_batch(cola, set(), 10, out)), 6)  # libres otra vez, entra todo
+
     def test_normaliza_coautorias_y_no_mezcla_anonimos(self):
         cola = [libro('1', autores=['Ána', 'Luis']), libro('2'),
                 libro('3', autores=['luis', 'ana']), libro('4'),
