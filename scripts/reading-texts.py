@@ -383,7 +383,10 @@ def source_hash(p):
     return hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
 
 
-PENDING_CACHE = '.cache/pendientes.json'
+# 18/12: un fichero por clave. Con uno solo, los bucles con código distinto (GPT, Meta 9265 y los carriles, cada uno en
+# su worktree) se pisaban la caché y cada arranque recalculaba los 26.000 payloads (~10 min de CPU por carril y hora).
+PENDING_CACHE = '.cache/pendientes-{}.json'
+PENDING_KEEP = 4  # claves vivas a la vez: una por versión de código en marcha más la del catálogo anterior
 # Lo que decide el payload y el validador además del catálogo: si cambia el código, la caché no vale.
 PENDING_CODE = ('scripts/reading-texts.py', 'scripts/build-reading-catalogue.py', 'scripts/check-copy-tildes.py',
                 'scripts/reading_taxonomy.py')
@@ -398,18 +401,37 @@ def pending_key(data):
     return digest.hexdigest()[:24]
 
 
+def pending_path(out, pattern, key):
+    return Path(out) / pattern.format(key)
+
+
 def load_pending_cache(out, key):
-    """(libros, guardados) de la caché de pending() en disco si es de este catálogo y este código; si no, vacíos."""
+    """(libros, guardados, completa) de la caché de pending() de este catálogo y este código; si no hay, vacíos.
+
+    completa: la escribió una pasada por todo el catálogo. Una con only (unos pocos libros) no ahorra el cálculo entero,
+    así que no exime a la siguiente pasada completa de tomar el cerrojo."""
     try:
-        cache = read_json(Path(out) / PENDING_CACHE)
+        cache = read_json(pending_path(out, PENDING_CACHE, key))
     except (OSError, ValueError):
         cache = None
     if not isinstance(cache, dict) or cache.get('clave') != key:
-        return {}, {}
-    return cache.get('libros', {}), cache.get('guardados', {})
+        return {}, {}, False
+    return cache.get('libros', {}), cache.get('guardados', {}), bool(cache.get('completa'))
 
 
-PENDING_LOCK = '.cache/pendientes.lock'
+def write_pending_cache(out, key, books, saved, complete):
+    """Escritura atómica (otro carril puede estar leyéndola) y poda de las claves viejas."""
+    path = pending_path(out, PENDING_CACHE, key)
+    write_json(path, {'clave': key, 'completa': complete, 'libros': books, 'guardados': saved})
+    viejas = sorted(path.parent.glob(Path(PENDING_CACHE.format('*')).name), key=lambda f: f.stat().st_mtime, reverse=True)
+    for f in [*viejas[PENDING_KEEP:], path.parent / 'pendientes.json']:  # pendientes.json: formato de antes del 18/12
+        try:
+            f.unlink()
+        except OSError:
+            pass
+
+
+PENDING_LOCK = '.cache/pendientes-{}.lock'
 PENDING_LOCK_STALE_S = 180   # quien calcula renueva el cerrojo cada pocos cientos de libros; uno parado más de esto murió
 PENDING_LOCK_POLL_S = 10
 
@@ -420,7 +442,7 @@ def claim_pending_cache(out, key):
     18/12: tras un despliegue o un catálogo nuevo los tres carriles calculaban a la vez los mismos 26.000 payloads
     (~11 min al 100 % de CPU cada uno, compitiendo entre sí). Quien consigue el cerrojo calcula; el resto espera a que
     lo suelte y lee la caché. Si el que calculaba muere, el cerrojo deja de renovarse y otro lo toma."""
-    lock = Path(out) / PENDING_LOCK
+    lock = pending_path(out, PENDING_LOCK, key)
     lock.parent.mkdir(parents=True, exist_ok=True)
     while True:
         try:
@@ -438,14 +460,14 @@ def claim_pending_cache(out, key):
             else:
                 time.sleep(PENDING_LOCK_POLL_S)
             if not lock.exists():
-                books, saved = load_pending_cache(out, key)
-                if books:
+                books, saved, complete = load_pending_cache(out, key)
+                if complete:
                     return books, saved, None
             continue
         os.write(fd, f'{os.getpid()} {key}'.encode())
         os.close(fd)
-        books, saved = load_pending_cache(out, key)  # otro pudo terminarla justo antes
-        return books, saved, lock
+        books, saved, complete = load_pending_cache(out, key)  # otro pudo terminarla justo antes
+        return books, saved, None if complete else lock
 
 
 def saved_summary(path, p, h):
@@ -468,12 +490,12 @@ def pending(data, out=OUT, state=None, only=None):
     carpeta out, que comparten los carriles, y solo se recalcula lo que cambió (catálogo nuevo, texto guardado nuevo)."""
     state = {} if state is None else state
     key = pending_key(data)
-    books_cache, saved_cache = load_pending_cache(out, key)
+    books_cache, saved_cache, complete = load_pending_cache(out, key)
     lock = None
-    if not books_cache and only is None:
+    if not complete and only is None:
         books_cache, saved_cache, lock = claim_pending_cache(out, key)
     try:
-        return _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock)
+        return _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete or only is None)
     finally:
         if lock is not None:
             try:
@@ -482,7 +504,7 @@ def pending(data, out=OUT, state=None, only=None):
                 pass
 
 
-def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock):
+def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete):
     dirty = False
     computed = 0
     # Cada payload busca afines entre todo el catálogo: sin el índice, categories() recorre todas las relaciones
@@ -535,9 +557,8 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock):
             base = entry if entry.get('hash') == h else {'hash': h, 'intentos': 0}
             state[b['id']] = {**base, 'errores': list(dict.fromkeys([*base.get('errores', []), *stale]))}
         rows.append((bool(catalogue.amazon_destination(b)), modules, b.get('fecha_publicacion') or '', b))
-    if dirty:
-        # Escritura atómica: otro carril puede estar leyéndola; si dos escriben a la vez, gana uno y el otro recalcula lo suyo.
-        write_json(Path(out) / PENDING_CACHE, {'clave': key, 'libros': books_cache, 'guardados': saved_cache})
+    if dirty or lock is not None:  # si dos escriben a la vez, gana uno y el otro recalcula lo suyo
+        write_pending_cache(out, key, books_cache, saved_cache, complete)
     # Primero lo que se puede comprar, con más evidencia aprovechable y más reciente.
     return [r[-1] for r in sorted(rows, key=lambda r: r[:3], reverse=True)]
 
