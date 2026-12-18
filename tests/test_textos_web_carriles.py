@@ -16,7 +16,7 @@ class CarrilesTests(unittest.TestCase):
         for name, provider, port, reverse in carriles.CARRILES:
             command = carriles.orden(args, name, provider, port, reverse)
             for flag, expected in [('--puerto', str(port)), ('--proveedor', provider),
-                                   ('--batch', '20'), ('--out', str(args.base / 'out')),
+                                   ('--batch', str(carriles.lote(args, name))), ('--out', str(args.base / 'out')),
                                    ('--estado', str(args.base / (name + '-state.json'))),
                                    ('--perfil', str(carriles.PERFILES.get(name, args.base / ('perfil-' + name))))]:
                 self.assertEqual(command[command.index(flag) + 1], expected)
@@ -25,9 +25,18 @@ class CarrilesTests(unittest.TestCase):
 
     def test_default_does_not_activate_grouping(self):
         args = SimpleNamespace(base=Path('servicio'), agrupar_autor=False, batch=None)
-        command = carriles.orden(args, *carriles.CARRILES[0])
+        command = carriles.orden(args, *carriles.CARRILES[1])
         self.assertNotIn('--agrupar-autor', command)
         self.assertNotIn('--batch', command)
+
+    def test_lote_respeta_el_tope_de_cada_carril(self):
+        grande = SimpleNamespace(batch=20)
+        self.assertEqual(carriles.lote(grande, 'copilot'), 2)
+        self.assertEqual(carriles.lote(grande, 'gemini'), 5)
+        self.assertEqual(carriles.lote(grande, 'meta'), 20)
+        self.assertEqual(carriles.lote(SimpleNamespace(batch=1), 'gemini'), 1)
+        self.assertEqual(carriles.lote(SimpleNamespace(batch=None), 'copilot'), 2)
+        self.assertIsNone(carriles.lote(SimpleNamespace(batch=None), 'meta'))
 
     def test_existing_service_lock_does_not_launch_a_duplicate(self):
         with patch.object(carriles, 'servir', side_effect=BlockingIOError) as serve:
