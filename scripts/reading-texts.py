@@ -1616,8 +1616,15 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     elif args.cmd == 'validate':
         by_id = {b['id']: b for b in published(data)}
         bad = 0
-        for path in args.files:
-            t = read_json(path)
+        base = os.path.realpath(os.getcwd())
+        for arg in args.files:
+            # Sonar S8707: solo ficheros .json bajo la carpeta actual, no cualquier ruta que llegue por argv.
+            path = os.path.realpath(arg)
+            if not (path.startswith(base + os.sep) and path.endswith('.json')):
+                print(arg, 'fuera de la carpeta actual o no es .json')
+                bad += 1
+                continue
+            t = read_json(Path(path))
             for row in (t['fichas'] if 'fichas' in t else [t]):
                 blocks, errors = validate_text(payload(data, by_id[row['id']]), row) if row.get('id') in by_id else ([], ['libro desconocido'])
                 bad += bool(errors)
