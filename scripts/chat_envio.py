@@ -178,11 +178,16 @@ def conectar(pw, puerto, timeout_ms, dominios, abrir=None):
         return pw.chromium.connect_over_cdp(url, timeout=min(timeout_ms, 60000))
 
 
+ACCION_MS = 60000
+
+
 def abrir_pagina(pw, puerto, timeout_ms, control, dominios):
     """Pestaña nueva en el Edge del puerto; un 429 del propio servicio (no de terceros) pausa el proveedor."""
     browser = conectar(pw, puerto, timeout_ms, dominios)
     page = browser.contexts[0].new_page()
-    page.set_default_timeout(timeout_ms)
+    # El plazo del turno es para esperar la respuesta (bucle propio); un clic o una espera de elemento
+    # que no llega es un fallo que se reintenta, no 20 minutos de carril parado.
+    page.set_default_timeout(min(timeout_ms, ACCION_MS))
 
     def response_http(response):
         host = urlparse(response.url).hostname or ''

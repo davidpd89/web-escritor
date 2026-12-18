@@ -22,7 +22,7 @@ class Login:
     def _loc(self, n, nombre, destino=None):
         page = self
 
-        def click():
+        def click(timeout=None):
             page.clicks.append(nombre)
             if nombre == 'cuenta' and page.mantener:
                 page.mantener, page.estado_mantener = False, True
@@ -141,6 +141,54 @@ class MandarTest(unittest.TestCase):
                 copilot_web.mandar(page, Editor(page), 'corrige', espera_ms=1000)
         self.assertEqual(len(page.enviados), 3)
 
+
+
+class ClicSinBloqueoTest(unittest.TestCase):
+    def test_login_click_that_never_lands_is_retried_not_waited_twenty_minutes(self):
+        intentos = []
+
+        class Pegajoso:
+            def click(self, timeout=None):
+                intentos.append(timeout)
+                raise TimeoutError('Locator.click: Timeout')
+
+        copilot_web.clic(Pegajoso())
+        copilot_web.clic(Pegajoso())
+        self.assertEqual(intentos, [copilot_web.CLIC_MS] * 2)
+        self.assertLessEqual(copilot_web.CLIC_MS, 10000)
+
+
+class CuentaSinRepetirTest(unittest.TestCase):
+    def test_account_tile_is_not_reclicked_while_the_company_verification_runs(self):
+        reloj = [0.0]
+        clics = []
+
+        class Loc:
+            def __init__(self, n):
+                self.n = n
+                self.first = self
+
+            def count(self):
+                return self.n
+
+            def filter(self, **_k):
+                return Loc(1)
+
+            def click(self, timeout=None):
+                clics.append(reloj[0])
+
+        class Pagina:
+            url = 'https://' + copilot_web.LOGIN + '/x'
+
+            def wait_for_timeout(self, ms):
+                reloj[0] += ms / 1000
+
+            def locator(self, _sel):
+                return Loc(0)
+
+        with self.assertRaises(copilot_web.SinSesion):
+            copilot_web.iniciar_sesion(Pagina(), 100000, clock=lambda: reloj[0])
+        self.assertEqual(len(clics), 3)  # a los 1, 46 y 91 s, no uno por segundo
 
 if __name__ == '__main__':
     unittest.main()

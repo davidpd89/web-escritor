@@ -80,7 +80,7 @@ def make_send(puerto):
                 page.goto(URL, wait_until='domcontentloaded', timeout=min(timeout_ms, NAVEGAR_MS))
                 comprobar_pausa(control)
                 editor = page.locator(EDITOR).first
-                editor.wait_for(state='visible')
+                editor.wait_for(state='visible', timeout=min(timeout_ms, 90000))
                 page.wait_for_timeout(1500)  # el botón de la cabecera llega después que el editor
                 if sin_sesion(page):
                     raise SinSesion('Gemini sin sesión de Google: hay que iniciarla a mano en el Edge del carril')
