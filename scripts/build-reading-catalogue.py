@@ -2393,7 +2393,9 @@ def group_options(groups):
     return sorted(((gid, label) for gid, label, _m in BOOK_GROUPS if gid in groups), key=lambda g: display_order.index(g[0]))
 
 
-CATALOGUE_PAGE_SIZE = 96
+# 48 (18/12): Lighthouse móvil con 96/48/24 tarjetas = LCP 6,0/4,65/4,1 s, TBT 97-191/0/0 ms, 4.814/2.600/1.438 nodos.
+# 48 quita casi todo el coste; 24 solo gana 0,5 s más y vuelve a duplicar páginas.
+CATALOGUE_PAGE_SIZE = 48
 
 
 def catalogue_page_url(number, base='/recomendaciones/'):
