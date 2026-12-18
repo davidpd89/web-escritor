@@ -44,6 +44,12 @@ class Page:
     def first(self):
         return self
 
+    def filter(self, **_kwargs):  # botón «Iniciar sesión» de la cabecera: con sesión
+        return SimpleNamespace(count=lambda: 0)
+
+    def wait_for_timeout(self, _ms):
+        pass
+
     def wait_for(self, **_kwargs):
         if self.event in ('goto-429-editor-missing', 'plain-timeout'):
             raise TimeoutError('editor timeout')

@@ -4,7 +4,10 @@ Mismo contrato que gemini_web: send(question, port, wait_min, follow_up) de read
 Cada lote abre su pestaña en «Chat temporal»: Copilot no guarda esa conversación en el historial, así que no
 queda nada que borrar al terminar. Work IQ (datos de la cuenta de trabajo: correo, archivos, reuniones) se apaga:
 las fichas solo necesitan la web. Las pausas del servicio van en su propio directorio de control.
+Al reiniciar Edge caducan las cookies de sesión de Microsoft 365 pero la cuenta queda recordada: el envío
+vuelve a entrar solo (portada → «Iniciar sesión» → cuenta recordada) y solo pide ayuda si Microsoft pide contraseña.
 """
+import re
 import time
 
 from chat_envio import abrir_pagina, cerrar, enviar, esperar_respuesta, ultima_respuesta
@@ -18,6 +21,11 @@ SEND = 'button[aria-label="Enviar" i]:visible, button[aria-label="Send" i]:visib
 TEMPORAL = 'button[aria-label="Chat temporal" i], button[aria-label="Temporary chat" i]'
 WORK_IQ = 'button[role="switch"][aria-label="Work IQ"]'
 LOGIN = 'login.microsoftonline.com'
+ENTRAR = 'a:visible, button:visible'
+ENTRAR_TEXTO = re.compile(r'^\s*(Iniciar sesión|Sign in)\s*$', re.I)
+CUENTA = '[data-test-id]:visible, div[role="button"]:visible'
+MANTENER = '#idSIButton9:visible'
+CLAVE = 'input[type="password"]:visible'
 
 
 class SinSesion(RuntimeError):
@@ -52,6 +60,31 @@ def respuesta(page):
 def esperar(page, previous, deadline, control, clock=time.monotonic):
     return limpiar(esperar_respuesta(page, lambda p: respuesta(p), STOP, previous, deadline,
                                      lambda: comprobar_pausa(control), 'Copilot', clock))
+
+
+def iniciar_sesion(page, timeout_ms=60000, clock=time.monotonic):
+    """Entra con la cuenta recordada. False si la página no es ni la portada pública ni el login de Microsoft."""
+    if LOGIN not in page.url:
+        boton = page.locator(ENTRAR).filter(has_text=ENTRAR_TEXTO)
+        if not boton.count():
+            return False
+        boton.first.click()
+    deadline = clock() + timeout_ms / 1000
+    while clock() < deadline:
+        page.wait_for_timeout(1000)
+        if LOGIN not in page.url:
+            if page.locator(EDITOR).count():
+                return True
+            continue
+        if page.locator(CLAVE).count():
+            raise SinSesion('Copilot pide contraseña: hay que iniciar sesión a mano en el Edge del carril')
+        if page.locator(MANTENER).count():  # «¿Mantener la sesión iniciada?»: sí, para que dure tras reiniciar
+            page.locator(MANTENER).first.click()
+            continue
+        cuenta = page.locator(CUENTA).filter(has_text='@')
+        if cuenta.count():
+            cuenta.first.click()
+    raise SinSesion('Copilot no volvió a entrar con la cuenta recordada')
 
 
 def preparar(page):
@@ -92,9 +125,10 @@ def make_send(puerto):
                 try:
                     editor.wait_for(state='visible', timeout=min(timeout_ms, 90000))
                 except Exception:
-                    if LOGIN in page.url:
-                        raise SinSesion('Copilot pide iniciar sesión') from None
-                    raise
+                    if not iniciar_sesion(page, min(timeout_ms, 120000)):
+                        raise
+                    page.goto(URL, wait_until='domcontentloaded', timeout=timeout_ms)
+                    editor.wait_for(state='visible', timeout=min(timeout_ms, 90000))
                 preparar(page)
                 editor = page.locator(EDITOR).first
                 message, turn = question, 0
