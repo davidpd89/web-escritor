@@ -135,6 +135,50 @@ def unir_cache(base: str | None, main: str | None, rama: str | None) -> str | No
     return json.dumps(out, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
 
 
+def _escritores():
+    """Escritores JSON candidatos, el canónico de main (`catalogue_store.dumps`, #2375) primero."""
+    yield catalogue_store.dumps
+    for orden in (True, False):
+        for ascii_ in (False, True):
+            for fin in ('\n', ''):
+                yield lambda v, o=orden, a=ascii_, f=fin: json.dumps(v, ensure_ascii=a, indent=2, sort_keys=o) + f
+
+
+def solo_formato(base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Si un lado solo cambió el FORMATO de un JSON de datos frente a la base, devuelve el contenido del otro lado.
+
+    18/12 (PR #2450, run 50218510449): #2375 reescribió `libro-categorias.json` en forma canónica (claves ordenadas,
+    0 altas/0 bajas) y cada PR de datos abierta chocaba en él con «Conflictos que no son generados» sin conflicto
+    real. Cada lado se compara con la base tras normalizarlo con el escritor canónico (`catalogue_store.dumps`):
+    - la rama igual a la base: el cambio es solo de main, se toma main tal cual;
+    - main igual a la base (migración de formato): se toma el contenido de la rama escrito en el formato de main
+      (el escritor que reproduce main byte a byte; si ninguno lo reproduce, sigue siendo de una persona);
+    - los dos cambian contenido: None, conflicto real.
+    """
+    if base is None or main is None or rama is None:
+        return None
+    try:
+        b, m, r = json.loads(base), json.loads(main), json.loads(rama)
+    except ValueError:
+        return None
+    canon = catalogue_store.dumps
+    if canon(r) == canon(b) or canon(r) == canon(m):
+        return main
+    if canon(m) != canon(b):
+        return None
+    crlf = '\r\n' in main
+    lf = main.replace('\r\n', '\n')
+    for escribir in _escritores():
+        if escribir(m) == lf:
+            texto = escribir(r)
+            return texto.replace('\n', '\r\n') if crlf else texto
+    return None
+
+
+def json_de_datos(ruta: str) -> bool:
+    return ruta.startswith('data/') and ruta.endswith('.json')
+
+
 def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> list[str]:
     """Resuelve los conflictos de solo-versiones (los deja preparados) y devuelve los que quedan.
 
@@ -146,6 +190,8 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
             como = 'caché unida por clave (la fecha más reciente si chocan)'
         elif (texto := solo_versiones(*lados)) is not None:
             como = 'solo versiones ?v= en la rama; contenido de main con esas versiones'
+        elif json_de_datos(ruta) and (texto := solo_formato(*lados)) is not None:
+            como = 'un lado solo cambió el formato JSON; contenido del otro en el formato canónico de main'
         else:
             quedan.append(ruta)
             continue

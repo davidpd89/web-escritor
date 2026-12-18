@@ -229,6 +229,72 @@ class CachePorClaveTest(_RepoGit):
         self.assertNotIn('data/reading-catalogue.json', rr.CACHES_POR_CLAVE)
 
 
+class ConflictoSoloFormatoTest(_RepoGit):
+    """18/12 (#2450, run 50218510449): main solo pasó libro-categorias.json a forma canónica (#2375) y la PR de
+    datos, con contenido nuevo en el formato viejo, abortaba con «Conflictos que no son generados»."""
+    RUTA = 'data/reading-catalogue/libro-categorias.json'
+    # Tres JSON de ejemplo: la base en formato viejo (claves sin ordenar), main solo reformateada, la rama con
+    # contenido nuevo en el formato viejo.
+    BASE = {'b': ['x', 'y'], 'a': ['z']}
+    RAMA = {'b': ['x', 'y', 'w'], 'c': ['v']}
+
+    @staticmethod
+    def viejo(d):
+        return json.dumps(d, ensure_ascii=False, indent=2) + '\n'
+
+    def preparar(self, main_contenido=None):
+        self.write(self.RUTA, self.viejo(self.BASE)); self.commit('base')
+        self.git('switch', '-qc', 'feature')
+        self.write(self.RUTA, self.viejo(self.RAMA)); self.commit('textos')
+        self.git('switch', '-q', 'main')
+        self.write(self.RUTA, rr.catalogue_store.dumps(main_contenido or self.BASE)); self.commit('forma canonica')
+        self.git('switch', '-q', 'feature')
+
+    def test_solo_formato_en_main_toma_la_rama_en_forma_canonica(self):
+        self.preparar()
+        rr.rebasar('main')
+        self.assertEqual((self.root / self.RUTA).read_text(encoding='utf-8'), rr.catalogue_store.dumps(self.RAMA))
+        self.assertEqual(self.git('status', '--porcelain'), '')
+
+    def test_el_merge_tambien(self):
+        self.preparar()
+        self.git('switch', '-qc', 'lado', 'main~1'); self.write('otro.txt', 'x'); self.commit('lado')
+        self.git('switch', '-q', 'feature')
+        self.git('merge', '-q', '--no-ff', '-m', 'merge previo', 'lado')
+        self.assertEqual(rr.integrar('main'), 'merge')
+        self.assertEqual((self.root / self.RUTA).read_text(encoding='utf-8'), rr.catalogue_store.dumps(self.RAMA))
+
+    def test_contenido_en_los_dos_lados_sigue_siendo_de_una_persona(self):
+        self.preparar(main_contenido={'b': ['x'], 'a': ['z']})
+        original = self.git('rev-parse', 'HEAD')
+        with self.assertRaisesRegex(SystemExit, 'no son generados.*libro-categorias'):
+            rr.rebasar('main')
+        self.assertEqual(self.git('rev-parse', 'HEAD'), original)
+        self.assertEqual(self.git('status', '--porcelain'), '')
+
+    def test_contrato_de_solo_formato(self):
+        canon, viejo = rr.catalogue_store.dumps, self.viejo
+        base, rama = viejo(self.BASE), viejo(self.RAMA)
+        # main solo formato, rama contenido: contenido de la rama en el formato de main
+        self.assertEqual(rr.solo_formato(base, canon(self.BASE), rama), canon(self.RAMA))
+        # rama solo formato, main contenido: main tal cual
+        self.assertEqual(rr.solo_formato(base, viejo(self.RAMA), canon(self.BASE)), viejo(self.RAMA))
+        # contenido en los dos lados: conflicto real
+        self.assertIsNone(rr.solo_formato(base, canon({'a': ['z']}), rama))
+        # el orden de una lista es contenido, no formato
+        self.assertIsNone(rr.solo_formato(base, canon({'b': ['y', 'x'], 'a': ['z']}), rama))
+        # lado ausente o que no es JSON: de una persona
+        self.assertIsNone(rr.solo_formato(None, canon(self.BASE), rama))
+        self.assertIsNone(rr.solo_formato(base, 'no json', rama))
+        # main con un formato que ningún escritor reproduce: no se inventa el formato
+        self.assertIsNone(rr.solo_formato(base, json.dumps(self.BASE, indent=4), rama))
+
+    def test_solo_json_de_datos(self):
+        self.assertTrue(rr.json_de_datos(self.RUTA))
+        self.assertFalse(rr.json_de_datos('config/agente.json'))
+        self.assertFalse(rr.json_de_datos('data/notas.md'))
+
+
 class PrecargaClonParcialTest(unittest.TestCase):
     """06/12 (#1859): el rebase de un clon parcial moría con «not our ref» al pedir blobs uno a uno a mitad de camino."""
 
