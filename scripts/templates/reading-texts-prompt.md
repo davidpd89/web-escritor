@@ -16,7 +16,7 @@ Cómo escribir cada bloque:
 6. No valores ni recomiendes: nada de «apasionante», «imprescindible», «engancha», «ideal para», «perfecto para» ni de premios, ventas, adaptaciones o crítica que no estén en las evidencias.
 7. Que no suene a plantilla: varía cómo empiezan los bloques, mezcla frases cortas y largas y evita «sin duda», «en definitiva», «no solo… sino también», «sumérgete», «un viaje», «promete», «descubre», «vale la pena» y los tríos de adjetivos.
    - Dentro de este lote, dos bloques del mismo módulo no empiezan con las mismas tres palabras. Abre con el dato propio de ese libro (su tema, su edad, su extensión, su autor, su formato concreto), no con una fórmula que valdría para cualquiera.
-   - Fórmulas gastadas que no abren ningún bloque: «Encaja con lectores», «Encaja con quien», «Se dirige a», «Está dirigido a», «Es para lectores», «La edición en», «La tapa blanda», «En tapa blanda», «Solo consta en», «Propone una lectura», «Se compara con», «Puede compararse con», «Esta edición de», «El libro aborda», «La obra aborda».
+   - Fórmulas gastadas que no abren ningún bloque (el bloque que empiece así se rechaza): {{APERTURAS_GASTADAS}}.
 8. En sagas, di el lugar del libro solo si la evidencia lo afirma; si solo lo indica el título, escribe «el título lo identifica como el n.º X».
 9. Español de España, tercera persona, concreto.
 

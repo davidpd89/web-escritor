@@ -76,6 +76,18 @@ TAXONOMY = re.compile(r'\bcategor[ií]as?\b', re.I)
 AI_TELLS = re.compile(r'\ben definitiva\b|\bsin duda\b|sum[eé]rg|\bun viaje (a|por|hacia)\b|en un mundo (donde|en el que)|'
                       r'\bno solo\b[^.]{0,80}\bsino (también|que)\b|\bse erige\b|\bpromete\b|\bdescubre\b|a medida que avanza|'
                       r'\buna (lectura|obra|historia) que (nos )?invita|\bal fin y al cabo\b|\bcabe destacar\b|\bvale la pena\b', re.I)
+# Aperturas que valdrían para cualquier libro. El prompt las prohíbe desde el 02/11 (#1053), pero el 18/12 abrían el
+# 36 % de los 64.573 bloques guardados (38-44 % en lo escrito esa semana por Meta y ChatGPT): sin control, la regla no
+# se cumple. Se rechazan solo en las respuestas nuevas (validate_text), no en validate_block, porque valid_blocks
+# vuelve a pasar validate_block por lo guardado y retiraría de golpe un tercio de los textos publicados.
+APERTURAS_GASTADAS = (
+    'Encaja con lectores', 'Encaja con quien', 'Se dirige a', 'Está dirigido a', 'Está dirigida a', 'Está orientado a',
+    'Se orienta a', 'Es para lectores', 'La edición en', 'La edición de', 'La edición disponible', 'Esta edición de',
+    'La tapa blanda', 'La tapa dura', 'En tapa blanda', 'En tapa dura', 'Está en tapa', 'Solo está en',
+    'Solo está disponible', 'Está disponible en', 'Solo consta en', 'Propone una lectura', 'Se compara con',
+    'Puede compararse con', 'El libro aborda', 'La obra aborda',
+)
+APERTURA_GASTADA = re.compile(r'(?:%s)\b' % '|'.join(map(re.escape, APERTURAS_GASTADAS)), re.I)
 FAMILIES = (  # Precedencia: lo infantil y lo práctico se reconocen antes que la no ficción y la narrativa.
     ('infantil', {'infantil', 'edad-de-0-a-3-anos', 'edad-a-partir-de-4-anos', 'edad-a-partir-de-7-anos'}),
     ('practico', {'cocina', 'desarrollo-personal', 'familia-y-crianza', 'nutricion-y-bienestar'}),
@@ -606,6 +618,7 @@ def build_prompt(payloads, state=None):
         'No traslades módulos ni títulos afines entre libros del lote.\n\n'
         if len(payloads) > 5 else '')
     return control_lote + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
+            .replace('{{APERTURAS_GASTADAS}}', ', '.join(f'«{a}»' for a in APERTURAS_GASTADAS))
             .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False)))
 
 
@@ -745,6 +758,8 @@ def validate_text(p, t):
     accepted, errors = [], []
     for x in map(cleaned, blocks):
         problems = validate_block(p, x)
+        if not problems and (gastada := APERTURA_GASTADA.match(x['texto'].strip())):
+            problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
         if not problems and x['modulo'] in {y['modulo'] for y in accepted}:
             problems = ['módulo repetido']
         mine = set(words(x['texto'])) if not problems else set()
