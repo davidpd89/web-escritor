@@ -4,8 +4,9 @@ Mismo contrato que gemini_web: send(question, port, wait_min, follow_up) de read
 Cada lote abre su pestaña en «Chat temporal»: Copilot no guarda esa conversación en el historial, así que no
 queda nada que borrar al terminar. Work IQ (datos de la cuenta de trabajo: correo, archivos, reuniones) se apaga:
 las fichas solo necesitan la web. Las pausas del servicio van en su propio directorio de control.
-Al reiniciar Edge caducan las cookies de sesión de Microsoft 365 pero la cuenta queda recordada: el envío
-vuelve a entrar solo (portada → «Iniciar sesión» → cuenta recordada) y solo pide ayuda si Microsoft pide contraseña.
+La sesión del chat vive en la pestaña: cada pestaña nueva de /home pasa por el login de Microsoft con la cuenta
+recordada (un clic, y el SSO de la empresa entra sin pedir nada). La raíz copilot.cloud.microsoft enseña la
+portada comercial aunque haya cuenta, por eso se entra por /home. Solo se pide ayuda si Microsoft pide contraseña.
 """
 import re
 import time
@@ -13,7 +14,9 @@ import time
 from chat_envio import abrir_pagina, cerrar, enviar, esperar_respuesta, ultima_respuesta
 from meta_control import Control, control_dir
 
-URL = 'https://copilot.cloud.microsoft/'
+# Cargar la página tarda segundos: una navegación que no acaba en 90 s está colgada; no se espera el turno entero.
+NAVEGAR_MS = 90000
+URL = 'https://copilot.cloud.microsoft/home'
 EDITOR = '[role="textbox"][contenteditable="true"], [role="textbox"][aria-label*="Copilot"]'
 RESPONSE = '[data-testid="markdown-reply"]'
 STOP = 'button[aria-label="Dejar de generar" i]:visible, button[aria-label*="Stop generating" i]:visible'
@@ -60,6 +63,18 @@ def respuesta(page):
 def esperar(page, previous, deadline, control, clock=time.monotonic):
     return limpiar(esperar_respuesta(page, lambda p: respuesta(p), STOP, previous, deadline,
                                      lambda: comprobar_pausa(control), 'Copilot', clock))
+
+
+def en_chat(page, timeout_ms, clock=time.monotonic):
+    """True con el editor visible; False en cuanto la página pide entrar (login o portada) o se acaba el plazo."""
+    deadline = clock() + timeout_ms / 1000
+    while clock() < deadline:
+        if page.locator(EDITOR).count():
+            return True
+        if LOGIN in page.url or page.locator(ENTRAR).filter(has_text=ENTRAR_TEXTO).count():
+            return False
+        page.wait_for_timeout(1000)
+    return False
 
 
 def iniciar_sesion(page, timeout_ms=60000, clock=time.monotonic):
@@ -119,16 +134,14 @@ def make_send(puerto):
         with lifecycle.worker(), sync_playwright() as pw:
             page = abrir_pagina(pw, puerto, timeout_ms, control, ('cloud.microsoft', 'microsoft.com', 'office.com'))
             try:
-                page.goto(URL, wait_until='domcontentloaded', timeout=timeout_ms)
+                page.goto(URL, wait_until='domcontentloaded', timeout=min(timeout_ms, NAVEGAR_MS))
                 comprobar_pausa(control)
                 editor = page.locator(EDITOR).first
-                try:
-                    editor.wait_for(state='visible', timeout=min(timeout_ms, 90000))
-                except Exception:
-                    if not iniciar_sesion(page, min(timeout_ms, 120000)):
-                        raise
-                    page.goto(URL, wait_until='domcontentloaded', timeout=timeout_ms)
-                    editor.wait_for(state='visible', timeout=min(timeout_ms, 90000))
+                # Cada pestaña nueva pasa por el login con la cuenta recordada (la sesión del chat es por pestaña):
+                # en cuanto aparece se entra, sin esperar a que el editor agote su plazo.
+                if not en_chat(page, min(timeout_ms, 90000)) and not iniciar_sesion(page, min(timeout_ms, 120000)):
+                    raise RuntimeError(f'Copilot sin editor ni login en {page.url[:80]}')
+                editor.wait_for(state='visible', timeout=min(timeout_ms, 90000))
                 preparar(page)
                 editor = page.locator(EDITOR).first
                 message, turn = question, 0

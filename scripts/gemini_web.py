@@ -11,6 +11,8 @@ import time
 from chat_envio import abrir_pagina, cerrar, enviar, esperar_respuesta, ultima_respuesta
 from meta_control import Control, control_dir
 
+# Cargar la página tarda segundos: una navegación que no acaba en 90 s está colgada; no se espera el turno entero.
+NAVEGAR_MS = 90000
 URL = 'https://gemini.google.com/app'
 EDITOR = '[contenteditable="true"][role="textbox"]'
 RESPONSE = 'model-response message-content'
@@ -66,7 +68,7 @@ def make_send(puerto):
         with lifecycle.worker(), sync_playwright() as pw:
             page = abrir_pagina(pw, puerto, timeout_ms, control, ('google.com',))
             try:
-                page.goto(URL, wait_until='domcontentloaded', timeout=timeout_ms)
+                page.goto(URL, wait_until='domcontentloaded', timeout=min(timeout_ms, NAVEGAR_MS))
                 comprobar_pausa(control)
                 editor = page.locator(EDITOR).first
                 editor.wait_for(state='visible')

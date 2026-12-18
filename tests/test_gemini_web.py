@@ -55,12 +55,15 @@ class GeminiWebTests(unittest.TestCase):
                      patch.object(gemini_web, 'respuesta', return_value={'n': 0, 'text': ''}), \
                      patch.object(gemini_web, 'esperar', return_value='respuesta') as response, \
                      patch.object(gemini_web, 'enviar') as sent, \
-                     patch.object(gemini_web.time, 'monotonic', return_value=100):
+                     patch.object(gemini_web.time, 'monotonic', return_value=100), \
+                     patch('chat_envio._leer', return_value=b'[]'):
                     send = gemini_web.make_send(9229)
                     send('consulta', 9229, wait_min, lambda answer, turn: None)
-                pw.chromium.connect_over_cdp.assert_called_once_with('http://127.0.0.1:9229', timeout=timeout_ms)
+                pw.chromium.connect_over_cdp.assert_called_once_with(
+                    'http://127.0.0.1:9229', timeout=min(timeout_ms, 60000))
                 page.set_default_timeout.assert_called_once_with(timeout_ms)
-                page.goto.assert_called_once_with(gemini_web.URL, wait_until='domcontentloaded', timeout=timeout_ms)
+                page.goto.assert_called_once_with(
+                    gemini_web.URL, wait_until='domcontentloaded', timeout=min(timeout_ms, gemini_web.NAVEGAR_MS))
                 page.locator.return_value.first.wait_for.assert_called_once_with(state='visible')
                 response.assert_called_once_with(page, 0, 100 + timeout_ms / 1000, control)
                 sent.assert_called_once_with(page, page.locator.return_value.first, gemini_web.SEND, gemini_web.STOP)
