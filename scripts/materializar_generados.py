@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))   # importable con importlib desde tests/
 import git_estado  # noqa: E402
+from cerrojo_build_pesado import cerrojo  # noqa: E402  (un solo build pesado a la vez entre worktrees)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -33,6 +34,10 @@ CREAN_RUTAS = (
     ('build-reading-catalogue.py',),
     ('build-bot-index.py',),
     ('build-editoriales.py', '--data', 'data/editoriales.json', '--output', '.'),
+    # El radar depende del día (plazos): sin esto el despliegue de las 00:05 de Madrid publicaba el JSON/ICS/HTML
+    # del commit y una convocatoria que vencía ayer seguía publicada hasta que radar-clock-refresh fusionaba (17/12:
+    # Post-deploy deep audit rojo, «diversidad-entre-piratas-2026: expired»). Sin --today manda site_today()/CATALOGO_HOY.
+    ('build-radar-opportunities.py', '--data', 'data/radar-opportunities.json', '--out', 'convocatorias-escritores'),
     ('build-page-order.py',),
 )
 INDEXAN = (
@@ -51,7 +56,7 @@ RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py', 'scripts/check-copy-tildes.py',
            'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/portada_provisional.py', 'scripts/huella_assets.py', 'scripts/reading_author_links.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
-           'scripts/reading_catalogue_publishers.py', 'scripts/author_names.py', 'scripts/fecha_es.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
+           'scripts/reading_catalogue_publishers.py', 'scripts/author_names.py', 'scripts/cerrojo_build_pesado.py','scripts/fecha_es.py', 'scripts/miles_es.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
            'scripts/editoriales_wikidata.py', 'scripts/reading_taxonomy.py', 'scripts/reading_titles.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
            'scripts/templates/**',
            '**/*.html.tmpl', '**/*.html')
@@ -248,17 +253,18 @@ def main(argv: list[str]) -> int:
             with open(salida, 'a', encoding='utf-8') as f:
                 f.write(f'huella={h}' + chr(10))
         return 0
-    if '--asegurar-dia' in argv:
-        asegurar_del_dia()
+    with cerrojo('materializar_generados ' + ' '.join(argv)):   # RAM: 1,5 GB catálogo + 1,7 GB pagefind
+        if '--asegurar-dia' in argv:
+            asegurar_del_dia()
+            return 0
+        if '--asegurar' in argv:
+            _a_github_output('construido', asegurar())   # la acción solo guarda caché si de verdad construyó
+            return 0
+        if '--check' not in argv:
+            construir()
+        if '--solo-construir' not in argv:
+            comprobar()
         return 0
-    if '--asegurar' in argv:
-        _a_github_output('construido', asegurar())   # la acción solo guarda caché si de verdad construyó
-        return 0
-    if '--check' not in argv:
-        construir()
-    if '--solo-construir' not in argv:
-        comprobar()
-    return 0
 
 
 def cli(argv: list[str]) -> int:

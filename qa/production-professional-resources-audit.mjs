@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
 import fs from 'node:fs';
-import { siteCivilDate } from './site-civil-clock.mjs';
+import { releaseAuditDay, siteCivilDate } from './site-civil-clock.mjs';
 import { assertProductionRelease } from './production-release-marker.mjs';
 import { childName, parseSitemap } from './sitemap-urls.mjs';
 
 const ROOT=process.cwd();
 const ORIGIN=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const SHA=(process.env.EXPECTED_RELEASE_SHA||'').trim().toLowerCase();
-const TODAY=siteCivilDate();
+const REAL_TODAY=siteCivilDate();
 const read=p=>readPublished(p);
 const json=p=>JSON.parse(read(p));
 const norm=s=>String(s||'').replace(/\r\n?/g,'\n').trim();
@@ -20,7 +20,7 @@ const locs=x=>[...x.matchAll(/<loc>(.*?)<\/loc>/gis)].map(m=>m[1].trim());
 const days=(a,b)=>(Date.parse(a+'T00:00:00Z')-Date.parse(b+'T00:00:00Z'))/86400000;
 
 async function get(route){
-  const u=new URL(route,ORIGIN);u.searchParams.set('__qa',SHA||TODAY);
+  const u=new URL(route,ORIGIN);u.searchParams.set('__qa',SHA||REAL_TODAY);
   const r=await fetch(u,{redirect:'follow',headers:{'cache-control':'no-cache','user-agent':'david-porto-postdeploy-audit/1.0'},signal:AbortSignal.timeout(15000)});
   return {status:r.status,body:await r.text(),url:r.url,headers:r.headers};
 }
@@ -29,6 +29,12 @@ async function exact(route,file,isJson=false){const r=await retry(route);assert.
 async function pool(xs,n,fn){let i=0;await Promise.all(Array.from({length:n},async()=>{while(i<xs.length){const x=xs[i++];await fn(x)}}))}
 
 if(SHA)await assertProductionRelease({origin:ORIGIN,sha:SHA,label:'professional-resources'});
+
+// Día de la auditoría = el día de Madrid con el que se construyó lo publicado (/version.json «hoy»), no el reloj al
+// ejecutar: si la medianoche cae entre el despliegue y esta auditoría, el radar publicado sigue siendo correcto para su día.
+// Sin version.json legible se usa el reloj real. Ver releaseAuditDay para el límite de frescura (hoy o ayer).
+const versionRes=await retry('/version.json');
+const TODAY=releaseAuditDay(versionRes.status===200?JSON.parse(versionRes.body).hoy:undefined);
 
 // Press-media contract: production must serve the exact prensa source from the
 // audited release, and every high-resolution media request must use the single

@@ -24,17 +24,20 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
+import contextlib
 import json
 import os
 import re
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import git_estado  # noqa: E402  (lector único de listas de rutas de git, CI-027)
+import cerrojo_build_pesado as cerrojo  # noqa: E402  (tope calculado y un solo build pesado a la vez)
 BASE_TESTS = ('tests/test_reparar_en_origen.py', 'tests/test_check_reading_data_cobertura.py', 'tests/test_gh_listas.py')
 # Builders cuya salida está versionada y se comprueban solos (segundos). Son pasos de content-index-check.yml.
 BUILDERS_VERSIONADOS = (
@@ -54,6 +57,11 @@ CADENA_GENERADOS = (
 TOCA_BUILDERS = re.compile(r'\.html(\.tmpl)?$|^data/|^scripts/(build-|templates/|site_shell|sitemap_urls)|^assets/.*\.(js|css)$')
 PLAZO_S = int(os.environ.get('ANTES_DE_PUSH_PLAZO_S', '600'))
 MARCA = RAIZ / '.local' / 'antes_de_push.json'
+# Tope de TODA la puerta (17/12, a2b: el gancho pensado para <10 s tardó >20 min con la RAM saturada): el doble de lo que
+# tardó la anterior (registrado junto al cerrojo), mínimo 120 s; sin historial, 300 s. Pasado el tope, el gancho no
+# bloquea el push: la cubre Actions.
+TOPE_MINIMO_S, TOPE_DEFECTO_S = 120, 300
+_LIMITE: list[float] = []     # instante (monotonic) en que se agota el tope; vacío = sin tope
 
 # S8707: una opción de salida/ruta que llega por la línea de órdenes y se usa sin acotar.
 OPCION_RUTA = re.compile(r"""add_argument\(\s*['"]--?(?:out|output|salida|informe|json|dir|directory|dest|destino|ruta|path|file|fichero|report)\b""")
@@ -97,12 +105,21 @@ def rutas_libres_por_cli(rutas: list[str], raiz: Path = RAIZ) -> list[str]:
 def _correr(orden: tuple[str, ...], cwd: Path = RAIZ) -> tuple[str, int, float, str]:
     t = time.monotonic()
     cmd = [sys.executable, *orden]
-    try:
-        r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding='utf-8', errors='replace',
-                           timeout=PLAZO_S, check=False)
-        rc, salida = r.returncode, (r.stdout or '') + (r.stderr or '')
-    except subprocess.TimeoutExpired:
-        rc, salida = 124, f'sin terminar en {PLAZO_S} s'
+    plazo = min(PLAZO_S, max(1.0, _LIMITE[0] - t)) if _LIMITE else PLAZO_S
+    # La salida va a un fichero y no a una tubería: un nieto que sobreviva al taskkill mantendría abierta la tubería y
+    # communicate() no volvería nunca (17/12: el tope calculado no cortaba y el gancho seguía a los 473 s).
+    with tempfile.TemporaryFile() as fuera:
+        proc = subprocess.Popen(cmd, cwd=cwd, stdout=fuera, stderr=subprocess.STDOUT)
+        try:
+            rc = proc.wait(timeout=plazo)
+            sobra = ''
+        except subprocess.TimeoutExpired:
+            cerrojo.matar_arbol(proc)      # el hijo y sus nietos (pytest, builders), no solo el primero
+            with contextlib.suppress(subprocess.TimeoutExpired):
+                proc.wait(timeout=15)
+            rc, sobra = 124, f'sin terminar en {plazo:.0f} s\n'
+        fuera.seek(0)
+        salida = sobra + fuera.read().decode('utf-8', errors='replace')
     return ' '.join(orden), rc, time.monotonic() - t, salida
 
 
@@ -133,7 +150,11 @@ def main(argv: list[str] | None = None) -> int:
         print('[antes_de_push] ya pasó para este commit y esta base: no se repite')
         return 0
 
-    rutas = cambiados(a.base)
+    os.environ.setdefault(cerrojo.ENV_LLAMANTE, 'antes_de_push')   # los builds pesados delegan en Actions si el cerrojo no se libera
+    tope = cerrojo.tope_s('antes-de-push', TOPE_DEFECTO_S, TOPE_MINIMO_S)
+    rutas = cambiados(a.base)       # git, con la máquina cargada, también tarda: el reloj del tope arranca después
+    t_inicio = time.monotonic()
+    _LIMITE[:] = [t_inicio + tope]
     trabajos: list[tuple[str, ...]] = [('-m', 'pytest', *BASE_TESTS, '-q', '-x'), ('scripts/puerta_previa.py',)]
     if any(TOCA_BUILDERS.search(r) for r in rutas):
         trabajos += list(BUILDERS_VERSIONADOS)
@@ -150,6 +171,15 @@ def main(argv: list[str] | None = None) -> int:
             if rc:
                 fallos.append((nombre, salida))
                 break
+    agotados = [n for n, s in fallos if s.startswith('sin terminar en')]
+    if agotados:
+        print(f'\n[antes_de_push] TOPE DE LA PUERTA LOCAL AGOTADO ({tope:.0f} s = el doble de la anterior, mín. {TOPE_MINIMO_S} s): '
+              f'sin terminar: {", ".join(agotados)}. Probable RAM saturada por otro build pesado '
+              f'(`python scripts/cerrojo_build_pesado.py`).')
+        if a.desde_gancho and len(agotados) == len(fallos):
+            print('[antes_de_push] BUILD/PUERTA DELEGADA A ACTIONS: el push sigue (la puerta previa de la PR la cubre); '
+                  'no se anota como pasada.')
+            return 0
     libres = rutas_libres_por_cli(rutas)
     for ruta in libres:
         print(f'FALLA sonar: {ruta} toma una ruta de salida por la línea de órdenes sin acotarla (S8707): usa un '
@@ -161,6 +191,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     if not a.completo and any(TOCA_BUILDERS.search(r) for r in rutas) and not a.desde_gancho:
         print('aviso: tocas HTML/data/builders; la cadena de generados (content-indexes) solo se comprueba con --completo')
+    cerrojo.registrar_duracion('antes-de-push', time.monotonic() - t_inicio)
     MARCA.parent.mkdir(exist_ok=True)
     MARCA.write_text(json.dumps(marca_actual()), encoding='utf-8')
     print('[antes_de_push] ok')
