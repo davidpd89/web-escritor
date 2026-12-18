@@ -4104,14 +4104,45 @@ def genre_redirect(slug):
             '<title>Género sin página propia</title></head><body><p><a href="' + target + '">Ver este género en el catálogo</a></p></body></html>\n')
 
 
-def render_genres_index(hubs, books, template):
+def amazon_sales_positions(root=ROOT):
+    """Mejor puesto de cada libro en los más vendidos de Amazon.es (assets/reading-market.json); vacío si no hay datos.
+
+    No se filtra por caducidad: para elegir la portada que representa un género basta con saber qué libro vende más,
+    aunque el puesto sea de hace unos días.
+    """
+    try:
+        payload = json.loads((root / 'assets/reading-market.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    best = {}
+    for entry in payload.get('sales_ranks', []) if isinstance(payload, dict) else []:
+        if isinstance(entry, dict) and isinstance(entry.get('libro_id'), str) and isinstance(entry.get('posicion'), int) and entry['posicion'] > 0:
+            best[entry['libro_id']] = min(best.get(entry['libro_id'], entry['posicion']), entry['posicion'])
+    return best
+
+
+def genre_cover_books(hubs, anchor, positions):
+    """Portada de cada tarjeta de género: el libro publicado que más vende en Amazon.es (P10-3, 18/12), sin repetir
+    libro entre géneros. Sin puestos de venta, el más reciente, como antes."""
+    used, chosen = set(), {}
+    for c, selected in hubs:
+        released = _newest_first([b for b in selected if is_released(b, anchor)])
+        ranked = sorted((b for b in released if b['id'] in positions and b['id'] not in used), key=lambda b: positions[b['id']])
+        pick = ranked[0] if ranked else next((b for b in released if b['id'] not in used), released[0] if released else None)
+        if pick:
+            used.add(pick['id'])
+            chosen[c['id']] = pick
+    return chosen
+
+
+def render_genres_index(hubs, books, template, positions=None):
     canonical = SITE + GENRES_BASE
     anchor = data_anchor(books)
     rows = ''
+    covers = genre_cover_books(hubs, anchor, amazon_sales_positions() if positions is None else positions)
     for c, selected in hubs:
         upcoming = sum(1 for b in selected if b.get('fecha_publicacion', '') > anchor)
-        released = _newest_first([b for b in selected if is_released(b, anchor)])
-        cover = image(released[0], True, '120px', 'catalogue-index__image', '') if released else ''
+        cover = image(covers[c['id']], True, '120px', 'catalogue-index__image', '') if c['id'] in covers else ''
         # Tarjeta como la de editoriales: enlace grande (portada + nombre); una lista de enlaces sueltos de 22 px no
         # pasaba el tamaño mínimo de objetivo táctil (sitewide-reflow).
         rows += ('<li' + genre_attr([c]) + '><a href="' + genre_url(c) + '">' + cover + '<span>' + esc(c['nombre']) + '</span></a><p class="genre-stats"><strong>'
