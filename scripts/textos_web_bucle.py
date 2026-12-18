@@ -6,6 +6,7 @@ Sin esa opción mantiene el carril activo; las reservas de --out lo coordinan co
 import argparse
 import os
 import re
+import stat
 import subprocess
 import sys
 import time
@@ -79,6 +80,44 @@ def cerrar_edge_huerfano(args):
     return False
 
 
+SIN_AVANCE_S = 30 * 60  # un turno dura como mucho 20 min y cada turno escribe una línea al acabar
+
+
+def tamano_salida(stream=None):
+    """Bytes escritos en el registro del carril; None si la salida no es un fichero (consola o tubería)."""
+    stream = stream or sys.stdout
+    try:
+        st = os.fstat(stream.fileno())
+    except (OSError, ValueError, AttributeError):
+        return None
+    return st.st_size if stat.S_ISREG(st.st_mode) else None
+
+
+def esperar_hijo(child, plazo_s, sin_avance_s=SIN_AVANCE_S, medir=tamano_salida, clock=time.monotonic, paso_s=60):
+    """Espera al hijo con dos límites: el plazo de la tanda y el tiempo sin escribir nada en el registro.
+
+    18/12: el hijo de Copilot 9264 se quedó 25 min dentro de una llamada de Playwright sin plazo, con 6 libros
+    reservados, y solo lo habría cortado el plazo de la tanda (1 h 7 min). Un hijo que no escribe en 30 min está
+    colgado: se corta y la siguiente tanda arranca con navegador nuevo."""
+    fin = clock() + plazo_s
+    ultimo, desde = medir(), clock()
+    while True:
+        try:
+            return child.wait(timeout=max(0.0, min(paso_s, fin - clock())))
+        except subprocess.TimeoutExpired:
+            pass
+        if clock() >= fin:
+            print('Tanda fuera de plazo; se cierra el árbol del hijo y el perfil propio', flush=True)
+            return 124
+        actual = medir()
+        if actual is None or actual != ultimo:
+            ultimo, desde = actual, clock()
+        elif clock() - desde >= sin_avance_s:
+            print(f'Hijo sin escribir nada en {sin_avance_s // 60} min: colgado, se cierra y se reinicia la tanda',
+                  flush=True)
+            return 125
+
+
 def tanda(args):
     """El puerto debe estar libre. Solo se cierran los procesos del perfil propio lanzado aquí."""
     if meta_web.puerto_abierto(args.puerto) and not cerrar_edge_huerfano(args):
@@ -99,11 +138,7 @@ def tanda(args):
             raise RuntimeError('Edge propio no responde')
         child = lanzar_hijo(args)
         # El plazo del bucle solo se comprueba entre lotes: también acotar un driver/fetch bloqueado.
-        try:
-            return child.wait(timeout=args.horas * 3600 + 420)
-        except subprocess.TimeoutExpired:
-            print('Tanda fuera de plazo; se cierra el árbol del hijo y el perfil propio', flush=True)
-            return 124
+        return esperar_hijo(child, args.horas * 3600 + 420)
     finally:
         try:
             try:

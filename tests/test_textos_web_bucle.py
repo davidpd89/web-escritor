@@ -1,10 +1,11 @@
 """El lanzador conserva el reparto y cierra su Edge incluso si el hijo falla."""
+import io
 import sys
 import os
 import subprocess
 import tempfile
 import unittest
-from contextlib import ExitStack
+from contextlib import ExitStack, redirect_stdout
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
@@ -104,7 +105,7 @@ class WebLauncherTests(unittest.TestCase):
         browser.wait.assert_called_once_with(timeout=30)
         close.assert_called_once_with(9229)
 
-    def run_with_waits(self, child_wait, browser_wait=None):
+    def run_with_waits(self, child_wait, browser_wait=None, esperar=None):
         browser, child = Mock(pid=123), Mock(pid=456)
         child.wait.side_effect = child_wait
         child.poll.return_value = None if isinstance(child_wait, list) else 0
@@ -120,6 +121,8 @@ class WebLauncherTests(unittest.TestCase):
             stack.enter_context(patch.object(bucle.subprocess, 'Popen', side_effect=[browser, child]))
             stack.enter_context(patch.object(bucle.subprocess, 'run'))
             close = stack.enter_context(patch.object(bucle.meta_web, 'matar_perfil'))
+            if esperar is not None:
+                stack.enter_context(patch.object(bucle, 'esperar_hijo', esperar))
             try:
                 result = bucle.tanda(args())
             finally:
@@ -128,14 +131,51 @@ class WebLauncherTests(unittest.TestCase):
         return result, child
 
     def test_hung_child_is_bounded_and_browser_is_closed(self):
-        result, child = self.run_with_waits([subprocess.TimeoutExpired('child', 4020), 0])
+        esperar = Mock(return_value=124)
+        result, child = self.run_with_waits([0], esperar=esperar)
         self.assertEqual(result, 124)
-        self.assertEqual(child.wait.call_args_list[0].kwargs['timeout'], 4020)
+        self.assertEqual(esperar.call_args.args[1], 4020)
+        child.wait.assert_called_once_with(timeout=30)
 
     def test_child_cleanup_timeout_still_closes_browser_and_restores_environment(self):
         with self.assertRaises(subprocess.TimeoutExpired):
-            self.run_with_waits([subprocess.TimeoutExpired('child', 4020),
-                                 subprocess.TimeoutExpired('child', 30)])
+            self.run_with_waits([subprocess.TimeoutExpired('child', 30)], esperar=Mock(return_value=124))
+
+    def esperar_con_reloj(self, waits, tamanos, plazo_s=4020):
+        reloj = [0.0]
+        child = Mock()
+
+        def wait(timeout):
+            reloj[0] += timeout
+            r = waits.pop(0)
+            if isinstance(r, BaseException):
+                raise r
+            return r
+        child.wait.side_effect = wait
+        medidas = iter(tamanos)
+        return bucle.esperar_hijo(child, plazo_s, sin_avance_s=1800, medir=lambda: next(medidas),
+                                  clock=lambda: reloj[0], paso_s=60)
+
+    def test_child_that_keeps_writing_is_only_bounded_by_the_tanda(self):
+        hung = subprocess.TimeoutExpired('child', 60)
+        result = self.esperar_con_reloj([hung] * 100, range(1000))
+        self.assertEqual(result, 124)
+
+    def test_child_silent_for_30_minutes_is_cut_before_the_tanda_ends(self):
+        hung = subprocess.TimeoutExpired('child', 60)
+        with redirect_stdout(io.StringIO()) as out:
+            result = self.esperar_con_reloj([hung] * 100, [10] * 1000)
+        self.assertEqual(result, 125)
+        self.assertIn('30 min', out.getvalue())
+
+    def test_output_that_is_not_a_file_never_counts_as_silence(self):
+        hung = subprocess.TimeoutExpired('child', 60)
+        result = self.esperar_con_reloj([hung] * 100, [None] * 1000)
+        self.assertEqual(result, 124)
+
+    def test_child_exit_code_is_returned_while_waiting(self):
+        hung = subprocess.TimeoutExpired('child', 60)
+        self.assertEqual(self.esperar_con_reloj([hung, hung, 3], [1, 2, 3, 4]), 3)
 
     def test_browser_cleanup_timeout_still_runs_profile_cleanup(self):
         with self.assertRaises(subprocess.TimeoutExpired):
