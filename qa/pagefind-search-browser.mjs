@@ -15,6 +15,7 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { createServer } from 'node:http';
 import fs from 'node:fs';
+import { evaluateChromeContamination } from './pagefind-chrome-guard.mjs';
 import path from 'node:path';
 import { publicFile } from './lib/public-path.mjs';
 
@@ -47,6 +48,15 @@ async function search(page, query) {
     const items = await Promise.all((result.results || []).map((r) => r.data()));
     return items.map((item) => ({ url: item.url, title: item.meta?.title || '' }));
   }, query);
+}
+
+async function searchAll(page) {
+  return page.evaluate(async () => {
+    const pagefind = await import('/pagefind/pagefind.js');
+    const result = await pagefind.search(null);
+    const items = await Promise.all((result.results || []).map((r) => r.data()));
+    return items.map((item) => ({ url: item.url }));
+  });
 }
 
 try {
@@ -90,6 +100,7 @@ try {
   // doesn't return dozens of unrelated pages. This locks that behavior in
   // functionally: if the exclusion selector ever regresses (e.g. a class
   // rename), this is what would catch it, not a visual/manual check.
+  const allIndexed = await searchAll(page);
   for (const q of ['Kindle', 'Comprar en Kindle']) {
     const kindle = await search(page, q);
     assert.ok(kindle.length > 0, `"${q}" must return at least one real result`);
@@ -99,11 +110,15 @@ try {
     // header/Explorar/footer contamination bug specifically -- if the
     // exclusion selectors ever regressed, EVERY page on the site would match
     // (56 indexed pages), not a small, legitimate handful.
-    // Catalogue book pages are excluded from the ceiling: since 2026-11 their
-    // Amazon format list ("Kindle", "Tapa blanda"...) is real page content.
-    // Contamination would still show up in every non-catalogue page.
-    const nonCatalogue = kindle.filter((item) => !item.url.startsWith('/recomendaciones/libros/'));
-    assert.ok(nonCatalogue.length <= 8, `"${q}" returned ${nonCatalogue.length} non-catalogue results -- looks like shell-chrome contamination (header/Explorar/footer text leaking into every page), got: ${JSON.stringify(kindle)}`);
+    // Catalogue book pages are excluded: since 2026-11 their Amazon format list
+    // ("Kindle", "Tapa blanda"...) is real page content. The ceiling is NOT a
+    // fixed count (it broke main on 2026-12-16 when author pages under
+    // /recomendaciones/autores/ legitimately reached 9) but a fraction of ALL
+    // non-catalogue indexed pages (pagefind.search(null) = whole index), so it
+    // scales with the catalogue while a regression still matches ~every page.
+    // See qa/pagefind-chrome-guard.mjs.
+    const verdict = evaluateChromeContamination(kindle, allIndexed);
+    assert.ok(verdict.ok, `"${q}": ${verdict.reason} -- looks like shell-chrome contamination (header/Explorar/footer text leaking into every page), got: ${JSON.stringify(kindle)}`);
     assert.ok(
       kindle.some((item) => item.url === '/las-manecillas-del-recuerdo/kindle/'),
       `"${q}" must surface the Kindle landing page itself, got: ${JSON.stringify(kindle)}`,
