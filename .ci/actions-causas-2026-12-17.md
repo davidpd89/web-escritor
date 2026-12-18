@@ -161,4 +161,4 @@ Windows. «PR» = pendiente de fusión.
 
 ## Sonar 18/12
 
-Causa: Sonar marcaba 5 Path Traversal en `ci_tiempos.main()` (new_security_rating=3) porque `_ruta_segura` usaba `os.path.commonpath`, que no reconoce como saneamiento -> arreglo: mismo patron que #2455 (`resolve()` + `is_relative_to` dentro del repo o la carpeta temporal, `SystemExit` si no) + test con `../` rechazado -> estado Sonar: pendiente de reanalisis (se comprueba tras el push).
+Causa: Sonar marcaba 5 Path Traversal en `ci_tiempos.main()` (new_security_rating=3) porque `_ruta_segura` usaba `os.path.commonpath`, que no reconoce como saneamiento -> arreglo: mismo patron que #2455 (`resolve()` + `is_relative_to` dentro del repo o la carpeta temporal, `SystemExit` si no) + test con `../` rechazado -> estado Sonar (18/12, API publica, PR 2418): 0 issues abiertas y quality gate OK (security, reliability, maintainability = A; duplicacion 0.0%; hotspots 100%).
