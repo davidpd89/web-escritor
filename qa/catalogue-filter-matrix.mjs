@@ -84,8 +84,11 @@ try {
     };
     // El día de hoy y los descuentos (precios del día en el navegador) quedan fuera de la comprobación estricta.
     const edge=c=>bounds(c)[0]===today;
-    const cards=[...root.querySelectorAll('[data-catalogue-book]')];
-    const expected=cards.filter(ok), visible=cards.filter(c=>!c.hidden);
+    // Oráculo con el índice completo (en el DOM solo está la página visible, #2383); lo visible, del DOM.
+    const idx=window.__qaIndice||(window.__qaIndice=await (await fetch(new URL(root.dataset.catalogueIndex||'/recomendaciones/indice-catalogo.json',location.href))).json());
+    const keys=idx.cols.map(k=>k.replace(/-([a-z])/g,(_,ch)=>ch.toUpperCase()));
+    const cards=idx.rows.map(r=>{const dataset={};keys.forEach((k,i)=>{if(r[i]!=='')dataset[k]=String(r[i]);});return{dataset};});
+    const expected=cards.filter(ok), visible=[...root.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden);
     const announced=Number((root.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '').match(/\d+/)||[0])[0]);
     const chips=root.querySelectorAll('.catalogue-chip').length;
     const active=Object.entries(state).filter(([k,v])=>!(k==='precio_formato'&&!state.precio_min&&!state.precio_max)).reduce((n,[k,v])=>n+(Array.isArray(v)?v.length:v?1:0),0);

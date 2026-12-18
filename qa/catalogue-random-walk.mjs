@@ -8,6 +8,7 @@
 // Reproducir un fallo: QA_SEED=<semilla impresa> node qa/catalogue-random-walk.mjs
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import {fichasDelIndice} from './lib/catalogo-indice.mjs';
 
 const origin = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const seed = Number(process.env.QA_SEED) || (Date.now() % 2147483647);
@@ -50,7 +51,8 @@ try {
     return page;
   };
   const page = await open('');
-  const model = await page.locator('[data-catalogue-book]').evaluateAll(cards => cards.map(card => {
+  // Modelo desde el índice completo: en el DOM solo está la página visible (#2383).
+  const model = (await fichasDelIndice(page)).map(card => {
     const d = card.dataset;
     return {
       id: d.bookId,
@@ -60,7 +62,7 @@ try {
       pages: Number(d.pages) || null,
       lower: d.published || (d.publishedMonth ? `${d.publishedMonth}-01` : d.year ? `${d.year}-01-01` : ''),
     };
-  }));
+  });
   assert.ok(model.length > 100, `se esperaba el catálogo completo, solo hay ${model.length} libros`);
   const today = await page.evaluate(() => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()));
   const released = card => !card.lower || card.lower <= today;

@@ -11,6 +11,7 @@
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {fillSearch, setOrden} from './lib/catalogue-panel.mjs';
+import {fichasDelIndice} from './lib/catalogo-indice.mjs';
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const browser = await chromium.launch({headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? {executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH} : {})});
@@ -29,7 +30,8 @@ const extract = cards => cards.map(card => ({
   dates: card.dataset.dates === undefined ? [card.dataset.published || ''] : card.dataset.dates.split(/\s+/).filter(Boolean),
   published: card.dataset.published || '', month: card.dataset.publishedMonth || '', year: card.dataset.year || ''}));
 const visible = page => page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', extract);
-const allCards = page => page.$$eval('[data-reading-catalogue] [data-catalogue-book]', extract);
+// Todo el catálogo sale del índice: en el DOM solo está la página visible (#2383).
+const allCards = async page => extract(await fichasDelIndice(page));
 const current = page => page.$$eval('[data-catalogue-view][aria-current="true"]', links => links.map(a => a.dataset.catalogueView));
 const count = async page => Number(((await page.locator('[data-catalogue-count]').innerText()).match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, ''));
 const byText = (a, b) => String(a).localeCompare(String(b));
