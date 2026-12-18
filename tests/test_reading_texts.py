@@ -492,6 +492,36 @@ class ReadingTextsTest(unittest.TestCase):
             (out / (self.book['id'] + '.json')).unlink()
             self.assertNotIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
 
+    def test_pending_reuses_the_disk_cache_and_only_recomputes_what_changed(self):
+        """18/12: cada carril pagaba ~13 min de payloads al arrancar cada hora; con la caché en out solo cuenta lo nuevo."""
+        import tempfile
+        ids = {self.book['id']}
+        with tempfile.TemporaryDirectory() as tmp:
+            out, calls = Path(tmp), []
+            real = texts.payload
+
+            def counted(data, b):
+                calls.append(b['id'])
+                return real(data, b)
+            with mock.patch.object(texts, 'payload', counted):
+                first = [b['id'] for b in texts.pending(self.data, out, {}, only=ids)]
+                self.assertTrue(calls)
+                self.assertTrue((out / texts.PENDING_CACHE).is_file())
+                calls.clear()
+                self.assertEqual([b['id'] for b in texts.pending(self.data, out, {}, only=ids)], first)
+                self.assertEqual(calls, [])  # misma caché: ni afines ni validador
+                # Un texto guardado nuevo sí se vuelve a mirar, y solo ese libro.
+                self.assertEqual(texts.save_results([self.payload], [self.good], {}, out), (1, 0))
+                calls.clear()
+                self.assertNotIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, {}, only=ids)])
+                self.assertEqual(calls, [self.book['id']])
+                # Otro catálogo (la carga de la noche) invalida la caché entera.
+                other = copy.deepcopy(self.data)
+                other['schema_version'] = str(other.get('schema_version')) + '-otra'
+                calls.clear()
+                texts.pending(other, out, {}, only=ids)
+                self.assertTrue(calls)
+
     def test_catalogue_taxonomy_is_rejected_and_stale_saved_blocks_are_repaired(self):
         """«Comparte las categorías X» describe el menú de la web: el validador lo rechaza, también en lo ya guardado."""
         import tempfile
