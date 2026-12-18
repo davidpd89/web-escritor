@@ -15,17 +15,19 @@ from meta_control import file_lock
 
 ROOT = Path(__file__).resolve().parents[1]
 CARRILES = [('gemini', 'gemini-web', 9229, False), ('meta', 'meta', 9239, True),
-            ('copilot', 'copilot-web', 9264, False)]
+            ('copilot', 'copilot-web', 9264, False), ('copilot2', 'copilot-web', 9266, True)]
 # Copilot usa el perfil con la sesión Business que abre el lanzador de Edge (9264): una sola sesión que renovar.
 # Las reservas de la carpeta out compartida reparten los libros (y con --agrupar-autor, los autores) entre carriles.
-PERFILES = {'copilot': Path.home() / '.edge-copilot-9264'}
+PERFILES = {'copilot': Path.home() / '.edge-copilot-9264', 'copilot2': Path.home() / '.edge-copilot-9266'}
 # 18/12: los carriles escribían en <base>/out, que nadie publica, con reservas propias: 4.144 fichas sin subir y
 # 13.837 repetidas con GPT/Meta 9265. Por defecto usan la salida que publica la tarea web-escritor-textos a las 21 h.
 SALIDA_PUBLICADA = Path(r'C:\GIT\wt-textos-bucle\.local\reading-texts\out')
 # Tope de lote por carril, medido el 18/12 con lote 20: Copilot corta la respuesta tras unas 2 fichas (0 guardadas en
 # 9 h) y Gemini agota el plazo del turno (17 de 151 guardadas). Meta 9239 guarda 20/20. Con lote 5, GPT y Meta 9265
 # guardan más del 95 %.
-LOTE_MAX = {'copilot': 2, 'gemini': 5}
+# 18/12 tarde: con el lector que no pierde respuestas fuera de las 3 visibles, Copilot (cuenta 2, 9266) guardó 5 de 6 por
+# lote; el tope 2 venía de la medición anterior. Copilot 2 recorre la cola desde el final para no chocar con Copilot 1.
+LOTE_MAX = {'copilot': 6, 'copilot2': 6, 'gemini': 5}
 
 
 def lote(args, name):

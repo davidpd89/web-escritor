@@ -12,7 +12,7 @@ import textos_web_carriles as carriles
 class CarrilesTests(unittest.TestCase):
     def test_grouping_preserves_both_workers_paths_and_direction(self):
         args = SimpleNamespace(base=Path('servicio'), agrupar_autor=True, batch=20)
-        self.assertEqual([x[2] for x in carriles.CARRILES], [9229, 9239, 9264])
+        self.assertEqual([x[2] for x in carriles.CARRILES], [9229, 9239, 9264, 9266])
         for name, provider, port, reverse in carriles.CARRILES:
             command = carriles.orden(args, name, provider, port, reverse)
             for flag, expected in [('--puerto', str(port)), ('--proveedor', provider),
@@ -31,11 +31,12 @@ class CarrilesTests(unittest.TestCase):
 
     def test_lote_respeta_el_tope_de_cada_carril(self):
         grande = SimpleNamespace(batch=20)
-        self.assertEqual(carriles.lote(grande, 'copilot'), 2)
+        self.assertEqual(carriles.lote(grande, 'copilot'), 6)
+        self.assertEqual(carriles.lote(grande, 'copilot2'), 6)
         self.assertEqual(carriles.lote(grande, 'gemini'), 5)
         self.assertEqual(carriles.lote(grande, 'meta'), 20)
         self.assertEqual(carriles.lote(SimpleNamespace(batch=1), 'gemini'), 1)
-        self.assertEqual(carriles.lote(SimpleNamespace(batch=None), 'copilot'), 2)
+        self.assertEqual(carriles.lote(SimpleNamespace(batch=None), 'copilot'), 6)
         self.assertIsNone(carriles.lote(SimpleNamespace(batch=None), 'meta'))
 
     def test_existing_service_lock_does_not_launch_a_duplicate(self):
