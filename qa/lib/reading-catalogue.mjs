@@ -31,3 +31,12 @@ export function readCatalogue(root = process.cwd()) {
   }
   return data;
 }
+
+// Tarjetas por página del catálogo estático: se lee del generador para que los QA no se queden con un número viejo
+// (pasó al bajar de 96 a 48 el 18/12).
+export function cataloguePageSize(root = process.cwd()) {
+  const src = fs.readFileSync(path.join(root, 'scripts/build-reading-catalogue.py'), 'utf8');
+  const m = src.match(/^CATALOGUE_PAGE_SIZE\s*=\s*(\d+)/m);
+  if (!m) throw new Error('CATALOGUE_PAGE_SIZE no encontrado en scripts/build-reading-catalogue.py');
+  return Number(m[1]);
+}
