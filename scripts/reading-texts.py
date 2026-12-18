@@ -1216,7 +1216,7 @@ def reservados_por_otros(out):
     return vivos
 
 
-def next_batch(books, parked, size, out=None, agrupar_autor=False):
+def next_batch(books, parked, size, out=None, agrupar_autor=False, dueno=None):
     """Siguiente lote sin los libros apartados; si no queda otro, se reintentan los apartados.
     02/12: un lote que agotaba el plazo de ChatGPT se repitió de 00:05 a 04:20 y no salió ningún otro libro.
     Con `out`, solo entran los libros que este proceso logra reservar (ver `reservar`).
@@ -1224,7 +1224,11 @@ def next_batch(books, parked, size, out=None, agrupar_autor=False):
     de 5 y ChatGPT o los carriles agrupando por autor): textos del mismo autor con voces distintas y el contexto
     compartido del lote desaprovechado. Un autor (o serie) con algún libro reservado por otro bucle es de ese bucle.
     18/12 tarde: el autor ajeno se buscaba solo en la cola propia sin apartados, y Gemini y Meta se repartieron a la vez
-    a Richard Coles. La reserva guarda la clave de autor y vale aunque el libro reservado no esté en esta cola."""
+    a Richard Coles. La reserva guarda la clave de autor y vale aunque el libro reservado no esté en esta cola.
+    18/12 noche: con las reservas ya por autor, 12 de 103 autores con varios libros pasaron igualmente por dos IA en
+    1 h, siempre en relevo: el lote acababa (Copilot de 2, ChatGPT de 5) y otra IA tomaba el resto del autor al minuto.
+    Ahora el autor queda AFINIDAD_TTL con el bucle que lo empezó (`dueno`): ese bucle lo pone primero en su siguiente
+    lote y los demás no lo toman mientras tanto."""
     fresh = [b for b in books if b['id'] not in parked]
     pool = fresh or books
     if agrupar_autor:
@@ -1232,7 +1236,11 @@ def next_batch(books, parked, size, out=None, agrupar_autor=False):
     if out is None:
         return pool[:size]
     ocupados = reservados_por_otros(out)
-    ajenos = {c for c in ocupados.values() if c} | {clave_reserva(b) for b in books if b['id'] in ocupados}
+    propias, de_otros = afinidades(out, dueno)
+    if propias:
+        pool = sorted(pool, key=lambda b: clave_reserva(b) not in propias)  # estable: conserva el orden de cada grupo
+    ajenos = ({c for c in ocupados.values() if c} | {clave_reserva(b) for b in books if b['id'] in ocupados}
+              | de_otros)
     elegidos = []
     for b in pool:
         if len(elegidos) == size:
@@ -1278,6 +1286,54 @@ def reservar(out, book_id, clave=None):
 def liberar(out, ids):
     for book_id in ids:
         (Path(out) / '.reservas' / book_id).unlink(missing_ok=True)
+
+
+# Afinidad de autor: `out/.afinidad/<hash de la clave>` con el dueño (proveedor y trabajador, estable entre los
+# reinicios horarios de un carril) en la primera línea y la clave en la segunda. Se escribe al acabar cada lote y
+# caduca a los AFINIDAD_TTL: si el dueño no vuelve al autor (otra cola, filtro, carril parado), el resto queda libre.
+AFINIDAD_TTL = 15 * 60
+
+
+def _afinidad_path(out, clave):
+    return Path(out) / '.afinidad' / hashlib.sha1(clave.encode('utf-8')).hexdigest()[:20]
+
+
+def marcar_afinidad(out, books, dueno):
+    """El autor (o serie) de cada libro del lote queda con `dueno`; los libros sin autor ni serie no cuentan."""
+    if not dueno:
+        return
+    for clave in {clave_reserva(b) for b in books if clave_autor(b)[0] != 'id'}:
+        path = _afinidad_path(out, clave)
+        try:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = path.with_name(f'{path.name}.{os.getpid()}.tmp')
+            tmp.write_text(f'{dueno}\n{clave}', encoding='utf-8')
+            os.replace(tmp, path)
+        except OSError:
+            pass  # sin afinidad el reparto sigue siendo correcto: solo vuelve el relevo entre IA
+
+
+def afinidades(out, dueno):
+    """(claves propias, claves de otros) con afinidad viva; borra las caducadas."""
+    propias, ajenas = set(), set()
+    carpeta = Path(out) / '.afinidad'
+    ahora = time.time()
+    try:
+        entradas = list(os.scandir(carpeta))
+    except FileNotFoundError:
+        return propias, ajenas
+    for entrada in entradas:
+        if entrada.name.endswith('.tmp'):
+            continue
+        try:
+            if ahora - entrada.stat().st_mtime > AFINIDAD_TTL:
+                Path(entrada.path).unlink(missing_ok=True)
+                continue
+            quien, clave = Path(entrada.path).read_text(encoding='utf-8').split('\n', 1)
+        except (OSError, UnicodeDecodeError, ValueError):
+            continue
+        (propias if dueno and quien == dueno else ajenas).add(clave)
+    return propias, ajenas
 
 
 @contextmanager
@@ -1707,6 +1763,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         import llm_api
         args.send = llm_api.make_send(args.proveedor, args.modelo)
     origen = args.send.origen if args.send else 'chatgpt-web'
+    dueno = f"{getattr(args, 'origen_lote', origen)}:{getattr(args, 'worker_id', None) or os.getpid()}"
     while time.time() < deadline and done < args.max_books:
         now = datetime.now(ZoneInfo('Europe/Madrid'))
         if publishing is not None and publishing.poll() is not None:
@@ -1729,7 +1786,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
             cola.reverse()
         cola = de_mi_parte(cola, getattr(args, 'parte', None))
         books = next_batch(cola, parked, args.batch, out=out,
-                           agrupar_autor=getattr(args, 'agrupar_autor', False))
+                           agrupar_autor=getattr(args, 'agrupar_autor', False), dueno=dueno)
         if books:
             reserved_ids = [b['id'] for b in books]
             try:
@@ -1746,6 +1803,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                         saved, rejected = save_results(payloads, rows, state, out=out,
                                                        origen=getattr(args, 'origen_lote', origen))
             finally:
+                marcar_afinidad(out, books, dueno)  # antes de liberar: el autor no queda libre ni un instante
                 liberar(out, reserved_ids)
             if rows is SIN_SESION:
                 continue
