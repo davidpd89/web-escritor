@@ -114,8 +114,6 @@
 
 
 
-
-
 const readingOffers = (() => {
   const MAX_DAYS = 3, listeners = [];
   const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -138,14 +136,12 @@ const readingOffers = (() => {
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
   const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
 
-
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
 
   const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || '', 10);
   const continuation = pageCount > 1
     ? Array.from({length: pageCount - 1}, (_, i) => ({href: `${BASE.slice(0, -1)}/pagina/${i + 2}/`}))
     : [...new Map([...(staticNav?.querySelectorAll('a[data-catalogue-page]') || [])].map(a => [a.href, a])).values()];
-
 
   const MARK = '<li class="catalogue-card" data-catalogue-book';
   const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
@@ -208,10 +204,10 @@ const readingOffers = (() => {
     if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
     return data;
   };
-  // Cada libro es un registro de datos (`dataset` como el de una tarjeta); el <li> solo se crea para los libros de la página visible.
+  // Cada libro es un registro; el <li> solo se crea para los de la página visible.
   const camel = name => name.replace(/-([a-z])/g, (m, c) => c.toUpperCase());
   class Card {
-    constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.search = undefined; this.compact = undefined; this.order = 0; }
+    constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.order = 0; }
   }
   const cardFromElement = el => { const card = new Card(el.dataset, el); card.isbn = el.querySelector('[data-isbn]')?.dataset.isbn || ''; return card; };
   const elementOf = card => {
@@ -251,16 +247,13 @@ const readingOffers = (() => {
   const lazyCards = new WeakMap();
   let paintJob = 0, paintDone = Promise.resolve(), fullCards = null;
   const hydrate = async () => {
-    const localCards = cards;
-
-
 
 
     try {
       let parts = null, data = null;
       if (root.dataset.catalogueIndex) { try { data = await readIndex(); } catch { data = null; } }
       // Un índice de otra versión o total no se usa: se lee de las páginas.
-      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || localCards.length !== Math.min(data.page_size, data.rows.length))) data = null;
+      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || cards.length !== Math.min(data.page_size, data.rows.length))) data = null;
       if (data) {
         parts = cardsFromIndex(data);
       } else {
@@ -276,13 +269,13 @@ const readingOffers = (() => {
         });
       }
       try { sessionStorage.removeItem('catalogue-reload'); } catch {   }
-      const original = localCards;
+      const original = cards;
       const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
       if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
       fullCards = [...original, ...parts];
-      localCards.slice(24).forEach(card => { card.el.hidden = true; });
+      cards.slice(24).forEach(card => { card.el.hidden = true; });
     } catch {
-      localCards.forEach(card => { card.el.hidden = false; });
+      cards.forEach(card => { card.el.hidden = false; });
       const count = root.querySelector('[data-catalogue-count]');
       if (count) count.textContent = 'No se pudo preparar la búsqueda completa. Puedes recorrer las páginas del catálogo.';
       return false;
@@ -309,7 +302,6 @@ const readingOffers = (() => {
   };
   const form = root.querySelector('[data-catalogue-filters]');
   let cards, hasDiscounts;
-  // Texto normalizado de cada libro: se calcula la primera vez que una búsqueda lo necesita.
   const searchOf = card => card.search ?? (card.search = normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.isbn || card.isbn || ''}`));
   const indexCards = list => {
     cards = list;
@@ -319,11 +311,9 @@ const readingOffers = (() => {
   indexCards([...root.querySelectorAll('[data-catalogue-book]')].map(cardFromElement));
   const fields = form ? [...form.elements].filter(f => f.dataset.filter) : [];
 
-
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
   const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
   const FACETS = [...KNOWN_FACETS.filter(k => pageFacets.has(k) || !boxes.length), ...[...pageFacets].filter(k => !KNOWN_FACETS.includes(k))];
-
 
   if (form && location.search) {
     const query = new URLSearchParams(location.search), names = new Set([...fields.map(f => f.dataset.filter), ...FACETS]);
@@ -364,7 +354,6 @@ const readingOffers = (() => {
 
   const thinRating = r => Number.isSafeInteger(r.numero_valoraciones) && r.numero_valoraciones >= 1 && r.numero_valoraciones < 5 && validRating({...r, numero_valoraciones: 5});
   const discount = o => Number.isSafeInteger(o.precio_referencia_centimos) && o.precio_referencia_centimos > o.precio_centimos ? Math.round((o.precio_referencia_centimos - o.precio_centimos) / o.precio_referencia_centimos * 100) : 0;
-
 
   const offersFor = id => (offersIndex.get(id) || []).filter(o => fresh(o, 24));
   const ratingFor = id => (ratingsIndex.get(id) || []).find(r => fresh(r, 720));
@@ -531,7 +520,6 @@ const readingOffers = (() => {
 
     const totalsBy = new Map(FACETS.map(k => [k, new Set()])), countsBy = new Map(FACETS.map(k => [k, new Map()]));
 
-
     const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), others = FACETS.filter(k => k !== 'formato');
     const bump = (k, x) => { const counts = countsBy.get(k); counts.set(x, (counts.get(x) || 0) + 1); };
     const pagesField = form.querySelector('select[data-filter="paginas"]'), pageV = v.paginas ? {...v, paginas: ''} : v, pageCounts = new Map();
@@ -631,7 +619,6 @@ const readingOffers = (() => {
     const compare = (a, b) => {
 
 
-
       if (v.orden === 'editorial' && v.estado === 'novedades') return freshDate(b).localeCompare(freshDate(a)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.valoracion) return nullable(rating(a), rating(b)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.estado === 'proximos') return nullable(dateOf(a), dateOf(b));
@@ -663,7 +650,6 @@ const readingOffers = (() => {
     const page = found.slice((shownPage - 1) * pageSize, shownPage * pageSize);
 
     const fills = page.map(materialize).filter(Boolean);
-    // Solo las tarjetas de la página visible existen en el DOM.
     if (grid) {
       const els = page.map(elementOf);
       if (grid.children.length !== els.length || els.some((el, i) => grid.children[i] !== el)) {
@@ -671,7 +657,6 @@ const readingOffers = (() => {
         grid.replaceChildren(...els);
         for (const el of added) { pruneOffers(el); renderNovelty(el); renderRatingBoxes(el); }
       }
-      // Las tarjetas estáticas que la hidratación ocultó (más allá de la 24) también se muestran al llegarles el turno.
       for (const el of els) if (el.hidden) el.hidden = false;
     }
     // Con tarjetas sin HTML, la paginación espera a que se pinten.
@@ -697,13 +682,11 @@ const readingOffers = (() => {
       else if (!held && location.hash === restoredHash) {
 
 
-
         const hash = new URLSearchParams(location.hash.slice(1)), page = currentPage > 1 ? String(currentPage) : null;
         if (hash.get('pagina') !== page && (hash.has('pagina') || page)) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', location.pathname + location.search + (hash.size ? '#' + hash : '')); restoredHash = location.hash; }
       }
     }
   }
-
 
   const textOf = el => el.textContent.replace(/\s+/g, ' ').trim();
   const dateText = iso => { const [y, m, d] = iso.split('-'); return d + '/' + m + '/' + y; };
@@ -732,9 +715,6 @@ const readingOffers = (() => {
     for (const box of boxes) if (box.checked) { const k = box.dataset.facet; out.push({text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
     return out;
   }
-
-
-
 
 
 
@@ -829,7 +809,6 @@ const readingOffers = (() => {
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
 
     const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
-
 
     if (legacy > 0 && since && !since.value) { const [y, m, d] = madridDate.format(new Date()).split('-').map(Number); since.value = new Date(Date.UTC(y, m - 1, d - legacy)).toISOString().slice(0, 10); }
     apply(false);
@@ -1029,7 +1008,6 @@ const readingOffers = (() => {
     enableControls(true);
 
     const from = form.querySelector('[data-filter="desde"]'), to = form.querySelector('[data-filter="hasta"]');
-
 
     const partialDate = f => f.type === 'date' && f.value !== '' && Number(f.value.slice(0, 4)) < 1000;
     const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || dateLimits.low || '1000-01-01'; from.max = to.value || dateLimits.high || '2100-12-31'; from.min = dateLimits.low || '1000-01-01'; to.max = dateLimits.high || '2100-12-31'; };
