@@ -22,6 +22,17 @@ PERFILES = {'copilot': Path.home() / '.edge-copilot-9264'}
 # 18/12: los carriles escribían en <base>/out, que nadie publica, con reservas propias: 4.144 fichas sin subir y
 # 13.837 repetidas con GPT/Meta 9265. Por defecto usan la salida que publica la tarea web-escritor-textos a las 21 h.
 SALIDA_PUBLICADA = Path(r'C:\GIT\wt-textos-bucle\.local\reading-texts\out')
+# Tope de lote por carril, medido el 18/12 con lote 20: Copilot corta la respuesta tras unas 2 fichas (0 guardadas en
+# 9 h) y Gemini agota el plazo del turno (17 de 151 guardadas). Meta 9239 guarda 20/20. Con lote 5, GPT y Meta 9265
+# guardan más del 95 %.
+LOTE_MAX = {'copilot': 2, 'gemini': 5}
+
+
+def lote(args, name):
+    tope = LOTE_MAX.get(name)
+    if args.batch is None:
+        return tope
+    return min(args.batch, tope) if tope else args.batch
 
 
 def salida(args):
@@ -38,8 +49,9 @@ def orden(args, name, provider, port, reverse):
         result.append('--desde-final')
     if args.agrupar_autor:
         result.append('--agrupar-autor')
-    if args.batch is not None:
-        result += ['--batch', str(args.batch)]
+    size = lote(args, name)
+    if size is not None:
+        result += ['--batch', str(size)]
     return result
 
 
