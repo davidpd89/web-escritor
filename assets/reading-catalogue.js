@@ -383,10 +383,9 @@ const readingOffers = (() => {
     for (const k of FACETS) for (const x of v[k]) hash.append(k, x);
     return hash;
   }
-  // Un número fuera de su rango (min/max del campo) no es un filtro: «Desde -5 €» de un enlace compartido o escrito a mano dejaba fuera los libros sin precio.
-  // Solo los límites absolutos del campo (0–100000 €): su min/max dinámico es el rango de los resultados y no puede invalidar el filtro («Hasta 5 €» con todo a más de 37 € debe dar 0 libros, no todos).
-  const NUMBER_LIMITS = {min: 0, max: 100000};
-  const outOfRange = f => f.type === 'number' && f.value !== '' && (Number(f.value) < NUMBER_LIMITS.min || Number(f.value) > NUMBER_LIMITS.max);
+  // Un número fuera de los límites absolutos (0–100000 €) no es un filtro; el min/max dinámico del campo es el de los resultados y no lo invalida («Hasta 5 €» con todo a más de 37 € da 0 libros).
+  const NUMBER_LIMITS = [0, 1e5];
+  const outOfRange = f => f.type === 'number' && f.value !== '' && !(f.value >= NUMBER_LIMITS[0] && f.value <= NUMBER_LIMITS[1]);
   const fieldValue = f => f.type === 'checkbox' ? (f.checked ? f.value : '') : outOfRange(f) ? '' : f.value.trim();
   const setField = (f, value) => { if (f.type === 'checkbox') { f.checked = !!value; f.value = value || '1'; } else { f.value = value; if (outOfRange(f)) f.value = ''; } };
   const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : fieldValue(f)])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
