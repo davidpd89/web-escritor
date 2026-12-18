@@ -593,7 +593,9 @@ def validate_block(p, x):
         return ['evidencias inexistentes']
     if tildes.clean_generated(text) != text:
         return ['marcado del chat o nombres internos de los datos: escribe para el lector, sin claves como formatos_disponibles']
-    errors = ['más de cuatro frases'] if len(re.findall(r'[.!?](?:\s|$)', text.strip())) > 4 else []
+    # 18/12: los puntos dentro de un título citado («Traducción alemán-español. Aprendizaje… (4ª ed.). Guía») no
+    # cierran frase; contaban como tales y Copilot no salía de las correcciones.
+    errors = ['más de cuatro frases'] if len(re.findall(r'[.!?](?:\s|$)', sin_titulos(p, text).strip())) > 4 else []
     if meta := META.search(text):
         errors.append('habla de las fuentes en vez de informar: ' + meta.group(0).lower())
     if tell := AI_TELLS.search(text):
@@ -607,7 +609,9 @@ def validate_block(p, x):
         cited += ' ' + as_text(p['evidencias'].get('afines_catalogo', []))
     own = p['evidencias'].get('titulo', '') + ' ' + as_text(p['evidencias'].get('autores', ''))
     source = p['evidencias']['sinopsis_editorial']
-    names = [p['evidencias'].get('titulo', ''), *p['evidencias'].get('autores', [])]
+    # Los títulos de los afines también son nombres: una saga cuya sinopsis cita el otro volumen no es copia.
+    names = [p['evidencias'].get('titulo', ''), *p['evidencias'].get('autores', []),
+             *(f for t in (p.get('afines_ids') or {}) for f in title_forms(t))]
     if ngrams(text, names=names) & ngrams(source, names=names):
         errors.append(f'copia {COPY_WORDS} palabras seguidas de la sinopsis')
     numbers = set(re.findall(r'\d+', text)) - set(re.findall(r'\d+', cited + ' ' + own))
@@ -658,6 +662,19 @@ def title_spans(p, text):
     titles = [p['evidencias'].get('titulo', ''), *(p.get('afines_ids') or {})]
     forms = {f for t in titles if t for f in title_forms(t) if f}
     return [(m.start(), m.end()) for f in forms for m in re.finditer(re.escape(f), text, flags=re.IGNORECASE)]
+
+
+def sin_titulos(p, text):
+    """El texto con cada título citado (propio o afín) cambiado por una palabra sin puntuación."""
+    merged = []
+    for a, b in sorted(title_spans(p, text)):  # la forma corta cae dentro de la completa: se funden
+        if merged and a <= merged[-1][1]:
+            merged[-1][1] = max(merged[-1][1], b)
+        elif b > a:
+            merged.append([a, b])
+    for a, b in reversed(merged):
+        text = text[:a] + 'Título' + text[b:]
+    return text
 
 
 def linked(p, text):
