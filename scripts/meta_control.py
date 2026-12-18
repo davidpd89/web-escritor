@@ -59,6 +59,20 @@ def file_lock(path, blocking=True):
                 fcntl.flock(handle, fcntl.LOCK_UN)
 
 
+def replace_retry(src, dst, attempts=8, delay=0.05):
+    """os.replace que reintenta el «Acceso denegado» de Windows (18/12: el bucle GPT cayó con WinError 5 al
+    reemplazar out/.cache/pendientes-*.json mientras otro carril lo leía). Es momentáneo: el lector lo suelta en
+    milisegundos. Agotados los reintentos (~6 s) se relanza el error."""
+    for attempt in range(attempts):
+        try:
+            os.replace(src, dst)
+            return
+        except PermissionError:
+            if attempt == attempts - 1:
+                raise
+            time.sleep(delay * 2 ** attempt)
+
+
 def atomic_json(path, value):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -67,7 +81,7 @@ def atomic_json(path, value):
         with os.fdopen(fd, 'w', encoding='utf-8') as stream:
             json.dump(value, stream, ensure_ascii=False, indent=2)
             stream.write('\n')
-        os.replace(name, path)
+        replace_retry(name, path)
     finally:
         Path(name).unlink(missing_ok=True)
 

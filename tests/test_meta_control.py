@@ -119,5 +119,31 @@ class Concurrency(unittest.TestCase):
                 open_browser.assert_not_called()
 
 
+class ReplaceRetryTest(unittest.TestCase):
+    def test_transient_access_denied_is_retried_and_persistent_one_raises(self):
+        import meta_control
+        real = os.replace
+        calls = []
+
+        def flaky(src, dst):
+            calls.append(1)
+            if len(calls) < 3:
+                raise PermissionError(5, 'Acceso denegado')
+            return real(src, dst)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / 'cache.json'
+            with mock.patch.object(meta_control.os, 'replace', flaky), mock.patch.object(meta_control.time, 'sleep'):
+                meta_control.atomic_json(target, {'a': 1})
+            self.assertEqual(json.loads(target.read_text(encoding='utf-8')), {'a': 1})
+            self.assertEqual(len(calls), 3)
+            denied = mock.Mock(side_effect=PermissionError(5, 'Acceso denegado'))
+            with mock.patch.object(meta_control.os, 'replace', denied), mock.patch.object(meta_control.time, 'sleep'):
+                with self.assertRaises(PermissionError):
+                    meta_control.atomic_json(target, {'a': 2})
+            self.assertEqual(denied.call_count, 8)
+            self.assertEqual(list(Path(tmp).glob('*.tmp')), [])
+
+
 if __name__ == '__main__':
     unittest.main()
