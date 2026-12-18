@@ -1,0 +1,7 @@
+{
+  "id": "reparadores-offline-en-reanudacion",
+  "clase": "reanudación de datos omite reparadores locales de la ingesta",
+  "invariante": "Las altas y los datos recuperados de una PR o punto de control ejecutan reparar_local: relink de sellos y clasificación derivada, sin consultar Amazon y antes de validar y reconstruir.",
+  "control": ["tests/test_relink_reanudacion.py", "tests/test_catalogo_amazon.py"],
+  "estado": "automatica"
+}
