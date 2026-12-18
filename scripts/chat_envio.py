@@ -4,7 +4,13 @@ Enter no siempre envía: con un texto largo recién pegado el editor aún no lo 
 El turno se quedaba esperando una respuesta que nunca llegaba hasta que alguien pulsaba el botón a mano (18/12/2026).
 Aquí el envío solo se da por hecho cuando el editor queda vacío o aparece el botón de detener; si no, se pulsa el
 botón de enviar y se vuelve a comprobar. Si tampoco sale, el turno falla en el momento, no al final del plazo.
+
+Con el arreglo anterior Gemini siguió fallando de noche en el primer turno, pero en pruebas manuales enviaba bien.
+Un aviso o diálogo de la web encima del editor explicaría las dos cosas. Por eso, entre intentos, se pulsa Escape
+para cerrar cualquier capa, y si aun así no sale el error lleva el texto de los diálogos visibles y una captura.
 """
+import os
+import tempfile
 import time
 from urllib.parse import urlparse
 
@@ -22,6 +28,36 @@ def editor_vacio(editor):
         return False
 
 
+DIALOGOS_JS = '''() => [...document.querySelectorAll('[role=dialog], [role=alertdialog], .cdk-overlay-pane, [role=alert]')]
+    .filter(n => n.offsetParent !== null).map(n => n.innerText.trim().slice(0, 200)).filter(Boolean).join(' | ')'''
+
+
+def cerrar_capas(page):
+    """Escape cierra avisos y menús que tapan el editor; el texto escrito no se pierde."""
+    try:
+        page.keyboard.press('Escape')
+    except Exception:  # página sin teclado (pruebas) o cerrándose
+        pass
+
+
+def diagnostico(page):
+    """Diálogos visibles y captura, para saber qué impidió enviar."""
+    partes = []
+    try:
+        dialogos = page.evaluate(DIALOGOS_JS)
+        if dialogos:
+            partes.append(f'diálogos: {dialogos}')
+    except Exception:
+        pass
+    try:
+        ruta = os.path.join(tempfile.gettempdir(), f'chat-sin-enviar-{time.strftime("%Y%m%d-%H%M%S")}.png')
+        page.screenshot(path=ruta)
+        partes.append(f'captura: {ruta}')
+    except Exception:
+        pass
+    return ('; ' + '; '.join(partes)) if partes else ''
+
+
 def enviar(page, editor, boton, stop, intentos=3, espera_ms=4000):
     """Devuelve cuántos reintentos hicieron falta (0 = bastó Enter)."""
     editor.press('Enter')
@@ -30,6 +66,7 @@ def enviar(page, editor, boton, stop, intentos=3, espera_ms=4000):
             if editor_vacio(editor) or page.locator(stop).count():
                 return intento
             page.wait_for_timeout(500)
+        cerrar_capas(page)
         send = page.locator(boton)
         if send.count():
             try:
@@ -40,7 +77,7 @@ def enviar(page, editor, boton, stop, intentos=3, espera_ms=4000):
             editor.press('Enter')
     if editor_vacio(editor) or page.locator(stop).count():
         return intentos
-    raise RuntimeError('El chat no envió el mensaje (ni con Enter ni con el botón de enviar)')
+    raise RuntimeError('El chat no envió el mensaje (ni con Enter ni con el botón de enviar)' + diagnostico(page))
 
 
 def ultima_respuesta(page, selector):

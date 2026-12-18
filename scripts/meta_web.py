@@ -198,9 +198,14 @@ def perfil(puerto):
 
 
 def edge_args(puerto):
-    """Edge ligero y propio: su perfil (con la sesión de Meta AI), sin extensiones ni ventana inicial."""
+    """Edge ligero y propio: su perfil (con la sesión), sin extensiones ni ventana inicial.
+
+    Usa una sola pestaña de chat: con 4 procesos de renderizado sobra, y sin modo en segundo plano no quedan
+    procesos vivos tras cerrarlo (RAM al 93 % el 18/12/2026, 7 GB en Edge).
+    """
     return [f'--remote-debugging-port={puerto}', f'--user-data-dir={perfil(puerto)}', '--no-first-run',
-            '--no-default-browser-check', '--disable-extensions', '--disable-sync', '--no-startup-window']
+            '--no-default-browser-check', '--disable-extensions', '--disable-sync', '--no-startup-window',
+            '--renderer-process-limit=4', '--disable-background-mode']
 
 
 def matar_perfil(puerto, ejecutar=subprocess.run):

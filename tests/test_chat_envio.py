@@ -42,6 +42,26 @@ class Page:
         pass
 
 
+class PageWithDialog(Page):
+    """Un aviso tapa el editor: ni Enter ni el botón envían hasta que Escape lo cierra."""
+    def __init__(self, editor):
+        super().__init__(editor)
+        self.dialog, self.escapes, self.shot = True, 0, None
+        self.keyboard = SimpleNamespace(press=self.press_key)
+
+    def press_key(self, key):
+        if key == 'Escape':
+            self.escapes += 1
+            self.dialog = False
+            self.editor.button_sends = True
+
+    def evaluate(self, _js):
+        return 'Novedades de Gemini' if self.dialog else ''
+
+    def screenshot(self, path):
+        self.shot = path
+
+
 class ChatEnvioTests(unittest.TestCase):
     def test_enter_that_sends_needs_no_button(self):
         page = Page(Editor(enter_sends=True, button_sends=True))
@@ -58,6 +78,20 @@ class ChatEnvioTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             chat_envio.enviar(page, page.editor, 'SEND', 'STOP', espera_ms=500)
         self.assertEqual(page.clicks, 3)
+
+
+    def test_dialog_over_the_editor_is_closed_with_escape_and_then_sends(self):
+        page = PageWithDialog(Editor(enter_sends=False, button_sends=False))
+        self.assertEqual(chat_envio.enviar(page, page.editor, 'SEND', 'STOP', espera_ms=500), 1)
+        self.assertEqual(page.escapes, 1)
+
+    def test_failure_reports_visible_dialogs_and_screenshot(self):
+        page = PageWithDialog(Editor(enter_sends=False, button_sends=False))
+        page.keyboard = SimpleNamespace(press=lambda _key: None)
+        with self.assertRaises(RuntimeError) as error:
+            chat_envio.enviar(page, page.editor, 'SEND', 'STOP', espera_ms=500)
+        self.assertIn('Novedades de Gemini', str(error.exception))
+        self.assertIn(page.shot, str(error.exception))
 
 
 class CopilotTests(unittest.TestCase):
