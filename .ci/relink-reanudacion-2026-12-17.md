@@ -13,3 +13,5 @@
 - Redacción delegada: revisión automática denegó dos veces el envío del prompt a ChatGPT Instant por posible divulgación de detalles del repositorio/rama, incluso tras comprobar `visibility: PUBLIC`; no se envió el prompt. Este informe registra únicamente cambios y resultados de ejecución.
 
 Prompt para continuar: «Revisa la PR de fix/relink-reanudacion-1217 y, tras fusionar y la próxima carga real, comprueba que los libros de sellos conocidos sin enlace son 0. Parte de .ci/relink-reanudacion-2026-12-17.md; no toques #2407.»
+
+- 18/12 CI roja "Contratos Python (3/3)" (run 50203992815): causa = los tests de CheckpointLifetimeTests y QuarantineRoundsTests de test_reading_source_recovery.py llaman a assemble() con checkpoint y ahora assemble() ejecuta reparar_local, que lee data/ del repo, y su ROOT temporal esta vacio. Arreglo: esos tests sustituyen reparar_local (ya cubierto por test_relink_reanudacion.py); el codigo no cambia porque una reanudacion real siempre tiene catalogo y fallar alto es lo correcto. Local: 81 tests OK; puerta_previa.py excedio 600 s (la cubre Actions); test_relink_reanudacion da PermissionError de tmp de Windows (entorno, no codigo).
