@@ -2584,9 +2584,9 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
              '<a href="#" data-catalogue-view="publicados" aria-current="true">Ya publicados</a>'
              '<a href="#estado=novedades" data-catalogue-view="novedades" aria-label="Novedades · 7 días" title="Publicados en los últimos 7 días">Novedades<span class="catalogue-views__long"> · 7 días</span></a>'
-             '<a href="#estado=proximos" data-catalogue-view="proximos">Próximos</a>'
+             '<a href="#estado=proximos" data-catalogue-view="proximos">Próximamente</a>'
              '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>')
-    # Sin enlace «Ver los próximos»: la pestaña «Próximos» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
+    # Sin enlace «Ver los próximos»: la pestaña «Próximamente» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
     # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
     upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana</a>' + catalogue_channel_links(icons=True) + '</div>'
     # Los filtros solo van en la página 1: facet_counts recorre todo el catálogo y no se calcula para las demás.
@@ -4116,7 +4116,7 @@ def render_genres_index(hubs, books, template):
         # pasaba el tamaño mínimo de objetivo táctil (sitewide-reflow).
         rows += ('<li' + genre_attr([c]) + '><a href="' + genre_url(c) + '">' + cover + '<span>' + esc(c['nombre']) + '</span></a><p class="genre-stats"><strong>'
                  + f'{len(selected):,}'.replace(',', '.') + '</strong> libros'
-                 + (' <span class="genre-upcoming">' + str(upcoming) + ' próximos</span>' if upcoming else '') + '</p></li>')
+                 + (' <span class="genre-upcoming">' + str(upcoming) + ' próximamente</span>' if upcoming else '') + '</p></li>')
     summary = str(len(hubs)) + ' géneros con novedades y próximos lanzamientos de libros en España: fantasía, romance, thriller, novela histórica, cómic, infantil y más.'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Géneros</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Libros por género: novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p></header>'
