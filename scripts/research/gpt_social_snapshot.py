@@ -66,7 +66,8 @@ def carry_over(previous: object, sources: list[dict], now: datetime) -> list[dic
     """Re-validate unexpired last-good records for networks whose source failed."""
     if not isinstance(previous, dict) or not isinstance(previous.get("networks"), list):
         return []
-    have = {r["id"] for s in sources for r in compose.public_records(s)}
+    # A record without a count is not data: it must not block the last-good value (Codex en #2433).
+    have = {r["id"] for s in sources for r in compose.public_records(s) if r.get("followers") is not None}
     kept = []
     for record in previous["networks"]:
         if not isinstance(record, dict) or record.get("id") in have or record.get("followers") is None:
@@ -200,7 +201,10 @@ def main(argv: list[str] | None = None) -> int:
         sources = drop_false_zeros(previous, sources, errors)
         if args.public_live:
             sources = prefer_live(previous, sources, public.read(now, errors), errors)
-        sources += carry_over(previous, sources, now)
+        sources = [r for s in sources for r in compose.public_records(s)]
+        carried = carry_over(previous, sources, now)
+        replaced = {r["id"] for r in carried}
+        sources = [r for r in sources if not (r.get("id") in replaced and r.get("followers") is None)] + carried
         payload = compose.compose(sources, now=now)
         if not any(n["status"] == "ok" for n in payload["networks"]):
             raise ValueError("no fresh verified follower data; last-good output preserved")
