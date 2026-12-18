@@ -1027,6 +1027,25 @@ def repair_message(payloads, fichas):
               'con los bloques corregidos y los módulos que faltan; los demás bloques ya están aceptados.')
 
 
+def repair_reasons(message):
+    """Motivos de un mensaje de corrección para el registro, «motivo×n» de más a menos frecuente. Sin ellos no se
+    sabía por qué todas las IA necesitaban 1-3 turnos de corrección por lote (18/12) ni qué regla del prompt reforzar."""
+    counts = {}
+    for line in message.splitlines():
+        m = re.match(r'- [^:\s]+: (.+)$', line)
+        if not m:
+            continue
+        error = m.group(1)
+        head, sep, rest = error.partition(': ')
+        if sep and (head in MODULES or head == '?'):
+            error = rest
+        for problem in error.split('; '):
+            label = problem.split(':', 1)[0].strip()[:40]
+            if label:
+                counts[label] = counts.get(label, 0) + 1
+    return ', '.join(f'{k}×{v}' for k, v in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])))
+
+
 def improve_message(payloads, fichas):
     """Turno de mejora: los bloques válidos pero escuetos se piden más concretos; None si no hay ninguno."""
     lines = []
@@ -1055,7 +1074,7 @@ def converse(payloads, state, port, wait_min, send=chat):
         absorb(by_id, fichas, rows, improving=bool(phase['mejora']))
         message = repair_message(by_id, fichas) if not phase['mejora'] and n <= REPAIR_TURNS else None
         if message:
-            print(f'  turno {n + 1}: corrección', flush=True)
+            print(f'  turno {n + 1}: corrección ({repair_reasons(message)})', flush=True)
             return message
         message = improve_message(by_id, fichas) if phase['mejora'] < IMPROVE_PASSES else None
         if message:
