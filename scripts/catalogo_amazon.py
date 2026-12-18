@@ -1735,16 +1735,12 @@ def relink_published(books, resolve, skip=frozenset()):
     return count
 
 
-def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fetch_amazon_image):
+def publisher_resolver(root=ROOT):
+    """Resolución local compartida por las altas y la recuperación de datos."""
     from reading_catalogue_publishers import display_name
     from reading_intake_core import normalize_text, publisher_slug
-    from reading_intake_pipeline import amazon_cover_bytes, builder, classify, make_book, texts
     from reading_intake_publishers import resolve_publishers
-    from reading_taxonomy import apply_derived
-    from reading_ttl_source import typographic_cover
 
-    catalogue = catalogue_store.load(root / 'data/reading-catalogue.json')
-    base_categories = {c['id'] for c in catalogue['categorias']}
     store = read_json(root / 'data/reading-publishers.json', {'schema_version': 1, 'editoriales': []})
     registry = read_json(root / 'data/editoriales.json')
     intake = read_json(root / 'data/reading-intake-config.json')
@@ -1754,17 +1750,6 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     catalogue_slugs = {p['slug']: p for p in store['editoriales']}
     key_index = publisher_key_index([{'nombre': p['name'], 'slug': p['slug'], 'alias': p.get('aliases', [])}
                                      for p in allowed], store['editoriales'])
-    known_authors = {a['nombre'] for a in
-                     read_json(root / 'data/reading-authors.json', {'autores': []}).get('autores', [])}
-    from author_names import author_key
-    known_author_keys = {author_key(n) for n in known_authors}
-    waiting = read_json(pending_creation_path(), {'editoriales': {}, 'autores': {}})
-    pending_keys = {}
-    for pending in waiting['editoriales']:
-        pending_keys.setdefault(publisher_key(pending) or pending, pending)
-    now = datetime.now(timezone.utc)
-    failures = list(transform_failures)
-    added = {}
 
     def publisher_for(name):
         # Amazon escribe el sello con forma jurídica o prefijo («Norma Editorial, S.a.», «Editorial Almuzara»):
@@ -1787,6 +1772,37 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
         # Sello desconocido: el libro sale con el nombre en texto, sin enlace. Crear su ficha es trabajo aparte
         # (lista de pendientes de creación), no de la ingesta diaria.
         return {'name': display_name(name) or name, 'slug': None}
+
+    return publisher_for
+
+
+def reparar_local(catalogue, root=ROOT, *, resolve=None, skip=frozenset()):
+    """Reparadores idempotentes sin red; el llamador valida y guarda el catálogo."""
+    from reading_taxonomy import apply_derived
+
+    relinked = relink_published(catalogue['libros'], resolve or publisher_resolver(root), skip)
+    apply_derived(catalogue)
+    return {'sellos_reenlazados': relinked}
+
+
+def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fetch_amazon_image):
+    from reading_intake_pipeline import amazon_cover_bytes, builder, classify, make_book, texts
+    from reading_ttl_source import typographic_cover
+
+    catalogue = catalogue_store.load(root / 'data/reading-catalogue.json')
+    base_categories = {c['id'] for c in catalogue['categorias']}
+    publisher_for = publisher_resolver(root)
+    known_authors = {a['nombre'] for a in
+                     read_json(root / 'data/reading-authors.json', {'autores': []}).get('autores', [])}
+    from author_names import author_key
+    known_author_keys = {author_key(n) for n in known_authors}
+    waiting = read_json(pending_creation_path(), {'editoriales': {}, 'autores': {}})
+    pending_keys = {}
+    for pending in waiting['editoriales']:
+        pending_keys.setdefault(publisher_key(pending) or pending, pending)
+    now = datetime.now(timezone.utc)
+    failures = list(transform_failures)
+    added = {}
 
     def note(kind, name, isbn):
         if kind == 'editoriales':  # «GTM Ediciones» y «GTM Ediciones C.b.» son un solo sello por crear
@@ -1850,8 +1866,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
             book.clear()
             book.update(before)
             failures.append({'isbn13': book.get('isbn13'), 'fase': 'enlazar', 'motivo': f'{type(exc).__name__}: {exc}'[:200]})
-    relinked = relink_published(catalogue['libros'], publisher_for, set(added))
-    apply_derived(catalogue)
+    repairs = reparar_local(catalogue, root, resolve=publisher_for, skip=set(added))
     for book_id, (path, image, small, _) in added.items():
         for relative, content in ((path, image), (path.replace('.webp', '-320.webp'), small)):
             if not (root / relative.lstrip('/')).exists() and not cover_store.is_stored(relative, root):
@@ -1922,7 +1937,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     write_json(WORK / f'fallos-{day}.json', report)
     # Con los motivos viajan los nodos que faltan en AMAZON_SUBJECTS y dos ejemplos por motivo: el informe del
     # artefacto es lo único durable de una carga y sin ellos no se puede comprobar si un control rechaza libros válidos.
-    return {'publicados': len(added), 'enlazados': linked, 'sellos_reenlazados': relinked, 'fallos': len(failures), 'motivos': report['motivos'],
+    return {'publicados': len(added), 'enlazados': linked, **repairs, 'fallos': len(failures), 'motivos': report['motivos'],
             'nodos_sin_mapear': dict(list(report['nodos_sin_mapear'].items())[:40]),
             'ejemplos': {r: items[:2] for r, items in report['ejemplos'].items()}}
 

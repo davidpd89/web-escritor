@@ -19,6 +19,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import biseccion_carga as bis  # noqa: E402
+import catalogo_amazon
 
 spec = importlib.util.spec_from_file_location('refresh_reading_catalogue_bis', ROOT / 'scripts/refresh-reading-catalogue.py')
 refresh = importlib.util.module_from_spec(spec)
@@ -261,6 +262,8 @@ class AssembleTest(unittest.TestCase):
             return [{'libro': {'id': i}, 'motivo': m} for i, m in (flagged or {}).items()]
         with tempfile.TemporaryDirectory() as tmp, contextlib.ExitStack() as s:
             for owner, name, value in [
+                    (catalogo_amazon, 'reparar_local', lambda *a, **k: {}),
+                    (refresh.catalogue_store, 'save', lambda *a, **k: None),
                     (refresh, 'ROOT', Path(tmp)), (refresh, 'command', lambda *a: None), (refresh, 'push', lambda *a, **k: None),
                     (refresh, 'bot_identity', lambda: None), (refresh, 'read_json', lambda p: {'rss_enabled': False, 'libros': []}),
                     (refresh.catalogue_store, 'load', lambda p: {'libros': list(libros)}),

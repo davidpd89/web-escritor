@@ -7,6 +7,7 @@ refresh=default_refresh
 if os.environ.get('READING_REFRESH_TEST_MODULE'):
  spec=importlib.util.spec_from_file_location('before_refresh',os.environ['READING_REFRESH_TEST_MODULE'])
  refresh=importlib.util.module_from_spec(spec);spec.loader.exec_module(refresh)
+import catalogo_amazon
 
 class RecoveryTests(unittest.TestCase):
  def test_concurrent_book_additions_keep_main_and_pending_source_data(self):
@@ -359,6 +360,7 @@ class CheckpointLifetimeTests(unittest.TestCase):
     order.append('publish')
     if fail: raise RuntimeError('CI failed')
    patches=[(refresh,'ROOT',root),(refresh,'command',lambda *a:None),(refresh,'push',lambda *a,**k:None),(refresh,'bot_identity',lambda:None),
+    (refresh.catalogue_store,'load',lambda p:{'libros':[]}),(catalogo_amazon,'reparar_local',lambda *a,**k:{}),
     (refresh,'read_json',lambda p:{'rss_enabled':False}),(refresh,'quarantine_summary',lambda *a:''),
     (refresh,'data_contract_failures',lambda:[]),(refresh,'code_contract_failures',lambda *a:[]),(refresh.reading_quarantine,'apply',lambda *a:[]),
     (refresh.materializar,'construir',lambda *a,**k:None),(refresh.materializar,'comprobar',lambda *a,**k:None),
@@ -389,6 +391,7 @@ class QuarantineRoundsTests(unittest.TestCase):
     (refresh,'read_json',lambda p:{'rss_enabled':False}),(refresh,'quarantine_summary',lambda *a:''),
     (refresh,'data_contract_failures',failures),(refresh,'code_contract_failures',lambda *a:[]),(refresh,'drop_orphan_pages',lambda q:None),
     (refresh.catalogue_store,'load',lambda p:{'libros':[]}),
+    (catalogo_amazon,'reparar_local',lambda *a,**k:{}),
     (refresh.reading_quarantine,'split_flagged',lambda f,c:({b:'motivo' for b in f[0]['libros']},[])),
     (refresh.reading_quarantine,'apply',apply),
     (refresh.materializar,'construir',lambda *a,**k:None),(refresh.materializar,'comprobar',lambda *a,**k:None),
