@@ -35,6 +35,7 @@ import push_rama
 import reading_taxonomy
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import chatgpt_pausa
+from author_names import work_key
 from meta_control import atomic_json, merge_json, worker_state
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -263,6 +264,35 @@ def affine_books(data, b, cat_ids):
     return [(index[i][0], list(labels)) for i, labels in memo[memo_key]]
 
 
+def _same_work(a, b):
+    """Misma obra: clave de obra igual («1984 (Vintage)» = «1984») y algún autor en común (o sin autores)."""
+    return a[0] == b[0] and (not a[1] or not b[1] or bool(a[1] & b[1]))
+
+
+def _one_per_work(index, rows, b):
+    """Los AFFINES mejores sin repetir obra: cinco ediciones de «1984» ocupaban los cinco afines y el modelo no tenía
+    con qué comparar (rechazos por «no nombra ningún título de afines_catalogo», 18/12). Tampoco vale otra edición
+    del propio libro. Se mira un tramo creciente de los mejores para no ordenar todo el catálogo."""
+    seen = [(work_key(b.get('titulo') or '', subtitle=False), frozenset(b.get('autores') or ()))]
+    n = AFFINES * 4
+    while True:
+        head = heapq.nsmallest(n, rows, key=lambda r: r[:3])
+        best = []
+        picked = list(seen)
+        for r in head:
+            x = index[r[3]][0]
+            work = (work_key(x.get('titulo') or '', subtitle=False), frozenset(x.get('autores') or ()))
+            if any(_same_work(work, s) for s in picked):
+                continue
+            picked.append(work)
+            best.append(r)
+            if len(best) == AFFINES:
+                return best
+        if n >= len(rows):
+            return best
+        n *= 4
+
+
 def _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     own = index[position[b['id']]][1] if b['id'] in position else set()
     df = {c: counts.get(c, 0) - (c in own) + 1 for c in wanted}
@@ -308,7 +338,7 @@ def _affine_positions(index, counts, by_cat, by_author, position, names, wanted,
     rows = [r for i in ranked if (i in authored or score_of(masks[i]) >= MIN_AFFINITY) and (r := admitted(i, True))]
     if not rows:
         rows = [r for i in ranked if (r := admitted(i, False))]
-    best = heapq.nsmallest(AFFINES, rows, key=lambda r: r[:3])
+    best = _one_per_work(index, rows, b)
     return [(i, tuple(sorted(names[c] for bit, c in enumerate(order) if mask >> bit & 1) or ['autor']))
             for _, _, _, i, mask in best]
 
