@@ -53,6 +53,7 @@ class GeminiWebTests(unittest.TestCase):
                      patch.dict(sys.modules, {'playwright': fake_package, 'playwright.sync_api': fake_api}), \
                      patch.object(gemini_web, 'respuesta', return_value={'n': 0, 'text': ''}), \
                      patch.object(gemini_web, 'esperar', return_value='respuesta') as response, \
+                     patch.object(gemini_web, 'enviar') as sent, \
                      patch.object(gemini_web.time, 'monotonic', return_value=100):
                     send = gemini_web.make_send(9229)
                     send('consulta', 9229, wait_min, lambda answer, turn: None)
@@ -61,6 +62,7 @@ class GeminiWebTests(unittest.TestCase):
                 page.goto.assert_called_once_with(gemini_web.URL, wait_until='domcontentloaded', timeout=timeout_ms)
                 page.locator.return_value.first.wait_for.assert_called_once_with(state='visible')
                 response.assert_called_once_with(page, 0, 100 + timeout_ms / 1000, control)
+                sent.assert_called_once_with(page, page.locator.return_value.first, gemini_web.SEND, gemini_web.STOP)
                 page.close.assert_called_once()
 
     def test_waits_until_stream_finishes_and_response_is_stable(self):

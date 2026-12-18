@@ -1,4 +1,4 @@
-"""Tarea Gemini 9229 + Meta 9239 con código fijado en un worktree operativo propio.
+"""Tarea Gemini 9229 + Meta 9239 + Copilot 9264 con código fijado en un worktree operativo propio.
 
 No cambia checkout ni actualiza código mientras los hijos están vivos. --base conserva los
 perfiles, estados, salida y bloqueo del servicio anterior. Agrupación optativa por CLI.
@@ -14,14 +14,18 @@ import time
 from meta_control import file_lock
 
 ROOT = Path(__file__).resolve().parents[1]
-CARRILES = [('gemini', 'gemini-web', 9229, False), ('meta', 'meta', 9239, True)]
+CARRILES = [('gemini', 'gemini-web', 9229, False), ('meta', 'meta', 9239, True),
+            ('copilot', 'copilot-web', 9264, False)]
+# Copilot usa el perfil con la sesión Business que abre el lanzador de Edge (9264): una sola sesión que renovar.
+# Las reservas de la carpeta out compartida reparten los libros (y con --agrupar-autor, los autores) entre carriles.
+PERFILES = {'copilot': Path.home() / '.edge-copilot-9264'}
 
 
 def orden(args, name, provider, port, reverse):
     base = args.base
     result = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u',
               str(ROOT / 'scripts/textos_web_bucle.py'), '--proveedor', provider,
-              '--puerto', str(port), '--perfil', str(base / ('perfil-' + name)),
+              '--puerto', str(port), '--perfil', str(PERFILES.get(name, base / ('perfil-' + name))),
               '--estado', str(base / (name + '-state.json')), '--out', str(base / 'out')]
     if reverse:
         result.append('--desde-final')

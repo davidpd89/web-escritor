@@ -15,7 +15,7 @@ from meta_control import file_lock
 import meta_web
 
 ROOT = Path(__file__).resolve().parents[1]
-PROVEEDORES = {'gemini-web': 'gemini-web', 'meta': 'meta'}
+PROVEEDORES = {'gemini-web': 'gemini-web', 'copilot-web': 'copilot-web', 'meta': 'meta'}
 
 
 def parte_valida(texto):
@@ -105,7 +105,7 @@ def tanda(args):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--proveedor', choices=['gemini-web', 'meta'], required=True)
+    parser.add_argument('--proveedor', choices=sorted(PROVEEDORES), required=True)
     parser.add_argument('--puerto', type=int, required=True)
     parser.add_argument('--perfil', type=Path, required=True)
     parser.add_argument('--estado', type=Path, required=True)

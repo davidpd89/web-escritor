@@ -5,12 +5,15 @@ Cada lote abre y cierra su pestaña. Las pausas de Gemini están separadas de Me
 """
 import time
 
-from meta_control import Control, control_dir, retry_after
+from chat_envio import abrir_pagina, cerrar, enviar, esperar_respuesta, ultima_respuesta
+from meta_control import Control, control_dir
 
 URL = 'https://gemini.google.com/app'
 EDITOR = '[contenteditable="true"][role="textbox"]'
 RESPONSE = 'model-response message-content'
 STOP = 'button[aria-label*="Detener" i]:visible, button[aria-label*="Stop" i]:visible'
+SEND = ('button.send-button:visible, button[aria-label="Enviar mensaje" i]:visible, '
+        'button[aria-label="Send message" i]:visible')
 
 
 class SinSesion(RuntimeError):
@@ -30,23 +33,12 @@ def comprobar_pausa(control):
 
 
 def respuesta(page):
-    return page.locator(RESPONSE).evaluate_all('''nodes => ({
-        n: nodes.length, text: nodes.length ? nodes[nodes.length - 1].innerText.trim() : ''
-    })''')
+    return ultima_respuesta(page, RESPONSE)
 
 
 def esperar(page, previous, deadline, control, clock=time.monotonic):
-    text, stable_since = '', clock()
-    while clock() < deadline:
-        comprobar_pausa(control)
-        current = respuesta(page)
-        if current['n'] > previous and current['text']:
-            if current['text'] != text:
-                text, stable_since = current['text'], clock()
-            if clock() - stable_since >= 6 and not page.locator(STOP).count():
-                return text
-        page.wait_for_timeout(1000)
-    raise TimeoutError('Gemini no terminó la respuesta en el plazo del turno')
+    return esperar_respuesta(page, lambda p: respuesta(p), STOP, previous, deadline,
+                             lambda: comprobar_pausa(control), 'Gemini', clock)
 
 
 def make_send(puerto):
@@ -62,17 +54,8 @@ def make_send(puerto):
         timeout_ms = turn_seconds * 1000
         comprobar_pausa(control)
         with lifecycle.worker(), sync_playwright() as pw:
-            browser = pw.chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=timeout_ms)
-            page = browser.contexts[0].new_page()
-            page.set_default_timeout(timeout_ms)
+            page = abrir_pagina(pw, puerto, timeout_ms, control, ('google.com',))
             try:
-                def response_http(response):
-                    # Recursos ajenos a Gemini no pueden pausar el proveedor.
-                    from urllib.parse import urlparse
-                    host = urlparse(response.url).hostname or ''
-                    if response.status == 429 and (host == 'google.com' or host.endswith('.google.com')):
-                        control.pause(retry_after(response.all_headers().get('retry-after')))
-                page.on('response', response_http)
                 page.goto(URL, wait_until='domcontentloaded', timeout=timeout_ms)
                 comprobar_pausa(control)
                 if page.locator('a[href*="accounts.google.com/ServiceLogin"]:visible').count():
@@ -85,7 +68,7 @@ def make_send(puerto):
                     previous = respuesta(page)['n']
                     editor.fill(message)
                     comprobar_pausa(control)
-                    editor.press('Enter')
+                    enviar(page, editor, SEND, STOP)
                     answer = esperar(page, previous, time.monotonic() + turn_seconds, control)
                     turn += 1
                     message = follow_up(answer, turn)
@@ -93,10 +76,7 @@ def make_send(puerto):
                 comprobar_pausa(control)
                 raise
             finally:
-                try:
-                    page.close()
-                except Exception:  # CDP cerrado: conservar el error original y desconectar Playwright.
-                    pass
+                cerrar(page)
 
     send.origen = 'gemini-web'
     return send
