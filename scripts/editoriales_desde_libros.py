@@ -115,6 +115,15 @@ def asignar(books, store, directory, directory_names, directory_slugs, consulta,
     catalogue_names = {p['slug']: p['nombre'] for p in store['editoriales']}
     pending = collections.defaultdict(list)
     for book in books:
+        # Sello del catálogo creado antes de que el directorio tuviera el mismo sello («Maeva Ediciones» frente a
+        # «Ediciones Maeva», 18/12): sus libros pasan al del directorio, que es el que gana en el índice.
+        old_slug = book.get('editorial_catalogo_slug')
+        if old_slug in catalogue_names:
+            slug, kind = index.get(publisher_key(catalogue_names[old_slug]), (None, None))
+            if kind == 'directorio':
+                link(book, slug, names[slug], catalogue=False)
+                stats['reenlazados_al_directorio'] += 1
+            continue
         if linked(book) or not book.get('editorial'):
             continue
         key = publisher_key(book['editorial'])
@@ -203,7 +212,8 @@ def procesar(root, *, minimo=3, max_sellos=None, consulta=None, today=None, escr
     stats['grupos_reparados'] = reparar_grupos(store)
     stats['libros_sin_enlace_despues'] = sum(1 for b in catalogue['libros'] if not linked(b))
     stats['intentos_anotados'] = len(attempts)
-    changed = bool(stats['enlazados_ficha_existente'] or stats['enlazados_ficha_nueva'] or stats['grupos_reparados'])
+    changed = bool(stats['enlazados_ficha_existente'] or stats['enlazados_ficha_nueva'] or stats['grupos_reparados']
+                   or stats['reenlazados_al_directorio'])
     if escribir:
         new_store = json.dumps(store, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
         if changed:
