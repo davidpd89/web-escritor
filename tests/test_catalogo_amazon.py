@@ -1550,6 +1550,13 @@ class PublisherKey(unittest.TestCase):
             with self.subTest(raw=raw):
                 self.assertEqual(ca.publisher_key(raw), ca.publisher_key(known))
         self.assertEqual(ca.publisher_key('Libros'), 'libros')
+        # P13 18/12: «Grupo Editorial» es oficio y el artículo no es nombre; «Grupo» suelto sí lo es
+        for raw, known in [('Letrame Grupo Editorial', 'Letrame'), ('Libros del Lince', 'Los Libros del Lince'),
+                           ('Azur Editorial', 'Azur Grupo Editorial'), ('Circulo Rojo Editorial', 'Grupo Editorial Círculo Rojo')]:
+            with self.subTest(raw=raw):
+                self.assertEqual(ca.publisher_key(raw), ca.publisher_key(known))
+        self.assertNotEqual(ca.publisher_key('Grupo Anaya'), ca.publisher_key('Anaya'))
+        self.assertNotEqual(ca.publisher_key('Norma S a Editorial'), ca.publisher_key('Norma Editorial'))
 
     def test_index_links_only_unambiguous_keys_and_prefers_the_directory(self):
         directory = [{'nombre': 'Maeva', 'slug': 'maeva'}, {'nombre': 'Grijalbo', 'slug': 'grijalbo'},
