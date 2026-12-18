@@ -2,6 +2,7 @@
 
 La decisión es una función pura sobre lo que GitHub dice en este momento; aquí se prueba sin red.
 """
+import datetime as dt
 import importlib.util
 import json
 import re
@@ -35,7 +36,7 @@ def acciones(prs, **k):
 
 
 def test_el_esperado_coincide_con_lo_que_vigila_la_puerta():
-    assert len(REQ) == 10 and ESPERADO['strict'] is False
+    assert len(REQ) == 7 and ESPERADO['strict'] is False
 
 
 def test_verde_al_dia_y_clean_se_fusiona_con_la_cabeza_validada():
@@ -44,12 +45,12 @@ def test_verde_al_dia_y_clean_se_fusiona_con_la_cabeza_validada():
 
 
 def test_por_detras_de_main_se_actualiza_antes_de_esperar_checks():
-    pendiente = [c for c in VERDE if c['name'] != 'lighthouse']
+    pendiente = [c for c in VERDE if c['name'] != 'content-indexes (general)']
     assert acciones([pr(1, behind=3, statusCheckRollup=pendiente)]) == [('actualizar', 1)]
 
 
 def test_checks_pendientes_esperan():
-    pendiente = [c for c in VERDE if c['name'] != 'lighthouse']
+    pendiente = [c for c in VERDE if c['name'] != 'content-indexes (general)']
     assert acciones([pr(1, statusCheckRollup=pendiente)]) == [('esperar', 1)]
 
 
@@ -63,13 +64,137 @@ def test_estado_sin_calcular_o_api_sin_behind_nunca_cuenta_como_exito():
 
 
 def test_rojo_o_cancelado_se_aparta_y_se_pasa_a_la_siguiente():
-    roja = [dict(c, conclusion='CANCELLED') if c['name'] == 'lighthouse' else c for c in VERDE]
+    roja = [dict(c, conclusion='CANCELLED') if c['name'] == 'content-indexes (general)' else c for c in VERDE]
     assert acciones([pr(1, statusCheckRollup=roja), pr(2)]) == [('apartar', 1), ('fusionar', 2)]
 
 
-def test_rojo_se_aparta_aunque_vaya_por_detras():
+def test_rojo_sobre_base_vieja_se_actualiza_y_detiene_el_avance():
     roja = [dict(c, conclusion='FAILURE') if c['name'] == 'Required merge gate' else c for c in VERDE]
-    assert acciones([pr(1, behind=5, statusCheckRollup=roja)]) == [('apartar', 1)]
+    [a] = decidir([pr(1, behind=5, statusCheckRollup=roja), pr(2)])
+    assert a['accion'] == 'actualizar'
+    assert a['motivo'] == 'rojo sobre base vieja: revalidar'
+    assert a['sha'] == 'sha1'
+
+
+def test_rojo_real_se_aparta_en_la_siguiente_pasada_al_dia():
+    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'Required merge gate' else c for c in VERDE]
+    assert acciones([pr(1, behind=0, statusCheckRollup=roja), pr(2)]) == [('apartar', 1), ('fusionar', 2)]
+
+
+# ---- inanición de la cabeza (fusion-015): plazo = p90 de la CI medida; la cabeza cede y recupera el turno
+
+AHORA = dt.datetime(2026, 12, 17, 20, 0, tzinfo=dt.timezone.utc)
+
+
+def hace(minutos):
+    return (AHORA - dt.timedelta(minutes=minutos)).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
+def verde_en(ini_min, dur_min):
+    """Obligatorios verdes que empezaron hace `ini_min` y tardaron `dur_min` en total."""
+    return [{'name': c, 'status': 'COMPLETED', 'conclusion': 'SUCCESS', 'startedAt': hace(ini_min),
+             'completedAt': hace(ini_min - dur_min)} for c in sorted(REQ)]
+
+
+def pendiente_desde(minutos):
+    """Un obligatorio sin terminar: la última actividad de la cabeza es el inicio del check."""
+    return [dict(c, startedAt=hace(minutos), completedAt=hace(minutos)) for c in VERDE
+            if c['name'] != 'content-indexes (general)']
+
+
+def decidir_a(prs, **k):
+    return mc.decidir(prs, {'checks': set(REQ), 'strict': False}, ESPERADO, False, ahora=AHORA)
+
+
+def acc(prs):
+    return [(a['accion'], a.get('pr')) for a in decidir_a(prs)]
+
+
+def test_plazo_ci_es_el_p90_de_lo_medido_y_sin_muestras_no_hay_plazo():
+    assert mc.plazo_ci([pr(1)], REQ) is None  # VERDE sin completedAt: nada que medir
+    muestras = [pr(n, statusCheckRollup=verde_en(300, d)) for n, d in enumerate([10, 20, 30, 40, 100], start=1)]
+    assert mc.plazo_ci(muestras, REQ) == dt.timedelta(minutes=100)
+    solo_rojas = [pr(1, statusCheckRollup=[dict(c, conclusion='FAILURE') for c in verde_en(300, 5)])]
+    assert mc.plazo_ci(solo_rojas, REQ) is None  # un rojo corto no acorta el plazo
+
+
+def test_cabeza_bloqueada_cede_el_turno_a_la_siguiente_apta():
+    """#1 espera un check que nunca termina desde hace 3 h (plazo 30 min): #2 verde y al día avanza."""
+    cabeza = pr(1, statusCheckRollup=pendiente_desde(180))
+    siguiente = pr(2, statusCheckRollup=verde_en(300, 30))
+    [ceder, fusionar] = decidir_a([cabeza, siguiente])
+    assert (ceder['accion'], ceder['pr'], fusionar['accion'], fusionar['pr']) == ('ceder', 1, 'fusionar', 2)
+    assert 'sin avanzar desde hace 180 min' in ceder['motivo'] and 'p90: 30 min' in ceder['motivo']
+    assert 'cede el turno a #2' in ceder['motivo'] and 'pendiente content-indexes (general)' in ceder['motivo']
+
+
+def test_cabeza_estancada_en_actualizar_sin_efecto_tambien_cede():
+    cabeza = pr(1, behind=2, statusCheckRollup=verde_en(300, 30))  # update-branch no cambia su SHA ni sus checks
+    assert acc([cabeza, pr(2, statusCheckRollup=verde_en(300, 30))]) == [('ceder', 1), ('fusionar', 2)]
+
+
+def test_la_cabeza_recupera_el_turno_cuando_cambia_su_sha_o_su_estado():
+    siguiente = pr(2, statusCheckRollup=verde_en(300, 30))
+    estancada = pr(1, statusCheckRollup=pendiente_desde(180))
+    assert acc([estancada, siguiente]) == [('ceder', 1), ('fusionar', 2)]
+    # SHA nuevo: commit reciente y checks nuevos que empiezan; ya no cede y, esperando, retiene el turno.
+    nueva = pr(1, headRefOid='sha1b', commitFecha=hace(1), statusCheckRollup=pendiente_desde(1))
+    assert acc([nueva, siguiente]) == [('esperar', 1)]
+    # Mismo SHA pero un check terminó hace poco: estado distinto, mantiene el turno.
+    moviendose = pr(1, statusCheckRollup=pendiente_desde(180)[:-1] + [dict(pendiente_desde(180)[-1], completedAt=hace(2))])
+    assert acc([moviendose, siguiente]) == [('esperar', 1)]
+    # Y en cuanto esté verde, la cabeza (la primera) se fusiona antes que la siguiente.
+    assert acc([pr(1, statusCheckRollup=verde_en(10, 8)), siguiente]) == [('fusionar', 1)]
+
+
+def test_una_sola_pr_sin_regresion_aunque_este_estancada():
+    sola = pr(1, statusCheckRollup=pendiente_desde(600))
+    assert acc([sola]) == [('esperar', 1)]
+    # Sin muestras de duración no hay plazo: la cabeza que espera sigue reteniendo la cola como antes.
+    assert acc([sola, pr(2)]) == [('esperar', 1)]
+
+
+def test_si_la_siguiente_tampoco_puede_avanzar_la_cabeza_conserva_su_decision():
+    cabeza = pr(1, statusCheckRollup=pendiente_desde(180))
+    otra = pr(2, statusCheckRollup=pendiente_desde(5))
+    verde = pr(9, labels=[], statusCheckRollup=verde_en(300, 30))  # solo aporta la muestra del plazo
+    assert acc([cabeza, otra, verde]) == [('esperar', 1)]
+
+
+def test_apartar_sigue_su_camino_con_una_cabeza_estancada_delante():
+    dirty = pr(2, mergeStateStatus='DIRTY')
+    cabeza = pr(1, statusCheckRollup=pendiente_desde(180))
+    resultado = acc([cabeza, dirty, pr(3, statusCheckRollup=verde_en(300, 30))])
+    assert resultado == [('apartar', 2), ('ceder', 1), ('fusionar', 3)]
+
+
+def test_ruleset_efectivo_excluye_desactivados_y_otras_ramas(monkeypatch):
+    from types import SimpleNamespace
+
+    def regla(contexto, strict=False):
+        return {'type': 'required_status_checks', 'parameters': {
+            'required_status_checks': [{'context': contexto}],
+            'strict_required_status_checks_policy': strict}}
+
+    # El endpoint antiguo enumera también reglas desactivadas y de otras ramas.
+    respuestas = {
+        f'repos/{mc.REPO}/rulesets': [
+            {'id': 1, 'enforcement': 'active'}, {'id': 2, 'enforcement': 'disabled'},
+            {'id': 3, 'enforcement': 'active'}],
+        f'repos/{mc.REPO}/rulesets/1': {'rules': [regla('vigente')]},
+        f'repos/{mc.REPO}/rulesets/2': {'rules': [regla('desactivado', True)]},
+        f'repos/{mc.REPO}/rulesets/3': {'rules': [regla('otra-rama', True)]},
+        f'repos/{mc.REPO}/rules/branches/main': [
+            {'type': 'deletion'}, regla('vigente'), regla('otro-vigente', True)]}
+    llamadas = []
+
+    def gh(*args):
+        llamadas.append(args)
+        return SimpleNamespace(stdout=json.dumps(respuestas[args[1]]))
+
+    monkeypatch.setattr(mc.cola, 'gh', gh)
+    assert mc.leer_ruleset() == {'checks': {'vigente', 'otro-vigente'}, 'strict': True}
+    assert llamadas == [('api', f'repos/{mc.REPO}/rules/branches/main')]
 
 
 def test_conflicto_se_aparta():
@@ -100,7 +225,7 @@ def test_auto_merge_cuenta_solo_en_sombra():
 
 def test_ci08_ruleset_cambiado_detiene_sin_fusionar():
     assert acciones([pr(1)], ruleset={'checks': REQ | {'nuevo'}, 'strict': False}) == [('detenido', None)]
-    assert acciones([pr(1)], ruleset={'checks': REQ - {'lighthouse'}, 'strict': False}) == [('detenido', None)]
+    assert acciones([pr(1)], ruleset={'checks': REQ - {'content-indexes (general)'}, 'strict': False}) == [('detenido', None)]
     assert acciones([pr(1)], ruleset={'checks': set(REQ), 'strict': True}) == [('detenido', None)]
 
 
@@ -128,6 +253,35 @@ def test_workflow_en_sombra_no_puede_escribir():
     assert "vars.MERGE_CONTROLLER_MODO" in wf
     # En modo real el token es el de la App: lo que fusiona GITHUB_TOKEN no dispara el despliegue de main.
     assert 'app_token.mjs' in wf
+    # GitHub descarta los cron: la pasada también arranca por push a main y al terminar la puerta obligatoria.
+    on = wf.split('\npermissions:')[0]
+    assert re.search(r"^  push:\s*\n\s+branches: \[main\]", on, re.M)
+    # Sin workflow_run (tests/test-workflow-run-solo-main.py lo veta sin `branches: [main]`): la puerta lo lanza por dispatch.
+    sin_comentarios = '\n'.join(l for l in on.splitlines() if not l.lstrip().startswith('#'))
+    assert 'workflow_run' not in sin_comentarios
+    assert re.search(r"^  workflow_dispatch:", sin_comentarios, re.M)
+    # Con esos disparadores, el token sigue siendo de solo lectura (permisos globales y ningún job los amplía).
+    assert not re.search(r'(contents|pull-requests|actions|issues|checks): write', wf.split('\njobs:')[0])
+    assert not re.search(r'^\s+permissions:\s*\n(\s+[\w-]+: .*\n)*?\s+[\w-]+: write', wf.split('\njobs:')[1], re.M)
+
+
+def test_puerta_dispara_el_controlador_con_dispatch_y_actions_write_solo_en_ese_job():
+    """ADR 0008 F1: al acabar en verde la puerta, un job final lanza el controlador sobre main (workflow_dispatch)."""
+    import yaml
+    wf = yaml.safe_load((ROOT / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8'))
+    job = wf['jobs']['disparar-controlador']
+    assert job['needs'] == 'required-merge-gate'
+    assert "needs.required-merge-gate.result == 'success'" in job['if']
+    assert job['permissions'] == {'actions': 'write'}
+    cmds = [p['run'] for p in job['steps']]
+    assert cmds == ['gh workflow run merge-controller.yml --ref main --repo "$GITHUB_REPOSITORY"']
+    assert job['steps'][0]['env'] == {'GH_TOKEN': '${{ secrets.GITHUB_TOKEN }}'}
+    # Ningún otro job tiene escritura y este no hace checkout (no ejecuta código de la PR).
+    assert wf['permissions'].get('actions') == 'read'
+    for nombre, otro in wf['jobs'].items():
+        if nombre != 'disparar-controlador':
+            assert 'write' not in (otro.get('permissions') or {}).values(), nombre
+    assert not any('uses' in p for p in job['steps'])
 
 
 def test_esperado_es_json_valido():

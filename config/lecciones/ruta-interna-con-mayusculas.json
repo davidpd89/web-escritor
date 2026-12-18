@@ -1,0 +1,11 @@
+{
+  "id": "ruta-interna-con-mayusculas",
+  "clase": "seo",
+  "invariante": "El alojamiento distingue mayúsculas: una ruta con mayúsculas es un 404 (informe de samuel89, PR #2352). Ningún href interno, canonical, og:url ni <loc> de sitemap lleva mayúsculas en la ruta; los enlaces externos mal escritos se rescatan en el navegador (assets/404-redirect.js) y no se tocan las reglas de Cloudflare.",
+  "control": [
+    "scripts/check-internal-graph.py",
+    "tests/test_internal_graph_mayusculas.py",
+    "tests/test-404-redirect-mayusculas.mjs"
+  ],
+  "estado": "automatica"
+}

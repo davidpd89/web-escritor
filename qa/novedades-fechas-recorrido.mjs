@@ -4,14 +4,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseKey = process.argv[2] || 'publicada';
 if (!Object.hasOwn(BASES, baseKey)) { console.error('Base desconocida: usa publicada o local'); process.exit(2); }
 const BASE = BASES[baseKey];
-const reportName = path.basename(process.argv[3] || 'novedades-fechas.json');
-if (['', '.', '..'].includes(reportName)) { console.error('Nombre de informe no válido'); process.exit(2); }
-const REPORT = path.join('qa-artifacts', reportName);
+const REPORT = rutaInforme(process.argv[3], 'novedades-fechas.json');
 
 const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
 const TODAY = madrid.format(new Date());

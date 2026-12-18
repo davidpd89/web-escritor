@@ -13,7 +13,10 @@ const VIEWPORT_HEIGHT = 844;
 const browser = await chromium.launch({ headless: true });
 
 async function open(width, options = {}) {
-  const context = await browser.newContext({ viewport: { width, height: VIEWPORT_HEIGHT }, reducedMotion: 'reduce', ...options });
+  // Móvil de verdad (isMobile + hasTouch): barras de desplazamiento superpuestas, como en un teléfono. En el Chromium de
+  // escritorio sin barras, `html:has(dialog:modal){scrollbar-gutter:stable}` reserva 15 px fantasma al abrir Filtros, la
+  // cabecera (336 px de contenido en 335 disponibles a 390) pasa a dos líneas y la búsqueda baja 21 px: 261 → 282 (17/12).
+  const context = await browser.newContext({ viewport: { width, height: VIEWPORT_HEIGHT }, reducedMotion: 'reduce', isMobile: true, hasTouch: true, ...options });
   await context.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
   const page = await context.newPage();
   await page.goto(options.hash ? url + options.hash : url, { waitUntil: 'load' });
@@ -76,6 +79,19 @@ try {
     await page.waitForFunction(() => !location.hash.includes('grupo='));
     assert.doesNotMatch(await toggle.innerText(), /activo/, 'Restablecer no limpia el resumen');
     assert.equal(await count.innerText(), total, 'Restablecer no recupera el recuento');
+    // «Aplicar filtros» (pie del panel) hace lo mismo que «Ver N libros»: cierra la hoja y deja los resultados
+    // a la vista, sin recargar. Antes se quedaba abierta y parecía que no pasaba nada (QA en vivo 16/12).
+    await page.evaluate(() => { window.__sinRecarga = true; });
+    await page.locator('[data-facet-group="grupo"] input[data-facet]').first().focus();
+    await page.keyboard.press('Space');
+    await page.locator('[data-catalogue-refine] button[type="submit"]').click();
+    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine]').open, null, { timeout: 5000 });
+    assert.equal(await toggle.getAttribute('aria-expanded'), 'false', '«Aplicar filtros» no cierra Filtros');
+    await page.waitForFunction(() => { const top = document.querySelector('.catalogue-results-head').getBoundingClientRect().top; return top > -60 && top < 220; }, null, { timeout: 5000 });
+    assert.equal(await page.evaluate(() => window.__sinRecarga === true), true, '«Aplicar filtros» recarga la página');
+    await toggle.focus(); await page.keyboard.press('Enter');
+    await page.locator('[data-catalogue-refine] button[type="reset"]').click();
+    await page.waitForFunction(() => !location.hash.includes('grupo='));
     // El orden sigue en la cabecera de resultados y abrir ficha no depende de los filtros.
     await page.keyboard.press('Escape');
     await page.locator('[data-catalogue-mobile-sort]').click();

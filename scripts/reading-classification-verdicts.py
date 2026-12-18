@@ -291,7 +291,9 @@ def cerrar_colgado(puerto: int) -> None:
     proceso colgado, así que antes se cierra el que escucha en ese puerto."""
     if os.name != 'nt':
         return
-    net = subprocess.run(['netstat', '-ano', '-p', 'TCP'], capture_output=True, text=True, errors='replace').stdout
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from salida_windows import salida_comando
+    net = salida_comando(['netstat', '-ano', '-p', 'TCP'])
     for pid in set(re.findall(rf'127\.0\.0\.1:{puerto}\s+\S+\s+LISTENING\s+(\d+)', net)):
         subprocess.run(['taskkill', '/PID', pid, '/T', '/F'], capture_output=True)
     time.sleep(3)

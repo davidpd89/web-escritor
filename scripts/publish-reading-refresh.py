@@ -20,7 +20,7 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
          # reparar_en_origen.REGISTRO: la carga lo escribe al apartar un libro por una regla sin reparador (#2263).
          'data/reading-reglas-por-reparar.json',
          'data/content-registry.json', 'recomendaciones/index.html', 'recomendaciones/autores/index.html',
-         'recomendaciones/editoriales/index.html', 'recomendaciones/generos/index.html', 'recomendaciones/novedades-de-la-semana/index.html', 'recomendaciones/novedades.xml', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/llms.txt', 'mapa-del-sitio/index.html',
+         'recomendaciones/editoriales/index.html', 'recomendaciones/generos/index.html', 'recomendaciones/novedades-de-la-semana/index.html', 'recomendaciones/novedades.xml', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/bot-books.json', 'recomendaciones/llms.txt', 'mapa-del-sitio/index.html',
          'sitemap.xml', 'editoriales-sitemap.xml', 'editoriales/index.html', 'editoriales/editoriales-data.json', 'metodologia-editorial/index.html',
          # Cifras de la web (nº de libros, autores…): build-human-site-stats.py las deriva del catálogo y las inyecta
          # en autor.html; cualquier PR que cambie el catálogo cambia estas cifras al regenerarse (#1980).
@@ -34,6 +34,7 @@ def allowed_path(path):
         r'recomendaciones/(?:autores/|editoriales/|editoriales/[a-z0-9-]+/)?pagina/[0-9]+/index\.html|'
         r'recomendaciones/generos/[a-z0-9-]+/feed\.xml|'
         r'recomendaciones/llms/[a-z0-9-]+\.txt|'
+        r'recomendaciones/bot-books/[0-9]{2}\.json|'  # trozos del índice de bots (scripts/build-bot-index.py)
         r'editoriales/[a-z0-9-]+/index\.html|'
         r'assets/reading-covers/isbn-97[89][0-9]{10}(?:-v[0-9a-f]{8})?(?:-320)?\.webp|'  # -vHASH: portada sustituida en el almacén (fresh_name)
         r'assets/reading-audio/[a-z0-9-]+-[a-f0-9]{12}\.mp3|'
@@ -297,8 +298,11 @@ def failed_checks(repo, sha):
     # propios un fallo del publicador podía quedar en la segunda página y no verse. Se pagina entero.
     pages = json.loads(publication.gh('api', '--paginate', '--slurp', f'repos/{repo}/commits/{sha}/status?per_page=100'))
     own = own_contexts()
+    # Un `error` «publicación interrumpida» (publish_generated salió sin veredicto) no es un rojo de la CI: la PR se
+    # reanuda y se valida de nuevo, no se cierra ni se regenera.
     return sorted({s['context'] for page in pages for s in page.get('statuses', [])
-                   if s['state'] in ('failure', 'error') and s['context'] in own})
+                   if s['state'] in ('failure', 'error') and s['context'] in own
+                   and s.get('description') != publication.INTERRUMPIDA})
 
 
 def plazo_ci():

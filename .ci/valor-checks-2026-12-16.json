@@ -1,0 +1,3149 @@
+{
+ "generado": "2026-12-16T10:27:39+00:00",
+ "dias": 60,
+ "runs_pr": 23639,
+ "checks": {
+  "required-merge-gate": {
+   "runs": 3984,
+   "real_que_la_puerta_rapida_no_vio": 484,
+   "minutos_estimados": 64089,
+   "verdes": 1905,
+   "duracion_p50_min": 23.9,
+   "duracion_p90_min": 78.8,
+   "cola_p50_min": 3.8,
+   "cola_p90_min": 24.4,
+   "minutos_job_muestra": 32189,
+   "rojos": {
+    "cancelado": 1300,
+    "sin_resolver": 156,
+    "real": 485,
+    "sin_jobs": 136,
+    "flake": 1
+   },
+   "real_con_valor_marginal": 328,
+   "flake_por_rerun": 14
+  },
+  "content-index-check": {
+   "runs": 3650,
+   "real_que_la_puerta_rapida_no_vio": 76,
+   "minutos_estimados": 24045,
+   "verdes": 2582,
+   "duracion_p50_min": 13.9,
+   "duracion_p90_min": 48.2,
+   "cola_p50_min": 3.1,
+   "cola_p90_min": 25.9,
+   "minutos_job_muestra": 6904,
+   "rojos": {
+    "cancelado": 641,
+    "sin_resolver": 74,
+    "flake": 1,
+    "real": 215,
+    "sin_jobs": 136
+   },
+   "real_con_valor_marginal": 190,
+   "flake_por_rerun": 2
+  },
+  "lighthouse-ci": {
+   "runs": 3652,
+   "real_que_la_puerta_rapida_no_vio": 2,
+   "minutos_estimados": 4455,
+   "verdes": 3090,
+   "duracion_p50_min": 8.2,
+   "duracion_p90_min": 36.3,
+   "cola_p50_min": 3.0,
+   "cola_p90_min": 24.1,
+   "minutos_job_muestra": 700,
+   "rojos": {
+    "cancelado": 418,
+    "flake": 1,
+    "real": 6,
+    "sin_jobs": 136
+   },
+   "real_con_valor_marginal": 6,
+   "flake_por_rerun": 2
+  },
+  "pa11y-baseline": {
+   "runs": 3650,
+   "real_que_la_puerta_rapida_no_vio": 21,
+   "minutos_estimados": 22008,
+   "verdes": 2847,
+   "duracion_p50_min": 14.3,
+   "duracion_p90_min": 57.8,
+   "cola_p50_min": 4.4,
+   "cola_p90_min": 37.2,
+   "minutos_job_muestra": 4872,
+   "rojos": {
+    "cancelado": 628,
+    "flake": 1,
+    "sin_jobs": 136,
+    "real": 36,
+    "sin_resolver": 1
+   },
+   "real_con_valor_marginal": 23,
+   "flake_por_rerun": 3
+  },
+  "pr-marcadores": {
+   "runs": 1402,
+   "real_que_la_puerta_rapida_no_vio": 2,
+   "minutos_estimados": 137,
+   "verdes": 1226,
+   "duracion_p50_min": 1.1,
+   "duracion_p90_min": 10.8,
+   "cola_p50_min": 1.0,
+   "cola_p90_min": 9.9,
+   "minutos_job_muestra": 31,
+   "rojos": {
+    "cancelado": 161,
+    "sin_jobs": 11,
+    "real": 3
+   },
+   "real_con_valor_marginal": 3,
+   "flake_por_rerun": 0
+  },
+  "sitewide-reflow-qa": {
+   "runs": 3649,
+   "real_que_la_puerta_rapida_no_vio": 56,
+   "minutos_estimados": 91580,
+   "verdes": 2524,
+   "duracion_p50_min": 32.8,
+   "duracion_p90_min": 107.9,
+   "cola_p50_min": 3.9,
+   "cola_p90_min": 37.8,
+   "minutos_job_muestra": 28285,
+   "rojos": {
+    "cancelado": 871,
+    "sin_resolver": 21,
+    "flake": 1,
+    "sin_jobs": 136,
+    "real": 95
+   },
+   "real_con_valor_marginal": 44,
+   "flake_por_rerun": 2
+  },
+  "visual-regression-qa": {
+   "runs": 3652,
+   "real_que_la_puerta_rapida_no_vio": 37,
+   "minutos_estimados": 2348,
+   "verdes": 3104,
+   "duracion_p50_min": 4.1,
+   "duracion_p90_min": 31.7,
+   "cola_p50_min": 3.2,
+   "cola_p90_min": 19.6,
+   "minutos_job_muestra": 360,
+   "rojos": {
+    "cancelado": 339,
+    "real": 56,
+    "flake": 1,
+    "sin_jobs": 136,
+    "sin_resolver": 15
+   },
+   "real_con_valor_marginal": 56,
+   "flake_por_rerun": 14
+  }
+ },
+ "jobs": {
+  "content-index-check :: content-indexes": {
+   "n_verdes": 175,
+   "dur_p50": 0.8,
+   "dur_p90": 12.1,
+   "cola_p50": 2.1,
+   "cola_p90": 25.2,
+   "rojos": 602,
+   "rojos_en_prs_corregidas": 215
+  },
+  "content-index-check :: content-indexes (catalogo)": {
+   "n_verdes": 145,
+   "dur_p50": 8.4,
+   "dur_p90": 15.7,
+   "cola_p50": 3.5,
+   "cola_p90": 30.6,
+   "rojos": 66,
+   "rojos_en_prs_corregidas": 30
+  },
+  "content-index-check :: content-indexes (general)": {
+   "n_verdes": 176,
+   "dur_p50": 6.2,
+   "dur_p90": 16.1,
+   "cola_p50": 3.8,
+   "cola_p90": 26.1,
+   "rojos": 59,
+   "rojos_en_prs_corregidas": 25
+  },
+  "content-index-check :: content-indexes (paginas)": {
+   "n_verdes": 170,
+   "dur_p50": 9.2,
+   "dur_p90": 15.4,
+   "cola_p50": 2.5,
+   "cola_p90": 25.4,
+   "rojos": 21,
+   "rojos_en_prs_corregidas": 11
+  },
+  "content-index-check :: plan / plan": {
+   "n_verdes": 228,
+   "dur_p50": 0.4,
+   "dur_p90": 0.6,
+   "cola_p50": 2.9,
+   "cola_p90": 22.3,
+   "rojos": 0,
+   "rojos_en_prs_corregidas": 0
+  },
+  "lighthouse-ci :: lighthouse": {
+   "n_verdes": 118,
+   "dur_p50": 0.9,
+   "dur_p90": 9.0,
+   "cola_p50": 2.1,
+   "cola_p90": 24.5,
+   "rojos": 7,
+   "rojos_en_prs_corregidas": 6
+  },
+  "lighthouse-ci :: plan / plan": {
+   "n_verdes": 129,
+   "dur_p50": 0.4,
+   "dur_p90": 0.6,
+   "cola_p50": 3.2,
+   "cola_p90": 22.8,
+   "rojos": 0,
+   "rojos_en_prs_corregidas": 0
+  },
+  "pa11y-baseline :: pa11y shard 0/1": {
+   "n_verdes": 6,
+   "dur_p50": 6.4,
+   "dur_p90": 11.4,
+   "cola_p50": 0.4,
+   "cola_p90": 4.3,
+   "rojos": 0,
+   "rojos_en_prs_corregidas": 0
+  },
+  "pa11y-baseline :: pa11y shard 0/4": {
+   "n_verdes": 171,
+   "dur_p50": 4.2,
+   "dur_p90": 13.1,
+   "cola_p50": 5.2,
+   "cola_p90": 48.9,
+   "rojos": 7,
+   "rojos_en_prs_corregidas": 6
+  },
+  "pa11y-baseline :: pa11y shard 1/4": {
+   "n_verdes": 174,
+   "dur_p50": 4.2,
+   "dur_p90": 15.6,
+   "cola_p50": 4.6,
+   "cola_p90": 39.0,
+   "rojos": 8,
+   "rojos_en_prs_corregidas": 6
+  },
+  "pa11y-baseline :: pa11y shard 2/4": {
+   "n_verdes": 183,
+   "dur_p50": 4.2,
+   "dur_p90": 10.9,
+   "cola_p50": 5.9,
+   "cola_p90": 40.9,
+   "rojos": 5,
+   "rojos_en_prs_corregidas": 5
+  },
+  "pa11y-baseline :: pa11y shard 3/4": {
+   "n_verdes": 168,
+   "dur_p50": 4.7,
+   "dur_p90": 12.0,
+   "cola_p50": 5.2,
+   "cola_p90": 51.8,
+   "rojos": 7,
+   "rojos_en_prs_corregidas": 5
+  },
+  "pa11y-baseline :: pa11y-baseline": {
+   "n_verdes": 153,
+   "dur_p50": 0.1,
+   "dur_p90": 10.4,
+   "cola_p50": 1.5,
+   "cola_p90": 24.2,
+   "rojos": 62,
+   "rojos_en_prs_corregidas": 36
+  },
+  "pa11y-baseline :: plan": {
+   "n_verdes": 2,
+   "dur_p50": 0.6,
+   "dur_p90": 0.7,
+   "cola_p50": 18.3,
+   "cola_p90": 33.6,
+   "rojos": 0,
+   "rojos_en_prs_corregidas": 0
+  },
+  "pa11y-baseline :: plan / plan": {
+   "n_verdes": 223,
+   "dur_p50": 0.4,
+   "dur_p90": 0.7,
+   "cola_p50": 5.9,
+   "cola_p90": 29.2,
+   "rojos": 0,
+   "rojos_en_prs_corregidas": 0
+  },
+  "pr-marcadores :: Marcadores de salto de CI": {
+   "n_verdes": 150,
+   "dur_p50": 0.2,
+   "dur_p90": 0.3,
+   "cola_p50": 1.0,
+   "cola_p90": 9.9,
+   "rojos": 3,
+   "rojos_en_prs_corregidas": 3
+  },
+  "required-merge-gate :: Comprobaciones del artefacto": {
+   "n_verdes": 230,
+   "dur_p50": 9.9,
+   "dur_p90": 15.7,
+   "cola_p50": 4.8,
+   "cola_p90": 24.8,
+   "rojos": 77,
+   "rojos_en_prs_corregidas": 35
+  },
+  "required-merge-gate :: Comprobaciones previas": {
+   "n_verdes": 384,
+   "dur_p50": 0.1,
+   "dur_p90": 0.2,
+   "cola_p50": 1.4,
+   "cola_p90": 15.6,
+   "rojos": 2,
+   "rojos_en_prs_corregidas": 2
+  },
+  "required-merge-gate :: Construir generados": {
+   "n_verdes": 307,
+   "dur_p50": 6.5,
+   "dur_p90": 14.1,
+   "cola_p50": 2.0,
+   "cola_p90": 16.6,
+   "rojos": 3,
+   "rojos_en_prs_corregidas": 0
+  },
+  "required-merge-gate :: Contratos Python (1/3)": {
+   "n_verdes": 197,
+   "dur_p50": 11.5,
+   "dur_p90": 17.4,
+   "cola_p50": 5.0,
+   "cola_p90": 27.8,
+   "rojos": 55,
+   "rojos_en_prs_corregidas": 35
+  },
+  "required-merge-gate :: Contratos Python (2/3)": {
+   "n_verdes": 181,
+   "dur_p50": 11.1,
+   "dur_p90": 16.9,
+   "cola_p50": 5.0,
+   "cola_p90": 32.2,
+   "rojos": 78,
+   "rojos_en_prs_corregidas": 51
+  },
+  "required-merge-gate :: Contratos Python (3/3)": {
+   "n_verdes": 206,
+   "dur_p50": 10.3,
+   "dur_p90": 15.3,
+   "cola_p50": 5.7,
+   "cola_p90": 33.3,
+   "rojos": 64,
+   "rojos_en_prs_corregidas": 39
+  },
+  "required-merge-gate :: Contratos Python (guion 1/2)": {
+   "n_verdes": 25,
+   "dur_p50": 14.6,
+   "dur_p90": 23.1,
+   "cola_p50": 4.0,
+   "cola_p90": 20.1,
+   "rojos": 1,
+   "rojos_en_prs_corregidas": 1
+  },
+  "required-merge-gate :: Contratos Python (guion 2/2)": {
+   "n_verdes": 34,
+   "dur_p50": 7.7,
+   "dur_p90": 12.2,
+   "cola_p50": 3.6,
+   "cola_p90": 19.2,
+   "rojos": 3,
+   "rojos_en_prs_corregidas": 3
+  },
+  "required-merge-gate :: Contratos Python (guion)": {
+   "n_verdes": 3,
+   "dur_p50": 20.5,
+   "dur_p90": 21.8,
+   "cola_p50": 9.8,
+   "cola_p90": 13.4,
+   "rojos": 2,
+   "rojos_en_prs_corregidas": 2
+  },
+  "required-merge-gate :: Contratos Python (subrayado)": {
+   "n_verdes": 17,
+   "dur_p50": 11.0,
+   "dur_p90": 14.4,
+   "cola_p50": 6.4,
+   "cola_p90": 19.6,
+   "rojos": 21,
+   "rojos_en_prs_corregidas": 12
+  },
+  "required-merge-gate :: Espera a la carga": {
+   "n_verdes": 275,
+   "dur_p50": 0.1,
+   "dur_p90": 0.2,
+   "cola_p50": 2.6,
+   "cola_p90": 19.6,
+   "rojos": 34,
+   "rojos_en_prs_corregidas": 21
+  },
+  "required-merge-gate :: Evidencia de publicación (2/3)": {
+   "n_verdes": 167,
+   "dur_p50": 5.0,
+   "dur_p90": 7.1,
+   "cola_p50": 7.1,
+   "cola_p90": 42.1,
+   "rojos": 0,
+   "rojos_en_prs_corregidas": 0
+  },
+  "required-merge-gate :: Evidencia de publicación (3/3)": {
+   "n_verdes": 149,
+   "dur_p50": 6.4,
+   "dur_p90": 9.4,
+   "cola_p50": 6.2,
+   "cola_p90": 49.3,
+   "rojos": 5,
+   "rojos_en_prs_corregidas": 2
+  },
+  "required-merge-gate :: Humo del catálogo": {
+   "n_verdes": 106,
+   "dur_p50": 4.5,
+   "dur_p90": 5.3,
+   "cola_p50": 6.3,
+   "cola_p90": 35.5,
+   "rojos": 39,
+   "rojos_en_prs_corregidas": 20
+  },
+  "required-merge-gate :: Orden de los contratos": {
+   "n_verdes": 253,
+   "dur_p50": 0.4,
+   "dur_p90": 0.6,
+   "cola_p50": 2.4,
+   "cola_p90": 17.4,
+   "rojos": 0,
+   "rojos_en_prs_corregidas": 0
+  },
+  "required-merge-gate :: Required merge gate": {
+   "n_verdes": 176,
+   "dur_p50": 3.9,
+   "dur_p90": 79.4,
+   "cola_p50": 1.5,
+   "cola_p90": 29.4,
+   "rojos": 1085,
+   "rojos_en_prs_corregidas": 485
+  },
+  "required-merge-gate :: SonarCloud sin suspender": {
+   "n_verdes": 271,
+   "dur_p50": 0.7,
+   "dur_p90": 7.3,
+   "cola_p50": 2.3,
+   "cola_p90": 18.9,
+   "rojos": 54,
+   "rojos_en_prs_corregidas": 29
+  },
+  "required-merge-gate :: public-artifact-contract": {
+   "n_verdes": 293,
+   "dur_p50": 3.9,
+   "dur_p90": 6.0,
+   "cola_p50": 5.5,
+   "cola_p90": 24.6,
+   "rojos": 3,
+   "rojos_en_prs_corregidas": 1
+  },
+  "sitewide-reflow-qa :: plan / plan": {
+   "n_verdes": 378,
+   "dur_p50": 0.4,
+   "dur_p90": 0.7,
+   "cola_p50": 4.1,
+   "cola_p90": 22.9,
+   "rojos": 0,
+   "rojos_en_prs_corregidas": 0
+  },
+  "sitewide-reflow-qa :: reflow shard 0/1": {
+   "n_verdes": 7,
+   "dur_p50": 6.2,
+   "dur_p90": 10.8,
+   "cola_p50": 0.9,
+   "cola_p90": 11.5,
+   "rojos": 7,
+   "rojos_en_prs_corregidas": 1
+  },
+  "sitewide-reflow-qa :: reflow shard 0/2": {
+   "n_verdes": 22,
+   "dur_p50": 17.8,
+   "dur_p90": 19.5,
+   "cola_p50": 4.2,
+   "cola_p90": 8.8,
+   "rojos": 18,
+   "rojos_en_prs_corregidas": 15
+  },
+  "sitewide-reflow-qa :: reflow shard 0/3": {
+   "n_verdes": 33,
+   "dur_p50": 16.2,
+   "dur_p90": 26.5,
+   "cola_p50": 8.2,
+   "cola_p90": 36.4,
+   "rojos": 21,
+   "rojos_en_prs_corregidas": 14
+  },
+  "sitewide-reflow-qa :: reflow shard 0/4": {
+   "n_verdes": 11,
+   "dur_p50": 19.1,
+   "dur_p90": 21.9,
+   "cola_p50": 7.2,
+   "cola_p90": 67.3,
+   "rojos": 6,
+   "rojos_en_prs_corregidas": 3
+  },
+  "sitewide-reflow-qa :: reflow shard 0/8": {
+   "n_verdes": 131,
+   "dur_p50": 12.5,
+   "dur_p90": 36.0,
+   "cola_p50": 4.1,
+   "cola_p90": 38.0,
+   "rojos": 47,
+   "rojos_en_prs_corregidas": 42
+  },
+  "sitewide-reflow-qa :: reflow shard 1/2": {
+   "n_verdes": 32,
+   "dur_p50": 15.5,
+   "dur_p90": 19.5,
+   "cola_p50": 3.1,
+   "cola_p90": 11.3,
+   "rojos": 15,
+   "rojos_en_prs_corregidas": 12
+  },
+  "sitewide-reflow-qa :: reflow shard 1/3": {
+   "n_verdes": 42,
+   "dur_p50": 14.0,
+   "dur_p90": 24.4,
+   "cola_p50": 4.5,
+   "cola_p90": 26.6,
+   "rojos": 15,
+   "rojos_en_prs_corregidas": 7
+  },
+  "sitewide-reflow-qa :: reflow shard 1/4": {
+   "n_verdes": 12,
+   "dur_p50": 15.8,
+   "dur_p90": 18.3,
+   "cola_p50": 7.9,
+   "cola_p90": 61.9,
+   "rojos": 5,
+   "rojos_en_prs_corregidas": 3
+  },
+  "sitewide-reflow-qa :: reflow shard 1/8": {
+   "n_verdes": 151,
+   "dur_p50": 9.7,
+   "dur_p90": 33.1,
+   "cola_p50": 3.7,
+   "cola_p90": 44.7,
+   "rojos": 32,
+   "rojos_en_prs_corregidas": 29
+  },
+  "sitewide-reflow-qa :: reflow shard 2/3": {
+   "n_verdes": 42,
+   "dur_p50": 14.1,
+   "dur_p90": 23.9,
+   "cola_p50": 4.2,
+   "cola_p90": 35.1,
+   "rojos": 17,
+   "rojos_en_prs_corregidas": 11
+  },
+  "sitewide-reflow-qa :: reflow shard 2/4": {
+   "n_verdes": 11,
+   "dur_p50": 15.2,
+   "dur_p90": 19.0,
+   "cola_p50": 4.7,
+   "cola_p90": 67.7,
+   "rojos": 5,
+   "rojos_en_prs_corregidas": 3
+  },
+  "sitewide-reflow-qa :: reflow shard 2/8": {
+   "n_verdes": 160,
+   "dur_p50": 9.4,
+   "dur_p90": 33.9,
+   "cola_p50": 4.7,
+   "cola_p90": 46.9,
+   "rojos": 30,
+   "rojos_en_prs_corregidas": 27
+  },
+  "sitewide-reflow-qa :: reflow shard 3/4": {
+   "n_verdes": 11,
+   "dur_p50": 16.2,
+   "dur_p90": 18.9,
+   "cola_p50": 6.1,
+   "cola_p90": 65.1,
+   "rojos": 5,
+   "rojos_en_prs_corregidas": 3
+  },
+  "sitewide-reflow-qa :: reflow shard 3/8": {
+   "n_verdes": 150,
+   "dur_p50": 9.7,
+   "dur_p90": 32.5,
+   "cola_p50": 3.7,
+   "cola_p90": 35.8,
+   "rojos": 38,
+   "rojos_en_prs_corregidas": 34
+  },
+  "sitewide-reflow-qa :: reflow shard 4/8": {
+   "n_verdes": 146,
+   "dur_p50": 9.5,
+   "dur_p90": 32.6,
+   "cola_p50": 5.8,
+   "cola_p90": 47.2,
+   "rojos": 46,
+   "rojos_en_prs_corregidas": 38
+  },
+  "sitewide-reflow-qa :: reflow shard 5/8": {
+   "n_verdes": 152,
+   "dur_p50": 10.9,
+   "dur_p90": 32.5,
+   "cola_p50": 5.0,
+   "cola_p90": 41.8,
+   "rojos": 36,
+   "rojos_en_prs_corregidas": 31
+  },
+  "sitewide-reflow-qa :: reflow shard 6/8": {
+   "n_verdes": 152,
+   "dur_p50": 9.8,
+   "dur_p90": 33.2,
+   "cola_p50": 4.7,
+   "cola_p90": 45.3,
+   "rojos": 34,
+   "rojos_en_prs_corregidas": 31
+  },
+  "sitewide-reflow-qa :: reflow shard 7/8": {
+   "n_verdes": 153,
+   "dur_p50": 9.7,
+   "dur_p90": 32.7,
+   "cola_p50": 5.2,
+   "cola_p90": 42.7,
+   "rojos": 36,
+   "rojos_en_prs_corregidas": 31
+  },
+  "sitewide-reflow-qa :: reflow-sitewide": {
+   "n_verdes": 156,
+   "dur_p50": 0.1,
+   "dur_p90": 0.1,
+   "cola_p50": 0.3,
+   "cola_p90": 24.4,
+   "rojos": 187,
+   "rojos_en_prs_corregidas": 95
+  },
+  "sitewide-reflow-qa :: rotation": {
+   "n_verdes": 532,
+   "dur_p50": 0.1,
+   "dur_p90": 0.2,
+   "cola_p50": 1.9,
+   "cola_p90": 19.2,
+   "rojos": 1,
+   "rojos_en_prs_corregidas": 1
+  },
+  "visual-regression-qa :: Compare against committed baselines": {
+   "n_verdes": 125,
+   "dur_p50": 1.6,
+   "dur_p90": 2.1,
+   "cola_p50": 2.2,
+   "cola_p90": 18.7,
+   "rojos": 72,
+   "rojos_en_prs_corregidas": 56
+  },
+  "visual-regression-qa :: plan / plan": {
+   "n_verdes": 102,
+   "dur_p50": 0.4,
+   "dur_p90": 0.6,
+   "cola_p50": 3.8,
+   "cola_p90": 17.0,
+   "rojos": 0,
+   "rojos_en_prs_corregidas": 0
+  }
+ },
+ "slo": {
+  "prs_pequenas": 600,
+  "prs_total": 1148,
+  "p50_min": 76.8,
+  "p90_min": 625.5
+ },
+ "rojos_main": [
+  {
+   "id": 49724716933,
+   "workflow": "Accessibility regressions browser QA",
+   "sha": "b54a4aa713",
+   "created_at": "2026-12-16T05:14:09Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49724716875,
+   "workflow": "Post-deploy deep audit",
+   "sha": "b54a4aa713",
+   "created_at": "2026-12-16T05:14:09Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 49724716967,
+   "workflow": "Assistant hardening QA",
+   "sha": "b54a4aa713",
+   "created_at": "2026-12-16T05:14:09Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49695431493,
+   "workflow": "Post-deploy deep audit",
+   "sha": "35462092e9",
+   "created_at": "2026-12-16T01:44:48Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 49693207628,
+   "workflow": "Assistant hardening QA",
+   "sha": "1d836a4de4",
+   "created_at": "2026-12-16T01:29:40Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49655296910,
+   "workflow": "Accessibility regressions browser QA",
+   "sha": "0c846a2925",
+   "created_at": "2026-12-15T21:46:07Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49655296618,
+   "workflow": "Post-deploy deep audit",
+   "sha": "0c846a2925",
+   "created_at": "2026-12-15T21:46:06Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 49655296132,
+   "workflow": "Recommendations browser QA",
+   "sha": "0c846a2925",
+   "created_at": "2026-12-15T21:46:06Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49655296026,
+   "workflow": "Assistant hardening QA",
+   "sha": "0c846a2925",
+   "created_at": "2026-12-15T21:46:06Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49618223901,
+   "workflow": "Recommendations browser QA",
+   "sha": "e71c2f8b98",
+   "created_at": "2026-12-15T18:42:44Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49603161213,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "957ead3ff6",
+   "created_at": "2026-12-15T17:30:19Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49603161170,
+   "workflow": "Recommendations browser QA",
+   "sha": "957ead3ff6",
+   "created_at": "2026-12-15T17:30:19Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49559343849,
+   "workflow": "Assistant hardening QA",
+   "sha": "595dc4e223",
+   "created_at": "2026-12-15T14:09:40Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49543694238,
+   "workflow": "Recommendations browser QA",
+   "sha": "096d0f6559",
+   "created_at": "2026-12-15T12:48:50Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49530145469,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "5dfee85c85",
+   "created_at": "2026-12-15T11:31:44Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49530145727,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "5dfee85c85",
+   "created_at": "2026-12-15T11:31:44Z",
+   "jobs_rojos": [
+    "reflow shard 1/4",
+    "reflow shard 3/4",
+    "reflow shard 2/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 49530145768,
+   "workflow": "Recommendations browser QA",
+   "sha": "5dfee85c85",
+   "created_at": "2026-12-15T11:31:44Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49505454711,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "a05e96fbf9",
+   "created_at": "2026-12-15T09:14:04Z",
+   "jobs_rojos": [
+    "reflow shard 2/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 49505454478,
+   "workflow": "Recommendations browser QA",
+   "sha": "a05e96fbf9",
+   "created_at": "2026-12-15T09:14:04Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49505454460,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "a05e96fbf9",
+   "created_at": "2026-12-15T09:14:04Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49481793408,
+   "workflow": "Recommendations browser QA",
+   "sha": "4956d06ecb",
+   "created_at": "2026-12-15T06:44:23Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49475825547,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "5c05db5839",
+   "created_at": "2026-12-15T06:02:03Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49475825424,
+   "workflow": "Recommendations browser QA",
+   "sha": "5c05db5839",
+   "created_at": "2026-12-15T06:02:03Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49451175060,
+   "workflow": "Assistant hardening QA",
+   "sha": "48d70c88d9",
+   "created_at": "2026-12-15T02:58:23Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49451174921,
+   "workflow": "Recommendations browser QA",
+   "sha": "48d70c88d9",
+   "created_at": "2026-12-15T02:58:23Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49451175049,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "48d70c88d9",
+   "created_at": "2026-12-15T02:58:23Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49442985170,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "ae2acbb72d",
+   "created_at": "2026-12-15T01:59:49Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49442985071,
+   "workflow": "Recommendations browser QA",
+   "sha": "ae2acbb72d",
+   "created_at": "2026-12-15T01:59:49Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49425355942,
+   "workflow": "Recommendations browser QA",
+   "sha": "8b3f7bff93",
+   "created_at": "2026-12-15T00:03:08Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49411225378,
+   "workflow": "Recommendations browser QA",
+   "sha": "f7233f0544",
+   "created_at": "2026-12-14T22:40:44Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49408817174,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "72fff169f4",
+   "created_at": "2026-12-14T22:27:47Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49398624316,
+   "workflow": "Accessibility regressions browser QA",
+   "sha": "fdb48ce8df",
+   "created_at": "2026-12-14T21:35:07Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49332154955,
+   "workflow": "Contratos en main tras fusionar",
+   "sha": "cf2f6c93ec",
+   "created_at": "2026-12-14T16:14:39Z",
+   "jobs_rojos": [
+    "Contratos en main (bash scripts/run-python-contracts.sh todos 2/2)"
+   ]
+  },
+  {
+   "id": 49331933042,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "b5610b80ac",
+   "created_at": "2026-12-14T16:13:39Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49277931490,
+   "workflow": "Contratos en main tras fusionar",
+   "sha": "7c81d4d235",
+   "created_at": "2026-12-14T11:40:46Z",
+   "jobs_rojos": [
+    "Contratos en main (bash scripts/run-python-contracts.sh todos 2/2)"
+   ]
+  },
+  {
+   "id": 49275307669,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "28b2904831",
+   "created_at": "2026-12-14T11:25:29Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49271805099,
+   "workflow": "Assistant hardening QA",
+   "sha": "ee33df8822",
+   "created_at": "2026-12-14T11:05:45Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49258506959,
+   "workflow": "Recommendations browser QA",
+   "sha": "9801a0ede5",
+   "created_at": "2026-12-14T09:50:39Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49246683301,
+   "workflow": "Recommendations browser QA",
+   "sha": "d509e08124",
+   "created_at": "2026-12-14T08:42:23Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49217145326,
+   "workflow": "Recommendations browser QA",
+   "sha": "c2b77c75eb",
+   "created_at": "2026-12-14T05:08:18Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49217145307,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "c2b77c75eb",
+   "created_at": "2026-12-14T05:08:18Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49195811764,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "a821a65669",
+   "created_at": "2026-12-14T02:03:37Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49195811512,
+   "workflow": "Recommendations browser QA",
+   "sha": "a821a65669",
+   "created_at": "2026-12-14T02:03:37Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49188318730,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "947e46505c",
+   "created_at": "2026-12-14T00:56:30Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49188318719,
+   "workflow": "Recommendations browser QA",
+   "sha": "947e46505c",
+   "created_at": "2026-12-14T00:56:30Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49184182091,
+   "workflow": "Recommendations browser QA",
+   "sha": "66a09f53ee",
+   "created_at": "2026-12-14T00:18:59Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49180480608,
+   "workflow": "Assistant hardening QA",
+   "sha": "0d68a0c1d9",
+   "created_at": "2026-12-13T23:43:46Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49168888145,
+   "workflow": "Recommendations browser QA",
+   "sha": "d6024c8080",
+   "created_at": "2026-12-13T21:53:32Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49168888044,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "d6024c8080",
+   "created_at": "2026-12-13T21:53:32Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49150314074,
+   "workflow": "Recommendations browser QA",
+   "sha": "553dcac799",
+   "created_at": "2026-12-13T18:59:56Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49150314116,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "553dcac799",
+   "created_at": "2026-12-13T18:59:56Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49145115324,
+   "workflow": "Recommendations browser QA",
+   "sha": "20eca652ca",
+   "created_at": "2026-12-13T18:10:36Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49140776801,
+   "workflow": "Assistant hardening QA",
+   "sha": "d4d3e42e6b",
+   "created_at": "2026-12-13T17:29:52Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 49136398187,
+   "workflow": "Recommendations browser QA",
+   "sha": "8bd188ac4c",
+   "created_at": "2026-12-13T16:48:35Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49126461801,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "ccf4437498",
+   "created_at": "2026-12-13T15:14:53Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49126461724,
+   "workflow": "Recommendations browser QA",
+   "sha": "ccf4437498",
+   "created_at": "2026-12-13T15:14:53Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49119984368,
+   "workflow": "Recommendations browser QA",
+   "sha": "7bfdcc66af",
+   "created_at": "2026-12-13T14:12:50Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49119984316,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "7bfdcc66af",
+   "created_at": "2026-12-13T14:12:50Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49111453926,
+   "workflow": "Recommendations browser QA",
+   "sha": "5eef641c3e",
+   "created_at": "2026-12-13T12:48:03Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49111453985,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "5eef641c3e",
+   "created_at": "2026-12-13T12:48:03Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49106257975,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "a7cff4d14c",
+   "created_at": "2026-12-13T11:53:30Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49106257901,
+   "workflow": "Recommendations browser QA",
+   "sha": "a7cff4d14c",
+   "created_at": "2026-12-13T11:53:30Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49102547247,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "c5ce640893",
+   "created_at": "2026-12-13T11:13:39Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49102547245,
+   "workflow": "Recommendations browser QA",
+   "sha": "c5ce640893",
+   "created_at": "2026-12-13T11:13:39Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49098524946,
+   "workflow": "Recommendations browser QA",
+   "sha": "17a38db53f",
+   "created_at": "2026-12-13T10:29:59Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49093054546,
+   "workflow": "Recommendations browser QA",
+   "sha": "9a87aceeb2",
+   "created_at": "2026-12-13T09:30:57Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49089006980,
+   "workflow": "Recommendations browser QA",
+   "sha": "40d245cf10",
+   "created_at": "2026-12-13T08:47:37Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49084885971,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "e8b571ff04",
+   "created_at": "2026-12-13T08:02:00Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49084885989,
+   "workflow": "Recommendations browser QA",
+   "sha": "e8b571ff04",
+   "created_at": "2026-12-13T08:02:00Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49081660167,
+   "workflow": "Recommendations browser QA",
+   "sha": "7985b2f864",
+   "created_at": "2026-12-13T07:24:55Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49080518182,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "e0610d9f07",
+   "created_at": "2026-12-13T07:11:41Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49075930443,
+   "workflow": "Recommendations browser QA",
+   "sha": "4fec35624e",
+   "created_at": "2026-12-13T06:18:04Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49075930453,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "4fec35624e",
+   "created_at": "2026-12-13T06:18:04Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49072955567,
+   "workflow": "Recommendations browser QA",
+   "sha": "567f7f9bd3",
+   "created_at": "2026-12-13T05:42:27Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49069493659,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "96685ce3fd",
+   "created_at": "2026-12-13T05:01:11Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49064626466,
+   "workflow": "Recommendations browser QA",
+   "sha": "38cdb94ac8",
+   "created_at": "2026-12-13T04:03:08Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49060433446,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "bad45b1c24",
+   "created_at": "2026-12-13T03:13:48Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49060433429,
+   "workflow": "Recommendations browser QA",
+   "sha": "bad45b1c24",
+   "created_at": "2026-12-13T03:13:48Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49054863652,
+   "workflow": "Recommendations browser QA",
+   "sha": "5c850781e6",
+   "created_at": "2026-12-13T02:09:36Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49053809972,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "65883e392c",
+   "created_at": "2026-12-13T01:57:34Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49048316062,
+   "workflow": "Recommendations browser QA",
+   "sha": "21180b6b4f",
+   "created_at": "2026-12-13T00:55:55Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49043131669,
+   "workflow": "Recommendations browser QA",
+   "sha": "2be9f25802",
+   "created_at": "2026-12-12T23:59:20Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49043131672,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "2be9f25802",
+   "created_at": "2026-12-12T23:59:20Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49036962764,
+   "workflow": "Recommendations browser QA",
+   "sha": "11e70ca244",
+   "created_at": "2026-12-12T22:53:53Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49030901977,
+   "workflow": "Recommendations browser QA",
+   "sha": "ce34231617",
+   "created_at": "2026-12-12T21:52:23Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49026986766,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "aac49918bc",
+   "created_at": "2026-12-12T21:13:28Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49026986688,
+   "workflow": "Recommendations browser QA",
+   "sha": "aac49918bc",
+   "created_at": "2026-12-12T21:13:28Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49017832440,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "08ae300ded",
+   "created_at": "2026-12-12T19:43:09Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49017832361,
+   "workflow": "Recommendations browser QA",
+   "sha": "08ae300ded",
+   "created_at": "2026-12-12T19:43:09Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49012690133,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "14691f1f89",
+   "created_at": "2026-12-12T18:53:03Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 49012690198,
+   "workflow": "Recommendations browser QA",
+   "sha": "14691f1f89",
+   "created_at": "2026-12-12T18:53:03Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 49008189783,
+   "workflow": "Recommendations browser QA",
+   "sha": "de98c3525c",
+   "created_at": "2026-12-12T18:09:42Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48998075837,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "00b41e38b5",
+   "created_at": "2026-12-12T16:31:39Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48998075924,
+   "workflow": "Recommendations browser QA",
+   "sha": "00b41e38b5",
+   "created_at": "2026-12-12T16:31:39Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48989500580,
+   "workflow": "Recommendations browser QA",
+   "sha": "2aa4c35c62",
+   "created_at": "2026-12-12T15:07:45Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48978796704,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "584b63cc06",
+   "created_at": "2026-12-12T13:17:10Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48978796753,
+   "workflow": "Recommendations browser QA",
+   "sha": "584b63cc06",
+   "created_at": "2026-12-12T13:17:10Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48972158923,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "9d3c3f382b",
+   "created_at": "2026-12-12T12:05:51Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48972158881,
+   "workflow": "Recommendations browser QA",
+   "sha": "9d3c3f382b",
+   "created_at": "2026-12-12T12:05:51Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48964744741,
+   "workflow": "Recommendations browser QA",
+   "sha": "06a82f7ca8",
+   "created_at": "2026-12-12T10:44:14Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48964744765,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "06a82f7ca8",
+   "created_at": "2026-12-12T10:44:14Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48961466657,
+   "workflow": "Recommendations browser QA",
+   "sha": "91dc0b8a16",
+   "created_at": "2026-12-12T10:08:15Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48957375200,
+   "workflow": "Recommendations browser QA",
+   "sha": "154d912c17",
+   "created_at": "2026-12-12T09:23:14Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48944065507,
+   "workflow": "Navigation round trips (advisory)",
+   "sha": "bb34b7708c",
+   "created_at": "2026-12-12T06:54:27Z",
+   "jobs_rojos": [
+    "Navigation history journeys (advisory)"
+   ]
+  },
+  {
+   "id": 48936090585,
+   "workflow": "Recommendations browser QA",
+   "sha": "3c5aaafc48",
+   "created_at": "2026-12-12T05:25:08Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48932280665,
+   "workflow": "Recommendations browser QA",
+   "sha": "bb963e884b",
+   "created_at": "2026-12-12T04:43:21Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48932280676,
+   "workflow": "Navigation round trips (advisory)",
+   "sha": "bb963e884b",
+   "created_at": "2026-12-12T04:43:21Z",
+   "jobs_rojos": [
+    "Navigation history journeys (advisory)"
+   ]
+  },
+  {
+   "id": 48932280734,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "bb963e884b",
+   "created_at": "2026-12-12T04:43:21Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48929107184,
+   "workflow": "Recommendations browser QA",
+   "sha": "c9ed130c52",
+   "created_at": "2026-12-12T04:09:13Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48929107342,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "c9ed130c52",
+   "created_at": "2026-12-12T04:09:13Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48920739639,
+   "workflow": "Recommendations browser QA",
+   "sha": "b428618315",
+   "created_at": "2026-12-12T02:41:54Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48911207360,
+   "workflow": "Recommendations browser QA",
+   "sha": "089f272036",
+   "created_at": "2026-12-12T01:12:13Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48890786350,
+   "workflow": "Recommendations browser QA",
+   "sha": "32d3667f44",
+   "created_at": "2026-12-11T22:38:02Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48783197893,
+   "workflow": "Recommendations browser QA",
+   "sha": "53bb589cd4",
+   "created_at": "2026-12-11T12:31:42Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48758743844,
+   "workflow": "Content parity — Libros + Manecillas",
+   "sha": "c70be85306",
+   "created_at": "2026-12-11T09:55:43Z",
+   "jobs_rojos": [
+    "content-parity"
+   ]
+  },
+  {
+   "id": 48758743909,
+   "workflow": "Recommendations browser QA",
+   "sha": "c70be85306",
+   "created_at": "2026-12-11T09:55:43Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48758744097,
+   "workflow": "Post-deploy deep audit",
+   "sha": "c70be85306",
+   "created_at": "2026-12-11T09:55:43Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 48740647786,
+   "workflow": "Content parity — Libros + Manecillas",
+   "sha": "ca0f98908b",
+   "created_at": "2026-12-11T07:57:54Z",
+   "jobs_rojos": [
+    "content-parity"
+   ]
+  },
+  {
+   "id": 48740648476,
+   "workflow": "Check external links",
+   "sha": "ca0f98908b",
+   "created_at": "2026-12-11T07:57:54Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 48740648456,
+   "workflow": "Post-deploy deep audit",
+   "sha": "ca0f98908b",
+   "created_at": "2026-12-11T07:57:54Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 48729089581,
+   "workflow": "Recommendations browser QA",
+   "sha": "e887da6aff",
+   "created_at": "2026-12-11T06:32:17Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48729089584,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "e887da6aff",
+   "created_at": "2026-12-11T06:32:17Z",
+   "jobs_rojos": [
+    "reflow shard 3/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 48725908365,
+   "workflow": "Navigation round trips (advisory)",
+   "sha": "aa9979159d",
+   "created_at": "2026-12-11T06:08:06Z",
+   "jobs_rojos": [
+    "Navigation history journeys (advisory)"
+   ]
+  },
+  {
+   "id": 48725908393,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "aa9979159d",
+   "created_at": "2026-12-11T06:08:06Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48725908446,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "aa9979159d",
+   "created_at": "2026-12-11T06:08:06Z",
+   "jobs_rojos": [
+    "reflow shard 3/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 48724592789,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "937b1517a0",
+   "created_at": "2026-12-11T05:57:46Z",
+   "jobs_rojos": [
+    "reflow shard 2/4",
+    "reflow shard 0/4",
+    "reflow shard 3/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 48724592614,
+   "workflow": "Post-deploy deep audit",
+   "sha": "937b1517a0",
+   "created_at": "2026-12-11T05:57:46Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 48716015515,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "b312088b6c",
+   "created_at": "2026-12-11T04:48:48Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48716015517,
+   "workflow": "Post-deploy deep audit",
+   "sha": "b312088b6c",
+   "created_at": "2026-12-11T04:48:48Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 48716015259,
+   "workflow": "Recommendations browser QA",
+   "sha": "b312088b6c",
+   "created_at": "2026-12-11T04:48:48Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48706599028,
+   "workflow": "Post-deploy deep audit",
+   "sha": "70fd6dd1c5",
+   "created_at": "2026-12-11T03:32:52Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 48706598998,
+   "workflow": "Navigation round trips (advisory)",
+   "sha": "70fd6dd1c5",
+   "created_at": "2026-12-11T03:32:52Z",
+   "jobs_rojos": [
+    "Navigation history journeys (advisory)"
+   ]
+  },
+  {
+   "id": 48706598919,
+   "workflow": "Recommendations browser QA",
+   "sha": "70fd6dd1c5",
+   "created_at": "2026-12-11T03:32:52Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48706599026,
+   "workflow": "Accessibility regressions browser QA",
+   "sha": "70fd6dd1c5",
+   "created_at": "2026-12-11T03:32:52Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 48706598658,
+   "workflow": "Explore territories QA",
+   "sha": "70fd6dd1c5",
+   "created_at": "2026-12-11T03:32:51Z",
+   "jobs_rojos": [
+    "territories-qa"
+   ]
+  },
+  {
+   "id": 48697311670,
+   "workflow": "Post-deploy deep audit",
+   "sha": "d9ee51ec8c",
+   "created_at": "2026-12-11T02:20:16Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 48697311874,
+   "workflow": "Recommendations browser QA",
+   "sha": "d9ee51ec8c",
+   "created_at": "2026-12-11T02:20:16Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48697311485,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "d9ee51ec8c",
+   "created_at": "2026-12-11T02:20:16Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48668355280,
+   "workflow": "Navigation round trips (advisory)",
+   "sha": "a53dc28102",
+   "created_at": "2026-12-10T23:01:53Z",
+   "jobs_rojos": [
+    "Navigation history journeys (advisory)"
+   ]
+  },
+  {
+   "id": 48668355443,
+   "workflow": "Content parity — Libros + Manecillas",
+   "sha": "a53dc28102",
+   "created_at": "2026-12-10T23:01:53Z",
+   "jobs_rojos": [
+    "content-parity"
+   ]
+  },
+  {
+   "id": 48668355358,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "a53dc28102",
+   "created_at": "2026-12-10T23:01:53Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48668355487,
+   "workflow": "Recommendations browser QA",
+   "sha": "a53dc28102",
+   "created_at": "2026-12-10T23:01:53Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48668355439,
+   "workflow": "QA de la carcasa pública",
+   "sha": "a53dc28102",
+   "created_at": "2026-12-10T23:01:53Z",
+   "jobs_rojos": [
+    "Carcasa pública (analítica, CSP, alcance del runtime)"
+   ]
+  },
+  {
+   "id": 48668355408,
+   "workflow": "Post-deploy deep audit",
+   "sha": "a53dc28102",
+   "created_at": "2026-12-10T23:01:53Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 48660343890,
+   "workflow": "Recommendations browser QA",
+   "sha": "22811c655f",
+   "created_at": "2026-12-10T22:15:06Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48660343938,
+   "workflow": "Post-deploy deep audit",
+   "sha": "22811c655f",
+   "created_at": "2026-12-10T22:15:06Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 48634953400,
+   "workflow": "QA de la carcasa pública",
+   "sha": "3c049152d6",
+   "created_at": "2026-12-10T20:01:06Z",
+   "jobs_rojos": [
+    "Carcasa pública (analítica, CSP, alcance del runtime)"
+   ]
+  },
+  {
+   "id": 48634953542,
+   "workflow": "Recommendations browser QA",
+   "sha": "3c049152d6",
+   "created_at": "2026-12-10T20:01:06Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48627725141,
+   "workflow": "Image format ladder QA",
+   "sha": "1611963bca",
+   "created_at": "2026-12-10T19:24:22Z",
+   "jobs_rojos": [
+    "ladder-qa"
+   ]
+  },
+  {
+   "id": 48627724906,
+   "workflow": "Recommendations browser QA",
+   "sha": "1611963bca",
+   "created_at": "2026-12-10T19:24:22Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48627725478,
+   "workflow": "Explore territories QA",
+   "sha": "1611963bca",
+   "created_at": "2026-12-10T19:24:22Z",
+   "jobs_rojos": [
+    "territories-qa"
+   ]
+  },
+  {
+   "id": 48627724888,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "1611963bca",
+   "created_at": "2026-12-10T19:24:22Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 48627725515,
+   "workflow": "Manecillas buy CTA QA",
+   "sha": "1611963bca",
+   "created_at": "2026-12-10T19:24:22Z",
+   "jobs_rojos": [
+    "buy-cta-qa"
+   ]
+  },
+  {
+   "id": 48627724847,
+   "workflow": "Navigation round trips (advisory)",
+   "sha": "1611963bca",
+   "created_at": "2026-12-10T19:24:22Z",
+   "jobs_rojos": [
+    "Navigation history journeys (advisory)"
+   ]
+  },
+  {
+   "id": 48618227332,
+   "workflow": "Recommendations browser QA",
+   "sha": "44c70b4834",
+   "created_at": "2026-12-10T18:36:42Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48577575243,
+   "workflow": "Recommendations browser QA",
+   "sha": "04d4edd1bd",
+   "created_at": "2026-12-10T15:13:35Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48543957614,
+   "workflow": "Recommendations browser QA",
+   "sha": "68ea9fc987",
+   "created_at": "2026-12-10T12:16:59Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48479612642,
+   "workflow": "Recommendations browser QA",
+   "sha": "78b3e667c4",
+   "created_at": "2026-12-10T05:26:57Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48449558366,
+   "workflow": "Navigation round trips (advisory)",
+   "sha": "e22bf11e86",
+   "created_at": "2026-12-10T01:34:46Z",
+   "jobs_rojos": [
+    "Navigation history journeys (advisory)"
+   ]
+  },
+  {
+   "id": 48449558221,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "e22bf11e86",
+   "created_at": "2026-12-10T01:34:46Z",
+   "jobs_rojos": [
+    "reflow shard 2/4",
+    "reflow shard 1/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 48449558312,
+   "workflow": "Editoriales browser QA",
+   "sha": "e22bf11e86",
+   "created_at": "2026-12-10T01:34:46Z",
+   "jobs_rojos": [
+    "browser-qa"
+   ]
+  },
+  {
+   "id": 48449558332,
+   "workflow": "Recommendations browser QA",
+   "sha": "e22bf11e86",
+   "created_at": "2026-12-10T01:34:46Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48447034759,
+   "workflow": "Refresh radar clock outputs",
+   "sha": "162150157f",
+   "created_at": "2026-12-10T01:16:47Z",
+   "jobs_rojos": [
+    "refresh"
+   ]
+  },
+  {
+   "id": 48352540646,
+   "workflow": "Recommendations browser QA",
+   "sha": "354bcdbdff",
+   "created_at": "2026-12-09T16:42:59Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48297406787,
+   "workflow": "Recommendations browser QA",
+   "sha": "d0553fdb6b",
+   "created_at": "2026-12-09T12:02:01Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48287177216,
+   "workflow": "Recommendations browser QA",
+   "sha": "fec9163e7f",
+   "created_at": "2026-12-09T11:01:49Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48246396325,
+   "workflow": "Recommendations browser QA",
+   "sha": "3f5ee9e988",
+   "created_at": "2026-12-09T06:46:21Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48227480563,
+   "workflow": "Recommendations browser QA",
+   "sha": "c14807a794",
+   "created_at": "2026-12-09T04:18:31Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48217762553,
+   "workflow": "Recommendations browser QA",
+   "sha": "f59c2bed38",
+   "created_at": "2026-12-09T03:02:12Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48209812011,
+   "workflow": "Recommendations browser QA",
+   "sha": "322200ffff",
+   "created_at": "2026-12-09T02:02:37Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 48026264158,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "20eb7e3810",
+   "created_at": "2026-12-08T09:08:02Z",
+   "jobs_rojos": [
+    "reflow shard 0/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 47999874930,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "6f2a8269a0",
+   "created_at": "2026-12-08T06:09:22Z",
+   "jobs_rojos": [
+    "reflow shard 0/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 47980925287,
+   "workflow": "Recommendations browser QA",
+   "sha": "4d91fee4a2",
+   "created_at": "2026-12-08T03:42:38Z",
+   "jobs_rojos": [
+    "recommendations"
+   ]
+  },
+  {
+   "id": 47951097377,
+   "workflow": "Navigation round trips (advisory)",
+   "sha": "17394382e3",
+   "created_at": "2026-12-08T00:09:10Z",
+   "jobs_rojos": [
+    "Navigation history journeys (advisory)"
+   ]
+  },
+  {
+   "id": 47933847895,
+   "workflow": "Navigation round trips (advisory)",
+   "sha": "2c5bb13dde",
+   "created_at": "2026-12-07T22:25:11Z",
+   "jobs_rojos": [
+    "Navigation history journeys (advisory)"
+   ]
+  },
+  {
+   "id": 47789052961,
+   "workflow": "Accessibility baseline (Pa11y)",
+   "sha": "e1ed516d03",
+   "created_at": "2026-12-07T09:21:04Z",
+   "jobs_rojos": [
+    "pa11y shard 0/4",
+    "pa11y-baseline"
+   ]
+  },
+  {
+   "id": 47710402751,
+   "workflow": "Deploy Pages",
+   "sha": "4ef5957f77",
+   "created_at": "2026-12-06T22:29:31Z",
+   "jobs_rojos": [
+    "deploy"
+   ]
+  },
+  {
+   "id": 47706562257,
+   "workflow": "Deploy Pages",
+   "sha": "e93e0b6e7b",
+   "created_at": "2026-12-06T21:52:26Z",
+   "jobs_rojos": [
+    "deploy"
+   ]
+  },
+  {
+   "id": 47703836878,
+   "workflow": "Deploy Pages",
+   "sha": "fee96736d6",
+   "created_at": "2026-12-06T21:25:43Z",
+   "jobs_rojos": [
+    "deploy"
+   ]
+  },
+  {
+   "id": 47615966566,
+   "workflow": "Contratos en main tras fusionar",
+   "sha": "d3e58770d8",
+   "created_at": "2026-12-06T06:03:00Z",
+   "jobs_rojos": [
+    "Contratos en main (bash scripts/run-python-contracts.sh todos 1/2)"
+   ]
+  },
+  {
+   "id": 47580539511,
+   "workflow": "Contratos en main tras fusionar",
+   "sha": "f3330ba3f0",
+   "created_at": "2026-12-05T23:05:52Z",
+   "jobs_rojos": [
+    "Contratos en main (bash scripts/run-python-contracts.sh todos 1/2)"
+   ]
+  },
+  {
+   "id": 47573734311,
+   "workflow": "Contratos en main tras fusionar",
+   "sha": "abbed909de",
+   "created_at": "2026-12-05T21:53:35Z",
+   "jobs_rojos": [
+    "Contratos en main (bash scripts/run-python-contracts.sh todos 1/2)"
+   ]
+  },
+  {
+   "id": 47535229462,
+   "workflow": "Contratos en main tras fusionar",
+   "sha": "182bdb215f",
+   "created_at": "2026-12-05T15:16:19Z",
+   "jobs_rojos": [
+    "Contratos en main (bash scripts/run-python-contracts.sh subrayado)"
+   ]
+  },
+  {
+   "id": 47531129212,
+   "workflow": "Deploy Pages",
+   "sha": "fa4c5a4912",
+   "created_at": "2026-12-05T14:32:41Z",
+   "jobs_rojos": [
+    "deploy"
+   ]
+  },
+  {
+   "id": 47498860104,
+   "workflow": "Check external links",
+   "sha": "a26673f580",
+   "created_at": "2026-12-05T08:23:38Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 47495177596,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "4055159e20",
+   "created_at": "2026-12-05T07:39:54Z",
+   "jobs_rojos": [
+    "reflow shard 0/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 47486095249,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "ee0d0b7622",
+   "created_at": "2026-12-05T05:53:21Z",
+   "jobs_rojos": [
+    "reflow shard 0/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 47481560428,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "c2135696a7",
+   "created_at": "2026-12-05T05:00:30Z",
+   "jobs_rojos": [
+    "reflow shard 0/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 47474571161,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "e66c296f51",
+   "created_at": "2026-12-05T03:40:44Z",
+   "jobs_rojos": [
+    "reflow shard 0/4",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 47400922805,
+   "workflow": "Post-deploy deep audit",
+   "sha": "1e935a4c2a",
+   "created_at": "2026-12-04T18:44:29Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 47345673746,
+   "workflow": "Bypass usado",
+   "sha": "d39e87c3c6",
+   "created_at": "2026-12-04T13:38:00Z",
+   "jobs_rojos": [
+    "comprobar"
+   ]
+  },
+  {
+   "id": 47345671559,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "d39e87c3c6",
+   "created_at": "2026-12-04T13:37:59Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47345669666,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "d39e87c3c6",
+   "created_at": "2026-12-04T13:37:58Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47345667229,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "d39e87c3c6",
+   "created_at": "2026-12-04T13:37:57Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47329734505,
+   "workflow": "Bypass usado",
+   "sha": "27de7dbafe",
+   "created_at": "2026-12-04T11:56:54Z",
+   "jobs_rojos": [
+    "comprobar"
+   ]
+  },
+  {
+   "id": 47329727085,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "27de7dbafe",
+   "created_at": "2026-12-04T11:56:51Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47329725205,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "27de7dbafe",
+   "created_at": "2026-12-04T11:56:50Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47329723717,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "27de7dbafe",
+   "created_at": "2026-12-04T11:56:49Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47307990617,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "8da0339eca",
+   "created_at": "2026-12-04T09:35:46Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47307988784,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "8da0339eca",
+   "created_at": "2026-12-04T09:35:45Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47307986891,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "8da0339eca",
+   "created_at": "2026-12-04T09:35:44Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47286286229,
+   "workflow": "Contratos en main tras fusionar",
+   "sha": "4a38ccf5c7",
+   "created_at": "2026-12-04T07:04:34Z",
+   "jobs_rojos": [
+    "Contratos en main (bash scripts/run-python-contracts.sh subrayado)"
+   ]
+  },
+  {
+   "id": 47286286062,
+   "workflow": "Catalogue failure resilience (advisory)",
+   "sha": "4a38ccf5c7",
+   "created_at": "2026-12-04T07:04:34Z",
+   "jobs_rojos": [
+    "Catalogue controlled failures (advisory)"
+   ]
+  },
+  {
+   "id": 47286284335,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "4a38ccf5c7",
+   "created_at": "2026-12-04T07:04:33Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47286282877,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "4a38ccf5c7",
+   "created_at": "2026-12-04T07:04:32Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47286281102,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "4a38ccf5c7",
+   "created_at": "2026-12-04T07:04:31Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47282320410,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "3ac2f70f99",
+   "created_at": "2026-12-04T06:34:02Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47282317836,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "3ac2f70f99",
+   "created_at": "2026-12-04T06:34:01Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47282319076,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "3ac2f70f99",
+   "created_at": "2026-12-04T06:34:01Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47281391658,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "275ffb1638",
+   "created_at": "2026-12-04T06:26:55Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47281390207,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "275ffb1638",
+   "created_at": "2026-12-04T06:26:55Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47281388827,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "275ffb1638",
+   "created_at": "2026-12-04T06:26:54Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47275040713,
+   "workflow": "Contratos en main tras fusionar",
+   "sha": "aa758e0e55",
+   "created_at": "2026-12-04T05:35:54Z",
+   "jobs_rojos": [
+    "Contratos en main (bash scripts/run-python-contracts.sh subrayado)",
+    "Contratos en main (bash scripts/run-python-contracts.sh guion)"
+   ]
+  },
+  {
+   "id": 47275039018,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "aa758e0e55",
+   "created_at": "2026-12-04T05:35:53Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47275037407,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "aa758e0e55",
+   "created_at": "2026-12-04T05:35:52Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47275036055,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "aa758e0e55",
+   "created_at": "2026-12-04T05:35:51Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47223249109,
+   "workflow": "Contratos en main tras fusionar",
+   "sha": "275ffb1638",
+   "created_at": "2026-12-03T23:00:44Z",
+   "jobs_rojos": [
+    "Contratos en main (bash scripts/run-python-contracts.sh guion)"
+   ]
+  },
+  {
+   "id": 47223243709,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "275ffb1638",
+   "created_at": "2026-12-03T23:00:43Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47223246179,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "275ffb1638",
+   "created_at": "2026-12-03T23:00:43Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47223241567,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "275ffb1638",
+   "created_at": "2026-12-03T23:00:42Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47212561544,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "d5020d0f84",
+   "created_at": "2026-12-03T21:59:30Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47212559584,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "d5020d0f84",
+   "created_at": "2026-12-03T21:59:29Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47212557618,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "d5020d0f84",
+   "created_at": "2026-12-03T21:59:29Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47210595996,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "a7c2581664",
+   "created_at": "2026-12-03T21:48:28Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47210598451,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "a7c2581664",
+   "created_at": "2026-12-03T21:48:28Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47210594079,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "a7c2581664",
+   "created_at": "2026-12-03T21:48:27Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47209841393,
+   "workflow": ".github/workflows/npm-supply-chain-watch.yml",
+   "sha": "7d1d9b173d",
+   "created_at": "2026-12-03T21:44:21Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47209839475,
+   "workflow": ".github/workflows/live-production-pwa-qa.yml",
+   "sha": "7d1d9b173d",
+   "created_at": "2026-12-03T21:44:20Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47209837176,
+   "workflow": ".github/workflows/staging-smoke-test.yml",
+   "sha": "7d1d9b173d",
+   "created_at": "2026-12-03T21:44:19Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 47113427615,
+   "workflow": "Post-deploy deep audit",
+   "sha": "38ce21fae0",
+   "created_at": "2026-12-03T13:13:20Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 47053434185,
+   "workflow": "Post-deploy deep audit",
+   "sha": "71bf7a6d97",
+   "created_at": "2026-12-03T06:52:51Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 46921938074,
+   "workflow": "Post-deploy deep audit",
+   "sha": "c2e1125930",
+   "created_at": "2026-12-02T16:03:33Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 46203720795,
+   "workflow": "Bypass usado",
+   "sha": "98c04b355d",
+   "created_at": "2026-11-28T23:53:06Z",
+   "jobs_rojos": [
+    "comprobar"
+   ]
+  },
+  {
+   "id": 46142617290,
+   "workflow": "Post-deploy deep audit",
+   "sha": "5c254c287f",
+   "created_at": "2026-11-28T12:01:32Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 45558616426,
+   "workflow": "Post-deploy deep audit",
+   "sha": "b29f627c7c",
+   "created_at": "2026-11-25T06:10:13Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 45290192042,
+   "workflow": "Post-deploy deep audit",
+   "sha": "b709503d55",
+   "created_at": "2026-11-23T23:35:51Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 45069847416,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "c16f9cd3c6",
+   "created_at": "2026-11-22T21:02:58Z",
+   "jobs_rojos": []
+  },
+  {
+   "id": 44559933665,
+   "workflow": "Check external links",
+   "sha": "38fb3797aa",
+   "created_at": "2026-11-19T15:53:44Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 44541048766,
+   "workflow": "Refresh radar clock outputs",
+   "sha": "2822ea9d8a",
+   "created_at": "2026-11-19T14:11:23Z",
+   "jobs_rojos": [
+    "refresh"
+   ]
+  },
+  {
+   "id": 44512279936,
+   "workflow": "Professional resources QA",
+   "sha": "e7bfd33252",
+   "created_at": "2026-11-19T11:09:41Z",
+   "jobs_rojos": [
+    "data-and-browser"
+   ]
+  },
+  {
+   "id": 44381970205,
+   "workflow": "Check external links",
+   "sha": "0a11d12311",
+   "created_at": "2026-11-18T19:35:19Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 44287683234,
+   "workflow": "Check external links",
+   "sha": "bb141e3d5f",
+   "created_at": "2026-11-18T10:40:53Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 44251443548,
+   "workflow": "Check external links",
+   "sha": "0a1dfb488e",
+   "created_at": "2026-11-18T06:27:18Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 43979995956,
+   "workflow": "Professional resources QA",
+   "sha": "b0ac49fdea",
+   "created_at": "2026-11-16T23:31:21Z",
+   "jobs_rojos": [
+    "data-and-browser"
+   ]
+  },
+  {
+   "id": 43978415175,
+   "workflow": "Post-deploy deep audit",
+   "sha": "61ea05b522",
+   "created_at": "2026-11-16T23:20:25Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 43976510961,
+   "workflow": "Post-deploy deep audit",
+   "sha": "0f294f24cd",
+   "created_at": "2026-11-16T23:07:50Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 42778651957,
+   "workflow": "Deploy Pages",
+   "sha": "6345b49eda",
+   "created_at": "2026-11-10T07:55:02Z",
+   "jobs_rojos": [
+    "deploy"
+   ]
+  },
+  {
+   "id": 42682491181,
+   "workflow": "Deploy Pages",
+   "sha": "b0c25919a2",
+   "created_at": "2026-11-09T19:21:04Z",
+   "jobs_rojos": [
+    "deploy"
+   ]
+  },
+  {
+   "id": 42485701476,
+   "workflow": "Check external links",
+   "sha": "79ce0e41e8",
+   "created_at": "2026-11-08T13:35:34Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 42470798772,
+   "workflow": "Check external links",
+   "sha": "1595c4f09e",
+   "created_at": "2026-11-08T10:17:34Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 42408227884,
+   "workflow": "Check external links",
+   "sha": "df1496f723",
+   "created_at": "2026-11-07T19:51:32Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 42377564329,
+   "workflow": "Check external links",
+   "sha": "2b427c09de",
+   "created_at": "2026-11-07T13:34:12Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 42371819798,
+   "workflow": "Check external links",
+   "sha": "442179699c",
+   "created_at": "2026-11-07T12:17:33Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 42333308379,
+   "workflow": "Check external links",
+   "sha": "8c7c7b8db7",
+   "created_at": "2026-11-07T03:17:16Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 42250565458,
+   "workflow": "Deploy Pages",
+   "sha": "9a03308c38",
+   "created_at": "2026-11-06T16:14:52Z",
+   "jobs_rojos": [
+    "deploy"
+   ]
+  },
+  {
+   "id": 41993449223,
+   "workflow": "Check external links",
+   "sha": "f192a4fa77",
+   "created_at": "2026-11-05T08:18:30Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 41857225503,
+   "workflow": "Check external links",
+   "sha": "28138cb844",
+   "created_at": "2026-11-04T15:23:27Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 41786555152,
+   "workflow": "Check external links",
+   "sha": "58e8eff60c",
+   "created_at": "2026-11-04T06:35:37Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 41742275005,
+   "workflow": "Refresh radar clock outputs",
+   "sha": "4a1a57a55f",
+   "created_at": "2026-11-03T23:50:26Z",
+   "jobs_rojos": [
+    "refresh"
+   ]
+  },
+  {
+   "id": 41742274658,
+   "workflow": "Post-deploy deep audit",
+   "sha": "4a1a57a55f",
+   "created_at": "2026-11-03T23:50:25Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 41742274637,
+   "workflow": "Professional resources QA",
+   "sha": "4a1a57a55f",
+   "created_at": "2026-11-03T23:50:25Z",
+   "jobs_rojos": [
+    "data-and-browser"
+   ]
+  },
+  {
+   "id": 41473402835,
+   "workflow": "Deploy Pages",
+   "sha": "63947fab55",
+   "created_at": "2026-11-02T15:37:23Z",
+   "jobs_rojos": [
+    "deploy"
+   ]
+  },
+  {
+   "id": 41466155651,
+   "workflow": "Sitewide Reflow QA",
+   "sha": "bfa168b69e",
+   "created_at": "2026-11-02T14:52:55Z",
+   "jobs_rojos": [
+    "reflow shard 0/8",
+    "reflow-sitewide"
+   ]
+  },
+  {
+   "id": 41455989748,
+   "workflow": "Check external links",
+   "sha": "c67b1109da",
+   "created_at": "2026-11-02T13:47:15Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 41248718677,
+   "workflow": "Check external links",
+   "sha": "a18cb63edf",
+   "created_at": "2026-10-31T22:33:28Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 41142426689,
+   "workflow": "Post-deploy deep audit",
+   "sha": "9b09888977",
+   "created_at": "2026-10-30T23:06:38Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 41116108737,
+   "workflow": "Check external links",
+   "sha": "0eaa46b96c",
+   "created_at": "2026-10-30T19:32:42Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 41112835243,
+   "workflow": "Check external links",
+   "sha": "75fb3c9582",
+   "created_at": "2026-10-30T19:08:59Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 41067824212,
+   "workflow": "Check external links",
+   "sha": "f4a2ea43f3",
+   "created_at": "2026-10-30T13:59:08Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 40785989303,
+   "workflow": "Check external links",
+   "sha": "3689c513de",
+   "created_at": "2026-10-28T23:14:57Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 40711896934,
+   "workflow": "Check external links",
+   "sha": "3dfc3ae02d",
+   "created_at": "2026-10-28T15:02:22Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 40608555506,
+   "workflow": "Check external links",
+   "sha": "694c0186e2",
+   "created_at": "2026-10-28T00:24:25Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 40589952313,
+   "workflow": "Check external links",
+   "sha": "c4ba369e2a",
+   "created_at": "2026-10-27T21:49:30Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 40506022157,
+   "workflow": "Check external links",
+   "sha": "4ca6a77117",
+   "created_at": "2026-10-27T12:43:30Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 40404339270,
+   "workflow": "Check external links",
+   "sha": "7e00778c49",
+   "created_at": "2026-10-26T21:26:16Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 40202448537,
+   "workflow": "Check external links",
+   "sha": "4fa5fd6832",
+   "created_at": "2026-10-25T14:29:08Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 39906391303,
+   "workflow": "Post-deploy deep audit",
+   "sha": "644e022c05",
+   "created_at": "2026-10-23T05:33:12Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 39906355643,
+   "workflow": "Post-deploy deep audit",
+   "sha": "40311eaae5",
+   "created_at": "2026-10-23T05:32:49Z",
+   "jobs_rojos": [
+    "static-regression"
+   ]
+  },
+  {
+   "id": 39906298440,
+   "workflow": "Professional resources QA",
+   "sha": "27558229de",
+   "created_at": "2026-10-23T05:32:11Z",
+   "jobs_rojos": [
+    "data-and-browser"
+   ]
+  },
+  {
+   "id": 39752861645,
+   "workflow": "Check external links",
+   "sha": "72ab6be7b8",
+   "created_at": "2026-10-22T09:06:35Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  },
+  {
+   "id": 39482366460,
+   "workflow": "Check external links",
+   "sha": "c3c98a74e7",
+   "created_at": "2026-10-20T19:18:44Z",
+   "jobs_rojos": [
+    "check-links"
+   ]
+  }
+ ],
+ "checks_sin_valor": []
+}

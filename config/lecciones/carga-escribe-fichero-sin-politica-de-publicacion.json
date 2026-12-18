@@ -1,0 +1,9 @@
+{
+  "id": "carga-escribe-fichero-sin-politica-de-publicacion",
+  "clase": "carga",
+  "invariante": "Todo fichero data/*.json que escribe un módulo de la carga nocturna lo admite publish-reading-refresh.allowed_path (y ci_content_lane.CONTENT_GLOBS), o figura en NO_SE_PUBLICAN con motivo. #2263 añadió data/reading-reglas-por-reparar.json sin política y la carga 49306223561 cayó al ensamblar la PR (14/12).",
+  "control": [
+    "tests/test_carga_escribe_solo_lo_publicable.py"
+  ],
+  "estado": "automatica"
+}

@@ -7,14 +7,12 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const BASE = BASES[process.argv[2] || 'publicada'];
 if (!BASE) throw new Error(`base desconocida: usa ${Object.keys(BASES).join(' o ')}`);
-const NOMBRE = path.basename(process.argv[3] || 'buscador-resultado.json');
-if (['', '.', '..'].includes(NOMBRE)) throw new Error('nombre de salida no válido');
-fs.mkdirSync('qa-artifacts', { recursive: true });
-const OUT = path.join('qa-artifacts', NOMBRE);
+const OUT = rutaInforme(process.argv[3], 'buscador-resultado.json');
 const norm = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9ñ]+/g, ' ').trim();
 
 const dir = 'data/reading-catalogue/libros';

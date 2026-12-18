@@ -1,0 +1,62 @@
+{
+  "_doc": "Única fuente de qué corre en la PR y qué corre tras fusionar (ADR 0009). tests/test_ci_arquitectura.py la compara con el ruleset (config/ruleset-esperado.json) y con los disparadores de los workflows. Cambiar un check de sitio = cambiar este fichero.",
+  "pr": {
+    "_doc": "Contextos obligatorios de la PR: solo lo que caza fallos reales (scripts/ci_valor_checks.py) y cuesta poco.",
+    "requeridos": [
+      "Compare against committed baselines",
+      "Marcadores de salto de CI",
+      "Required merge gate",
+      "content-indexes (catalogo)",
+      "content-indexes (general)",
+      "content-indexes (paginas)",
+      "public-artifact-contract"
+    ],
+    "workflows": [
+      "content-index-check.yml",
+      "pr-marcadores.yml",
+      "required-merge-gate.yml",
+      "visual-regression-qa.yml"
+    ],
+    "suites_ci_plan": ["visual", "indices"],
+    "presupuesto_jobs": 19,
+    "puerta": {
+      "_doc": "required-merge-gate.yml (17/12, .ci/puerta-jobs-cortos-2026-12-17.md): cada nivel de jobs en serie vuelve a la cola de runners (causa nº 1 de #2418). Tope de jobs y de niveles, y p50 de cada job medido con scripts/puerta_jobs.py (runs de PR en verde). Un job de menos de corto_s lleva un comentario `# corto: <motivo>` encima: si no aporta paralelismo, va dentro del job que lo precede. `estimado` = suma de los jobs fusionados hasta tener medida.",
+      "tope_jobs": 11,
+      "tope_niveles": 4,
+      "corto_s": 90,
+      "p50_s": {
+        "construir": {"s": 80, "estimado": "previa 6 + orden 25 + construir 49 (150 runs, 17/12)"},
+        "contratos-1": {"s": 853},
+        "contratos-2": {"s": 858},
+        "contratos-3": {"s": 790},
+        "comprobaciones": {"s": 586},
+        "evidencia-2": {"s": 325},
+        "evidencia-3": {"s": 421, "estimado": "evidencia 415 + sonar 6 (150 runs, 17/12)"},
+        "public-artifact-contract": {"s": 320},
+        "catalogo-humo": {"s": 275},
+        "required-merge-gate": {"s": 3},
+        "disparar-controlador": {"s": 4}
+      }
+    }
+  },
+  "postmerge": {
+    "_doc": "QA pesada: en main (push, coalescente: un run activo y como mucho uno pendiente, el último commit) y de noche. Un rojo en main lo recoge la autorreparación (scripts/main_verde.py) y el pulso.",
+    "workflows": [
+      "lighthouse-ci.yml",
+      "pa11y-baseline.yml",
+      "sitewide-reflow-qa.yml"
+    ],
+    "sin_valor_dias": 30
+  },
+  "transicion": {
+    "_doc": "Vacía desde 17/12/2026: el ruleset ya no exige lighthouse, pa11y-baseline ni reflow-sitewide y sus workflows no escuchan pull_request (ADR 0009). Si hiciera falta otra transición, se rellena aquí.",
+    "contextos_aun_en_el_ruleset": [],
+    "workflows_pr_transitorios": []
+  },
+  "slo": {
+    "_doc": "PR pequeña (<= 10 ficheros y <= 300 líneas, sin bots) de creación a fusión, últimos 30 días. El pulso avisa si se incumple dos días seguidos.",
+    "p50_min": 30,
+    "p90_min": 60,
+    "dias": 30
+  }
+}

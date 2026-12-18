@@ -42,6 +42,7 @@ class IntakeFailure(unittest.TestCase):
              patch.object(refresh, 'write_if_changed'), \
              patch.object(refresh, 'market_refresh', calls.market), \
              patch.object(refresh, 'sinopsis_refresh', calls.sinopsis),              patch.object(refresh, 'autores_refresh', calls.autores), \
+             patch.object(refresh, 'sellos_refresh', return_value=False), \
              patch.object(refresh, 'follow_main'), \
              patch.object(refresh, 'save_checkpoint', return_value='cp'), \
              patch.object(refresh, 'health_report'), \
@@ -231,6 +232,7 @@ class IntakeFailure(unittest.TestCase):
                  patch.object(refresh, 'write_if_changed'), \
                  patch.object(refresh, 'market_refresh', side_effect=market_boom), \
                  patch.object(refresh, 'sinopsis_refresh', return_value=False),                  patch.object(refresh, 'autores_refresh', return_value=False), \
+                 patch.object(refresh, 'sellos_refresh', return_value=False), \
                  patch.object(refresh, 'follow_main'), \
                  patch.object(refresh, 'save_checkpoint', calls.save), \
                  patch.object(refresh, 'health_report'), \

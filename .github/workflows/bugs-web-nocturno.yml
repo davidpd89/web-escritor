@@ -1,0 +1,82 @@
+name: Bugs web nocturno
+
+# Detección programada del bucle cerrado de bugs de la web (jefe16, 16/12/2026). Corre los recorridos de QA como
+# lector que miran la web publicada (enlaces internos, SEO técnico y clics de escritorio; los recorridos con navegador sirven el árbol
+# local y en un checkout les faltan las páginas generadas: entrarán cuando acepten --base publicada), agrupa los hallazgos por causa y mantiene una issue `bug-web` por huella (scripts/bugs_web.py): la abre, la
+# actualiza mientras siga y la cierra sola cuando desaparece. cola.ps1 toma de ahí la más antigua y lanza a un
+# trabajador. No toca main ni el sitio: solo lee y escribe issues.
+
+on:
+  schedule:
+    - cron: '30 5 * * *'    # madrugada (test-ci-pr-concurrency): tras los despliegues de la noche (22:05 y 23:05 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  detectar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+      - name: Materializar páginas generadas (el recorrido de clics las abre)
+        uses: ./.github/actions/materializar
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Instalar dependencias de los recorridos
+        run: |
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Instalar Playwright (recorrido de clics de escritorio)
+        run: |
+          npm ci --ignore-scripts
+          bash scripts/ci/playwright-install-deps.sh full chromium
+      - name: Recorridos (un hallazgo no es un fallo del workflow)
+        run: |
+          python qa/enlaces_internos_recorrido.py --base publicada --max 1500 --out enlaces.json || echo "enlaces: salida $?"
+          python qa/seo_tecnico_recorrido.py --base publicada --n 800 --out seo.json || echo "seo: salida $?"
+          node qa/recorrido-clics-escritorio.mjs publicada escritorio.json || echo "escritorio: salida $?"
+      - name: Sincronizar issues bug-web
+        run: |
+          python scripts/bugs_web.py sincronizar \
+            --fuente enlaces=qa-artifacts/enlaces.json \
+            --fuente seo=qa-artifacts/seo.json \
+            --fuente escritorio=qa-artifacts/escritorio.json
+      - name: Métrica diaria
+        run: |
+          python scripts/bugs_web.py metricas | tee "$RUNNER_TEMP/bugs-web-hoy.json"
+          num=$(gh api --paginate "repos/$GH_REPO/issues?labels=metricas-bug-web&state=open" -q '.[].number' | head -1)
+          if [ -z "$num" ]; then
+            gh label create metricas-bug-web --color 0E8A16 --description 'Métrica diaria de bugs de la web' 2>/dev/null || true
+            num=$(gh issue create --title 'Métricas bug-web' --label metricas-bug-web \
+              --body 'Métrica diaria automática de .github/workflows/bugs-web-nocturno.yml.' | grep -o '[0-9]*$')
+          fi
+          gh issue comment "$num" --body "$(date -u +%F) $(cat "$RUNNER_TEMP/bugs-web-hoy.json")"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: bugs-web-qa
+          path: |
+            qa-artifacts/enlaces.json
+            qa-artifacts/seo.json
+            qa-artifacts/escritorio.json
+          if-no-files-found: ignore
+          retention-days: 14

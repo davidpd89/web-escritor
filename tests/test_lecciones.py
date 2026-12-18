@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""config/lecciones.json y docs/decisiones/: el método se comprueba solo (docs/decisiones/0001-metodo-de-trabajo.md).
+"""config/lecciones/ (una lección por fichero) y docs/decisiones/: el método se comprueba solo (docs/decisiones/0001-metodo-de-trabajo.md).
 
 - Cada lección tiene los campos del registro; una 'automatica' solo vale si todos sus controles existen en el repo
   (si alguien borra o renombra el control, esta prueba lo dice) y una 'revision-manual' explica qué falta.
 - Cada ADR numerado tiene las secciones de la plantilla y un estado válido.
 - AGENTS.md, CLAUDE.md y las skills no mandan hacer nada de prohibido_en_instrucciones.
 """
-import json
 import re
+import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
-datos = json.loads((RAIZ / 'config' / 'lecciones.json').read_text(encoding='utf-8'))
+sys.path.insert(0, str(RAIZ / 'scripts' / 'agente'))
+from lecciones_loader import cargar  # noqa: E402
+
+datos = cargar(RAIZ)
 
 CAMPOS = {'id', 'clase', 'invariante', 'control', 'estado'}
 ESTADOS = {'automatica', 'revision-manual'}
@@ -51,9 +54,18 @@ for md in adrs + [carpeta / 'plantilla.md']:
 # Instrucciones vigentes
 instrucciones = [p for p in (RAIZ / 'AGENTS.md', RAIZ / 'CLAUDE.md') if p.exists()]
 instrucciones += sorted((RAIZ / '.claude' / 'skills').rglob('*.md'))
+# Instrucciones del bot (las reglas con «ambito» solo rigen aquí, p. ej. --draft: #1617)
+instrucciones += [p for p in [RAIZ / '.github' / 'copilot-instructions.md', *sorted((RAIZ / '.github' / 'empleados').glob('*.md'))] if p.exists()]
+reglas_con_ambito = [r for r in datos['prohibido_en_instrucciones'] if r.get('ambito')]
+assert any(r['texto'] == '--draft' for r in reglas_con_ambito), '--draft debe estar acotado al bot, no prohibido en todas las instrucciones'
+assert not any(r['texto'] == 'gh pr ready' for r in datos['prohibido_en_instrucciones']), 'gh pr ready es el flujo de ADR 0008 F2'
 for p in instrucciones:
     texto = p.read_text(encoding='utf-8')
+    rel = p.relative_to(RAIZ).as_posix()
     for regla in datos['prohibido_en_instrucciones']:
+        ambito = regla.get('ambito')  # sin ámbito vale para todas las instrucciones; con él, solo para esas rutas
+        if ambito and not any(rel == a or rel.startswith(a.rstrip('/') + '/') for a in ambito):
+            continue
         assert regla['texto'] not in texto, f"{p.relative_to(RAIZ)} contiene «{regla['texto']}»: {regla['motivo']}"
 
 print(f'ok test_lecciones ({len(vistos)} lecciones, {len(adrs)} ADR, {len(instrucciones)} instrucciones)')
