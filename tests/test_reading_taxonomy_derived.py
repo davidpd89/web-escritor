@@ -19,7 +19,7 @@ class DerivedTaxonomyTests(unittest.TestCase):
         self.assertNotIn('romantasy', derived_categories({'fantasia'}, 'El hobbit'))
 
     def test_there_are_no_seasons(self):
-        """Sin temporadas en la web (David, 08/11 y 23/11): ni derivadas del género ni del título."""
+        """Las temporadas no se derivan del género (David, 08/11 y 23/11); solo del título o la colección, en sync_seasons."""
         for assigned, title in ((set(), 'La noche de las brujas'), ({'terror'}, 'Coraline'), (set(), 'Cuento de Navidad'),
                                 ({'romance', 'fantasia'}, 'X'), ({'familia-y-crianza'}, 'Educar sin gritos')):
             self.assertEqual(derived_categories(assigned, title), ['romantasy'] if assigned == {'romance', 'fantasia'} else [])

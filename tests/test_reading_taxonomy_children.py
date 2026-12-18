@@ -1,4 +1,4 @@
-"""Un libro infantil es infantil ante todo: sin terror, romance ni poesía de adultos; sin temporadas; GPT corrige."""
+"""Un libro infantil es infantil ante todo: sin terror, romance ni poesía de adultos; temporadas solo por título; GPT corrige."""
 import json
 import sys
 import unittest
@@ -40,13 +40,34 @@ class ChildrenGenreTests(unittest.TestCase):
         self.assertEqual(cats_of(data, 'b'), {'infantil', 'juvenil', 'terror'})
         self.assertEqual(cats_of(data, 'c'), {'terror'})
 
-    def test_seasons_are_purged_from_data(self):
+    def test_keyword_seasons_are_purged_from_data(self):
+        """Temporada puesta por palabra clave (no la nombra el título ni la colección): fuera, y su categoría vacía también."""
         data = catalogue(('a', 'Cuento', ['fantasia', 'halloween']))
         for c in data['categorias']:
             c['tipo'] = 'temporada' if c['id'] == 'halloween' else c['tipo']
         tax.repair_classification(data)
         self.assertNotIn('halloween', cats_of(data, 'a'))
         self.assertFalse([c for c in data['categorias'] if c['tipo'] == 'temporada'])
+
+    def test_seasons_come_from_title_or_collection(self):
+        """Temporadas de nuevo (David, 17/12), pero solo si el título o la colección las nombran."""
+        data = catalogue(('a', 'Un cuento de Navidad', ['narrativa']), ('b', 'La isla de Pascua', ['historia']),
+                         ('c', 'Educar sin gritos', ['familia-y-crianza']), ('d', 'Mi primer libro', ['infantil']),
+                         ('e', 'Cofradías de Sevilla: la Semana Santa', ['historia']), ('f', 'El misterio de Halloween', ['terror']))
+        data['libros'][3]['coleccion'] = 'Cuentos de Navidad'
+        data['libros'][5]['categorias_excluidas'] = ['halloween']
+        tax.repair_classification(data)
+        self.assertIn('navidad', cats_of(data, 'a'))
+        self.assertIn('navidad', cats_of(data, 'd'))
+        self.assertIn('semana-santa', cats_of(data, 'e'))
+        self.assertFalse({'navidad', 'semana-santa', 'halloween', 'san-valentin'} & (cats_of(data, 'b') | cats_of(data, 'c')))
+        self.assertNotIn('halloween', cats_of(data, 'f'))
+        seasons = {c['id']: c for c in data['categorias'] if c['tipo'] == 'temporada'}
+        self.assertEqual(set(seasons), {'navidad', 'semana-santa'})
+        self.assertEqual(seasons['navidad']['nombre'], 'Navidad')
+        before = json.dumps(data, sort_keys=True)
+        tax.repair_classification(data)
+        self.assertEqual(json.dumps(data, sort_keys=True), before, 'sync_seasons no es idempotente')
 
     def test_infantil_is_the_primary_tag(self):
         order = sorted([{'id': 'terror', 'tipo': 'genero', 'orden': 1}, {'id': 'infantil', 'tipo': 'genero', 'orden': 99}],
@@ -94,7 +115,10 @@ class ChildrenGenreTests(unittest.TestCase):
         self.assertEqual(bad, [], 'Un libro infantil lleva género de adultos: ejecuta reading_taxonomy.repair_classification')
         self.assertEqual(tax.repair_children_brands(json.loads(json.dumps(data)), {k: set(v) for k, v in by_book.items()}), [],
                          'Libro de marca infantil sin etiqueta infantil: ejecuta reading_taxonomy.repair_classification')
-        self.assertFalse([c['id'] for c in data['categorias'] if c.get('tipo') == 'temporada'])
+        seasons = {c['id'] for c in data['categorias'] if c.get('tipo') == 'temporada'}
+        stray = [(b['id'], sorted(by_book.get(b['id'], set()) & seasons)) for b in data['libros']
+                 if by_book.get(b['id'], set()) & seasons - (tax.season_ids(b) - set(b.get('categorias_excluidas', [])))]
+        self.assertEqual(stray, [], 'Temporada que no nombra el título ni la colección: ejecuta reading_taxonomy.repair_classification')
         genres = {c['id'] for c in data['categorias'] if c.get('tipo') == 'genero'}
         bare = [b['id'] for b in data['libros'] if b.get('estado') == 'publicado' and not by_book.get(b['id'], set()) & genres]
         self.assertEqual(bare, [], 'Libros publicados sin género: ' + ' '.join(bare[:20]))
