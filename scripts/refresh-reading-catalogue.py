@@ -904,7 +904,7 @@ def autores_refresh():
     return after != before
 
 
-SELLOS_POR_NOCHE = 30      # claves de sello probadas por noche (≈1 petición/s, hasta 3 ISBN cada una)
+SELLOS_SIN_PLAZO = 30      # claves de sello probadas sin plazo de job (ensayos locales)
 SELLOS_MINIMO = 3 * 60     # rato garantizado aunque el plazo común ya haya vencido
 
 
@@ -918,7 +918,10 @@ def sellos_refresh():
     inicio = time.monotonic()
     plazo = lambda: (limite is not None and time.monotonic() - inicio >= SELLOS_MINIMO  # noqa: E731
                      and limite - time.monotonic() < RESERVA_PUBLICAR)
-    stats, changed = procesar(ROOT, max_sellos=SELLOS_POR_NOCHE, consulta=consulta_ttl(), escribir=True, stop=plazo,
+    # Con plazo de job no hay cupo propio: el tope de 30 por noche dejaba 859 sellos en cola (18/12, 26 altas por
+    # noche). Corta el plazo, que reserva lo de publicar, o el 429/403 de la fuente.
+    tope = None if limite is not None else SELLOS_SIN_PLAZO
+    stats, changed = procesar(ROOT, max_sellos=tope, consulta=consulta_ttl(), escribir=True, stop=plazo,
                               today=datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat())
     print('Sellos: ' + json.dumps(dict(stats), ensure_ascii=True), flush=True)
     write_if_changed(ROOT / '.ci/reading-intake/sellos-report.json', dict(stats))
