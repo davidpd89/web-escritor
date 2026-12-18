@@ -520,7 +520,7 @@ class ReadingTextsTest(unittest.TestCase):
             with mock.patch.object(texts, 'payload', counted):
                 first = [b['id'] for b in texts.pending(self.data, out, {}, only=ids)]
                 self.assertTrue(calls)
-                self.assertTrue((out / texts.PENDING_CACHE).is_file())
+                self.assertTrue(texts.pending_path(out, texts.PENDING_CACHE, texts.pending_key(self.data)).is_file())
                 calls.clear()
                 self.assertEqual([b['id'] for b in texts.pending(self.data, out, {}, only=ids)], first)
                 self.assertEqual(calls, [])  # misma caché: ni afines ni validador
@@ -551,14 +551,14 @@ class ReadingTextsTest(unittest.TestCase):
             one.start()
             self.addCleanup(one.stop)
             expected = [b['id'] for b in texts.pending(self.data, out, {})]
-            cache = (out / texts.PENDING_CACHE).read_bytes()
-            (out / texts.PENDING_CACHE).unlink()
-            lock = out / texts.PENDING_LOCK
+            cache = texts.pending_path(out, texts.PENDING_CACHE, texts.pending_key(self.data)).read_bytes()
+            texts.pending_path(out, texts.PENDING_CACHE, texts.pending_key(self.data)).unlink()
+            lock = texts.pending_path(out, texts.PENDING_LOCK, texts.pending_key(self.data))
             lock.write_text('otro carril', encoding='utf-8')
 
             def other_lane_finishes():
                 time.sleep(0.3)
-                (out / texts.PENDING_CACHE).write_bytes(cache)
+                texts.pending_path(out, texts.PENDING_CACHE, texts.pending_key(self.data)).write_bytes(cache)
                 lock.unlink()
             worker = threading.Thread(target=other_lane_finishes)
             with mock.patch.object(texts, 'payload', counted), mock.patch.object(texts, 'PENDING_LOCK_POLL_S', 0.05):
@@ -568,17 +568,35 @@ class ReadingTextsTest(unittest.TestCase):
             self.assertEqual(calls, [])       # ni un payload: usó lo que calculó el otro
             self.assertFalse(lock.exists())
 
+    def test_pending_cache_is_per_key_and_a_partial_one_does_not_count_as_complete(self):
+        """18/12: bucles con código distinto se pisaban un único fichero y recalculaban todo en cada arranque."""
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            other = copy.deepcopy(self.data)
+            other['schema_version'] = str(other.get('schema_version')) + '-otra'
+            ka, kb = texts.pending_key(self.data), texts.pending_key(other)
+            with mock.patch.object(texts, 'published', lambda data: [self.book]):
+                texts.pending(self.data, out, {}, only={self.book['id']})
+                self.assertFalse(texts.load_pending_cache(out, ka)[2])   # parcial: la pasada completa tomará el cerrojo
+                texts.pending(self.data, out, {})
+                texts.pending(other, out, {})
+            self.assertTrue(texts.load_pending_cache(out, ka)[2])        # la otra clave no la borró
+            self.assertTrue(texts.load_pending_cache(out, kb)[2])
+            for n in range(texts.PENDING_KEEP + 2):
+                texts.write_pending_cache(out, f'k{n}', {}, {}, True)
+            self.assertEqual(len(list((out / '.cache').glob('pendientes-*.json'))), texts.PENDING_KEEP)
+
     def test_pending_takes_over_a_lock_left_by_a_dead_lane(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
-            lock = out / texts.PENDING_LOCK
+            lock = texts.pending_path(out, texts.PENDING_LOCK, texts.pending_key(self.data))
             lock.parent.mkdir(parents=True)
             lock.write_text('carril muerto', encoding='utf-8')
             old = lock.stat().st_mtime - texts.PENDING_LOCK_STALE_S - 5
             os.utime(lock, (old, old))
             with mock.patch.object(texts, 'published', lambda data: [self.book]):
                 self.assertIsNotNone(texts.pending(self.data, out, {}))
-            self.assertTrue((out / texts.PENDING_CACHE).is_file())
+            self.assertTrue(texts.pending_path(out, texts.PENDING_CACHE, texts.pending_key(self.data)).is_file())
             self.assertFalse(lock.exists())   # lo soltó al terminar
 
     def test_catalogue_taxonomy_is_rejected_and_stale_saved_blocks_are_repaired(self):
