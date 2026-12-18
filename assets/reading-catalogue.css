@@ -451,6 +451,8 @@ html.v1 .catalogue-sort-sheet::backdrop,html.v1 dialog.catalogue-refine::backdro
   html.v1 .catalogue-mobile-tools{display:flex;position:fixed;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:var(--z-sticky);border-radius:999px;background:var(--dp-ink);box-shadow:0 10px 30px #17141247;}
   html.v1 .reading-catalogue .catalogue-mobile-tools button,html.v1 .reading-catalogue .catalogue-mobile-tools .catalogue-refine-toggle{display:flex!important;align-items:center;justify-content:center;min-height:48px;width:auto;margin:0;padding:0 1.15rem;border:0;border-radius:999px;background:transparent;color:#fff;font-size:.85rem;text-transform:none;letter-spacing:0;}
 
+  /* Sin hueco final (P10-8), salvo mientras el aviso flotante de la guía está en pantalla: sin ese margen tapaba el final de la página. */
+  html.v1 body:has(.dp-guia-aviso) .catalogue-layout{padding-bottom:4rem;}
   html.v1 body:has(.catalogue-layout) .dp-guia-aviso{position:fixed;bottom:calc(5rem + env(safe-area-inset-bottom));}
   html.v1 body:has(.catalogue-layout) .dp-telegram-fab{display:none;}
 }
