@@ -80,6 +80,14 @@ FAMILIES = (  # Precedencia: lo infantil y lo práctico se reconocen antes que l
     ('infantil', {'infantil', 'edad-de-0-a-3-anos', 'edad-a-partir-de-4-anos', 'edad-a-partir-de-7-anos'}),
     ('practico', {'cocina', 'desarrollo-personal', 'familia-y-crianza', 'nutricion-y-bienestar'}),
     ('no_ficcion', {'ensayo', 'historia', 'biografias-y-memorias', 'divulgacion-cientifica', 'filosofia', 'guias-y-referencia'}),
+    # 18/12: un manual de psicología, un código civil o un temario salían «narrativa» (2.070 de 2.380 manuales). Un
+    # género de ficción manda sobre estas materias, que también etiquetan novelas («tema-poder-y-politica» en fantasía).
+    ('narrativa', {'narrativa', 'fantasia', 'romance', 'romantasy', 'juvenil', 'narrativa-juvenil', 'misterio-y-thriller',
+                   'aventuras', 'novela-historica', 'ciencia-ficcion', 'terror', 'relatos', 'clasicos', 'poesia', 'teatro',
+                   'comic-y-novela-grafica', 'humor', 'tema-novela-negra'}),
+    ('practico', {'manuales-y-formacion', 'derecho', 'tema-derecho', 'ocio-y-aficiones'}),
+    ('no_ficcion', {'psicologia', 'economia-y-empresa', 'tema-economia-y-empresa', 'politica-y-actualidad',
+                    'religion-y-espiritualidad', 'viajes', 'arte-y-diseno'}),
 )
 EDITION = re.compile(r'traduc|prólogo|epílogo|introducción de|edición (especial|ilustrada|conmemorativa|limitada|revisada|anotada|definitiva|aniversario)|'
                      r'ilustrad[oa] por|ilustraciones de|cantos|notas de|apéndice|texto íntegro|edición bilingüe', re.I)
