@@ -391,16 +391,29 @@ def normalizar_estado(valor: str) -> str | None:
     return ALIAS_ESTADO.get(valor)
 
 
+def ruta_dentro(base: Path, ruta: Path) -> Path:
+    """Resuelve `ruta` y exige que quede dentro de `base`; si no, aborta con error claro."""
+    base_r, ruta_r = base.resolve(), ruta.resolve()
+    if not ruta_r.is_relative_to(base_r):
+        raise SystemExit(f'ruta fuera de {base_r}: {ruta}')
+    return ruta_r
+
+
 def buscar_fila(ref: str, carpeta: Path | None = None) -> tuple[Path | None, str]:
     """(fichero, error). `ref` = ruta (absoluta, relativa al repo o `seccion/fichero`) o id (nombre sin fecha ni .md)."""
     carpeta = CARPETA if carpeta is None else carpeta
     ref = ref.strip()
-    candidatos = [Path(ref), RAIZ / ref, carpeta / ref]
-    for c in candidatos:
-        if c.is_file() and c.suffix == '.md' and c.name != '_seccion.md' and c.resolve().is_relative_to(carpeta.resolve()):
-            return c, ''
-    clave = ref[:-3] if ref.endswith('.md') else ref
+    # El fichero devuelto sale SIEMPRE del listado de la carpeta, nunca de la ruta recibida por CLI.
     todos = [f for f in sorted(carpeta.glob('*/*.md')) if f.name != '_seccion.md']
+    for c in (Path(ref), RAIZ / ref, carpeta / ref):
+        try:
+            resuelta = c.resolve()
+        except (OSError, ValueError):
+            continue
+        for f in todos:
+            if f.resolve() == resuelta:
+                return ruta_dentro(carpeta, f), ''
+    clave = ref[:-3] if ref.endswith('.md') else ref
     exactos = [f for f in todos if f.stem == clave or f.stem[11:] == clave]
     if len(exactos) == 1:
         return exactos[0], ''
@@ -417,6 +430,7 @@ def cambiar_estado(ref: str, estado: str | None, pr: str, nota: str, carpeta: Pa
     if estado is None and not pr and not nota:
         print('--estado sin cambios: indica un estado (x, ~, " ") y/o --pr N y/o --nota "texto"')
         return 1
+    fichero = ruta_dentro((CARPETA if carpeta is None else carpeta), fichero)
     campos, cuerpo = partir_frontmatter(fichero.read_text(encoding='utf-8'))
     if estado is not None:
         campos['estado'] = estado

@@ -16,3 +16,5 @@ Pendiente
 - CI de la PR y auto-merge: los vigila el jefe.
 
 Prompt para seguir: «Revisa la PR pend-estado-1218 (--estado en pendientes_indice.py); si CI falla, corrige y empuja.»
+
+- Sonar (18/12): causa = ruta de CLI abierta con read_text/write_text en cambiar_estado (Path Traversal, new_security_rating=3). Arreglo = buscar_fila solo devuelve ficheros del listado de la carpeta y `ruta_dentro()` exige que queden dentro de .ci/pendientes/; 2 tests con "../". Estado Sonar: pendiente de comprobar tras el push.

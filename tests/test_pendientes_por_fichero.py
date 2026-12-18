@@ -277,3 +277,22 @@ def test_nuevo_sigue_aceptando_estado(repo_falso):
     assert pi.main(['--nuevo', 'actions', '--tarea', 'Hecha ya', '--estado', '[x]']) == 0
     fichero = next((repo_falso / '.ci' / 'pendientes' / 'actions').glob('*-hecha-ya.md'))
     assert pi.partir_frontmatter(fichero.read_text(encoding='utf-8'))[0]['estado'] == '[x]'
+
+
+def test_ruta_dentro_rechaza_salida_con_puntos():
+    with tempfile.TemporaryDirectory() as t:
+        base = Path(t) / 'pendientes'
+        (base / 'actions').mkdir(parents=True)
+        (Path(t) / 'fuera.md').write_text('x', encoding='utf-8')
+        with pytest.raises(SystemExit):
+            pi.ruta_dentro(base, base / 'actions' / '..' / '..' / 'fuera.md')
+        assert pi.ruta_dentro(base, base / 'actions') == (base / 'actions').resolve()
+
+
+def test_buscar_fila_no_devuelve_ficheros_fuera_de_la_carpeta():
+    with tempfile.TemporaryDirectory() as t:
+        base = Path(t) / 'pendientes'
+        (base / 'actions').mkdir(parents=True)
+        (Path(t) / 'fuera.md').write_text('x', encoding='utf-8')
+        fichero, error = pi.buscar_fila('../fuera.md', base)
+        assert fichero is None and error
