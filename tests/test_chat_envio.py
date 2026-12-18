@@ -71,6 +71,13 @@ class CopilotTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             copilot_web.preparar(page)
 
+    def test_only_the_service_own_429_pauses(self):
+        dominios = ('cloud.microsoft', 'microsoft.com', 'office.com')
+        self.assertTrue(chat_envio.es_del_servicio('copilot.cloud.microsoft', dominios))
+        self.assertTrue(chat_envio.es_del_servicio('microsoft.com', dominios))
+        self.assertFalse(chat_envio.es_del_servicio('evilmicrosoft.com', dominios))
+        self.assertFalse(chat_envio.es_del_servicio('cdn.example.net', dominios))
+
     def test_port_is_required(self):
         with self.assertRaises(ValueError):
             copilot_web.make_send(None)

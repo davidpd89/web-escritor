@@ -7,8 +7,8 @@ las fichas solo necesitan la web. Las pausas del servicio van en su propio direc
 """
 import time
 
-from chat_envio import enviar
-from meta_control import Control, control_dir, retry_after
+from chat_envio import abrir_pagina, cerrar, enviar, esperar_respuesta, ultima_respuesta
+from meta_control import Control, control_dir
 
 URL = 'https://copilot.cloud.microsoft/'
 EDITOR = '[role="textbox"][contenteditable="true"], [role="textbox"][aria-label*="Copilot"]'
@@ -46,23 +46,12 @@ def limpiar(text):
 
 
 def respuesta(page):
-    return page.locator(RESPONSE).evaluate_all('''nodes => ({
-        n: nodes.length, text: nodes.length ? nodes[nodes.length - 1].innerText.trim() : ''
-    })''')
+    return ultima_respuesta(page, RESPONSE)
 
 
 def esperar(page, previous, deadline, control, clock=time.monotonic):
-    text, stable_since = '', clock()
-    while clock() < deadline:
-        comprobar_pausa(control)
-        current = respuesta(page)
-        if current['n'] > previous and current['text']:
-            if current['text'] != text:
-                text, stable_since = current['text'], clock()
-            if clock() - stable_since >= 6 and not page.locator(STOP).count():
-                return limpiar(text)
-        page.wait_for_timeout(1000)
-    raise TimeoutError('Copilot no terminó la respuesta en el plazo del turno')
+    return limpiar(esperar_respuesta(page, lambda p: respuesta(p), STOP, previous, deadline,
+                                     lambda: comprobar_pausa(control), 'Copilot', clock))
 
 
 def preparar(page):
@@ -95,17 +84,8 @@ def make_send(puerto):
         timeout_ms = turn_seconds * 1000
         comprobar_pausa(control)
         with lifecycle.worker(), sync_playwright() as pw:
-            browser = pw.chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=timeout_ms)
-            page = browser.contexts[0].new_page()
-            page.set_default_timeout(timeout_ms)
+            page = abrir_pagina(pw, puerto, timeout_ms, control, ('cloud.microsoft', 'microsoft.com', 'office.com'))
             try:
-                def response_http(response):
-                    from urllib.parse import urlparse
-                    host = urlparse(response.url).hostname or ''
-                    if response.status == 429 and (host.endswith('.microsoft') or host.endswith('.microsoft.com')
-                                                   or host.endswith('.office.com')):
-                        control.pause(retry_after(response.all_headers().get('retry-after')))
-                page.on('response', response_http)
                 page.goto(URL, wait_until='domcontentloaded', timeout=timeout_ms)
                 comprobar_pausa(control)
                 editor = page.locator(EDITOR).first
@@ -133,10 +113,7 @@ def make_send(puerto):
                 comprobar_pausa(control)
                 raise
             finally:
-                try:
-                    page.close()
-                except Exception:  # CDP cerrado: conservar el error original y desconectar Playwright.
-                    pass
+                cerrar(page)
 
     send.origen = 'copilot-web'
     return send
