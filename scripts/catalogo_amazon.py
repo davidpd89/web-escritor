@@ -1923,7 +1923,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     used = {r['categoria_id'] for r in catalogue['libro_categorias']}
     catalogue['categorias'] = [c for c in catalogue['categorias'] if c['id'] in used or c['id'] in base_categories]
     builder.validate(catalogue, root)
-    catalogue_store.save(root / 'data/reading-catalogue.json', catalogue, sort_keys=True)
+    catalogue_store.save(root / 'data/reading-catalogue.json', catalogue)
     registrar_ingesta(root, day, [b for b in catalogue['libros'] if b['id'] in added])
     # Solo los libros que han quedado publicados apuntan autores y sellos pendientes de ficha.
     for book in [b for b in catalogue['libros'] if b['id'] in added]:

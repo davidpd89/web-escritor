@@ -217,6 +217,20 @@ def test_borrador_cerrada_o_sin_peticion_no_son_candidatas():
     assert acciones(prs) == [('nada', None)]
 
 
+def test_no_fusionar_excluye_aunque_lleve_ready_to_merge_y_lo_explica():
+    vetada = pr(1, labels=[{'name': 'ready-to-merge'}, {'name': 'no-fusionar'}])
+    [a, b] = decidir([vetada, pr(2)])
+    assert (a['accion'], a['pr']) == ('fusionar', 2)
+    assert (b['accion'], b['pr']) == ('excluir', 1) and 'no-fusionar' in b['motivo']
+    assert [x['accion'] for x in decidir([vetada])] == ['nada', 'excluir']
+    con_auto = pr(3, labels=[{'name': 'no-fusionar'}], autoMergeRequest={'mergeMethod': 'SQUASH'})
+    assert [x['accion'] for x in decidir([con_auto], sombra=True)] == ['nada', 'excluir']
+
+
+def test_las_ramas_automation_del_bot_siguen_siendo_candidatas():
+    assert acciones([pr(1, headRefName='automation/reading-catalogue-1')]) == [('fusionar', 1)]
+
+
 def test_auto_merge_cuenta_solo_en_sombra():
     p = pr(1, labels=[], autoMergeRequest={'mergeMethod': 'SQUASH'})
     assert acciones([p]) == [('nada', None)]
