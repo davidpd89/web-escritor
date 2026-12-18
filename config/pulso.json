@@ -100,6 +100,16 @@
    "max_horas": 30
   },
   {
+   "nombre": "precios amazon",
+   "workflow": "reading-prices-sync.yml",
+   "max_horas": 30
+  },
+  {
+   "nombre": "autores pendientes",
+   "workflow": "reading-authors-sync.yml",
+   "max_horas": 30
+  },
+  {
    "nombre": "radar",
    "workflow": "radar-clock-refresh.yml",
    "max_horas": 30
