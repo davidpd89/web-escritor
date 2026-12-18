@@ -379,6 +379,45 @@ def load_pending_cache(out, key):
     return cache.get('libros', {}), cache.get('guardados', {})
 
 
+PENDING_LOCK = '.cache/pendientes.lock'
+PENDING_LOCK_STALE_S = 180   # quien calcula renueva el cerrojo cada pocos cientos de libros; uno parado más de esto murió
+PENDING_LOCK_POLL_S = 10
+
+
+def claim_pending_cache(out, key):
+    """(libros, guardados, cerrojo): con la caché caducada, un solo carril la calcula y los demás esperan su resultado.
+
+    18/12: tras un despliegue o un catálogo nuevo los tres carriles calculaban a la vez los mismos 26.000 payloads
+    (~11 min al 100 % de CPU cada uno, compitiendo entre sí). Quien consigue el cerrojo calcula; el resto espera a que
+    lo suelte y lee la caché. Si el que calculaba muere, el cerrojo deja de renovarse y otro lo toma."""
+    lock = Path(out) / PENDING_LOCK
+    lock.parent.mkdir(parents=True, exist_ok=True)
+    while True:
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+        except FileExistsError:
+            try:
+                stale = time.time() - lock.stat().st_mtime > PENDING_LOCK_STALE_S
+            except OSError:
+                continue  # lo acaban de soltar
+            if stale:
+                try:
+                    lock.unlink()
+                except OSError:
+                    pass
+            else:
+                time.sleep(PENDING_LOCK_POLL_S)
+            if not lock.exists():
+                books, saved = load_pending_cache(out, key)
+                if books:
+                    return books, saved, None
+            continue
+        os.write(fd, f'{os.getpid()} {key}'.encode())
+        os.close(fd)
+        books, saved = load_pending_cache(out, key)  # otro pudo terminarla justo antes
+        return books, saved, lock
+
+
 def saved_summary(path, p, h):
     """Lo que pending() mira de un texto guardado: firma de la fuente, versión, descartados y bloques que ya no valen."""
     saved = read_json(path)
@@ -400,7 +439,22 @@ def pending(data, out=OUT, state=None, only=None):
     state = {} if state is None else state
     key = pending_key(data)
     books_cache, saved_cache = load_pending_cache(out, key)
+    lock = None
+    if not books_cache and only is None:
+        books_cache, saved_cache, lock = claim_pending_cache(out, key)
+    try:
+        return _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock)
+    finally:
+        if lock is not None:
+            try:
+                lock.unlink()
+            except OSError:
+                pass
+
+
+def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock):
     dirty = False
+    computed = 0
     # Cada payload busca afines entre todo el catálogo: sin el índice, categories() recorre todas las relaciones
     # por libro y afín, y el coste crece con el cubo del catálogo (con 1.800 libros, horas).
     catalogue.index_categories(data)
@@ -414,6 +468,12 @@ def pending(data, out=OUT, state=None, only=None):
             p = payload(data, b)
             cached = books_cache[b['id']] = [source_hash(p), len(p['modulos_permitidos'])]
             dirty = True
+            computed += 1
+            if lock is not None and computed % 200 == 0:
+                try:
+                    os.utime(lock)  # sigo vivo: los otros carriles esperan en vez de calcular lo mismo
+                except OSError:
+                    pass
         h, modules = cached
         if not modules:
             continue

@@ -522,6 +522,51 @@ class ReadingTextsTest(unittest.TestCase):
                 texts.pending(other, out, {}, only=ids)
                 self.assertTrue(calls)
 
+    def test_pending_waits_for_the_lane_that_is_computing_instead_of_repeating_it(self):
+        """18/12: tres carriles recalculaban a la vez los mismos payloads tras cada despliegue (~11 min de CPU cada uno)."""
+        import threading
+        import time
+        with tempfile.TemporaryDirectory() as tmp:
+            out, calls = Path(tmp), []
+            real = texts.payload
+
+            def counted(data, b):
+                calls.append(b['id'])
+                return real(data, b)
+            one = mock.patch.object(texts, 'published', lambda data: [self.book])  # un libro basta; el catálogo, minutos
+            one.start()
+            self.addCleanup(one.stop)
+            expected = [b['id'] for b in texts.pending(self.data, out, {})]
+            cache = (out / texts.PENDING_CACHE).read_bytes()
+            (out / texts.PENDING_CACHE).unlink()
+            lock = out / texts.PENDING_LOCK
+            lock.write_text('otro carril', encoding='utf-8')
+
+            def other_lane_finishes():
+                time.sleep(0.3)
+                (out / texts.PENDING_CACHE).write_bytes(cache)
+                lock.unlink()
+            worker = threading.Thread(target=other_lane_finishes)
+            with mock.patch.object(texts, 'payload', counted), mock.patch.object(texts, 'PENDING_LOCK_POLL_S', 0.05):
+                worker.start()
+                self.assertEqual([b['id'] for b in texts.pending(self.data, out, {})], expected)
+            worker.join()
+            self.assertEqual(calls, [])       # ni un payload: usó lo que calculó el otro
+            self.assertFalse(lock.exists())
+
+    def test_pending_takes_over_a_lock_left_by_a_dead_lane(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            lock = out / texts.PENDING_LOCK
+            lock.parent.mkdir(parents=True)
+            lock.write_text('carril muerto', encoding='utf-8')
+            old = lock.stat().st_mtime - texts.PENDING_LOCK_STALE_S - 5
+            os.utime(lock, (old, old))
+            with mock.patch.object(texts, 'published', lambda data: [self.book]):
+                self.assertIsNotNone(texts.pending(self.data, out, {}))
+            self.assertTrue((out / texts.PENDING_CACHE).is_file())
+            self.assertFalse(lock.exists())   # lo soltó al terminar
+
     def test_catalogue_taxonomy_is_rejected_and_stale_saved_blocks_are_repaired(self):
         """«Comparte las categorías X» describe el menú de la web: el validador lo rechaza, también en lo ya guardado."""
         import tempfile
