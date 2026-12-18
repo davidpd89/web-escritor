@@ -239,6 +239,68 @@ def identifiers(entity: dict) -> dict:
 
 
 DESCRIPCION = 1  # versión de la búsqueda de descripción: subirla vuelve a mirar a los casados
+LUGAR = 1  # versión de la búsqueda de país y lugar de nacimiento (P27/P19): subirla vuelve a mirar a los casados
+PLACE_LANGS = 'es|mul'  # solo nombres en español (o el multilingüe): un «Germany» en la ficha es peor que nada
+
+
+def item_claim(entity: dict, prop: str) -> str | None:
+    """QID del valor vigente de una propiedad de elemento: el de rango preferente; si no, el primero sin fecha de fin
+    (P582: una ciudadanía perdida no es el país del autor); si todos tienen fin, el primero."""
+    claims = [c for c in entity.get('claims', {}).get(prop, [])
+              if c.get('rank') != 'deprecated' and c.get('mainsnak', {}).get('snaktype') == 'value'
+              and isinstance(c['mainsnak'].get('datavalue', {}).get('value'), dict)
+              and str(c['mainsnak']['datavalue']['value'].get('id', '')).startswith('Q')]
+    if not claims:
+        return None
+    best = ([c for c in claims if c.get('rank') == 'preferred'] or [c for c in claims if 'P582' not in c.get('qualifiers', {})]
+            or claims)[0]
+    return best['mainsnak']['datavalue']['value']['id']
+
+
+def place_labels(qids) -> dict:
+    """Nombre en español de cada lugar (o el multilingüe): {QID: nombre}. Los que no lo tienen se quedan fuera."""
+    out, qids = {}, sorted(set(qids))
+    for i in range(0, len(qids), 50):
+        data = get_json(WD, {'action': 'wbgetentities', 'ids': '|'.join(qids[i:i + 50]), 'props': 'labels',
+                             'languages': PLACE_LANGS})
+        for qid, entity in data.get('entities', {}).items():
+            labels = entity.get('labels') or {}
+            name = re.sub(r'\s+', ' ', (labels.get('es') or labels.get('mul') or {}).get('value', '')).strip()
+            if 2 <= len(name) <= 80 and not re.fullmatch(r'Q\d+', name):
+                out[qid] = name
+        time.sleep(PAUSE)
+    return out
+
+
+def fill_places_by_qid(payload: dict, report: dict, *, only=frozenset(), stop=lambda: False) -> int:
+    """País (P27, ciudadanía) y lugar de nacimiento (P19) de los autores ya casados con Wikidata, por lotes de 50:
+    base del Atlas por autor (P10-16). Solo rellena lo que falta; el informe guarda la versión (LUGAR) para no volver
+    a pedir cada noche a los que Wikidata no tiene. Devuelve cuántos autores ganaron algún dato."""
+    targets = [a for a in payload['autores'] if a.get('wikidata') and (a['slug'] in only if only else True)
+               and (report.get(a['slug']) or {}).get('lugar') != LUGAR]
+    if not targets or stop():
+        return 0
+    found = entities(sorted({a['wikidata'] for a in targets}))
+    picks = {a['slug']: (item_claim(found.get(a['wikidata'], {}), 'P27'), item_claim(found.get(a['wikidata'], {}), 'P19'))
+             for a in targets if a['wikidata'] in found}
+    names = place_labels(q for pair in picks.values() for q in pair if q) if picks else {}
+    filled = 0
+    for author in targets:
+        if author['slug'] not in picks:
+            continue  # sin respuesta para su QID: se reintenta en la próxima pasada
+        country, birthplace = picks[author['slug']]
+        gained = False
+        if country in names and not author.get('pais'):
+            author['pais'], author['pais_wikidata'] = names[country], country
+            gained = True
+        if birthplace in names and not author.get('lugar_nacimiento'):
+            author['lugar_nacimiento'] = names[birthplace]
+            gained = True
+        filled += gained
+        entry = report.get(author['slug'])
+        if entry and entry.get('qid') == author['wikidata']:
+            entry['lugar'] = LUGAR
+    return filled
 
 
 def description(entity: dict) -> str | None:
@@ -494,9 +556,17 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             if n % 25 == 0:
                 save(payload, report, root)
                 log(f'{n}/{len(pending)} {stats}')
+    # País y lugar de nacimiento después del bucle: así entran también los casados esta misma noche.
+    lugares_antes = [(k, r.get('lugar')) for k, r in report.items()]
+    try:
+        stats['lugares'] = fill_places_by_qid(payload, report, only=only, stop=stop)
+    except Exception as exc:  # Wikidata caída no tumba la pasada: lo demás se guarda igual
+        stats['lugares'] = 0
+        log(f'Lugares: error {type(exc).__name__}: {exc}')
     # Los intentos de biografía sin artículo no piden nada a Wikipedia pero sí fechan el informe: también se guardan.
-    intentos = intentos_antes != [(k, r.get('biografia')) for k, r in report.items()]
-    if stats['mirados'] or stats['altas'] or stats['actualizados'] or bios.requests or intentos:
+    intentos = (intentos_antes != [(k, r.get('biografia')) for k, r in report.items()]
+                or lugares_antes != [(k, r.get('lugar')) for k, r in report.items()])
+    if stats['mirados'] or stats['altas'] or stats['actualizados'] or bios.requests or intentos or stats['lugares']:
         save(payload, report, root)
     return stats
 
