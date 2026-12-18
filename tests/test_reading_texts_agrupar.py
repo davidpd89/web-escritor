@@ -125,5 +125,17 @@ class AgruparTest(unittest.TestCase):
         self.assertEqual(rt.VERSION, 3)  # ninguna ficha vigente queda invalidada
 
 
+class MotivosCorreccionTest(unittest.TestCase):
+    def test_resume_los_motivos_sin_modulo_ni_detalle(self):
+        modulo = sorted(rt.MODULES)[0]
+        mensaje = ('Algunos bloques no pasan el control de calidad. Corrige solo estos:\n'
+                   f'- a1: {modulo}: cifras sin respaldo: 3, 7; muletilla: sin duda\n'
+                   '- b2: faltan módulos: x, y\n'
+                   f'- b2: {modulo}: cifras sin respaldo: 12\n'
+                   '- c3: falta la ficha completa\n\nCómo corregirlos:\n- usa solo cifras de las evidencias')
+        self.assertEqual(rt.repair_reasons(mensaje),
+                         'cifras sin respaldo×2, falta la ficha completa×1, faltan módulos×1, muletilla×1')
+
+
 if __name__ == '__main__':
     unittest.main()
