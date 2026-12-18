@@ -90,8 +90,10 @@ class CabezaTrasUpdateBranch(unittest.TestCase):
 class CheckpointAntesDeTrasladar(unittest.TestCase):
     def test_orden(self):
         arbol = ast.parse((ROOT / 'scripts/refresh-reading-catalogue.py').read_text(encoding='utf-8'))
-        # guardar_apartados reescribe un punto ya guardado (branch=): no cuenta.
-        llamadas = sorted((n.lineno, n.func.id) for n in ast.walk(arbol) if isinstance(n, ast.Call)
+        # Solo el flujo de la carga (refresh): precios_job es otra entrada (job propio, sin ingesta) y repite a
+        # propósito guardar y luego trasladar. guardar_apartados reescribe un punto ya guardado (branch=): no cuenta.
+        cuerpo = next(n for n in arbol.body if isinstance(n, ast.FunctionDef) and n.name == 'refresh')
+        llamadas = sorted((n.lineno, n.func.id) for n in ast.walk(cuerpo) if isinstance(n, ast.Call)
                           and isinstance(n.func, ast.Name) and n.func.id in ('save_checkpoint', 'follow_main')
                           and not any(k.arg == 'branch' for k in n.keywords))
         self.assertEqual([nombre for _, nombre in llamadas], ['save_checkpoint', 'follow_main'])
