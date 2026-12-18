@@ -126,6 +126,19 @@ def test_recortar_deja_lo_tocado_y_antes_de_cada_push(tmp_path: Path) -> None:
     assert delegados == 7
 
 
+def test_recortar_llena_el_umbral_con_workflows_y_lo_que_nombra_lo_tocado(tmp_path: Path) -> None:
+    """#2461 (18/12): test_workflow_policy y el contrato que nombraba el script tocado se delegaron y fallaron en CI."""
+    raiz = _repo(tmp_path, {})
+    elegidos = {f'tests/test_x{i}.py': 'nombra scripts/a.py' for i in range(5)}
+    elegidos['tests/test_workflow_policy.py'] = 'recorre los workflows'
+    elegidos['tests/test_lejos.py'] = 'importa b'
+    elegidos['tests/test_propio.py'] = 'tocado'
+    propios, delegados = puerta_previa.recortar(elegidos, raiz, 4)
+    assert set(propios) == {'tests/test_propio.py', 'tests/test_workflow_policy.py', 'tests/test_x0.py', 'tests/test_x1.py'}
+    assert delegados == 4
+    assert 'tests/test_lejos.py' not in puerta_previa.recortar(elegidos, raiz, 100)[0]
+
+
 def test_main_delega_en_actions_por_encima_del_umbral(tmp_path: Path, monkeypatch, capsys) -> None:
     """El mensaje y el recorte: con más contratos que el umbral solo se listan los propios; --completa lo fuerza."""
     raiz = _repo(tmp_path, {'tests/test_git_rutas_nul.py': ''})
@@ -137,9 +150,9 @@ def test_main_delega_en_actions_por_encima_del_umbral(tmp_path: Path, monkeypatc
     monkeypatch.setattr(puerta_previa, 'duracion_media', lambda fichero=None: 30.0)
     assert puerta_previa.main(['--lista', '-j', '1']) == 0          # umbral = 480 // 30 = 16 < 51
     salida = capsys.readouterr().out
-    assert 'RESTO DELEGADO A ACTIONS (50 contratos)' in salida, salida
+    assert 'RESTO DELEGADO A ACTIONS (36 contratos)' in salida, salida   # 16 en local: 2 propios + 14 que nombran (de 51)
     assert 'tests/test_propio.py' in salida and 'tests/test_git_rutas_nul.py' in salida
-    assert 'tests/test_x1.py' not in salida
+    assert 'tests/test_x1.py' in salida and 'tests/test_x9.py' not in salida
     assert puerta_previa.main(['--lista', '-j', '1', '--completa']) == 0
     completa = capsys.readouterr().out
     assert 'DELEGADO' not in completa and 'tests/test_x1.py' in completa

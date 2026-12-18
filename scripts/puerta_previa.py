@@ -255,13 +255,21 @@ def umbral(hilos: int, media: float | None = None) -> int:
     return max(UMBRAL_MINIMO, int(PRESUPUESTO_S * max(1, hilos) / media))
 
 
-def recortar(elegidos: dict[str, str], raiz: Path) -> tuple[dict[str, str], int]:
+def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dict[str, str], int]:
     """(lo que se corre en local, contratos delegados a Actions): lo tocado directamente (contratos tocados y
-    verificadores tras fusionar) más ANTES_DE_PUSH. El resto de lo elegido es lo delegado."""
+    verificadores tras fusionar) más ANTES_DE_PUSH y, hasta `limite`, los más cercanos al cambio: los que recorren
+    los workflows y los que nombran un fichero tocado. #2461 perdió una vuelta de CI (18/12) porque se delegaron
+    test_workflow_policy (añadía un workflow) y el contrato que nombraba el script tocado; en local tardaban 40 s.
+    El resto de lo elegido es lo delegado."""
     propios = {c: m for c, m in elegidos.items() if m == 'tocado' or m.startswith('verificador tras fusionar')}
     for c in ANTES_DE_PUSH:
         if (raiz / c).is_file():
             propios.setdefault(c, 'ANTES DE CADA PUSH')
+    cercanos = sorted((c for c, m in elegidos.items() if c not in propios
+                       and (m == 'recorre los workflows' or m.startswith('nombra '))),
+                      key=lambda c: (elegidos[c] != 'recorre los workflows', c))
+    for c in cercanos[:max(0, limite - len(propios))]:
+        propios[c] = elegidos[c]
     return dict(sorted(propios.items())), len(set(elegidos) - set(propios))
 
 
@@ -357,8 +365,8 @@ def main(argv: list[str] | None = None) -> int:
     limite = umbral(a.j, duracion_media())
     if not a.completa and len(elegidos) > limite:
         print(f'más de {limite} contratos (umbral: {PRESUPUESTO_S} s x {a.j} hilos / {duracion_media():.0f} s por '
-              'contrato); en local solo lo tocado directamente y ANTES DE CADA PUSH (--completa para todo)')
-        elegidos, delegados = recortar(elegidos, raiz)
+              'contrato); en local lo tocado, ANTES DE CADA PUSH y lo que nombra lo tocado hasta el umbral (--completa para todo)')
+        elegidos, delegados = recortar(elegidos, raiz, limite)
         print(f'RESTO DELEGADO A ACTIONS ({delegados} contratos)')
     for c, motivo in elegidos.items():
         print(f'  {c}  ({motivo})')
