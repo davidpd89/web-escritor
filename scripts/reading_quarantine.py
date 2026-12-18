@@ -505,6 +505,23 @@ def repair_retire_vetados(books, root, today):
     return retired
 
 
+def repair_retire_otra_lengua(books, root, today):
+    """Retira (borrador) las ediciones en otra lengua que la fuente dio por castellanas: «Doraemon (català)»,
+    «Diari d'una apàtrida» con sinopsis catalana (18/12/2026). La alta ya rechaza lo que Amazon o todostuslibros
+    marcan en otra lengua; esto recoge lo que marcaron mal. Corre antes de repair_normalizar, que borra la sinopsis
+    ajena que sirve de prueba; drop_retired_pages quita después sus fichas."""
+    from reading_sinopsis_idioma import lengua_de_la_edicion, marca_lengua
+    retired = 0
+    for book in books:
+        if book.get('estado') != 'borrador' and lengua_de_la_edicion(book):
+            marca_lengua(book)
+            book['estado'] = 'borrador'
+            book['fecha_actualizacion'] = today
+            unprice(book)
+            retired += 1
+    return retired
+
+
 def unprice(book):
     """Un borrador no lleva precio: el barrido diario solo revisa publicados y el precio quedaría congelado."""
     for option in book.get('formatos_compra', []):
@@ -522,7 +539,7 @@ def repair_normalizar(books, root, today):
     return sum(reparar_en_origen.reparar(books, previos=LAST.get('previos'), recuperadores=recuperadores).values())
 
 
-REPAIRS = (repair_catalogue_publishers, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading,
+REPAIRS = (repair_catalogue_publishers, repair_retire_otra_lengua, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading,
            repair_retire_vetados)
 
 

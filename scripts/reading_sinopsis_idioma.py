@@ -34,9 +34,9 @@ VACIAS = {
           'who will can its they you your our not but or at been were',
     'it': 'il lo la i gli le l di del della dei che e è un una per con non nel nella sono dal dalla anche come più '
           'questo questa tra quando ma al alla delle degli si suo sua loro ancora ha nei sul sulla ai',
-    'pt': 'o os as do da dos das que e em um uma por com para não no na se ao mais como seu sua mas também são pelo '
+    'pt': 'o os as de do da dos das que e em um uma por com para não no na se ao mais como seu sua mas também são pelo '
           'pela foi às nos nas uma ele ela',
-    'gl': 'o os as do da dos das que e en un unha por con para non no na se ao máis como seu súa pero tamén son '
+    'gl': 'o os as de do da dos das que e en un unha por con para non no na se ao máis como seu súa pero tamén son '
           'polo pola foi ás nos nas',
     'fr': 'le la les l d des du de et un une pour avec dans est qui que au aux sur pas plus par ce cette son ses il '
           'elle sont leur nous vous mais où',
@@ -77,9 +77,59 @@ def detecta_sinopsis_idioma(book):
     return None
 
 
+NOMBRES = {'en': 'inglés', 'it': 'italiano', 'pt': 'portugués', 'gl': 'gallego', 'fr': 'francés', 'ca': 'catalán',
+           'de': 'alemán', 'eu': 'euskera'}
+# El título lo dice sin dudas: «(català)», «(Versión en inglés)», «(English Edition)».
+_MARCAS = {'ca': r'catal[aà]n?|catalana', 'gl': r'galego|gallego', 'eu': r'euskara|euskera', 'en': r'ingl[eé]s|english',
+           'fr': r'franc[eé]s|fran[cç]ais', 'it': r'italiano', 'pt': r'portugu[eé]s', 'de': r'alem[aá]n|deutsch'}
+MARCA_TITULO = re.compile(r'\((?:(?:versi[oó]n|edici[oó]n?|edition) en |)(' + '|'.join(_MARCAS.values()) +
+                          r')(?: edition)?\)', re.I)
+
+
+def lengua_del_titulo(titulo, candidata=None):
+    """Lengua de la edición según el título: una marca explícita, o (con la lengua de su sinopsis como candidata)
+    alguna palabra propia de esa lengua y ninguna propia del castellano. «Diari d'una apàtrida» con sinopsis
+    catalana es catalán; «El amor de una madre» con sinopsis inglesa sigue siendo castellano."""
+    if not isinstance(titulo, str):
+        return None
+    marca = MARCA_TITULO.search(titulo)
+    if marca:
+        return next(c for c, patron in _MARCAS.items() if re.fullmatch(patron, marca.group(1), re.I))
+    if candidata not in VACIAS:
+        return None
+    # «Art for All: Surrealistas»: el nombre de la colección no dice la lengua; manda lo que sigue a los dos puntos.
+    final = PALABRAS.findall(titulo.rsplit(':', 1)[-1].casefold())
+    palabras = PALABRAS.findall(titulo.casefold())
+    propias = any(p in VACIAS[candidata] and p not in VACIAS['es'] for p in final)
+    castellanas = any(p in VACIAS['es'] and p not in VACIAS[candidata] for p in palabras)
+    return candidata if propias and not castellanas else None
+
+
+def lengua_de_la_edicion(book):
+    """Lengua de la edición si no es castellano; None si lo es o no se puede asegurar."""
+    if book.get('idioma') and book['idioma'] != 'es':
+        return book['idioma']
+    candidata = next((idioma_de(book.get(c)) for c in CAMPOS if idioma_de(book.get(c))), None)
+    return lengua_del_titulo(book.get('titulo'), candidata)
+
+
+def marca_lengua(book):
+    """Una edición en otra lengua que la fuente dio por castellana: corrige `idioma` y la descripción base
+    («Edición de X en castellano»). La carga la retira después (reading_quarantine.repair_retire_otra_lengua),
+    porque el catálogo es de ediciones en castellano. Devuelve True si cambió algo."""
+    lengua = lengua_de_la_edicion(book)
+    if not lengua or book.get('idioma') == lengua:
+        return False
+    book['idioma'] = lengua
+    if isinstance(book.get('descripcion_breve'), str):
+        book['descripcion_breve'] = book['descripcion_breve'].replace(' en castellano,', f' en {NOMBRES.get(lengua, lengua)},')
+    return True
+
+
 def repara_sinopsis_idioma(book, ctx=None):
-    """Retira las sinopsis en otro idioma (y su procedencia si no queda ninguna). Devuelve los campos retirados."""
-    retirados = 0
+    """Retira las sinopsis en otro idioma (y su procedencia si no queda ninguna). Antes, si el título confirma que la
+    edición entera está en esa lengua, lo anota (marca_lengua). Devuelve los campos retirados."""
+    retirados = int(marca_lengua(book))
     for campo in CAMPOS:
         if idioma_de(book.get(campo)):
             del book[campo]
@@ -99,7 +149,9 @@ def aplicar(raiz, escribir=False):
         for libro in libros:
             motivo = detecta_sinopsis_idioma(libro)
             if not motivo:
-                continue
+                if not marca_lengua(libro):
+                    continue
+                motivo = f"edición en {libro['idioma']} según el título"
             repara_sinopsis_idioma(libro)
             motivos[motivo] = motivos.get(motivo, 0) + 1
             ids.append(libro.get('id'))

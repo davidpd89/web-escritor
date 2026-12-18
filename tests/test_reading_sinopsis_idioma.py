@@ -82,6 +82,43 @@ class Reparador(unittest.TestCase):
         self.assertEqual(idioma.repara_sinopsis_idioma(libro), 0)
 
 
+class EdicionEnOtraLengua(unittest.TestCase):
+    """P15: la sinopsis ajena más el título dicen si la edición entera es de otra lengua."""
+
+    def libro(self, titulo, lengua):
+        return {'id': 'x', 'titulo': titulo, 'idioma': 'es', 'estado': 'publicado', 'sinopsis_completa': AJENAS[lengua],
+                'descripcion_breve': f'{titulo}, de A. Edición de B en castellano, en tapa blanda.'}
+
+    def test_marca_explicita_en_el_titulo(self):
+        self.assertEqual(idioma.lengua_del_titulo('Doraemon nº 07/15 (català): 7'), 'ca')
+        self.assertEqual(idioma.lengua_del_titulo('Doraemon 05/15 (Catala) (Manga Kodomo)'), 'ca')
+        self.assertEqual(idioma.lengua_del_titulo('Italica (Versión en inglés) (Arte y patrimonio)'), 'en')
+
+    def test_titulo_que_confirma_la_lengua_de_la_sinopsis(self):
+        self.assertEqual(idioma.lengua_del_titulo("Diari d'una apàtrida", 'ca'), 'ca')
+        self.assertEqual(idioma.lengua_del_titulo('Panerai - Leggende del tempo collection - Orologi di lusso', 'it'), 'it')
+        self.assertEqual(idioma.lengua_del_titulo('Elements of corporate finance. Investment and financing', 'en'), 'en')
+
+    def test_titulo_castellano_con_sinopsis_ajena_sigue_en_castellano(self):
+        for titulo in ('El amor de una madre', 'Art for All: Surrealistas', 'En Construcción. Una Historia Real: Work in Progress'):
+            self.assertIsNone(idioma.lengua_del_titulo(titulo, 'en'), titulo)
+        self.assertIsNone(idioma.lengua_de_la_edicion(self.libro('El amor de una madre', 'en')))
+
+    def test_marca_la_lengua_y_corrige_la_descripcion(self):
+        libro = self.libro("Diari d'una apàtrida", 'ca')
+        self.assertTrue(idioma.marca_lengua(libro))
+        self.assertEqual(libro['idioma'], 'ca')
+        self.assertIn(' en catalán,', libro['descripcion_breve'])
+        self.assertFalse(idioma.marca_lengua(libro))
+
+    def test_la_cuarentena_la_retira_a_borrador(self):
+        import reading_quarantine
+        libros = [self.libro("Diari d'una apàtrida", 'ca'), self.libro('El amor de una madre', 'en')]
+        self.assertEqual(reading_quarantine.repair_retire_otra_lengua(libros, ROOT, '2026-12-18'), 1)
+        self.assertEqual([b['estado'] for b in libros], ['borrador', 'publicado'])
+        self.assertEqual(libros[0]['fecha_actualizacion'], '2026-12-18')
+
+
 class ContratoDelCatalogo(unittest.TestCase):
     def test_ninguna_sinopsis_publicada_esta_en_otro_idioma(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
