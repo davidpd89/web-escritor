@@ -251,6 +251,18 @@ class ReadingTextsTest(unittest.TestCase):
         largo = {**block, 'texto': block['texto'] + ' Una. Dos. Tres.'}
         self.assertIn('más de cuatro frases', texts.validate_block(p, largo))
 
+    def test_words_inside_a_cited_title_are_not_opinions_or_tells(self):
+        # 18/12: «ritmo» dentro del título de un afín contaba como valoración; ninguna corrección podía quitarlo
+        # sin cambiar el título y la ficha se perdía tras tres turnos (Copilot, isbn-9791388381508).
+        afin = '"Palabra silente": música, retórica y ritmo en la poesía de Luis Alberto de Cuenca: 185 (Iluminaciones)'
+        ev = {**self.payload['evidencias'], 'afines_catalogo': [f'«{afin}», de Pablo Núñez Díaz: estudio.']}
+        p = {**self.payload, 'afines_ids': {afin: 'palabra'}, 'evidencias': ev}
+        block = {'modulo': 'lecturas_afines', 'evidencias': ['afines_catalogo'],
+                 'texto': f'Comparte el interés por la creación literaria con {afin}, que estudia los recursos de la poesía.'}
+        self.assertEqual(texts.validate_block(p, block), [])
+        fuera = {**block, 'texto': block['texto'] + ' Tiene un ritmo propio.'}
+        self.assertIn('valoración: ritmo', texts.validate_block(p, fuera))
+
     def test_git_output_is_read_as_utf8_whatever_the_console_codepage(self):
         # Un trozo del catálogo troceado: lo que se prueba es la decodificación de la salida de git, no la forma.
         shard = texts.git('show', 'HEAD:data/reading-catalogue/libros/00.json', capture=True)
