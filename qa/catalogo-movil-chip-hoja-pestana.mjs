@@ -121,6 +121,23 @@ await check('pestaña Próximos: responde al primer toque sin esperar al índice
   await ctx.close();
 });
 
+await check('página 1: al hidratar no recorta los libros que pinta el servidor', async () => {
+  // P10-7 (18/12): el JS paginaba de 24 en 24 y el servidor de 48; al hidratar desaparecían libros mientras se bajaba.
+  const ctx = await ctxNew(), page = await ctx.newPage();
+  await page.goto(URL_CATALOGO, {waitUntil: 'load'});
+  const shown = () => page.evaluate(() => [...document.querySelectorAll('[data-catalogue-book]')].filter(c => !c.hidden && c.offsetParent !== null).length);
+  const before = await shown();
+  await page.waitForFunction(() => document.querySelector('[data-catalogue-views]')?.hasAttribute('data-ready'), null, {timeout: 60000});
+  const todos = page.locator('[data-catalogue-view="todos"]:visible').first();
+  await todos.tap();
+  await page.waitForFunction(() => document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady, null, {timeout: 90000});
+  await page.waitForTimeout(500);
+  const after = await shown();
+  assert.equal(after, before, 'el servidor pinta ' + before + ' libros y tras hidratar quedan ' + after);
+  notes.push('     libros en la página 1 antes/después de hidratar: ' + before + '/' + after);
+  await ctx.close();
+});
+
 await browser.close();
 console.log(notes.join('\n'));
 if (failures.length) { console.error('\n' + failures.join('\n')); process.exit(1); }
