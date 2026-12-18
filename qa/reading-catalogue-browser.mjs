@@ -140,6 +140,10 @@ try {
     await openFilters(page);
     await page.locator('[data-panel-section="precio"]').evaluate(d => { d.open = true; });
     const discountBox = page.locator('[data-filter="descuento"]');
+    if (!anyCurrent) {
+      // Sin descuentos vigentes la casilla sale desactivada: es lo correcto, no hay nada que filtrar (18/12/2026).
+      assert.ok(await discountBox.isDisabled(), 'descuento enabled without any current discount');
+    } else {
     await discountBox.check();
     await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '')) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), best.filter(pct => pct >= 1).length);
     assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('descuento'), '1');
@@ -150,6 +154,7 @@ try {
       const expected = best.filter(pct => pct >= threshold).length;
       await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '')) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), expected);
       console.log(`descuento >= ${threshold} %: ${expected} libros`);
+    }
     }
     // Las ofertas se filtran solo con «Ofertas» (descuento de Amazon); no hay temporadas propias (David, 08/11).
     assert.equal(await page.locator('[data-facet="temporada"], [data-facet="tematica"], [data-facet="contenido"]').count(), 0);
