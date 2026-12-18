@@ -54,6 +54,7 @@ def test_reanudar_sin_consulta_enlaza_sello(tmp_path, origen):
         mock(refresh, 'exigir_tiempo')
         mock(refresh.cover_store, 'reconcile_local')
         mock(refresh, 'conservar_publicados')
+        mock(refresh, 'fichas_de_autor_y_sello', return_value=[])  # sus fases: test_carga_recuperada_autores_sellos
         mock(refresh.reading_quarantine, 'apply', side_effect=MontajeAlcanzado)
         amazon = mock(refresh, 'amazon_intake', side_effect=AssertionError('No consultar Amazon'))
         with pytest.raises(MontajeAlcanzado):
