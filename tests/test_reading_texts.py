@@ -588,6 +588,22 @@ class ReadingTextsTest(unittest.TestCase):
                              ['encaje_documentado', 'lecturas_afines', 'para_quien', 'que_formato_elegir'])
             self.assertNotIn('categorías', json.dumps(saved, ensure_ascii=False))
 
+    def test_affines_keep_one_edition_per_work_and_skip_the_book_itself(self):
+        """Cinco ediciones de «1984» ocupaban los cinco afines: el modelo no tenía con qué comparar y el lote se
+        rechazaba por no nombrar ningún afín (18/12). Otra edición del propio libro tampoco es un afín."""
+        books = [{'titulo': t, 'autores': a} for t, a in [
+            ('1984 (Vintage)', ['George Orwell']), ('1984 (novela gráfica)', ['George Orwell', 'Fido Nesti']),
+            ('Rebelión en la granja (Clásicos)', ['George Orwell']), ('Rebelión en la granja', ['George Orwell']),
+            ('Fahrenheit 451', ['Ray Bradbury']), ('1984', ['Otro Autor']), ('Un mundo feliz', ['Aldous Huxley']),
+            ('Dune: Mesías', ['Frank Herbert']), ('Dune', ['Frank Herbert'])]]
+        index = [(x,) for x in books]
+        rows = [(False, -10.0 + i, x['titulo'].casefold(), i, 1) for i, x in enumerate(books)]
+        own = {'titulo': '1984 (Platino Clásicos)', 'autores': ['George Orwell']}
+        picked = [books[r[3]]['titulo'] for r in texts._one_per_work(index, rows, own)]
+        self.assertEqual(picked, ['Rebelión en la granja (Clásicos)', 'Fahrenheit 451', '1984', 'Un mundo feliz', 'Dune: Mesías'])
+        with mock.patch.object(texts, 'AFFINES', 50):
+            self.assertEqual(len(texts._one_per_work(index, rows, own)), 6)
+
     def test_affines_survive_catalogue_growth(self):
         """Un libro con afines no los pierde porque su tema se vuelva común: llevado al límite (ningún afín pasa el
         umbral de rareza), sigue teniendo afines y su segundo módulo. Así una carga no tumba a un libro ya publicado."""
