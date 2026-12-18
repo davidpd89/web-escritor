@@ -669,6 +669,35 @@ class ReadingTextsTest(unittest.TestCase):
         with mock.patch.object(texts, 'AFFINES', 50):
             self.assertEqual(len(texts._one_per_work(index, rows, own)), 6)
 
+    def test_affines_merge_special_editions_that_work_key_keeps(self):
+        """«Alas de sangre. Edición coleccionista» y «Alas de sangre» ocupaban dos afines (muestra del 18/12)."""
+        ediciones = [{'titulo': t, 'autores': ['Rebecca Yarros']} for t in [
+            'Alas de sangre. Edición coleccionista', 'Alas de sangre', 'Alas de hierro. Edición limitada a 500 ejemplares',
+            'Alas de hierro (Empíreo 2)', 'Alas de ónix']]
+        index = [(x,) for x in ediciones]
+        rows = [(False, -10.0 + i, x['titulo'].casefold(), i, 1) for i, x in enumerate(ediciones)]
+        own = {'titulo': 'Cuarta ala. Edición 2026', 'autores': ['Rebecca Yarros']}
+        picked = [ediciones[r[3]]['titulo'] for r in texts._one_per_work(index, rows, own)]
+        self.assertEqual(picked, ['Alas de sangre. Edición coleccionista', 'Alas de hierro. Edición limitada a 500 ejemplares',
+                                  'Alas de ónix'])
+        self.assertEqual(texts._affine_work('Manual de edición'), 'manual de')
+
+    def test_affines_tie_on_categories_is_broken_by_content_not_alphabet(self):
+        """Con la misma puntuación de categorías ganaba el título en orden alfabético: «100 Mitos de México» era afín
+        de un libro sobre el hielo (51 % de los afines empezaban por dígito o «A», 18/12)."""
+        def libro(i, titulo, sinopsis):
+            return {'id': f'b{i}', 'titulo': titulo, 'autores': [f'Autor {i}'], 'sinopsis_completa': sinopsis}
+        candidatos = [libro(0, '100 mitos de la historia de México', 'Episodios nacionales mexicanos desmontados.'),
+                      libro(1, 'Abril y los relojes', 'Una relojera descubre engranajes antiguos.'),
+                      libro(2, 'Zona helada', 'Glaciares, expediciones polares y témpanos a lo largo de los siglos.')]
+        index = [(x, {'hist'}, None, None, frozenset(x['autores']), x['titulo'].casefold()) for x in candidatos]
+        words = [texts.content_words(x) for x in candidatos]
+        own = libro(9, 'El hechizo del frío', 'Una historia de la humanidad y el hielo: glaciares y expediciones polares.')
+        with mock.patch.object(texts, 'MIN_AFFINITY', 0.0), mock.patch.object(texts, 'AFFINES', 1):
+            best = texts._affine_positions(index, {'hist': 3}, {'hist': [0, 1, 2]}, {}, {}, {'hist': 'Historia'},
+                                           {'hist'}, own, {'hist'}, words)
+        self.assertEqual([candidatos[i]['titulo'] for i, _ in best], ['Zona helada'])
+
     def test_affines_survive_catalogue_growth(self):
         """Un libro con afines no los pierde porque su tema se vuelva común: llevado al límite (ningún afín pasa el
         umbral de rareza), sigue teniendo afines y su segundo módulo. Así una carga no tumba a un libro ya publicado."""
