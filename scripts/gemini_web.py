@@ -40,8 +40,15 @@ class SinCupo(RuntimeError):
         self.segundos = seconds
 
 
-def comprobar_pausa(control):
+# Un 429 con Retry-After de segundos es un tropiezo, no falta de cupo: se espera aquí y el lote sigue.
+PAUSA_CORTA_S = 90
+
+
+def comprobar_pausa(control, sleep=time.sleep):
     remaining = control.remaining()
+    if remaining and remaining <= PAUSA_CORTA_S:
+        sleep(remaining)
+        remaining = control.remaining()
     if remaining:
         raise SinCupo(remaining)
 

@@ -99,6 +99,14 @@ class GeminiWebTests(unittest.TestCase):
             gemini_web.comprobar_pausa(control)
         self.assertEqual(caught.exception.segundos, 125)
 
+    def test_short_service_pause_is_waited_out_without_dropping_the_batch(self):
+        control = Pause()
+        left = iter([20, 0])
+        control.remaining = lambda: next(left)
+        slept = []
+        gemini_web.comprobar_pausa(control, sleep=slept.append)
+        self.assertEqual(slept, [20])
+
 
 if __name__ == '__main__':
     unittest.main()
