@@ -1104,13 +1104,6 @@ const readingOffers = (() => {
   window.visualViewport?.addEventListener('resize', fit); window.visualViewport?.addEventListener('scroll', fit);
   document.addEventListener('focusin', e => { if (e.target.matches?.('[data-genres-search]')) { fit(); setTimeout(fit, 300); } });
   document.addEventListener('close', e => e.target.matches?.('.genres-sheet') && e.target.parentElement.querySelector('[data-genres-open]')?.setAttribute('aria-expanded', 'false'), true);
-  // Los atajos de género ocupan como mucho dos líneas: los que caen en una tercera se ocultan.
-  const trim = () => document.querySelectorAll('.quick-genres__chips').forEach(box => {
-    const chips = [...box.children]; chips.forEach(a => { a.hidden = false; });
-    const tops = [...new Set(chips.map(a => a.offsetTop))].sort((x, y) => x - y);
-    if (tops.length > 2) chips.forEach(a => { a.hidden = a.offsetTop > tops[1]; });
-  });
-  trim(); addEventListener('resize', trim); document.fonts?.ready.then(trim, () => {});
   document.addEventListener('input', e => {
     const box = e.target.closest?.('[data-genres-search]');
     if (!box) return;

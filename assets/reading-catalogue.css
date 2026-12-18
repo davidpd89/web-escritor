@@ -363,11 +363,6 @@ html.v1 .catalogue-card[data-genero] .catalogue-author-photo--initials{backgroun
 /* GPT UX r3 (C2-C4): buscador dominante, géneros rápidos con su color, recuento visible y cabecera móvil baja. */
 html.v1 .reading-catalogue .catalogue-search input[type="search"]{min-height:48px;border:2px solid var(--catalogue-deep);border-radius:8px;font-size:1rem;}
 html.v1 .quick-genres{grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;margin:.75rem 0 0;}
-html.v1 .quick-genres__chips{display:flex;flex-wrap:wrap;gap:.5rem;max-height:96px;overflow:hidden;}
-html.v1 .quick-genres__chips a{display:inline-flex;align-items:center;box-sizing:border-box;min-height:44px;padding:.3rem .95rem;border:1px solid var(--catalogue-blue);border-radius:999px;background:#fff;color:var(--catalogue-deep);font:600 .85rem/1.2 var(--font-ui);text-decoration:none;}
-html.v1 .quick-genres__chips a[hidden]{display:none;}
-html.v1 .quick-genres__chips a[aria-current]{background:var(--catalogue-blue);color:#fff;}
-@media(hover:hover){html.v1 .quick-genres__chips a:hover{background:var(--catalogue-blue);color:#fff;}}
 html.v1 .quick-genres a:focus-visible,html.v1 .reading-catalogue .quick-genres__all:focus-visible{outline:3px solid var(--catalogue-deep);outline-offset:2px;}
 
 @media (max-width:600px){html.v1 .catalogue-hero{padding:.9rem 0 1rem;}html.v1 .catalogue-hero h1{margin:.2rem 0 .5rem;font-size:2rem;line-height:1.08;}html.v1 .catalogue-hero>p:last-child{font-size:.9rem;line-height:1.45;}html.v1 .catalogue-quiz{margin-block:.5rem;}}
