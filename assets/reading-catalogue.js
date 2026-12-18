@@ -131,6 +131,10 @@ const readingOffers = (() => {
 (async () => {
   const root = document.querySelector('[data-reading-catalogue]');
   if (!root) return;
+  // Portadas con margen propio (imagen casi cuadrada o apaisada): sin sombra, que dibujaba una caja alrededor del margen.
+  const markWideCover = img => { if (img.naturalWidth && img.naturalWidth / img.naturalHeight > 0.8) img.dataset.coverWide = ''; };
+  root.addEventListener('load', e => { if (e.target.tagName === 'IMG' && e.target.closest('.catalogue-card__cover')) markWideCover(e.target); }, true);
+  root.querySelectorAll('.catalogue-card__cover img').forEach(img => { if (img.complete) markWideCover(img); });
 
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
@@ -273,7 +277,7 @@ const readingOffers = (() => {
       const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
       if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
       fullCards = [...original, ...parts];
-      cards.slice(24).forEach(card => { card.el.hidden = true; });
+      cards.slice(pageSize).forEach(card => { card.el.hidden = true; });
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
       const count = root.querySelector('[data-catalogue-count]');
@@ -331,7 +335,8 @@ const readingOffers = (() => {
   let market = { offers: [], ratings: [], sales_ranks: [] };
   let currentPage = 1;
   let pushNext = false;
-  const pageSize = 24;
+  // El mismo tamaño que pinta el servidor: con 24 fijo, al hidratar la página se recortaba (48 a 24) mientras se bajaba.
+  const pageSize = Number(root.dataset.cataloguePageSize) || Math.max(24, cards.length);
   let offersIndex = new Map(), ratingsIndex = new Map(), ranksIndex = new Map();
   const stamp = s => typeof s === 'string' && /T.*(?:Z|[+-]\d\d:\d\d)$/.test(s) ? Date.parse(s) : NaN;
   const fresh = (e, hours) => { const start = stamp(e.actualizado_en), end = stamp(e.caduca_en), now = Date.now(); return Number.isFinite(start) && Number.isFinite(end) && start <= now && end > now && end > start && end - start <= hours * 3600000 && now - start <= hours * 3600000; };
@@ -994,7 +999,12 @@ const readingOffers = (() => {
     });
     const count = root.querySelector('[data-catalogue-count]');
     if (count) count.textContent = 'Preparando la búsqueda en todo el catálogo…';
-    if (!await hydrate()) {
+    // Con red móvil lenta el índice tarda ~10 s: sin aviso la lista vieja seguía y el filtro parecía no funcionar.
+    // Se atenúa y se marca ocupada mientras llega (una precarga en reposo se midió y empeoraba, 18/12).
+    root.classList.add('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.setAttribute('aria-busy', 'true');
+    const hydratedOk = await hydrate();
+    root.classList.remove('catalogue-is-loading'); root.querySelector('.catalogue-grid')?.removeAttribute('aria-busy');
+    if (!hydratedOk) {
       // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.
       // Si va a recargarse, los controles siguen vivos hasta cerrar el panel.
       if (!reloadPending) { enableControls(false); const open = document.querySelector('[data-catalogue-refine]'); if (open?.open) open.close(); }
