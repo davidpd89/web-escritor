@@ -86,6 +86,7 @@ def en_chat(page, timeout_ms, clock=time.monotonic):
 
 
 CLIC_MS = 10000
+REPETIR_CUENTA_S = 45
 
 
 def clic(locator):
@@ -104,6 +105,7 @@ def iniciar_sesion(page, timeout_ms=60000, clock=time.monotonic):
             return False
         boton.first.click(timeout=CLIC_MS)
     deadline = clock() + timeout_ms / 1000
+    ultimo_clic = None
     while clock() < deadline:
         page.wait_for_timeout(1000)
         if LOGIN not in page.url:
@@ -116,8 +118,11 @@ def iniciar_sesion(page, timeout_ms=60000, clock=time.monotonic):
             clic(page.locator(MANTENER).first)
             continue
         cuenta = page.locator(CUENTA).filter(has_text='@')
-        if cuenta.count():
+        # La cuenta de empresa sale a PingID y vuelve sola en 30-60 s: no se repite el clic mientras tanto,
+        # que reinicia la verificación.
+        if cuenta.count() and (ultimo_clic is None or clock() - ultimo_clic >= REPETIR_CUENTA_S):
             clic(cuenta.first)
+            ultimo_clic = clock()
     raise SinSesion('Copilot no volvió a entrar con la cuenta recordada')
 
 
@@ -185,7 +190,7 @@ def make_send(puerto):
                 editor = page.locator(EDITOR).first
                 # Cada pestaña nueva pasa por el login con la cuenta recordada (la sesión del chat es por pestaña):
                 # en cuanto aparece se entra, sin esperar a que el editor agote su plazo.
-                if not en_chat(page, min(timeout_ms, 90000)) and not iniciar_sesion(page, min(timeout_ms, 120000)):
+                if not en_chat(page, min(timeout_ms, 90000)) and not iniciar_sesion(page, min(timeout_ms, 240000)):
                     raise RuntimeError(f'Copilot sin editor ni login en {page.url[:80]}')
                 editor.wait_for(state='visible', timeout=min(timeout_ms, 90000))
                 preparar(page)
