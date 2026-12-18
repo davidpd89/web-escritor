@@ -58,6 +58,23 @@ class Metricas(unittest.TestCase):
                                {'event': 'ready_for_review', 'created_at': '2'}])
         self.assertEqual((t['listo_para_revisar'], t['veces_a_borrador']), ('2', 1))
 
+    def test_salida_solo_escribe_en_el_directorio_actual(self):
+        import os, tempfile
+        antes = os.getcwd()
+        with tempfile.TemporaryDirectory() as d:
+            os.chdir(d)
+            try:
+                orig = m.recoger
+                m.recoger = lambda n: []
+                try:
+                    m.main(['--salida', '../../fuera/m.json'])
+                finally:
+                    m.recoger = orig
+                self.assertEqual(Path(d, 'm.json').read_text(encoding='utf-8').strip(), '[]')
+            finally:
+                os.chdir(antes)
+
 
 if __name__ == '__main__':
     unittest.main()
+

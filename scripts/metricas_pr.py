@@ -171,7 +171,9 @@ def main(argv=None):
     filas = recoger(a.n)
     texto = json.dumps(filas, ensure_ascii=False, indent=2)
     if a.salida:
-        with open(a.salida, 'w', encoding='utf-8') as fh:
+        # Solo un nombre de fichero dentro del directorio actual (sin rutas ni «..»).
+        destino = os.path.join(os.getcwd(), os.path.basename(a.salida))
+        with open(destino, 'w', encoding='utf-8') as fh:
             fh.write(texto + '\n')
     else:
         print(texto)
