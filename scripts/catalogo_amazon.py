@@ -1562,11 +1562,17 @@ def publisher_key(name):
     """«Grijalbo Comercial, S.a.» y «Grijalbo» → «grijalbo»; vacía si no queda nada propio."""
     from reading_intake_core import normalize_text
     text = re.sub(r'\([^)]*\)', ' ', name or '')
+    # Forma jurídica con puntos en medio, entre comas: «Aranzadi,s.a.,editorial» (18/12).
+    text = re.sub(r',\s*s\.\s?[alc]\.(?:\s?u\.?)?\s*(?=,)', ' ', text, flags=re.I)
     for _ in range(2):
         text = KEY_LEGAL_FORM.sub('', text).strip(' ,')
     text = normalize_text(re.sub(r'[,\-/&]', ' ', text))
     words = re.sub(r"(?:^| )edicion(?:es)? de libros(?= |$)", " ", text).split()  # «Altamarea Edición de Libros SL»
-    return ' '.join(w for w in words if w not in KEY_TRADE_WORDS)
+    words = [w for w in words if w not in KEY_TRADE_WORDS]
+    if len(words) > 1 and words[-1] == 'libros':  # «Atelier Libros» = «Atelier»; «Libros Cúpula» delante sí es nombre
+        words.pop()
+    # Sin espacios: Amazon parte o junta el nombre («Harper Collins»/«Harpercollins», «Salterrae»/«Sal Terrae»).
+    return ''.join(words)
 
 
 def publisher_key_index(directory, catalogue):

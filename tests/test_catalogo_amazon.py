@@ -1542,6 +1542,14 @@ class PublisherKey(unittest.TestCase):
             with self.subTest(real=real):
                 self.assertTrue(ca.publisher_key(real))
         self.assertEqual(ca.publisher_key('Plan B Publicaciones, S.l.'), ca.publisher_key('Plan B SL'))
+        # 18/12: variantes reales que dejaban libros sin su página de sello
+        for raw, known in [('Harper Collins', 'Harpercollins'), ('Salterrae', 'Editorial SAL Terrae'),
+                           ('Aranzadi,s.a.,editorial', 'Aranzadi'), ('Atelier', 'Atelier Libros'),
+                           ('Babidi-bu Libros', 'Babidí-bú'), ('Capitan Swing S.l', 'Capitán Swing Libros'),
+                           ('Punto Rojo Editorial', 'Punto Rojo Libros'), ('Alba Libros S.l.', 'Alba Editorial')]:
+            with self.subTest(raw=raw):
+                self.assertEqual(ca.publisher_key(raw), ca.publisher_key(known))
+        self.assertEqual(ca.publisher_key('Libros'), 'libros')
 
     def test_index_links_only_unambiguous_keys_and_prefers_the_directory(self):
         directory = [{'nombre': 'Maeva', 'slug': 'maeva'}, {'nombre': 'Grijalbo', 'slug': 'grijalbo'},
