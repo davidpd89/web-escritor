@@ -38,9 +38,9 @@ try {
     await context.route('**/assets/reading-market.json',r=>r.fulfill({json:{schema_version:1,offers:[],ratings:[]}}));
     await page.goto(`${base}/recomendaciones/`,{waitUntil:'networkidle'});
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
-    assert.equal(await page.locator('[data-catalogue-book]').count(),Math.min(count,24));
+    assert.equal(await page.locator('[data-catalogue-book]').count(),Math.min(count,PAGE_SIZE));
     assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'),String(count));
-    assert.equal(await page.locator('[data-catalogue-book]:visible').count(),24);
+    assert.equal(await page.locator('[data-catalogue-book]:visible').count(),Math.min(count,PAGE_SIZE));
     await page.locator('.catalogue-pagination').getByRole('link',{name:'Siguiente →'}).click();
     assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('pagina'),'2');
     assert.equal(await page.locator('.catalogue-pagination [aria-current="page"]').innerText(),'2');
@@ -137,7 +137,7 @@ try {
       const count=Number(label.replace(/\./g, '').match(/^(\d+) libros?/)?.[1]);
       assert.equal(count,wanted.length,`Incorrect results for ${JSON.stringify({groups,seasons,query})}: ${label}`);
       const displayed=await page.locator('[data-catalogue-book]:visible').evaluateAll(cards=>cards.map(c=>c.dataset.bookId));
-      assert.equal(displayed.length,Math.min(24,wanted.length));
+      assert.equal(displayed.length,Math.min(PAGE_SIZE,wanted.length));
       assert(displayed.every(id=>wanted.includes(id)),'Visible cards must all match independent filter oracle');
       assert.equal(await page.locator('[data-catalogue-empty]').isVisible(),wanted.length===0);
       return wanted.length;

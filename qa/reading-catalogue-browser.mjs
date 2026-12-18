@@ -122,7 +122,7 @@ try {
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
     assert.equal(served, 2);
     // Solo la página visible tiene tarjetas en el DOM (buscador sin 26.125 <li>); el total sale del dato de la raíz.
-    assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(realCount, 24));
+    assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(realCount, PAGE_SIZE));
     assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'), String(realCount));
     assert.doesNotMatch(await page.locator('[data-catalogue-count]').innerText(), /No se pudo/);
     // Discount filter over the whole catalogue: 5/10/25/50 % must match the red badges Amazon confirmed (static data only).
@@ -174,7 +174,7 @@ try {
     await openFilters(page);
     assert.match(await page.locator('h1').textContent(), /Catálogo/);
     // Solo la página visible tiene tarjetas en el DOM (buscador sin 26.125 <li>); el total sale del dato de la raíz.
-    assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(realCount, 24));
+    assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(realCount, PAGE_SIZE));
     assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'), String(realCount));
     assert(await page.locator('[data-catalogue-empty]').isHidden());
     assert.deepEqual(await page.locator('.section-context__links a').allInnerTexts(), ['Catálogo', 'Géneros', 'Autores', 'Editoriales', 'Atlas literario', 'Concursos']);
@@ -196,11 +196,11 @@ try {
     await page.locator('input[data-facet="grupo"][value="cocina"]').check();
     await page.getByRole('button', { name: 'Restablecer' }).click();
     assert.equal(await page.locator('input[data-facet]:checked').count(), 0);
-    await page.waitForFunction(n => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,24), realCount);
-    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
+    await page.waitForFunction(([n, size]) => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,size), [realCount, PAGE_SIZE]);
+    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,PAGE_SIZE));
     await page.locator('[data-catalogue-filters] button[type="submit"]').focus();
     await page.keyboard.press('Enter');
-    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
+    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,PAGE_SIZE));
     await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);
     await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo({ top: 0, behavior: 'instant' }); });
     // Reintenta el scroll dentro de la espera: carga perezosa o anclaje de scroll pueden recolocarlo y scrollY puede quedar fraccional.
