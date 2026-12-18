@@ -227,6 +227,19 @@ class CachePorClaveTest(_RepoGit):
 
     def test_otro_json_en_conflicto_sigue_siendo_de_una_persona(self):
         self.assertNotIn('data/reading-catalogue.json', rr.CACHES_POR_CLAVE)
+        self.assertNotIn('data/reading-catalogue.json', rr.RELACIONES)
+
+    def test_relaciones_se_unen_como_conjunto(self):
+        def f(c, l):
+            return {'categoria_id': c, 'libro_id': l}
+        b = self.js([f('a', '1'), f('b', '1'), f('a', '2')])
+        # main reclasifica el libro 1 (quita b, añade c); la rama añade el libro 3 y quita a/2
+        m = self.js([f('a', '1'), f('c', '1'), f('a', '2')])
+        r = self.js([f('a', '1'), f('b', '1'), f('x', '3'), f('y', '3')])
+        self.assertEqual(json.loads(rr.unir_relaciones(b, m, r)),
+                         [f('a', '1'), f('c', '1'), f('x', '3'), f('y', '3')])
+        self.assertIsNone(rr.unir_relaciones(b, self.js({'a': 1}), r))
+        self.assertIsNone(rr.unir_relaciones(None, m, r))
 
 
 class ConflictoSoloFormatoTest(_RepoGit):

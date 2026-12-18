@@ -135,6 +135,40 @@ def unir_cache(base: str | None, main: str | None, rama: str | None) -> str | No
     return json.dumps(out, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
 
 
+# Tablas de relaciones (listas de filas): las de dos ramas se unen como conjuntos. 18/12 (PR #2479, run de
+# regenerar-pr del 18/12 10:51): la carga añadió 1.101 filas de libros nuevos y #2450 reclasificó otros en
+# `libro-categorias.json`, y regenerar-pr abortaba con «Conflictos que no son generados» sin conflicto real.
+RELACIONES = frozenset({'data/reading-catalogue/libro-categorias.json'})
+
+
+def unir_relaciones(base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Fusión a tres bandas de una lista de filas: el orden de main, sin las filas que quitó la rama y con las
+    que añadió al final. None si algún lado no es una lista JSON de objetos."""
+    if base is None or main is None or rama is None:
+        return None
+    try:
+        b, m, r = json.loads(base), json.loads(main), json.loads(rama)
+    except ValueError:
+        return None
+    if not all(isinstance(x, list) and all(isinstance(f, dict) for f in x) for x in (b, m, r)):
+        return None
+
+    def clave(fila):
+        return json.dumps(fila, sort_keys=True, ensure_ascii=False)
+
+    en_base, en_rama = {clave(f) for f in b}, {clave(f) for f in r}
+    quitadas = en_base - en_rama
+    out, vistas = [], set()
+    for fila in m + [f for f in r if clave(f) not in en_base]:
+        k = clave(fila)
+        if k in quitadas or k in vistas:
+            continue
+        vistas.add(k)
+        out.append(fila)
+    texto = catalogue_store.dumps(out)
+    return texto.replace('\n', '\r\n') if '\r\n' in main else texto
+
+
 def _escritores():
     """Escritores JSON candidatos, el canónico de main (`catalogue_store.dumps`, #2375) primero."""
     yield catalogue_store.dumps
@@ -188,6 +222,8 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
         lados = etapa(ruta, 1), etapa(ruta, main_n), etapa(ruta, rama_n)
         if ruta in CACHES_POR_CLAVE and (texto := unir_cache(*lados)) is not None:
             como = 'caché unida por clave (la fecha más reciente si chocan)'
+        elif ruta in RELACIONES and (texto := unir_relaciones(*lados)) is not None:
+            como = 'relaciones unidas como conjunto (altas de los dos lados, bajas de cada uno)'
         elif (texto := solo_versiones(*lados)) is not None:
             como = 'solo versiones ?v= en la rama; contenido de main con esas versiones'
         elif json_de_datos(ruta) and (texto := solo_formato(*lados)) is not None:
