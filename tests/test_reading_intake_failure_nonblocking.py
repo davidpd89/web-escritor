@@ -58,7 +58,7 @@ class IntakeFailure(unittest.TestCase):
             calls.issue.side_effect = issue_error
             calls.assemble.side_effect = assemble_error
             if price_status:
-                def market(config):
+                def market(config, barrido=True):
                     refresh.MARKET_STATUS['precios'] = price_status  # refresh_offers devuelve el estado, no lanza
                     return True
                 calls.market.side_effect = market
@@ -213,7 +213,7 @@ class IntakeFailure(unittest.TestCase):
                 (root / 'assets/reading-covers/alta.webp').write_bytes(b'alta')
                 return {'new_books': ['alta'], 'updated_books': [], 'stats': {'accepted': 1}}
 
-            def market_boom(config):
+            def market_boom(config, barrido=True):
                 catalogue.write_text('["alta", "precio a medias"]\n')
                 market.write_text('{"precios": 1}\n')
                 (root / 'assets/reading-covers/precio.webp').write_bytes(b'precio')

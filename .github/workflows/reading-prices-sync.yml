@@ -1,0 +1,141 @@
+name: Precios Amazon
+# Barrido de precios y portadas de Amazon (Creators API) con su propio presupuesto de tiempo, fuera del camino
+# crítico de la carga de datos (reading-catalogue-sync.yml). 18/12 (run 50182197198): dentro de la carga, el barrido
+# (hasta 8640 peticiones a 1,1 s, ~2 h 38 min) empezó a los 85 min, GitHub canceló el job a los 240 y se perdió todo.
+# Publica por el mismo camino que la carga (punto de guardado, PR de datos automation/reading-catalogue-* con la
+# identidad del bot y publicación protegida): scripts/refresh-reading-catalogue.py --precios (precios_job).
+# La carga solo barre de respaldo si este job lleva más de un día sin barrer (barrido_vencido).
+
+on:
+  schedule:
+    # Tras la cadena nocturna de la carga (encadena hasta las 06:00 de Madrid): 06:23 de Madrid en invierno.
+    # Si una carga sigue en curso o en cola, este job espera su turno en el mismo grupo de concurrencia.
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Solo dice si barrería (datos en vuelo, último barrido); no consulta Amazon ni publica'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  GIT_TERMINAL_PROMPT: '0'
+  GIT_HTTP_LOW_SPEED_LIMIT: '1000'
+  GIT_HTTP_LOW_SPEED_TIME: '120'
+
+jobs:
+  precios:
+    if: ${{ vars.READING_INTAKE_ENABLED == 'true' && (github.ref == 'refs/heads/main' || inputs.dry_run) }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write   # proveedor caído: una issue `fallo` por causa (degrade en scripts/refresh-reading-catalogue.py)
+      pull-requests: write
+      actions: write
+      statuses: write
+    # El mismo grupo que el job intake de la carga: nunca escriben a la vez data/reading-catalogue.json, y la cola
+    # (queue: max) no sustituye una carga encadenada pendiente por este job ni al revés.
+    concurrency:
+      group: reading-catalogue-intake${{ inputs.dry_run && '-ensayo' || '' }}
+      cancel-in-progress: false
+      queue: max
+    # Barrido (~2 h 50 min con el repaso de portadas) + montaje de la PR (MIN_TRASLADO, 45 min) + un ciclo de su CI
+    # (~75 min). El plazo del barrido sale de PUBLICAR_HASTA menos RESERVA_PUBLICAR: lo no barrido vuelve mañana.
+    timeout-minutes: 330
+    steps:
+      # Minutos = timeout-minutes - 10 (limite_del_job recorta todas las esperas a este límite).
+      - name: Límite del job para el publicador
+        run: echo "PUBLICAR_HASTA=$(( $(date +%s) + 320 * 60 ))" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install pinned validation and search dependencies
+        run: |
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements-reading-audio.txt
+          npm ci --ignore-scripts
+      - name: Open the cover store (READING_COVERS_STORE=true)
+        # Igual que en la carga: las portadas que trae Amazon van al almacén externo si está activo; cualquier fallo
+        # al abrirlo deja el almacén apagado y las portadas se guardan en este repositorio. Sin continue-on-error
+        # (política de workflows): el trap convierte cualquier fallo en aviso y el paso sale con 0.
+        if: ${{ !inputs.dry_run && vars.READING_COVERS_STORE == 'true' }}
+        env:
+          COVERS_KEY: ${{ secrets.COVERS_STORE_DEPLOY_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STORE_REPO: ${{ vars.READING_COVERS_STORE_REPO || 'web-escritor-portadas' }}
+          OWNER: ${{ github.repository_owner }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          trap 'echo "::warning::No se pudo abrir el almacén $STORE_REPO (línea $LINENO); este barrido guarda las portadas en el repositorio."; exit 0' ERR
+          kb="$(gh api "repos/$OWNER/$STORE_REPO" -q .size 2>/dev/null || true)"
+          estado="$(python3 scripts/almacen_portadas.py cupo "$kb")"
+          echo "Almacén $STORE_REPO: ${kb:-?} KB ($estado)"
+          if [ "$estado" = lleno ]; then
+            echo "::error::El almacén de portadas $STORE_REPO está lleno: python scripts/almacen_portadas.py nuevo <N>. Este barrido guarda las portadas en el repositorio."
+            exit 0
+          fi
+          [ "$estado" = aviso ] && echo "::warning::El almacén de portadas $STORE_REPO pasa de 800 MB: abrir el siguiente con scripts/almacen_portadas.py nuevo <N>."
+          install -d -m 700 ~/.ssh
+          # 30/11: guardada desde Windows la clave llega con CRLF y OpenSSH la rechaza («error in libcrypto»).
+          printf '%s\n' "$COVERS_KEY" | tr -d '\r' > ~/.ssh/covers_store
+          chmod 600 ~/.ssh/covers_store
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND='ssh -i ~/.ssh/covers_store -o IdentitiesOnly=yes'
+          if ! git clone --quiet --depth 1 "git@github.com:$OWNER/$STORE_REPO.git" "$RUNNER_TEMP/portadas"; then
+            echo "::warning::No se pudo clonar el almacén $STORE_REPO; este barrido guarda las portadas en el repositorio."
+            exit 0
+          fi
+          echo "READING_COVERS_STORE_DIR=$RUNNER_TEMP/portadas" >> "$GITHUB_ENV"
+          echo "READING_COVERS_STORE_URL=https://$OWNER.github.io/$STORE_REPO" >> "$GITHUB_ENV"
+          echo "GIT_SSH_COMMAND=ssh -i $HOME/.ssh/covers_store -o IdentitiesOnly=yes" >> "$GITHUB_ENV"
+      - name: Barrer precios y portadas y publicar por main protegido
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
+          AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
+          AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
+          # R4-9: la PR se abre con la App para que dispare sus comprobaciones; sin ellas se despacha como antes.
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "$DRY_RUN" = 'true' ]; then
+            python scripts/refresh-reading-catalogue.py --precios
+            exit 0
+          fi
+          rc=0
+          python scripts/refresh-reading-catalogue.py --publish --precios || rc=$?
+          # Exit 75: main avanzó durante la CI de la PR. Sus datos están en la PR o en el punto de guardado y la
+          # siguiente carga los traslada sin consultar Amazon otra vez (resume_pending / carry).
+          if [ "$rc" -eq 75 ]; then
+            echo '::notice::PR de precios desfasada: la traslada la siguiente carga sin volver a consultar Amazon.'
+            exit 0
+          fi
+          exit "$rc"
+      - name: Subir el informe del barrido
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: reading-prices-review
+          path: .ci/reading-intake/
+          retention-days: 7
+          if-no-files-found: warn

@@ -12,7 +12,7 @@ import time
 import traceback
 import urllib.request
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -468,30 +468,45 @@ def exigir_tiempo(origen, vuelta=0.0):
         raise MontajeAplazado(origen, restante, necesita)
 
 
-def hoy_utc():
-    """Día de la carga con el criterio de refresh_offers, que escribe `precios_amazon_revision` en UTC."""
-    return datetime.now(timezone.utc).date().isoformat()
+def ahora_utc():
+    """Instante de la carga (ISO, UTC), con el reloj con que refresh_offers fecha los puestos de ventas."""
+    return datetime.now(timezone.utc).isoformat(timespec='seconds')
 
 
-def dia_del_barrido(root=ROOT):
-    """Día (ISO) del barrido de precios más reciente que lleva el catálogo del árbol: la mayor `precios_amazon_revision`
-    de los publicados. Cada noche revisa una parte del catálogo, así que esa fecha es la del último barrido."""
-    libros = catalogue_store.load(root / 'data/reading-catalogue.json')['libros']
-    return max((str(b.get('precios_amazon_revision') or '')[:10] for b in libros if b.get('estado') == 'publicado'), default='')
+def ultimo_barrido(root=ROOT):
+    """Instante (ISO) del último barrido de precios que lleva el árbol: el `actualizado_en` más reciente de los puestos
+    de ventas de assets/reading-market.json, que solo escribe refresh_offers con los grupos guardados. No sirve la mayor
+    `precios_amazon_revision`: las altas de cada carga la fechan hoy (catalogo_amazon) y el barrido parecería al día."""
+    market = read_json(root / 'assets/reading-market.json', {})
+    return max((str(e.get('actualizado_en') or '') for e in market.get('sales_ranks', []) if isinstance(e, dict)), default='')
 
 
-def barrido_vencido(dia_barrido, dia_carga):
-    """¿Hay que consultar Amazon para los precios aunque se reanuden unos datos guardados?
+def _instante(texto):
+    valor = datetime.fromisoformat(texto.replace('Z', '+00:00'))
+    return valor if valor.tzinfo else valor.replace(tzinfo=timezone.utc)
 
-    Reanudar sirve para no repetir trabajo dentro del mismo día. Si el barrido de esos datos es de un día anterior al
-    de la carga (o no hay barrido), reanudar sin consulta deja los precios y ofertas envejeciendo: del 13 al 17/12 cada
-    PR de datos salió roja, la carga siguiente la trasladó «sin nueva consulta» y main se quedó sin barrido nuevo."""
-    return not dia_barrido or dia_barrido < dia_carga
+
+# El barrido tiene su job (Precios Amazon, reading-prices-sync.yml, cada noche): si su último barrido tiene más de
+# esto, el job no corrió o no guardó nada y la carga hace el barrido de respaldo.
+BARRIDO_RESPALDO_HORAS = 24
+
+
+def barrido_vencido(ultimo, ahora):
+    """¿Debe la carga consultar Amazon (barrido de precios y portadas de respaldo), aunque reanude datos guardados?
+
+    El barrido de cada noche lo hace el job Precios Amazon, fuera del camino crítico de la carga (18/12, run
+    50182197198: dentro de la carga se comió el job y se perdió todo). La carga solo lo hace si el último barrido
+    tiene más de BARRIDO_RESPALDO_HORAS o no hay ninguno. Reanudar con un barrido así de viejo tampoco basta: del 13 al
+    17/12 cada PR de datos salió roja, la carga siguiente la trasladó «sin nueva consulta» y main se quedó sin precios."""
+    if not ultimo:
+        return True
+    return _instante(ahora) - _instante(ultimo) > timedelta(hours=BARRIDO_RESPALDO_HORAS)
 
 
 def anunciar_barrido_vencido(origen):
-    print(f'::notice::Los datos de {origen} traen el barrido de precios de {dia_del_barrido() or "ningún día"}, anterior a hoy '
-          f'({hoy_utc()}): se trasladan y además se consulta Amazon (altas, precios y portadas).', flush=True)
+    print(f'::notice::Los datos de {origen} traen el barrido de precios de {ultimo_barrido() or "ningún día"}, de hace '
+          f'más de {BARRIDO_RESPALDO_HORAS} h ({ahora_utc()}): se trasladan y además se consulta Amazon (altas y barrido '
+          'de respaldo de precios y portadas).', flush=True)
 
 
 def unir_heredado(report, heredado):
@@ -543,7 +558,7 @@ def refresh(*, publish=False):
             report_skipped(current, skipped)
             if carried is not None:
                 print(f'Datos de #{replaced} trasladados a main sin nueva consulta: {len(carried)} libros nuevos', flush=True)
-                if not barrido_vencido(dia_del_barrido(), hoy_utc()):
+                if not barrido_vencido(ultimo_barrido(), ahora_utc()):
                     chain_report(len(carried), trasladada_de=current, new_books=carried)
                     return assemble({'new_books': carried, 'updated_books': [], 'stats': {}}, changed=True,
                                     replaced=replaced, source=current)
@@ -574,7 +589,7 @@ def refresh(*, publish=False):
                 drop_checkpoint(saved)
                 continue
             print(f'Datos de {saved} recuperados sin nueva consulta: {len(carried)} libros nuevos', flush=True)
-            if barrido_vencido(dia_del_barrido(), hoy_utc()):
+            if barrido_vencido(ultimo_barrido(), ahora_utc()):
                 heredado = {'new_books': carried, 'consumed': saved}
                 anunciar_barrido_vencido(saved)
                 break
@@ -628,8 +643,13 @@ def refresh(*, publish=False):
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
     market_failure = None
     MARKET_STATUS.clear()
+    # El barrido de precios y portadas de Amazon (~2 h 38 min) va en su job, Precios Amazon (precios_job): aquí solo
+    # de respaldo, si ese job lleva más de un día sin barrer. Así no vuelve al camino crítico de la carga (18/12).
+    respaldo = barrido_vencido(ultimo_barrido(), ahora_utc())
+    print(f'Barrido de precios: {"de respaldo en la carga" if respaldo else "lo hace el job Precios Amazon"} '
+          f'(último: {ultimo_barrido() or "ninguno"})', flush=True)
     try:
-        changed = market_refresh(config)
+        changed = market_refresh(config, barrido=respaldo)
     except (Exception, SystemExit) as exc:  # noqa: BLE001
         market_failure = exc
         print(f'::error::Precios y portadas fallidos ({type(exc).__name__}: {exc}); se deshacen y siguen las altas',
@@ -839,7 +859,12 @@ def amazon_intake(config, publish):
 
 
 CATALOGO_MAXIMO = 90 * 1024 * 1024   # GitHub rechaza ficheros de 100 MB; las sinopsis no pueden dejar la carga sin push
-RESERVA_PUBLICAR = 120 * 60          # construir, CI de la PR (~75 min) y Pages caben después de la fase
+# Un ciclo de CI de la PR de datos con su publicación (~75 min, reading-catalogue-sync.yml).
+CICLO_CI_PR = 75 * 60
+# Lo que necesita lo que viene tras una fase de consulta (sinopsis, autores, sellos, precios del job propio): montar
+# la PR (MIN_TRASLADO) y un ciclo de su CI. Una sola definición (18/12): había otra de 75 min más abajo que, por ser
+# la última, valía también para estas fases desde #1795 y les dejaba 45 min de montaje sin reservar.
+RESERVA_PUBLICAR = MIN_TRASLADO + CICLO_CI_PR
 SINOPSIS_ENSAYO = 5
 SINOPSIS_MINIMO = 10 * 60           # una publicación previa no consume también todo el tiempo de esta fase
 
@@ -934,14 +959,12 @@ def sinopsis_refresh(config, *, publish):
 
 
 PROVIDER_DOWN = ('provider_unavailable', 'pending_amazon_eligibility')
-# Lo que necesita lo que viene tras el barrido de precios, sumado de lo que ya reserva cada fase: los ratos mínimos de
-# sinopsis, autores y sellos (corren aunque el plazo común haya vencido), montar la PR (MIN_TRASLADO, ~26 min medidos
-# con margen) y un ciclo de CI de la PR de datos con la publicación (~75 min, reading-catalogue-sync.yml). Medido
-# (carga 50182197198, 18/12): sin plazo, el barrido (8640 peticiones a 1,1 s, ~2 h 38 min) empezó a los 85 min y GitHub
-# canceló el job a los 240 sin guardar un solo precio.
-CICLO_CI_PR = 75 * 60
+# Barrido de respaldo dentro de la carga: lo que viene tras él son los ratos mínimos de sinopsis, autores y sellos
+# (corren aunque el plazo común haya vencido) más RESERVA_PUBLICAR. Medido (carga 50182197198, 18/12): sin plazo, el
+# barrido (8640 peticiones a 1,1 s, ~2 h 38 min) empezó a los 85 min y GitHub canceló el job a los 240 sin guardar
+# un solo precio. Por eso el barrido tiene ahora su propio job (precios_job, reading-prices-sync.yml).
 RESERVA_TRAS_PRECIOS = int(os.environ.get(
-    'READING_RESERVA_PRECIOS', SINOPSIS_MINIMO + AUTORES_MINIMO + SELLOS_MINIMO + MIN_TRASLADO + CICLO_CI_PR))
+    'READING_RESERVA_PRECIOS', SINOPSIS_MINIMO + AUTORES_MINIMO + SELLOS_MINIMO + RESERVA_PUBLICAR))
 
 
 def plazo_de_precios(reserva=None):
@@ -952,8 +975,11 @@ def plazo_de_precios(reserva=None):
 MARKET_STATUS = {}  # estado del barrido de precios de la última market_refresh (refresh_offers no lanza)
 
 
-def market_refresh(config):
-    """Valoraciones, formatos, portadas y precios: devuelve si cambió algún dato publicado."""
+def market_refresh(config, barrido=True):
+    """Valoraciones, formatos, portadas y precios: devuelve si cambió algún dato publicado.
+
+    `barrido=False`: sin el repaso de portadas ni el barrido de precios de Amazon (barrido_amazon), que tienen su
+    propio job (precios_job); la carga solo los hace de respaldo (barrido_vencido)."""
     MARKET_STATUS.clear()
     # This runs DAILY, even when publishers have no new ISBNs.
     # Single writer and ONE generated PR for publisher + rating changes.
@@ -1009,8 +1035,21 @@ def market_refresh(config):
                                          datetime.now(timezone.utc),limit=int(amazon_config['real_covers_per_run']))
         print('Portadas Amazon: '+json.dumps(cover_stats,ensure_ascii=True),flush=True)
         changed_ratings=catalogue_store.save(ROOT/'data/reading-catalogue.json',books) or changed_ratings
+    if barrido:
+        changed_ratings=barrido_amazon(config,market) or changed_ratings
+    return changed_ratings
+
+
+def barrido_amazon(config, market=None, reserva=None):
+    """Repaso de portadas tipográficas y barrido de precios de Amazon (Creators API), con plazo desde PUBLICAR_HASTA
+    menos `reserva` (por defecto RESERVA_TRAS_PRECIOS, la de la carga). Guarda lo hecho aunque se corte y devuelve si
+    cambió el catálogo o el mercado. El estado del barrido queda en MARKET_STATUS['precios']."""
+    market_path=ROOT/'assets/reading-market.json'
+    market=read_json(market_path) if market is None else market
+    amazon_config=config.get('amazon_price_refresh',{})
     amazon_id=os.getenv('AMAZON_CREATORS_CLIENT_ID','').strip()
     amazon_secret=os.getenv('AMAZON_CREATORS_CLIENT_SECRET','').strip()
+    changed=False
     if amazon_config.get('enabled') and amazon_id and amazon_secret:
         from reading_amazon_market import CreatorsPrices, fetch_amazon_image, refresh_offers, swap_cover
         from reading_intake_pipeline import amazon_cover_bytes as cover_bytes
@@ -1018,10 +1057,11 @@ def market_refresh(config):
         tag=config['amazon_partner_tag']
         now=datetime.now(timezone.utc)
         provider=CreatorsPrices(amazon_id,amazon_secret,tag)
-        plazo=plazo_de_precios()
+        reserva=RESERVA_TRAS_PRECIOS if reserva is None else reserva
+        plazo=plazo_de_precios(reserva)
         if plazo is not None:
             print(f'Precios Amazon: plazo en {int((plazo-time.monotonic())//60)} min '
-                  f'(reserva {RESERVA_TRAS_PRECIOS//60} min para lo que sigue)',flush=True)
+                  f'(reserva {reserva//60} min para lo que sigue)',flush=True)
         if amazon_config.get('cover_recheck_requests',600):
             # Portadas aparte del barrido de precios: cada noche se repasan todas las tipográficas.
             from reading_amazon_market import recheck_generated_covers
@@ -1038,10 +1078,10 @@ def market_refresh(config):
         MARKET_STATUS['precios']=price_stats.get('status')
         write_if_changed(ROOT/'.ci/reading-intake/prices-report.json',price_stats)
         print('Precios Amazon: '+json.dumps(price_stats,ensure_ascii=True),flush=True)
-        changed_ratings=catalogue_store.save(ROOT/'data/reading-catalogue.json',books) or changed_ratings
+        changed=catalogue_store.save(ROOT/'data/reading-catalogue.json',books)
         # Puestos de «más vendidos»: dato de mercado con caducidad, fuera de la ficha del libro.
-        changed_ratings=write_changed(market_path,market) or changed_ratings
-    return changed_ratings
+        changed=write_changed(market_path,market) or changed
+    return changed
 
 
 def fetch_cover_json(url):
@@ -1178,8 +1218,6 @@ def sin_libro_del_artefacto(unattributed):
     return suyos, [f for f in unattributed if not f['test'].startswith(ARTEFACTO_PREFIJO)]
 
 
-RESERVA_PUBLICAR = 75 * 60  # lo que necesitan la PR, su CI y la publicación tras abrirla
-
 
 def paginas_nuevas():
     """Páginas generadas que HEAD no tiene (las de las altas de esta noche y sus derivadas: autores, sellos,
@@ -1266,7 +1304,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
     published = reading_quarantine.committed(ROOT)
     cands = bis.candidatos(data, published)
     hasta = os.environ.get('PUBLICAR_HASTA', '').strip()
-    hasta = int(hasta) - RESERVA_PUBLICAR if hasta.isdigit() else None
+    hasta = int(hasta) - CICLO_CI_PR if hasta.isdigit() else None  # la PR, su CI y la publicación tras abrirla
     sondas = []
     paginas = PaginasDeSonda(reconstruir or (lambda: materializar.construir(ROOT)))
     modo = {'paginas': False}
@@ -1523,7 +1561,10 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     body = ROOT / '.ci/reading-intake/pr-body.md'
     body.parent.mkdir(parents=True, exist_ok=True)
     body.write_text((f'Sustituye a #{replaced}: mismos datos consultados, trasladados al main actual y con páginas e índices regenerados.\n\n'
-                     if replaced else '') + 'Incorpora ' + str(len(report['new_books'])) + ' ediciones verificadas en sus fichas editoriales oficiales.\n\n'
+                     if replaced else '')
+                    + ('Barrido de precios y portadas de Amazon (job Precios Amazon, reading-prices-sync.yml).\n\n'
+                       if report['stats'].get('fuente') == PRECIOS_FUENTE else '')
+                    + 'Incorpora ' + str(len(report['new_books'])) + ' ediciones verificadas en sus fichas editoriales oficiales.\n\n'
                     'Carga sin LLM ni API de pago; portadas optimizadas, ISBN comprobados, autores y enlaces internos generados. '
                     'No importa precios ni valoraciones sin un proveedor autorizado. Los candidatos incompletos quedan pendientes.\n\n'
                     + quarantine_alert_note()
@@ -1558,9 +1599,58 @@ def firma_codigo(exc):
     return f'código: {type(exc).__name__} en {lugar}'
 
 
-def main(publish):
+PRECIOS_FUENTE = 'precios_amazon'
+
+
+def precios_job(*, publish=False):
+    """Job Precios Amazon (reading-prices-sync.yml): el barrido de precios y portadas de Amazon con su propio
+    presupuesto de tiempo, fuera del camino crítico de la carga de datos (18/12, run 50182197198).
+
+    Publica por el mismo camino que la carga: punto de guardado (automation/reading-datos-*), `assemble` y PR de datos
+    automation/reading-catalogue-* con la identidad del bot y la publicación protegida. Si la PR no llega a fusionarse,
+    la carga siguiente la reanuda o la traslada como cualquier lote suyo. Comparte el grupo de concurrencia con la
+    carga, así que nunca escriben a la vez; si la carga dejó datos en vuelo (PR abierta o punto de guardado), no se abre
+    otra PR de datos encima: el barrido espera a mañana y, si pasa un día, la carga lo hace de respaldo."""
+    config = read_json(ROOT / 'data/reading-intake-config.json')
+    if not config.get('amazon_price_refresh', {}).get('enabled'):
+        print('Precios Amazon: barrido desactivado en la configuración (amazon_price_refresh.enabled)', flush=True)
+        return None
+    if publish and subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).strip():
+        raise ValueError('La publicación automática exige un checkout limpio')
+    if publish and not config.get('autopublish'):
+        raise ValueError('Autopublicación desactivada en la configuración')
+    opened = gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--base', 'main', '--json', 'headRefName')
+    en_vuelo = pending_batches(opened) + checkpoints()
+    if en_vuelo:
+        print(f'::notice::Precios Amazon: la carga tiene datos en vuelo ({", ".join(en_vuelo)}); no se abre otra PR de '
+              'datos encima. El barrido vuelve mañana (o lo hace la carga de respaldo si pasa un día).', flush=True)
+        return None
+    if not publish:
+        print(f'Precios Amazon (ensayo): se barrería con reserva de {RESERVA_PUBLICAR // 60} min para publicar; '
+              f'último barrido: {ultimo_barrido() or "ninguno"}', flush=True)
+        return None
+    MARKET_STATUS.clear()
+    changed = barrido_amazon(config, reserva=RESERVA_PUBLICAR)
+    if MARKET_STATUS.get('precios') in PROVIDER_DOWN:
+        degrade('precios y portadas', RuntimeError(f"proveedor de precios: {MARKET_STATUS['precios']}"),
+                'lo guardado se publica; si pasa un día sin barrido, la carga lo hace de respaldo')
+    if not changed:
+        print('Precios Amazon: nada cambió; no hay PR', flush=True)
+        return None
+    day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
+    # A salvo antes de construir: si el montaje o la CI fallan, la carga siguiente lo recupera con carry.
+    saved = save_checkpoint(day)
+    follow_main()
+    return assemble({'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': PRECIOS_FUENTE}},
+                    changed=True, checkpoint=saved)
+
+
+def main(publish, precios=False):
     try:
-        refresh(publish=publish)
+        if precios:
+            precios_job(publish=publish)
+        else:
+            refresh(publish=publish)
     except publisher.publication.StaleMerge as exc:
         # The stale bot PR is closed and regenerated by the next invocation.
         print(exc, flush=True)
@@ -1593,5 +1683,7 @@ def main(publish):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--publish', action='store_true')
+    parser.add_argument('--precios', action='store_true',
+                        help='solo el barrido de precios y portadas de Amazon (job Precios Amazon, reading-prices-sync.yml)')
     args = parser.parse_args()
-    main(args.publish)
+    main(args.publish, precios=args.precios)
