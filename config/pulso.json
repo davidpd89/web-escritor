@@ -1,5 +1,5 @@
 {
- "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: nombre del patrón de progreso (PATRONES en pulso.py); pausa: nombre de PAUSAS; local: JSON de estado_local; workflow: Actions; main_rojo: último veredicto de cada workflow en main (ignorar = nombres). max_horas = horas sin correr o sin avanzar antes de avisar.",
+ "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: nombre del patrón de progreso (PATRONES en pulso.py); pausa: nombre de PAUSAS; local: JSON de estado_local; workflow: Actions; disco: GB libres (minimo_gb); main_rojo: último veredicto de cada workflow en main (ignorar = nombres). max_horas = horas sin correr o sin avanzar antes de avisar.",
  "avisos": {
   "recuperaciones": false
  },
@@ -112,7 +112,21 @@
    "paso": "Ciclo diario completado"
   },
   {
+   "nombre": "cola bug-web",
+   "avisar": false,
+   "_motivo": "La atienden los trabajadores; seguimiento en log, sin requerir a David.",
+   "bugs_web": true,
+   "dias": 3
+  },
+  {
+   "nombre": "disco C libre",
+   "disco": "C:/",
+   "minimo_gb": 10
+  },
+  {
    "nombre": "cupo workers",
+   "avisar": false,
+   "_motivo": "Cupo diario que se restablece solo; conservar estado y registro.",
    "cupo_workers": 100000,
    "umbral": 0.8
   },
@@ -125,9 +139,35 @@
    "ignorar": []
   },
   {
+   "nombre": "racha roja en main",
+   "racha_main": true,
+   "minimo": 3,
+   "ventana": 300
+  },
+  {
+   "nombre": "PR con auto-merge atascada",
+   "pr_atascada": true,
+   "max_min": 60
+  },
+  {
    "nombre": "smoke producción",
    "workflow": "production-smoke-monitor.yml",
    "max_horas": 13
+  },
+  {
+   "nombre": "SLO de CI: PR pequeña de creación a fusión",
+   "avisar": false,
+   "slo_ci": true,
+   "p50_min": 30,
+   "p90_min": 60,
+   "dias": 30,
+   "postmerge": [
+    "lighthouse-ci.yml",
+    "pa11y-baseline.yml",
+    "sitewide-reflow-qa.yml"
+   ],
+   "sin_valor_dias": 30,
+   "_motivo": "ADR 0009: avisa si el SLO se incumple dos días seguidos o si un check posterior a la fusión pasa 30 días sin cazar nada. Umbrales = config/checks-requeridos.json (lo exige tests/test_ci_arquitectura.py)."
   }
  ]
 }

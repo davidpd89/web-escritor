@@ -1,0 +1,159 @@
+{
+ "runs": 150,
+ "jobs": [
+  {
+   "job": "Comprobaciones previas",
+   "nivel": 1,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 6,
+   "duracion_p90_s": 11,
+   "espera_p50_min": 18.2,
+   "espera_p90_min": 47.6,
+   "corto": true
+  },
+  {
+   "job": "Orden de los contratos",
+   "nivel": 1,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 25,
+   "duracion_p90_s": 36,
+   "espera_p50_min": 16.8,
+   "espera_p90_min": 52.5,
+   "corto": true
+  },
+  {
+   "job": "Construir generados",
+   "nivel": 2,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 49,
+   "duracion_p90_s": 949,
+   "espera_p50_min": 22.6,
+   "espera_p90_min": 56.4,
+   "corto": true
+  },
+  {
+   "job": "SonarCloud sin suspender",
+   "nivel": 2,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 6,
+   "duracion_p90_s": 218,
+   "espera_p50_min": 24.0,
+   "espera_p90_min": 56.6,
+   "corto": true
+  },
+  {
+   "job": "Comprobaciones del artefacto",
+   "nivel": 3,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 586,
+   "duracion_p90_s": 763,
+   "espera_p50_min": 42.2,
+   "espera_p90_min": 88.0,
+   "corto": false
+  },
+  {
+   "job": "Contratos Python (1/3)",
+   "nivel": 3,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 853,
+   "duracion_p90_s": 1139,
+   "espera_p50_min": 40.7,
+   "espera_p90_min": 86.8,
+   "corto": false
+  },
+  {
+   "job": "Contratos Python (2/3)",
+   "nivel": 3,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 858,
+   "duracion_p90_s": 1101,
+   "espera_p50_min": 45.3,
+   "espera_p90_min": 83.3,
+   "corto": false
+  },
+  {
+   "job": "Contratos Python (3/3)",
+   "nivel": 3,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 790,
+   "duracion_p90_s": 1046,
+   "espera_p50_min": 40.0,
+   "espera_p90_min": 85.5,
+   "corto": false
+  },
+  {
+   "job": "Evidencia de publicación (2/3)",
+   "nivel": 3,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 325,
+   "duracion_p90_s": 453,
+   "espera_p50_min": 41.5,
+   "espera_p90_min": 89.6,
+   "corto": false
+  },
+  {
+   "job": "Evidencia de publicación (3/3)",
+   "nivel": 3,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 415,
+   "duracion_p90_s": 594,
+   "espera_p50_min": 47.4,
+   "espera_p90_min": 89.9,
+   "corto": false
+  },
+  {
+   "job": "Humo del catálogo",
+   "nivel": 3,
+   "corridos": 79,
+   "saltados": 71,
+   "duracion_p50_s": 275,
+   "duracion_p90_s": 311,
+   "espera_p50_min": 38.2,
+   "espera_p90_min": 85.9,
+   "corto": false
+  },
+  {
+   "job": "public-artifact-contract",
+   "nivel": 3,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 320,
+   "duracion_p90_s": 403,
+   "espera_p50_min": 40.1,
+   "espera_p90_min": 87.5,
+   "corto": false
+  },
+  {
+   "job": "Required merge gate",
+   "nivel": 4,
+   "corridos": 150,
+   "saltados": 0,
+   "duracion_p50_s": 3,
+   "duracion_p90_s": 5,
+   "espera_p50_min": 13.4,
+   "espera_p90_min": 37.8,
+   "corto": true
+  },
+  {
+   "job": "Avisar al controlador de fusión",
+   "nivel": 5,
+   "corridos": 6,
+   "saltados": 15,
+   "duracion_p50_s": 4,
+   "duracion_p90_s": 5,
+   "espera_p50_min": 11.4,
+   "espera_p90_min": 14.0,
+   "corto": true
+  }
+ ]
+}

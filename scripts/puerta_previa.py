@@ -21,6 +21,10 @@ Corre cada uno igual que scripts/run-python-contracts.sh (guion con python, subr
 run-unittest-contract.py, que usa pytest para los de estilo pytest), sin red y en paralelo.
 
   python scripts/puerta_previa.py             # elegir y correr
+Si la selección supera el umbral calculado (ver PRESUPUESTO_S), corre solo lo tocado directamente y ANTES DE CADA PUSH,
+imprime «RESTO DELEGADO A ACTIONS (N contratos)» y no espera al resto.
+
+  python scripts/puerta_previa.py --completa  # forzar todos los contratos elegidos, sin delegar
   python scripts/puerta_previa.py --lista     # solo decir qué correría y por qué
   python scripts/puerta_previa.py --instalar  # gancho pre-push en este clon (todos sus worktrees)
 """
@@ -28,6 +32,7 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
+import json
 import os
 import re
 import shutil
@@ -49,9 +54,24 @@ def raiz_actual() -> Path:
 PATRON_CONTRATO = re.compile(r'^tests/test[-_][^/]*\.py$')
 # Un contrato que recorre la carpeta de workflows la nombra así: '.github/workflows' o ROOT / '.github' / 'workflows'.
 RECORRE_WORKFLOWS = re.compile(r"\.github/workflows|['\"]workflows['\"]")
-# Un fichero nuevo en scripts/ o tests/ lo ven los contratos que recorren la carpeta entera (registros, imports).
-RECORRE_CARPETA = {c: re.compile(rf"['\"/]{c}['\"]?\s*\)?\s*\.(?:r?glob|iterdir|walk)\(|{c}/\*|{c}/\*\*")
-                   for c in ('scripts', 'tests')}
+# Un fichero nuevo (o, fuera de scripts/ y tests/, tocado) en una carpeta de primer nivel lo ven los contratos que la
+# recorren entera (registros, imports, qa/*.mjs: #2381 17/12 perdio una vuelta por test_salida_qa_js.py).
+def carpetas_versionadas() -> list[str]:
+    r = subprocess.run(['git', 'ls-tree', '-d', '-z', '--name-only', 'HEAD'], cwd=RAIZ, capture_output=True,
+                       check=False)
+    nombres = [n for n in git_estado.partir(r.stdout) if re.fullmatch(r'[A-Za-z][\w-]*', n)]
+    return sorted(set(nombres) | {'scripts', 'tests', 'qa', 'assets', 'data', 'config'})
+
+
+def patron_recorre(c: str) -> re.Pattern:
+    e = re.escape(c)
+    return re.compile(rf"['\"/]{e}['\"]?\s*\)?\s*\.(?:r?glob|iterdir|walk)\(|(?<![\w.-]){e}/\*")
+
+
+RECORRE_CARPETA = {c: patron_recorre(c) for c in carpetas_versionadas()}
+# Un fichero tocado cuenta si es .py (cualquier carpeta) o cualquiera en estas (qa/*.mjs, assets/x.js). No docs/ ni
+# el resto: tocar un .md elegiria cientos de contratos que solo listan docs/.
+CUALQUIER_FICHERO = ('qa', 'assets', 'data', 'config')
 # Verificador (orden con sus argumentos) -> ficheros que lo pueden romper. Son los pasos de
 # carcasa-publica-qa.yml que leen todo el repo y que en la PR solo corren si cambia su propio workflow.
 _JS_PUBLICO = r'assets/[^/]+\.js|script\.js'
@@ -67,12 +87,42 @@ PIDE_RECOMENDACIONES = re.compile(r'No such file or directory: .{0,200}recomenda
 LEE_GENERADO = re.compile(r'recomendaciones/|editoriales/|pagefind', re.I)
 # La puerta da respuesta rápida; un contrato lento lo corre igual la CI. 900 s por contrato la hacía de >10 min.
 PLAZO_S = int(os.environ.get('CONTRATO_TIMEOUT_S', '300'))
-GANCHO = """#!/bin/sh
-# Instalado por scripts/puerta_previa.py --instalar: corre la puerta previa del worktree que hace push.
-# Las ramas que aún no tienen el script pasan sin más.
+# Umbral de delegación (17/12, pp1): #2425 listó 239 contratos y la puerta tardó >10 min; los trabajadores se quedaban
+# esperando y no hacían push (h7c, h8b, b5). Criterio, calculado y no fijo: la puerta debe caber en PRESUPUESTO_S.
+#   umbral = PRESUPUESTO_S * trabajos_en_paralelo / duración_media_por_contrato
+# La duración media sale de las ejecuciones anteriores (media móvil en .local/puerta_duraciones.json, que escribe la
+# propia puerta); sin datos se usa DURACION_DEFECTO_S, medida en #2425 (>600 s con 239 contratos y ~8 hilos ≈ 20-30 s).
+# Con 8 hilos y la media por defecto: 480 * 8 / 30 = 128 contratos. Por encima, solo se corre lo tocado directamente
+# (contratos tocados y verificadores tras fusionar) y ANTES DE CADA PUSH; el resto lo cubre Actions. --completa fuerza todo.
+PRESUPUESTO_S = int(os.environ.get('PUERTA_PRESUPUESTO_S', '480'))
+DURACION_DEFECTO_S = 30.0
+UMBRAL_MINIMO = 10
+DURACIONES = RAIZ / '.local' / 'puerta_duraciones.json'
+# ANTES DE CADA PUSH (norma-corta): vigilantes rápidos que siempre se corren, también con la selección delegada.
+ANTES_DE_PUSH = ('tests/test_reparar_en_origen.py', 'tests/test_check_reading_data_cobertura.py',
+                 'tests/test_gh_listas.py', 'tests/test_git_rutas_nul.py')
+GANCHO = r"""#!/bin/sh
+# Instalado por scripts/puerta_previa.py --instalar. Corre en TODOS los worktrees del clon al hacer push.
+# Se salta en ramas de automatizacion y en main. Para saltarlo a mano: SKIP_PREPUSH=1 git push
+[ -n "$SKIP_PREPUSH" ] && exit 0
+rama=$(git rev-parse --abbrev-ref HEAD 2>/dev/null)
+case "$rama" in automation/*|main) exit 0;; esac
 raiz=$(git rev-parse --show-toplevel) || exit 0
-[ -f "$raiz/scripts/puerta_previa.py" ] || exit 0
-cd "$raiz" && exec python scripts/puerta_previa.py --desde-gancho
+# 16/12: un merge dejo <<<<<<< en v1-shell.js (#2314) y solo lo vio la regresion visual 40 min despues.
+if git diff origin/main...HEAD 2>/dev/null | grep -qE '^\+(<<<<<<< |>>>>>>> )'; then
+  git diff origin/main...HEAD | grep -nE '^\+(<<<<<<< |>>>>>>> )' | head -5
+  echo "[pre-push] FALLA: marcadores de conflicto en el diff contra main. Resuelve el merge antes de empujar."
+  exit 1
+fi
+cambios=$(git diff --name-only origin/main...HEAD 2>/dev/null | grep -E '\.(py|json|js|mjs|css|tmpl|html)$' | head -1)
+[ -z "$cambios" ] && exit 0
+cd "$raiz" || exit 0
+# 16/12: un solo comando (base + tocados + builders + Sonar); no repite lo que ya paso para este commit y esta base.
+if [ -f scripts/antes_de_push.py ]; then
+  exec python scripts/antes_de_push.py --desde-gancho
+fi
+[ -f scripts/puerta_previa.py ] && exec python scripts/puerta_previa.py --desde-gancho
+exit 0
 """
 
 
@@ -123,7 +173,8 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
     """{contrato: motivo} de los contratos que pueden romperse con estos cambios (`nuevos`: los ficheros añadidos)."""
     nuevos_en = sorted({n.split('/', 1)[0] for n in nuevos} & set(RECORRE_CARPETA))
     # Los trinquetes barren toda la carpeta: un .py modificado también puede romperlos (#2000, `git ls-files` suelto).
-    py_en = sorted({r.split('/', 1)[0] for r in rutas if r.endswith('.py')} & set(RECORRE_CARPETA) - set(nuevos_en))
+    py_en = sorted({r.split('/', 1)[0] for r in rutas if r.endswith('.py') or r.split('/', 1)[0] in CUALQUIER_FICHERO}
+                   & set(RECORRE_CARPETA) - set(nuevos_en))
     contratos = {f'tests/{f.name}': f.read_text(encoding='utf-8', errors='replace')
                  for f in sorted((raiz / 'tests').glob('test[-_]*.py'))}
     scripts = {f'scripts/{f.name}': f.read_text(encoding='utf-8', errors='replace')
@@ -176,7 +227,7 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
             motivo = next((f'recorre {c}/ y hay ficheros nuevos' for c in nuevos_en
                            if RECORRE_CARPETA[c].search(texto)), None)
         if motivo is None:
-            motivo = next((f'recorre {c}/ y cambia un .py suyo' for c in py_en
+            motivo = next((f'recorre {c}/ y cambia un fichero suyo' for c in py_en
                            if RECORRE_CARPETA[c].search(texto)), None)
         if motivo is None:
             motivo = next((f'importa {m}' for s, m in intermedios.items() if _nombra(texto, s)), None)
@@ -187,6 +238,45 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
         if origen:
             elegidos[orden] = f'verificador tras fusionar (ADR 0003), toca {origen}'
     return dict(sorted(elegidos.items()))
+
+
+def duracion_media(fichero: Path = DURACIONES) -> float:
+    """Segundos medios por contrato de las ejecuciones anteriores; sin datos (o ilegibles), DURACION_DEFECTO_S."""
+    try:
+        media = float(json.loads(fichero.read_text(encoding='utf-8'))['media'])
+    except (OSError, ValueError, KeyError, TypeError):
+        return DURACION_DEFECTO_S
+    return media if media > 0 else DURACION_DEFECTO_S
+
+
+def umbral(hilos: int, media: float | None = None) -> int:
+    """Cuántos contratos caben en PRESUPUESTO_S con `hilos` en paralelo (mínimo UMBRAL_MINIMO)."""
+    media = media if media and media > 0 else DURACION_DEFECTO_S
+    return max(UMBRAL_MINIMO, int(PRESUPUESTO_S * max(1, hilos) / media))
+
+
+def recortar(elegidos: dict[str, str], raiz: Path) -> tuple[dict[str, str], int]:
+    """(lo que se corre en local, contratos delegados a Actions): lo tocado directamente (contratos tocados y
+    verificadores tras fusionar) más ANTES_DE_PUSH. El resto de lo elegido es lo delegado."""
+    propios = {c: m for c, m in elegidos.items() if m == 'tocado' or m.startswith('verificador tras fusionar')}
+    for c in ANTES_DE_PUSH:
+        if (raiz / c).is_file():
+            propios.setdefault(c, 'ANTES DE CADA PUSH')
+    return dict(sorted(propios.items())), len(set(elegidos) - set(propios))
+
+
+def anotar_duraciones(segundos: list[float], fichero: Path = DURACIONES) -> None:
+    """Media móvil (peso 1/2 a lo anterior) de la duración por contrato; es la base del umbral siguiente."""
+    if not segundos:
+        return
+    media = sum(segundos) / len(segundos)
+    previa = duracion_media(fichero) if fichero.is_file() else media
+    try:
+        fichero.parent.mkdir(parents=True, exist_ok=True)
+        fichero.write_text(json.dumps({'media': round((previa + media) / 2, 2), 'contratos': len(segundos)}),
+                           encoding='utf-8')
+    except OSError:
+        pass                                  # solo afina el umbral; no puede tumbar la puerta
 
 
 def arbol_de_prueba(raiz: Path, destino: Path) -> Path:
@@ -239,6 +329,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument('--base', default='origin/main')
     ap.add_argument('--lista', action='store_true', help='solo mostrar qué correría y por qué')
     ap.add_argument('--instalar', action='store_true', help='instalar el gancho pre-push en este clon')
+    ap.add_argument('--completa', action='store_true', help='correr todos los contratos elegidos, sin delegar en Actions')
     ap.add_argument('--desde-gancho', action='store_true', help=argparse.SUPPRESS)
     ap.add_argument('-j', type=int, default=os.cpu_count() or 4)
     a = ap.parse_args(argv)
@@ -249,7 +340,8 @@ def main(argv: list[str] | None = None) -> int:
         ganchos = Path(git('rev-parse', '--path-format=absolute', '--git-common-dir').strip()) / 'hooks'
         ganchos.mkdir(exist_ok=True)
         destino = ganchos / 'pre-push'
-        if destino.exists() and 'puerta_previa.py' not in destino.read_text(encoding='utf-8', errors='replace'):
+        previo = destino.read_text(encoding='utf-8', errors='replace') if destino.exists() else ''
+        if previo and not re.search(r'puerta_previa\.py|Puerta local automatica|antes_de_push\.py', previo):
             print(f'ya hay un pre-push que no es este: {destino}; no lo piso', file=sys.stderr)
             return 1
         destino.write_text(GANCHO, encoding='utf-8', newline='\n')
@@ -261,12 +353,18 @@ def main(argv: list[str] | None = None) -> int:
     rutas, nuevos = tocados(a.base, raiz)
     elegidos = elegir(rutas, raiz, tuple(nuevos))
     print(f'puerta previa: {len(rutas)} ficheros cambiados, {len(elegidos)} contratos afectados')
+    limite = umbral(a.j, duracion_media())
+    if not a.completa and len(elegidos) > limite:
+        print(f'más de {limite} contratos (umbral: {PRESUPUESTO_S} s x {a.j} hilos / {duracion_media():.0f} s por '
+              'contrato); en local solo lo tocado directamente y ANTES DE CADA PUSH (--completa para todo)')
+        elegidos, delegados = recortar(elegidos, raiz)
+        print(f'RESTO DELEGADO A ACTIONS ({delegados} contratos)')
     for c, motivo in elegidos.items():
         print(f'  {c}  ({motivo})')
     if a.lista or not elegidos:
         return 0
 
-    fallos, sin_recomendaciones, lentos = [], [], []
+    fallos, sin_recomendaciones, lentos, duraciones = [], [], [], []
     with tempfile.TemporaryDirectory(prefix='puerta-previa-', ignore_cleanup_errors=True) as tmp:
         (Path(tmp) / 'pytest').mkdir()
         arbol = raiz
@@ -281,6 +379,8 @@ def main(argv: list[str] | None = None) -> int:
                 for contrato, rc, segundos, salida in pool.map(
                         lambda c: correr_uno(c, arbol, Path(tmp) / 'pytest'), elegidos):
                     print(f'{"ok " if rc == 0 else "FALLA"} {segundos:5.0f} s  {contrato}')
+                    if rc != 124:
+                        duraciones.append(segundos)
                     if rc == 124:
                         lentos.append(contrato)
                     elif rc and (arbol != raiz and PIDE_RECOMENDACIONES.search(salida)
@@ -291,6 +391,8 @@ def main(argv: list[str] | None = None) -> int:
         finally:
             if arbol != raiz:
                 git('worktree', 'remove', '--force', str(arbol), cwd=raiz)
+    if len(duraciones) >= 5:                  # con pocos contratos la media no dice nada del resto
+        anotar_duraciones(duraciones)
     for contrato, salida in fallos:
         print(f'\n===== {contrato} =====\n{salida[-4000:]}')
     if sin_recomendaciones:

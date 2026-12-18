@@ -12,6 +12,12 @@ no el código de salida:
   pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
 - `main_rojo`: el último veredicto de algún workflow en main es un fallo (cancelados y saltados no cuentan; `ignorar`
   excluye por nombre). Los QA que solo corren tras fusionar dejaron main en rojo horas sin aviso (09/12).
+- `racha_main`: un workflow con `minimo` (3) o más fallos seguidos en main por push o schedule (16 rojos de
+  recommendations-browser-qa y 37 de reading-failure-resilience pasaron sin aviso: el último veredicto ya lo daba
+  `main_rojo`, pero nadie contaba la racha).
+- `pr_atascada`: PR abierta con auto-merge activado desde hace más de `max_min` (60) minutos y en DIRTY o BLOCKED.
+- `bugs_web`: la cola de issues `bug-web` abiertas crece `dias` (3) días seguidos (scripts/bugs_web.py, jefe16).
+- `disco`: GB libres de la unidad por debajo de `minimo_gb` (10): el disco C: lleno paró tareas el 15/12.
 - `cupo_workers`: invocaciones de Workers de hoy (UTC, GraphQL) por encima de `umbral` × `cupo_workers`. Al pasar el
   cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
   cayó así sin aviso. Credenciales: CLOUDFLARE_ANALYTICS_TOKEN o la sesión OAuth de wrangler (`wrangler login`).
@@ -19,14 +25,17 @@ no el código de salida:
 Avisa por ntfy al caer y repite cada `RECORDATORIO_H` mientras siga mal; la configuración permite silenciar
 comprobaciones internas (`avisar: false`) y recuperaciones (`avisos.recuperaciones: false`), conservando el estado,
 para no acostumbrar a ignorarlo. Si existe `HEALTHCHECKS_PULSO_URL` hace ping al acabar: es el aviso externo de que el
-propio pulso (o el PC) dejó de correr. Lo lanza `night-autorepair.cmd` cada hora, aparte de la autorreparación.
+propio pulso (o el PC) dejó de correr. Lo lanza `night-autorepair.cmd` cada hora, aparte de la autorreparación, y,
+desde el 17/12, también `empleados-latido.yml` cada hora con `--actions`: solo las comprobaciones que ven GitHub
+(workflow, main_rojo, racha_main, pr_atascada), sin LLM ni cuota de Claude. El pulso dejó de correr el 11/12 al
+desactivarse la tarea de Windows de la autorreparación, de la que colgaba su lanzador.
 
 Uso: python scripts/pulso.py [--sin-avisos]. Lee pulso.json junto al script (copia de night-autorepair.cmd) o, si no,
 config/pulso.json del repo: la ruta no viene de argumentos, porque de ella salen rutas de registros y patrones (Sonar).
 """
 from __future__ import annotations
 
-import argparse, datetime as dt, json, os, re, subprocess, sys, tempfile, urllib.request
+import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -37,6 +46,9 @@ ROOT = Path(__file__).resolve().parents[1]
 ESTADO_DIR = Path(os.environ.get('AUTOREPAIR_ESTADO_DIR') or
                   Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'web-escritor-autorepair')
 RECORDATORIO_H = 24
+# Comprobaciones que solo necesitan gh: las que corre `--actions` en empleados-latido.yml (sin PC, sin cuota de Claude).
+CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'pr_atascada')
+DEDUP_H = 3  # conserva la causa aunque se recupere entre dos pasadas
 _JUNTO = Path(__file__).resolve().with_name('pulso.json')
 CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
 # Get-ScheduledTaskInfo: 0 bien, 267009 en marcha, 267011 aún no ha corrido, 267014 parada por el usuario.
@@ -186,7 +198,7 @@ VEREDICTOS = {'success', 'failure', 'timed_out', 'startup_failure'}  # cancelado
 def runs_main(repo, n):
     """Los `n` runs terminados más recientes en main, de todos los workflows."""
     return gh_listas.ultimas(_gh, 'run', 'list', '-R', repo, '-b', 'main', '-s', 'completed',
-                             '--json', 'workflowName,conclusion,createdAt,url', n=n)
+                             '--json', 'workflowName,conclusion,createdAt,url,event', n=n)
 
 
 def chequear_main_rojo(c, t, runs=None):
@@ -208,6 +220,135 @@ def chequear_main_rojo(c, t, runs=None):
     if rojos:
         return False, f'{len(rojos)} en rojo: ' + ', '.join(f"{n} ({ultimo[n]['url']})" for n in rojos)
     return True, f'{len(ultimo)} workflows con último veredicto verde'
+
+
+def chequear_racha_main(c, t, runs=None):
+    """Avisa si algún workflow lleva `minimo` fallos seguidos en main (por push o schedule): (bien, texto)."""
+    try:
+        lista = (runs or runs_main)(c.get('repo', 'davidpd89/web-escritor'), c.get('ventana', 300))
+    except RuntimeError as e:
+        return None, f'gh no responde: {e}'
+    eventos = set(c.get('eventos', ['push', 'schedule']))
+    por = {}
+    for run in sorted(lista, key=lambda r: r['createdAt'], reverse=True):
+        if run.get('conclusion') in VEREDICTOS and run.get('event', 'push') in eventos:
+            por.setdefault(run['workflowName'], []).append(run)
+    ignorar, rachas = set(c.get('ignorar', [])), {}
+    for nombre, runs_wf in por.items():
+        n = 0
+        for run in runs_wf:  # de más reciente a más antiguo: la racha acaba en el primer éxito
+            if run['conclusion'] == 'success':
+                break
+            n += 1
+        if n >= c.get('minimo', 3) and nombre not in ignorar:
+            rachas[nombre] = (n, runs_wf[0]['url'])
+    if rachas:
+        mayores = sorted(rachas.items(), key=lambda kv: -kv[1][0])
+        return False, f'{len(rachas)} con racha roja: ' + ', '.join(f'{n} ({k} seguidos, {u})' for n, (k, u) in mayores)
+    return True, f'ninguno con {c.get("minimo", 3)} rojos seguidos en main'
+
+
+def prs_abiertas(repo):
+    """PR abiertas con su estado de fusión y el auto-merge."""
+    return gh_listas.lista(_gh, 'pr', 'list', '-R', repo, '-s', 'open',
+                           '--json', 'number,url,isDraft,mergeStateStatus,autoMergeRequest')
+
+
+def chequear_pr_atascadas(c, t, prs=None):
+    """Avisa de PR con auto-merge activo desde hace más de `max_min` minutos y en DIRTY o BLOCKED: (bien, texto)."""
+    try:
+        lista = (prs or prs_abiertas)(c.get('repo', 'davidpd89/web-escritor'))
+    except RuntimeError as e:  # incluye Truncada
+        return None, f'gh no responde: {e}'
+    atascadas = []
+    for pr in lista:
+        auto = pr.get('autoMergeRequest') or {}
+        desde = _fecha(auto.get('enabledAt'))
+        if pr.get('isDraft') or not desde or pr.get('mergeStateStatus') not in c.get('estados', ['DIRTY', 'BLOCKED']):
+            continue
+        minutos = horas(desde, t) * 60
+        if minutos > c.get('max_min', 60):
+            atascadas.append((pr['number'], pr['mergeStateStatus'], minutos, pr['url']))
+    if atascadas:
+        return False, f'{len(atascadas)} PR atascadas: ' + ', '.join(
+            f'#{n} {e} {m:.0f} min ({u})' for n, e, m, u in sorted(atascadas))
+    return True, f'ninguna PR con auto-merge atascada más de {c.get("max_min", 60)} min'
+
+
+def issues_bug_web(repo):
+    """Issues `bug-web` (abiertas y cerradas) con fecha de alta y cierre."""
+    return gh_listas.lista(_gh, 'issue', 'list', '-R', repo, '--label', 'bug-web', '--state', 'all',
+                           '--json', 'createdAt,closedAt', tope=2000)
+
+
+def abiertas_por_dia(issues, hoy, dias):
+    """Bugs abiertos al final de cada uno de los últimos `dias`+1 días (UTC), del más viejo al de hoy.
+
+    Se deduce de las fechas de alta y cierre de las issues: no hace falta guardar ninguna serie aparte."""
+    serie = []
+    for k in range(dias, -1, -1):
+        corte = dt.datetime.combine(hoy - dt.timedelta(days=k), dt.time.max, tzinfo=dt.timezone.utc)
+        serie.append(sum(1 for i in issues if _fecha(i['createdAt']) <= corte
+                         and (not i.get('closedAt') or _fecha(i['closedAt']) > corte)))
+    return serie
+
+
+def chequear_bugs_web(c, t, issues=None):
+    """Avisa si la cola de bug-web crece `dias` días seguidos (3 por defecto): (bien, texto).
+
+    El bucle cerrado (scripts/bugs_web.py) solo sirve si se arregla más de lo que aparece."""
+    dias = c.get('dias', 3)
+    try:
+        lista = (issues or issues_bug_web)(c.get('repo', 'davidpd89/web-escritor'))
+    except RuntimeError as e:
+        return None, f'gh no responde: {e}'
+    serie = abiertas_por_dia(lista, t.astimezone(dt.timezone.utc).date(), dias)
+    texto = f"bug-web abiertos, últimos {dias + 1} días: " + ' → '.join(map(str, serie))
+    if all(b > a for a, b in zip(serie, serie[1:])):
+        return False, f'la cola crece {dias} días seguidos. ' + texto
+    return True, texto
+
+
+def chequear_slo_ci(c, t, hist, medir=None, sin_valor=None):
+    """SLO de la CI (ADR 0009): PR pequeña de creación a fusión con p50/p90 por debajo de `p50_min`/`p90_min`.
+
+    Mide una vez al día (scripts/ci_valor_checks.py) y guarda el historial; falla si se incumple dos días seguidos.
+    Avisa también de los checks que corren tras fusionar y llevan `sin_valor_dias` sin cazar nada, para revisarlos.
+    Devuelve (bien, texto, historial).
+    """
+    dia = t.astimezone(ZoneInfo('Europe/Madrid')).date().isoformat()
+    dias = dict(hist.get('dias', {}))
+    if dia not in dias:
+        try:
+            if medir is None:
+                import ci_valor_checks
+                medir = lambda: ci_valor_checks.slo_creacion_a_fusion(c.get('repo', 'davidpd89/web-escritor'), c['dias'])  # noqa: E731
+            m = medir()
+        except Exception as e:  # gh o la red caídos no son un incumplimiento del SLO
+            return None, f'no se pudo medir el SLO: {type(e).__name__}: {e}', hist
+        dias[dia] = {'p50': m['p50_min'], 'p90': m['p90_min'], 'n': m['prs_pequenas'],
+                     'viola': m['p50_min'] is None or m['p50_min'] > c['p50_min'] or m['p90_min'] > c['p90_min']}
+    dias = dict(sorted(dias.items())[-14:])
+    ultimos = list(dias.items())[-2:]
+    texto = ' | '.join(f"{d}: p50 {v['p50']} p90 {v['p90']} min ({v['n']} PR)" for d, v in ultimos)
+    seguidos = (len(ultimos) == 2 and all(v['viola'] for _, v in ultimos)
+                and (dt.date.fromisoformat(ultimos[1][0]) - dt.date.fromisoformat(ultimos[0][0])).days == 1)
+    if seguidos:
+        return False, f"SLO incumplido dos días seguidos (p50 <= {c['p50_min']}, p90 <= {c['p90_min']}): {texto}", {'dias': dias}
+    muertos = []
+    if dias[dia].get('muertos') is None and c.get('postmerge'):
+        try:
+            if sin_valor is None:
+                import ci_valor_checks
+                sin_valor = lambda: ci_valor_checks.postmerge_sin_valor(  # noqa: E731
+                    c.get('repo', 'davidpd89/web-escritor'), c['postmerge'], c.get('sin_valor_dias', 30))
+            dias[dia]['muertos'] = sin_valor()
+        except Exception:  # la revisión de valor es secundaria: no tumba el SLO
+            dias[dia]['muertos'] = []
+    muertos = dias[dia].get('muertos') or []
+    if muertos:
+        return False, f"sin cazar nada en {c.get('sin_valor_dias', 30)} d, revisar: {', '.join(muertos)}", {'dias': dias}
+    return True, texto, {'dias': dias}
 
 
 def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
@@ -315,6 +456,14 @@ def chequear_cupo_workers(c, t, medir=None):
     return total < c.get('umbral', 0.8) * cupo, texto
 
 
+def chequear_disco(c, t, libre=None):
+    """GB libres del disco por encima del mínimo. El 15/12 el disco C: se llenó (paró samuel57) y la limpieza solo
+    dejaba una línea en su registro: nadie lo supo hasta que fallaron las tareas."""
+    ruta = c.get('disco') or ROOT.anchor
+    gb = (libre or (lambda r: shutil.disk_usage(r).free))(ruta) / 1e9
+    return gb >= c.get('minimo_gb', 10), f'{gb:.1f} GB libres en {ruta} (aviso por debajo de {c.get("minimo_gb", 10)} GB)'
+
+
 # --- Avisos -------------------------------------------------------------------------------------------------------
 
 def tema_ntfy():
@@ -358,11 +507,16 @@ def decidir_avisos(resultados, estado, t, silenciosos=()):
             nuevo[nombre] = prev
             continue
         e = {**prev, 'bien': bien, 'texto': texto}
+        if prev.get('avisado'):
+            e.setdefault('ultimo_aviso', prev['avisado'])
         if not bien:
             ultimo = _fecha(prev.get('avisado'))
-            if nombre not in silenciosos and (prev.get('bien', True) or not ultimo or horas(ultimo, t) >= RECORDATORIO_H):
+            ultimo_envio = _fecha(prev.get('ultimo_aviso') or prev.get('avisado'))
+            repetido = ultimo_envio is not None and horas(ultimo_envio, t) < DEDUP_H
+            if nombre not in silenciosos and not repetido and (prev.get('bien', True) or not ultimo or horas(ultimo, t) >= RECORDATORIO_H):
                 caidos.append((nombre, texto))
                 e['avisado'] = t.isoformat()
+                e['ultimo_aviso'] = t.isoformat()
             e.setdefault('caido_desde', t.isoformat())
         else:
             if nombre not in silenciosos and prev.get('bien') is False:
@@ -390,6 +544,17 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = chequear_workflow(c, t, exito)
             elif 'main_rojo' in c:
                 resultados[n] = chequear_main_rojo(c, t)
+            elif 'racha_main' in c:
+                resultados[n] = chequear_racha_main(c, t)
+            elif 'pr_atascada' in c:
+                resultados[n] = chequear_pr_atascadas(c, t)
+            elif 'bugs_web' in c:
+                resultados[n] = chequear_bugs_web(c, t)
+            elif 'slo_ci' in c:
+                bien, texto, logs[n] = chequear_slo_ci(c, t, logs.get(n, {}))
+                resultados[n] = (bien, texto)
+            elif 'disco' in c:
+                resultados[n] = chequear_disco(c, t)
             elif 'cupo_workers' in c:
                 resultados[n] = chequear_cupo_workers(c, t, cupo)
         except Exception as e:  # una comprobación rota se avisa como tal, no tumba las demás
@@ -401,8 +566,12 @@ def main(argv=None):
     """Recorre todas las comprobaciones, avisa por ntfy al cambiar de estado y hace ping a healthchecks."""
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('--sin-avisos', action='store_true', help='solo muestra el estado')
+    p.add_argument('--actions', action='store_true',
+                   help='solo las comprobaciones que ven GitHub (para Actions); no falla el job aunque haya avisos')
     a = p.parse_args(argv)
     config = json.loads(CONFIG.read_text(encoding='utf-8'))
+    if a.actions:
+        config['comprobaciones'] = [c for c in config['comprobaciones'] if any(k in c for k in CLAVES_ACTIONS)]
     ruta_estado = ESTADO_DIR / 'pulso-estado.json'
     try:
         estado = json.loads(ruta_estado.read_text(encoding='utf-8'))
@@ -415,7 +584,7 @@ def main(argv=None):
     # Salida 1 si algo está parado: quien lo lance (o el Programador de tareas) lo ve sin leer el registro.
     mal = sum(1 for b, _ in resultados.values() if b is False)
     if a.sin_avisos:
-        return int(bool(mal))
+        return int(bool(mal) and not a.actions)
     silenciosos = {c['nombre'] for c in config['comprobaciones'] if c.get('avisar') is False}
     caidos, recuperados, nuevo = decidir_avisos(
         resultados, {k: v for k, v in estado.items() if k != '_logs'}, t, silenciosos)
@@ -423,6 +592,10 @@ def main(argv=None):
         enviado = ntfy(f'Pulso: {len(caidos)} proceso(s) parados', '\n'.join(f'• {n}: {x}' for n, x in caidos))
         if enviado is False:  # no dar por entregado un fallo de red: reintentar en la siguiente pasada
             for nombre, _ in caidos:
+                if estado.get(nombre, {}).get('ultimo_aviso'):
+                    nuevo[nombre]['ultimo_aviso'] = estado[nombre]['ultimo_aviso']
+                else:
+                    nuevo[nombre].pop('ultimo_aviso', None)
                 if estado.get(nombre, {}).get('avisado'):
                     nuevo[nombre]['avisado'] = estado[nombre]['avisado']
                 else:
@@ -442,7 +615,7 @@ def main(argv=None):
             urllib.request.urlopen(url.rstrip('/') + ('/fail' if mal else ''), timeout=20).close()  # skipcq: BAN-B310 (URL https de healthchecks.io definida por el usuario)
         except OSError as e:
             print(f'healthchecks falló: {e}', file=sys.stderr)
-    return int(bool(mal))
+    return int(bool(mal) and not a.actions)
 
 
 if __name__ == '__main__':

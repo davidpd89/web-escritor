@@ -411,5 +411,35 @@ class RutasNuevas(unittest.TestCase):
             self.assertNotEqual(mat.huella(root), antes)
 
 
+class FalloDeUnBuilder(unittest.TestCase):
+    """17/12: refresh.log guarda la cola de stderr (400 caracteres); con el traceback de este script al final, el error
+    del builder quedaba fuera y el fallo diario de build-reading-catalogue.py llevaba días sin causa visible."""
+
+    def test_la_cola_de_stderr_nombra_el_builder_y_conserva_su_error(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'scripts').mkdir()
+            (root / 'scripts' / 'build-x.py').write_text(
+                'import sys\nprint("CAUSA_REAL_DEL_BUILDER", file=sys.stderr)\nsys.exit(3)\n', encoding='utf-8')
+            codigo = ('import sys; from pathlib import Path; sys.path.insert(0, sys.argv[1]); '
+                      'import materializar_generados as m; '
+                      'm.main = lambda argv: m._py(Path(sys.argv[2]), "build-x.py"); sys.exit(m.cli([]))')
+            r = subprocess.run([sys.executable, '-c', codigo, str(ROOT / 'scripts'), str(root)],
+                               capture_output=True, text=True, encoding='utf-8')
+        self.assertEqual(r.returncode, 3)
+        self.assertNotIn('Traceback', r.stderr)
+        lineas = r.stderr.strip().splitlines()
+        self.assertEqual(lineas[0], 'CAUSA_REAL_DEL_BUILDER')
+        self.assertEqual(lineas[-1], 'FALLO build-x.py rc=3')
+
+    def test_sin_fallo_devuelve_lo_de_main(self):
+        original = mat.main
+        try:
+            mat.main = lambda argv: 0
+            self.assertEqual(mat.cli([]), 0)
+        finally:
+            mat.main = original
+
+
 if __name__ == '__main__':
     unittest.main()

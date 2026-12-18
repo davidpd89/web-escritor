@@ -2,12 +2,16 @@ name: Latido de empleados
 
 # Pasa lista a diario: qué workflow programado no ha fichado o lleva varias ejecuciones en rojo.
 # Mantiene un único issue con la etiqueta «latido» y lo cierra cuando todos vuelven a verde.
+# Cada hora, además, corre el pulso de procesos (scripts/pulso.py --actions): racha de rojos en main, PR con
+# auto-merge atascada y workflows sin éxito reciente, con aviso a ntfy. Solo gh y ntfy, sin LLM: no gasta cuota de
+# Claude y no depende de la tarea de Windows de la autorreparación (desactivada el 11/12; el pulso paró con ella).
 # Sin pull_request: el job escribe issues y R5-8 prohíbe escrituras en workflows de PR. En las PR, el cuadre
 # registro/workflows lo comprueba tests/test_empleados_registro.py dentro de la puerta obligatoria.
 on:
   workflow_dispatch:
   schedule:
     - cron: '43 5 * * *'
+    - cron: '17 * * * *'
 
 permissions:
   contents: read
@@ -18,6 +22,7 @@ concurrency:
 
 jobs:
   latido:
+    if: github.event.schedule != '17 * * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -58,3 +63,36 @@ jobs:
           path: latido.md
           if-no-files-found: ignore
           retention-days: 30
+
+  pulso:
+    if: github.event_name != 'schedule' || github.event.schedule == '17 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            config/pulso.json
+            scripts/pulso.py
+            scripts/ci_valor_checks.py
+            scripts/gh_listas.py
+      - name: Estado del pulso (para no repetir avisos)
+        uses: actions/cache@v6
+        with:
+          path: ${{ runner.temp }}/pulso
+          key: pulso-estado-${{ github.run_id }}
+          restore-keys: pulso-estado-
+      - name: Pulso
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PULSO_NTFY_TOPIC: ${{ secrets.PULSO_NTFY_TOPIC }}
+          AUTOREPAIR_ESTADO_DIR: ${{ runner.temp }}/pulso
+        run: python scripts/pulso.py --actions | tee -a "$GITHUB_STEP_SUMMARY"
