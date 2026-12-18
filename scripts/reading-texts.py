@@ -227,6 +227,19 @@ def audience(cat_ids):
 
 
 AFFINE_INDEX = None
+# Palabras de contenido para desempatar afines: con categorías amplias empatan miles de candidatos y el desempate
+# por título ponía siempre los que empiezan por «100…», «1927…» o «A…» (51 % de los afines medidos el 18/12).
+CONTENT_WORD = re.compile(r'[a-z0-9]{5,}')
+CONTENT_STOP = frozenset('''sobre entre desde hasta hacia porque cuando donde aunque mientras tambien todos todas
+otros otras otra otro cada vida libro libros obra nueva nuevo edicion coleccion historia historias tiempo mundo parte
+primera primer segunda puede pueden hacer tiene tienen siempre ahora antes despues traves mucho muchos mismo misma
+gran grandes sido estos estas aquel ellos ellas nuestra nuestro vuestro donde quien quienes cual cuales'''.split())
+
+
+def content_words(b):
+    """Palabras propias de título y comienzo de sinopsis, plegadas: con qué se mide de qué va un libro."""
+    text = fold(f"{b.get('titulo') or ''} {source_text(b)[:600]}")
+    return frozenset(w for w in CONTENT_WORD.findall(text) if w not in CONTENT_STOP)
 
 
 def affine_index(data):
@@ -259,7 +272,8 @@ def affine_index(data):
     signature = (tuple((x['id'], frozenset(cats), age, public, authors, folded) for x, cats, age, public, authors, folded in rows),
                  tuple((c['id'], c['nombre'], c['tipo']) for c in data['categorias']))
     memo = AFFINE_INDEX[3] if AFFINE_INDEX is not None and AFFINE_INDEX[2] == signature else {}
-    result = (rows, counts, by_cat, by_author, position, memo)
+    words = [content_words(x) for x, *_ in rows]
+    result = (rows, counts, by_cat, by_author, position, memo, words)
     if key is not None and key[0] is data:
         AFFINE_INDEX = (key, result, signature, memo)
     return result
@@ -276,11 +290,11 @@ def affine_books(data, b, cat_ids):
     """
     names = {c['id']: c['nombre'] for c in data['categorias'] if c['tipo'] in ('genero', 'tematica')}
     wanted = cat_ids & set(names)
-    index, counts, by_cat, by_author, position, memo = affine_index(data)
+    index, counts, by_cat, by_author, position, memo, words = affine_index(data)
     # Se guardan posiciones, no libros: con un catálogo igual pero recargado, el afín es el dict actual (su sinopsis).
     memo_key = (b['id'], frozenset(cat_ids), frozenset(b['autores']), b.get('edad_recomendada'), MIN_AFFINITY, AFFINES)
     if memo_key not in memo:
-        memo[memo_key] = _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids)
+        memo[memo_key] = _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids, words)
     return [(index[i][0], list(labels)) for i, labels in memo[memo_key]]
 
 
@@ -313,11 +327,12 @@ def _one_per_work(index, rows, b):
         n *= 4
 
 
-def _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+def _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids, words=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     own = index[position[b['id']]][1] if b['id'] in position else set()
     df = {c: counts.get(c, 0) - (c in own) + 1 for c in wanted}
     total = len(index) - (b['id'] in position) + 1
     age, public = min_age(b), audience(cat_ids)
+    own_words = content_words(b) if words else frozenset()
     weight = {c: math.log(total / df[c]) for c in wanted}
     # Qué categorías buscadas comparte cada candidato, como máscara de bits acumulada por las listas invertidas: cruzar
     # conjuntos candidato a candidato costaba ~24 ms por libro (7 min el catálogo entero en el bucle de textos y en el
@@ -349,7 +364,8 @@ def _affine_positions(index, counts, by_cat, by_author, position, names, wanted,
             return None
         score = score_of(masks[i])
         if author or (strong and score >= MIN_AFFINITY) or (not strong and masks[i]):
-            return (not author, -score, folded, i, masks[i])
+            shared = len(own_words & words[i]) if words else 0
+            return (not author, -score, (-shared, folded), i, masks[i])
         return None
 
     # Primero los fuertes (autor o rareza suficiente). Los débiles, que solo comparten tema, valen si no hay ninguno.
