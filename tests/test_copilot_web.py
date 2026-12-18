@@ -22,7 +22,7 @@ class Login:
     def _loc(self, n, nombre, destino=None):
         page = self
 
-        def click():
+        def click(timeout=None):
             page.clicks.append(nombre)
             if nombre == 'cuenta' and page.mantener:
                 page.mantener, page.estado_mantener = False, True
@@ -141,6 +141,21 @@ class MandarTest(unittest.TestCase):
                 copilot_web.mandar(page, Editor(page), 'corrige', espera_ms=1000)
         self.assertEqual(len(page.enviados), 3)
 
+
+
+class ClicSinBloqueoTest(unittest.TestCase):
+    def test_login_click_that_never_lands_is_retried_not_waited_twenty_minutes(self):
+        intentos = []
+
+        class Pegajoso:
+            def click(self, timeout=None):
+                intentos.append(timeout)
+                raise TimeoutError('Locator.click: Timeout')
+
+        copilot_web.clic(Pegajoso())
+        copilot_web.clic(Pegajoso())
+        self.assertEqual(intentos, [copilot_web.CLIC_MS] * 2)
+        self.assertLessEqual(copilot_web.CLIC_MS, 10000)
 
 if __name__ == '__main__':
     unittest.main()

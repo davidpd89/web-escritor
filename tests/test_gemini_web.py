@@ -61,10 +61,11 @@ class GeminiWebTests(unittest.TestCase):
                     send('consulta', 9229, wait_min, lambda answer, turn: None)
                 pw.chromium.connect_over_cdp.assert_called_once_with(
                     'http://127.0.0.1:9229', timeout=min(timeout_ms, 60000))
-                page.set_default_timeout.assert_called_once_with(timeout_ms)
+                page.set_default_timeout.assert_called_once_with(min(timeout_ms, 60000))
                 page.goto.assert_called_once_with(
                     gemini_web.URL, wait_until='domcontentloaded', timeout=min(timeout_ms, gemini_web.NAVEGAR_MS))
-                page.locator.return_value.first.wait_for.assert_called_once_with(state='visible')
+                page.locator.return_value.first.wait_for.assert_called_once_with(
+                    state='visible', timeout=min(timeout_ms, 90000))
                 response.assert_called_once_with(page, 0, 100 + timeout_ms / 1000, control)
                 sent.assert_called_once_with(page, page.locator.return_value.first, gemini_web.SEND, gemini_web.STOP)
                 page.close.assert_called_once()
