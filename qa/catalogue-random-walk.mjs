@@ -1,19 +1,20 @@
 // Paseo aleatorio por filtros y paginación del catálogo: combina facetas, estado, extensión y página al azar
 // (semilla reproducible) y comprueba invariantes contra un modelo independiente sacado de las fichas:
 //   - el contador coincide con el modelo (OR dentro de una faceta, AND entre facetas);
-//   - páginas = ceil(n / 24), la página pedida se acota a [1, páginas] y la URL lo refleja;
-//   - la página visible tiene min(24, resto) tarjetas, todas del conjunto esperado;
+//   - páginas = ceil(n / PAGE_SIZE), la página pedida se acota a [1, páginas] y la URL lo refleja;
+//   - la página visible tiene min(PAGE_SIZE, resto) tarjetas, todas del conjunto esperado;
 //   - abrir la misma URL en otra pestaña reproduce exactamente la misma vista.
 // Las matrices fijas (catalogue-filter-*.mjs) prueban casos conocidos; este busca los que nadie pensó.
 // Reproducir un fallo: QA_SEED=<semilla impresa> node qa/catalogue-random-walk.mjs
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import {fichasDelIndice} from './lib/catalogo-indice.mjs';
+import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 
 const origin = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const seed = Number(process.env.QA_SEED) || (Date.now() % 2147483647);
 const steps = Number(process.env.QA_WALK_STEPS) || 40;
-const PAGE_SIZE = 24;
 console.log(`catalogue-random-walk: semilla ${seed}, ${steps} pasos`);
 
 // mulberry32: determinista para reproducir el mismo paseo con la misma semilla.

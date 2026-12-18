@@ -1,7 +1,7 @@
 // Recorrido exploratorio de FILTROS Y ORDENACIÓN de /recomendaciones/ como lector (samuel95, ronda 95).
 //
 // Combina filtros por la interfaz (casillas de faceta, extensión, precio, fechas, orden), y en cada estado comprueba:
-//   · el recuento mostrado coincide con las tarjetas (primera página = min(24, recuento); «Página 1 de N»);
+//   · el recuento mostrado coincide con las tarjetas (primera página = min(PAGE_SIZE, recuento); «Página 1 de N»);
 //   · la URL refleja el estado y al recargar se restaura (recuento, ids y controles);
 //   · quitar filtros vuelve al estado anterior; «Restablecer» vuelve al inicial;
 //   · «Atrás» restaura el estado previo;
@@ -15,6 +15,8 @@ import path from 'node:path';
 import fs from 'node:fs';
 import { chromium } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
+import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseKey = process.argv[2] || 'local';
@@ -24,7 +26,6 @@ const reportPath = process.argv[3] ? rutaInforme(process.argv[3]) : '';
 const SHOTS = path.join('qa-artifacts', 'catalogo-filtros-orden');
 const SEED = Number(process.env.QA_FILTROS_SEED || 95);
 const SCENARIOS = Number(process.env.QA_FILTROS_ESCENARIOS || 40);
-const PAGE_SIZE = 24;
 
 const rng = (seed => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; })(SEED);
 const pickOne = xs => xs[Math.floor(rng() * xs.length)];

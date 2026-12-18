@@ -44,6 +44,20 @@ class AsignarTest(unittest.TestCase):
         self.assertEqual(books[0]['editorial'], 'Capitán Swing')
         self.assertEqual(stats['enlazados_ficha_existente'], 1)
 
+    def test_sello_del_catalogo_duplicado_del_directorio_pasa_al_directorio(self):
+        """«Maeva Ediciones» (catálogo) y «Ediciones Maeva» (directorio): un solo sello, el del directorio."""
+        store = {'schema_version': 1, 'editoriales': [
+            {'slug': 'capitan-swing-libros', 'nombre': 'Capitán Swing Libros'},
+            {'slug': 'hoja-de-lata', 'nombre': 'Hoja de Lata'}]}
+        books = [book('9788412345678', 'Capitán Swing Libros', editorial_catalogo_slug='capitan-swing-libros'),
+                 book('9788411111111', 'Hoja de Lata', editorial_catalogo_slug='hoja-de-lata')]
+        stats = mod.asignar(books, store, DIRECTORY, set(), set(), None, 3, '2026-12-18')
+        self.assertEqual(books[0].get('editorial_slug'), 'capitan-swing')
+        self.assertNotIn('editorial_catalogo_slug', books[0])
+        self.assertEqual(books[0]['editorial'], 'Capitán Swing')
+        self.assertEqual(books[1]['editorial_catalogo_slug'], 'hoja-de-lata')
+        self.assertEqual(stats['reenlazados_al_directorio'], 1)
+
     def test_crea_sello_confirmado_por_ttl_y_enlaza_todos(self):
         books = [book('9788411111111', 'Hoja de Lata S.L.'), book('9788411111112', 'Hoja de Lata')]
         pages = {'9788411111111': ttl_page('9788411111111', 'Hoja de Lata', 'Hoja de Lata Editorial SL')}

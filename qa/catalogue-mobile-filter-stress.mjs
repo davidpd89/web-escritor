@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import * as pw from 'playwright';
+import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 const {devices} = pw;
 const engine = pw[process.env.QA_ENGINE || 'chromium'];
 
@@ -109,7 +111,7 @@ try {
         } else loads = loadsBefore + 1;
         if (consoleErrors.length) { fail(i, 'errores de consola: ' + consoleErrors.join(' | ')); consoleErrors = []; }
         if (after.total > 0 && after.cards === 0) fail(i, `recuento ${after.total} pero 0 fichas`);
-        if (after.cards > 24) fail(i, `${after.cards} fichas (>24)`);
+        if (after.cards > PAGE_SIZE) fail(i, `${after.cards} fichas (>${PAGE_SIZE})`);
         const wasNav = ['next', 'prev'].includes(kind) && !label.includes('(no hay)');
         if (wasNav && after.headTop !== null && (after.headTop < -400 || after.headTop > 600)) fail(i, `el scroll no lleva a los resultados (cabecera en y=${after.headTop})`);
         // el panel debe seguir respondiendo: abrir y cerrar en < 5 s

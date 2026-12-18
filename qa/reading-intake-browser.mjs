@@ -1,7 +1,8 @@
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {readCatalogue} from './lib/reading-catalogue.mjs';
+import {readCatalogue, cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const catalogue = readCatalogue();
@@ -20,7 +21,7 @@ try {
   await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
   await page.locator('[data-filter="q"]').waitFor({ state: 'visible' });
   // Solo la página visible tiene tarjetas en el DOM (buscador sin DOM, #2383); el total sale del dato de la raíz.
-  assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(books.length, 24));
+  assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(books.length, PAGE_SIZE));
   assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'), String(books.length));
   // Todos los ISBN los cubre tests/test_reading_catalogue_isbn_search_smoke.py en lineal; aquí una muestra repartida
   // (primero, último y ~40 entre medias). Antes se tecleaban los 4945: cuadrático, no cabía en el job al crecer (15/11).

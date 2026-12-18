@@ -38,7 +38,10 @@ DAYTIME_OK = {"radar-clock-refresh.yml", "reading-catalogue-sync.yml", "reading-
              # merge-controller (ADR 0008): la fusión en serie tiene que avanzar también de día; pasada de 5 min.
              "merge-controller.yml",
              # empleados-latido: el pulso de procesos (racha de rojos en main, PR atascadas) corre cada hora; es su función.
-             "empleados-latido.yml"}
+             "empleados-latido.yml",
+             # reading-authors-sync: la noche ya la llenan la carga y el barrido de precios (mismo grupo de concurrencia);
+             # las fichas de autor/sello pendientes avanzan de día (petición de David 18/12).
+             "reading-authors-sync.yml"}
 daytime = []
 for path in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
     if path.name in DAYTIME_OK:
