@@ -2,6 +2,7 @@
 
 La decisión es una función pura sobre lo que GitHub dice en este momento; aquí se prueba sin red.
 """
+import datetime as dt
 import importlib.util
 import json
 import re
@@ -78,6 +79,93 @@ def test_rojo_sobre_base_vieja_se_actualiza_y_detiene_el_avance():
 def test_rojo_real_se_aparta_en_la_siguiente_pasada_al_dia():
     roja = [dict(c, conclusion='FAILURE') if c['name'] == 'Required merge gate' else c for c in VERDE]
     assert acciones([pr(1, behind=0, statusCheckRollup=roja), pr(2)]) == [('apartar', 1), ('fusionar', 2)]
+
+
+# ---- inanición de la cabeza (fusion-015): plazo = p90 de la CI medida; la cabeza cede y recupera el turno
+
+AHORA = dt.datetime(2026, 12, 17, 20, 0, tzinfo=dt.timezone.utc)
+
+
+def hace(minutos):
+    return (AHORA - dt.timedelta(minutes=minutos)).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
+def verde_en(ini_min, dur_min):
+    """Obligatorios verdes que empezaron hace `ini_min` y tardaron `dur_min` en total."""
+    return [{'name': c, 'status': 'COMPLETED', 'conclusion': 'SUCCESS', 'startedAt': hace(ini_min),
+             'completedAt': hace(ini_min - dur_min)} for c in sorted(REQ)]
+
+
+def pendiente_desde(minutos):
+    """Un obligatorio sin terminar: la última actividad de la cabeza es el inicio del check."""
+    return [dict(c, startedAt=hace(minutos), completedAt=hace(minutos)) for c in VERDE
+            if c['name'] != 'content-indexes (general)']
+
+
+def decidir_a(prs, **k):
+    return mc.decidir(prs, {'checks': set(REQ), 'strict': False}, ESPERADO, False, ahora=AHORA)
+
+
+def acc(prs):
+    return [(a['accion'], a.get('pr')) for a in decidir_a(prs)]
+
+
+def test_plazo_ci_es_el_p90_de_lo_medido_y_sin_muestras_no_hay_plazo():
+    assert mc.plazo_ci([pr(1)], REQ) is None  # VERDE sin completedAt: nada que medir
+    muestras = [pr(n, statusCheckRollup=verde_en(300, d)) for n, d in enumerate([10, 20, 30, 40, 100], start=1)]
+    assert mc.plazo_ci(muestras, REQ) == dt.timedelta(minutes=100)
+    solo_rojas = [pr(1, statusCheckRollup=[dict(c, conclusion='FAILURE') for c in verde_en(300, 5)])]
+    assert mc.plazo_ci(solo_rojas, REQ) is None  # un rojo corto no acorta el plazo
+
+
+def test_cabeza_bloqueada_cede_el_turno_a_la_siguiente_apta():
+    """#1 espera un check que nunca termina desde hace 3 h (plazo 30 min): #2 verde y al día avanza."""
+    cabeza = pr(1, statusCheckRollup=pendiente_desde(180))
+    siguiente = pr(2, statusCheckRollup=verde_en(300, 30))
+    [ceder, fusionar] = decidir_a([cabeza, siguiente])
+    assert (ceder['accion'], ceder['pr'], fusionar['accion'], fusionar['pr']) == ('ceder', 1, 'fusionar', 2)
+    assert 'sin avanzar desde hace 180 min' in ceder['motivo'] and 'p90: 30 min' in ceder['motivo']
+    assert 'cede el turno a #2' in ceder['motivo'] and 'pendiente content-indexes (general)' in ceder['motivo']
+
+
+def test_cabeza_estancada_en_actualizar_sin_efecto_tambien_cede():
+    cabeza = pr(1, behind=2, statusCheckRollup=verde_en(300, 30))  # update-branch no cambia su SHA ni sus checks
+    assert acc([cabeza, pr(2, statusCheckRollup=verde_en(300, 30))]) == [('ceder', 1), ('fusionar', 2)]
+
+
+def test_la_cabeza_recupera_el_turno_cuando_cambia_su_sha_o_su_estado():
+    siguiente = pr(2, statusCheckRollup=verde_en(300, 30))
+    estancada = pr(1, statusCheckRollup=pendiente_desde(180))
+    assert acc([estancada, siguiente]) == [('ceder', 1), ('fusionar', 2)]
+    # SHA nuevo: commit reciente y checks nuevos que empiezan; ya no cede y, esperando, retiene el turno.
+    nueva = pr(1, headRefOid='sha1b', commitFecha=hace(1), statusCheckRollup=pendiente_desde(1))
+    assert acc([nueva, siguiente]) == [('esperar', 1)]
+    # Mismo SHA pero un check terminó hace poco: estado distinto, mantiene el turno.
+    moviendose = pr(1, statusCheckRollup=pendiente_desde(180)[:-1] + [dict(pendiente_desde(180)[-1], completedAt=hace(2))])
+    assert acc([moviendose, siguiente]) == [('esperar', 1)]
+    # Y en cuanto esté verde, la cabeza (la primera) se fusiona antes que la siguiente.
+    assert acc([pr(1, statusCheckRollup=verde_en(10, 8)), siguiente]) == [('fusionar', 1)]
+
+
+def test_una_sola_pr_sin_regresion_aunque_este_estancada():
+    sola = pr(1, statusCheckRollup=pendiente_desde(600))
+    assert acc([sola]) == [('esperar', 1)]
+    # Sin muestras de duración no hay plazo: la cabeza que espera sigue reteniendo la cola como antes.
+    assert acc([sola, pr(2)]) == [('esperar', 1)]
+
+
+def test_si_la_siguiente_tampoco_puede_avanzar_la_cabeza_conserva_su_decision():
+    cabeza = pr(1, statusCheckRollup=pendiente_desde(180))
+    otra = pr(2, statusCheckRollup=pendiente_desde(5))
+    verde = pr(9, labels=[], statusCheckRollup=verde_en(300, 30))  # solo aporta la muestra del plazo
+    assert acc([cabeza, otra, verde]) == [('esperar', 1)]
+
+
+def test_apartar_sigue_su_camino_con_una_cabeza_estancada_delante():
+    dirty = pr(2, mergeStateStatus='DIRTY')
+    cabeza = pr(1, statusCheckRollup=pendiente_desde(180))
+    resultado = acc([cabeza, dirty, pr(3, statusCheckRollup=verde_en(300, 30))])
+    assert resultado == [('apartar', 2), ('ceder', 1), ('fusionar', 3)]
 
 
 def test_ruleset_efectivo_excluye_desactivados_y_otras_ramas(monkeypatch):

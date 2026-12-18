@@ -333,6 +333,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument('--desde-gancho', action='store_true', help=argparse.SUPPRESS)
     ap.add_argument('-j', type=int, default=os.cpu_count() or 4)
     a = ap.parse_args(argv)
+    os.environ.setdefault('WEB_ESCRITOR_LLAMANTE', 'puerta_previa')   # cerrojo_build_pesado: delega en Actions al agotar el tope
     for flujo in (sys.stdout, sys.stderr):      # la consola de Windows no es UTF-8 y la salida de los tests sí
         flujo.reconfigure(encoding='utf-8', errors='replace')
 

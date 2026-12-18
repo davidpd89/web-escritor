@@ -178,7 +178,7 @@ class TrinqueteTest(unittest.TestCase):
             fuente = (ROOT / rel).read_text(encoding='utf-8')
             if '--name-only' in fuente or 'ls-files' in fuente:
                 malos.extend(_llamadas_sin_nul(rel, fuente))
-        self.assertEqual(malos, [], 'usa git_estado.nombres() o arbol_publicado.listar() (CI-027)')
+        self.assertEqual(malos, [], 'usa git_estado.nombres() o arbol_publicado.versionados() (CI-027)')
 
     def test_el_trinquete_detecta_el_patron_viejo(self):
         viejo = ("import subprocess\n"
