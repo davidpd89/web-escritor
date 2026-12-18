@@ -15,6 +15,8 @@ Cómo escribir cada bloque:
 5. No copies frases de la sinopsis (como mucho siete palabras seguidas iguales).
 6. No valores ni recomiendes: nada de «apasionante», «imprescindible», «engancha», «ideal para», «perfecto para» ni de premios, ventas, adaptaciones o crítica que no estén en las evidencias.
 7. Que no suene a plantilla: varía cómo empiezan los bloques, mezcla frases cortas y largas y evita «sin duda», «en definitiva», «no solo… sino también», «sumérgete», «un viaje», «promete», «descubre», «vale la pena» y los tríos de adjetivos.
+   - Dentro de este lote, dos bloques del mismo módulo no empiezan con las mismas tres palabras. Abre con el dato propio de ese libro (su tema, su edad, su extensión, su autor, su formato concreto), no con una fórmula que valdría para cualquiera.
+   - Fórmulas gastadas que no abren ningún bloque: «Encaja con lectores», «Encaja con quien», «Se dirige a», «Está dirigido a», «Es para lectores», «La edición en», «La tapa blanda», «En tapa blanda», «Solo consta en», «Propone una lectura», «Se compara con», «Puede compararse con», «Esta edición de», «El libro aborda», «La obra aborda».
 8. En sagas, di el lugar del libro solo si la evidencia lo afirma; si solo lo indica el título, escribe «el título lo identifica como el n.º X».
 9. Español de España, tercera persona, concreto.
 
@@ -26,8 +28,8 @@ Qué pide cada módulo:
 
 Escribe todos los módulos permitidos: no se admite abstenerse ni devolver bloques vacíos. Cada bloque tiene de 2 a 4 frases, de 80 a 650 caracteres y sin saltos de línea.
 
-Frase permitida: «Encaja con lectores desde los 9 años que disfrutan de los misterios en el colegio; la amenaza de encierro puede inquietar a los más sensibles.»
-Frase permitida: «En tapa dura, sus 608 páginas aguantan mejor la relectura y el regalo; en Kindle se lleva entero en el móvil.»
+Frase permitida (el tono, no el comienzo, que cambia en cada libro): «A partir de los 9 años, quien disfruta de los misterios en el colegio tiene aquí un caso a su medida; la amenaza de encierro puede inquietar a los más sensibles.»
+Frase permitida (el tono, no el comienzo): «Sus 608 páginas aguantan mejor la relectura y el regalo en tapa dura; en Kindle se llevan enteras en el móvil.»
 Frase prohibida: «La sinopsis no especifica la edad del protagonista.» (habla de la fuente en vez de informar)
 Frase prohibida: «Una novela apasionante que engancha desde la primera página.» (valoración sin evidencia)
 
