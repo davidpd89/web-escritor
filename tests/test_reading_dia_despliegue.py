@@ -145,12 +145,12 @@ class DespliegueTest(unittest.TestCase):
         self.assertIn('sleep', cancela['run'])
 
     def test_un_disparo_descartado_no_cancela_un_despliegue_por_push(self):
-        # Concurrencia de workflow (02/12, sin pilas de runs en cola), pero el cambio de día va en su propio grupo:
-        # un disparo programado que se descarta no puede sustituir a un despliegue por push pendiente.
-        grupo = self.wf['concurrency']['group']
-        self.assertIn("github.event_name == 'schedule'", grupo)
-        self.assertFalse(self.wf['concurrency']['cancel-in-progress'])
-        self.assertEqual(self.wf['jobs']['build']['concurrency'], {'group': 'pages-build', 'cancel-in-progress': True})
+        # Sin candado de workflow (18/12: retenía el siguiente despliegue hasta acabar `indexnow`). Uno en marcha y
+        # el pendiente más nuevo en `build` (02/12, sin pilas en cola); un disparo que «dia» descarta se cancela
+        # antes de entrar en ese grupo y no sustituye a un despliegue por push pendiente.
+        self.assertNotIn('concurrency', self.wf)
+        self.assertEqual(self.wf['jobs']['build']['concurrency'], {'group': 'pages-build', 'cancel-in-progress': False})
+        self.assertEqual(self.wf['jobs']['build']['needs'], 'dia')
         self.assertFalse(self.wf['jobs']['deploy']['concurrency']['cancel-in-progress'])
 
 

@@ -22,14 +22,11 @@ permissions:
   pages: write
   id-token: write
 
-# Un run en marcha y como mucho uno esperando por clase de disparo. Sin esto cada push a main encolaba un run entero
-# (el job «dia» no tiene grupo): el 02/12, con Actions saturado, había 5 despliegues de main en cola desde las 13:37.
-# Push/manual y cambio de día van en grupos distintos: un disparo de medianoche que «dia» descarta no sustituye a un
-# despliegue por push pendiente. El pendiente más nuevo sustituye al anterior (publica el main más reciente).
-concurrency:
-  group: deploy-pages-${{ github.event_name == 'schedule' && 'dia' || 'publicar' }}
-  cancel-in-progress: false
-
+# Sin concurrencia de workflow (18/12): retenía el run entero, y con él el siguiente despliegue, hasta que acababa
+# `indexnow`, que corre después de publicar (medido: 9-15 min más por despliegue, 12 runs del 18/12). El candado
+# va en los jobs: `build` uno en marcha y el pendiente más nuevo (02/12: sin pilas de runs en cola; el push no
+# ocupa runner en `dia`), `deploy` en serie. Un disparo de medianoche que «dia» descarta se cancela antes de
+# entrar en el grupo de `build`, así que no sustituye a un despliegue por push pendiente.
 jobs:
   # De los dos horarios, solo publica el que corresponde a las 00:05 de Madrid (22:05 UTC en verano, 23:05 en
   # invierno), decidido por el cron que disparó y el horario vigente, no por la hora de llegada: un retraso de
@@ -84,9 +81,10 @@ jobs:
     # `dia` omitido (push o manual) = publicar; programado, solo si `dia` dijo seguir.
     if: ${{ !cancelled() && (needs.dia.result == 'skipped' || needs.dia.outputs.seguir == 'true') }}
     # La concurrencia va en el build, no en el workflow: un disparo descartado no cancela un despliegue por push.
+    # Sin cortar el que corre: con pushes seguidos, cancelarlo podía dejar sin publicar ninguno.
     concurrency:
       group: pages-build
-      cancel-in-progress: true
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 45  # rehacer la cadena con el día (~4-8 min), construir, subir a Pages y a Workers
     outputs:
