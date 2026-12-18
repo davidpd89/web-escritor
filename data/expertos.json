@@ -193,7 +193,7 @@
       "id": "catalogo",
       "nombre": "Catálogo y validación de datos",
       "mision": "Que la carga nocturna entre entera, aparte el libro defectuoso y no rompa las fichas.",
-      "workflows": ["atlas-catalogue-qa", "atlas-contract", "atlas-directory-sync", "catalogo-duplicados", "reading-catalogue-reaper", "reading-catalogue-sync", "reading-coverage-check", "reading-failure-resilience", "reading-growth-simulation", "reading-general-catalogue-ux-qa", "reading-intake-qa", "reading-prices-sync", "recommendations-browser-qa"],
+      "workflows": ["atlas-catalogue-qa", "atlas-contract", "atlas-directory-sync", "catalogo-duplicados", "reading-catalogue-reaper", "reading-catalogue-sync", "reading-coverage-check", "reading-failure-resilience", "reading-growth-simulation", "reading-general-catalogue-ux-qa", "reading-intake-qa", "reading-prices-sync", "reading-authors-sync", "recommendations-browser-qa"],
       "cubiertos": [
         {"herramienta": "JSON Schema del catálogo", "motivo": "schemas/reading-catalogue/libro-v1.schema.json, validado libro a libro en la puerta de datos (test_reading_catalogue_schema_smoke.py): nombra los ids y la cuarentena los aparta."}
       ],
