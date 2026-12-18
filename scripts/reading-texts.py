@@ -145,6 +145,26 @@ def write_json(path, value):
     atomic_json(path, value)
 
 
+# 18/12: cada bucle de textos (GPT, Meta x2, Gemini, Copilot) guardaba el catálogo entero: 400-550 MB por proceso y
+# 2,5 GB entre los cinco, con 1,2 GB libres en el equipo. Estos campos no entran en el payload, la cola ni los afines
+# (unos 14 de los 45 MB de datos por libro) y se sueltan al cargar.
+CAMPOS_SOBRANTES = ('resenas', 'autorizacion_o_base_uso', 'portada_fuente_url', 'portada_local', 'portada_fecha_revision',
+                    'fuente_publicacion_url', 'sinopsis_fuente_url', 'precios_amazon_revision',
+                    'fecha_verificacion', 'fecha_actualizacion', 'slug')
+
+
+def aligerar(data):
+    """Quita de cada libro los campos que la generación de textos no usa; devuelve el mismo catálogo."""
+    for b in data['libros']:
+        for k in CAMPOS_SOBRANTES:
+            b.pop(k, None)
+    return data
+
+
+def cargar_catalogo(path):
+    return aligerar(catalogue_store.load(path))
+
+
 def published(data):
     return [b for b in data['libros'] if b['estado'] == 'publicado']
 
@@ -1264,7 +1284,7 @@ def refreshed_catalogue(data, seen):
     fresh = catalogue_store.from_git(ROOT, commit)
     if fresh is None:
         raise ValueError(f'origin/main ({commit[:12]}) no tiene catálogo')
-    return fresh, key
+    return aligerar(fresh), key
 
 
 def git_add(paths, cwd=ROOT):
@@ -1604,7 +1624,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     state = read_json(state_path, None)
     if state is None:
         state = read_json(STATE, {})
-    data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+    data = cargar_catalogo(ROOT / 'data/reading-catalogue.json')
     seen = None  # id del catálogo de main ya leído
     catalogue.index_categories(data)
     deadline = time.time() + args.hours * 3600
@@ -1758,7 +1778,7 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
             parser.error(f'{args.proveedor} requiere --port explícito de un navegador propio')
         if args.port is None:
             args.port = 9240
-    data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+    data = cargar_catalogo(ROOT / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     if args.cmd == 'pending':
         rows = pending(data, state=read_json(STATE, {}))
