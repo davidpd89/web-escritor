@@ -1295,7 +1295,7 @@ AFINIDAD_TTL = 15 * 60
 
 
 def _afinidad_path(out, clave):
-    return Path(out) / '.afinidad' / hashlib.sha1(clave.encode('utf-8')).hexdigest()[:20]
+    return Path(out) / '.afinidad' / hashlib.sha256(clave.encode('utf-8')).hexdigest()[:20]
 
 
 def marcar_afinidad(out, books, dueno):
@@ -1321,7 +1321,7 @@ def afinidades(out, dueno):
     try:
         entradas = list(os.scandir(carpeta))
     except FileNotFoundError:
-        return propias, ajenas
+        return set(), set()
     for entrada in entradas:
         if entrada.name.endswith('.tmp'):
             continue
