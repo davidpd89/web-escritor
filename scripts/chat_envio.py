@@ -16,9 +16,25 @@ from urllib.parse import urlparse
 
 from meta_control import retry_after
 
-RESPUESTAS_JS = '''nodes => ({
-    n: nodes.length, text: nodes.length ? nodes[nodes.length - 1].innerText.trim() : ''
-})'''
+# Gemini pinta los bloques de código en un visor «JSON / Tree / Código» que arranca en el árbol (18/12/2026):
+# innerText solo daba el árbol plegado, el JSON quedaba en un <code> oculto y todos los lotes salían «sin
+# respuesta». Cada bloque cuyo código no aparezca ya en el texto visible se sustituye (o se añade) por su código.
+RESPUESTAS_JS = r'''nodes => {
+    const leer = node => {
+        let text = node.innerText;
+        for (const bloque of node.querySelectorAll('code-block, pre')) {
+            const code = bloque.querySelector('code[data-code-language]') || bloque.querySelector('code') || bloque;
+            const crudo = (code.textContent || '').trim();
+            if (!crudo || text.includes(crudo)) continue;
+            const lang = code.getAttribute('data-code-language') || '';
+            const fence = '```' + lang + '\n' + crudo + '\n```';
+            const visible = (bloque.innerText || '').trim();
+            text = visible && text.includes(visible) ? text.replace(visible, () => fence) : text + '\n' + fence;
+        }
+        return text.trim();
+    };
+    return {n: nodes.length, text: nodes.length ? leer(nodes[nodes.length - 1]) : ''};
+}'''
 
 
 def editor_vacio(editor):
