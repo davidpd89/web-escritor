@@ -589,6 +589,72 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
     return [r[-1] for r in sorted(rows, key=lambda r: r[:3], reverse=True)]
 
 
+# 18/12: la regla genérica «varía cómo empiezan los bloques» no bastaba: en las fichas del día «la edición en» abría
+# el 47 % de los que_formato_elegir de GPT, «esta edición de» el 76 % de los esta_edicion de Copilot y «encaja con
+# lectores» el 39 % de los para_quien de Meta. Las aperturas gastadas se miden en la propia salida (las fichas más
+# recientes de la misma IA) y se dan al modelo como prohibidas por módulo: la lista sigue a lo que se repita después.
+WORN = {'dir': None, 'origen': None, 'at': 0.0, 'openings': {}}
+WORN_TTL = 30 * 60
+WORN_SAMPLE = 3000
+WORN_MIN_BLOCKS = 50
+WORN_SHARE = 0.10
+WORN_TOP = 4
+
+
+def worn_openings(out, origen=None, sample=WORN_SAMPLE):
+    """{módulo: [apertura, ...]}: las tres primeras palabras que abren al menos WORN_SHARE de los bloques del módulo
+    en las `sample` fichas más recientes de `out` escritas por `origen` (todas si None). Cada IA repite las suyas:
+    juntas, «encaja con lectores» (39 % de Meta) se diluía al 8 %. Sin salida o ilegible: {}."""
+    try:
+        files = sorted(Path(out).glob('isbn-*.json'), key=lambda f: f.stat().st_mtime, reverse=True)
+    except OSError:
+        return {}
+    counts, totals, taken = {}, {}, 0
+    for f in files[:sample * 4]:
+        if taken >= sample:
+            break
+        try:
+            ficha = json.loads(f.read_text(encoding='utf-8'))
+            blocks = ficha.get('bloques') or []
+        except (OSError, ValueError, AttributeError):
+            continue
+        if origen and ficha.get('origen') != origen:
+            continue
+        taken += 1
+        for b in blocks:
+            if not isinstance(b, dict) or not b.get('modulo'):
+                continue
+            key = ' '.join(words(str(b.get('texto') or ''))[:3])
+            if not key:
+                continue
+            m = b['modulo']
+            totals[m] = totals.get(m, 0) + 1
+            by_key = counts.setdefault(m, {})
+            by_key[key] = by_key.get(key, 0) + 1
+    result = {}
+    for m, n in totals.items():
+        if n < WORN_MIN_BLOCKS:
+            continue
+        top = sorted((c, k) for k, c in counts[m].items() if c / n >= WORN_SHARE)
+        if top:
+            result[m] = [k for _, k in reversed(top)][:WORN_TOP]
+    return result
+
+
+def worn_section(now=None):
+    """Párrafo del prompt con las aperturas gastadas, '' si el bucle no lo activó (WORN['dir']) o no hay ninguna."""
+    if not WORN['dir']:
+        return ''
+    now = time.time() if now is None else now
+    if now - WORN['at'] >= WORN_TTL:
+        WORN['openings'], WORN['at'] = worn_openings(WORN['dir'], WORN['origen']), now
+    if not WORN['openings']:
+        return ''
+    lines = '\n'.join(f'- {m}: ' + ', '.join(f'«{k}»' for k in ks) for m, ks in sorted(WORN['openings'].items()))
+    return ('Comienzos gastados: en las últimas fichas abren demasiados bloques de ese módulo. Ningún bloque de ese '
+            'módulo puede empezar con estas palabras; empieza por el dato concreto de este libro:\n' + lines + '\n\n')
+
+
 def build_prompt(payloads, state=None):
     """Cada libro va con los motivos del rechazo anterior: se repara en vez de abstenerse."""
     state = state or {}
@@ -605,7 +671,7 @@ def build_prompt(payloads, state=None):
         'al menos un título de su propio afines_catalogo y cita la evidencia afines_catalogo. '
         'No traslades módulos ni títulos afines entre libros del lote.\n\n'
         if len(payloads) > 5 else '')
-    return control_lote + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
+    return control_lote + worn_section() + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
             .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False)))
 
 
@@ -1758,6 +1824,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     publishing, last, retry_at = None, '', 0
     streak, parked = {}, set()
     out = getattr(args, 'out', None) or OUT
+    WORN['dir'], WORN['at'] = out, 0.0
     args.send = None
     args.respaldo_send = None
     if provider == 'enrutador' or getattr(args, 'respaldo_proveedores', False):
@@ -1782,6 +1849,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         import llm_api
         args.send = llm_api.make_send(args.proveedor, args.modelo)
     origen = args.send.origen if args.send else 'chatgpt-web'
+    WORN['origen'] = None if provider == 'enrutador' else origen
     dueno = f"{getattr(args, 'origen_lote', origen)}:{getattr(args, 'worker_id', None) or os.getpid()}"
     while time.time() < deadline and done < args.max_books:
         now = datetime.now(ZoneInfo('Europe/Madrid'))
