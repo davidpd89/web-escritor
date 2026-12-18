@@ -1,0 +1,9 @@
+{
+  "id": "catalogo-forma-canonica-unica",
+  "clase": "Dos escritores del catálogo con el mismo contenido y distinto orden de claves dan bytes distintos (unos pasaban sort_keys=True y otros no) y cada PR de datos reordena miles de líneas.",
+  "invariante": "reading_catalogue_store.dumps escribe siempre las claves ordenadas y save() no admite parámetro de orden: mismo contenido, mismos bytes.",
+  "control": [
+    "tests/test_reading_catalogue_store.py"
+  ],
+  "estado": "automatica"
+}

@@ -24,7 +24,15 @@ Uso:
     python scripts/pendientes_indice.py                       # regenera .ci/PENDIENTES.md
     python scripts/pendientes_indice.py --comprobar           # valida entradas y secciones (lo mismo que el contrato)
     python scripts/pendientes_indice.py --nuevo actions --tarea "Problema → arreglo permanente" --pr 2425
+    python scripts/pendientes_indice.py --estado fusion-015 x --pr 2450 --nota "Verificado en main"
+    python scripts/pendientes_indice.py --estado .ci/pendientes/actions/2026-12-17-p1.md ~
     python scripts/pendientes_indice.py --migrar [--origen origin/main:.ci/PENDIENTES.md|RUTA] [--forzar]
+
+`--estado <id-o-fichero> [x|~| ]` edita UNA fila existente (id = nombre sin fecha ni .md, p. ej. `fusion-015`, o la ruta);
+estado `x` = «[x]», `~` = «nota», `' '` = «[ ]» (también valen los literales). `--pr N` añade la PR a la fila y
+`--nota "texto"` añade una línea de nota al final; ambas se pueden combinar con --estado o ir solas. Solo toca el fichero
+de esa fila (dos PR con filas distintas no chocan) y regenera el índice como el resto de órdenes. Con `--nuevo`,
+`--estado` sigue siendo el estado de la fila nueva.
 """
 from __future__ import annotations
 
@@ -376,6 +384,75 @@ def nuevo(seccion: str, tarea: str, pr: str, prioridad: str, estado: str, texto:
     return 0
 
 
+ALIAS_ESTADO = {'x': '[x]', 'X': '[x]', '~': 'nota', ' ': '[ ]', '': '[ ]', '[ ]': '[ ]', '[x]': '[x]', 'nota': 'nota'}
+
+
+def normalizar_estado(valor: str) -> str | None:
+    return ALIAS_ESTADO.get(valor)
+
+
+def ruta_dentro(base: Path, ruta: Path) -> Path:
+    """Resuelve `ruta` y exige que quede dentro de `base`; si no, aborta con error claro."""
+    base_r, ruta_r = base.resolve(), ruta.resolve()
+    if not ruta_r.is_relative_to(base_r):
+        raise SystemExit(f'ruta fuera de {base_r}: {ruta}')
+    return ruta_r
+
+
+def buscar_fila(ref: str, carpeta: Path | None = None) -> tuple[Path | None, str]:
+    """(fichero, error). `ref` = ruta (absoluta, relativa al repo o `seccion/fichero`) o id (nombre sin fecha ni .md)."""
+    carpeta = CARPETA if carpeta is None else carpeta
+    ref = ref.strip()
+    # El fichero devuelto sale SIEMPRE del listado de la carpeta, nunca de la ruta recibida por CLI.
+    todos = [f for f in sorted(carpeta.glob('*/*.md')) if f.name != '_seccion.md']
+    for c in (Path(ref), RAIZ / ref, carpeta / ref):
+        try:
+            resuelta = c.resolve()
+        except (OSError, ValueError):
+            continue
+        for f in todos:
+            if f.resolve() == resuelta:
+                return ruta_dentro(carpeta, f), ''
+    clave = ref[:-3] if ref.endswith('.md') else ref
+    exactos = [f for f in todos if f.stem == clave or f.stem[11:] == clave]
+    if len(exactos) == 1:
+        return exactos[0], ''
+    if len(exactos) > 1:
+        return None, f'«{ref}» es ambiguo: ' + ', '.join(f.relative_to(carpeta).as_posix() for f in exactos)
+    return None, f'no hay ninguna fila con id o ruta «{ref}» en {carpeta.name}/'
+
+
+def cambiar_estado(ref: str, estado: str | None, pr: str, nota: str, carpeta: Path | None = None) -> int:
+    fichero, error = buscar_fila(ref, carpeta)
+    if fichero is None:
+        print(error)
+        return 1
+    if estado is None and not pr and not nota:
+        print('--estado sin cambios: indica un estado (x, ~, " ") y/o --pr N y/o --nota "texto"')
+        return 1
+    fichero = ruta_dentro((CARPETA if carpeta is None else carpeta), fichero)
+    campos, cuerpo = partir_frontmatter(fichero.read_text(encoding='utf-8'))
+    if estado is not None:
+        campos['estado'] = estado
+    if pr:
+        nuevas = [f'#{n.strip("# ")}' for n in pr.split(',') if n.strip('# ')]
+        previas = [x.strip() for x in campos['pr'].split(',') if x.strip()]
+        campos['pr'] = ', '.join(previas + [n for n in nuevas if n not in previas])
+    if nota:
+        cuerpo = cuerpo.rstrip('\n') + '\n  - ' + ' '.join(nota.split())
+    fallos = validar_entrada(campos, cuerpo)
+    if fallos:
+        print('\n'.join(fallos))
+        return 1
+    fichero.write_text(contenido_entrada(campos['estado'], campos['prioridad'], campos['tarea'], campos['pr'], cuerpo),
+                       encoding='utf-8', newline='\n')
+    secciones, errores = cargar(fichero.parent.parent)
+    if not errores and carpeta is None:
+        escribir_indice(secciones)
+    print(f'{fichero.parent.name}/{fichero.name}: estado {campos["estado"]}, pr {campos["pr"] or "-"}')
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--comprobar', action='store_true', help='solo validar entradas y secciones')
@@ -384,9 +461,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument('--forzar', action='store_true', help='con --migrar: rehacer aunque ya haya ficheros')
     ap.add_argument('--nuevo', metavar='SECCION', help='crear una entrada nueva en .ci/pendientes/SECCION/')
     ap.add_argument('--tarea', default='')
-    ap.add_argument('--pr', default='')
+    ap.add_argument('--pr', default='', help='PR de la fila (con --estado ID se AÑADE a las que ya tiene)')
+    ap.add_argument('--nota', default='', help='con --estado ID: línea de nota que se añade al final de la fila')
     ap.add_argument('--prioridad', default='normal', choices=PRIORIDADES)
-    ap.add_argument('--estado', default='[ ]', choices=ESTADOS)
+    ap.add_argument('--estado', nargs='+', metavar='ID_O_FICHERO [x|~| ]',
+                    help='con --nuevo: estado de la fila nueva; solo: cambia la fila ID_O_FICHERO a [x] (x), nota (~) o [ ] (" ")')
     ap.add_argument('--texto', default='', help='cuerpo de la entrada (por defecto, la tarea)')
     a = ap.parse_args(argv)
     if a.migrar:
@@ -394,7 +473,19 @@ def main(argv: list[str] | None = None) -> int:
     if a.nuevo:
         if not a.tarea:
             ap.error('--nuevo necesita --tarea')
-        return nuevo(a.nuevo, a.tarea, a.pr, a.prioridad, a.estado, a.texto)
+        estado = normalizar_estado(' '.join(a.estado)) if a.estado else '[ ]'
+        if estado is None:
+            ap.error(f'estado {a.estado!r} no válido: {ESTADOS}')
+        return nuevo(a.nuevo, a.tarea, a.pr, a.prioridad, estado, a.texto)
+    if a.estado:
+        if len(a.estado) > 2:
+            ap.error('--estado admite ID_O_FICHERO y un estado (x, ~, " ")')
+        estado = normalizar_estado(a.estado[1]) if len(a.estado) == 2 else None
+        if len(a.estado) == 2 and estado is None:
+            ap.error(f'estado {a.estado[1]!r} no válido: usa x, ~, " " o {ESTADOS}')
+        return cambiar_estado(a.estado[0], estado, a.pr, a.nota)
+    if a.pr or a.nota:
+        ap.error('--pr y --nota solo con --nuevo o --estado ID')
     secciones, errores = cargar()
     if errores:
         print('Entradas no válidas:\n' + '\n'.join(f'  - {e}' for e in errores))

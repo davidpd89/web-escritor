@@ -102,12 +102,22 @@ class StoreTests(unittest.TestCase):
             store._write = real
         self.assertEqual(escritos[-1], store.META)
 
-    def test_sort_keys_matches_previous_writers(self):
+    def test_forma_canonica_unica_sin_importar_el_orden_de_claves(self):
+        # Clase: dos escritores con el mismo contenido y distinto orden de claves no pueden dar bytes distintos
+        # (si no, cada PR de datos reordena miles de lineas). Vale para trozos, relaciones y meta.
         self.convertido(catalogo())
-        data = catalogo()
-        data['libros'][0] = {'titulo': 'z', 'id': 'lib-0', 'estado': 'publicado'}
-        store.save(self.path, data, sort_keys=True)
+        a = catalogo()
+        a['libros'][0] = {'titulo': 'z', 'id': 'lib-0', 'estado': 'publicado'}
+        a['libro_categorias'] = [{'libro_id': 'lib-0', 'categoria_id': 'x'}]
+        b = json.loads(json.dumps(a))
+        b['libros'][0] = dict(reversed(list(b['libros'][0].items())))
+        b['libro_categorias'] = [{'categoria_id': 'x', 'libro_id': 'lib-0'}]
+        store.save(self.path, a)
+        primero = store.snapshot(self.path)
+        store.save(self.path, b)
+        self.assertEqual(store.snapshot(self.path), primero)
         self.assertEqual(list(store.load(self.path)['libros'][0]), ['estado', 'id', 'titulo'])
+        self.assertEqual(store.split(a), store.split(b))
 
     def test_from_git_reads_both_forms(self):
         git(self.root, 'init', '-q')

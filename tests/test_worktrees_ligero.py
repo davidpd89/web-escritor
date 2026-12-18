@@ -34,6 +34,15 @@ class Ligero(unittest.TestCase):
         tapados = [f for f in versionados if any(f.startswith(d) for d in excluidas)]
         self.assertEqual(tapados, [], 'el checkout parcial esconde fuentes versionadas')
 
+    def test_ligero_de_un_worktree_inexistente_da_error_claro(self):
+        # 18/12: `ligero <nombre inexistente>` caia en NotADirectoryError (WinError 267) dentro de subprocess.
+        with mock.patch.object(wt, 'autoactualizar', return_value=None):
+            r = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'worktrees.py'), 'ligero', 'no-existe-w4'],
+                               capture_output=True, text=True, env={**os.environ, 'WT_AUTOACTUALIZADO': '1'})
+        self.assertEqual(r.returncode, 2)
+        self.assertIn('no existe el worktree', r.stderr)
+        self.assertNotIn('Traceback', r.stderr)
+
     def test_recomendaciones_no_se_excluye(self):
         self.assertNotIn('!/recomendaciones/', wt.EXCLUIR)
 
