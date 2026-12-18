@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
-import {readCatalogue} from './lib/reading-catalogue.mjs';
+import {readCatalogue, cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 
 const origin=(process.env.QA_BASE_URL||'http://127.0.0.1:4175').replace(/\/$/,'');
 const out=process.env.QA_ARTIFACT_DIR||'.ci/reading-resilience';
@@ -122,7 +123,7 @@ async function runCase(width,mode){
     if(mode==='connection-failure'){
       await openFilters(page);
       await page.getByRole('button',{name:'Restablecer',exact:true}).click();
-      await page.waitForFunction(n=>document.querySelectorAll('[data-catalogue-book]:not([hidden])').length===Math.min(24,n),books.length);
+      await page.waitForFunction(([n,size])=>document.querySelectorAll('[data-catalogue-book]:not([hidden])').length===Math.min(size,n),[books.length,PAGE_SIZE]);
       assert.equal(new URL(page.url()).hash,'','Reset remains available after transport failure');
       // En móvil el cajón de filtros es modal y tapa la paginación: se cierra con «Aplicar filtros», como haría el lector.
       const toggle=page.locator('[data-catalogue-refine-toggle]');

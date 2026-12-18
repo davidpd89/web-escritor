@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 
 // Secuencias aleatorias (con semilla) de acciones de usuario sobre el catálogo: marcar/desmarcar facetas, paginar,
 // saltar a una página, Atrás, Adelante y recargar. Tras cada acción: hash, casillas, página mostrada y fichas
@@ -27,7 +29,7 @@ async function check(page,label){
   assert.deepEqual(st.boxes,st.fromHash,`casillas ≠ hash: ${where}`);
   assert.ok(st.page>=1&&st.page<=st.pages,`página fuera de rango: ${where}`);
   assert.equal(st.hashPage,st.page,`hash de página ≠ página mostrada: ${where}`);
-  assert.ok(st.cards<=24,`más de 24 fichas: ${where}`);
+  assert.ok(st.cards<=PAGE_SIZE,`más de ${PAGE_SIZE} fichas: ${where}`);
   if(st.total>0)assert.ok(st.cards>0,`recuento ${st.total} pero 0 fichas: ${where}`);
 }
 try {
