@@ -487,7 +487,13 @@ def claim_pending_cache(out, key):
         os.write(fd, f'{os.getpid()} {key}'.encode())
         os.close(fd)
         books, saved, complete = load_pending_cache(out, key)  # otro pudo terminarla justo antes
-        return books, saved, None if complete else lock
+        if complete:  # no hay nada que calcular: soltarlo ya, o los demás esperarían hasta que caduque
+            try:
+                lock.unlink()
+            except OSError:
+                pass
+            return books, saved, None
+        return books, saved, lock
 
 
 def saved_summary(path, p, h):
@@ -1181,22 +1187,32 @@ def clave_autor(book):
         ('serie', fold(serie).strip()) if isinstance(serie, str) and serie.strip() else ('id', book['id']))
 
 
+def clave_reserva(book):
+    """La clave de autor tal como se escribe en la reserva (texto estable entre procesos)."""
+    return json.dumps(clave_autor(book), ensure_ascii=False)
+
+
 def reservados_por_otros(out):
-    """Ids con reserva viva en `out`. Este proceso libera las suyas al acabar cada lote, así que al elegir el
-    siguiente todas las que quedan son de otro bucle (u otra IA)."""
+    """{id: clave de autor o None} de las reservas vivas en `out`. Este proceso libera las suyas al acabar cada lote,
+    así que al elegir el siguiente todas las que quedan son de otro bucle (u otra IA)."""
     carpeta = Path(out) / '.reservas'
     ahora = time.time()
-    vivos = set()
+    vivos = {}
     try:
         entradas = list(os.scandir(carpeta))
     except FileNotFoundError:
         return vivos
     for entrada in entradas:
         try:
-            if ahora - entrada.stat().st_mtime <= RESERVA_TTL:
-                vivos.add(entrada.name)
+            if ahora - entrada.stat().st_mtime > RESERVA_TTL:
+                continue
         except FileNotFoundError:
-            pass
+            continue  # liberada mientras se recorría la carpeta
+        try:
+            lineas = Path(entrada.path).read_text(encoding='utf-8').splitlines()
+        except (OSError, UnicodeDecodeError):
+            lineas = []  # reserva de un bucle antiguo o recién creada: cuenta, sin clave
+        vivos[entrada.name] = lineas[1] if len(lineas) > 1 else None
     return vivos
 
 
@@ -1206,7 +1222,9 @@ def next_batch(books, parked, size, out=None, agrupar_autor=False):
     Con `out`, solo entran los libros que este proceso logra reservar (ver `reservar`).
     18/12: la reserva era libro a libro y en 48 h 63 autores se repartieron entre dos IA a la vez (Meta 9265 en lotes
     de 5 y ChatGPT o los carriles agrupando por autor): textos del mismo autor con voces distintas y el contexto
-    compartido del lote desaprovechado. Un autor (o serie) con algún libro reservado por otro bucle es de ese bucle."""
+    compartido del lote desaprovechado. Un autor (o serie) con algún libro reservado por otro bucle es de ese bucle.
+    18/12 tarde: el autor ajeno se buscaba solo en la cola propia sin apartados, y Gemini y Meta se repartieron a la vez
+    a Richard Coles. La reserva guarda la clave de autor y vale aunque el libro reservado no esté en esta cola."""
     fresh = [b for b in books if b['id'] not in parked]
     pool = fresh or books
     if agrupar_autor:
@@ -1214,14 +1232,15 @@ def next_batch(books, parked, size, out=None, agrupar_autor=False):
     if out is None:
         return pool[:size]
     ocupados = reservados_por_otros(out)
-    ajenos = {clave_autor(b) for b in pool if b['id'] in ocupados}
+    ajenos = {c for c in ocupados.values() if c} | {clave_reserva(b) for b in books if b['id'] in ocupados}
     elegidos = []
     for b in pool:
         if len(elegidos) == size:
             break
-        if clave_autor(b) in ajenos:
+        clave = clave_reserva(b)
+        if clave in ajenos:
             continue
-        if reservar(out, b['id']):
+        if reservar(out, b['id'], clave):
             elegidos.append(b)
     return elegidos
 
@@ -1238,7 +1257,8 @@ def next_batch(books, parked, size, out=None, agrupar_autor=False):
 RESERVA_TTL = 10 * 60
 
 
-def reservar(out, book_id):
+def reservar(out, book_id, clave=None):
+    """Reserva atómica; el fichero lleva el PID y, si se da, la clave de autor (segunda línea)."""
     path = Path(out) / '.reservas' / book_id
     path.parent.mkdir(parents=True, exist_ok=True)
     try:
@@ -1250,7 +1270,7 @@ def reservar(out, book_id):
         fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
     except FileExistsError:
         return False
-    os.write(fd, str(os.getpid()).encode())
+    os.write(fd, (str(os.getpid()) + (f'\n{clave}' if clave else '')).encode('utf-8'))
     os.close(fd)
     return True
 

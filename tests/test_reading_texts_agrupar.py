@@ -76,6 +76,21 @@ class AgruparTest(unittest.TestCase):
             rt.liberar(out, ['b1', 'c1', 'a1', 's1'] + [b['id'] for b in otra_serie])
             self.assertEqual(len(rt.next_batch(cola, set(), 10, out)), 6)  # libres otra vez, entra todo
 
+    def test_autor_reservado_fuera_de_mi_cola_tampoco_se_reparte(self):
+        # 18/12 14:44: Gemini y Meta escribieron a la vez dos libros de Richard Coles. El autor ajeno se buscaba solo
+        # entre los libros de la cola propia sin apartados; si el reservado por la otra IA estaba apartado aquí (o no
+        # estaba en esta cola), su autor se colaba. La reserva lleva ahora la clave del autor.
+        cola = [libro('a1', 'Ana'), libro('a2', 'Ana'), libro('b1', 'Bea')]
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            self.assertEqual([b['id'] for b in rt.next_batch(cola[:1], set(), 1, out)], ['a1'])
+            for cola_propia, apartados in ((cola, {'a1'}), (cola[1:], set())):
+                for agrupar in (False, True):
+                    with self.subTest(apartados=apartados, agrupar=agrupar):
+                        lote = rt.next_batch(cola_propia, apartados, 10, out, agrupar_autor=agrupar)
+                        self.assertEqual([b['id'] for b in lote], ['b1'])
+                        rt.liberar(out, ['b1'])
+
     def test_normaliza_coautorias_y_no_mezcla_anonimos(self):
         cola = [libro('1', autores=['Ána', 'Luis']), libro('2'),
                 libro('3', autores=['luis', 'ana']), libro('4'),
