@@ -12,13 +12,13 @@ import textos_web_carriles as carriles
 class CarrilesTests(unittest.TestCase):
     def test_grouping_preserves_both_workers_paths_and_direction(self):
         args = SimpleNamespace(base=Path('servicio'), agrupar_autor=True, batch=20)
-        self.assertEqual([x[2] for x in carriles.CARRILES], [9229, 9239])
+        self.assertEqual([x[2] for x in carriles.CARRILES], [9229, 9239, 9264])
         for name, provider, port, reverse in carriles.CARRILES:
             command = carriles.orden(args, name, provider, port, reverse)
             for flag, expected in [('--puerto', str(port)), ('--proveedor', provider),
                                    ('--batch', '20'), ('--out', str(args.base / 'out')),
                                    ('--estado', str(args.base / (name + '-state.json'))),
-                                   ('--perfil', str(args.base / ('perfil-' + name)))]:
+                                   ('--perfil', str(carriles.PERFILES.get(name, args.base / ('perfil-' + name))))]:
                 self.assertEqual(command[command.index(flag) + 1], expected)
             self.assertIn('--agrupar-autor', command)
             self.assertEqual('--desde-final' in command, reverse)

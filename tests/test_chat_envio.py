@@ -1,0 +1,80 @@
+"""Envío comprobado: si Enter no envía se pulsa el botón; si nada envía, falla en el momento (18/12/2026)."""
+import sys
+import unittest
+from pathlib import Path
+from types import SimpleNamespace
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import chat_envio
+import copilot_web
+
+
+class Editor:
+    def __init__(self, enter_sends, button_sends):
+        self.text = 'mensaje largo'
+        self.enter_sends, self.button_sends, self.pressed = enter_sends, button_sends, 0
+
+    def press(self, _key):
+        self.pressed += 1
+        if self.enter_sends:
+            self.text = ''
+
+    def inner_text(self, timeout=None):
+        return self.text
+
+
+class Page:
+    def __init__(self, editor):
+        self.editor, self.clicks = editor, 0
+
+    def locator(self, selector):
+        page = self
+        if selector == 'STOP':
+            return SimpleNamespace(count=lambda: 0)
+
+        def click(timeout=None):
+            page.clicks += 1
+            if page.editor.button_sends:
+                page.editor.text = ''
+        return SimpleNamespace(count=lambda: 1, last=SimpleNamespace(click=click))
+
+    def wait_for_timeout(self, _ms):
+        pass
+
+
+class ChatEnvioTests(unittest.TestCase):
+    def test_enter_that_sends_needs_no_button(self):
+        page = Page(Editor(enter_sends=True, button_sends=True))
+        self.assertEqual(chat_envio.enviar(page, page.editor, 'SEND', 'STOP'), 0)
+        self.assertEqual(page.clicks, 0)
+
+    def test_lost_enter_is_recovered_with_send_button(self):
+        page = Page(Editor(enter_sends=False, button_sends=True))
+        self.assertEqual(chat_envio.enviar(page, page.editor, 'SEND', 'STOP'), 1)
+        self.assertEqual(page.clicks, 1)
+
+    def test_message_that_never_leaves_fails_now_instead_of_waiting(self):
+        page = Page(Editor(enter_sends=False, button_sends=False))
+        with self.assertRaises(RuntimeError):
+            chat_envio.enviar(page, page.editor, 'SEND', 'STOP', espera_ms=500)
+        self.assertEqual(page.clicks, 3)
+
+
+class CopilotTests(unittest.TestCase):
+    def test_draft_and_heading_labels_are_removed(self):
+        self.assertEqual(copilot_web.limpiar('Borrador\n{"fichas": []}'), '{"fichas": []}')
+        self.assertEqual(copilot_web.limpiar('Copilot said:\n\nhola'), 'hola')
+
+    def test_without_temporary_chat_nothing_is_sent(self):
+        page = SimpleNamespace(locator=lambda _s: SimpleNamespace(
+            count=lambda: 0, first=SimpleNamespace(wait_for=lambda **_k: None)), wait_for_timeout=lambda _ms: None)
+        with self.assertRaises(RuntimeError):
+            copilot_web.preparar(page)
+
+    def test_port_is_required(self):
+        with self.assertRaises(ValueError):
+            copilot_web.make_send(None)
+
+
+if __name__ == '__main__':
+    unittest.main()

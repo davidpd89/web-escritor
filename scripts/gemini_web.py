@@ -5,12 +5,15 @@ Cada lote abre y cierra su pestaña. Las pausas de Gemini están separadas de Me
 """
 import time
 
+from chat_envio import enviar
 from meta_control import Control, control_dir, retry_after
 
 URL = 'https://gemini.google.com/app'
 EDITOR = '[contenteditable="true"][role="textbox"]'
 RESPONSE = 'model-response message-content'
 STOP = 'button[aria-label*="Detener" i]:visible, button[aria-label*="Stop" i]:visible'
+SEND = ('button.send-button:visible, button[aria-label="Enviar mensaje" i]:visible, '
+        'button[aria-label="Send message" i]:visible')
 
 
 class SinSesion(RuntimeError):
@@ -85,7 +88,7 @@ def make_send(puerto):
                     previous = respuesta(page)['n']
                     editor.fill(message)
                     comprobar_pausa(control)
-                    editor.press('Enter')
+                    enviar(page, editor, SEND, STOP)
                     answer = esperar(page, previous, time.monotonic() + turn_seconds, control)
                     turn += 1
                     message = follow_up(answer, turn)
