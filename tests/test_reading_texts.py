@@ -591,15 +591,15 @@ class ReadingTextsTest(unittest.TestCase):
     def test_affines_keep_one_edition_per_work_and_skip_the_book_itself(self):
         """Cinco ediciones de «1984» ocupaban los cinco afines: el modelo no tenía con qué comparar y el lote se
         rechazaba por no nombrar ningún afín (18/12). Otra edición del propio libro tampoco es un afín."""
-        books = [{'titulo': t, 'autores': a} for t, a in [
+        ediciones = [{'titulo': t, 'autores': a} for t, a in [
             ('1984 (Vintage)', ['George Orwell']), ('1984 (novela gráfica)', ['George Orwell', 'Fido Nesti']),
             ('Rebelión en la granja (Clásicos)', ['George Orwell']), ('Rebelión en la granja', ['George Orwell']),
             ('Fahrenheit 451', ['Ray Bradbury']), ('1984', ['Otro Autor']), ('Un mundo feliz', ['Aldous Huxley']),
             ('Dune: Mesías', ['Frank Herbert']), ('Dune', ['Frank Herbert'])]]
-        index = [(x,) for x in books]
-        rows = [(False, -10.0 + i, x['titulo'].casefold(), i, 1) for i, x in enumerate(books)]
+        index = [(x,) for x in ediciones]
+        rows = [(False, -10.0 + i, x['titulo'].casefold(), i, 1) for i, x in enumerate(ediciones)]
         own = {'titulo': '1984 (Platino Clásicos)', 'autores': ['George Orwell']}
-        picked = [books[r[3]]['titulo'] for r in texts._one_per_work(index, rows, own)]
+        picked = [ediciones[r[3]]['titulo'] for r in texts._one_per_work(index, rows, own)]
         self.assertEqual(picked, ['Rebelión en la granja (Clásicos)', 'Fahrenheit 451', '1984', 'Un mundo feliz', 'Dune: Mesías'])
         with mock.patch.object(texts, 'AFFINES', 50):
             self.assertEqual(len(texts._one_per_work(index, rows, own)), 6)
