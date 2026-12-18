@@ -5,10 +5,10 @@
         "poesia"
       ],
       "causa": "contrato de datos test_published_commercial_cards_have_real_copy (book='isbn-<isbn>'): AssertionError: False is not true : isbn-<isbn>: título vacío o ilegible",
-      "desde": "2026-12-17",
+      "desde": "2026-12-18",
       "fuente": "https://www.amazon.es/dp/1329655435",
-      "huella": "960e497131455f9235143b0bcd334af3b391f9a89ee4e6d7142b288b6902c049",
-      "intentos": 1,
+      "huella": "ceaa78eccf9730a191fec6343df8a86d4e31d328c350f938c545c45fd1ad79ac",
+      "intentos": 2,
       "isbn": "9781329655430",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9781329655430&tag=davidporto-21",
@@ -60,7 +60,69 @@
         "titulo": "A"
       },
       "motivo": "isbn-9781329655430: contrato de datos test_published_commercial_cards_have_real_copy (book='isbn-9781329655430'): AssertionError: False is not true : isbn-9781329655430: título vacío o ilegible",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
+    },
+    {
+      "categorias": [
+        "ciencia-ficcion"
+      ],
+      "causa": "contrato de datos py: - recomendaciones/libros/la-republica-socialista-espanola-N-que-habria-pasado-si-una-revolucion-o-<isbn>/index.html:N: \"ficcion\" deberia s",
+      "desde": "2026-12-18",
+      "fuente": "https://www.amazon.es/dp/8409955598",
+      "huella": "2f5cf905199082047528bd631b3f89aa4d1928570342be874c14e7fb8e562292",
+      "intentos": 1,
+      "isbn": "9788409955596",
+      "libro": {
+        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788409955596&tag=davidporto-21",
+        "anio_publicacion": 2026,
+        "autores": [
+          "David Rico Deira"
+        ],
+        "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+        "descripcion_breve": "La República socialista española, 1936.: ¿Qué habría pasado si una revolución obrera triunfa en 1936?, de David Rico Deira. Edición de Historia Ficción en castellano, en tapa blanda. Consta de 222 páginas. La editorial la incluye en ensayo, historia, ciencia ficción. Publicación editorial: 9 de diciembre de 2026.",
+        "descripcion_original_confirmada": true,
+        "edicion": "Tapa blanda · Historia Ficcion",
+        "editorial": "Historia Ficcion",
+        "estado": "publicado",
+        "fecha_actualizacion": "2026-12-18",
+        "fecha_publicacion": "2026-12-09",
+        "fecha_verificacion": "2026-12-18",
+        "formato_edicion": "tapa-blanda",
+        "formatos_compra": [
+          {
+            "fecha_verificacion": "2026-12-18",
+            "formato": "tapa-blanda",
+            "fuente_url": "https://www.amazon.es/dp/8409955598",
+            "precio_centimos": 1039,
+            "url": "https://www.amazon.es/dp/8409955598?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+          }
+        ],
+        "fuente_bibliografica_url": "https://www.amazon.es/dp/8409955598",
+        "fuente_publicacion_url": "https://www.amazon.es/dp/8409955598",
+        "id": "isbn-9788409955596",
+        "idioma": "es",
+        "isbn13": "9788409955596",
+        "numero_paginas": 222,
+        "portada_alto": 500,
+        "portada_ancho": 352,
+        "portada_edicion_verificada": true,
+        "portada_fecha_revision": "2026-12-18",
+        "portada_fuente_url": "https://m.media-amazon.com/images/I/51UrFAsQpLL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9788409955596.webp",
+        "portada_sustituida": true,
+        "precios_amazon_revision": "2026-12-18",
+        "resenas": [
+          {
+            "fecha_verificacion": "2026-12-18",
+            "titulo": "Buscar reseñas en Goodreads",
+            "url": "https://www.goodreads.com/search?q=9788409955596"
+          }
+        ],
+        "slug": "la-republica-socialista-espanola-1936-que-habria-pasado-si-una-revolucion-o-9788409955596",
+        "titulo": "La República socialista española, 1936.: ¿Qué habría pasado si una revolución obrera triunfa en 1936?"
+      },
+      "motivo": "isbn-9788409955596: contrato de datos py: - recomendaciones/libros/la-republica-socialista-espanola-1936-que-habria-pasado-si-una-revolucion-o-9788409955596/index.html:188: \"ficcion\" deberia ser \"ficción\" — Historia Ficcion",
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -70,7 +132,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8491056351",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788491056355",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788491056355&tag=davidporto-21",
@@ -133,7 +195,7 @@
         "titulo": "Frankenstein o el moderno Prometeo"
       },
       "motivo": "isbn-9788491056355: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788491058069)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -144,7 +206,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/849105085X",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788491050858",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788491050858&tag=davidporto-21",
@@ -200,7 +262,7 @@
         "titulo": "Libro de la vida"
       },
       "motivo": "isbn-9788491050858: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9791388017483)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -210,7 +272,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8432237671",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788432237676",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788432237676&tag=davidporto-21",
@@ -265,7 +327,7 @@
         "titulo": "En las montañas de la locura"
       },
       "motivo": "isbn-9788432237676: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788432251337)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -276,7 +338,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/843225133X",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788432251337",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788432251337&tag=davidporto-21",
@@ -331,7 +393,7 @@
         "titulo": "En las montañas de la locura"
       },
       "motivo": "isbn-9788432251337: obra duplicada; reunir las ediciones en una ficha",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -341,7 +403,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8408293915",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788408293910",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788408293910&tag=davidporto-21",
@@ -403,7 +465,7 @@
         "titulo": "La abadía de Northanger"
       },
       "motivo": "isbn-9781387889938: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788408293910)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -413,7 +475,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/B0GJ612RYQ",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9791399060812",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791399060812&tag=davidporto-21",
@@ -475,7 +537,7 @@
         "titulo": "Cumbres borrascosas"
       },
       "motivo": "isbn-9791399060812: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788491055280)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -485,7 +547,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8491055282",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788491055280",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788491055280&tag=davidporto-21",
@@ -540,7 +602,7 @@
         "titulo": "Cumbres borrascosas"
       },
       "motivo": "isbn-9788491055280: obra duplicada; reunir las ediciones en una ficha",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -549,7 +611,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8424926366",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788424926366",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788424926366&tag=davidporto-21",
@@ -603,7 +665,7 @@
         "titulo": "Ética a Nicómaco"
       },
       "motivo": "isbn-9788424926366: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788491058113)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -612,7 +674,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8491058117",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788491058113",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788491058113&tag=davidporto-21",
@@ -675,7 +737,7 @@
         "titulo": "Ética a Nicómaco"
       },
       "motivo": "isbn-9788491058113: obra duplicada; reunir las ediciones en una ficha",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -686,7 +748,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8410391244",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788410391246",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788410391246&tag=davidporto-21",
@@ -749,7 +811,7 @@
         "titulo": "El sonido del amor"
       },
       "motivo": "isbn-9788410391246: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9791388001284)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -760,7 +822,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/B0HNDNCVGY",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9791388001284",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791388001284&tag=davidporto-21",
@@ -827,7 +889,7 @@
         "titulo": "El sonido del amor"
       },
       "motivo": "isbn-9791388001284: obra duplicada; reunir las ediciones en una ficha",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -836,7 +898,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8441442223",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9788441442221",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788441442221&tag=davidporto-21",
@@ -906,7 +968,7 @@
         "titulo": "El arte de la prudencia"
       },
       "motivo": "isbn-9798846891456: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788441442221)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -916,7 +978,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/B0HSSH7RPW",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9791388103742",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791388103742&tag=davidporto-21",
@@ -975,7 +1037,7 @@
         "titulo": "Lorca, un poeta en Nueva York (novela gráfica)"
       },
       "motivo": "isbn-9788411404280: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9791388103742)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     },
     {
       "categorias": [
@@ -985,7 +1047,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/B0HSSCZKYF",
-      "intentos": 2,
+      "intentos": 8,
       "isbn": "9791388545900",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791388545900&tag=davidporto-21",
@@ -1045,7 +1107,7 @@
         "titulo": "Las tres heridas de Miguel Hernández (novela gráfica)"
       },
       "motivo": "isbn-9788491749325: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9791388545900)",
-      "ultimo_intento": "2026-12-17"
+      "ultimo_intento": "2026-12-18"
     }
   ],
   "schema_version": 1
