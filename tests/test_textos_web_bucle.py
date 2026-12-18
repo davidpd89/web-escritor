@@ -48,14 +48,30 @@ class WebLauncherTests(unittest.TestCase):
         # La tarea usa el presupuesto predeterminado del driver; dos minutos era el valor del ensayo.
         self.assertNotIn('--wait-min', command)
 
-    def test_occupied_port_is_never_adopted_or_closed(self):
+    def test_occupied_port_by_another_profile_is_never_adopted(self):
         with patch.object(bucle.meta_web, 'puerto_abierto', return_value=True), \
              patch.object(bucle.subprocess, 'Popen') as launch, \
-             patch.object(bucle.meta_web, 'matar_perfil') as close:
+             patch.object(bucle.meta_web, 'matar_perfil', return_value=[]) as close, \
+             patch.object(bucle.time, 'sleep'):
             with self.assertRaises(RuntimeError):
                 bucle.tanda(args())
         launch.assert_not_called()
-        close.assert_not_called()
+        close.assert_called_once()
+
+    def test_orphan_edge_of_own_profile_is_closed_and_port_freed(self):
+        seen = []
+        value = args()
+        with patch.object(bucle.meta_web, 'puerto_abierto', side_effect=[True, False]), \
+             patch.object(bucle.meta_web, 'matar_perfil',
+                          side_effect=lambda port: seen.append(bucle.os.environ.get('META_EDGE_PROFILE')) or [123]):
+            self.assertTrue(bucle.cerrar_edge_huerfano(value))
+        self.assertEqual(seen, [str(value.perfil)])
+
+    def test_orphan_that_does_not_free_the_port_is_reported(self):
+        with patch.object(bucle.meta_web, 'puerto_abierto', return_value=True), \
+             patch.object(bucle.meta_web, 'matar_perfil', return_value=[123]), \
+             patch.object(bucle.time, 'sleep'):
+            self.assertFalse(bucle.cerrar_edge_huerfano(args()))
 
     def test_grouping_is_opt_in_and_explicit_batch_survives_launch(self):
         value = args()

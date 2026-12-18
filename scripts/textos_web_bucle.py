@@ -57,9 +57,31 @@ def lanzar_hijo(args):
     return subprocess.Popen(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, stdout=sys.stdout, stderr=sys.stderr, creationflags=subprocess.CREATE_NO_WINDOW)  # NOSONAR
 
 
+def cerrar_edge_huerfano(args):
+    """18/12: si se mata el bucle sin pasar por su finally (reinicio de la tarea), su Edge queda abierto y cada tanda
+    fallaba con «puerto ocupado» para siempre. Solo se cierra el Edge cuyo perfil es el propio del carril (nunca otro
+    Edge que use el puerto); True si el puerto queda libre."""
+    previous = os.environ.get('META_EDGE_PROFILE')
+    os.environ['META_EDGE_PROFILE'] = str(args.perfil)
+    try:
+        if not meta_web.matar_perfil(args.puerto):
+            return False
+    finally:
+        if previous is None:
+            os.environ.pop('META_EDGE_PROFILE', None)
+        else:
+            os.environ['META_EDGE_PROFILE'] = previous
+    for _ in range(20):
+        if not meta_web.puerto_abierto(args.puerto):
+            print(f'Edge huérfano del perfil propio cerrado en {args.puerto}', flush=True)
+            return True
+        time.sleep(0.5)
+    return False
+
+
 def tanda(args):
     """El puerto debe estar libre. Solo se cierran los procesos del perfil propio lanzado aquí."""
-    if meta_web.puerto_abierto(args.puerto):
+    if meta_web.puerto_abierto(args.puerto) and not cerrar_edge_huerfano(args):
         raise RuntimeError(f'Puerto {args.puerto} ocupado; no se adopta ni se cierra')
     browser = child = None
     previous = os.environ.get('META_EDGE_PROFILE')
