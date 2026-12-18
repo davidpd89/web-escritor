@@ -930,8 +930,7 @@ class PlazoMataElArbol(unittest.TestCase):
             nieto = int(pidf.read_text())
             time.sleep(1)
             if os.name == 'nt':
-                vivo = str(nieto) in subprocess.run(['tasklist', '/FI', f'PID eq {nieto}', '/NH'], capture_output=True, check=False,
-                                                    text=True).stdout
+                vivo = __import__('salida_windows').pid_en_tasklist(nieto)
             else:
                 try:
                     os.kill(nieto, 0)
