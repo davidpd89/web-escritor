@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los gustos de lectores que buscan historias románticas en formato de cómic y siguen la obra de Sakaomi Yuzaki. El título lo identifica como el n.º 6, una numeración menos ajustada a quienes buscan comenzar una serie desde su primer volumen.",
+      "texto": "Pack limitado Cocinando juntas, comiendo juntas, vol. 6, de Sakaomi Yuzaki, encaja con quien ya colecciona romance en cómic y novela gráfica y quiere el vol. 6 con extra de pack. El título lo identifica como el n.º 6, así que no encaja con quien empieza desde cero o busca un tomo suelto estándar.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda cuenta con 168 páginas en castellano. Permite disfrutar de la lectura gráfica sobre papel y conservar una edición identificada en su título como pack limitado.",
+      "texto": "La ficha indica tapa blanda de Tomodomo y 168 páginas. Ese formato mantiene el tomo ligero para leer y guardar, y el carácter de pack limitado lo hace más orientado a colección que a lectura de paso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Cocinando juntas, comiendo juntas, vol. 6, que comparte autoría y numeración. Ambas presentaciones corresponden al mismo volumen de Sakaomi Yuzaki, mientras que esta edición se identifica expresamente como pack limitado.",
+      "texto": "Respecto a Cocinando juntas, comiendo juntas, vol. 6, de Sakaomi Yuzaki, comparte autora, páginas y número; la diferencia es la presentación como pack limitado frente al tomo suelto. Comparado con A Business Proposal nº 09: 9 (Manhwa), ambos son romance en formato viñeta, pero este pack sigue la línea de cocina cotidiana, no la de romance de oficina.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791399277753"
+        "isbn-9791399277753",
+        "isbn-9791387918040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f62eedb8e802f4b0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f81be9b198d03546",
+  "origen": "meta-web"
 }

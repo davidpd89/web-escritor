@@ -4,18 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere relatos cortos de Natsume Soseki en castellano, sin meterse en una novela larga. No encaja con quien busca narrativa contemporánea extensa, porque LOS RECOVECOS DEL CORAZÓN: y otros relatos: 214 (CENTELLAS) es tapa blanda de 118 páginas incluida en narrativa contemporánea.",
+      "texto": "Encaja con quien quiere leer relatos de Natsume Soseki en castellano y prefiere una edición breve de 118 páginas; Los recovecos del corazón: Y otros relatos: 214 (CENTELLAS) reúne textos cortos y se termina en una sentada. No encaja si buscas una novela larga del mismo autor o una lectura para público infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, de Olañeta Ediciones, con 118 páginas que se leen en ratos breves. Ese formato permite llevarlo entero en la mano y prestarlo sin depender de dispositivos.",
+      "texto": "Solo está en Tapa blanda, con 118 páginas que lo hacen ligero para llevar y subrayar. La edición de Olañeta Ediciones en tapa blanda facilita la lectura seguida y el guardado en estanterías con poco fondo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -25,12 +24,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Sanshiro (N.Ed.) (Los Aerolitos), de Natsume Soseki, y con Soy un gato, de Natsume Soseki; los tres son de Natsume Soseki en castellano. Sanshiro es novela y LOS RECOVECOS DEL CORAZÓN: y otros relatos: 214 (CENTELLAS) reúne relatos, por lo que la extensión y la estructura cambian para quien lee.",
+      "texto": "Comparte autor con Sanshiro (N.Ed.) (Los Aerolitos) y Soy un gato, ambos de Natsume Soseki, por lo que mantiene la misma firma en el catálogo. Se diferencia porque Los recovecos del corazón: Y otros relatos: 214 (CENTELLAS) es una colección de relatos de 118 páginas, mientras los otros dos son novelas más extensas del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387641511",
@@ -40,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9132a6118e00b626",
+  "fuente_hash": "51ba3d80e94429f6",
   "origen": "meta-web"
 }

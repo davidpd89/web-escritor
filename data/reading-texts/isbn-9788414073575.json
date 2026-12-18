@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en los cuentos góticos y las historias de terror. La recopilación reúne textos asociados a numerosos autores, entre ellos Edgar Allan Poe, Mary Shelley y Bram Stoker. Su temática no corresponde a quienes buscan exclusivamente narraciones realistas o una novela continua de un único autor.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Cuentos góticos (Álbumes ilustrados) propone una lectura de relatos vinculados al género gótico y al terror. Reúne una autoría diversa que incluye a Washington Irving, Emily Brontë, Gustavo Adolfo Bécquer y Charles Dickens. Su condición de recopilación permite distinguirla de una novela con una sola trama desarrollada a lo largo de todo el volumen.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura y reúne 187 páginas. Esta presentación permite conservar en un solo volumen una selección de cuentos góticos de diferentes autores. Está publicada en castellano por Editorial Luis Vives (edelvives), dentro de la colección indicada como Álbumes ilustrados.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) comparte la narrativa breve de terror, pero se atribuye únicamente a Edgar Allan Poe. Cuentos góticos (Álbumes ilustrados) reúne autores diferentes, entre ellos Edgar Allan Poe y Mary Shelley. Kwaidan: Historias y estudios de cosas extrañas (ZONA ESTE), de Lafcadio Hearn, constituye otra comparación por su interés en historias de temática extraña.",
+      "texto": "Encaja con lectores que disfrutan del terror en formato de relatos breves y antologías ilustradas. Cuentos góticos (Álbumes ilustrados), con autores como Johann Wolfgang von Goethe, Mary Shelley o Edgar Allan Poe, permite lecturas cortas e independientes. No encaja con quien busca una novela larga de un solo autor o terror contemporáneo sin base clásica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de relatos góticos en formato álbum ilustrado, en tapa dura. Con 187 páginas y autoría colectiva que incluye a Jane Austin, Washington Irving o Bram Stoker, cada cuento funciona independiente. La edición de Editorial Luis Vives lo presenta como antología de terror para lectura fragmentada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, las 187 páginas de Cuentos góticos (Álbumes ilustrados) protegen mejor la relectura y el uso ilustrado. Al estar disponible en Tapa dura entre los formatos disponibles, es el soporte pensado para conservar láminas y para regalo. No requiere otro formato para lectura completa en casa.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas), de Edgar Allan Poe, comparte autor y atmósfera, pero aquí la autoría es coral con Goethe, Shelley o Dickens. Frente a Kwaidan: Historias y estudios de cosas extrañas (ZONA ESTE), de Lafcadio Hearn, también de fantasmas y extrañeza, este volumen amplía el foco europeo con autores como Charles Dickens o Guy de Maupassant.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -49,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13e8b613a7004ac0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5a5ed570fc0674a5",
+  "origen": "meta-web"
 }

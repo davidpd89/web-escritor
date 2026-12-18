@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La malcasada, de Carmen de Burgos, encaja con quien busca clásicos en castellano de narrativa contemporánea con una extensión media. Quien rechace la tapa blanda de Editorial Balduque S.l. o quiera novelas mucho más breves que 252 páginas no lo tendrá entre sus primeras opciones.",
+      "texto": "La malcasada encaja con lectores interesados en recuperar la narrativa clásica de Carmen de Burgos y abordar títulos vinculados al matrimonio. Sus 252 páginas ofrecen una extensión intermedia frente a las preferencias de quienes buscan relatos muy breves.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El catálogo lista solo Tapa blanda para este título, con 252 páginas en edición de Editorial Balduque S.l. Ese formato facilita llevarlo y anotar, sin el bulto de una edición de más de quinientas páginas.",
+      "texto": "La malcasada se presenta en tapa blanda con 252 páginas. El ejemplar en papel permite incorporar anotaciones y separadores durante la lectura, además de conservar la obra junto a otros clásicos de la biblioteca personal.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La malcasada: 2 (Las olvidadas) retoma la misma autora, Carmen de Burgos, y el mismo título base que La malcasada; Los inadaptados, de Carmen de Burgos, comparte autora y clasificación en clásicos y narrativa contemporánea, con otra historia dentro del mismo grupo.",
+      "texto": "La malcasada: 2 (Las olvidadas) permite comparar otra presentación del mismo título de Carmen de Burgos. La rampa: Mujeres en busca de independencia ofrece una alternativa de la misma autora cuyo título desplaza el interés matrimonial hacia la autonomía femenina.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399165517",
-        "isbn-9791399337648"
+        "isbn-9791399337686"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1bacd8236275a38",
-  "origen": "meta-web"
+  "fuente_hash": "f296bb8a25f572e9",
+  "origen": "chatgpt-web"
 }

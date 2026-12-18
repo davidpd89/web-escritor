@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animales está dirigido al público infantil que disfruta de cuentos ilustrados protagonizados por animales y centrados en historias de amor. Reúne seis relatos en 48 páginas, por lo que encaja menos con quien busca un libro de actividades, ejercicios para aprender a contar o explicaciones sobre zoología.",
+      "texto": "Encaja con quien busca en Animales, de Susaeta Ediciones, cuentos breves donde los animales son los protagonistas. Son 48 páginas con historias tiernas, no una novela larga ni un libro informativo sobre naturaleza.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Animales se presenta en tapa dura, con 48 páginas que reúnen seis cuentos ilustrados. La encuadernación rígida permite conservar los relatos en un volumen físico para leerlos de nuevo y compartir sus ilustraciones; su extensión también facilita repartir la lectura entre distintas sesiones.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa dura, en edición de Susaeta Ediciones con 48 páginas. El cartoné aguanta bien el uso repetido y el regalo, y se abre plano para ver las ilustraciones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Animales y Aprende a contar animales comparten el protagonismo de los animales y la autoría de Susaeta Ediciones, pero el primero reúne cuentos ilustrados de amor y el segundo propone aprender los números del 1 al 10. Bajo el mar también presenta animales, aunque utiliza láminas con un marco magnético en lugar de relatos narrativos.",
+      "texto": "Frente a Aprende a contar animales, de Susaeta Ediciones, que propone contar del 1 al 10, Animales reúne seis cuentos con trama. Con Animales (Bebé feliz), de Susaeta Ediciones, comparte protagonistas animales, pero este tiene 48 páginas de relatos y no el formato de bebé feliz.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370341176",
-        "isbn-9791370343163"
+        "isbn-9791370343064"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d65104f21a8711c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e8300c00f019e249",
+  "origen": "meta-web"
 }

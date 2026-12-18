@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El placer más dulce - Nunca te olvidé: 588 (Ómnibus Deseo) está dirigido a lectores adultos interesados en historias románticas con conflictos personales y segundas oportunidades. Reúne dos tramas de parejas que afrontan sentimientos pendientes y circunstancias que complican sus relaciones; no es una novela única ni una colección de relatos breves.",
+      "texto": "Encaja con lectores de romance que quieran dos historias en un mismo volumen de 320 páginas: una con jefa y empleado y tutela inesperada, otra con reencuentro y secretos familiares. No encaja con quien busque una sola novela larga o evite tramas con bebé y con traición entre hermanos.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone romance contemporáneo en formato ómnibus: El placer más dulce - Nunca te olvidé: 588 (Ómnibus Deseo) reúne dos novelas. La primera sigue a una empleada que quiere dejar su puesto y a un directivo que asume de improviso el cuidado de una bebé; la segunda sigue a una productora de televisión y al copropietario de una destilería marcado por una noche olvidada y una traición familiar.",
       "evidencias": [
         "titulo",
-        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Este volumen reúne dos novelas románticas con protagonistas que deben afrontar relaciones sentimentales complicadas. Una historia plantea el amor entre una empleada y su jefe cuando él asume la tutela de una bebé; la otra gira alrededor de un antiguo encuentro, una relación que reaparece y una traición familiar.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las dos historias en un único volumen de 320 páginas, con un formato físico para leerlas consecutivamente y conservarlas juntas. Es el formato disponible de esta edición de Harlequin Ibérica, S.a.",
+      "texto": "En tapa blanda, las 320 páginas forman un volumen manejable que permite leer una historia y pausar antes de la segunda. En Kindle ocupa poco en el móvil y deja retomar la lectura en cualquier momento sin peso extra.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte el protagonismo del amor y las relaciones sentimentales. La diferencia está en la estructura: aquel título reúne 24 historias de temática navideña, mientras que El placer más dulce - Nunca te olvidé: 588 (Ómnibus Deseo) contiene dos novelas con conflictos amorosos y familiares.",
+      "texto": "Comparte estantería con 10 citas a ciegas (Ficción), de Ashley Elston, por el foco en romance y en citas y reencuentros, aunque El placer más dulce - Nunca te olvidé: 588 (Ómnibus Deseo) ofrece dos tramas laborales distintas: oficina con tutela y mundo de destilería con televisión. Frente a 24 historias para enamorarte en navidad: Relatos navideños, la diferencia está en la concentración: aquí son dos novelas de 320 páginas en total, no veinticuatro piezas breves.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9788408234401",
         "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a31e4081c1e2ee68",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7310ffb825a0f047",
+  "origen": "meta-web"
 }

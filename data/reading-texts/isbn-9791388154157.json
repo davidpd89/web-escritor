@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragon Ball Y La Filosofía / Dragon Ball and Philosophy se dirige a lectores interesados en relacionar Dragon Ball con cuestiones filosóficas. Es un ensayo de Claudio Kulesko de 120 páginas, por lo que su planteamiento difiere del de una narración de ficción o una guía práctica.",
+      "texto": "Dragon Ball Y La Filosofía / Dragon Ball and Philosophy, de Claudio Kulesko, encaja con lectores de filosofía y ensayo interesados en la serie Dragon Ball. No encaja con quien espera un manga o un libro de historia de la serie, porque la editorial lo incluye en filosofía, ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Dragon Ball Y La Filosofía / Dragon Ball and Philosophy está disponible en tapa blanda. Sus 120 páginas en castellano permiten manejarlo como un volumen físico de extensión breve, tanto para leerlo seguido como para volver a consultar determinados pasajes.",
+      "texto": "Dragon Ball Y La Filosofía / Dragon Ball and Philosophy, de Claudio Kulesko, está solo en Tapa blanda en castellano, en edición de Blackie Books, con 120 páginas. Con ese paginado corto, la tapa blanda facilita la lectura seguida y el subrayado, y cabe en mochila sin añadir volumen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Ball y la filosofía: Fuerza, poder y destino en la construcción del héroe, de Claudio Kulesko, comparte autor, Claudio Kulesko, y objeto con Dragon Ball Y La Filosofía / Dragon Ball and Philosophy. La diferencia está en el recorte: el primero explicita fuerza, poder y destino en la construcción del héroe, mientras el segundo mantiene el título general bilingüe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387748630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1c0a7a42ce9421f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4439f89f5c458289",
+  "origen": "meta-web"
 }

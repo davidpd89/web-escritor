@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de la deportación nazi, el exilio republicano y las experiencias personales de los prisioneros. Su atención a las condiciones extremas del cautiverio lo aleja de quienes buscan una introducción general a la historia militar de la época.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Editorial Espasa publica la investigación de Diego Conte en un volumen de 384 páginas en castellano. La edición en tapa blanda incorpora un prólogo de Guillermo Altares y recoge testimonios directos de los deportados.",
-      "evidencias": [
-        "editorial",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La investigación aborda la deportación política y racial desde la experiencia de quienes padecieron el traslado a los campos nazis. Examina la situación de los exiliados republicanos, las acciones de la resistencia y las condiciones de supervivencia durante los transportes de prisioneros.",
+      "texto": "Se dirige a lectores interesados en la historia de la deportación nazi, el exilio republicano y los testimonios de supervivencia. Por su tratamiento del hambre, los fusilamientos y el sufrimiento de los prisioneros, se aleja de las lecturas históricas centradas exclusivamente en estrategias militares.",
       "evidencias": [
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Editorial Espasa, publicada el 25 de noviembre de 2026, consta de 384 páginas en castellano, encuadernadas en tapa blanda. Incluye un prólogo de Guillermo Altares y testimonios directos de los deportados. El contenido reconstruye los 57 días que duró el traslado desde Toulouse hasta Dachau, con especial atención a los prisioneros españoles. Su ISBN es 9788467084146, que permite identificar este ejemplar físico frente a la versión Kindle.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro examina la persecución política y racial, el exilio español y las condiciones de supervivencia durante la deportación nazi. Los testimonios de quienes padecieron el traslado permiten abordar este episodio histórico desde la experiencia individual de los prisioneros.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y anotar las 384 páginas de la investigación en papel. La edición Kindle facilita llevar el libro durante los desplazamientos y localizar términos relacionados con los acontecimientos históricos mediante la búsqueda digital.",
+      "texto": "La tapa blanda reúne 384 páginas en un volumen físico que permite subrayar testimonios y añadir anotaciones. La edición Kindle facilita la consulta de pasajes concretos mediante la búsqueda digital y permite continuar la lectura desde el móvil.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -40,7 +42,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agustín penón y Federico García Lorca comparte con este libro el interés por la investigación de acontecimientos del pasado a través de experiencias personales. Diego Conte reconstruye una deportación colectiva, mientras que aquella obra se centra en una investigación sobre la trayectoria vital y la muerte de un escritor.",
+      "texto": "Comparte con Agustín penón y Federico García Lorca, de Juan Carlos García de Polavieja, el interés por investigar acontecimientos del pasado a través de experiencias personales. Mientras ese libro aborda una investigación sobre la vida y la muerte de un escritor, Diego Conte reconstruye la experiencia colectiva de los deportados españoles.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -53,6 +55,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65479d0a2ff487fb",
+  "fuente_hash": "bca3102934960cbb",
   "origen": "chatgpt-web"
 }

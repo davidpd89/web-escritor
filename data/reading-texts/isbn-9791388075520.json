@@ -4,47 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el cambio climático, la producción energética y las controversias alrededor de la tecnología nuclear. Su perspectiva combina cuestiones científicas y políticas, por lo que encaja menos con quienes buscan un manual especializado en ingeniería nuclear.",
+      "texto": "Responde a quien quiere entender la energía nuclear más allá del miedo y el tópico, desde la radiación hasta los residuos. No encaja con quien busca un manual técnico o un alegato solo a favor o solo en contra.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda si la radiación es tan peligrosa como se cree, qué hacer ante un accidente, la relación con las armas y por qué cuesta aceptar su papel frente a los fósiles. Lo hace entrelazando política, cultura y tecnología, con recorridos desde Hiroshima y Chernóbil hasta el enterramiento en Finlandia.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina las posibilidades de la energía nuclear para reducir la dependencia de los combustibles fósiles. Marco Visscher aborda los efectos de la radiación, la gestión de residuos radiactivos y las consecuencias de los accidentes nucleares. Relaciona estos problemas tecnológicos con las decisiones políticas y las percepciones sociales del riesgo.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Pinolia reúne 352 páginas en castellano. El formato físico facilita subrayar argumentos, señalar los casos históricos y recuperar información sobre radiación o residuos durante consultas posteriores.",
+      "texto": "Solo está en tapa blanda, edición de Editorial Pinolia en castellano, con 352 páginas. Ese volumen se deja subrayar, prestar y llevar en mochila para consultar política, cultura y tecnología del átomo sin depender de batería, y funciona mejor para relectura que un archivo suelto.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Aprendiendo de las drogas el interés por examinar asuntos rodeados de prejuicios y controversias. Antonio Escohotado centra su atención en las drogas, mientras que Marco Visscher estudia los riesgos de la tecnología nuclear y su posible contribución frente al cambio climático.",
+      "texto": "Frente a Al hilo de Moszkowski... Einstein. Berlin, 1920 / Conversaciones con Einstein: 2 (Libros del Rescate), de Alexander Moszkowski, que gira en torno a Einstein como figura, este de Marco Visscher se centra en la tecnología nuclear y su encaje climático. Con Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo), de Roger Bartra, comparte base ensayística, pero aquí el foco es energía y riesgo, no cerebro y cultura.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467084221"
+        "isbn-9788494643514",
+        "isbn-9791388054129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef9e6f0ff22c1bdb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "40ec824c7c6cfcbe",
+  "origen": "meta-web"
 }

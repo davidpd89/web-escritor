@@ -1,42 +1,43 @@
 {
   "id": "isbn-9788467981971",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de cómic europeo interesados en relatos de naufragios, supervivencia y episodios históricos de carácter sombrío. El título anuncia una historia horrible y la identifica como primera parte, por lo que se aleja de una lectura infantil ligera y de los relatos autoconclusivos.",
+      "texto": "Encaja con lectores de cómic europeo interesados en naufragios históricos y relatos de misterio, con una primera parte de 136 páginas. No encaja con quien busque una novela sin imágenes, porque 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) es un cómic de Xavier Dorison y Thimothee Montaigne.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Norma Editorial está encuadernada en tapa dura y reúne 136 páginas en castellano. Este formato permite conservar el volumen como parte de una colección de cómic europeo y resulta apropiado para consultar repetidamente sus páginas sin recurrir a un dispositivo electrónico.",
+      "texto": "La edición en tapa dura de Norma Editorial protege bien las 136 páginas y se presta a la lectura atenta del dibujo y al regalo. Al ser un volumen en tapa dura, también se conserva mejor en la estantería entre otros cómics europeos.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja comparte autores y la historia de los náufragos con este volumen. La diferencia es su posición declarada: El boticario del diablo aparece identificado como primera parte y La isla roja como segunda, lo que permite distinguir ambos títulos al seguir la obra.",
+      "texto": "Frente a Asesinatos en el Harem Imperial 04, de Tabasa Iori, comparte el formato de cómic y el peso de la intriga, aunque la historia y los autores son distintos. Frente a Estuche El nombre de la rosa (novela gráfica, vols. 1 y 2) (Lumen Gráfica), de Umberto Eco, Milo Manara, coincide en la novela gráfica extensa, con otro periodo y otro tono.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467985542"
+        "isbn-9791388487347",
+        "isbn-9788426438072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0e02a5aa622a7dc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ae8007f90cbf640b",
+  "origen": "meta-web"
 }

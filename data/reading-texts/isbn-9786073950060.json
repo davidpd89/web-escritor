@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan cómic y novela gráfica e infantil y juvenil con actividades de manga en castellano. No encaja con quien busca una historia larga de manga al uso, porque son 160 páginas de libro antiaburrimiento de Luke Clover.",
+      "texto": "Está dirigido a lectores infantiles aficionados al manga que buscan actividades de entretenimiento relacionadas con este medio. Su orientación recreativa lo diferencia de los volúmenes destinados a seguir una historia mediante capítulos o episodios consecutivos.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda ofrece 160 páginas en castellano. El soporte físico facilita la manipulación del cuaderno durante las actividades y permite repartir su utilización entre distintos momentos de ocio sin recurrir a dispositivos electrónicos.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Son 160 páginas en castellano, con cubierta flexible pensada para usar sobre mesa. Ocupa poco y se abre bien para actividades.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 juegos divertidos- princesas y unicornios y 100 juegos divertidos - el fútbol la finalidad de proporcionar entretenimiento infantil. La diferencia reside en los intereses de cada lector: las actividades del libro de Luke Clover giran alrededor del manga, mientras que las publicaciones de BALLON se centran en personajes fantásticos y deporte, respectivamente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56648247bc82752f",
-  "origen": "meta-web"
+  "fuente_hash": "41bf1e6817dd2529",
+  "origen": "chatgpt-web"
 }

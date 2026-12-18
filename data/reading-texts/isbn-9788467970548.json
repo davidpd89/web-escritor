@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788467970548",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de cómic contemporáneo dispuestos a un tomo largo, identificado en el título como el n.º 6. Sus 650 páginas lo alejan de quien busque una lectura breve o empezar por el primer volumen.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se publica en tapa blanda, que aligera el manejo de un volumen de 650 páginas frente a una cubierta rígida. Es el único formato disponible recogido para esta edición de Norma Editorial.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor, Tsutomu Takahashi, con Guitar shop rosie 02: 2, aunque el título indica otra serie y un tomo anterior en su numeración. Jumbo Max 04: 4 también es de Tsutomu Takahashi, así que la cercanía está en la autoría y no en continuar Detonation Island 06: 6.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467978469",
+        "isbn-9788467976816"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e8ca5471b3731c15",
+  "origen": "meta-web"
+}

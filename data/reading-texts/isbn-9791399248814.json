@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399248814",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos veces Poe encaja con lectores de relatos de misterio y terror que también sienten curiosidad por la vida de los escritores. Su combinación de investigación y referencias literarias se aleja de las historias centradas únicamente en sustos o violencia explícita.",
+      "texto": "Dos veces Poe se dirige a lectores infantiles interesados en los enigmas, las apariciones misteriosas y las historias con animales. También permite acercarse a la figura de Edgar Allan Poe, aunque las alusiones a fantasmas y a la muerte pueden inquietar a quienes prefieren relatos sin elementos de terror.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dos veces Poe se presenta en tapa dura y tiene 108 páginas en castellano. La encuadernación rígida ofrece mayor protección para conservar el ejemplar, mientras que su extensión permite organizar la lectura en sesiones breves sin manejar un volumen largo.",
+      "texto": "Sus 108 páginas en tapa dura forman un volumen de extensión reducida para la lectura infantil. La cubierta rígida protege el libro durante las relecturas y facilita su conservación como ejemplar de biblioteca doméstica o escolar.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos veces Poe comparte con Abre el misterio 1 - El robo de las croquetas el planteamiento de un enigma relacionado con animales. Mientras que Carlos G. Gurpegui parte de la desaparición de unas croquetas, Mónica Rodríguez Suárez vincula el misterio con la identidad de un desconocido y la vida de Edgar Allan Poe.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e334e7087491a1c",
+  "fuente_hash": "e6153b9f6f891e3c",
   "origen": "chatgpt-web"
 }

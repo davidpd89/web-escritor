@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791388074332",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos interesados en el tarot vinculado al romantasy, en un manual con cartas de Ana Pérez. No encaja con quien busque una novela, porque el propio título anuncia manual y cartas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa dura, el formato de Plan B Publicaciones para TAROT ROMANTASY. Manual y cartas. Con 100 páginas, esa cubierta protege mejor un manual que se consulta junto a las cartas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tarot del romantasy. Artbook de las cartas, también de Ana Pérez, comparte autora y tema, pero se presenta como artbook de las cartas. Aquí, en cambio, el título une manual y cartas en un mismo producto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388074349"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "688d9b32524ab6e1",
+  "origen": "meta-web"
+}

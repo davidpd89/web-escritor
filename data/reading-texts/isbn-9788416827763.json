@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien sigue la obra de Miguel Hernández y quiere un volumen manejable de Poesía: 80 (NUEVA FONTANA). Poesía concentra 160 páginas de versos que se leen por poemas sueltos; no encaja con quien busca narrativa con capítulos y personajes.",
+      "texto": "Está destinado a lectores interesados en la poesía de Miguel Hernández, tanto para una primera aproximación como para la relectura. Sus 160 páginas ofrecen una extensión manejable para quienes prefieren detenerse en poemas individuales en lugar de seguir una trama narrativa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,34 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Poesía: 80 (NUEVA FONTANA) de Miguel Hernández está listado solo en Tapa blanda. Con 160 páginas en castellano y edición de Olmak Trade, S.l. del 2026-10-31, esa tapa blanda ocupa poco en la estantería y permite abrir por cualquier poema y subrayar sin depender de pantalla.",
+      "texto": "Con 160 páginas, la edición en tapa blanda ofrece un volumen de poesía de extensión reducida. Su formato físico permite marcar poemas, incorporar anotaciones personales y volver a determinados versos durante la relectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología poética (Contemporánea | Narrativa) reúne también poemas de Miguel Hernández, pero con selección distinta a Poesía: 80 (NUEVA FONTANA). El rayo que no cesa (Literatura ilustrada) comparte autor y género, y añade ilustración frente a la edición en tapa blanda de NUEVA FONTANA.",
+      "texto": "Comparte autoría y género literario con Antología poética (Contemporánea | Narrativa) y El rayo que no cesa (Literatura ilustrada). La primera se presenta expresamente como una antología, mientras que la segunda incorpora la participación de Pedro Oyarbide en una edición ilustrada.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466363754",
+        "isbn-9788467082104",
         "isbn-9791387761905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2507839ace21b20",
-  "origen": "meta-web"
+  "fuente_hash": "a2a5e9ca674d8dce",
+  "origen": "chatgpt-web"
 }

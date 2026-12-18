@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Última escala: 366 (Libros del Asteroide) se dirige a lectores de novela histórica y narrativa contemporánea. Sus 232 páginas en castellano ofrecen una extensión intermedia; quienes busquen un ensayo o una obra de divulgación encontrarán aquí otro tipo de lectura.",
+      "texto": "Encaja con quien lee novela histórica y narrativa contemporánea de Marta San Miguel Flores. Quien busque un libro ajeno al pasado o una historia contemporánea sin marco histórico puede no encontrar aquí lo que espera.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Última escala: 366 (Libros del Asteroide) está disponible en tapa blanda, con 232 páginas en castellano. Esta edición de Libros del Asteroide permite llevar el volumen en el bolso o consultar páginas concretas en papel sin depender de un dispositivo electrónico.",
+      "texto": "La edición disponible es en tapa blanda, con 232 páginas, cómoda para llevar y para leer en varias sesiones. Su extensión la hace accesible para quien quiere una novela histórica sin un volumen muy largo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, Última escala, de Marta San Miguel Flores, comparte el interés por el pasado, pero con otra historia y otra autora. Frente a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, se diferencia por ser una novela en prosa y no un relato centrado en náufragos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985542",
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4953deccb6def566",
-  "origen": "chatgpt-web"
+  "fuente_hash": "912209673304cf69",
+  "origen": "meta-web"
 }

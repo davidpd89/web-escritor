@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca clásicos de aventuras marítimas de Capitán Frederick Marryat con El buque fantasma (Clásicos Literarios). La editorial lo incluye en aventuras, clásicos y novela histórica; no encaja con quien evita novelas extensas de ambientación histórica en el mar.",
+      "texto": "Busca a quien quiere leer El buque fantasma de Capitán Frederick Marryat en edición de 502 páginas. Entra en aventuras, clásicos y novela histórica con componente de terror y fantasía, por lo que no cuadra con quien evita lo sobrenatural en alta mar.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Sus 502 páginas en tapa blanda permiten avanzar por capítulos largos y llevarlo en viajes sin depender de dispositivo.",
+      "texto": "El buque fantasma (Clásicos Literarios) de Capitán Frederick Marryat circula en Tapa blanda de Redbook con 502 páginas en castellano. Son 502 páginas en un solo tomo de tapa blanda que aguanta la lectura por capítulos y el transporte, sin versión en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Talismán: 1 (Éxitos), de Stephen King, Peter Straub comparte con El buque fantasma el cruce entre aventura y fantasía, pero con dos autores actuales y un protagonista que crece entre mundos. Otros mundos (El Talismán 3) sigue a Jack Sawyer desde los doce años, mientras este título de Capitán Frederick Marryat mantiene la navegación y el buque espectral en edición de Redbook con 502 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401034541",
+        "isbn-9788401039560"
       ]
     }
   ],

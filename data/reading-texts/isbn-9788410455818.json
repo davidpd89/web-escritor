@@ -4,45 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia social y en las costumbres de épocas pasadas. Su carácter de ensayo histórico lo diferencia de las novelas ambientadas en otros siglos.",
+      "texto": "Encaja con lectores interesados en Historia y Ensayo sobre el periodo 1863-1935 que aborda La «Higiene Especial» (1863-1935): Un servicio para caballeros: 6 (Libros Singulares). No encaja con quien busca una novela actual, porque la obra de Elsa Plaza se incluye en Historia y Ensayo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El asunto central es la denominada «Higiene Especial» durante el periodo comprendido entre 1863 y 1935. Elsa Plaza aborda esta cuestión desde el ensayo histórico, con atención a un servicio destinado a caballeros.",
+      "texto": "Aborda la llamada Higiene Especial entre 1863 y 1935 como servicio para caballeros. Lo hace Elsa Plaza desde el ensayo histórico, en edición en tapa blanda de 200 páginas de Editorial Alreves, S.l.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 200 páginas se presentan en una edición en tapa blanda, adecuada por su extensión para transportar el volumen durante desplazamientos. El soporte físico permite señalar pasajes y añadir anotaciones durante la lectura.",
+      "texto": "En este catálogo figura en Tapa blanda y edición Tapa blanda · Editorial Alreves, S.l. Con 200 páginas en tapa blanda, permite subrayar y transportar el volumen con facilidad.",
       "evidencias": [
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 1927: La revolución de la cultura (Historia) el interés por cuestiones históricas de comienzos del siglo pasado. El libro de Elsa Plaza estudia un servicio denominado «Higiene Especial» entre 1863 y 1935, mientras que el otro título centra su atención en la transformación cultural.",
+      "texto": "Comparado con 1927: La revolución de la cultura (Historia), de José-Carlos Mainer, ambos están en Historia y Ensayo pero uno trata 1927 y el otro La «Higiene Especial» (1863-1935): Un servicio para caballeros: 6 (Libros Singulares) de Elsa Plaza. Frente a 1900: 40 años por la cultura en Huelva (1986-2026), de Víctor Pineda, uno recorre 1986-2026 y el otro 1863-1935.",
       "evidencias": [
         "afines_catalogo",
+        "categorias",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791399259711",
         "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f923a286b6f1440",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7b38ddfa9974567d",
+  "origen": "meta-web"
 }

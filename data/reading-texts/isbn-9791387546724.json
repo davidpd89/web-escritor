@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791387546724",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estamos en problemas.: El desafío de enseñar matemática de modo competencial (Archivos de Didáctica), de José Villella, se orienta a docentes y lectores interesados en la enseñanza de las matemáticas mediante competencias. No responde a la búsqueda de una novela ni de un libro de ejercicios matemáticos presentado como material de práctica individual.",
+      "texto": "Para quien enseña matemática y busca cómo plantearla de modo competencial. Encaja con lectores de Manuales y formación interesados en didáctica. No encaja con quien busca ejercicios resueltos o una introducción general a la matemática.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 199 páginas en castellano, adecuadas para consultar físicamente los planteamientos didácticos de la obra. La edición de Miño y Dávila permite mantener el volumen a mano durante la preparación de clases o el estudio de métodos de enseñanza.",
+      "texto": "Solo está en Tapa blanda. Con 199 páginas, es un volumen manejable para subrayar y llevar a clase. Estamos en problemas.: El desafío de enseñar matemática de modo competencial (Archivos de Didáctica) se presta al uso continuado en tapa blanda.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte el carácter de manual técnico, pero trata fiscalidad, no didáctica de matemática. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital se acerca por el enfoque formativo y metodológico, aunque orientado a empresa y transformación digital, no a aula de matemática.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec769fbe9b7be3ca",
-  "origen": "chatgpt-web"
+  "fuente_hash": "edd1cd3deec3d613",
+  "origen": "meta-web"
 }

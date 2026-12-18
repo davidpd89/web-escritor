@@ -1,27 +1,42 @@
 {
   "id": "isbn-9786630318593",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes, investigadores y lectores interesados en la evolución de la agricultura dentro de las ciudades. Su delimitación geográfica y temporal responde a una búsqueda de información especializada sobre Matanzas, Cuba, más que al aprendizaje de técnicas generales de cultivo doméstico.",
+      "texto": "Encaja con quien estudia o trabaja la agricultura urbana y quiere ver el comportamiento concreto en la ciudad de Matanzas entre 2020 y 2025. No es una guía general de huerto doméstico ni una narración, es un trabajo de 56 páginas centrado en ese caso local.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 56 páginas centradas en la agricultura urbana de Matanzas. Su extensión permite manejar el volumen durante consultas académicas, tomar notas directamente sobre el papel y utilizarlo junto con otros estudios sobre producción agrícola en ciudades.",
+      "texto": "Solo está en Tapa blanda, con 56 páginas según la edición de Editorial Academica Espanola. Ese soporte ligero facilita subrayar, llevarlo a campo o a clase y consultarlo como documento de trabajo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), que trata materia tributaria, Agricultura Urbana En La Ciudad de Matanzas, Cuba: COMPORTAMIENTO ENTRE LOS AÑOS 2020-2025 se mantiene en un estudio agrícola territorial. Comparado con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, cambia el foco de empresa y transformación digital por el análisis de agricultura urbana en Matanzas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87849a74ddc85ffb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ccded3afca3206b7",
+  "origen": "meta-web"
 }

@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la ficción histórica y en su tratamiento desde la narrativa contemporánea. Sus 216 páginas permiten abordar una novela de extensión moderada, frente a quienes buscan una saga histórica extensa o un estudio documental.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 216 páginas en una encuadernación flexible. Su extensión facilita alternar la lectura en casa con sesiones durante los desplazamientos, sin tener que transportar un volumen histórico de gran tamaño.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Delirium tremens (Spanish Edition) permite continuar explorando la producción literaria de Ignacio Solares, autor de ambas obras. Para quienes buscan ficción relacionada con la historia, 36-39: Malos tiempos: Edición total (Reservoir Gráfica) ofrece otro punto de comparación, con una referencia cronológica explícita en su título frente al enfoque nominal de Madero, el otro / Madero, the Other.",
+      "texto": "Encaja con quien sigue a Ignacio Solares y busca Madero, el otro / Madero, the Other dentro de novela histórica. No encaja con quien espere fantasía actual o manual, porque la editorial lo sitúa en narrativa contemporánea y novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 216 páginas de Madero, el otro / Madero, the Other resultan cómodas para llevar y leer seguido. Es el formato disponible de Penguin Random House Grupo Editorial para esta edición.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Delirium tremens (Spanish Edition), de Ignacio Solares comparte autor con Madero, el otro / Madero, the Other, con lo que mantiene la voz de Ignacio Solares, pero cambia de periodo y de foco histórico. 1898-El padre ausente, de Alfonso De Sas también está en novela histórica, aunque con otro autor y otro contexto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9786073865814",
-        "isbn-9791387740245"
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5b473706f21cf344",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

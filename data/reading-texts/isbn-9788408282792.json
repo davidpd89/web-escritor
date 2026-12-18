@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788408282792",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a viajeros que quieren recorrer California por carretera y organizar sus desplazamientos en coche o cámper. Su enfoque resulta menos adecuado para quienes buscan una guía general del destino sin intención de utilizar estos vehículos.",
+      "texto": "Se dirige a viajeros adultos que quieren recorrer California por carretera y organizar sus desplazamientos en coche o cámper. Su especialización geográfica y en transporte particular responde menos a quienes buscan preparar unas vacaciones centradas en una sola ciudad o en el transporte público.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido turístico por California constituye el eje de esta guía, con el coche y la cámper como medios de desplazamiento. Su enfoque combina la elección de un destino concreto con una modalidad de viaje que permite organizar el itinerario de forma autónoma.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,7 +20,7 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 200 páginas permite llevar la guía en el equipaje sin cargar con un volumen demasiado extenso. El formato físico facilita consultar las rutas durante las paradas del recorrido sin depender de la batería de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 200 páginas en un volumen físico que puede consultarse durante la preparación del itinerario. También permite señalar rutas y añadir anotaciones a mano para tenerlas accesibles durante las paradas del viaje.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -21,20 +29,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) la orientación hacia la planificación turística y la participación de Andrew Bender. La diferencia está en el alcance: la guía japonesa aborda un país, mientras que la californiana se especializa en desplazamientos por carretera dentro de una región.",
+      "texto": "Comparte la autoría de Andrew Bender y Wendy Yanagihara con Japón 6 (Guías de País Lonely Planet). Ambas obras se orientan a la preparación de viajes, aunque la guía de California delimita su contenido a los recorridos por carretera, mientras que la de Japón presenta un destino nacional.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408285885"
+        "isbn-9788408175230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a8989ee13442b65",
+  "fuente_hash": "35f38d4a66dbae4c",
   "origen": "chatgpt-web"
 }

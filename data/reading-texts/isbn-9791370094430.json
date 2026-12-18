@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos románticos que disfrutan de las relaciones construidas lentamente, la ironía social y las protagonistas que cometen errores de juicio. Se aleja de las historias amorosas centradas en la acción inmediata, pues el conflicto avanza mediante conversaciones, encuentros sociales y malentendidos sentimentales.",
+      "texto": "Encaja con lectores de romance clásico que disfrutan los enredos de casamentera, los piques y los diálogos con intención. Emma Woodhouse no quiere casarse y se empeña en organizar la vida sentimental de Harriet, un punto de partida que no encaja con quien busque acción o misterio.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una comedia romántica de costumbres que examina la distancia entre las intenciones personales y los sentimientos ajenos. Los errores de interpretación de Emma Woodhouse permiten explorar el orgullo, la amistad y las expectativas matrimoniales a través de situaciones cotidianas.",
+      "texto": "Es una comedia de enredos sentimentales construida con malentendidos y orgullo. Emma Woodhouse interpreta las señales ajenas con seguridad, mientras sus propios sentimientos quedan fuera de los planes que prepara para Harriet.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,43 +20,40 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Alianza Editorial incorpora cantos tintados y encuadernación en tapa dura. Sus 540 páginas en castellano reúnen la novela en una presentación física diferenciada por el tratamiento decorativo de los bordes del papel.",
+      "texto": "Es la edición especial con cantos tintados de Alianza Editorial, en tapa dura y con 540 páginas. Ese acabado distingue este volumen de Jane Austen frente a otras presentaciones de Emma.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aporta protección a un volumen de 540 páginas destinado a una lectura prolongada. Los cantos tintados añaden un componente decorativo que cobra importancia cuando se adquiere el libro como regalo o para conservar una colección de clásicos literarios.",
+      "texto": "Está disponible en tapa dura, con los cantos tintados de esta edición especial y 540 páginas. Es el formato para conservar en la estantería o regalar, con el peso propio de un tomo extenso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma (Biblioteca Jane Austen) y Emma (Pocket) contienen la misma novela de Jane Austen, por lo que comparten argumento, personajes y tratamiento del cortejo. La diferencia relevante para el comprador está en la presentación: esta edición incorpora cantos tintados y encuadernación en tapa dura.",
+      "texto": "La comparación inmediata es Emma, de Jane Austen, porque es la misma obra sin la denominación de edición especial con cantos tintados. Emma (Biblioteca Jane Austen), también de Jane Austen, ofrece otra presentación dentro de una colección dedicada a la autora.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399290813",
-        "isbn-9788408304982",
-        "isbn-9791387752606"
+        "isbn-9788408304982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0c0b9da6ec6adee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "93eb3d7f8717d888",
+  "origen": "meta-web"
 }

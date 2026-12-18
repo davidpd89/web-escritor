@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan cómic de dinosaurios con pandilla de patosos y amenaza de bolas de fuego que caen del cielo. No encaja si quiere diario realista de campamento o texto sin viñetas, porque Veloz y Anky viven aventura jurásica.",
+      "texto": "Encaja con lectores infantiles que disfrutan de los dinosaurios, las aventuras en grupo y el humor protagonizado por personajes torpes. Resulta menos adecuado para quienes buscan aprender sobre la prehistoria desde una perspectiva científica o prefieren historias sin amenazas ni depredadores.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa dura, Dinodisea 1. Amigos para siempre tiene 56 páginas, formato que protege el color de viñeta y aguanta manos pequeñas. Al ser breve, se lee de una sentada y se guarda bien como primer tomo de colección.",
+      "texto": "La edición en tapa dura reúne 56 páginas de cómic en un volumen de extensión reducida. La cubierta rígida favorece su conservación durante las relecturas y el uso habitual por parte de lectores infantiles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril), de Atolonia, la temática de la amistad y el formato de cómic. En la obra de Gaët's, la cooperación entre compañeros está vinculada a la supervivencia de los dinosaurios frente a una amenaza colectiva.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468377667"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bddb80d60cc563ee",
-  "origen": "meta-web"
+  "fuente_hash": "c4c28ee50acd961f",
+  "origen": "chatgpt-web"
 }

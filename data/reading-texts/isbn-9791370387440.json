@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791370387440",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La posverdad contra la democracia (Ágora) encaja con lectores juveniles interesados en democracia y posverdad, dentro de narrativa juvenil según la editorial. No encaja con quien busque romance juvenil o ficción de aventuras, porque su eje es la relación entre posverdad y democracia.",
+      "texto": "Encaja con quien busca La posverdad contra la democracia (Ágora), de Enrique Herreras, como ensayo breve de 164 páginas sobre política y actualidad. No encaja con quien espera una novela juvenil o un reportaje narrativo con personajes.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. En Tapa blanda, con 164 páginas y edición de Tirant Humanidades en castellano, permite subrayado y transporte a clase. En Kindle, el mismo texto de 164 páginas se lleva entero en el móvil y facilita la búsqueda de términos sobre posverdad y democracia. Publicación del 23 de noviembre de 2026.",
+      "texto": "La posverdad contra la democracia (Ágora) está en Tapa blanda y en Kindle, con 164 páginas. La tapa blanda de Tirant Humanidades sirve para anotar y prestar; el Kindle permite llevar el texto completo en el móvil y buscar términos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca en tema a 99 fraudes: Así nos engañan, de Rubén Sánchez, ambos centrados en desinformación y vida pública contemporánea. Frente a 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido, que estructura el contenido en conversaciones, La posverdad contra la democracia (Ágora) lo hace como ensayo de autor único en 164 páginas.",
+      "evidencias": [
         "titulo",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419132697",
+        "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2417c892232855c9",
+  "fuente_hash": "ee2c28c8d8a3ab69",
   "origen": "meta-web"
 }

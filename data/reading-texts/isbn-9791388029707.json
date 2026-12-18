@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic fantástico interesados en la hechicería y las colecciones de narrativa gráfica. Su pertenencia a una serie numerada resulta menos adecuada para quienes buscan una obra independiente o prefieren la fantasía narrada exclusivamente en prosa.",
+      "texto": "Encaja con lectores de cómic de fantasía que siguen la serie Elric y quieren continuar con esta entrega. No encaja con quien busque una novela sin imágenes o una primera aproximación aislada, porque el libro de Julien Blondel, Jean-Luc Cano y Valentin Secher se presenta como cómic y novela gráfica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Yermo Ediciones presenta este álbum de 56 páginas en tapa dura y en castellano. La encuadernación rígida protege el volumen durante las relecturas y facilita su conservación junto a otras entregas numeradas, especialmente cuando se adquiere como parte de una colección de cómics.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Dark souls redemption 02: 2 la participación de Julien Blondel y su presentación como entrega numerada. La diferencia reside en los equipos creativos, ya que este volumen cuenta también con Jean-Luc Cano y Valentin Secher, lo que permite explorar otras colaboraciones del autor.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa dura, un formato que protege bien las 56 páginas y las ilustraciones. Funciona para la lectura en casa, para releerlo y para colocarlo junto a otros volúmenes de la serie.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Dark souls redemption 02: 2, de Julien Blondel, SHONEN, comparte autoría de Julien Blondel y la fantasía en cómic, pero cambia de mundo: aquí la protagonista es la hechicera durmiente dentro de Elric. Quien siga a Blondel encontrará otro universo, no la continuación de esa otra serie.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788467976496"
@@ -38,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "048ff4331e3388dd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "06c8cb8e58a23301",
+  "origen": "meta-web"
 }

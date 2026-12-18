@@ -4,53 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque una biografía extensa de Cecilia Böhl Larrea, Fernán Caballero, en 520 páginas. No encaja con quien espere novela breve, porque se presenta en la colección Biografías de Ediciones Cátedra.",
+      "texto": "Interesa a lectores adultos que buscan conocer la trayectoria vital de Cecilia Böhl Larrea, Fernán Caballero, desde una perspectiva biográfica. Sus 520 páginas encajan menos con quienes prefieren semblanzas breves o buscan directamente las obras narrativas de la figura biografiada.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es tapa blanda de Ediciones Cátedra, con 520 páginas y el subtítulo En cuadros vivos. Sale en castellano y figura en el fondo de biografías y memorias de la editorial.",
+      "texto": "La edición de Ediciones Cátedra, publicada en mayo de 2026 dentro de la colección Biografías, presenta el estudio de Marieta Cantos Casenave sobre Cecilia Böhl Larrea, Fernán Caballero. Sus 520 páginas en castellano ofrecen una extensión propia de una biografía amplia, frente a una semblanza breve. La presentación en tapa blanda permite señalar pasajes y realizar consultas durante el estudio de la figura biografiada.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "titulo",
-        "idioma",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Ediciones Cátedra, las 520 páginas de Cecilia Böhl Larrea, Fernán Caballero: En cuadros vivos se abren planas para tomar notas y llevar a archivo o clase. Al ser el formato disponible, es la versión pensada para lectura seguida y para anotación continua.",
+      "texto": "La tapa blanda permite consultar y marcar las 520 páginas de la edición impresa durante la lectura. El formato Kindle evita transportar el volumen físico y facilita leer la biografía en dispositivos compatibles, con posibilidad de ajustar el tamaño de letra.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "editorial",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 1 de 700. Mi historia, de Rocío Ortega López, comparte estante de biografías y memorias pero cambia de protagonista y de autoría. Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, mantiene el fondo biográfico con enfoque distinto al de Marieta Cantos Casenave.",
+      "texto": "Comparte el interés por las trayectorias individuales con \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi y Frédéric Lejeal. La diferencia reside en la perspectiva biográfica: Marieta Cantos Casenave estudia la vida de otra persona, frente al planteamiento autobiográfico del segundo título.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388202933",
-        "isbn-9791370092962"
+        "isbn-9782315023707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dd7331dfc9a5a9d",
-  "origen": "meta-web"
+  "fuente_hash": "3925abb91c786e01",
+  "origen": "chatgpt-web"
 }

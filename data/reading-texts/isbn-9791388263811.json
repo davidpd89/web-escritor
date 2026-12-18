@@ -4,46 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio interesados en los secretos familiares y las investigaciones sobre acontecimientos del pasado. Se aleja de quienes buscan una novela romántica centrada en el desarrollo de una relación, pues el amor y el duelo forman parte de una búsqueda de respuestas.",
+      "texto": "Encaja con quien busca misterio con investigación sobre memoria familiar, desaparición en la desbandada de tropas alemanas y un cuaderno encontrado en la Sacramental de San Isidro. No encaja con quien quiere un thriller de acción inmediata sin marco histórico ni narrador investigador.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una investigación de misterio con trasfondo histórico y familiar. La desaparición de un hombre durante la retirada alemana, un asesinato y un cuaderno personal aportan distintas vías para reconstruir el pasado.",
+      "texto": "Propone una lectura de misterio y thriller articulada en tres visitas al Sr. Juez, con un libro previo sobre españoles en los gulags de 1943 como punto de partida. El relato avanza con el cuaderno de Amelia Cruz, la desaparición de un padre en la desbandada alemana y una sepultura vacía en la Sacramental de San Isidro.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 288 páginas en castellano. Su encuadernación flexible facilita llevar el libro durante los desplazamientos y repartir la investigación narrativa entre varias sesiones de lectura.",
+      "texto": "En tapa blanda, sus 288 páginas se sostienen bien para una lectura de 207 (Narrativa) centrada en seguir pistas y testimonios. Al ser el único formato disponible, es el que edita Loto Azul para Ecos de amor y duelo: 207 (Narrativa).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 días hasta Navidad el interés por la intriga, aunque sus planteamientos son distintos. Mientras este último presenta un thriller de adviento, Juan Carlos Manzano construye el misterio alrededor de una desaparición vinculada al pasado familiar y militar.",
+      "texto": "Comparte investigación familiar con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, al girar sobre secretos que afectan a varias generaciones. Se diferencia de 25 días hasta Navidad, de Per Jacobsen, porque Ecos de amor y duelo: 207 (Narrativa) sitúa la búsqueda en gulags de 1943 y en una sepultura de San Isidro, no en un formato de adviento.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388058615",
         "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f9381bb0e9480d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8bd03e1896626f77",
+  "origen": "meta-web"
 }

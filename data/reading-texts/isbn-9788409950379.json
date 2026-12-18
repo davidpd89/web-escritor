@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un cuaderno para anotar recuerdos personales con enfoque espiritual, como plantea MI VIDA MI VIAJE MI HISTORIA: Cuaderno Espiritual de Elena Sánchez Vallés. Su encuadre en Ocio y aficiones y Religión y espiritualidad lo sitúa fuera de la narrativa de ficción. No encaja con quien espere una novela o un manual técnico con casos y test.",
+      "texto": "Encaja con lectores de religión y espiritualidad que usen cuadernos de trabajo personal en castellano. Mi vida mi viaje mi historia: Cuaderno Espiritual, de Elena Sánchez Vallés, con 129 páginas en tapa blanda, no encaja con quien busque novela o estudio histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda en los formatos disponibles. Con 129 páginas, es un cuaderno compacto para escribir a mano y guardar en bolso o cajón. La tapa blanda hace cómoda la escritura frecuente y el transporte.",
+      "texto": "Solo aparece en Tapa blanda, con 129 páginas. Ese soporte permite escribir, subrayar y llevar el cuaderno como objeto de uso diario, función que no ofrece una edición digital.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte temática de espiritualidad con Taco Calendario del Corazón de Jesús - Clásico - 2027 y Taco Calendario del Corazón de Jesús - Grande con Imán - 2027. Los tres aparecen vinculados a Religión y espiritualidad en el catálogo. Este título de Elena Sánchez Vallés es un cuaderno para escribir la propia historia mientras los otros son calendarios anuales.",
+      "texto": "Frente a Diez diálogos espirituales con grandes maestros (Fragmentos): y tres entrevistas con E. S. sobre la esencia del ajedrez: 1 (Biblioteca Eduardo Scala), de Eduardo Scala González, comparte el eje espiritual pero Mi vida mi viaje mi historia: Cuaderno Espiritual se plantea como cuaderno y no como diálogos. Con El herbario de los perfumes: Botánica, magia y ciencia del aroma: Fórmulas caseras para tu piel y tu hogar (ESPIRITUALIDAD Y VIDA INTERIOR), de Caterina, Marlamu Roncati, coincide en espiritualidad y vida interior y difiere en formato práctico de recetas y botánica.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427150553",
-        "isbn-9788427150607",
-        "isbn-9788427150621"
+        "isbn-9788419943590",
+        "isbn-9788411723978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a61162f71af62b0",
+  "fuente_hash": "33f8589cad0ff6a2",
   "origen": "meta-web"
 }

@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Luken de Arbeloa se dirige a profesionales que necesitan mejorar la comunicación con sus pacientes y coordinar las actuaciones de sus equipos. Su planteamiento se centra en la comprensión, la aceptación y la ejecución de decisiones, frente a quienes buscan formación clínica sobre enfermedades o tratamientos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La obra de Luken de Arbeloa se publica en tapa blanda y tiene 296 páginas. El formato físico permite utilizarla como material de consulta profesional, señalar apartados relacionados con la comunicación con pacientes y anotar cuestiones aplicables a la organización del equipo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La obra de Luken de Arbeloa comparte el interés por la organización del trabajo con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. Mientras esta última aborda la gestión del talento y la digitalización, Luken de Arbeloa centra su propuesta en la comunicación con pacientes y la coordinación del equipo.",
+      "texto": "Encaja con quien busca economía y empresa y manuales y formación aplicados a consulta, con El recorrido del SÍ: El sistema para que tu paciente entienda, acepte, y tu equipo ejecute sin sorpresas ni repeticiones de Luken de Arbeloa. No encaja si busca novela o biografía, porque consta de 296 páginas centradas en sistema de trabajo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El recorrido del SÍ: El sistema para que tu paciente entienda, acepte, y tu equipo ejecute sin sorpresas ni repeticiones está en tapa blanda, con 296 páginas para consultar, marcar y tener sobre la mesa de trabajo. Al ser formato físico de Luken de Arbeloa Rachadell, facilita el uso continuado en clínica.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte tema de economía y empresa para público profesional, pero El recorrido del SÍ: El sistema para que tu paciente entienda, acepte, y tu equipo ejecute sin sorpresas ni repeticiones de Luken de Arbeloa se centra en consulta y equipo. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, coincide en tono de manual y se separa por sector, de talento a práctica clínica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9788434440869",
         "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e46a99a355af6ca",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3312430cd205f904",
+  "origen": "meta-web"
 }

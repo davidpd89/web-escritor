@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788448049454",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien necesita un calendario de 2027 con temática Romantasy y prefiere un objeto de 28 páginas en tapa blanda. No encaja con quien busque una novela o un ensayo, porque Calendario Romantasy 2027 de Varios autores es un producto de tiempo libre.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, con 28 páginas pensadas para colgar o tener a mano todo el año. Ese formato permite ver el mes completo y escribir anotaciones, algo que no ofrece un calendario digital integrado en el móvil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloc de Crucigramas 12 (\"Desafío\") y Bloc de Crucigramas 20, ambos de Varios autores, comparten editorial enfocada a ocio y autoría colectiva. Se diferencian porque son blocs de pasatiempos y no un calendario anual como Calendario Romantasy 2027.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789493361850",
+        "isbn-9789493361928"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "67261de0af116500",
+  "origen": "meta-web"
+}

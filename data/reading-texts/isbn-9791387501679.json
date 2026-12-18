@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos de humor que buscan historias cortas en castellano. Gran zootel, de Pedro Mañas, Susanna Isern, Begoña Oro, Diego Arboleda, con 160 páginas en tapa dura, no encaja con quien quiere novela larga de un solo autor o ensayo.",
+      "texto": "Gran zootel, de Pedro Mañas, Susanna Isern, Begoña Oro, Diego Arboleda, encaja con niños que disfrutan de los relatos con humor y de los animales. Sus 160 páginas permiten leer un relato cada vez sin necesidad de seguir un argumento largo. No encaja con quien busque una única novela con un solo protagonista.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 160 páginas aguantan mejor la relectura y el préstamo entre hermanos, y funciona como regalo. Al estar solo en tapa dura, es la opción para conservar en estantería infantil.",
+      "texto": "Está disponible en tapa dura, un formato resistente para un libro infantil de 160 páginas. Aguanta bien la relectura y el préstamo entre hermanos o compañeros. También se sostiene como regalo para un lector infantil que ya lee relatos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y humor con Enciclopedia de Medicina fantástica (Trampantojo), de Pedro Mañas, aunque aquel es enciclopedia fantástica y Gran zootel es obra colectiva de relatos. También se parece a Anna Kadabra. El Gran Libro de Anna Kadabra. El despertar de las brujas: 1 por público infantil y tono fantástico, pero aquel forma parte de saga con título que identifica número y este reúne cuatro autores en volumen único.",
+      "texto": "Frente a Enciclopedia de Medicina fantástica (Trampantojo), de Pedro Mañas, Gran zootel reúne a cuatro autores en relatos infantiles. El primero se presenta como una enciclopedia de medicina fantástica de un solo autor. Quien busque un libro de consulta juguetona puede preferir el primero; quien busque relatos cortos con varias voces, el segundo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418702938",
-        "isbn-9788408328933"
+        "isbn-9788418702938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbde1f72ca0f0a1a",
+  "fuente_hash": "192377ff40d2d525",
   "origen": "meta-web"
 }

@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788409848959",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Dr Fco Javier Montero Perez se dirige a lectores interesados en la medicina, la atención de urgencias y su dimensión humana. Está clasificada como divulgación científica y cuenta con 348 páginas; no responde a quienes buscan una novela de ficción o un relato fantástico.",
+      "texto": "Encaja con quien quiere leer sobre la medicina y el caos de la urgencia desde la experiencia de quien trabaja en ella. No encaja con quien busca una novela de ficción sin base profesional, porque el libro de Dr Fco Javier Montero Perez se presenta desde ese terreno.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 348 páginas en castellano. Publicada por El Autor, permite leer sobre medicina y urgencias en papel, señalar pasajes de interés y conservar el volumen para posteriores consultas.",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 348 páginas y para leer por capítulos entre turnos. Su extensión permite seguir varios episodios de urgencia sin perder el hilo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, comparte el relato de una trayectoria personal, pero el libro de Dr Fco Javier Montero Perez se centra en la medicina y la urgencia. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, se diferencia porque esta última tiene dos autoras, mientras el libro de Dr Fco Javier Montero Perez tiene un solo autor.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7996e5c7073f777",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5d2ea3ff00cc0cfe",
+  "origen": "meta-web"
 }

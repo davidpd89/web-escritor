@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788410043862",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en los automóviles de las décadas comprendidas entre 1970 y 2000, especialmente en los modelos considerados clásicos recientes. Su enfoque histórico y automovilístico se aleja de los manuales de mecánica o de las guías para reparar vehículos.",
+      "texto": "Se dirige a aficionados al automóvil interesados en los modelos clásicos y los youngtimers del periodo 1970-2000. Su delimitación temporal encaja menos con quienes buscan información sobre vehículos de última generación o sobre los primeros automóviles de la historia.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 240 páginas de Nuevos clásicos y Youngtimers: Los coches más deseados de una generación (1970-2000) (Base Singular). Esta encuadernación permite conservar el volumen en una biblioteca dedicada al automóvil y consultarlo repetidamente sin depender de dispositivos electrónicos.",
+      "texto": "La edición en tapa dura de 240 páginas favorece la conservación del ejemplar como parte de una biblioteca dedicada al automóvil. La rigidez de las cubiertas protege mejor el volumen durante las consultas repetidas y resulta práctica cuando se adquiere como regalo para un aficionado.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, comparte con el libro de Larry Edsall el interés retrospectivo por una afición. La diferencia está en el objeto de esa mirada al pasado: la trayectoria de un club de fútbol frente a los automóviles del periodo 1970-2000.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "210f08e9ac46b0d5",
+  "fuente_hash": "75751e3dce143321",
   "origen": "chatgpt-web"
 }

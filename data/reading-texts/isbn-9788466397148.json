@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan de la narrativa breve con conflictos familiares, dilemas de identidad y situaciones que rompen la lógica cotidiana. Encaja menos con quienes buscan aventuras convencionales o una única trama extensa.",
+      "texto": "Encaja con lectores de Franz Kafka que quieren La metamorfosis junto a «La condena» y «El fogonero» en un solo volumen. Quien busque una novela larga y cerrada encontrará aquí tres relatos breves centrados en familia, identidad y deberes filiales.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El volumen propone una lectura de relatos independientes unidos por preocupaciones sociales y personales. La transformación física de Gregor Samsa introduce un elemento insólito que permite examinar las responsabilidades familiares, la dependencia económica y la identidad.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La presentación en tapa dura y con cantos pintados distingue esta edición especial de Penguin Bolsillo. Su contenido reúne La metamorfosis, La condena y El fogonero, obras que Franz Kafka había concebido para una publicación conjunta que no llegó a realizarse.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formato_edicion",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne tres piezas breves pensadas por Franz Kafka para ir juntas. En la principal, Gregor Samsa amanece convertido en un insecto enorme y esa transformación altera la convivencia, el dinero y las obligaciones con su familia.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Es una edición especial en tapa dura de Penguin Bolsillo, con cantos pintados según el título. Reúne La metamorfosis, «La condena» y «El fogonero», en lugar de ofrecer solo el relato más conocido.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con cantos pintados ofrece una presentación orientada a la conservación, la colección o el regalo. Kindle permite alternar dispositivos y ajustar la tipografía, mientras que la estructura de relatos independientes facilita repartir la lectura en distintas sesiones.",
+      "texto": "En tapa dura se mantiene el objeto de edición especial con cantos pintados, pensado para conservar los tres relatos juntos. En Kindle, el conjunto se lleva en el móvil y permite alternar entre La metamorfosis, «La condena» y «El fogonero» sin cargar el tomo.",
       "evidencias": [
         "formatos_disponibles",
         "titulo",
@@ -38,15 +39,14 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La metamorfosis y otros cuentos: Ediciones icónicas (Penguin Clásicos | Vintage) comparte autor y obra principal con este volumen, cuya presentación incorpora cantos pintados. Carta al padre: Edición con prólogo y notas permite abordar la dimensión familiar de Franz Kafka desde la escritura epistolar, frente a los conflictos desarrollados mediante la ficción.",
+      "texto": "Se compara con El castillo, de Franz Kafka, por compartir autoría, aunque aquí la lectura se reparte en tres relatos y no en una sola obra extensa. Carta al padre: Edición con prólogo y notas, también de Franz Kafka, se diferencia porque su título anuncia prólogo y notas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058168",
+        "isbn-9788408317319",
         "isbn-9788410908239"
       ]
     }
@@ -54,5 +54,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "54b184d83090fa05",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

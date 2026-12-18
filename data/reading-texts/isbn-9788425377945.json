@@ -4,49 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela medieval que buscan conflictos entre ciencia, poder y prejuicios sociales. La trama combina una epidemia, la defensa del conocimiento médico y una relación amorosa perseguida por la intolerancia; no es una novela histórica centrada exclusivamente en batallas o intrigas dinásticas.",
+      "texto": "Encaja con quien sigue la Saga de los Fleury y con quien busca novela histórica ambientada en 1346 en el Ducado de Lorena alrededor de un cirujano frente a una epidemia. No encaja con quien evita tramas largas, porque esta entrega consta de 656 páginas y cierra saga.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela histórica que es el broche de la saga, centrada en Adrien Fleury y su defensa de la ciencia y su amor por Léa, una joven judía, bajo prejuicios e injusticia. El título lo identifica como el n.º 4 y sitúa la acción en plena plaga.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La plaga del cielo sitúa su conflicto en el Ducado de Lorena de 1346, donde Adrien Fleury debe enfrentarse a una epidemia y a quienes utilizan los prejuicios para buscar culpables. La defensa de la ciencia y su relación con Léa, una joven judía, articulan una trama sobre intolerancia, injusticia y lucha por la vida.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 656 páginas en un volumen extenso, pensado para quien prefiera leer una novela larga en papel. Kindle permite llevar la misma historia en formato digital, sin ocupar espacio físico y con lectura desde dispositivos electrónicos.",
+      "texto": "En tapa blanda, las 656 páginas se sostienen mejor para una lectura continuada de saga. En Kindle se lleva entero para avanzar entre capítulos, y en audiolibro se sigue la trama sin cargar el volumen.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La plaga del cielo puede compararse con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison y Thimothee Montaigne. Ambos títulos se sitúan en contextos históricos y desarrollan conflictos de supervivencia, pero el primero es una novela medieval sobre una epidemia y la intolerancia, mientras que el segundo pertenece al cómic histórico de aventuras marítimas.",
+      "texto": "Frente a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, que es cómic histórico, este título es novela en tapa blanda de 656 páginas. Con 1898-El padre ausente, de Alfonso De Sas, comparte fondo histórico, pero La plaga del cielo se centra en un cirujano y su amor por Léa en el Ducado de Lorena.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788467985542"
+        "isbn-9788467985542",
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b536aa14915534a6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7ddc4de53c25e09c",
+  "origen": "meta-web"
 }

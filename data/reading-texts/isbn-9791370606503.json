@@ -4,39 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La muerte huele a violetas encaja con quien busca ciencia ficción breve firmada por R. Curiaqui. No encaja con quien quiere saga larga o ensayo técnico, porque consta de 168 páginas y la editorial la incluye en ciencia ficción.",
+      "texto": "Encaja con lectores que buscan ciencia ficción en castellano de R. Curiaqui, con una narración de 168 páginas. No encaja con quien busque poesía o ensayo, porque La muerte huele a violetas se sitúa en la ficción especulativa.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 168 páginas hacen una lectura contenida que cabe en cualquier bolsa. Es el único formato recogido y sirve para lectura lineal sin aparatos.",
+      "texto": "La única opción es la tapa blanda en castellano, en edición de Grupo Editorial Círculo Rojo, con fecha de publicación 2026-10-19. Sus 168 páginas dan para leer La muerte huele a violetas, de R. Curiaqui, en varias sesiones sin que el libro resulte un volumen de consulta. Al ser ciencia ficción, la tapa blanda sirve para la lectura seguida en casa o en el transporte y para prestarla después de terminarla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con 1984 (Austral Mínima), de George Orwell y 1984 (edición especial limitada con cantos tintados), de George Orwell, comparte la adscripción a ciencia ficción distópica. Se diferencia porque La muerte huele a violetas es de R. Curiaqui y tiene 168 páginas, mientras los otros son la novela de Orwell con larga tradición editorial.",
-      "evidencias": [
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "titulo",
-        "afines_catalogo",
         "autores",
-        "numero_paginas"
-      ],
-      "enlaces": [
-        "isbn-9788445021248",
-        "isbn-9788491058298"
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d67f55bf9b12fa99",
+  "fuente_hash": "318fda374e0dfd8c",
   "origen": "meta-web"
 }

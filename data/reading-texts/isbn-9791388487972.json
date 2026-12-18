@@ -4,47 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles aficionados al manga, la fantasía humorística y las referencias a los videojuegos. Se aleja de los gustos de quienes prefieren historias fantásticas solemnes o relatos de corte realista.",
+      "texto": "Encaja con lectores que siguen a Kazuma Sato y disfrutan del humor en un mundo de fantasía con videojuegos, manga y anime. No encaja con quien no conozca la serie o busque una historia autoconclusiva, porque es el volumen 11.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La propuesta combina fantasía sobrenatural y comedia en formato de cómic. El punto de partida es la muerte accidental de Kazuma Sato, un aficionado a los videojuegos cuya existencia cambia al encontrarse con una divinidad.",
-      "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 400 páginas en formato bunko. Su presentación física permite incorporarla a una colección de manga y facilita la lectura sin dispositivos electrónicos.",
+      "texto": "Solo está en tapa blanda, en edición bunko de 400 páginas, un formato manejable para leer la entrega seguida. Al no haber versión digital en los formatos disponibles, la lectura se hace en papel.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Babs nº 01: 1 (Humor) comparte con Konosuba 11 el componente humorístico, aunque pertenece a un equipo creativo diferente. Cabezones del universo también presenta una ambientación imaginaria, pero sitúa su acción en un escenario galáctico frente al componente sobrenatural de Konosuba 11.",
+      "texto": "Frente a Babs nº 01: 1 (Humor), de Garth Ennis, Jacen Burrows, Andy Troy, Lee Loughridge, que es una entrega inicial, Konosuba 11 exige venir siguiendo a Kazuma Sato. Frente a Bienvenidos a pandemonia, de Diego Agrimbau, que se presenta como título único, este volumen continúa una serie larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388101274",
-        "isbn-9791388441271"
+        "isbn-9788412992472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e470018693d6130",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7bf5044a56425fb6",
+  "origen": "meta-web"
 }

@@ -1,28 +1,49 @@
 {
   "id": "isbn-9791387745172",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Más allá del estigma: La narración de la enfermedad y la cura en América Latina: 317 (Biblioteca Filológica Hispana) se dirige a lectores adultos interesados en el estudio de las representaciones de la enfermedad y la curación. Por su orientación filológica, encaja menos con quien busca una novela de ficción científica o una guía práctica de tratamientos.",
+      "texto": "Encaja con quien busca en castellano un trabajo de 348 páginas de Sabrina Costanzo sobre enfermedad y cura en América Latina. No encaja si espera ficción breve, porque es un estudio extenso de Visor Libros dentro de la Biblioteca Filológica Hispana.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Más allá del estigma: La narración de la enfermedad y la cura en América Latina: 317 (Biblioteca Filológica Hispana) está disponible en tapa blanda. Sus 348 páginas en castellano permiten una lectura continuada en papel y la consulta de pasajes durante el estudio de los temas tratados.",
+      "texto": "En tapa blanda, sus 348 páginas de Visor Libros permiten subrayado y consulta continuada para trabajo académico. Al figurar solo Tapa blanda, es la opción para lectura prolongada y biblioteca.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores comparte sello de estudio y tapa blanda, pero Más allá del estigma: La narración de la enfermedad y la cura en América Latina: 317 (Biblioteca Filológica Hispana) se mueve en filología hispana y no en economía. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas coincide en formato editorial y difiere en objeto de estudio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1525b99dff3c770",
-  "origen": "chatgpt-web"
+  "fuente_hash": "725fbf40ebe95ad5",
+  "origen": "meta-web"
 }

@@ -4,60 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en la literatura latina y su reinterpretación desde una sensibilidad contemporánea. Sus componentes eróticos y satíricos encajan menos con quienes buscan una poesía exclusivamente sentimental o una primera aproximación infantil a los versos clásicos.",
+      "texto": "Encaja con quien lee poesía clásica y quiere acercarse a Catulo y Marcial en versión contemporánea. La presencia de erotismo y sátira lo aleja de quien busca poemas suaves o lectura infantil.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de poesía clásica a través de las versiones realizadas por Ernesto Cardenal. El erotismo y la observación crítica de las costumbres sociales permiten abordar los textos desde una perspectiva que conecta la tradición latina con formas contemporáneas de expresión poética.",
-      "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Editorial Espasa reúne en un volumen de 128 páginas las versiones poéticas de Ernesto Cardenal. La encuadernación en rústica con solapas distingue físicamente esta presentación en castellano y proporciona una cubierta flexible con pliegues interiores.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "autores",
-        "edicion",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas y sus 128 páginas facilitan la consulta de poemas individuales y la anotación sobre papel. Kindle permite llevar el volumen en un dispositivo electrónico, ajustar el tamaño de letra y recuperar pasajes mediante las herramientas de búsqueda.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con Catulo / Marcial el género poético. La diferencia reside en la autoría y el origen de los textos: el volumen de Ernesto Cardenal reúne versiones de poesía latina que abordan el erotismo, la sátira y las cuestiones sociales.",
+      "modulo": "encaje_documentado",
+      "texto": "Catulo / Marcial reúne en un solo volumen poemas de Catulo y de Marcial en la versión de Ernesto Cardenal, dentro de poesía. La lectura combina erotismo, sátira y crítica social con referencias a la antigua Roma leídas desde el presente. Quien busque ese diálogo entre lo clásico y lo actual encontrará aquí dos voces latinas filtradas por un mismo traductor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición es la rústica con solapas de Editorial Espasa, en castellano y con 128 páginas. Ese formato la hace manejable para leer los poemas por partes y volver a ellos.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 128 páginas se llevan con facilidad y se consultan bien en casa. En Kindle, el mismo texto se lee en el móvil sin cargar con el volumen.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, este volumen se centra en dos poetas latinos concretos y en la versión de Ernesto Cardenal. Frente a (B)andadas, de David Rejas Plazas, aquí manda la traducción de textos antiguos, no la creación poética actual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1bd9749239df6e5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f1286a2e7d3cbcec",
+  "origen": "meta-web"
 }

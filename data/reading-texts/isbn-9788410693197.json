@@ -4,34 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En la granja (Lengüetas sonoras) está dirigido al público infantil interesado en los animales de granja y en los libros con elementos sonoros. Su propuesta de exploración mediante lengüetas se diferencia de los cuentos extensos pensados para una lectura seguida.",
+      "texto": "En la granja (Lengüetas sonoras) encaja con lectores de Infantil y juvenil que empiezan a nombrar animales y sonidos con un adulto al lado. No busca lectura autónoma larga; quien quiera capítulo o trama seguida no lo encontrará aquí.",
       "evidencias": [
         "titulo",
         "categorias",
-        "edicion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "En la granja (Lengüetas sonoras) se utiliza explorando las páginas y accionando las lengüetas sonoras que identifica su título. La interacción permite alternar la observación del entorno de la granja con la escucha, convirtiendo la lectura en una actividad manipulativa.",
+      "texto": "Se usa tirando de las lengüetas que indica el título En la granja (Lengüetas sonoras) para hacer sonar cada escena. El libro de cartón de Todolibro Ediciones, de 10 páginas, está pensado para manipular con las manos y repetir el gesto.",
       "evidencias": [
         "titulo",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En la granja (Lengüetas sonoras) está disponible en tapa dura, en una edición de cartón publicada por Todolibro Ediciones. Sus 10 páginas favorecen una exploración breve y repetida, mientras que el formato físico permite utilizar las lengüetas sonoras integradas en el libro.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "edicion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En la granja (Lengüetas sonoras) de Equipo Todolibro solo está en Tapa dura, en Libro de cartón de Todolibro Ediciones en castellano. Con 10 páginas y fecha 2025-11-13, el cartón rígido protege las lengüetas sonoras del tirón repetido, resiste golpes en mochila y se limpia rápido, y queda estable abierto para jugar a nombrar animales en mesa baja.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El bosque (Tira y escucha), de Equipo Todolibro, comparte con En la granja (Lengüetas sonoras) la interacción física vinculada a la escucha, pero cambia el entorno de la granja por el bosque. Atlas de animales con solapas (Atlas con solapas), también de Equipo Todolibro, mantiene el interés por los animales, aunque propone levantar solapas en lugar de utilizar lengüetas sonoras.",
+      "texto": "Frente a Atlas del mundo (Atlas con sonidos), de Equipo Todolibro, que lleva el sonido al mapa, En la granja (Lengüetas sonoras) concentra los sonidos en un único entorno cotidiano. Comparte equipo autoral y formato breve con Atlas de animales con solapas (Atlas con solapas), de Equipo Todolibro, pero aquí el mecanismo son lengüetas sonoras y no solapas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -39,12 +45,12 @@
       ],
       "enlaces": [
         "isbn-9788410693111",
-        "isbn-9788410695702"
+        "isbn-9788410696402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cae3309afe790051",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eb8c59e78c692d33",
+  "origen": "meta-web"
 }

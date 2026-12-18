@@ -1,37 +1,45 @@
 {
   "id": "isbn-9791387932855",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Contrato Menor de Suministro en el Sistema Sanitario Público encaja con profesionales y estudiantes interesados en la contratación y la gestión de suministros sanitarios. Su objeto de estudio es administrativo, por lo que responde a intereses distintos de los lectores que buscan información sobre enfermedades o tratamientos médicos.",
+      "texto": "Pensado para quien necesita entender el contrato menor de suministro en el sistema sanitario público y trabaja con Derecho y Manuales y formación. El Contrato Menor de Suministro en el Sistema Sanitario Público no encaja con quien busca novela o divulgación general, porque son 72 páginas técnicas de Mercedes Latorre Delgado en tapa blanda.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "autores",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 72 páginas, una extensión que permite manejar el volumen durante sesiones de estudio o consulta profesional. El soporte físico facilita incorporar anotaciones marginales y marcar los apartados que se deseen consultar posteriormente.",
+      "texto": "Tapa blanda reúne las 72 páginas de El Contrato Menor de Suministro en el Sistema Sanitario Público en un cuaderno corto de Grupo Editor RCA. Ese tamaño permite llevarlo a la mesa de trabajo, marcar artículos y consultarlo junto a expedientes, sin versión Kindle entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Contrato Menor de Suministro en el Sistema Sanitario Público comparte con (IFCD0099) Inteligencia artificial generativa y mejora de la productividad (CERTIFICADOS DE PROFESIONALIDAD) la atención a materias aplicadas al trabajo profesional. El primero aborda la contratación de suministros sanitarios y el segundo se centra en el uso productivo de la inteligencia artificial generativa.",
+      "texto": "Respecto a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), El Contrato Menor de Suministro en el Sistema Sanitario Público también aborda normativa aplicada, pero centrado en suministro sanitario y con autoría individual de Mercedes Latorre Delgado. Frente a Abogacía Internacional: Nuevos horizontes de una profesión global, coincide en el ámbito jurídico y se diferencia por su objeto muy concreto y su extensión breve.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788410360860"
+        "isbn-9788434440869",
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c67623dddb25831",
-  "origen": "chatgpt-web"
+  "fuente_hash": "576f3fe642123b9b",
+  "origen": "meta-web"
 }

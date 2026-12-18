@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La violencia de los verbos, de Adriana Rocha, se dirige a lectores que buscan poesía contemporánea en castellano. Sus 106 páginas ofrecen una extensión breve dentro de este género; no encaja con quien espera una novela de argumento continuado o una obra de ensayo.",
+      "texto": "Encaja con quien lee poesía en castellano y busca un volumen breve de Adriana Rocha. Sus 106 páginas piden una lectura pausada, poema a poema; no encaja con quien espera una novela o un relato con trama continuada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La violencia de los verbos se publica en tapa blanda, con 106 páginas en castellano. Esta edición de In-verso Ediciones de Poesía tiene una extensión que permite transportarla con facilidad y volver a poemas concretos durante distintas sesiones de lectura.",
+      "texto": "La edición disponible es en tapa blanda, un formato ligero para llevar y leer fuera de casa. Con 106 páginas, el ejemplar resulta manejable para consultas breves y relecturas sin cargar un tomo voluminoso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 poemas para matar el tiempo, de Manuel Vivanco, también centrado en poemas breves según su título. La diferencia está en la autoría y en el planteamiento: La violencia de los verbos es de Adriana Rocha y pone el foco, desde el título, en los verbos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c6e583199dee32b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "90fe81f71a25bb2f",
+  "origen": "meta-web"
 }

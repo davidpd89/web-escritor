@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bolsa Fiódor Dostoievski se relaciona con el ámbito del cómic y la novela gráfica y con lectores interesados en objetos editoriales vinculados a ese entorno. Su presentación como bolsa y su extensión registrada de 1 página la distinguen de una novela gráfica extensa, por lo que no responde a la búsqueda de una lectura narrativa larga.",
+      "texto": "Bolsa Fiódor Dostoievski se dirige a personas interesadas en los artículos de temática literaria y en el trabajo de Agustin Comotto. Por su naturaleza de bolsa, responde a una finalidad distinta de la de quienes buscan una obra para leer.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bolsa Fiódor Dostoievski figura en una edición de tapa blanda de Nórdica Libros, con una extensión registrada de 1 página. El título la identifica como bolsa, por lo que conviene distinguir esta referencia de un libro de lectura convencional antes de elegirla.",
+      "texto": "Bolsa Fiódor Dostoievski figura como una edición en tapa blanda de una sola página. La denominación de bolsa indica que la elección responde al interés por el artículo literario antes que por la extensión de una lectura.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los días y Bolsa Fiódor Dostoievski comparten la autoría de Agustin Comotto. La diferencia identificable está en la presentación: Bolsa Fiódor Dostoievski se anuncia como bolsa y registra 1 página, mientras que Los días aparece como una obra independiente del mismo autor, sin esa identificación en el título.",
+      "texto": "Bolsa Fiódor Dostoievski comparte la participación de Agustin Comotto con Lenin: El hombre que cambió el mundo (Coedición con Capitán Swing) y Los días. El vínculo entre las tres referencias es su autoría, aunque la primera se presenta como una bolsa y las otras corresponden a títulos de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410200388",
         "isbn-9788467986013"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "769371765a6855b4",
+  "fuente_hash": "101c50c66cff276c",
   "origen": "chatgpt-web"
 }

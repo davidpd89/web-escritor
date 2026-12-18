@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores de romance y narrativa contemporánea que siguen a Megan Maxwell y quieren una historia larga en castellano. No encaja con quien evita el romance como eje, porque El día que el cielo se caiga: Edición limitada a precio especial (Colección Especial) está incluida por la editorial en romance.",
+      "texto": "Encaja con quien sigue a Megan Maxwell y busca narrativa contemporánea con romance en edición de bolsillo. No encaja con quien quiera ensayo, historia o un relato sin trama sentimental.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,21 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición limitada a precio especial (Colección Especial), en libro de bolsillo de Booket. Consta de 416 páginas y fecha de publicación editorial 2026-05-06, lo que la identifica por colección y por formato dentro del catálogo de Megan Maxwell.",
+      "texto": "Esta edición es El día que el cielo se caiga: Edición limitada a precio especial (Colección Especial) en libro de bolsillo de Booket. Consta de 416 páginas en castellano y la editorial la incluye en narrativa contemporánea, con publicación editorial 2026-05-06.",
       "evidencias": [
         "titulo",
         "edicion",
         "editorial",
         "numero_paginas",
+        "idioma",
+        "categorias",
         "fecha_publicacion",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo aparece en tapa blanda, en formato libro de bolsillo. Sus 416 páginas lo hacen manejable para llevar en bolso y para lectura continuada sin el peso de la tapa dura.",
+      "texto": "Solo está en Tapa blanda como libro de bolsillo, con 416 páginas. Ese formato resulta cómodo para lectura continuada y para regalo de colección, sin tapa dura, Kindle o audiolibro en los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
         "formato_edicion",
@@ -34,19 +36,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y registro de romance contemporáneo con Estuche Megan Maxwell (Biblioteca Megan Maxwell), de Megan Maxwell, ambos publicados en castellano. Frente a otras entregas de la autora, esta edición limitada pertenece a la Colección Especial en libro de bolsillo.",
+      "texto": "Frente a Hola, ¿te acuerdas de mí?. Edición especial., ambas son de Megan Maxwell y comparten tono contemporáneo, pero cada título desarrolla una historia distinta dentro de Biblioteca Megan Maxwell. Con Ande, ande, ande, la Mari Morena. Edición especial con cantos decorados, la diferencia es el marco navideño frente a una trama sin esa ambientación.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408329008"
+        "isbn-9788408328575",
+        "isbn-9788467081640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8eff31565341d2e",
+  "fuente_hash": "8857ec2f3638c130",
   "origen": "meta-web"
 }

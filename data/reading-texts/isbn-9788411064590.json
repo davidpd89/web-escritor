@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788411064590",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía Esencial de Psicogeriatría se orienta a lectores adultos interesados en el estudio de la psicogeriatría y sus cuestiones médicas. Por su carácter de guía especializada, encaja menos con quien busca una novela sobre la vejez o una introducción general a la psicología sin orientación clínica.",
+      "texto": "Se orienta a profesionales sanitarios y estudiantes interesados en la salud mental durante la vejez. Su especialización en psicogeriatría lo diferencia de los libros de psicología general y de las lecturas centradas en el bienestar emocional de la población infantil o adolescente.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Guía Esencial de Psicogeriatría es en tapa blanda, con 344 páginas en castellano. Este formato reúne en un volumen físico una guía de temática médica que puede mantenerse a mano para la lectura y la consulta.",
+      "texto": "La edición en tapa blanda reúne 344 páginas en un soporte físico utilizable durante la formación sanitaria. Permite señalar contenidos con marcadores, incorporar anotaciones personales y recuperar pasajes relacionados con la psicogeriatría durante posteriores sesiones de estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia, de Emmanuel Isaías Sarmiento Hernández, comparte con Guía Esencial de Psicogeriatría el enfoque especializado en salud mental. La diferencia reside en la población estudiada y el alcance temático: un trastorno concreto durante la infancia y la adolescencia frente a la psicogeriatría.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388501142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e0d87eab4b5432d",
+  "fuente_hash": "4d88ca205739530c",
   "origen": "chatgpt-web"
 }

@@ -4,58 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía épica, la cultura griega antigua y los conflictos relacionados con el honor y el destino. Sus más de quince mil versos y el tratamiento violento de la guerra pueden alejarlo de quienes buscan una narración breve o una introducción infantil a la mitología.",
+      "texto": "Encaja con lectores adultos interesados en un poema épico sobre Aquiles, la ira, la gloria y el destino durante la guerra de Troya. No encaja con quien busque una novela en prosa, porque la obra atribuida a Homero supera los quince mil versos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura épica centrada en las consecuencias personales y colectivas de la guerra. La acción abarca cincuenta y un días del conflicto y sitúa a Aquiles en el centro de una reflexión sobre la gloria, la ira y las obligaciones del héroe.",
+      "texto": "El relato se sitúa hacia el cierre de una guerra que duró diez años, con Aquiles como figura central. La ira, el honor, el retorno y lo inevitable aparecen ligados a decisiones tomadas en combate.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "El elemento distintivo de esta edición es la traducción realizada por Fernando Gutiérrez. Penguin Clásicos presenta el poema épico en su colección Vintage, con 568 páginas en un volumen de bolsillo en castellano.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Clásicos publica Ilíada: Ediciones icónicas en libro de bolsillo y en castellano, con 568 páginas. La traducción es de Fernando Gutiérrez y la fecha editorial es el 2027-02-11.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 568 páginas en un volumen de bolsillo, adecuado para alternar la lectura doméstica con los desplazamientos. El soporte físico permite marcar pasajes y volver a ellos durante una lectura pausada del poema épico.",
+      "texto": "La tapa blanda en libro de bolsillo facilita transportar las 568 páginas y anotar versos en papel. Kindle permite llevar el poema en el móvil y buscar pasajes sobre Aquiles sin cargar el volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Odisea: Ediciones icónicas (Penguin Clásicos | Vintage) comparte autor, tradición épica y colección editorial, pero contrapone la aventura al conflicto bélico que domina este volumen. Ilíada (Austral Singular) permite acceder al mismo poema mediante una edición perteneciente a otra colección.",
+      "texto": "Estuche Ilíada & Odisea. Edición limitada con cantos decorados, de Homero, reúne dos poemas en un estuche, frente a este volumen único de bolsillo. Ilíada (Austral Singular), de Homero, contiene el mismo poema, pero corresponde a otra edición distinta de Ilíada: Ediciones icónicas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788467055214",
-        "isbn-9788491058762"
+        "isbn-9788408322610",
+        "isbn-9788467055214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebacfee6d0d94d28",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2f6677d5f29cec9f",
+  "origen": "meta-web"
 }

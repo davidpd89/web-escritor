@@ -4,34 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimen antes de Navidad encaja con lectores interesados en resolver enigmas criminales mientras siguen una relación marcada por la rivalidad entre escritores. Resulta menos afín a quienes prefieren un romance navideño sin investigaciones ni interrogantes sobre un delito.",
+      "texto": "Encaja con quien disfruta de los misterios con rivalidad entre autores y de reconstruir una historia poco a poco. Quien busque un romance sin investigación o una novela sin estructura diaria encontrará otra propuesta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Está dirigida a lectores a partir de 16 años. Aunque incorpora una dimensión sentimental y una ambientación festiva, la investigación de un crimen forma parte de su planteamiento y la diferencia de las historias navideñas destinadas al público infantil.",
+      "texto": "La edad recomendada es a partir de 16 años. La trama gira en torno a resolver un crimen antes de Navidad, con la tensión propia de una investigación y la rivalidad entre Maggie Chase y Ethan Wyatt. Quien prefiera una lectura navideña sin delito ni enfrentamiento entre autores encontrará aquí otro tono.",
       "evidencias": [
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina una investigación criminal con la tensión interpersonal entre profesionales de la escritura. Su estructura propone dosificar la lectura durante diciembre, de manera que el lector pueda elaborar sus propias hipótesis conforme avanza la historia.",
+      "texto": "Crimen antes de Navidad, de Ally Carter, propone una lectura por entregas durante diciembre que avanza hasta esclarecer el delito. La historia enfrenta a Maggie Chase y a Ethan Wyatt, dos autores de misterio y thriller con una relación tirante.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas contiene 480 páginas y permite conservar la novela como lectura estacional o regalo navideño. Kindle reduce el espacio necesario para transportarla y facilita reservar un momento diario para avanzar en la resolución del misterio.",
+      "texto": "La tapa blanda de Crossbooks viene en rústica con solapas y suma 480 páginas, así que acompaña la lectura diaria durante diciembre y permite señalar cada entrega. En Kindle, el mismo texto se lleva entero en el móvil para seguir la historia fuera de casa. Quien lo quiera para regalo o para releerlo encontrará más cuerpo en la edición en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles",
@@ -40,21 +46,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor Eterno nº 03: 3 (Thriller) comparte con Crimen antes de Navidad la combinación de suspense y temática sentimental. El primero continúa una serie centrada en la búsqueda del amor eterno, mientras la novela de Ally Carter plantea la resolución de un delito durante las fiestas navideñas.",
+      "texto": "Ladrona con clase (Ficción Young Adult), de Ally Carter, comparte autora y público joven, aunque su eje no es un crimen por resolver en diciembre. Frente a ese título, Crimen antes de Navidad, de Ally Carter, ordena la lectura por días y enfrenta a dos autores de misterio y thriller.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388103483"
+        "isbn-9788427200777"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed54c4c3eee14503",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cafc6d171cbe77ef",
+  "origen": "meta-web"
 }

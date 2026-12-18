@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un cómic de aventuras con Mochi y sus amigos, de Hiromu Shinozuka, en la edición de Pika Ediciones. Sus 192 páginas y su encuadre en cómic y novela gráfica, aventuras e Infantil y juvenil lo orientan a lectura en imágenes; no encaja si se quiere solo novela con texto seguido.",
+      "texto": "Mochi y sus amigos, 1 (Seinen - Mochi), de Hiromu Shinozuka, encaja con quien busca cómic y novela gráfica de aventuras en castellano y un arranque de 192 páginas. Quien prefiera solo texto sin viñetas no lo encontrará aquí, porque Pika Ediciones lo edita en tapa dura dentro de cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 192 páginas que en tapa dura aguantan mejor el paso entre manos y la estantería. El cartoné mantiene el dibujo de Hiromu Shinozuka sin dobleces y sirve si se busca regalo o conservación.",
+      "texto": "En tapa dura, Mochi y sus amigos, 1 (Seinen - Mochi) protege sus 192 páginas y resiste mejor el uso infantil y el préstamo. Es el único formato disponible, pensado para lectura en mesa y para conservar la edición de Pika Ediciones.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Mochi y sus amigos, 2 (Seinen - Mochi), de Hiromu Shinozuka, comparte protagonistas y tono: siguen las aventuras de Mochi, Yukâ y Ali en la misma serie. Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, que estudia una revista histórica, este es ficción de aventuras en curso.",
+      "texto": "Dentro del mismo universo, Mochi y sus amigos, 2 (Seinen - Mochi), de Hiromu Shinozuka, continúa las aventuras de Mochi junto a Yukâ y Ali, mientras este primer volumen las inicia. Frente a 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril), de Atolonia, Mochi y sus amigos, 1 (Seinen - Mochi) mantiene autoría de Hiromu Shinozuka y formato de 192 páginas en tapa dura.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
         "isbn-9791043312731",
-        "isbn-9788402425171"
+        "isbn-9788468377667"
       ]
     }
   ],

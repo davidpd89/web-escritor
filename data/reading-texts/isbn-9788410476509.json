@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro de maravillas: 5 (La estrella de la mañana) se dirige a lectores de poesía y narrativa contemporánea que buscan un volumen relativamente breve. Sus 160 páginas en castellano permiten abordar la lectura por partes; no responde a quien busca específicamente un manual de instrucciones o una guía práctica.",
+      "texto": "Encaja con lectores adultos que buscan versos de Vicent Andrés Estellés en un volumen breve de 160 páginas. Quien prefiera una historia seguida con personajes y desenlace encontrará aquí una lectura por piezas, no una novela.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libro de maravillas: 5 (La estrella de la mañana) se publica en tapa blanda, con 160 páginas en castellano. Su extensión facilita llevar el volumen y regresar a textos concretos durante distintas sesiones de lectura, algo especialmente útil en una obra incluida también en poesía.",
+      "texto": "Solo consta en tapa blanda, una opción ligera para llevar sus 160 páginas y leer a ratos. Para regalarlo o guardarlo en la estantería, esa misma edición de Pepitas de calabaza es la disponible.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 poemas para matar el tiempo, de Manuel Vivanco, porque ambos reúnen versos para leer por piezas. Se diferencia de (B)andadas, de David Rejas Plazas, en la autoría y en que el título lo identifica como el n.º 5 de Libro de maravillas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "972364e3fe69bec9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6b815fafc1c507e0",
+  "origen": "meta-web"
 }

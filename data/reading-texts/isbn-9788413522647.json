@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo y economía interesados en ser joven entre dos crisis. No encaja con quien busque una novela o una guía práctica individual, porque el subtítulo apunta a análisis colectivo.",
-      "evidencias": [
-        "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata la condición de vidas low cost al ser joven entre dos crisis, a partir del trabajo de nueve autores como Jaime Aja Valle y Ana Iris Simón. El enfoque es de ensayo publicado por Los Libros de la Catarata en tapa blanda de 176 páginas.",
+      "texto": "Encaja con quien sigue la economía y la política actual desde la experiencia joven, porque Vidas low cost: Ser joven entre dos crisis: 843 (Mayor) trata ese tramo entre dos crisis. No encaja con quien busca novela o guía práctica, ya que se encuadra en Ensayo y Economía y empresa y lo firman nueve voces como Jaime Aja Valle, Izaskun Artegui-Alcaide y Ana Iris Simón.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Los Libros de la Catarata con 176 páginas. Ese formato permite subrayar los capítulos firmados por Jaime Aja Valle o Ana Iris Simón, llevarlo en mochila y prestarlo en clase.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda qué significa ser joven entre dos crisis, con foco en empleo, precariedad y condiciones de vida. El enfoque es coral y analítico, con nueve autores reunidos en una edición de Los Libros de la Catarata publicada el 2021-05-28.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, en la edición de Los Libros de la Catarata. Con 176 páginas, resulta manejable para subrayar y llevar en mochila, y conserva mejor el formato de ensayo breve.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con Conciencia de clase: Historias de las comisiones obreras (vol. 2): 830 (Mayor), de Jordi Amat, Daniel Bernabé, Aitana Castaño Díaz, Martí Domínguez, José Manuel Fernández, Luisgé Martín, Ana Pardo de Vera, Nativel Preciado, Andy Robinson, Olga Rodríguez, Marta Sanz, Ana Iris Simón, comparte editorial y varios autores como Ana Iris Simón, pero cambia el foco generacional por historia sindical. Frente a Feria (Best Seller | Ficción), de Ana Iris Simón, comparte autora y tema de contexto social joven, con formato ensayo colectivo aquí y narrativa en el otro.",
+      "texto": "Conciencia de clase: Historias de las comisiones obreras (vol. 2): 830 (Mayor) comparte mirada sobre trabajo y organización, pero desde historia sindical con muchos autores distintos; Vidas low cost: Ser joven entre dos crisis: 843 (Mayor) se centra en la juventud actual. Feria (Best Seller | Ficción), de Ana Iris Simón coincide en autoría, pero es obra de ficción y no ensayo coral sobre dos crisis.",
       "evidencias": [
         "afines_catalogo",
-        "editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788413522265",
@@ -47,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a8ef055cc2d57f2",
+  "fuente_hash": "7c3e3b8f8cf301d9",
   "origen": "meta-web"
 }

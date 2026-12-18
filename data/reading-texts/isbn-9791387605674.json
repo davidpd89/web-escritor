@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de registros (Narrativa), de Madeleine Thien, se dirige a lectores de narrativa contemporánea interesados en las relaciones entre poder, política y aventura. Su combinación de géneros se aleja de quienes buscan una lectura centrada exclusivamente en el romance o la poesía.",
+      "texto": "Para quien busca ciencia ficción con trasfondo de poder y política, como plantea El libro de registros (Narrativa) de Madeleine Thien. Encaja con lectores de distopías y narrativa contemporánea extensa; no encaja con quien quiere una aventura ligera sin componente político.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de registros (Narrativa) está disponible en tapa blanda, con 424 páginas en castellano. Esta edición de Galaxia Gutenberg permite leer una obra extensa en papel y utilizar un marcapáginas para distribuir la lectura en varias sesiones.",
+      "texto": "En Tapa blanda, que es el único, sus 424 páginas permiten leer El libro de registros (Narrativa) sin depender de dispositivos. El volumen se sostiene bien para lectura larga en casa y transporte en mochila.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 1984 (Áncora & Delfín), de George Orwell, comparte el encuadre de ciencia ficción sobre control y poder, aunque El libro de registros (Narrativa) llega desde la autoría de Madeleine Thien. Respecto a El cuento de la criada (Best Seller | Ficción), de Margaret Atwood, coincide en poder y política, pero difiere en voz narrativa y construcción del mundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423365050",
+        "isbn-9788466377478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60953999f3c63ec8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f4e2bc68509f785a",
+  "origen": "meta-web"
 }

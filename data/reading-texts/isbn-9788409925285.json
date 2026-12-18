@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen historias reales de choque entre ciudadano y Estado, como la que narra Estado Paralelo: Cómo el Estado intentó destruir a un ciudadano de Evan Rexton. No encaja tanto con quien busca manual práctico o novela, porque consta de 198 páginas y figura en biografías y memorias y en poder y política dentro de su edición.",
+      "texto": "Para quien sigue biografías y memorias y política y actualidad y quiere un relato en primera persona sobre conflicto con instituciones. Estado Paralelo: Cómo el Estado intentó destruir a un ciudadano, de Evan Rexton, con 198 páginas, pide interés por testimonio; no encaja si se busca fantasía o manual técnico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 198 páginas de Estado Paralelo: Cómo el Estado intentó destruir a un ciudadano de Evan Rexton se leen seguidas y permiten marcar citas y capítulos. Es el único formato entre los disponibles, ligero para transporte y cómodo para lectura de no ficción.",
+      "texto": "Solo aparece Tapa blanda. Con 198 páginas, la edición en tapa blanda de Carlos Lozano Tardaguila se lee en pocas sesiones y se guarda sin ocupar mucho.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, comparte el encuadre de biografías y memorias vinculado a poder y política, pero Estado Paralelo: Cómo el Estado intentó destruir a un ciudadano parte de la experiencia contada por Evan Rexton. Con Antes de irme (Espasa Actualidad), de Miguel Ángel Revilla, coincide en política y actualidad desde testimonio personal, aunque cambian autor, época y las 198 páginas del título de Evan Rexton.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788430628537",
+        "isbn-9788467085044"
       ]
     }
   ],

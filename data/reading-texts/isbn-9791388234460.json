@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para madres, padres o familiares que preparan la revelación de EL GRAN SECRETO a niños y quieren convertirlo en un momento cuidado. No es para quien busca un libro largo de teoría educativa, porque tiene 44 páginas centradas en familia y crianza.",
+      "texto": "Encaja con quien busca en Familia y crianza un manual breve sobre la gran revelación infantil que anuncia El gran secreto: Manual para convertir la gran revelación infantil en un momentazo de Guillermo Navarro, Lola Navarro, Beatriz Adela. Sus 44 páginas en tapa blanda lo hacen lectura rápida para cuidadores, no para quien espera una novela extensa o una guía general sin foco en ese momento.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La ficha recoge Tapa blanda de Npq Editores como formato disponible, en castellano. Con 44 páginas, es un cuadernillo que se hojea en minutos justo antes del momento, se deja a mano en casa y se presta sin peso.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
         "formato_edicion"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "El libro circula solo en Tapa blanda, con 44 páginas editadas por Npq Editores. Ese soporte permite subrayar, marcar páginas y tenerlo a mano durante la preparación del momentazo que indica el título, sin depender del móvil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "100 actividades Montessori (Educación) propone actividades prácticas para el día a día, mientras que EL GRAN SECRETO: Manual para convertir la gran revelación infantil en un momentazo se centra en un acto concreto de comunicación familiar. 100 propuestas sensoriales más allá de las pantallas: Para niños de 3-6 años (Parenting) también trabaja recursos para niños de 3 a 6 años, pero desde el juego sensorial, no desde la revelación.",
+      "texto": "Recuerda a 100 actividades Montessori (Educación) por moverse en crianza práctica y formato breve, pero este título se centra en una única revelación y no en un repertorio de actividades. Frente a 100 propuestas sensoriales más allá de las pantallas: Para niños de 3-6 años (Parenting), comparte interés por la infancia temprana, aunque El gran secreto: Manual para convertir la gran revelación infantil en un momentazo es obra de tres autores y condensa su propuesta en 44 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788418956225",
@@ -37,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8124025521617bca",
+  "fuente_hash": "d7c4761fe02e4e0f",
   "origen": "meta-web"
 }

@@ -1,33 +1,35 @@
 {
   "id": "isbn-9798901510438",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este manual está orientado a lectores adultos interesados en sistemas constructivos de madera, estructuras aporticadas y proyectos arquitectónicos. Su atención al álamo, las viviendas y los espacios de exposición lo aleja de una lectura introductoria sobre ciencia general o de una obra de ficción.",
+      "texto": "Encaja con lectores adultos que trabajan o se forman en construcción en madera y quieren conocer la estructura reticulada aporticada aplicada a un showroom y a viviendas. Quien busque una novela o una guía general de bricolaje encontrará un manual técnico de Paula Peyloubet.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Cp67 contiene 142 páginas y permite consultar el manual en papel durante el estudio de sistemas constructivos. Es un formato físico para conservar junto a otros volúmenes técnicos y volver a sus contenidos cuando se trabaja con estructuras de madera.",
+      "texto": "Solo está disponible en tapa blanda, en castellano, con 142 páginas y edición de Cp67. Esa extensión permite consultar el Tomo 05 sin cargar con un volumen extenso, con el sistema constructivo, el showroom y las viviendas a mano en el mismo ejemplar. La tapa blanda facilita abrirlo sobre la mesa de trabajo y transportarlo entre el estudio y la obra.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "titulo",
-        "formatos_disponibles"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sistema constructivo en madera: Estructura reticulada aporticada: Tomo 04. Eucalipto Grandis-Concordia. Secadero solar para madera (Colección Manuales Técnicos) comparte autoría con este volumen de Paula Peyloubet. Ambos tratan estructuras de madera, pero el tomo dedicado al eucalipto se centra en un secadero solar, mientras este aborda el álamo aplicado a un showroom y viviendas.",
+      "texto": "Comparte colección, autora y sistema constructivo con Sistema constructivo en madera: Estructura reticulada aporticada: Tomo 04. Eucalipto Grandis-Concordia. Secadero solar para madera (Colección Manuales Técnicos), de Paula Peyloubet. Este tomo 05 cambia la especie y el caso: Álamo en Villa Paranacito, con un showroom y viviendas, frente al secadero solar del tomo anterior.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9798901510421"
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0ccf6dae01de4bf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "80472f98b6540d26",
+  "origen": "meta-web"
 }

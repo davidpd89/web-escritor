@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimoku: 85 nuevos enigmas de lógica y misterio se dirige a quienes prefieren resolver acertijos relacionados con el misterio durante su tiempo libre. Por su planteamiento, encaja menos con quien busca una novela de suspense centrada en seguir una historia y sus personajes.",
+      "texto": "Encaja con quien disfruta de enigmas de lógica y misterio firmados por Javier Asensi y quiere resolver 85 casos breves; la editorial lo incluye en tiempo libre. No encaja con quien busca novela negra lineal, porque son 206 páginas de retos sueltos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crimoku: 85 nuevos enigmas de lógica y misterio está disponible en tapa blanda, con 206 páginas en castellano. Esta edición permite consultar los enigmas y volver a ellos en distintas sesiones, sin depender de un dispositivo electrónico.",
+      "texto": "Solo figura en Tapa blanda; con 206 páginas, la edición de Crimoku se hojea y se anota a mano. No hay edición en Kindle ni audiolibro listada para este título.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y mecánica con Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo), de Javier Asensi. Crimoku: 85 nuevos enigmas de lógica y misterio, de Javier Asensi, reúne 85 enigmas en 206 páginas sin crucigrama.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388220586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0d09bfccee9f876",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f78187957089995a",
+  "origen": "meta-web"
 }

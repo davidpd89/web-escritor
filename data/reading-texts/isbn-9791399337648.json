@@ -4,33 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los inadaptados, de Carmen de Burgos, funciona para lectores que rastrean clásicos en castellano de narrativa contemporánea. No encaja con quien descarte la edición en tapa blanda de Editorial Balduque S.l. o busque volúmenes por encima de 182 páginas.",
+      "texto": "Los inadaptados encaja con lectores interesados en los clásicos de Carmen de Burgos que prefieren obras de extensión contenida. Sus 182 páginas se ajustan menos a quienes buscan una lectura narrativa de largo recorrido.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre los formatos disponibles solo aparece Tapa blanda, con 182 páginas según la edición de Editorial Balduque S.l. Resulta manejable para lectura diaria y para guardar, sin el peso de ediciones más voluminosas.",
+      "texto": "La edición en tapa blanda de Los inadaptados tiene 182 páginas. Su extensión facilita llevar el ejemplar en el bolso o la mochila y alternar la lectura en casa con los desplazamientos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La malcasada, de Carmen de Burgos, comparte autora y colección de clásicos y narrativa contemporánea con Los inadaptados; La rampa: Mujeres en busca de independencia, de Carmen de Burgos, mantiene la misma autoría pero con otro foco temático, frente a las 182 páginas en tapa blanda de este título.",
+      "texto": "La malcasada y La rampa: Mujeres en busca de independencia permiten ampliar la lectura de Carmen de Burgos después de Los inadaptados. El segundo título presenta de manera expresa la búsqueda de autonomía femenina, mientras que Los inadaptados remite desde su título a la falta de integración.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399337655",
@@ -41,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6f5641c88db074a",
-  "origen": "meta-web"
+  "fuente_hash": "01b55fa3fe4433f3",
+  "origen": "chatgpt-web"
 }

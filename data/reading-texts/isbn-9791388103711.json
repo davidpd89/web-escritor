@@ -4,47 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga deportivo interesados en personajes que deben compaginar sus capacidades atléticas con sus aspiraciones personales. Quien busque una historia centrada exclusivamente en la competición encontrará también conflictos relacionados con los estudios, el empleo y la independencia.",
+      "texto": "Encaja con quien ya sigue a Yawara y quiere saber qué camino elegirá tras graduarse. No encaja con quien empiece la serie por aquí, porque el título lo identifica como el n.º 12/20 y retoma su trayectoria deportiva.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Combina manga deportivo y humor con un conflicto sobre la libertad de elegir el propio futuro. La protagonista debe afrontar expectativas ajenas acerca de su formación y sus preferencias laborales, mientras el judo adquiere un papel decisivo más allá de la competición.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 320 páginas en castellano y presenta una encuadernación rústica sin solapas, con sobrecubierta. Esta última protege la cubierta durante el almacenamiento, un aspecto práctico para conservar los distintos volúmenes de una colección de manga.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Lamu nº 09/17: 9 (Manga Shonen) comparte con este volumen el formato manga y el componente humorístico. La diferencia está en el origen de los conflictos: Lamu desarrolla situaciones disparatadas y complicaciones amorosas, mientras que Yawara afronta decisiones académicas y profesionales condicionadas por el judo.",
+      "modulo": "encaje_documentado",
+      "texto": "Yawara! nº 12/20 plantea qué hará Yawara al terminar sus estudios, después de haber logrado el oro en un campeonato mundial. Por un lado, Jigoro prefiere que siga formándose en la Universidad Saikai; por otro, ella se inclina por empezar a trabajar en Tsurukame Travel.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 320 páginas se leen en orden dentro de la colección y se guardan junto a los demás volúmenes. Es el único formato disponible, en edición de Planeta Cómic en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Lamu nº 07/17, de la misma autora, Rumiko Takahashi, este volumen sigue a Yawara en una encrucijada deportiva y laboral, no en enredos cotidianos. Frente a Maison Ikkoku nº 05/10, también de Rumiko Takahashi, comparte el formato manga, pero aquí el eje es la graduación y el futuro de Yawara.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388103933"
+        "isbn-9791387920654",
+        "isbn-9791387919245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2981ae111905d64e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d19c3991d0597fa3",
+  "origen": "meta-web"
 }

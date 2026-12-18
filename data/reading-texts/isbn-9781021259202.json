@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores que buscan documentos históricos vinculados al debate político y al intercambio de argumentos entre autores. Con 32 páginas y un contenido centrado en una contestación concreta, se aleja de las obras que ofrecen una visión panorámica de un periodo histórico.",
+      "texto": "Para quien sigue Historia y Política y actualidad a través de textos breves y polémicas documentales. No encaja con quien busca una síntesis actual o un relato extenso, porque son 32 páginas centradas en la contestación de Lorenzo Montúfar a Don Antonio José de Irisarri publicada en Londres.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El texto recoge la respuesta de Lorenzo Montúfar a Antonio José de Irisarri, publicada en 1863. Su planteamiento se centra en una contestación individual de interés histórico y político, en lugar de desarrollar una exposición general sobre acontecimientos de la época.",
+      "texto": "Aborda una polémica concreta publicada en Londres el año de 1863, con la contestación de Lorenzo Montúfar a Don Antonio José de Irisarri. El enfoque es documental: reproduce el texto de la época dentro de la edición de Legare Street Press.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene un texto de apenas 32 páginas, adecuado por su extensión para una sesión breve de lectura. El ejemplar físico permite conservar la contestación como documento de consulta y marcar fragmentos para examinar los argumentos.",
+      "texto": "Solo está disponible en Tapa blanda, con 32 páginas en castellano editadas por Legare Street Press. Esa extensión breve se maneja bien para consulta rápida y para llevarlo marcado sin peso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte mirada histórica con A la sombra del imperio: Rusia, Occidente y el camino hacia el abismo, de Ricardo Marquina, aunque aquel analiza el presente postsoviético y este reproduce un texto de 1863. Frente a 1960-1975 herri bat berriz zutitzen, de Aristi Pako, coincide en el interés por procesos políticos, pero se diferencia por centrarse en un intercambio personal entre dos autores, no en una crónica de pueblo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413606392",
+        "isbn-9788410648043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cbb9d8b6cd1d4f26",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

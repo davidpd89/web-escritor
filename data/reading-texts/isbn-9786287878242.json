@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Suficiente / Enough, de Chichila Navia, se dirige a lectores interesados en el desarrollo personal y las biografías. Su clasificación combina crecimiento personal con experiencias de vida, dos enfoques que sitúan el libro fuera de la ficción. Quienes buscan una novela o un ensayo filosófico encontrarán aquí una propuesta de otro tipo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 280 páginas de Suficiente / Enough, de Chichila Navia, están disponibles en tapa blanda, Kindle y audiolibro. La primera opción permite conservar una edición física; Kindle facilita la lectura en dispositivos electrónicos y el audiolibro permite escuchar el contenido. Cada formato ofrece una manera distinta de acceder a esta obra de Ediciones B.",
+      "texto": "Encaja con quien busca un testimonio personal de Chichila Navia contado en 280 páginas, entre biografías y memorias y desarrollo personal, editado por Ediciones B. No encaja con quien espere un ensayo académico o una guía técnica, porque el libro se presenta como relato vital en primera persona.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, las 280 páginas de Suficiente / Enough aguantan el subrayado y el préstamo entre lectores de Chichila Navia. En Kindle se lleva entero en el móvil y deja avanzar por capítulos cortos. En Audiolibro permite escuchar la voz del relato sin sujetar el libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 1 de 700. Mi historia, de Rocío Ortega López, comparte el tono de memoria personal en tapa blanda y la estructura de relato vital, pero Suficiente / Enough lo firma Chichila Navia y se mueve hacia desarrollo personal. Con Alzar el duelo: Cómo seguir viviendo para superar la ausencia y recuperar la calma (HARPERCOLLINS), de Paz Padilla, coincide en partir de una experiencia íntima para extraer aprendizaje, con autoría y editorial distintas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9788410645813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31763a8abcd95ca3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3c97776c4795080",
+  "origen": "meta-web"
 }

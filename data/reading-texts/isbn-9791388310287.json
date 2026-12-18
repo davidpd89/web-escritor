@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que prefieren las aventuras de extensión reducida y con familias que buscan compartir una lectura breve. Sus 36 páginas se ajustan menos a quienes desean una novela juvenil extensa para leer durante varias jornadas.",
+      "texto": "Azuri (Meves) encaja con quien busca aventuras en formato corto para primeros lectores. Es obra de Tamara de Martín con 36 páginas en tapa dura y edición de Babidi-bu Libros. Quien busque novela extensa o ensayo encontrará otro tipo de lectura.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de 36 páginas en tapa dura combina una extensión reducida con una cubierta rígida que protege el ejemplar durante el uso frecuente. Estas características favorecen tanto la lectura compartida en familia como su conservación después de sucesivas relecturas.",
+      "texto": "Solo figura en Tapa dura. Con 36 páginas, la tapa dura protege mejor el uso repetido y el préstamo. Azuri (Meves) en tapa dura aguanta el paso por mochilas y estanterías infantiles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril), de Atolonia: 3., Azuri (Meves) de Tamara de Martín comparte el formato breve y el público infantil, pero con 36 páginas en tapa dura y autoría de Tamara de Martín. Uno es cómic de amistad, el otro es aventura ilustrada de Babidi-bu Libros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788468377667"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4dceae4db2fe86c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sorprende en un bocado: 50 aperitivos fáciles e irresistibles para recibir en casa (Cocina, dietética y Nutrición), de Isabel Cuartero Navarro, se dirige a lectores interesados en la cocina y en preparar aperitivos para reuniones domésticas. Sus 50 propuestas sitúan el contenido en la elaboración de pequeños platos para recibir invitados, no en la cocina especializada en sopas o platos principales.",
+      "texto": "Encaja con quien recibe en casa y quiere preparar aperitivos fáciles, en Sorprende en un bocado: 50 aperitivos fáciles e irresistibles para recibir en casa (Cocina, dietética y Nutrición), de Isabel Cuartero Navarro. No encaja con quien busca un libro de platos principales o de cocina elaborada, porque se centra en 50 aperitivos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 120 páginas de Sorprende en un bocado: 50 aperitivos fáciles e irresistibles para recibir en casa (Cocina, dietética y Nutrición), de Isabel Cuartero Navarro. El ejemplar físico permite consultarlo en la cocina mientras se preparan aperitivos y conservarlo junto al resto de recetarios.",
+      "texto": "Solo está disponible en tapa blanda, un formato práctico para sus 120 páginas y para consultar en la cocina mientras se preparan los aperitivos. Se puede dejar abierto sobre la encimera, marcar recetas y llevar a la compra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 platos de pescado y marisco (SABORES), de Jeni Wright, comparte la cocina práctica, pero Sorprende en un bocado: 50 aperitivos fáciles e irresistibles para recibir en casa (Cocina, dietética y Nutrición) se centra en aperitivos para recibir, no en un solo ingrediente. Frente a 101 recetas de pasta (SABORES), de Jeni Wright, se diferencia por su uso social, ya que las 50 propuestas de Isabel Cuartero Navarro están pensadas para anfitriones.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425342295",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d175515beec06ff4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a12595cace962dc",
+  "origen": "meta-web"
 }

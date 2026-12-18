@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788466391078",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en el atletismo, las carreras de resistencia y las historias sobre comunidades vinculadas al deporte. Christopher McDougall aborda una tribu, un grupo de superatletas y una competición; no es una novela deportiva convencional ni un manual centrado únicamente en ejercicios.",
+      "texto": "Encaja con lectores adultos interesados en correr, en el tiempo libre y en la historia de una tribu oculta, un grupo de superatletas y la mayor carrera de la historia. No encaja con quien busque una novela de ficción ni con quien no tenga interés por el deporte y la carrera.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo publica esta edición en tapa blanda, con 400 páginas en castellano. El formato de bolsillo permite transportar una lectura extensa sobre corredores y competiciones, y la encuadernación flexible facilita llevarla durante desplazamientos o guardarla con otros libros deportivos.",
+      "texto": "Solo está disponible en tapa blanda, en libro de bolsillo, un formato cómodo para llevar sus 400 páginas en la mochila o el bolso. La edición resulta práctica para leer por tramos, entre entrenamientos o desplazamientos.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 motivos para que te guste el rugby: 38 (Cien x 100), de Fernando Castán, comparte el interés por el deporte, pero Nacidos para correr: La historia de una tribu oculta, un grupo de superatletas y la mayor carrera de la historia (Best Seller | Ficción) se centra en la carrera y en una tribu oculta. Frente a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, también trata un tema deportivo, aunque con otro deporte y otra autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735479",
+        "isbn-9788418735837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f78530fbca0148c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "088b4e199c7f6867",
+  "origen": "meta-web"
 }

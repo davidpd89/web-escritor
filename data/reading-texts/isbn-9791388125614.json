@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en historia local que quieren curiosidades sobre Alicante en formato breve. No encaja con quien busca novela histórica o guía turística al uso, porque el enfoque es recopilatorio y de historia.",
+      "texto": "Encaja con lectores interesados en la historia local y las curiosidades de Alicante. Su ámbito geográfico concreto responde a una búsqueda diferente de la de quien desea adquirir una visión general de la historia nacional o mundial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda es el formato disponible para Curiosidades en Alicante: 1 (Ecu), con 250 páginas en castellano según la edición Tapa blanda · ECU. La editorial es ECU, lo fecha el 2026-10-06 y la editorial la incluye en historia. Con esa extensión permite lectura por entradas y transporte cómodo para consultar en casa, archivo o ruta por la provincia.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de 250 páginas en tapa blanda ofrece un soporte manejable para alternar la lectura en casa con los desplazamientos. También permite marcar pasajes de interés personal y recuperarlos mediante anotaciones o separadores.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, ambos recogen historias locales pero de territorio distinto. Curiosidades en Alicante: 1 (Ecu) se centra en Alicante, mientras el otro recopila episodios de un club; uno es historia local, el otro memoria deportiva.",
+      "texto": "Comparte con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) el interés por la historia vinculada a un lugar concreto. El libro de Pascual Rosser Limiñana se ocupa de curiosidades alicantinas, mientras que el otro título delimita su contenido a documentación municipal de Vitoria.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418735479"
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d617a298dedeec45",
-  "origen": "meta-web"
+  "fuente_hash": "921a3205f0c990af",
+  "origen": "chatgpt-web"
 }

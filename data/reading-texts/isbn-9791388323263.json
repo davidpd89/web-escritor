@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan completar una historia iniciada en otro libro. Su condición de segunda y última parte puede resultar menos adecuada para quienes prefieren comenzar una narración desde su origen.",
+      "texto": "Encaja con lectores de novela histórica que quieran seguir El luchador del palo largo, de Bernardo Ruiz López, como segunda y última parte de su historia. No encaja con quien busque una primera entrega independiente, porque el propio libro se presenta como cierre.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El luchador del palo largo se publica en tapa blanda, con 356 páginas en castellano, bajo el sello Punto Didot. Su cubierta flexible facilita el transporte para quienes alternan la lectura en casa con los desplazamientos habituales. Al tratarse de la segunda y última parte de una novela histórica, el formato físico también permite conservar el desenlace junto al volumen anterior.",
+      "texto": "Está disponible en tapa blanda, un formato cómodo para una novela de 356 páginas que se lee en varias sesiones. Esa extensión permite llevarlo en una bolsa sin el volumen de una edición más pesada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El luchador del palo largo comparte con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja su condición de continuación narrativa. La diferencia es que Bernardo Ruiz López plantea expresamente su novela como el cierre de la historia, mientras que el otro título identifica una segunda entrega centrada en unos náufragos.",
+      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, comparte el marco histórico español, pero El luchador del palo largo se presenta como segunda y última parte. Frente a 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, coincide en la narración extensa, aunque aquí el anclaje es histórico y no una búsqueda de inmortalidad.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467985542"
+        "isbn-9791387643850",
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58b4afd1f0dab686",
-  "origen": "chatgpt-web"
+  "fuente_hash": "15d8dffce1c1e6ff",
+  "origen": "meta-web"
 }

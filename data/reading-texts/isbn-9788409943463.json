@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "FELIZ NAVIDARK: Novela Dark RomCom, de Anny Peterson, encaja con quien busca romance con etiqueta Dark RomCom en castellano. Quien no lea romance o no busque comedia romántica oscura puede dejarlo pasar.",
+      "texto": "FELIZ NAVIDARK: Novela Dark RomCom, de Anny Peterson, encaja con quien busca romance en castellano con toque de humor. Quien no busca una historia de 418 páginas dentro de romance puede buscar otra extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se encuentra en tapa blanda y Kindle y consta de 418 páginas. En tapa blanda el bloque de 418 páginas queda bien como regalo navideño; en Kindle permite llevar la novela entera en el móvil.",
+      "texto": "Está disponible en Tapa blanda y Kindle, con 418 páginas en la edición de Lady Fuxia. La Tapa blanda de FELIZ NAVIDARK: Novela Dark RomCom sirve para regalo y subrayado, el Kindle permite llevar las 418 páginas en el móvil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante de romance con A doce pasos de ti (ROMANTICA), con tono romántico contemporáneo. A diferencia de A Business Proposal nº 10 (Manhwa), FELIZ NAVIDARK: Novela Dark RomCom es novela en prosa de Anny Peterson de 418 páginas, no una serie gráfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918552",
+        "isbn-9791399124552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76257288c2380950",
+  "fuente_hash": "a9b48d2ad83ea3ec",
   "origen": "meta-web"
 }

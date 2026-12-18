@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bug ego vol. 04, de One Kiyoko y SHITARA, encaja con quien sigue Cómic y novela gráfica en formato bunko y series por entregas. No encaja con quien busque prosa sin viñetas o una historia autoconclusiva en un solo tomo.",
+      "texto": "Encaja con lectores de cómic y novela gráfica que ya siguen Bug ego y quieren continuar la serie con One Kiyoko y SHITARA. El título lo identifica como el n.º 04, así que conviene haber leído los volúmenes anteriores para seguir la trama. No encaja con quien busque una historia cerrada que se entienda sin conocer la serie.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "formato_edicion"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda (Bunko), sus 200 páginas se leen y guardan como un tomo de manga al uso. Solo aparece Tapa blanda entre los formatos disponibles, pensado para llevar y coleccionar.",
+      "texto": "Solo existe en tapa blanda (bunko), así que no hay que elegir entre tapa dura, Kindle o audiolibro. El formato bunko de Ivrea recoge las 200 páginas en castellano en un tomo manejable para leer en casa o fuera. La publicación editorial es del 2026-10-22.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a #drcl midnight children, vol.7, comparte la etiqueta de Cómic y novela gráfica y la numeración de volumen, con autoría distinta y trama propia. Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), uno es manga actual de 200 páginas y el otro repasa una revista histórica de Bruguera.",
+      "texto": "Comparte formato de cómic con #drcl midnight children, vol.7, de Sakamoto Shin'ichi, aunque cada serie tiene sus propios autores y personajes. Frente a 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic), de George Orwell, Jean-Christophe Derrien, Rémi Torregrossa, aquí se continúa una serie en curso en lugar de adaptar una obra cerrada.",
       "evidencias": [
         "afines_catalogo",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388495007",
-        "isbn-9788402425171"
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bba752665d5c27d",
+  "fuente_hash": "6139506757ff5706",
   "origen": "meta-web"
 }

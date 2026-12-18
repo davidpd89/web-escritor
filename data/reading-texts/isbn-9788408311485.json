@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sevilla de cerca 5 (Guías De cerca Lonely Planet) se dirige a lectores interesados en los viajes y en consultar una guía sobre Sevilla. Sus 160 páginas en castellano responden a un uso distinto del de una novela o un ensayo histórico extenso.",
+      "texto": "Sirve a quien prepara una escapada a Sevilla y quiere una guía corta y portátil, no a quien busca novela o historia extensa de la ciudad. Sevilla de cerca 5 (Guías De cerca Lonely Planet), de Margot Molina, es de viajes y condensa la información en 160 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 160 páginas publicadas por Geoplaneta. Este formato permite llevar la guía durante una visita a Sevilla y consultar sus páginas en papel, sin depender de un dispositivo de lectura.",
+      "texto": "Está solo en tapa blanda, de Geoplaneta, con 160 páginas pensadas para llevar en mochila y abrir sobre la marcha. Ese formato facilita doblar esquinas, marcar rutas y usarla en la calle sin depender de batería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), que propone planes en Madrid, Sevilla de cerca 5 (Guías De cerca Lonely Planet) se centra en Sevilla como guía de proximidad. Con 33 islas: Un periplo mediterráneo. De Marettimo a Venecia. comparte el sello de viajes, pero aquel recorre islas mediterráneas en lugar de una sola ciudad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388015946",
+        "isbn-9791387873127",
+        "isbn-9791387873103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "039c1b1a05b937ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "84542081bfd174d2",
+  "origen": "meta-web"
 }

@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791387601737",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de romance que busquen una novela extensa de Becka Mack para leer durante varios días. No encaja con quien prefiera relatos breves o historias fuera del romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 600 páginas piden lectura en casa, con el libro apoyado y sin prisa. En Kindle el mismo texto pesa menos en la mochila y permite avanzar por capítulos largos en el transporte o fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 citas y un café (ACTUAL), de Laura Alonso, comparte el terreno del romance contemporáneo, pero Juega Conmigo (VERA) es una novela de 600 páginas de Becka Mack. Quien busque una historia centrada en citas tiene una opción en el libro de Laura Alonso; quien prefiera una novela larga de una sola autora tiene otra en el de Becka Mack.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399120578"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e828c550b5bc75ea",
+  "origen": "meta-web"
+}

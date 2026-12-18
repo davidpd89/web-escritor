@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Charles Wright Prosa - 4 (ESENCIALES), de Charles Wright, encaja con lectores de ensayo en castellano que buscan prosa breve de autor. No encaja tanto con quien quiere narrativa contemporánea de largo recorrido o novela gráfica, porque la editorial lo incluye en ensayo y consta de 176 páginas.",
+      "texto": "Encaja con quien sigue a Charles Wright y busca su prosa reunida en la colección ESENCIALES, con 176 páginas en tapa dura. No encaja con quien espera novela o relato de ficción, porque la editorial la incluye en ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra está en tapa dura. Con 176 páginas, la tapa dura de Vaso Roto Ediciones protege mejor el ejemplar para relectura y referencia, y mantiene el bloque compacto en estantería.",
+      "texto": "Charles Wright Prosa - 4 (ESENCIALES) está disponible en tapa dura, con 176 páginas de Vaso Roto Ediciones. La encuadernación rígida protege mejor el volumen en estantería y en relecturas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y colección con Charles Wright Poesía -3 (ESENCIALES), de Charles Wright, pero aquel recoge poesía y este prosa, dentro de la misma serie ESENCIALES. Frente a Charles Wright- Poesía 1 (Esenciales), de Charles Wright, la diferencia es de género literario: uno es poesía inicial y el otro es el volumen 4 de prosa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387604455",
+        "isbn-9791387604431"
       ]
     }
   ],

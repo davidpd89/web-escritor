@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una monografía breve de 36 páginas sobre Dalbavancina de Reig Jofre para consulta profesional. No encaja con quien busca narrativa o desarrollo personal, porque la obra consta de 36 páginas y la editorial la incluye en ciencia dentro de Manuales y formación.",
+      "texto": "Se dirige a lectores interesados en consultar información científica especializada sobre la dalbavancina. Su carácter monográfico y sus 36 páginas responden a una necesidad de consulta temática, distinta de la lectura recreativa o de la formación científica general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, y editada en grapado por International Marketing & Communication, S.a. (im&c), las 36 páginas de Monografía Dalbavancina se manejan como cuadernillo de consulta rápida. Al figurar Tapa blanda como formato disponible, es la opción para llevar en bata o archivo.",
+      "texto": "La edición en tapa blanda consta de 36 páginas encuadernadas mediante grapado. Su extensión reducida facilita el transporte, la consulta puntual y la conservación junto a otras publicaciones científicas especializadas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea por formato breve y técnico con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, y con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. Monografía Dalbavancina se diferencia por tratar un fármaco concreto y por autoría de Reig Jofre, mientras los otros abordan fiscalidad y gestión empresarial.",
+      "texto": "Comparte con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) su orientación hacia la consulta de materias especializadas. La diferencia reside en el ámbito de estudio: Monografía Dalbavancina pertenece al terreno científico, mientras que la otra publicación aborda la fiscalidad española.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49dc6c8b7cabeb03",
-  "origen": "meta-web"
+  "fuente_hash": "62fe24c9ae1ac5d7",
+  "origen": "chatgpt-web"
 }

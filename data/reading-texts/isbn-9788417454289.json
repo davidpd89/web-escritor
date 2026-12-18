@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788417454289",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de remedios literarios: Cómo curarnos con libros: 98 (El Ojo del Tiempo), de Ella Berthoud y Susan Elderkin, se dirige a lectores interesados en el ensayo sobre libros y su relación con el bienestar. Su planteamiento temático se centra en la lectura como recurso personal. Con 430 páginas, se distancia de quien busca una novela breve o una obra de ficción narrativa.",
+      "texto": "Encaja con lectores que usan los libros como herramienta y buscan un repertorio de lecturas por situaciones. Manual de remedios literarios: Cómo curarnos con libros: 98 (El Ojo del Tiempo), de Ella Berthoud, Susan Elderkin, suma 430 páginas de consulta. Quien espere una novela lineal o un ensayo académico puro no encontrará esa estructura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manual de remedios literarios: Cómo curarnos con libros: 98 (El Ojo del Tiempo) está editado en tapa blanda y tiene 430 páginas en castellano. Su formato físico permite volver a distintos pasajes y mantener el volumen a mano para consultas posteriores. Ediciones Siruela publica esta edición, que también puede incorporarse a una biblioteca dedicada a los libros y la lectura.",
+      "texto": "Circula en Tapa blanda, con 430 páginas. Esa extensión pide un formato que permita marcar páginas y tenerlo a mano. La edición en tapa blanda de Ediciones Siruela facilita la consulta intermitente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Estuche Lo esencial de grafología y Sueños (PRÁCTICA), ambos son prácticos que interpretan la vida interior, pero Manual de remedios literarios: Cómo curarnos con libros: 98 (El Ojo del Tiempo) lo hace desde títulos literarios y no desde escritura o sueños. Con 321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados), comparte formato de curiosidades y consulta, aunque uno mira a la historia y el otro a la biblioterapia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388414114",
+        "isbn-9788408324775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e88b61cffd887cc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ea1dece87292ee20",
+  "origen": "meta-web"
 }

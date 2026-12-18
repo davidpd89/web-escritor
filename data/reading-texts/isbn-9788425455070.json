@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788425455070",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la psicología y en las consecuencias de la violencia vicaria sobre niñas, niños y adolescentes. Por su enfoque en la violencia machista dentro de la pareja, no responde a quien busca desarrollo personal centrado en hábitos o productividad.",
+      "texto": "Encaja con lectores de psicología y manuales y formación que busquen A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología) de Raúl Lizana Zamudio. No encaja con quien espere una novela o una guía general de crianza sin referencia a violencia machista.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Herder Editorial está disponible en tapa blanda y tiene 344 páginas. Este formato permite consultar distintos pasajes durante el estudio de la violencia vicaria y conservar el volumen en una biblioteca de psicología.",
+      "texto": "Solo está en Tapa blanda, con 344 páginas en la edición de Herder Editorial. Ese tamaño permite anotaciones y consulta pausada de un tema exigente.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia, ambos tratan infancia y adolescencia desde lo clínico, pero A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología) aborda violencia vicaria en la pareja. Respecto a Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar), el segundo propone terapia breve, mientras el primero se centra en supervivientes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388501142",
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6895fe308fbdc1c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0b3b0bf4b9b689af",
+  "origen": "meta-web"
 }

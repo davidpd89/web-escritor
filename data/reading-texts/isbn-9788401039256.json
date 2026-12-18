@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El dios y el gwisin (El Hilo del Destino 2) (Éxitos) se dirige a lectores de fantasía que también buscan aventuras y relatos. Con 416 páginas, requiere una lectura de cierta extensión y se aleja de las propuestas centradas exclusivamente en el realismo; el título lo identifica como el n.º 2 de El Hilo del Destino.",
+      "texto": "Encaja con quien sigue sagas de Fantasía con romance y misterio y busca la entrega que el título identifica como el n.º 2 de El Hilo del Destino. No encaja con quien quiere autoconclusivo corto, porque son 416 páginas de Sophie Kim en tapa dura de Plaza & Janés.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El dios y el gwisin (El Hilo del Destino 2) (Éxitos) está disponible en tapa dura, con 416 páginas en castellano. La encuadernación rígida protege el volumen durante su conservación y resulta apropiada para una biblioteca personal o como regalo, aunque añade rigidez frente a una edición flexible.",
+      "texto": "Solo está en Tapa dura, con 416 páginas. Ese formato protege mejor las 416 páginas en relecturas y estantería, frente a un uso más portátil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Casa de tierra y sangre (Ciudad Medialuna 1) (Best Seller | Ficción), que también trata una historia de fantasía con trama amorosa y conflicto sobrenatural. Ambos comparten tema de mundo fantástico y público que sigue sagas largas, mientras El dios y el gwisin (El Hilo del Destino 2) (Éxitos) continúa como segunda entrega y consta de 416 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788466396073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f20a9f10207edb6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "54a3895786cd749e",
+  "origen": "meta-web"
 }

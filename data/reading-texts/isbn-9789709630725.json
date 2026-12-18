@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buscando lo Invisible se dirige a lectores adolescentes que disfrutan de las novelas de misterio y suspense. Su orientación juvenil y sus 164 páginas encajan con quienes prefieren historias de intriga de extensión contenida, frente a quienes buscan novelas policiales extensas destinadas al público adulto.",
+      "texto": "Encaja con lectores juveniles que buscan Misterio y thriller en formato breve, con intriga contenida. No encaja con quien quiere novela extensa para adultos, porque Buscando lo Invisible de Alondra Chavarría tiene 164 páginas y está incluida en narrativa juvenil.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 164 páginas, la edición en tapa blanda de Buscando lo Invisible ofrece una novela juvenil de extensión manejable para llevar en la mochila. La alternativa Kindle permite leer durante los desplazamientos, adaptar el tamaño de letra y retomar la historia desde un dispositivo compatible.",
+      "texto": "Buscando lo Invisible está en Tapa blanda y en Kindle. La tapa blanda de 164 páginas de Minuka Librostudio sirve para préstamo y regalo; en Kindle se lleva entero en el móvil y permite leer a oscuras.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiene el tono juvenil de misterio de Asesinato en el huerto de pepinos (Cozy Mystery Juvenil): Misterios de Flavia de Luce / Mysteries of Flavia de Luce Volume 1, aunque este es un cozy con protagonista investigadora y Buscando lo Invisible de Alondra Chavarría mantiene el misterio en 164 páginas. Con Alis, protones y secretos comparte público juvenil, uno desde la ciencia y otro desde la intriga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388079931",
+        "isbn-9788419599537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1be6aaead2c23fcc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

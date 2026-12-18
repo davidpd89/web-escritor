@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tinderella, de Inés DMiguel, encaja con quien sigue narrativa contemporánea sobre citas, mentiras y búsqueda de lugar propio. Parte de Ella Tacón de Aguja, la hermana mediana que crece invisible entre Marlene y Olivia, en una casa acomodada marcada por el culto a la imagen; quien no quiera una trama de familia, identidad en ruina y sin princesa que rescatar, no lo busca aquí.",
+      "texto": "Tinderella encaja con lectores interesados en las relaciones sentimentales contemporáneas, las rivalidades familiares y la construcción de la identidad bajo la presión social. Se distancia de las preferencias de quienes buscan cuentos de princesas tradicionales o historias centradas exclusivamente en el enamoramiento.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela contemporánea centrada en la identidad personal y las expectativas familiares. El conflicto sentimental se desarrolla en un entorno aristocrático donde la apariencia física, la popularidad y las comparaciones entre hermanas condicionan la posición de la protagonista.",
+      "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 608 páginas aguantan la relectura y el préstamo entre amigas. En Kindle, Tinderella se lleva entero en el móvil y permite retomar la lectura entre citas sin cargar peso.",
+      "texto": "La tapa blanda con solapas ofrece una edición física de 608 páginas, con espacio en las solapas para marcar el punto de lectura. Kindle permite afrontar esa misma novela desde un dispositivo electrónico, ajustar el tamaño de letra y evitar transportar un volumen de considerable extensión.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Inés DMiguel presenta una novela contemporánea protagonizada por Ella Tacón de Aguja, hija mediana de una familia aristocrática. El conflicto parte de su posición secundaria frente a sus hermanas y de la presión familiar relacionada con la belleza, el lujo y la exposición pública, en una historia que incorpora citas y engaños.",
+      "modulo": "lecturas_afines",
+      "texto": "Tinderella y (A)típicas ofrecen alternativas dentro de la narrativa contemporánea con distintas autorías. Mientras Inés DMiguel centra su novela en la identidad y las relaciones de una mujer dentro de su familia aristocrática, (A)típicas es una obra firmada conjuntamente por Laura Távora de la Riva y Paula Domínguez Domínguez.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: repite otro bloque",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "22a70278775e1cca",
-  "origen": "meta-web"
+  "fuente_hash": "d71041c357fb3bc4",
+  "origen": "chatgpt-web"
 }

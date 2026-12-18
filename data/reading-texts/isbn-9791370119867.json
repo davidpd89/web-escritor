@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791370119867",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en el Derecho autonómico español, la organización territorial del Estado y los mecanismos de cooperación institucional. Su tratamiento de la asimetría y la cogobernanza se aleja de una introducción general a la política española o de una crónica de actualidad.",
+      "texto": "Se dirige a estudiantes de Derecho, profesionales jurídicos y lectores interesados en la organización territorial de España. Su atención a las asimetrías autonómicas y los mecanismos de cooperación institucional responde a intereses especializados, alejados de la lectura recreativa o de la actualidad política generalista.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Colex tiene 170 páginas en tapa blanda. Su extensión permite abordar el estudio jurídico en un volumen físico manejable, que puede conservarse para consultar los conceptos de asimetría autonómica, cooperación y cogobernanza.",
+      "texto": "La monografía se presenta en tapa blanda y concentra su estudio jurídico en 170 páginas. El formato físico facilita incorporar anotaciones marginales, señalar argumentos sobre la cooperación autonómica y recuperar pasajes concretos durante el estudio de la organización territorial del Estado.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito del estudio jurídico especializado con Acceso a la justicia e integración digital de las personas mayores (Estudios). Ana Isabel Blanco García aborda la relación entre el acceso a la justicia y la inclusión digital de las personas mayores, mientras José Joaquín Jiménez Vacas centra su análisis en la estructura autonómica y la cooperación institucional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f605916f1b2afc20",
+  "fuente_hash": "7f2834ed935235bf",
   "origen": "chatgpt-web"
 }

@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que combinan el interés por la fantasía con las historias de aventuras. Su presentación como primera parte responde a quienes desean comenzar una historia de mayor recorrido, frente a quienes buscan exclusivamente narrativa realista.",
+      "texto": "Encaja con lectores de fantasía y aventuras que siguen series por entregas y quieren empezar por la Primera Parte. No encaja con quien evita comienzos de saga que dejan tramas abiertas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 236 páginas para quienes prefieren leer en papel y conservar el ejemplar. La versión Kindle permite acceder a esta primera parte desde dispositivos compatibles y ajustar el tamaño de la letra.",
+      "texto": "En tapa blanda, las 236 páginas permiten volver atrás para revisar nombres y lugares de la Primera Parte. En Kindle se lleva entero en el móvil y facilita continuar fuera de casa. Ambas opciones mantienen la edición de Circulo Rojo Editorial.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Abril Abremundos 1 - El bosque susurrador (Montena) en la combinación de fantasía y aventuras. La obra de Mar Benegas incorpora humor y se orienta al público infantil, mientras que la de Pavis Cristina Beiras Moran se presenta como la primera parte de una historia fantástica centrada en el secreto de Lumin.",
+      "texto": "Frente a Las Entrañas del mundo: I Parte - El Secreto de Lúmin, de Pavis Cristina Beiras Morán, es prácticamente la misma obra con variación de portada, útil para comparar ediciones. Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte fantasía con protagonista joven, pero Las entrañas del mundo: Primera Parte: El Secreto de Lumin apuesta por un mundo propio y no por humor urbano.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
         "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791370673598",
         "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2fa6fe58de025b5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fa001e4f9e886ca3",
+  "origen": "meta-web"
 }

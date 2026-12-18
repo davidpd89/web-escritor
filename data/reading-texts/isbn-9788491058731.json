@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las relaciones familiares conflictivas, las diferencias religiosas y los dilemas sobre la culpa. Su extensión de 1112 páginas la distancia de quienes prefieren una novela criminal breve centrada exclusivamente en resolver un asesinato.",
+      "texto": "Los hermanos Karamázov se dirige a lectores interesados en las relaciones familiares conflictivas y las contradicciones morales de los personajes. Sus 1112 páginas y el peso de los enfrentamientos personales lo alejan de quienes buscan una intriga criminal breve centrada exclusivamente en resolver un asesinato.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela familiar de contenido psicológico y moral en la que el crimen intensifica las tensiones entre personajes con convicciones enfrentadas. Las diferencias de temperamento, las creencias religiosas y el resentimiento condicionan las relaciones entre el padre y sus hijos.",
+      "texto": "El conflicto familiar constituye el núcleo de esta novela, que incorpora un crimen y sus consecuencias judiciales. Las diferencias de carácter y convicciones entre los hermanos permiten explorar la violencia, el resentimiento y la religiosidad dentro de una misma familia.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -21,32 +21,34 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La traducción de José Laín Entralgo es uno de los rasgos distintivos de esta edición de Penguin Clásicos. Presenta la novela en castellano, dentro de la colección Vintage, con 1112 páginas reunidas en un volumen de bolsillo.",
+      "texto": "La edición de Los hermanos Karamázov publicada por Penguin Clásicos el 11 de febrero de 2027 incorpora la traducción al castellano de José Laín Entralgo. Reúne 1112 páginas en un único volumen de bolsillo con encuadernación en tapa blanda, de dimensiones reducidas pero considerable grosor debido a su extensión. El ISBN 9788491058731 permite identificar esta edición concreta al compararla con otras traducciones y presentaciones de la novela.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "edicion",
+        "formato_edicion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de bolsillo de 1112 páginas para quienes prefieren consultar y anotar el ejemplar físico. Kindle reduce el peso que supone transportar una novela de esta extensión y permite buscar nombres de personajes. El audiolibro facilita repartir la lectura en sesiones de escucha.",
+      "texto": "La extensión de 1112 páginas condiciona la elección del formato. La tapa blanda permite consultar y marcar pasajes sobre papel, mientras que Kindle evita transportar un volumen tan extenso. El audiolibro ofrece la posibilidad de avanzar durante desplazamientos o actividades que dejan las manos libres.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El doble comparte con esta novela la autoría de Fiódor M. Dostoievski y el interés por los conflictos personales. Su planteamiento gira alrededor del enfrentamiento de un hombre con su doble, mientras que esta obra desarrolla las tensiones psicológicas y morales dentro de una familia marcada por el crimen.",
+      "texto": "El doble comparte con Los hermanos Karamázov la autoría de Fiódor M. Dostoievski, pero concentra su conflicto en el encuentro de un hombre con su propio doble. Los hermanos Karamázov desarrolla, en cambio, una confrontación entre varios miembros de una familia que desemboca en un proceso judicial.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -56,6 +58,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8675fead5da9caa",
+  "fuente_hash": "8d6efcdc358aa9c4",
   "origen": "chatgpt-web"
 }

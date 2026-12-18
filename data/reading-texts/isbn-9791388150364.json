@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público infantil interesado en lecturas relacionadas con la psicología y el tiempo libre. Sus 36 páginas permiten una lectura breve, frente a quienes buscan historias infantiles de mayor extensión.",
+      "texto": "El amigo más fiel, de Belén Pidal Martin, encaja con lectores infantiles que empiezan con libros ilustrados y relatos breves. No encaja con quien busque una novela larga, porque consta de 36 páginas y se publica en tapa dura pensada para los más pequeños.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura resulta práctica para conservar el ejemplar y compartir su lectura en familia. Con 36 páginas, es un volumen breve cuya encuadernación facilita el uso repetido.",
+      "texto": "El amigo más fiel, de Belén Pidal Martin, solo está disponible en tapa dura, en edición en castellano de Editorial Rimpompante. Sus 36 páginas se leen en una sentada y la cubierta rígida resiste el uso repetido y el manejo en casa o en el aula. Para quien busque un libro infantil breve y resistente, este formato cubre esa lectura sin necesidad de buscar otra edición.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 Recetas de tus Pelis Favoritas: 1 (Recetas Animadas) la orientación hacia el ocio infantil. Mientras que el libro de María Mañeru Cámara propone actividades culinarias, El amigo más fiel se sitúa en el ámbito de la psicología y el tiempo libre.",
+      "texto": "Frente a 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta, El amigo más fiel, de Belén Pidal Martin, propone una lectura infantil centrada en un relato, en lugar de en preguntas y respuestas. Quien busque un libro de 36 páginas para los más pequeños encontrará en el libro de Belén Pidal Martin una estructura de cuento, mientras que el otro título se organiza como recopilación de curiosidades.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466244671"
+        "isbn-9791370342135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "537415701cba33e4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fe089737b8096609",
+  "origen": "meta-web"
 }

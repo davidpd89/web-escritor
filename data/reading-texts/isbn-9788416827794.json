@@ -4,27 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la literatura dramática y en conocer varias obras de Henrik Ibsen dentro de un mismo volumen. Sus 192 páginas permiten abordar ambos textos sin recurrir a una recopilación extensa, aunque su naturaleza teatral puede resultar menos adecuada para quienes prefieren la narración novelística.",
+      "texto": "Se dirige a lectores de literatura dramática interesados en conocer distintas obras de Henrik Ibsen dentro de un mismo volumen. Encaja menos con quienes buscan una novela convencional en la que la narración tenga mayor presencia que los diálogos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las dos piezas teatrales en 192 páginas, con una extensión manejable para llevar durante los desplazamientos. El soporte impreso permite marcar intervenciones de los personajes y añadir anotaciones durante el estudio de las obras.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne ambas piezas teatrales en 192 páginas. Su extensión permite abordar cada obra por separado y disponer de los dos textos en un mismo ejemplar para la lectura personal o el trabajo de clase.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Casa de muñecas / Hedda Gabler: Edición con prólogo y notas reúne las mismas obras de Henrik Ibsen y añade material para contextualizar su lectura. Estuche Henrik Ibsen: Teatro I y II (Letras Nórdicas) amplía el recorrido por su producción dramática con ocho obras, frente a las dos de este volumen.",
+      "texto": "Casa de muñecas / Hedda Gabler: Edición con prólogo y notas reúne las mismas piezas teatrales y añade materiales de contextualización. Estuche Henrik Ibsen: Teatro I y II (Letras Nórdicas) amplía la selección hasta ocho dramas del mismo autor, frente a las dos obras de este volumen.",
       "evidencias": [
         "titulo",
         "autores",
@@ -39,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c54c7d2a19146ec",
+  "fuente_hash": "9c2bfc8df615bd55",
   "origen": "chatgpt-web"
 }

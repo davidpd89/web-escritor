@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la fantasía, las aventuras y los inventos dentro de una historia ilustrada mediante viñetas. Quienes buscan experimentos científicos explicados paso a paso encontrarán una obra de ficción, no un manual de actividades.",
+      "texto": "Encaja con quien sigue la serie y quiere La Maga Blue 2. El concurso de inventos, de Mireia Aleu, una historia de 104 páginas con magia y un concurso de inventos en formato de viñetas. No encaja para quien busque una entrega autoconclusiva sin relación con el primer volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 104 páginas de narrativa gráfica infantil. El ejemplar impreso permite consultar las viñetas anteriores, observar los detalles de las ilustraciones y repartir la lectura en varias sesiones.",
+      "texto": "Solo aparece en Tapa blanda, con 104 páginas en la edición de Editorial Eccomi S.l. del 22 de febrero de 2027. Ese formato ligero permite leerlo de una sentada y guardarlo junto al primer volumen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Las gallinas no vuelan: 3 (Verdadero o Falso), otra obra de Mireia Aleu. Mientras este cómic presenta una competición de inventos dentro de una aventura fantástica, el otro título plantea una cuestión relacionada con el vuelo de las gallinas.",
+      "texto": "Comparte autora y colección con La Maga Blue 1., de Mireia Aleu, con la misma extensión de 104 páginas y el mismo tono de aventuras con magia en viñetas. Se diferencia de Las gallinas no vuelan: 3 (Verdadero o Falso), de Mireia Aleu, que cambia de protagonista y propone otro tipo de lectura.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788419889669"
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "440d966fd8d2364a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "df0afb85e476f309",
+  "origen": "meta-web"
 }

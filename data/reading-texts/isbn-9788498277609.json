@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia antigua y, particularmente, en la ciudad de Akhetatón. Su enfoque geográfico e histórico resulta menos adecuado para quienes buscan una introducción general a numerosas civilizaciones.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 284 páginas en un volumen físico destinado a la lectura y la consulta. Permite marcar pasajes, incorporar notas propias y regresar a determinados contenidos históricos durante consultas posteriores.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por las civilizaciones antiguas con Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual), de DK. La guía de Ana Stevens concentra su atención en Akhetatón, mientras que la enciclopedia abarca la evolución histórica y cultural de una civilización completa.",
+      "texto": "Encaja con quien busca una guía de referencia sobre la antigua ciudad de Akhetatón, en Amarna, con interés por historia. Amarna. Guía de la antigua ciudad de Akhetatón, de Ana Stevens, ofrece 284 páginas en tapa blanda centradas en esa ciudad. No encaja con quien espera novela juvenil narrativa, porque su contenido es de guía histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en Tapa blanda, con 284 páginas. Ese formato facilita llevar la guía, subrayar y consultar durante estudio. Al no listar tapa dura, no tiene la resistencia extra de cubierta rígida, y no hay Kindle ni audiolibro recogidos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual), de DK por cubrir una civilización antigua con voluntad de recorrido histórico. Se diferencia de 321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados), de Mathilda Masters, que es miscelánea de curiosidades y no una guía de un solo enclave. Amarna. Guía de la antigua ciudad de Akhetatón, de Ana Stevens, se mantiene como guía localizada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9788408324775",
         "isbn-9780241837610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b6b893b356dea8b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "14334ce93311c30c",
+  "origen": "meta-web"
 }

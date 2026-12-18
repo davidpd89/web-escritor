@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788428377409",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Agraria está orientado a quienes estudian prevención de riesgos laborales en el sector agrario. Su delimitación profesional lo distingue de los manuales sobre energía, agua, química u hostelería, así como de las lecturas de ciencia sin una aplicación sectorial concreta.",
+      "texto": "Encaja con quien cursa el módulo MP1782 en Agraria y busca el manual de Javier Rodrigo Agulló. No encaja con quien quiere novela, ensayo o lectura infantil, porque es un título de Manuales y formación de 154 páginas de Ediciones Paraninfo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Agraria se publica en tapa blanda y consta de 154 páginas. La edición en papel permite subrayar conceptos y consultar apartados durante el estudio de los contenidos básicos de prevención aplicados al ámbito agrario.",
+      "texto": "Solo se ofrece en Tapa blanda, con 154 páginas pensadas para el estudio y la consulta en campo. MP1782. Nivel básico de Prevención de riesgos laborales - Agraria en este formato resulta ligero para transportar y cómodo para anotar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica), mantiene el mismo código MP 1782 y autor, Javier Rodrigo Agulló, pero orientado a Agraria. Frente a MP 1782. Nivel básico de Prevención de riesgos laborales (Química), cambia el ámbito productivo manteniendo la estructura de nivel básico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428377379",
+        "isbn-9788428377355",
+        "isbn-9788428377348",
+        "isbn-9788428377416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b78632a870681a7d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b71b077f74b2fbea",
+  "origen": "meta-web"
 }

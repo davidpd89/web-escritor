@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "50 motivos para tocar la guitarra jazz manouche se dirige a personas interesadas en la guitarra y en esta modalidad musical concreta. Por su enfoque instrumental, no responde a quien busca una historia general del cine o un estudio de las artes visuales.",
+      "texto": "Encaja con quien quiere tocar la guitarra jazz manouche y busca una guía breve de Valentí Moya; la editorial lo incluye en arte y diseño. No encaja con quien busca repertorio de partituras extenso o novela, porque consta de 44 páginas en grapado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física de 50 motivos para tocar la guitarra jazz manouche tiene 44 páginas y se presenta grapada, dentro de la oferta de tapa blanda. Su extensión facilita consultar el volumen durante sesiones de práctica musical sin manejar un libro de gran tamaño.",
+      "texto": "Solo figura en Tapa blanda; con 44 páginas en grapado, la edición de Valentí Moya se maneja junto al instrumento. No hay edición en Kindle ni audiolibro listada para este título.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se emparenta por lo práctico con 30 misiones para ver el mundo con otros ojos: Retos de fotografía con móvil para descubrir, crear y contar historias, de Gustavo Duarte, y con Aprende a dibujar animales en 50 modelos. Guías de dibujo paso a paso, de Niels Roman. El primero trabaja fotografía con móvil, el segundo dibujo por modelos; 50 motivos para tocar la guitarra jazz manouche, de Valentí Moya, aplica la misma lógica de motivos breves a la guitarra.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409910434",
+        "isbn-9788410650640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e88982657fbc7341",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ecc76ec1bcb4b4ec",
+  "origen": "meta-web"
 }

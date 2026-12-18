@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en la relación entre los tratamientos inmunomoduladores y las infecciones. Su especialización temática lo aleja de las lecturas introductorias sobre salud destinadas al público general.",
+      "texto": "Encaja con personal de laboratorio, farmacia y medicina interesado en inmunomoduladores y su impacto en la infección. No encaja con quien busca una guía divulgativa sobre defensas o tratamientos generales.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,38 +12,38 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura científica centrada en las consecuencias de la inmunomodulación farmacológica sobre los procesos infecciosos. Sus 63 páginas delimitan una materia concreta dentro del estudio de los medicamentos y la respuesta inmunitaria.",
+      "texto": "Propone una lectura técnica centrada en Efecto de los nuevos fármacos inmunomoduladores en la infección. Son 63 páginas editadas por Monsalvez2007, con nueve autores clínicos, incluida en ciencia por la editorial.",
       "evidencias": [
         "titulo",
-        "categorias",
         "numero_paginas",
+        "editorial",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 63 páginas y permite manejar un volumen de extensión reducida. Su formato físico facilita las anotaciones y la consulta durante sesiones de estudio sobre farmacología e infección.",
+      "texto": "Solo está en tapa blanda. Con 63 páginas, se lee de una sentada y sirve como apunte rápido para repasar antes de una guardia.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte equipo de autores y ámbito sanitario con Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I. Mientras este último plantea el estudio mediante casos clínicos, Efecto de los nuevos fármacos inmunomoduladores en la infección concentra su atención en la intervención farmacológica.",
+      "texto": "Bioestadística aplicada al laboratorio clínico comparte buena parte del equipo autoral y el perfil de manual de laboratorio, pero se ocupa de estadística y no de inmunomoduladores. Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I también coincide en autores y en enfoque clínico, aunque trabaja a partir de casos y no sobre fármacos concretos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788410544949",
         "isbn-9788410544765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a36bab2af5f31922",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ed0f2fbc6db17b9a",
+  "origen": "meta-web"
 }

@@ -1,31 +1,39 @@
 {
   "id": "isbn-9791399232141",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa donde todos eran distintos: Por qué las personas que más queremos son tan distintas a nosotros, de Nacor Camps Saldaña, se dirige a lectores interesados en las relaciones familiares, las diferencias entre personas cercanas y la narrativa contemporánea. Puede quedarse fuera de las preferencias de quien busque principalmente suspense, aventuras o una trama de ficción histórica.",
+      "texto": "La casa donde todos eran distintos: Por qué las personas que más queremos son tan distintas a nosotros encaja con lectores interesados en entender diferencias dentro de la familia. No encaja con quien busca ficción pura, porque el tema es la convivencia y la disparidad entre personas cercanas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la edición disponible de La casa donde todos eran distintos: Por qué las personas que más queremos son tan distintas a nosotros, de Nacor Camps Saldaña. Sus 218 páginas ofrecen un volumen físico de extensión moderada, apropiado para quien prefiera leer en papel y conservar el libro en su biblioteca.",
+      "texto": "Está en Tapa blanda con 218 páginas, en edición de Symphonia. Ese acabado facilita subrayar y llevarlo en el bolso, y al ser de 218 páginas se lee en ratos cortos sin depender de dispositivos.",
+      "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa donde cada uno quería a su manera: Por qué a veces queremos mucho a alguien y aun así lo dejamos solo, de Nacor Camps Saldaña, comparte autor y el núcleo de relaciones familiares con La casa donde todos eran distintos. La diferencia está en el foco: uno aborda el querer a su manera, el otro por qué los que más queremos son tan distintos a nosotros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399232196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59f6e4ee6a6a32d4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0b2e94616bb15b21",
+  "origen": "meta-web"
 }

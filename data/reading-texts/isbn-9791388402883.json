@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales de enfermería interesados en la atención de pacientes críticos con shock hipovolémico. La especificidad de su temática lo diferencia de los libros de divulgación sanitaria general destinados a lectores sin intereses formativos en el ámbito asistencial.",
+      "texto": "Encaja con estudiantes y profesionales de enfermería que necesitan pautas para pacientes críticos con shock hipovolémico. No encaja con quien busque divulgación general o narrativa, porque es un texto técnico de 96 páginas incluido en ciencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de carácter técnico y formativo centrada en los cuidados enfermeros ante una situación clínica específica. Sus 96 páginas delimitan el estudio al shock hipovolémico en pacientes críticos, frente al alcance más amplio de un manual general de enfermería.",
+      "texto": "Propone una lectura técnica y directa sobre cuidados de enfermería en pacientes críticos con shock hipovolémico. Por enfoque y extensión, funciona como manual de consulta rápida y no como ensayo o relato.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -21,28 +23,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra el contenido especializado en 96 páginas. Su extensión y encuadernación flexible facilitan el transporte entre sesiones de formación, la incorporación de anotaciones durante el estudio y la consulta posterior de contenidos relacionados con la atención enfermera.",
+      "texto": "Está en Tapa blanda, con 96 páginas fáciles de guardar en el bolsillo de la bata o en la mochila de prácticas. Ese formato permite llevarlo a planta y consultarlo entre turnos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital su orientación hacia la formación especializada. La semejanza se limita al propósito formativo, puesto que este manual aborda los cuidados enfermeros de pacientes críticos y la obra de María José Rivas se ocupa de la transformación digital.",
+      "texto": "A diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que aborda materia de economía y empresa, Cuidados de enfermería en pacientes críticos con shock hipovolémico se centra en salud. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, no comparte tema; uno es sanitario y el otro de gestión y transformación digital.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388334702"
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c692fe508f9f878",
-  "origen": "chatgpt-web"
+  "fuente_hash": "78e66b65a7d7c4a6",
+  "origen": "meta-web"
 }

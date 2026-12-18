@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos interesados en la formación de la personalidad y los recuerdos de las primeras etapas vitales. Su atención a las percepciones y decepciones del personaje lo distancia de las novelas centradas principalmente en la acción exterior.",
+      "texto": "Encaja con lectores de clásicos literarios interesados en la formación de la identidad, los recuerdos infantiles y los cambios emocionales asociados al crecimiento. Su atención a la evolución psicológica del personaje resulta menos afín a quienes prefieren historias dominadas por la acción exterior.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,23 +12,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de formación compuesta por piezas que transforman experiencias autobiográficas en ficción. El interés narrativo reside en cómo cambia la percepción del protagonista conforme madura, con especial atención a sus descubrimientos y contradicciones emocionales.",
+      "texto": "La obra reúne tres novelas de formación: Infancia (1852), Adolescencia (1854) y Juventud (1857). Lev Tolstói transforma experiencias de su propia vida en materia de ficción y examina cómo cambian las percepciones, expectativas y emociones del personaje conforme madura.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Acantilado reúne en un volumen de 512 páginas Infancia (1852), Adolescencia (1854) y Juventud (1857). La edición incorpora la traducción de Selma Ancira y permite leer conjuntamente las distintas etapas de este proyecto novelístico.",
+      "texto": "Editorial Acantilado reúne las tres novelas de formación de Lev Tolstói en un volumen de 512 páginas con traducción de Selma Ancira. Esta edición en castellano, publicada el 11 de noviembre de 2026, presenta en tapa blanda las obras correspondientes a la infancia, la adolescencia y la juventud del personaje.",
       "evidencias": [
         "editorial",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 512 páginas del ciclo novelístico en un único ejemplar de encuadernación flexible. La división en distintas etapas vitales permite distribuir la lectura en sesiones dedicadas a cada periodo del protagonista.",
+      "texto": "La edición en tapa blanda reúne las tres novelas en 512 páginas, con cubiertas flexibles que facilitan su manejo durante sesiones prolongadas de lectura. La división en obras correspondientes a distintas etapas vitales permite distribuir la lectura sin necesidad de abordar todo el volumen de una vez.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -37,21 +42,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anna Karénina (VINTAGE) y La sonata a Kreutzer permiten continuar la lectura de Lev Tolstói con otras obras del mismo autor. Infancia. Adolescencia. Juventud: 404 (El Acantilado) se distingue por reunir sus primeras novelas y trasladar experiencias de su propia formación al terreno de la ficción.",
+      "texto": "Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) comparte autoría con Infancia. Adolescencia. Juventud: 404. Ambas obras permiten acercarse a la narrativa de Lev Tolstói desde conflictos personales diferentes: el adulterio en la primera y la formación emocional durante los primeros años de vida en la segunda.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388015878",
-        "isbn-9788410908376"
+        "isbn-9788491058397",
+        "isbn-9791388015878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b6b1089b60aac86",
+  "fuente_hash": "55af24829c6614db",
   "origen": "chatgpt-web"
 }

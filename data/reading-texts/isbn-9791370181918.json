@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791370181918",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Biblia (Cómic): 1 se dirige a lectores interesados en los contenidos religiosos presentados mediante el lenguaje del cómic. Por su combinación de religión y novela gráfica, se diferencia de las biografías religiosas escritas en prosa y de los estudios doctrinales convencionales.",
+      "texto": "Encaja con niños que se acercan a las historias de la Biblia a través del cómic, con 64 páginas ilustradas para leer acompañado. No encaja con quien busque un texto bíblico completo ni con quien prefiera una lectura sin imágenes.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La Biblia (Cómic): 1 es de tapa blanda y tiene 64 páginas. El formato físico permite recorrer sus páginas de cómic y volver a ellas sin depender de una pantalla; está publicada en castellano por Editorial Verbum, S.l.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para que un niño maneje sus 64 páginas y las lea por entregas. Al ser la única edición de Editorial Verbum, la tapa blanda es la opción para este primer volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Biblia para niños en español: Las historias seleccionadas y más importantes de la Biblia para niños - Relatos coloridos sobre fe, valentía y amor, ideales para leer juntos, de Safari Scribe, por su selección de historias bíblicas para niños. Se diferencia de Los evangelios vistos con humor (Cpl libri), de Enric Quique Arenos Cortes, porque La Biblia (Cómic): 1 cuenta con Leo Valmont y Rafael Izquierdo en formato cómic.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491656357",
+        "isbn-9788368391039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5176473e1258b503",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cd8e4c2957640ed5",
+  "origen": "meta-web"
 }

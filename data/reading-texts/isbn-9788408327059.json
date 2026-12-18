@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan romance con una orientación hacia la fantasía romántica. Eclipse en Shadow City (Matchstories Romántica Fantasy), de Sandra G. J., cuenta con 400 páginas y se presenta dentro de una línea de romántica fantástica; se aleja de las lecturas centradas en el ensayo o la divulgación.",
+      "texto": "Encaja con quien quiere romance con base de fantasía y tono con humor. Eclipse en Shadow City (Matchstories Romántica Fantasy), de Sandra G. J., está incluido por la editorial en romance y consta de 400 páginas de ese cruce de géneros; no encaja con quien busca solo fantasía sin componente romántico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Eclipse en Shadow City (Matchstories Romántica Fantasy) contiene 400 páginas en castellano. Publicada por Esencia, ofrece una lectura física de extensión considerable que puede dividirse en varias sesiones y conservarse en la biblioteca.",
+      "texto": "Eclipse en Shadow City (Matchstories Romántica Fantasy), de Sandra G. J., está en Tapa blanda y Kindle, con 400 páginas en edición de Esencia en castellano. La Tapa blanda conserva las 400 páginas para biblioteca y regalo; el Kindle lleva esas 400 páginas en el móvil para leer sin cargar peso cuando se busca romance.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estantería con Aliada del villano (Romantasy), pues ambos combinan fantasía y comedia romántica. Eclipse en Shadow City (Matchstories Romántica Fantasy) es de Sandra G. J. y presenta 400 páginas en tapa blanda, mientras que Aliada del villano (Romantasy) pertenece a otra autoría y a una serie distinta dentro del mismo cruce.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387739645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23d8aa0ee409a3d9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ea0cc5c4f997fe33",
+  "origen": "meta-web"
 }

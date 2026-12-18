@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Mundial es para listos (EDICIÓN ACTUALIZADA) (Deportes) se dirige a lectores infantiles y juveniles interesados en el fútbol y su competición mundial. La obra de Miguel Gutiérrez, Carlos Marañón y Antonio Pacheco tiene 232 páginas y un enfoque deportivo, por lo que se aparta de las historias de ficción ajenas a este tema.",
+      "texto": "Para lectores que quieren historia y curiosidades de los mundiales de fútbol en formato accesible. El Mundial es para listos (EDICIÓN ACTUALIZADA) (Deportes), de Miguel Gutiérrez, Carlos Marañón, Antonio Pacheco, lo edita Geoplaneta en tiempo libre, infantil, y no encaja con quien busca un manual técnico de entrenamiento.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 232 páginas de esta edición actualizada dedicada al Mundial. Publicada por Geoplaneta en castellano, es una opción física para leer por sesiones, consultar contenidos deportivos y conservar el volumen en una colección de libros sobre fútbol.",
+      "texto": "Está en Tapa blanda y Kindle, con 232 páginas. La Tapa blanda de 232 páginas aguanta el uso de consulta y el regalo; el Kindle permite llevarlo entero y consultarlo en desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con El gran libro de los mundiales de fútbol, que también aborda mundiales de fútbol. El Mundial es para listos (EDICIÓN ACTUALIZADA) (Deportes) es de Miguel Gutiérrez, Carlos Marañón, Antonio Pacheco y cuenta con 232 páginas en edición actualizada, mientras que El gran libro de los mundiales de fútbol reúne otra autoría y otro enfoque dentro del mismo tema.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387709624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1aed601c37d9fca5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "322beae81508d7e7",
+  "origen": "meta-web"
 }

@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia del arte, las biografías de mujeres artistas y su representación mediante el cómic. Su combinación de investigación y reconstrucción biográfica se aleja de lo que busca quien prefiere un manual especializado en técnicas escultóricas.",
+      "texto": "Encaja con lectores de Biografías y memorias e Historia que buscan en Cómic y novela gráfica la vida de Luisa Ignacia Roldán Villavicencio, La Roldana. No encaja con quien busca un tratado académico de escultura sin narrativa visual o sin la doble línea de investigación actual y pasado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda el reconocimiento profesional de una escultora en un entorno dominado por hombres. La investigación doctoral de Maricruz sirve para relacionar la recuperación de la memoria histórica con los obstáculos que afrontó la artista durante su trayectoria.",
-      "evidencias": [
+        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la vida de Luisa Ignacia Roldán Villavicencio, La Roldana, presentada como primera escultora de cámara al servicio de dos monarcas. El relato alterna la tesis que prepara Maricruz en el presente con la trayectoria de una creadora que se abrió camino entre escultores hombres y cuyas piezas parecían tener vida propia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 64 páginas, una extensión que permite completar la lectura en pocas sesiones. La cubierta rígida aporta protección al volumen y facilita su conservación para posteriores consultas o relecturas.",
+      "texto": "Está solo en Tapa dura, con 64 páginas y formato de tapa dura. La encuadernación rígida protege el dibujo y facilita la lectura en mesa y la conservación.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La recuperación de experiencias femeninas del pasado permite establecer una comparación con Diario de Anne Frank (pack con: Diario de Anne Frank | Dónde está Anne Frank) (Best Seller | Ficción). Frente al componente testimonial del diario, Rafael Jimenez y Angel Espinosa reconstruyen la trayectoria de una escultora mediante una investigación incorporada al relato gráfico.",
+      "texto": "Frente a Che / Evita (Reservoir Gráfica) comparte el formato de cómic y novela gráfica centrado en biografía histórica, pero La roldana se centra en una escultora barroca y en una investigadora actual. Con Danubio rojo coincide en cómic histórico de no ficción, y se diferencia en que aquí el foco es artístico y femenino con dos líneas temporales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial",
+        "titulo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788466374217"
+        "isbn-9788419940568",
+        "isbn-9791399175837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aff1bf629685b5ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "86e6717a0dcf12a8",
+  "origen": "meta-web"
 }

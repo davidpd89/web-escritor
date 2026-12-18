@@ -4,50 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan versos sobre el amor, las rutinas laborales y la experiencia del desarraigo. Su lenguaje cotidiano facilita la aproximación al género, aunque su amplitud temática se aleja de una recopilación dedicada exclusivamente a las relaciones sentimentales.",
+      "texto": "No te salves: Edición especial con cantos tintados encaja con lectores de poesía interesados tanto en las relaciones afectivas como en las experiencias cotidianas y sociales. Su estructura de antología se aleja de quienes buscan una biografía narrativa o una historia con argumento continuo.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una antología poética que combina la intimidad amorosa con la observación de la vida diaria y la reflexión política. Los espacios de trabajo, las obligaciones cotidianas y el exilio proporcionan contextos reconocibles para unos versos que alternan el humor con la denuncia social.",
+      "texto": "La lectura propone un recorrido por la producción poética de Mario Benedetti a través de una selección realizada por el propio autor. Los versos relacionan la intimidad sentimental con el trabajo cotidiano, el desarraigo del exilio y las preocupaciones políticas.",
       "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta antología es que la selección de poemas corresponde al propio Mario Benedetti. Alianza Editorial la presenta en una edición especial de 320 páginas en castellano, con encuadernación en tapa dura y cantos tintados.",
+      "texto": "Alianza Editorial presenta esta antología en una edición especial de 320 páginas, encuadernada en tapa dura y con los cantos tintados. La selección de los poemas corresponde al propio Mario Benedetti.",
       "evidencias": [
-        "autores",
         "editorial",
-        "sinopsis_editorial",
-        "titulo",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "formato_edicion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con cantos tintados aporta un acabado físico pensado para la conservación del ejemplar o su entrega como regalo. Las 320 páginas de poesía admiten una lectura discontinua, con pausas entre poemas y relecturas de composiciones concretas.",
+      "texto": "La tapa dura reúne las 320 páginas de la antología en un ejemplar con cantos tintados. Su acabado ornamental aporta un elemento físico para quienes buscan un libro de regalo o un volumen destinado a conservarse y releerse por poemas.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poemas de amor. Antología: Selección y prólogo de Elvira Sastre (Hispánica) comparte la autoría y el interés por la poesía sentimental. La diferencia reside en el criterio de selección: esta antología fue preparada por Mario Benedetti y abarca también el trabajo cotidiano, el exilio y el compromiso político.",
+      "texto": "Poemas de amor. Antología: Selección y prólogo de Elvira Sastre (Hispánica) comparte la autoría de Mario Benedetti, pero delimita su contenido a la temática amorosa y presenta una selección distinta. No te salves: Edición especial con cantos tintados reúne poemas escogidos por el propio autor y abarca también el trabajo, el exilio y el compromiso político.",
       "evidencias": [
         "afines_catalogo",
         "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -57,6 +58,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ef8324aa94f0462",
+  "fuente_hash": "3a4d770d4221f0c6",
   "origen": "chatgpt-web"
 }

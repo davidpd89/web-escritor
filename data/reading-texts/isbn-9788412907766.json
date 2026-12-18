@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resonancia del pájaro, de Luis Baeza Andreu, encaja con lector de poesía que busca libro breve en castellano para leer en una sentada. No encaja con quien quiere novela extensa o ensayo, porque consta de 84 páginas y la editorial lo incluye en poesía.",
+      "texto": "Encaja con lectores que disfrutan de la poesía y de las lecturas breves, porque Resonancia del pájaro, de Luis Baeza Andreu, tiene 84 páginas. Quien busque una novela con argumento continuado o personajes que se desarrollan capítulo a capítulo no encontrará ese tipo de libro aquí.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,22 +14,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 84 páginas de Maclein y Parker, Editorial. Ese volumen ligero resulta práctico para llevar en bolso y para anotar versos, sin necesidad de otra edición.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para un libro de 84 páginas que se puede leer en una sola sesión. También resulta cómodo para releer poemas sueltos y llevarlo en el bolso o en la mochila.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (B)andadas, de David Rejas Plazas, comparte brevedad y etiqueta de poesía, pero Resonancia del pájaro mantiene autoría de Luis Baeza Andreu y título propio. Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el género poético, mientras se diferencia en extensión y en el recorte de 84 páginas frente a una antología de cien piezas.",
+      "texto": "100 poemas para matar el tiempo comparte con Resonancia del pájaro la forma breve del poema y la lectura por fragmentos. (B)andadas, de David Rejas Plazas, también se mueve en la poesía, pero con otra voz autoral, mientras Resonancia del pájaro es obra de Luis Baeza Andreu.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388532122",
@@ -39,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8413ef0795a9bdcc",
+  "fuente_hash": "9cc493696a7e42a8",
   "origen": "meta-web"
 }

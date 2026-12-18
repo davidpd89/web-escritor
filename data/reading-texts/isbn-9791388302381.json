@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de teatro político que disfrutan de la sátira y de las alusiones a personajes públicos reconocibles. Su tratamiento sarcástico de los acontecimientos se distancia de una exposición histórica neutral o de una novela convencional.",
+      "texto": "Encaja con lectores de sátira política en verso que quieran una tragicomedia sobre el frustrado intento de independencia de Cataluña y su Desconexión con España. No encaja con quien busca crónica periodística literal, porque los personajes son reales con camuflaje como Pokimón, Porras o Ronqueras para jugar al quién es quién.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una tragicomedia en verso sobre el intento de independencia de Cataluña, abordado desde una perspectiva satírica. Los personajes remiten a figuras políticas reales mediante nombres alterados, mientras que la música forma parte del planteamiento escénico de la obra.",
+      "texto": "Propone una obra breve de 104 páginas escrita en verso, a ratos hilarante y a ratos poético, con música en casi todos los actos y cierre con el Coro de los esclavos de Verdi. El procés (Teatro Éride) de Gabriel Albendea plantea una tragicomedia sobre el intento de independencia de Cataluña y la Desconexión con España.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 104 páginas en tapa blanda, la obra presenta una extensión reducida para la lectura individual. El soporte impreso también permite marcar los versos y las intervenciones de los personajes durante una lectura dramatizada.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Adolescentes. Antología de obras breves teatrales el formato dramático. Frente a la recopilación de piezas de Varios autores, Gabriel Albendea presenta una tragicomedia en verso centrada en un conflicto político concreto.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en Tapa blanda de Éride Ediciones, con 104 páginas que se leen en una tarde y se llevan fácil al ensayo. El formato blando facilita anotar versos y marcas de música para representación.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con El rey que fue / The King He Was: 276 (Teatro), comparte sátira política sobre figuras reales con camuflaje para jugar al quién es quién. Frente a 1936: 278 (Teatro), que aborda memoria histórica con varias voces, El procés (Teatro Éride) se centra en la intentona referida en su sinopsis y en un registro de tragicomedia.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417481896"
+        "isbn-9788410060715",
+        "isbn-9788410060739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2edf82f105dffdb6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1fccae1cc9d0f29d",
+  "origen": "meta-web"
 }

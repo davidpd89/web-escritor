@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mare Nostrum, de Vicente Blasco Ibáñez, interesa a quien quiere clásicos extensos en castellano de narrativa contemporánea. Quien no lea en tapa blanda de Editorial Balduque S.l. o prefiera lecturas por debajo de 538 páginas tendrá que mirar otros títulos.",
+      "texto": "Mare Nostrum se dirige a lectores que disfrutan de los clásicos de aventuras y buscan una obra extensa de Vicente Blasco Ibáñez. Sus 538 páginas encajan menos con quienes prefieren lecturas breves que puedan terminar en pocas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura únicamente Tapa blanda en formatos disponibles, con 538 páginas en la edición de Editorial Balduque S.l. El volumen exige más sitio en la mochila, pero en tapa blanda sigue siendo más ligero que una edición cartoné equivalente.",
+      "texto": "La tapa blanda permite disponer de Mare Nostrum en papel sin añadir la rigidez de una cubierta dura. Con 538 páginas, es un volumen pensado para distribuir la lectura en distintas sesiones y conservarlo en la biblioteca personal.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El paraíso de las mujeres comparte con Mare Nostrum la autoría de Vicente Blasco Ibáñez y la inclusión en clásicos y narrativa contemporánea; Los enemigos de la mujer, de Vicente Blasco Ibáñez, mantiene la misma autoría y el mismo fondo de catálogo, con un enfoque distinto dentro de los clásicos.",
+      "texto": "El paraíso de las mujeres comparte autoría con Mare Nostrum y permite continuar leyendo a Vicente Blasco Ibáñez. Para quienes buscan cambiar de autor y acercarse a un título centrado expresamente en la exploración submarina, la alternativa es 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
         "isbn-9791399337600",
-        "isbn-9788412882797"
+        "isbn-9789871129492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e8c08875f2b0ac0",
-  "origen": "meta-web"
+  "fuente_hash": "4246d123d1e0090f",
+  "origen": "chatgpt-web"
 }

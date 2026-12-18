@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hotel-casino Starlight: 55 (Ilargia - Narrativa) se dirige a lectores de narrativa contemporánea interesados en obras de cierta extensión. Sus 400 páginas encajan menos con quienes buscan una lectura breve o un texto práctico sobre establecimientos hoteleros.",
+      "texto": "Encaja con quien busca narrativa contemporánea de la mano de William A. Douglass. Con 400 páginas en tapa blanda, pide lector que sostenga novela larga. Quien busque infantil o cómic no encaja.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 400 páginas de la obra en castellano. Es un formato físico que permite distribuir una lectura extensa en varias sesiones, utilizar marcadores y señalar pasajes sin depender de un dispositivo electrónico.",
+      "texto": "El hotel-casino Starlight: 55 (Ilargia - Narrativa) solo está en Tapa blanda en Pamiela Argitaletxea. Con 400 páginas, es un volumen de narrativa contemporánea para lectura continuada sin el peso de la tapa dura. Se lleva en bolsa y se abre cómodo para sesiones largas de William A. Douglass.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con (A)típicas y 10 citas a ciegas (Ficción) dentro de la narrativa contemporánea. El hotel-casino Starlight: 55 (Ilargia - Narrativa) comparte con el segundo la autoría individual, mientras que (A)típicas está firmado conjuntamente por Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "texto": "Se acerca por tono contemporáneo a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, aunque con autoría única frente a coautoría. Con 25 últimos veranos (Memorias), de Stephan Schäfer, comparte la extensión narrativa, pero El hotel-casino Starlight: 55 (Ilargia - Narrativa) es ficción y no memoria personal.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +37,12 @@
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9788408234401"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2de4539ff15d4d06",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

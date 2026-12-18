@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuarto de atrás: 42 (Colección Escolar de / Literatura), de Carmen Martín Gaite, encaja con lectores interesados en la narrativa contemporánea y juvenil. Sus 256 páginas ofrecen una extensión manejable para quienes buscan una obra narrativa; no está clasificada como cómic ni novela gráfica.",
+      "texto": "Encaja con quien lee narrativa contemporánea en edición escolar y busca El cuarto de atrás: 42 (Colección Escolar de / Literatura) de Carmen Martín Gaite. No encaja con quien quiere una guía o un ensayo, porque la obra se incluye en narrativa contemporánea y novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de El cuarto de atrás: 42 (Colección Escolar de / Literatura), de Carmen Martín Gaite. Sus 256 páginas dan lugar a un volumen de extensión moderada, adecuado para llevarlo y leerlo en distintas sesiones; la edición corresponde a Ediciones Siruela.",
+      "texto": "En Tapa blanda, sus 256 páginas facilitan llevarlo a clase y anotar, propio de la Colección Escolar de / Literatura. La edición es Tapa blanda · Ediciones Siruela de Ediciones Siruela, publicada el 2026-09-23, y es el formato disponible para El cuarto de atrás: 42 (Colección Escolar de / Literatura).",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El cuarto de atrás (edición limitada) (Best Seller | Ficción), comparte título y autora con El cuarto de atrás: 42 (Colección Escolar de / Literatura). Se diferencia en que la edición 42 es la versión de 256 páginas en tapa blanda pensada para uso escolar.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "afines_catalogo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788466381819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3593aa28cf5a77b1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "34742a462fe398c7",
+  "origen": "meta-web"
 }

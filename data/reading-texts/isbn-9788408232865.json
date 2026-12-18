@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan escuchando o leyendo cuentos tradicionales, especialmente en sesiones de lectura compartida con adultos. Su estructura de recopilación encaja menos con quienes prefieren una novela protagonizada por los mismos personajes de principio a fin.",
+      "texto": "Encaja con lectores que quieren tener en un solo volumen cuentos como Los tres cerditos, Caperucita roja o Alicia en el País de las Maravillas. Érase una vez (Recopilatorio de cuentos) reúne material de Varios autores en 256 páginas. No encaja con quien busca una sola historia larga o un relato juvenil actual.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 256 páginas de cuentos clásicos y permite repartir la lectura en distintas sesiones. La cubierta rígida resulta práctica para conservar el volumen, consultarlo con frecuencia o regalarlo.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa dura, sus 256 páginas aguantan mejor la lectura repetida y el uso compartido en casa. En Kindle se lleva entero en el móvil y ocupa poco. Ambos formatos están en los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Érase una vez (Recopilatorio de cuentos) comparte con Cuéntame un cuento espeluznante (que me dé un poquito de miedo) la autoría colectiva y el formato de recopilación narrativa. El primero reúne historias tradicionales, mientras que el segundo orienta la lectura hacia relatos que buscan provocar miedo.",
+      "texto": "Frente a Cuéntame un cuento espeluznante (que me dé un poquito de miedo), de Varios autores, que selecciona historias para asustar un poco, Érase una vez (Recopilatorio de cuentos) se mantiene en clásicos conocidos sin ese sesgo de terror. Respecto a Mis primeros cuentos de animales: Cuéntame un cuento (Cuentos y ficción), de Varios autores, que limita el repertorio a animales, este recopilatorio de Yoyo mezcla personajes y tradiciones más variadas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786313075041"
+        "isbn-9786313075041",
+        "isbn-9788428574488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff3038cdf324c132",
-  "origen": "chatgpt-web"
+  "fuente_hash": "618e338e69a2c0f6",
+  "origen": "meta-web"
 }

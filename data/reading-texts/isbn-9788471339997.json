@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788471339997",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LECTURA FÁCIL Y WEB COMPRENSIBLE: Un libro blanco en el marco del nuevo reglamento: 1 (Cuadernos de Lengua Española) se dirige a adultos interesados en la comprensión de textos y contenidos web. Su enfoque de libro blanco vinculado a un reglamento se aleja de la ficción y de las lecturas recreativas.",
+      "texto": "LECTURA FÁCIL Y WEB COMPRENSIBLE: Un libro blanco en el marco del nuevo reglamento: 1 (Cuadernos de Lengua Española), de María Xesús Bello Rivas y Óscar García Muñoz, encaja con profesionales y estudiantes que trabajan con textos claros, accesibilidad o comunicación pública. No encaja con quien busque una novela o una lectura de entretenimiento, porque aborda un marco normativo y criterios de comprensión.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para LECTURA FÁCIL Y WEB COMPRENSIBLE: Un libro blanco en el marco del nuevo reglamento: 1 (Cuadernos de Lengua Española). Sus 246 páginas forman un volumen físico que puede consultarse por apartados y utilizarse como referencia durante el trabajo con textos y contenidos web.",
+      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar y subrayar durante el trabajo o el estudio. Sus 246 páginas permiten llevarlo en la bolsa y volver a los apartados que interesan sin depender de una pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) coincide en ser una obra de consulta para profesionales, aunque trata materia fiscal en lugar de lectura fácil y web comprensible. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital se diferencia por centrarse en la gestión del talento y la transformación digital, mientras el libro de Bello Rivas y García Muñoz aborda cómo hacer comprensibles los textos y las webs.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8fb3cf4ac27635f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "35860c0e2b9735c9",
+  "origen": "meta-web"
 }

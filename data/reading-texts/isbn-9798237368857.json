@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores cristianos que atraviesan cambios personales o desean reconsiderar el sentido de sus decisiones desde la fe. Encaja menos con quienes buscan herramientas de desarrollo personal ajenas a las creencias religiosas.",
+      "texto": "Encaja con lectores que viven etapas de duda, que reinician su camino o que aguardan una señal divina. No encaja con quien busque un estudio teológico académico ni con quien no quiera una lectura desde la fe cristiana, porque el libro acompaña desde reflexiones sobre el sentido de la vida y la propia identidad.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura espiritual organizada en 60 reflexiones sobre la identidad y el sentido de la existencia. Su estructura permite abordar por separado cuestiones personales relacionadas con la incertidumbre, las expectativas incumplidas y la confianza en Dios.",
+      "texto": "¿Para qué estoy aquí? propone una lectura de reflexiones cristianas en 256 páginas sobre el propósito de la vida. A través de 60 reflexiones, el lector recorre un camino de fe, identidad y propósito pensado para momentos de cambio, espera y pérdida.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 256 páginas y permite subrayar fragmentos o añadir anotaciones personales durante la reflexión. Kindle facilita la consulta de los textos en distintos momentos del día desde un lector electrónico o un móvil.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con La oveja negra de la familia, también de Israel Meza. Mientras ese título remite al ámbito familiar, ¿Para qué estoy aquí? amplía el foco hacia la búsqueda de sentido personal, la incertidumbre y la relación entre las decisiones vitales y la fe cristiana.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 256 páginas se prestan a leer una reflexión al día y a volver sobre los pasajes marcados. En Kindle, el mismo contenido se lleva entero en el móvil para leerlo en desplazamientos o en ratos cortos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La oveja negra de la familia, del mismo autor, Israel Meza, este libro se organiza en 60 reflexiones sobre fe, identidad y propósito. Ambos comparten autoría y enfoque cristiano, pero este título se centra en la pregunta por el propósito cuando los planes cambian.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9798237841589"
@@ -42,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "274b7e4ff5e899b1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "20ad2181b3015ff2",
+  "origen": "meta-web"
 }

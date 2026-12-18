@@ -1,26 +1,43 @@
 {
   "id": "isbn-9789709605907",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y profesionales interesados en aplicar la estadística al estudio del medio ambiente y los seres vivos mediante Excel. Su orientación técnica se aleja de la divulgación científica destinada a lectores que buscan explicaciones generales sobre la naturaleza.",
+      "texto": "Está dirigido a estudiantes y profesionales de las ciencias ambientales y de la vida que necesitan aplicar herramientas estadísticas mediante Excel. Su enfoque computacional encaja menos con quienes buscan divulgación científica general o una lectura exclusivamente teórica sobre estadística.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 201 páginas. El soporte impreso permite consultar contenidos estadísticos mientras se trabaja con Excel en el ordenador, sin ocupar espacio en la pantalla.",
+      "texto": "Editorial Ameaia publica este manual en tapa blanda, con 201 páginas en castellano. La cubierta flexible facilita su transporte entre el aula y el lugar de trabajo, mientras que el soporte impreso permite consultar el contenido junto al ordenador durante el uso de Excel.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa hacia el uso de herramientas digitales con (ADGD349PO) Programa avanzado en transformación digital y (ADGD352PO) Transformación digital de la empresa. Frente al enfoque general o empresarial de esos títulos, el libro de estadística se concentra en el tratamiento computacional aplicado a las ciencias ambientales y de la vida mediante Excel.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfa01137f0c5f5e0",
+  "fuente_hash": "8a1d81ebb700e0cf",
   "origen": "chatgpt-web"
 }

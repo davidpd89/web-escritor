@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788467983258",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic europeo que buscan una obra firmada por tres autores, DORISON, CRISTAU y SERVAIN, en castellano. No encaja con quien busca una novela sin imágenes, porque la edición es un cómic de 172 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La única opción recogida es la tapa dura de Norma Editorial. Con 172 páginas, protege las páginas ilustradas y se presta a la lectura pausada en casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alice desde el espacio núm. 01: 1 también pertenece al cómic del catálogo, pero es obra de Kiko Urino y no comparte los autores de Ulises y cyrano (Comic europeo). Bakuman. Edición coleccionista 01: 1 se aparta más, porque es de Tsugumi Ohba y Takeshi Obata y sigue otra tradición de cómic.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387885755",
+        "isbn-9788467982732"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f6a744cc3fc3c9da",
+  "origen": "meta-web"
+}

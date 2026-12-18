@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La edad dorada se dirige a lectores de novela histórica y narrativa contemporánea que buscan una lectura extensa. La obra de Jane Smiley tiene 560 páginas, por lo que se aleja del formato de novela breve y de los textos de consulta práctica.",
+      "texto": "Encaja con lectores de novela histórica que buscan una lectura larga de Jane Smiley, con 560 páginas para varios días. Quien prefiera relatos breves o narrativa contemporánea ligera puede sentir que La edad dorada le exige más tiempo y paciencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edad dorada se presenta en tapa blanda, con 560 páginas en castellano. Por su extensión, esta edición de Narrativa permite mantener la lectura completa en un volumen físico, aunque requiere más espacio que un libro breve.",
+      "texto": "En tapa blanda, las 560 páginas de La edad dorada se manejan mejor en casa o en lecturas pausadas. En Kindle, el texto de Jane Smiley se transporta entero en el móvil y evita cargar con un volumen grueso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1898-El padre ausente, que también mira al pasado desde un episodio concreto, La edad dorada ofrece una extensión mayor, con 560 páginas de Jane Smiley. Frente a 257: Camino a la Inmortalidad, su planteamiento se mantiene en la novela histórica sin derivar hacia otros registros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34cf6ff6835fe13f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "849ea0ac8f6ff38b",
+  "origen": "meta-web"
 }

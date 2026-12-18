@@ -4,43 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de la música clásica y su influencia en las costumbres contemporáneas. Encaja menos con quienes buscan aprender técnica instrumental, pues su enfoque relaciona las composiciones musicales con experiencias cotidianas y acontecimientos históricos.",
+      "texto": "Encaja con quien nota clásica en anuncios, cine o bodas y quiere saber cómo llegó hasta ahí. No encaja con quien busca método de solfeo o partituras, porque son 152 páginas de ensayo divulgativo con historias y usos cotidianos.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina cómo la música clásica pasó de las salas de conciertos a espacios cotidianos como la publicidad, el cine y las celebraciones. Sitúa el origen del concierto público en Londres en 1672 y combina la evolución histórica de la escucha musical con anécdotas sobre compositores y espectadores.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 152 páginas de divulgación musical. Su extensión permite alternar la lectura de los episodios históricos con la escucha de las composiciones mencionadas, sin necesidad de transportar un volumen de gran tamaño.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la música con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos), de Richard Wagner y Miguel Ángel González Barrio. Mientras este último aborda la reflexión creativa y musical, Luis Ángel de Benito estudia la incorporación de las composiciones clásicas a la cultura cotidiana.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la presencia de la clásica en la vida diaria, de Vivaldi a Beethoven, y el nacimiento del concierto público en Londres en 1672 con John Banister. Lo aborda Luis Ángel de Benito con humor y erudición, con anécdotas como un Chopin en la Polonia ocupada o la reacción de oyentes ante Liszt.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 152 páginas se leen de una sentada y se prestan bien como lectura de divulgación. Es el único de los formatos disponibles y mantiene el texto de Editorial Cántico con el mismo contenido que llevaría en digital.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1966. El año del nacimiento del rock / 1966. The Year Rock Was Born, de Alberto Blanco, comparte el interés por el contexto histórico de la música, pero La banda sonora de nuestras vidas: Cómo y por qué la música clásica se coló en lo que somos mira a la clásica en la cultura popular. Frente a A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos), de Richard Wagner, Miguel Ángel González Barrio, ambos son ensayo sobre música, aunque Luis Ángel de Benito escribe desde la divulgación cercana.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9786073842242",
         "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "551f35bdc3b03f88",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3d24b3834634c3ff",
+  "origen": "meta-web"
 }

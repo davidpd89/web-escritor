@@ -1,26 +1,40 @@
 {
   "id": "isbn-9789878757087",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en los productos lácteos, especialmente en la mozzarella elaborada con leche de búfala. Su temática especializada se aleja de los libros dedicados a la cocina doméstica general.",
+      "texto": "Encaja con quien produce mozzarella de búfala y otros lácteos y busca base técnica desde la experiencia en Sudamérica, como plantea Mozzarella de Búfala y otros productos lácteos: Más de 30 años de experiencia en Sudamérica de Angelo Citro, Vincenzo Citro, Stefano Citro y Marco Citro. No encaja con quien quiere recetario casero rápido, porque la obra se encuadra en manuales y formación y parte de ciencia aplicada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 306 páginas de la edición impresa y realizar anotaciones directamente sobre el papel. Kindle facilita llevar el contenido en un dispositivo electrónico y consultarlo sin transportar el ejemplar físico.",
+      "texto": "Está en tapa blanda y Kindle, con 306 páginas. En tapa blanda queda como manual de obrador para consultar en planta; en Kindle se lleva entero en el móvil para revisar procesos fuera del taller.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte objetivo formativo con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, aunque Mozzarella de Búfala y otros productos lácteos: Más de 30 años de experiencia en Sudamérica trata tecnología quesera y no gestión empresarial. Frente a (ADGD352PO) Transformación digital de la empresa la diferencia es de materia y público: aquí el lector es productor lácteo y no gestor digital.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6bbf820a23711e1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "14f340df3b90379e",
+  "origen": "meta-web"
 }

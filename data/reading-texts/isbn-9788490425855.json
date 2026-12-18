@@ -1,29 +1,39 @@
 {
   "id": "isbn-9788490425855",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Opiniones cruzadas para la optimización presente y futura del Campus Universitario de Tafira: 1 se dirige a lectores interesados en el diseño y la mejora de espacios universitarios. Su atención a un campus concreto lo distancia de los libros generales de divulgación científica o de historia del arte.",
+      "texto": "Encaja con quien se interesa por el Campus Universitario de Tafira y por su optimización presente y futura. No es una lectura general de ocio: lo firman Vicente Ángel Mirallave Izquierdo y Flora Pescador Monagas y lo edita Universidad de las Palmas de Gran Canaria.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 108 páginas y está publicada por Universidad de las Palmas de Gran Canaria. Su extensión permite manejar el volumen como material de consulta sobre el Campus Universitario de Tafira, con una encuadernación física que facilita señalar y revisar pasajes.",
+      "texto": "La opción disponible es la tapa blanda, en una edición de 108 páginas. Es un volumen manejable para consulta y traslado; no figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se diferencia de 77 preguntas sobre el espacio arquitectónico, de Andrea Deplazes, porque este libro se centra en un campus concreto, el Campus Universitario de Tafira. También se aparta de Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más, de Irina MONTES Montes de Oca, orientado según su título al diseño de interiores.",
+      "evidencias": [
         "titulo",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236518",
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc050577437f1901",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e5b35da4f180db6a",
+  "origen": "meta-web"
 }

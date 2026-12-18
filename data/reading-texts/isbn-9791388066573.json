@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Isabel Toledo Gómez, Juan Martín García y quiere poesía y relatos en castellano. No encaja con quien busca novela histórica larga, porque Donde el alma se asoma consta de 116 páginas y se ubica en Poesía, Relatos.",
+      "texto": "Encaja con lectores que alternan la poesía y los relatos breves y prefieren una lectura que pueda repartirse en distintas sesiones. Sus 116 páginas reúnen una propuesta literaria firmada por Isabel Toledo Gómez y Juan Martín García, alejada del formato de novela extensa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 116 páginas de Liber Factory. La tapa blanda sirve para regalo y lectura pausada; el Kindle permite llevar las 116 páginas en el móvil y buscar versos.",
+      "texto": "La tapa blanda reúne 116 páginas y permite volver a los poemas o relatos mediante anotaciones y marcas físicas. La edición Kindle facilita la lectura en dispositivos electrónicos y el ajuste del tamaño de letra según las preferencias del lector.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Antología Mundial de poesía y narrativa: 2026 en la combinación de expresión poética y narrativa. Donde el alma se asoma está firmado por Isabel Toledo Gómez y Juan Martín García, mientras que la obra de Leo Zelada se presenta como una antología de alcance mundial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399134087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "04fbe14a496cc5a4",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

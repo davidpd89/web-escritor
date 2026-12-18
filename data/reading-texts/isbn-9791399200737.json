@@ -4,46 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca texto teatral breve en castellano de 180 páginas, con encuadre en arte y diseño y Teatro. No encaja si se busca novela o ensayo histórico, porque la edición de Ediciones Ocho y Medio SL se presenta como grapado de teatro.",
+      "texto": "Encaja con lectores interesados en el teatro contemporáneo y en los textos pensados para la escena. No encaja con quien busque una novela o un ensayo, porque Grietas inacabadas, de Noé Denia, es una obra teatral de 180 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en grapado de Ediciones Ocho y Medio SL con 180 páginas se abre plana para lectura en atril y marcado de acotaciones. En tapa blanda resulta ligera para llevar a ensayo y conserva la maquetación de la edición de 2026-10-21.",
+      "texto": "La edición en grapado de Grietas inacabadas, de Noé Denia, se abre con facilidad y se sostiene con una mano, algo práctico para marcar réplicas y pasar páginas durante un ensayo. Sus 180 páginas en castellano dan para una lectura completa sin un volumen pesado, y el formato en tapa blanda resulta cómodo para llevarlo a clase, a la sala o a una lectura en grupo. Quien prefiera conservar el texto como material de trabajo teatral tiene aquí una edición manejable, publicada por Ediciones Ocho y Medio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
         "fecha_publicacion",
-        "formato_edicion"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 1936: 278 (Teatro), ambos son teatro en castellano en grapado y obra breve para escena, y Grietas inacabadas se distingue por su encuadre en arte y diseño. Frente a 25 de noviembre o el comportamiento de las Mariposas, comparte tono dramático y formato de obra corta, y se diferencia en autoría y enfoque temático dentro del teatro contemporáneo.",
+      "texto": "Frente a 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany, Juan Mayorga, comparte la escritura para la escena y la forma teatral. Se diferencia en la autoría, porque Grietas inacabadas es de un solo autor, Noé Denia, y en su extensión de 180 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo",
-        "categorias",
-        "formato_edicion",
-        "idioma",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788410060739",
-        "isbn-9791388282782"
+        "isbn-9788410060739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e66c6c1b3d5ff1de",
+  "fuente_hash": "f5e153bc7a7c565a",
   "origen": "meta-web"
 }

@@ -4,45 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela negra que disfrutan de las investigaciones criminales protagonizadas por personajes veteranos. La importancia del duelo, la amistad y la pérdida de propósito lo aleja de los relatos policiales centrados exclusivamente en la acción.",
+      "texto": "Encaja con lectores de Misterio y thriller que quieren acompañar a Ramón Pinarón, juez retirado, y a Eugenio Sarmiental, brigada de la Guardia Civil, tras dejar el servicio. No encaja con quien busca poemario breve o con quien evita historias con soledad, duelo y casos del pasado.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela negra en la que la resolución de delitos pendientes convive con los conflictos personales de los investigadores. La pesquisa se desarrolla al margen de los procedimientos oficiales y combina el misterio criminal con el humor ácido y las consecuencias emocionales de la jubilación.",
+      "texto": "Propone una novela negra de 414 páginas donde dos veteranos afrontan tres asuntos pendientes: atracos, un asesinato sin nombre y un alijo. El libro de Guillermo J. Malo sitúa la acción en una provincia, con amistad como apoyo y una investigación al margen de lo oficial.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 414 páginas en castellano, una extensión que permite distribuir la novela en varias sesiones. El soporte físico facilita volver a los pasajes donde aparecen pistas relacionadas con los distintos delitos y recuperar detalles de la investigación.",
+      "texto": "Consta en Tapa blanda, edición de Editorial Loto Azul. Sus 414 páginas en tapa blanda dan cuerpo para lectura prolongada y se guardan bien en estantería, sin edición en tapa dura o digital listada.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 días hasta Navidad el componente de intriga propio del thriller. La diferencia está en el planteamiento: mientras aquel adopta una propuesta de suspense vinculada al adviento, esta novela negra combina investigaciones criminales pendientes con la recuperación del propósito vital de sus protagonistas.",
+      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, Al colgar la toga: 240 (Narrativa) de Guillermo J. Malo comparte el molde de thriller, pero desde el retiro de juez y guardia civil. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo coincide en narrativa en castellano de Loto Azul, aunque este propone tres casos pendientes con amistad como apoyo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ],
       "enlaces": [
+        "isbn-9791388058615",
         "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d10c6c441809e80",
-  "origen": "chatgpt-web"
+  "fuente_hash": "081b7950242add60",
+  "origen": "meta-web"
 }

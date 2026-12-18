@@ -4,50 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de historieta clásica española, aventuras y personajes de larga trayectoria editorial. Tiene especial interés para quienes siguen la obra de Manuel Gago y prefieren las ediciones recopilatorias en papel; su planteamiento no corresponde a una novela juvenil convencional.",
+      "texto": "Encaja con lectores de aventuras y de cómic y novela gráfica interesados en El guerrero del antifaz y en su reedición histórica. No encaja con quien busque una novela en prosa o una entrega autoconclusiva sin contexto de serie.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "formato_edicion"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la recuperación de una historieta clásica con la continuación de una historia que quedó interrumpida. El volumen reúne las últimas entregas realizadas por Manuel Gago y añade El eterno cautivo, una continuación de 32 páginas escrita por Eduardo de Salazar y dibujada por Norberto Fernández.",
+      "texto": "Propone una lectura que recopila las últimas entregas de Las Nuevas Aventuras del Guerrero del Antifaz iniciadas en 1978 y la continuación hasta el episodio 110, La tragedia, de febrero de 1981. Incluye 32 páginas nuevas, El eterno cautivo, con guion de Eduardo de Salazar y dibujo de Norberto Fernández, tras el fallecimiento de Manuel Gago el 29 de diciembre de 1980.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 208 páginas en una edición física de encuadernación rígida. Es la única modalidad comercializada para este volumen, por lo que la elección se centra en disponer de la recopilación impresa.",
+      "texto": "En tapa dura, con 208 páginas de Plan B Publicaciones, el volumen reúne material de kiosco y continuación en un tomo resistente. Ese formato conserva mejor las 208 páginas para relectura y para tener juntas las entregas inconclusas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "edicion"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El guerrero del antifaz: Edición 80º aniversario vol. 04 comparte el personaje y la autoría de Manuel Gago, por lo que permite comparar dos recopilaciones vinculadas a la misma creación. Este volumen incorpora además El eterno cautivo, la continuación realizada por Eduardo de Salazar y Norberto Fernández.",
+      "texto": "Frente a El guerrero del antifaz Vol 10, de Manuel Gago, que es la entrega inmediatamente anterior, este Vol 11 recoge el final interrumpido y añade material nuevo de 32 páginas. Respecto a El guerrero del antifaz: Edición 80º aniversario vol 04, de Manuel Gago, ambos comparten personaje y origen, pero aquí se combina el fondo de kiosco con la continuación El eterno cautivo de Norberto Fernández.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9791388074141",
         "isbn-9791388441073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12c27863ec0087b5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cfce098dbe7630d7",
+  "origen": "meta-web"
 }

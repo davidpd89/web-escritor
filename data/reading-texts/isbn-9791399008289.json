@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791399008289",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Se dirige a lectores de poesía que prefieren volúmenes de extensión reducida y lecturas que pueden distribuirse en sesiones breves. Sus 48 páginas responden a un tipo de lectura distinto del que busca quien prefiere novelas extensas con una trama continuada.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda y sus 48 páginas configuran un volumen ligero y fácil de transportar. Su extensión permite llevarlo durante los desplazamientos cotidianos y retomarlo en distintos momentos del día.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mitos griegos que nos habitan permite continuar la lectura de Pedro José Grande Sánchez desde un título vinculado expresamente a la mitología. Por su parte, 100 poemas para matar el tiempo comparte el género poético con El peso y la intemperie (POESIA), aunque pertenece a otro autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399008234",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "12ed5a56054f30ea",
+  "origen": "chatgpt-web"
+}

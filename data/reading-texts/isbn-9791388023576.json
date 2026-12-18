@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige principalmente a lectores adultos interesados en la perfumería y su relación con la cultura del diseño. Su atención a una fragancia concreta responde a intereses distintos de los de quienes buscan manuales de elaboración de perfumes o técnicas de creación artística.",
+      "texto": "Encaja con quien sigue la moda y el diseño y quiere conocer la historia de un referente de estilo en un volumen breve de 144 páginas. No encaja con quien busca una novela o un manual práctico, porque el libro de Chiara Pasqualetti Johnson se centra en un referente de estilo.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 144 páginas en castellano y encuadernación en tapa dura, constituye un volumen de extensión moderada. La cubierta rígida facilita su conservación en una biblioteca dedicada a la moda y el diseño, especialmente si se adquiere como regalo o para consultas ocasionales.",
+      "texto": "En tapa dura, sus 144 páginas se conservan bien en la estantería y se hojean con comodidad como volumen de consulta sobre diseño. Es el único formato disponible, así que la decisión es llevar este ejemplar o elegir otro título de la misma colección.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "titulo",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hermès Birkin (REFERENTES DE ESTILO) aborda otro referente de la moda bajo la autoría de Chiara Pasqualetti Johnson, aunque su objeto de atención es un bolso en lugar de una fragancia. Acuarela Silvestre: Motivos naturales paso a paso comparte el interés por la estética, pero presenta una orientación práctica hacia la creación artística.",
+      "texto": "Hermès Birkin (REFERENTES DE ESTILO) comparte autora y colección con este volumen, y también dedica 144 páginas en tapa dura a un referente de estilo. La diferencia está en el objeto tratado: uno se centra en un bolso y este volumen en un perfume.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023569",
-        "isbn-9788425236679"
+        "isbn-9791388023569"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bebf40de4290a03b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1bd3de350124be20",
+  "origen": "meta-web"
 }

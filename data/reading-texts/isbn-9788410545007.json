@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios y estudiantes de ciencias de la salud interesados en la autoinmunidad y sus mecanismos. Su orientación clínica lo distancia de las lecturas divulgativas destinadas al público general.",
+      "texto": "Encaja con personal de laboratorio y clínicos que quieren entender mecanismos, fisiopatología y autoanticuerpos de la autoinmunidad en la práctica diaria. No encaja con quien busca memorias personales o ensayo divulgativo sin base biomédica, porque el título apunta a procesos inmunológicos y su aplicación clínica.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una lectura de formación sanitaria centrada en los procesos autoinmunes y su relación con la práctica clínica. Combina el interés por los mecanismos fisiopatológicos con el estudio de los autoanticuerpos.",
+      "texto": "Propone una lectura de manual, de 54 páginas, sobre Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica. La editorial la incluye en ciencia y se presenta en Tapa blanda · Monsalvez2007 S.l., enfoque orientado a consulta rápida.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 54 páginas, una extensión manejable para consultas durante el estudio. El soporte impreso permite subrayar conceptos y añadir anotaciones junto al texto.",
+      "texto": "Figura únicamente en Tapa blanda, con 54 páginas. Ese formato permite subrayar esquemas de fisiopatología y llevarlo entre consultas, sin necesidad de versión digital o sonora.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -28,20 +30,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte orientación sanitaria y parte del equipo de autores con Genética clínica del cáncer hereditario y Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico. Frente al interés de estos títulos por la genética oncológica y el diagnóstico hematológico, este manual se concentra en los procesos autoinmunes.",
+      "texto": "Respecto a Disruptores endocrinos comparte autores como Moisés Ruiz Mendieta y Alicia Hita Ruiz y la mirada de laboratorio, pero aquel trata disruptores y este autoinmunidad. Frente a Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico coincide en diagnóstico desde el laboratorio clínico, pero aquel se centra en neoplasias mieloproliferativas y este en autoanticuerpos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410544956",
+        "isbn-9788410544970",
         "isbn-9788410544925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33959692ddd3bbd0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "31616907dae62798",
+  "origen": "meta-web"
 }

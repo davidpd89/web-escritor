@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La víspera (Hispánica), de Manuel Jabois, se dirige a lectores de narrativa contemporánea, con una clasificación editorial que también la vincula a familia y crianza. Sus 208 páginas ofrecen una extensión contenida. No corresponde a una búsqueda centrada en fantasía épica o aventuras históricas.",
+      "texto": "La víspera (Hispánica), de Manuel Jabois, encaja con lectores de narrativa contemporánea que buscan una novela breve en castellano. No encaja con quien busque un manual o un libro de familia y crianza con pautas prácticas, porque la editorial la sitúa en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La víspera (Hispánica) se presenta en tapa blanda, con 208 páginas en castellano. La edición de Alfaguara reúne la obra en un volumen físico de extensión moderada, adecuado para transportarlo en una bolsa o mochila. La cubierta flexible permite manejarlo durante la lectura sin el peso añadido de una encuadernación rígida.",
+      "texto": "La edición disponible es en tapa blanda, de 208 páginas, un formato ligero para leer en casa o fuera de ella. Su extensión permite terminarla en pocas sesiones sin que resulte un volumen pesado de transportar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, La víspera (Hispánica) es una novela de un solo autor, Manuel Jabois, y no una obra firmada a cuatro manos. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, se distingue por presentarse como narrativa contemporánea y no como memorias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43b06ec1b77200a2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ab816d0f1ad0025c",
+  "origen": "meta-web"
 }

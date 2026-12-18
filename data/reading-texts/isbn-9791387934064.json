@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791387934064",
+  "familia": "practico",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos interesados en el café, del grano a la elaboración, según anuncia el título de James Hoffmann. No es una novela ni un recetario general de cocina, y sus 288 páginas piden lectura por partes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa dura, un formato pensado para consultar sus 288 páginas y dejarlo en la cocina o en una estantería. Para regalo, ese acabado se presenta mejor que una edición flexible.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El parecido más directo es Atlas mundial del café: Exploración, comprensión y disfrute del café, del grano a la preparación (BEBIDAS), también de James Hoffmann. Frente a Atlas Mundial Del Vino (NATURART), de Hugh Johnson, cambia la bebida: café aquí, vino allí.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419043559",
+        "isbn-9788418075933"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "69384167ad8cc50f",
+  "origen": "meta-web"
+}

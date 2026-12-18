@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que muestran curiosidad por las granjas y la vida en el campo. Su extensión de 10 páginas y su construcción en cartón responden a una etapa de iniciación lectora, no a la búsqueda de explicaciones sobre actividades agrícolas o ganaderas.",
+      "texto": "Osito Tito. Un día en la granja de Benji Davies encaja con lectores de primera infancia que manejan libro de cartón y disfrutan de la granja; no encaja con quien busca una historia larga por capítulos. Sus 10 páginas plantean una lectura breve y manipulable.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "edicion",
         "categorias"
@@ -14,36 +15,42 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La temática de la granja permite acompañar la lectura con preguntas sencillas sobre la vida rural. El niño puede participar pasando las páginas de cartón y relacionando el entorno del libro con sus propias experiencias.",
+      "texto": "Se utiliza pasando y señalando las páginas de cartón resistente de Osito Tito. Un día en la granja. Con 10 páginas, permite nombrar animales y acciones de la granja y cerrar el libro sin romperlo.",
       "evidencias": [
         "titulo",
-        "edicion"
+        "numero_paginas",
+        "edicion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de esta edición corresponde a un libro de cartón pensado para el manejo físico. Su extensión de 10 páginas favorece las lecturas compartidas breves y la manipulación repetida por parte de los pequeños.",
+      "texto": "Osito Tito. Un día en la granja solo está en Tapa dura como libro de cartón de Timun Mas Infantil con 10 páginas. Ese cartón resiste tirones y mordidas de primera infancia y ocupa poco en la mochila para llevarlo a la granja.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Osito Tito. Bomberos al rescate comparte protagonista y autor con este libro de Benji Davies. Mientras la granja proporciona un entorno rural, el otro título introduce una temática relacionada con los servicios de emergencia y las tareas de rescate.",
+      "texto": "Comparado con El gran libro de los colores de Osito Tito, de Benji Davies, comparte protagonista y autoría de Benji Davies, pero cambia la granja por los colores y el formato grande. Frente a Osito Tito. Bomberos al rescate, de Benji Davies, mantiene el cartón de Osito Tito y varía el oficio y el escenario.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788408318163",
         "isbn-9788408128342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf99da9f8b40ccbc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d35f543b4ed4b48b",
+  "origen": "meta-web"
 }

@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788490447789",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la investigación musical, el patrimonio religioso y los temas presentes en los villancicos. Su carácter especializado lo diferencia de los cancioneros destinados a la interpretación musical y de las recopilaciones infantiles de canciones.",
+      "texto": "El universo temático de los villancicos de la Catedral de Toledo: 22 (INVESTIGACIÓN Y PATRIMONIO MUSICAL), de R. Javier Moreno Abad, encaja con quien investiga o estudia el patrimonio musical y los villancicos de la Catedral de Toledo. No encaja con quien busque una novela, un repertorio para cantar o una introducción general a la música.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estudio se publica en tapa blanda y reúne 268 páginas en castellano. El ejemplar físico permite marcar los pasajes dedicados a cuestiones temáticas concretas y recuperarlos durante una consulta posterior sobre el patrimonio musical.",
+      "texto": "La única versión indicada es la de tapa blanda, publicada por la universidad manchega. Sus 268 páginas permiten consultarlo por partes y tenerlo cerca mientras se estudia el repertorio toledano.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "77 preguntas sobre el espacio arquitectónico, de Andrea Deplazes, comparte el carácter de estudio especializado, pero se centra en el espacio arquitectónico y no en el patrimonio musical. ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), de Marísa García Vergara, David Mesa Cedillo, Antonio Pizza, también aborda un tema de investigación, aunque desde la arquitectura y con tres autorías frente a la firma única de R. Javier Moreno Abad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425236518",
+        "isbn-9791387634728",
+        "isbn-9791388247361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f31b27785843b13",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8855e92cc7ee22f5",
+  "origen": "meta-web"
 }

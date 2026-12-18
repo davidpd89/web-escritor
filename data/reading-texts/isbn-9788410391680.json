@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo matar a un cisne 1 (Titania fresh) se dirige a quienes leen novelas románticas y buscan una obra extensa dentro del género. Con 480 páginas, requiere más tiempo de lectura que una novela breve y no responde a quien prefiera poesía o ensayo.",
+      "texto": "Para quien sigue el romance contemporáneo de Iñigo Aguas y busca una historia larga en tapa blanda. Cómo matar a un cisne 1 (Titania fresh) entra dentro de romance y, con 480 páginas, pide tiempo para leer. No encaja si buscas historia o manuales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Cómo matar a un cisne 1 (Titania fresh) se presenta en tapa blanda, con 480 páginas publicadas por Titania. Permite leer una novela romántica extensa en papel, con una encuadernación flexible para transportarla y continuar la lectura en distintos lugares.",
+      "texto": "Solo consta en Tapa blanda, en edición de Titania. Las 480 páginas se llevan con marcapáginas y aguantan subrayado. Para llevarlo entero en el móvil haría falta otra edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con La teoría del odio (Ficción), del mismo Iñigo Aguas, que comparte autor y estante de romance. Frente a 10 citas a ciegas (Ficción), de Ashley Elston, mantiene el romance pero cambia de autoría y de enfoque de citas. El primero ayuda a seguir al autor; el segundo a variar de voz dentro del mismo género.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408316534",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e82cc80e99c2375d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63a40e087dce16e6",
+  "origen": "meta-web"
 }

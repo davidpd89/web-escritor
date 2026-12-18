@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veneno de terciopelo, de Julia Martínez, se orienta a quienes buscan lecturas relacionadas con el desarrollo personal y la familia. Sus 218 páginas lo sitúan entre los libros de extensión moderada; no responde a la búsqueda de una novela de ficción ni de un tratado académico especializado.",
+      "texto": "Encaja con quien busca en castellano un texto de Desarrollo personal y Psicología centrado en autoayuda, familia y crianza, firmado por Julia Martínez. No encaja con quien espera ficción o un manual extenso, ya que consta de 218 páginas en tapa blanda de Editorial Letra Minúscula.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Veneno de terciopelo está disponible en tapa blanda y Kindle, dos opciones para abordar sus 218 páginas. La edición física de Editorial Letra Minúscula permite conservar el ejemplar en papel y consultar sus páginas directamente; Kindle facilita la lectura desde el móvil o un dispositivo electrónico.",
+      "texto": "En tapa blanda, sus 218 páginas permiten leer, subrayar y prestar con facilidad la edición de Editorial Letra Minúscula. En Kindle, el mismo contenido de 218 páginas se lleva entero en el móvil y ocupa menos espacio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte tema con Abraza a la niña que fuiste: Sana las heridas del pasado y reconecta con tu interior (Best Seller | No Ficción), que también explora el vínculo entre infancia y presente desde la no ficción, aunque aquel se presenta con una pregunta directa y este con el título Veneno de terciopelo. Con Abraza a tu niño interior: Nunca es tarde para sanar tu infancia coincide en situar la infancia como clave para entender cómo pensamos y actuamos, con autoría de Victoria Cadarso frente a Julia Martínez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466396417",
+        "isbn-9788410944206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52d28dd16c88f025",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b345053c0630775b",
+  "origen": "meta-web"
 }

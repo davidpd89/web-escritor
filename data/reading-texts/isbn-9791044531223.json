@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para familias que incorporan canciones de cuna y cuentos al momento de acostar a los niños. Su contenido se orienta a la lectura compartida antes de dormir, frente a los libros infantiles destinados al aprendizaje escolar o a las actividades de juego.",
+      "texto": "Encaja con familias que buscan lectura para dormir con La niña de las estrellas: Canción de cuna y cuentos para dormir de Alfonso Francés Villarroya. Con 34 páginas y encuadre en infantil, se dirige a lectores pequeños que escuchan cuentos antes de dormir. Quien busque novela juvenil o texto largo no encajará aquí.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 34 páginas en castellano y proporciona una cubierta rígida que protege el interior durante el uso cotidiano. Es un formato físico que permite incorporar las canciones y los cuentos a la rutina nocturna de lectura compartida.",
+      "texto": "La niña de las estrellas: Canción de cuna y cuentos para dormir está en Tapa dura con 34 páginas, resistente al uso repetido y al préstamo entre hermanos. Ese cartoné aguanta mejor la lectura en cama y el regalo que un rústico fino.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), de Disney comparte con La niña de las estrellas: Canción de cuna y cuentos para dormir el objetivo de cuentos para dormir y el formato infantil. 5 cuentos de Stitch para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), de Disney repite esa función de nana, con personajes de franquicia en lugar de la propuesta de Alfonso Francés Villarroya.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419487803",
+        "isbn-9788419487810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74195e651809c0b0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5cad7757d10fffa2",
+  "origen": "meta-web"
 }

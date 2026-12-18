@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en la resistencia judía frente al nazismo y en las experiencias personales durante ese periodo. Su planteamiento biográfico responde a intereses distintos de los de quien busca una novela histórica con personajes ficticios.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina la resistencia al nazismo desde la experiencia real de unas hermanas judías. Roxane Van Iperen aborda un episodio histórico mediante las vidas de sus protagonistas, con especial atención a la dimensión humana de la resistencia.",
+      "texto": "Encaja con quien busca historia real de resistencia durante el nazismo centrada en dos hermanas judías. No encaja con quien espera manual técnico o ficción ligera, porque Las hermanas de Auschwitz de Roxane Van Iperen está incluida en historia y biografías.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,17 +12,46 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 384 páginas en un formato pensado para facilitar el transporte. Permite alternar la lectura continuada con sesiones más breves durante desplazamientos o periodos de descanso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la historia real de dos hermanas judías que resistieron en territorio nazi. Lo hace desde el enfoque de memoria e historia, con 384 páginas en edición de Booket en castellano.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en Tapa blanda, en libro de bolsillo de Booket con 384 páginas en castellano y edición de 11 de junio de 2025. Es un volumen de 384 páginas incluido en historia y en biografías y memorias, pensado para lectura seguida. La tapa blanda de bolsillo facilita llevarlo en bolso o mochila y tener a mano Las hermanas de Auschwitz de Roxane Van Iperen.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, comparte el encuadre en biografías y memoria, pero Las hermanas de Auschwitz de Roxane Van Iperen se centra en la resistencia de dos hermanas judías en territorio nazi y no en la política española. Frente a Concepción Arenal: La caminante y su sombra (Españoles Eminentes), de Anna Caballé, coincide en retrato biográfico y se diferencia por época y contexto histórico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788430628537",
+        "isbn-9788430619283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "90218ada74763cc6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

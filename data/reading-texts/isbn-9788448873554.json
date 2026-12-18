@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pandilla Paloma 1 - El misterio de las migas de pan (Mi primer cómic) se dirige al público infantil y juvenil interesado en cómics de aventuras y misterios. Sus 208 páginas y su presentación como primer cómic lo sitúan entre las lecturas gráficas; no está planteado como una novela de narrativa adulta.",
+      "texto": "Encaja con quien empieza con Mi primer cómic y busca misterio y aventuras con humor en formato viñeta; la editorial lo incluye en aventuras, misterio, infantil. No encaja con quien evita el cómic o prefiere thriller sin componente humorístico.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Pandilla Paloma 1 - El misterio de las migas de pan (Mi primer cómic) permite recorrer sus 208 páginas en papel y consultar las viñetas sin pantalla. Kindle ofrece una lectura digital que evita transportar el volumen, aunque el tamaño de la pantalla influye en la comodidad para seguir un cómic.",
+      "texto": "En tapa blanda, sus 208 páginas de Pandilla Paloma 1 - El misterio de las migas de pan (Mi primer cómic) se manejan bien en mochila y lectura compartida. En Kindle se lleva entero en el móvil para trayectos cortos y relecturas rápidas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pandilla Paloma 1 - El misterio de las migas de pan (Mi primer cómic) y Pandilla Paloma 3 - El misterio del ladrón de nidos comparten autores, Andrew McDonald y Ben Wood, además de protagonistas relacionados con las palomas. El primero plantea un misterio sobre migas de pan y el segundo sobre un ladrón de nidos; sus títulos los identifican como los números 1 y 3.",
+      "texto": "Comparte autoría y colección con Pandilla Paloma 2 - El misterio del avestruz fugado (Mi primer cómic) y con Pandilla Paloma 3 - El misterio del ladrón de nidos (Mi primer cómic), de Andrew McDonald, Ben Wood. Todos son misterio en cómic, pero este primer título presenta a la pandilla, mientras los otros continúan con casos distintos dentro de la misma serie.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788448873547"
+        "isbn-9788448871796",
+        "isbn-9788448873547",
+        "isbn-9788448859732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86c516bd720c11c0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "de414e7524081e33",
+  "origen": "meta-web"
 }

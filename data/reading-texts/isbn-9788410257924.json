@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siempre a flote (SUMA) se dirige a lectores de romance ambientado en el ámbito de la narrativa contemporánea. La novela de Mike Aquarium tiene 408 páginas y encaja menos con quienes buscan terror, ciencia ficción o lecturas de extensión reducida.",
+      "texto": "Encaja con lectores de romance y narrativa contemporánea que buscan una novela de 408 páginas de Mike Aquarium. No encaja con quien prefiera fantasía, misterio o una lectura infantil o juvenil.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Siempre a flote (SUMA) se publica en tapa blanda, con 408 páginas en castellano. Esta edición de Suma de Letras permite leer una novela romántica extensa en un volumen flexible, pensado para dividir la lectura en varias sesiones o conservarlo en papel.",
+      "texto": "En tapa blanda, Siempre a flote (SUMA) se maneja como libro impreso de 408 páginas para leer en casa o llevar en la mochila. En Kindle, esa misma extensión se lleva en el móvil o en un lector electrónico sin cargar el ejemplar físico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 10 citas a ciegas (Ficción), de Ashley Elston, y con 25 citas y un café (ACTUAL), de Laura Alonso, por situarse también en el terreno de las relaciones y las citas. Se diferencia de ambos por la autoría de Mike Aquarium y por presentarse como Siempre a flote (SUMA), una novela de 408 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc6d392f7b895221",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e081b1e45d12591d",
+  "origen": "meta-web"
 }

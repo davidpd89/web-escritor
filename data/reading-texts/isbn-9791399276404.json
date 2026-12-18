@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee sobre la emergencia del pensamiento entre humano y máquina y sigue el trabajo de Álvaro San Román y La Réplica. No encaja con quien espera una novela o un manual práctico, porque es un texto breve de 196 páginas de reflexión filosófica.",
+      "texto": "Para lectores de ensayo y filosofía interesados en la emergencia del pensamiento entre humano y máquina que propone Álvaro San Román y La Réplica. Con 196 páginas, funciona si busca Crónicas contemporáneas; no encaja si quiere ficción o un manual de uso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 196 páginas se leen en pocas sentadas y se anotan bien al margen. Solo figura ese formato, así que no hay edición Kindle ni audiolibro para este título.",
+      "texto": "Figura solo en Tapa blanda, edición de Ediciones Dyskolo con 196 páginas. En tapa blanda mantiene el formato de crónicas manejable para lectura continuada; no consta en esta ficha en tapa dura ni en digital.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, comparte la etiqueta de filosofía y ensayo, pero Eco-consistencia: Emergencia del pensamiento entre humano y máquina: 10 (Crónicas) mira la interacción humano-máquina y no a Kant. Con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, coincide en explorar lenguaje y pensamiento desde el ensayo, aunque uno desde lo natural y el otro desde lo tecnológico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9791399263213"
       ]
     }
   ],

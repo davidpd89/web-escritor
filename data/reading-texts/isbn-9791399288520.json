@@ -4,24 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las experiencias personales y la escritura biográfica. Sus 160 páginas permiten abordar una obra de extensión contenida dentro de este género, frente a quienes buscan una narración de ficción o una biografía de gran extensión.",
+      "texto": "Yo también, César de Paula San Vicente Pellicer encaja con quien quiere leer una vida contada en primera persona en tapa blanda y en castellano. No encaja con quien busca novela o ensayo, porque pertenece a biografías y memorias y tiene 160 páginas centradas en una trayectoria personal.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas en castellano. Su extensión permite llevar el ejemplar durante los desplazamientos y distribuir la lectura en sesiones breves, con la posibilidad de marcar pasajes para volver a ellos.",
+      "texto": "Yo también, César de Paula San Vicente Pellicer está en Tapa blanda en edición de S Cuadernos de Safo, con 160 páginas. La encuadernación blanda permite llevarlo en bolso, subrayar y prestar. Con 160 páginas, se lee en tiradas cortas y no necesita lector electrónico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yo también, César comparte el ámbito de la escritura biográfica con 1 de 700. Mi historia, de Rocío Ortega López. También admite una comparación con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), cuya diferencia formal reside en la autoría compartida frente a la firma individual de Paula San Vicente Pellicer.",
+      "texto": "Coincide en colección con 1 de 700. Mi historia, de Rocío Ortega López, al estar ambos en biografías y memorias. Se diferencia en autoría y protagonista: Yo también, César es de Paula San Vicente Pellicer, mientras el otro firma Rocío Ortega López.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,13 +36,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388202933",
-        "isbn-9791370092962"
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0968fe88f13f698",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

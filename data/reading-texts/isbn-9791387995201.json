@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9791387995201",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic y novela gráfica que siguen a Bastien Vives y buscan una entrega breve de Luna de miel. El secrreto de coatlicue. No encaja con quien espera una novela solo en texto o una lectura larga, porque tiene 48 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Luna de miel. El secrreto de coatlicue solo consta en tapa dura de Diabolo Ediciones, así que la lectura es en papel y no en móvil. Sus 48 páginas forman un cómic breve que la cubierta rígida protege al guardarlo junto a otros títulos de Bastien Vives, prestarlo o entregarlo como regalo. Quien prefiera leer en pantalla tendrá que asumir ese formato físico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Luna de miel. Muerte entre viñetas ( Libro 03 de 03), también de Bastien Vives, porque ambos títulos comparten Luna de miel. Frente a Amistad estrecha (Sin coleccion), del mismo autor, este se distingue por llevar Luna de miel en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387995409",
+        "isbn-9788493793364"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "75ddf802a217bdc7",
+  "origen": "meta-web"
+}

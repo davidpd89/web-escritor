@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de La Saga de Orden y Caos, por lo que encaja con quien ya sigue esa serie y busca fantasía y terror en una entrega larga de 514 páginas. No encaja con quien quiere empezar la saga desde el inicio o una historia autoconclusiva breve.",
+      "texto": "Encaja con quien sigue sagas largas de fantasía con terror y ya ha leído el primer volumen, porque el título lo identifica como el n.º 2 de La Saga de Orden y Caos. No encaja con quien busca una historia autoconclusiva o prefiere no entrar en una serie a mitad de camino.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En el catálogo figura solo en Tapa blanda, con 514 páginas, un formato que pesa menos para una lectura prolongada y ocupa menos en estantería que la tapa dura. La edición es de Javier Fernández Rodríguez en tapa blanda.",
+      "texto": "Solo está en tapa blanda, con 514 páginas en castellano y edición de Javier Fernández Rodríguez. El volumen único concentra la segunda entrega de La Saga de Orden y Caos sin dividir la lectura. La tapa blanda aligera el traslado y deja margen para subrayar en una novela larga de fantasía y terror.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "editorial",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con After God 7 (Shônen), comparte el fondo apocalíptico y la amenaza constante, pero aquí la historia se articula como segunda parte de una saga en castellano, no como entrega shônen. Frente a Casa Negra (El Talismán 2) (Éxitos), también segunda parte con terror y fantasía, Caos: (Libro 2: La Saga de Orden y Caos) mantiene autoría única de Javier F. Rodríguez y un universo propio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387962388",
+        "isbn-9788401040290"
       ]
     }
   ],

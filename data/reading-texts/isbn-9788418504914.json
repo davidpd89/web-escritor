@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Que se vayan todos: 108 (Candaya Narrativa) encaja con quienes buscan ficción contemporánea escrita originalmente para su lectura en castellano. Es una obra de Ramón Starc de 295 páginas; no responde a la búsqueda de un manual práctico ni de un ensayo especializado.",
+      "texto": "Encaja con quien lee narrativa contemporánea de Ramón Starc y busca una novela de 295 páginas. Quien prefiera otros géneros o una obra de otro autor puede no encontrar aquí lo que espera.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Que se vayan todos: 108 (Candaya Narrativa) se presenta en tapa blanda y reúne 295 páginas. Publicada por Candaya en castellano, permite leer en papel y conservar un ejemplar físico para posteriores consultas o relecturas.",
+      "texto": "La edición disponible es en tapa blanda, con 295 páginas, un formato práctico para la lectura diaria en casa o fuera de ella. Su extensión permite avanzar en pocos días sin el peso de un volumen mayor.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Que se vayan todos, de Ramón Starc, ofrece una sola voz narrativa en narrativa contemporánea. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, comparte la mirada sobre la vida personal, pero desde la ficción y no desde las memorias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03a5ed2a691f63c4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a75b369a5f929253",
+  "origen": "meta-web"
 }

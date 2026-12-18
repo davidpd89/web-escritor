@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788419188847",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marta del Castillo. Las grietas de un crimen sin cuerpo: Qué falló en la investigación del caso 746/2009 (el paseo memoria) se dirige a lectores adultos interesados en el análisis de investigaciones criminales. Su atención a los fallos de un caso real lo distingue de las biografías y de las novelas de misterio ficticias.",
+      "texto": "Encaja con lectores interesados en el caso 746/2009 y en qué falló en su investigación. No encaja con quien busque una novela de misterio inventada, porque Marta del Castillo. Las grietas de un crimen sin cuerpo: Qué falló en la investigación del caso 746/2009 (el paseo memoria), de Jorge Muñoz, trata un crimen real.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda, con 248 páginas en castellano, bajo el sello El Paseo Editorial. La extensión y la encuadernación permiten manejarlo como volumen de lectura y conservarlo para consultar el análisis del caso.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para un libro de 248 páginas que se lee en varias sesiones. Su extensión permite seguir el análisis de la investigación sin un volumen pesado.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, que se presenta como novela, Marta del Castillo. Las grietas de un crimen sin cuerpo: Qué falló en la investigación del caso 746/2009 (el paseo memoria) aborda un caso real desde el ensayo y la historia. Frente a 25 días hasta Navidad, de Per Jacobsen, se diferencia por centrarse en una investigación concreta en lugar de en un thriller de adviento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab9b3abbbac7d402",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cd47b1c9d7edd3ba",
+  "origen": "meta-web"
 }

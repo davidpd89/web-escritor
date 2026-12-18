@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita trabajar con la ley procesal penal comentada con jurisprudencia y legislación complementaria, obra de Jacobo Barja de Quiroga López y otros cinco autores. No encaja con quien busca divulgación breve, porque el volumen alcanza 1970 páginas y está pensado para uso jurídico profesional.",
+      "texto": "Para profesionales del derecho que necesitan la Ley de Enjuiciamiento Criminal con comentarios, concordancias, jurisprudencia, legislación complementaria e índice analítico. No encaja con quien busca una lectura divulgativa o una primera aproximación sin aparato jurídico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la Ley de Enjuiciamiento Criminal desde comentarios, concordancias, jurisprudencia, legislación complementaria e índice analítico. El enfoque es de código comentado, con autores especialistas en derecho, editado por Colex.",
+      "texto": "Trata la Ley de Enjuiciamiento Criminal desde el comentario artículo por artículo. Incluye concordancias, jurisprudencia, legislación complementaria e índice analítico firmados por seis autores.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 1970 páginas. Ese formato en un volumen de 1970 páginas está pensado para consulta en despacho y biblioteca, con apertura plana para concordancias e índice. No hay edición en tapa dura, Kindle o audiolibro.",
+      "texto": "Se ofrece en tapa blanda, con 1970 páginas, edición de Colex en castellano. Por su extensión y por incluir comentarios, concordancias, jurisprudencia, legislación complementaria e índice analítico, funciona como código comentado de mesa para consulta continua más que como volumen de traslado.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "editorial",
+        "idioma",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), mantiene la estructura de texto legal básico con concordancias e índice, pero cambia de civil a criminal. Frente a Código de comercio y leyes mercantiles - Comentado (15.ª edición 2026): Comentarios, concordancias, jurisprudencia e índices analíticos (codigo comentado), coincide en ser código comentado con jurisprudencia, pero se ocupa de enjuiciamiento criminal en lugar de mercantil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370116071",
+        "isbn-9791370116255"
       ]
     }
   ],

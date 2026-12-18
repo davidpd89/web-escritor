@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como vuela el cuervo encaja con lectores adultos que buscan una obra ensayística de extensión moderada. Sus 155 páginas permiten abordar una lectura de no ficción frente a quienes prefieren una novela o una colección de relatos.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 155 páginas y permite subrayar directamente sobre el papel. El formato Kindle facilita la lectura en dispositivos electrónicos, con opciones de ajuste del tamaño de letra y anotaciones digitales.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Como vuela el cuervo coincide en su naturaleza ensayística con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). Frente al título figurado de Enrique Armenteros Caballero, Alejandro Llano Cifuentes presenta desde el encabezamiento un objeto de estudio filosófico concreto.",
+      "texto": "Como vuela el cuervo, de Enrique Armenteros Caballero, es para quien lee ensayo en castellano en formato breve. Con 155 páginas, no encaja con quien espere una novela larga o una guía práctica con pasos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda y Kindle. En Tapa blanda, sus 155 páginas sirven para subrayar; en Kindle, ocupa poco y se lleva entero en el móvil para consultas fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, Como vuela el cuervo, de Enrique Armenteros Caballero, no aborda historia y mantiene marco de ensayo. Comparado con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), de Carlos Brito Díaz, Antonio Cano Ginés, María del Cristo Rodríguez Gómez, deja el estudio de textos coloniales para centrarse en otro objeto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9788491925422",
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "789ad433be00ff16",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

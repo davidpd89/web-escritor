@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas que necesitan formarse en manipulación segura de alimentos y prevención de riesgos sanitarios. Su contenido responde a necesidades de capacitación profesional, no a la búsqueda de recetas o técnicas culinarias.",
+      "texto": "Encaja con quien cursa el módulo HOT_A_3036_03 o trabaja en hostelería y necesita reconocer normas higiénico-sanitarias de manipulación de alimentos. No encaja con quien busque recetas o divulgación general, porque se centra en riesgos, toxiinfecciones, alteraciones y gestión de alérgenos.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un manual formativo que combina fundamentos de higiene alimentaria con procedimientos de prevención y actuación. Incluye contenidos sobre conservación, contaminación cruzada, identificación de alérgenos y respuesta ante alertas, con resúmenes al término de las unidades.",
+      "texto": "Propone una lectura formativa y esquemática dividida en dos unidades con objetivos y resúmenes. Trata fundamentos de seguridad alimentaria, métodos de conservación, prevención de contaminación cruzada, control de trazas y procedimientos ante alertas alimentarias.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 70 páginas y permite utilizar el manual como material de estudio o consulta durante la formación. Su extensión facilita el repaso de las unidades y la incorporación de anotaciones junto a los procedimientos descritos.",
+      "texto": "Se ofrece en Tapa blanda y consta de 70 páginas, extensión breve para repasar antes de una evaluación o llevar al puesto de trabajo. El formato blando permite anotar normas y consultar los apartados de alergias e intolerancias.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -29,20 +31,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y orientación formativa con Comunicación y colaboración con herramientas digitales. Nivel intermedio-FCOI019, de Beatriz Coronado García. Mientras ese manual aborda competencias digitales, este desarrolla conocimientos sobre higiene, conservación y seguridad en la manipulación alimentaria.",
+      "texto": "Se puede situar junto a (IFCD0099) Inteligencia artificial generativa y mejora de la productividad (CERTIFICADOS DE PROFESIONALIDAD) y junto a AGA_A_0409_03. Determinación de los agentes beneficiosos y los que provocan enfermedades y daños que afectan a las plantas. AGA_C_008_4B, ambos de Beatriz Coronado García dentro de manuales para certificados. Mientras aquellos tratan productividad y sanidad vegetal, este título trata normas higiénico-sanitarias, conservación y control de alérgenos en hostelería.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388586491"
+        "isbn-9788410360860",
+        "isbn-9791370273101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fdbcdbba6fd319a5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

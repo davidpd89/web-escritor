@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca), de Natalia Guerra, se dirige a lectores que buscan misterio, thriller y aventuras. Sus 312 páginas ofrecen una novela de extensión intermedia; no está clasificada como ensayo ni como cómic.",
+      "texto": "Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca) de Natalia Guerra encaja con quien sigue colecciones policiacas y quiere misterio en edición manejable. No encaja con quien busque infantil o un ensayo, porque su inclusión editorial es misterio y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca), de Natalia Guerra. Sus 312 páginas reúnen la lectura en un volumen de extensión intermedia, publicado por Ediciones Siruela.",
+      "texto": "Solo figura en Tapa blanda, con 312 páginas de Ediciones Siruela. Ese grosor da para una lectura de varios días sin ser un volumen de estantería pesado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad coincide en misterio y thriller, pero Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca) es la entrega 584 de Natalia Guerra y el otro se presenta como thriller de adviento. Con (In) esperado (Colección Titania NOVELA) comparte la estantería de novela, aunque uno es policiaca y el otro pertenece a la Colección Titania.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00d9506fbadf77ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d6d26ac0fc305e12",
+  "origen": "meta-web"
 }

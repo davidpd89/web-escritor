@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de familia se dirige a lectores que buscan poesía en castellano antes que una narración convencional. Sus 124 páginas permiten alternar la lectura con otras obras y dedicar tiempo a la interpretación de los textos.",
+      "texto": "Encaja con quien lee poesía en castellano y prefiere un libro corto para leer en pocos días. No encaja con quien busque una novela familiar extensa, porque El libro de familia, de Víctor Alarcón, tiene 124 páginas y la editorial lo incluye en poesía.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 124 páginas, El libro de familia cuenta con una edición en tapa blanda de extensión contenida. Su cubierta flexible resulta práctica para llevar el ejemplar durante desplazamientos o marcar los textos a los que se quiera regresar.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevarlo en el bolso o la mochila y leerlo fuera de casa. Con 124 páginas, se lee y se relee sin que resulte un volumen pesado.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de familia y 100 poemas para matar el tiempo comparten el interés por la lectura poética. La comparación permite escoger entre la escritura de Víctor Alarcón y la propuesta de Manuel Vivanco, cuyo título anuncia una colección de poemas con una cantidad determinada.",
+      "texto": "Quien haya leído 100 poemas para matar el tiempo, de Manuel Vivanco, encontrará aquí otra propuesta breve en verso, aunque firmada en solitario por Víctor Alarcón. Frente a (B)andadas, de David Rejas Plazas, El libro de familia se distingue por su título, que apunta a la familia como eje del libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11a2c5b6d24c3ebb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cddade72ef74bacc",
+  "origen": "meta-web"
 }

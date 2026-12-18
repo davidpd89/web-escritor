@@ -4,33 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los debates políticos sobre la paz y en la reflexión escrita acerca de cuestiones de actualidad. La combinación de artículos y conversaciones responde a intereses distintos de los de quien busca una novela o una exposición histórica estrictamente cronológica.",
+      "texto": "Encaja con quien sigue el ensayo sobre poder y política y quiere leer a Juan Gabriel Vásquez fuera de la novela. No encaja con quien busque ficción o un relato novelado, porque Los desacuerdos de paz. Artículos y conversaciones (2012-2022): Artículos y conversaciones (2012-2022) (Hispánica) reúne artículos y conversaciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda los desacuerdos políticos relacionados con la paz mediante artículos y conversaciones correspondientes al periodo 2012-2022. La combinación de ambos formatos reúne la exposición escrita de ideas y el intercambio dialogado en torno a estas cuestiones.",
+      "texto": "Aborda cuestiones de poder y política a través de artículos y conversaciones fechadas entre 2012 y 2022. El enfoque es el del ensayo recopilado por Alfaguara, con el marco temporal que marca el propio título Los desacuerdos de paz. Artículos y conversaciones (2012-2022): Artículos y conversaciones (2012-2022) (Hispánica).",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 208 páginas en castellano. La estructura basada en artículos y conversaciones permite distribuir la lectura en distintas sesiones y utilizar el ejemplar físico para marcar argumentos que se quieran recuperar posteriormente.",
+      "texto": "Solo está en Tapa blanda dentro de los formatos disponibles, con 208 páginas en castellano en la edición de Alfaguara. Al ser una recopilación de artículos y conversaciones de 2012 a 2022, el papel facilita ir por piezas, subrayar y volver a un texto concreto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Esto ha sucedido (Hispánica), del mismo Juan Gabriel Vásquez, comparte autoría y sello Hispánica pero se centra en artículos y conversaciones y no en otro formato ensayístico. Frente a Los informantes (Best Seller | Ficción), también de Juan Gabriel Vásquez, se diferencia porque este título no es ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387846824",
+        "isbn-9788466361699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f1f8888affdda292",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

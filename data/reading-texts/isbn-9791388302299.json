@@ -4,37 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trenzas de Concha Piñera Meana encaja con quien busca narrativa contemporánea en castellano y en formato corto. Con 124 páginas en tapa blanda, no es para quien espere una saga o un ensayo largo, sino una historia contenida editada por Eride Ediciones.",
+      "texto": "Se orienta a lectores que buscan una obra breve dentro del ensayo. Sus 124 páginas encajan menos con quienes desean una lectura de gran extensión o prefieren historias pertenecientes a géneros de ficción específicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Eride Ediciones que consta de 124 páginas. Ese formato de Trenzas resulta manejable para leer en trayectos y conservar en estantería sin ocupar mucho espacio.",
+      "texto": "La tapa blanda reúne las 124 páginas en un volumen de extensión reducida. Es un soporte manejable para alternar la lectura en casa con los desplazamientos y marcar pasajes directamente sobre el papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 10 citas a ciegas (Ficción), de Ashley Elston, ambos son ficción breve, pero Trenzas se presenta como narrativa contemporánea de autora española y no como ficción juvenil traducida. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, comparte el carácter íntimo, aunque uno es narrativa y el otro se enmarca como memorias.",
+      "texto": "Trenzas y 25 últimos veranos (Memorias) permiten comparar dos propuestas de lectura vinculadas a la no ficción. La primera se presenta como ensayo, mientras que la segunda identifica expresamente las memorias como su modalidad literaria.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408234401",
         "isbn-9791388136023"
       ]
     }
@@ -42,5 +34,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "adb59a5df966803f",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

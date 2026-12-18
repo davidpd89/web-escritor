@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que buscan aventuras marítimas, disputas territoriales y relaciones sentimentales sometidas a decisiones difíciles. La amenaza de ejecución y el enfrentamiento entre intereses personales y políticos lo alejan de las aventuras ligeras destinadas a los lectores más pequeños.",
+      "texto": "Encaja con quien busca fantasía de piratas, conflictos entre imperios y una protagonista que vive entre dos mundos. Quien prefiera historias cortas o sin romance puede encontrar aquí una novela larga y centrada en Cat Rose y Valerian Kane.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una aventura fantástica de ambientación marítima donde la expansión imperial amenaza la autonomía de una comunidad pirata. El conflicto sentimental adquiere consecuencias políticas cuando la protagonista debe decidir entre proteger al hombre que ama y garantizar su propia supervivencia.",
+      "texto": "Tempestad (New Adult) propone una aventura en el mar de Lyria, con la república pirata amenazada por el Imperio Meridiano. La trama gira en torno a la doble vida de Cat Rose y a la elección que le impone el Imperio.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Gran Travesía presenta una edición especial limitada para Navidad de 2026, vinculada a las existencias de esa tirada. El volumen de Victoria Aveyard reúne 624 páginas en castellano con encuadernación en tapa blanda.",
+      "texto": "Esta edición es la tapa blanda de Gran Travesía, publicada el 2026-11-11, en castellano y con 624 páginas. Se presenta como edición especial de Navidad de 2026, con disponibilidad limitada hasta agotar existencias. Por su extensión, es un volumen para leer por capítulos largos, con la historia de Cat Rose y Valerian Kane en el mar de Lyria.",
       "evidencias": [
+        "edicion",
         "editorial",
-        "sinopsis_editorial",
-        "autores",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda evita añadir el peso de una cubierta rígida a una novela de 624 páginas. Por su extensión, sigue siendo un volumen considerable, más adecuado para sesiones prolongadas de lectura que para quien busca transportar un libro breve.",
+      "texto": "En tapa blanda, sus 624 páginas se leen en casa con comodidad y el volumen resulta manejable para una novela larga. Solo consta este formato, por lo que no hay versión Kindle ni audiolibro entre las opciones indicadas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -40,21 +43,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Abril Abremundos 1 - El bosque susurrador (Montena) la combinación de elementos fantásticos y aventuras. La diferencia reside en el público y los conflictos: Mar Benegas escribe para lectores infantiles, mientras que Victoria Aveyard aborda la supervivencia, las relaciones amorosas y la lucha por el dominio territorial desde una orientación New Adult.",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, Tempestad (New Adult) comparte magia y aventura pero se dirige a lectores mayores y a un mundo de piratas. Frente a A returner's Magic should BE special 06: 6, de WOOKJAKGA, USONAN, aquí la fantasía se apoya en un solo volumen de Victoria Aveyard, no en una serie larga.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788467981827",
         "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12c5b703a9d3b1c4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "523e6fc0c10cf1d4",
+  "origen": "meta-web"
 }

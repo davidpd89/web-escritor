@@ -1,27 +1,44 @@
 {
   "id": "isbn-9783989293984",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprende Java desde cero hasta avanzado - El libro completo de la programacion Java para principiantes: Con ejercicios prácticos y contenido bonus está dirigido a personas que quieren iniciarse en programación y avanzar mediante ejercicios. Su orientación técnica lo diferencia de los libros sobre ciencia general y de las lecturas que no requieren practicar con código.",
+      "texto": "Encaja con quien empieza con Aprende Java desde cero hasta avanzado - El libro completo de la programacion Java para principiantes: Con ejercicios prácticos y contenido bonus, de Xavier Reyes Ochoa, y quiere un manual de 320 páginas con ejercicios. No encaja con quien busca narrativa o ensayo y no necesita un texto de Manuales y formación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 320 páginas para estudiar Java en papel y consultar los ejercicios mientras se trabaja con el ordenador. Kindle permite mantener el contenido en formato digital y alternar su lectura con la práctica de programación en un dispositivo compatible.",
+      "texto": "En Tapa blanda, el libro de Xavier Reyes Ochoa ofrece 320 páginas para tener a mano, hacer anotaciones y consultar los ejercicios. En Kindle, ese mismo contenido se lleva entero en el móvil y permite buscar términos de código sin cargar peso.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, Aprende Java desde cero hasta avanzado - El libro completo de la programacion Java para principiantes: Con ejercicios prácticos y contenido bonus comparte el enfoque formativo, pero se centra en programación Java y no en gestión. Respecto a (ADGD352PO) Transformación digital de la empresa, de María José Rivas, coincide en ser manual práctico y se diferencia por el objeto técnico concreto y la autoría de Xavier Reyes Ochoa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "359f1bf4f9c46e94",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4bfe5fa0404c62ff",
+  "origen": "meta-web"
 }

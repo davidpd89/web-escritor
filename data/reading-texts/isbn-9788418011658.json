@@ -4,34 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a aficionados al ajedrez que conocen sus reglas y quieren comprender las decisiones de los jugadores profesionales. El estudio de aperturas y posiciones críticas responde a intereses distintos de los de quien busca aprender desde cero el movimiento de las piezas.",
+      "texto": "Encaja con aficionados al ajedrez que quieren estudiar la final del Campeonato del Mundo de 2024 entre Ding Liren y Gukesh Dommaraju. No encaja con quien busca una biografía general o una novela sobre ajedrez.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone estudiar una competición ajedrecística desde dos perspectivas complementarias: la estrategia sobre el tablero y la psicología competitiva. La final celebrada en Singapur en 2024 sirve para examinar las aperturas, las decisiones determinantes y los cambios de confianza de ambos jugadores a lo largo del campeonato.",
-      "evidencias": [
+        "categorias",
         "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 224 páginas de análisis ajedrecístico y psicológico. El formato físico permite mantener el libro junto al tablero mientras se reproducen las jugadas, consultar los comentarios sobre las aperturas y regresar a posiciones concretas durante el estudio.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura sobre la final del Campeonato del Mundo de Ajedrez de 2024 disputada en Singapur entre Ding Liren, de 32 años, y Gukesh Dommaraju, de 18, vencedor del Torneo de Candidatos. Iván Salgado explica aperturas, momentos críticos y mejores jugadas, y Carlos Martínez Piqueras desgrana partida a partida fortalezas e inseguridades de cada contendiente.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, sus 224 páginas de El arte de la victoria: el campeón más joven de la historia: Lecciones del Campeonato del Mundo de Ajedrez 2024 (Ajedrez para todos) reúnen el análisis técnico de Iván Salgado y la lectura psicológica de Carlos Martínez Piqueras sobre la final de Singapur 2024. El formato blando facilita tener el libro junto al tablero para revisar aperturas y momentos críticos, y es el único disponible en Editorial Diéresis, S.l. en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "100 motivos para que te guste el rugby: 38 (Cien x 100) comparte el interés por las disciplinas competitivas, aunque aborda la afición al rugby en lugar del análisis de partidas de ajedrez. 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena también estudia el juego, pero desde la cooperación y las relaciones personales, frente a la estrategia competitiva.",
+      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, este libro no plantea dinámicas de grupo sino el estudio de una final concreta entre dos jugadores de élite. Frente a 100 motivos para que te guste el rugby: 38 (Cien x 100), de Fernando Castán, comparte el interés por el deporte y el público aficionado, pero aquí el foco es el ajedrez y el análisis técnico y psicológico de Iván Salgado y Carlos Martínez Piqueras.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -42,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec6277723f89ab72",
-  "origen": "chatgpt-web"
+  "fuente_hash": "14ef2702c3d50c52",
+  "origen": "meta-web"
 }

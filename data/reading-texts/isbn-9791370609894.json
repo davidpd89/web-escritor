@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el misterio y la relación entre el ámbito jurídico y la delincuencia organizada. Sus 482 páginas responden mejor a quienes disponen de tiempo para una lectura extensa que a quienes buscan una obra breve.",
+      "texto": "Encaja con lectores de misterio y thriller que siguen tramas de abogados y mafia. El título lo identifica como el n.º III, así que conviene haber leído las entregas anteriores para seguir la continuidad.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,28 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 482 páginas en castellano. Su encuadernación flexible resulta práctica para repartir la lectura en varias sesiones y transportar el ejemplar entre distintos lugares.",
+      "texto": "Se ofrece en tapa blanda, un formato cómodo para un libro de 482 páginas de lectura continuada. La edición de Grupo Editorial Círculo Rojo permite llevarlo en la mochila y retomarlo en distintos momentos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Robolex comparte autoría con El abogado y la mafia III, pues ambos títulos pertenecen a Juan Manuel Sánchez. La diferencia más inmediata está en el planteamiento anunciado por sus títulos: El abogado y la mafia III vincula expresamente el ejercicio de la abogacía con la delincuencia organizada, mientras que Robolex remite a otra obra del mismo autor.",
+      "texto": "Frente a Robolex, de Juan Manuel Sánchez, que comparte autor con El abogado y la mafia III, este libro continúa una saga y exige conocer lo anterior. Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, que es una novela independiente, este título se apoya en la continuidad de sus personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388037771"
+        "isbn-9791388037771",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b81608a8061b7d1f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f47b413027d4fbb0",
+  "origen": "meta-web"
 }

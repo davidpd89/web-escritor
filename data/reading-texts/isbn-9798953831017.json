@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca relatos cortos de fantasía y aventuras con escenario citadino, como propone ¿Dónde estabas? Cuentos citadinos y otros relatos de Nahuí Ollín. No encaja con quien quiere una novela larga de un solo arco, porque son 172 páginas repartidas en relatos.",
+      "texto": "Encaja con quien busca relatos breves de ambientación urbana y fantasía y quiere ¿Dónde estabas? Cuentos citadinos y otros relatos de Nahuí Ollín. No encaja con quien quiere una novela larga de un solo arco, porque el libro reúne cuentos y consta de 172 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Dónde estabas? Cuentos citadinos y otros relatos de Nahuí Ollín solo está en tapa blanda de Editorial Salto Al Reverso, con 172 páginas. Ese volumen cabe en mochila y deja subrayar y doblar esquina sin depender de batería, útil para leer relatos sueltos en trayectos.",
+      "texto": "La edición en Tapa blanda de Editorial Salto Al Reverso reúne las 172 páginas de ¿Dónde estabas? Cuentos citadinos y otros relatos de Nahuí Ollín en castellano. Al ser tapa blanda pesa poco para llevar en mochila y el formato de relato breve invita a leer un cuento suelto entre trayectos. Al haber solo Tapa blanda, es también la opción para subrayar y para regalo en papel.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adviento Fantástico comparte con ¿Dónde estabas? Cuentos citadinos y otros relatos la etiqueta de fantasía y el formato de recopilación de piezas breves. Abrazando la revolución, en cambio, es una obra de un solo hilo de Carla Bataller Estruch, no una antología de cuentos citadinos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412354393",
+        "isbn-9798298825436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3779774415db85d6",
+  "fuente_hash": "acaeaed50dfd0e49",
   "origen": "meta-web"
 }

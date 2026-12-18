@@ -4,45 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía introspectiva interesados en los enigmas psicológicos y las situaciones que alteran las reglas de la realidad. Su conflicto se centra en la búsqueda de respuestas personales, más que en las aventuras épicas o los enfrentamientos entre fuerzas sobrenaturales.",
+      "texto": "Encaja con lectores de Fantasía que buscan una novela corta de 112 páginas con escenario cerrado y enigma sobre identidad. No encaja con quien busca realismo costumbrista o acción externa, porque el viaje ocurre dentro de un tren de niebla.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una novela fantástica con un componente filosófico, construida alrededor de un espacio cerrado cuyas reglas desconoce el protagonista. La exploración de los vagones introduce situaciones vinculadas con Ethan y convierte la búsqueda de una salida en una confrontación con sus propias certezas.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 112 páginas, una extensión que permite abordar la novela en pocas sesiones de lectura. El volumen ocupa poco espacio y facilita llevar consigo la historia completa durante desplazamientos o periodos breves de lectura.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone lectura de 112 páginas donde Ethan despierta en un tren sin recuerdo de haber subido, rodeado de niebla y sin estaciones a la vista. Cada puerta abre un vagón con lugares que desafían la lógica y encuentros ligados a él, con tono entre lo fantástico y lo filosófico que invita a atravesar más que a observar.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, las 112 páginas de Aliar 2015 Ediciones, S.l. se leen de una sentada y se transportan sin peso. Al estar solo en Tapa blanda, no hay edición en Kindle ni audiolibro para alternar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) comparte con El viajero entre la niebla el componente fantástico. Mientras el primero se vincula a la enseñanza de la magia, la novela de Roberto Fernández Gómez explora la incertidumbre personal mediante situaciones inexplicables dentro de un tren.",
+      "texto": "Se acerca a 3 en números arábigos, de Jose Gamia Sunday, por formato breve en tapa blanda y coincidencia en el catálogo; se diferencia porque El viajero entre la niebla centra la acción en un tren con niebla. Con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, comparte elementos fantásticos, pero este título mantiene recorrido interior en vagones sin escuela de magia.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias",
+        "formato_edicion"
       ],
       "enlaces": [
+        "isbn-9791370670504",
         "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08450513818cf7fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1df258ac7827c426",
+  "origen": "meta-web"
 }

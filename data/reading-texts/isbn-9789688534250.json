@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la psicología existencial, la dimensión espiritual de la experiencia humana y las preguntas sobre el sentido de la vida. Su planteamiento analítico encaja menos con quienes buscan una narración autobiográfica o un programa de ejercicios de desarrollo personal.",
+      "texto": "Encaja con lectores de psicología y filosofía interesados en el análisis existencial y la conciencia espiritual del ser humano. No encaja con quien busca ficción o un manual de técnicas rápidas.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata el análisis existencial y la conciencia espiritual del ser humano y la búsqueda del sentido último, como indica El Hombre En Busca del Sentido Último: El Análisis Existencial Y La Conciencia Espiritual del Ser Humano / Man's Search for Ultimate Meaning. Lo hace desde ensayo, con encuadre en psicología.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,41 +20,36 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra de Viktor E Frankl aborda la búsqueda de sentido desde el análisis existencial y la dimensión espiritual de la conciencia. Su planteamiento conecta cuestiones psicológicas y filosóficas relacionadas con el significado que las personas atribuyen a su existencia.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 240 páginas en castellano y permite incorporar anotaciones manuscritas durante la lectura reflexiva. La versión Kindle facilita ajustar el tamaño de letra, localizar términos relacionados con el análisis existencial y recuperar fragmentos desde un dispositivo compatible.",
+      "texto": "En Tapa blanda, sus 240 páginas de Editorial Planeta en castellano permiten subrayar y prestar el texto de Viktor E. Frankl sobre El Análisis Existencial Y La Conciencia Espiritual del Ser Humano. En Kindle, ese mismo contenido se lleva entero en el móvil y se retoma con marcadores y búsqueda, útil para consulta de psicología y filosofía. La edición en tapa blanda es la de 2026-05-26 y el formato digital mantiene el enfoque de ensayo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "titulo"
+        "autores",
+        "titulo",
+        "fecha_publicacion",
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde) comparte el interés por los fundamentos de la experiencia humana, pero establece conexiones con las ciencias cognitivas y la fenomenología. El descubrimiento de la vida interior: Sentir, pensar, decidir (Espasa Bienestar y Salud) aborda la introspección, mientras que Viktor E Frankl centra su reflexión en el sentido de la existencia y la conciencia espiritual.",
+      "texto": "Coincide en autor y tema con El hombre en busca del sentido último: El análisis existencial y la conciencia espiritual del ser humano (Contextos), de Viktor E. Frankl, pero esta edición es la de Editorial Planeta con 240 páginas. Frente a De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde), de Francisco Varela, Evan Thompson, Eleanor Rosch, ambos abordan conciencia, aunque este libro lo hace desde análisis existencial y no desde ciencias cognitivas y budismo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788425454851",
-        "isbn-9788467084528"
+        "isbn-9788449345258",
+        "isbn-9788425454851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6599ffda9acc1419",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eec041b35292ef45",
+  "origen": "meta-web"
 }

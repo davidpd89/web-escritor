@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788468377407",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para bebés, como indica LIBROS PARA BEBÉS en el título de Susie Brooks. Tiene 6 páginas y está pensado para mirar y tocar, no para seguir un cuento largo. No encaja con niños que ya leen textos seguidos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Edebé es un libro de tela, aunque figura como Tapa dura. Con 6 páginas, su uso es manipularlo con las manos y pasarlo una y otra vez. No es un formato para guardar como lectura de mesilla.",
+      "evidencias": [
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El título más cercano es Mi pequeño girasol. Libro de tela (LIBROS PARA BEBÉS), también de Susie Brooks. Ambos son libros de tela para bebés; cambia el motivo central, la manzanita frente al girasol.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468377414"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d54261380db7b730",
+  "origen": "meta-web"
+}

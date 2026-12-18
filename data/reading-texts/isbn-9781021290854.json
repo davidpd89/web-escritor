@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario Histórico-portátil De Las Ordenes Religiosas Y Militares, Y De Las Congregaciones Regulares Y Seculares, Que Han Existido... Hasta El Día De Hoy...... se dirige a adultos interesados en la historia de las instituciones religiosas y militares. Su estructura de diccionario responde mejor a búsquedas de consulta que a quien prefiere una narración histórica continua.",
+      "texto": "Encaja con quien investiga órdenes religiosas y militares y congregaciones regulares y seculares desde una perspectiva histórica y de referencia. No encaja con quien busca una guía devocional actual, porque el título plantea un diccionario histórico-portátil hasta el día de hoy en clave descriptiva.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Benito Francisco Castro Y Barbeito reúne información histórica sobre órdenes religiosas y militares, además de congregaciones regulares y seculares. El enfoque es de referencia histórica e institucional, organizado alrededor de las entidades mencionadas en el título.",
-      "evidencias": [
-        "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Legare Street Press ofrece este diccionario en tapa blanda, con 458 páginas en castellano. La extensión proporciona un volumen físico de consulta para localizar información sobre órdenes y congregaciones, con la posibilidad de volver a sus entradas durante el estudio.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda las órdenes religiosas y militares y las congregaciones regulares y seculares. El enfoque es de diccionario histórico-portátil, con 458 páginas en edición de Legare Street Press.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece en Tapa blanda. Con 458 páginas, la tapa blanda facilita la consulta continuada y el transporte frente a volúmenes más pesados.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a Atlas Masónico Universal: Una cartografía histórica y simbólica: 4 (LIBROS PRÁCTICOS) y a Enciclopedia de los ritos masónicos: Historia, estructura y simbolismo de 162 sistemas rituales: 4 (LIBROS PRÁCTICOS) por tratar corporaciones históricas con aparato de referencia. Se diferencia porque aquí el objeto son órdenes religiosas y militares y congregaciones, no ritos masónicos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388300356",
+        "isbn-9791388300387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74b11c8bf331c2c8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

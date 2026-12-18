@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yawara! nº 11/20 encaja con lectores de manga deportivo interesados en el judo, la competición internacional y las dificultades emocionales de los deportistas. La historia combina humor y tensión competitiva; resulta menos afín a quien busca una aventura fantástica o una narración centrada en combates ajenos al deporte.",
+      "texto": "Encaja con lectores de manga que disfrutan de las competiciones deportivas y de los conflictos personales que condicionan el rendimiento de los protagonistas. Resulta menos adecuado para quienes buscan una historia centrada exclusivamente en los combates, sin atender a las relaciones entre personajes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Yawara! nº 11/20 combina manga deportivo y humor con un conflicto emocional que repercute directamente en la competición. La participación de Yawara en el campeonato de Belgrado permite explorar la relación entre la preparación psicológica y el rendimiento frente a deportistas de nivel internacional.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,28 +20,19 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Yawara! nº 11/20 continúa una historia de manga deportivo centrada en una competición de judo. Yawara debe afrontar el Campeonato Mundial de Judo en Belgrado mientras la ausencia de Matsuda afecta a su capacidad para competir. Fujiko también ha sido seleccionada, lo que incorpora otra relación personal al contexto del torneo.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Yawara! nº 11/20 está disponible en tapa blanda. La edición de Planeta Cómic reúne 320 páginas en rústica sin solapas y con sobrecubierta, una presentación física para leer y conservar junto a otros volúmenes de la colección. El título lo identifica como el n.º 11 de 20.",
+      "texto": "La edición en tapa blanda reúne 320 páginas de manga en castellano. La encuadernación incorpora sobrecubierta, un elemento que protege la cubierta durante la conservación del ejemplar y permite retirarla mientras se lee.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yawara! nº 10/20 (Manga Seinen) es la comparación más directa con Yawara! nº 11/20: ambos pertenecen a la misma colección de Naoki Urasawa y sus títulos los identifican como entregas consecutivas. El volumen n.º 11 sitúa a Yawara ante el Campeonato Mundial de Judo y el problema emocional provocado por la ausencia de Matsuda.",
+      "texto": "Yawara! nº 10/20 (Manga Seinen) comparte protagonista, autoría y serie, y su numeración corresponde al volumen anterior. Master Keaton nº 07/12: 7 (Manga: Biblioteca Urasawa) permite explorar otra serie de manga de Naoki Urasawa, distinta de la centrada en las competiciones de judo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -41,12 +40,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788415866084",
         "isbn-9791387919917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "867e83f39edb4be3",
+  "fuente_hash": "dfd30a35b5c9c0f0",
   "origen": "chatgpt-web"
 }

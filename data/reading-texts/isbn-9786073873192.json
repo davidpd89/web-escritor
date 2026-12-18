@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un halcón bajo mi ventana / A Hawk Under My Window, de Lydia Cacho, se dirige a lectores de narrativa contemporánea y novela histórica. Sus 384 páginas ofrecen una extensión intermedia dentro de la ficción; no corresponde a quien busca un manual práctico o una biografía documental.",
+      "texto": "Un halcón bajo mi ventana / A Hawk Under My Window, de Lydia Cacho, encaja con lectores de novela histórica y narrativa contemporánea que siguen a Lydia Cacho. No encaja con quien busca un manual o un ensayo histórico, porque la editorial lo incluye en narrativa contemporánea, novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un halcón bajo mi ventana / A Hawk Under My Window está editado en tapa blanda y tiene 384 páginas. El volumen de Lumen ofrece una lectura en papel de extensión intermedia, que puede transportarse y guardarse sin recurrir a una edición de tapa dura.",
+      "texto": "Un halcón bajo mi ventana / A Hawk Under My Window, de Lydia Cacho, consta solo en Tapa blanda en castellano, en edición de Lumen, con 384 páginas. Con esa extensión, la tapa blanda permite marcar páginas y llevarlo en bolsa sin funda rígida, y la edición del 2026-09-22 mantiene el texto íntegro en un solo volumen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un halcón bajo mi ventana (Narrativa), de Lydia Cacho, es el mismo texto de Lydia Cacho en otra referencia del catálogo, por lo que coincide en autoría y materia. Frente a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, este libro se separa por época, ámbito geográfico y autoría, al ser una novela de Lydia Cacho.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426434210",
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22d823e209e52bdf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9350ad1fa640977f",
+  "origen": "meta-web"
 }

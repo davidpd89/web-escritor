@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los límites del infinito se dirige a lectores interesados en las matemáticas que sienten curiosidad por sus aplicaciones fuera del ámbito académico. Encaja menos con quienes buscan un manual de cálculo orientado a la resolución sistemática de ejercicios, pues su interés reside en las preguntas sobre geometría, optimización e infinito.",
+      "texto": "Encaja con quien disfruta de las preguntas curiosas de las matemáticas y quiere entenderlas sin fórmulas pesadas. No encaja con quien busque un manual de estudio o ejercicios resueltos paso a paso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Ian Stewart aborda problemas matemáticos relacionados con la distribución del espacio, la eficiencia de los recorridos y la naturaleza del infinito. Utiliza ejemplos reconocibles, desde la estructura geométrica de los panales hasta la distribución de colores en mapas, para plantear cuestiones sobre los límites de esta disciplina.",
+      "texto": "Los límites del infinito, de Ian Stewart, aborda cuestiones como la forma de los panales, el empaquetado de esferas, la ruta más corta entre ciudades, el coloreado de mapas y el significado del infinito. El enfoque es un recorrido por los límites de las matemáticas, planteado a partir de preguntas concretas.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas contiene 368 páginas y facilita alternar la lectura con anotaciones sobre los problemas matemáticos planteados. La edición Kindle permite consultar el volumen desde dispositivos electrónicos y ajustar el tamaño del texto durante la lectura.",
+      "texto": "La edición en tapa blanda es la de Editorial Crítica en rústica con solapas, con 368 páginas para leer por preguntas y volver atrás a cada planteamiento. En Kindle, ese mismo contenido se lleva entero en el móvil y facilita retomar cada cuestión en trayectos cortos. Para consultar a menudo y hojear, la tapa blanda da más comodidad; para leer fuera de casa, el Kindle pesa menos en la mochila.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
+        "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, comparte el interés por interpretar la realidad mediante herramientas matemáticas. Ian Stewart centra su atención en cuestiones geométricas y problemas de optimización, mientras que Tim Harford plantea una aproximación numérica a la comprensión de lo que sucede en el mundo.",
+      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, comparte el interés por explicar lo cotidiano con números. El libro de Ian Stewart se centra en preguntas matemáticas concretas, mientras el de Tim Harford mira más a cómo los números explican lo que sucede.",
       "evidencias": [
+        "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466368216"
@@ -44,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70355ea8f1e1ef56",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c4f0bd6864191dfe",
+  "origen": "meta-web"
 }

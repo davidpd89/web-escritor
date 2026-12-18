@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Poesía en ediciones breves y sigue a Rosa Alice Branco. No encaja con quien busca novela o relato largo, porque Ganado del Señor: 5 (El sueño de Europa) tiene 62 páginas.",
+      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve de Rosa Alice Branco. Sus 62 páginas se leen en una sentada y dejan poco margen para quien prefiera narración larga o prosa continuada.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ganado del Señor: 5 (El sueño de Europa) está en Tapa blanda en Difácil, con 62 páginas y edición de 2026-10-22. Con 62 páginas, la tapa blanda se lee en una sentada y cabe en bolsillo, útil para poesía. No hay tapa dura en formatos disponibles para esta referencia.",
+      "texto": "La única opción es la tapa blanda de Editorial Difácil para Ganado del Señor: 5 (El sueño de Europa), de Rosa Alice Branco. Son 62 páginas en castellano, así que cabe en un bolsillo y se lee entero en una tarde sin dividir la lectura. La edición es de 2026-10-22, por lo que quien busque Kindle o audiolibro deberá esperar a otra edición.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo y 12 sones para 12 poetas, este título de Rosa Alice Branco mantiene la autoría individual y la extensión corta. Se parecen en ser poesía, se diferencian en que este forma parte de la serie El sueño de Europa.",
+      "texto": "Comparte estante con 100 poemas para matar el tiempo, de Manuel Vivanco, por su formato breve de poemas y su lectura en castellano. Frente a (B)andadas, de David Rejas Plazas, Ganado del Señor: 5 (El sueño de Europa) se presenta como el quinto volumen de una serie, según indica su propio título.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9789560116741",
-        "isbn-9791387753689"
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8016a1caaa70e28b",
+  "fuente_hash": "5df5e02dcb0584ea",
   "origen": "meta-web"
 }

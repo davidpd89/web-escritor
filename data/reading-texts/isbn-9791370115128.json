@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las implicaciones jurídicas de la tecnología aplicada al sector financiero. Su carácter monográfico responde a un interés especializado, distinto del de quienes buscan instrucciones para invertir en criptoactivos.",
+      "texto": "Encaja con lectores de derecho, economía y empresa que trabajan con criptoactivos, inteligencia artificial y sistema financiero europeo. No encaja con quien busca divulgación ligera o narrativa, porque es un monográfico de 184 páginas de enfoque jurídico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una monografía de temática jurídica que relaciona la transformación tecnológica con el ámbito financiero europeo. Sus 184 páginas reúnen las aportaciones de varios autores alrededor de los criptoactivos y la inteligencia artificial.",
+      "texto": "Propone una lectura monográfica de corte jurídico y económico, centrada en criptoactivos, inteligencia artificial y sistema financiero europeo. Por autoría colectiva de María del Carmen Pastor Sempere y otros seis autores, se sitúa como obra de consulta técnica, no como ensayo general.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda facilita el subrayado y la incorporación de anotaciones durante el estudio de cuestiones jurídicas. Con 184 páginas, permite disponer de una referencia impresa de extensión contenida para consultas profesionales.",
+      "texto": "En Tapa blanda, sus 184 páginas permiten llevarlo a clase o despacho y consultarlo por capítulos. Es el único formato que consta entre los disponibles y es edición de Colex en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crisis financieras, cambio social y derecho de sociedades comparte el cruce entre finanzas y derecho, pero sin el foco en criptoactivos e inteligencia artificial. Gestión del absentismo laboral en la empresa. Paso a paso: Cómo actuar ante bajas, ausencias, retrasos y faltas de asistencia del trabajador es también manual práctico, orientado a gestión laboral y no a sistema financiero europeo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388366109",
+        "isbn-9791370651008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb55f64581b8f7c7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "82580aa021b6ba86",
+  "origen": "meta-web"
 }

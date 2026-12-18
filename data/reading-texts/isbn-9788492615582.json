@@ -4,29 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan de las aventuras humorísticas contadas mediante viñetas y de las historias articuladas alrededor de un desplazamiento. Encaja menos con quienes prefieren la narrativa exclusivamente en prosa o buscan una guía de destinos.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas de cómic en un volumen físico. La cubierta rígida protege el interior durante las consultas y relecturas, especialmente cuando se conserva como parte de una colección.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el humor y las aventuras en viñetas con Capitán Patata 2 - Quietecito o te dejo frito, de Neil Coslett. Mientras este último reúne pequeñas historias protagonizadas por un superhéroe y sus compañeros, Borja Pakrolsky adopta el planteamiento de una aventura en carretera.",
+      "texto": "Encaja con lectores que disfrutan del cómic de humor y de las historias de carretera con personajes animales. Derroteros. Un road trip de Cosas de Ratas, de Borja Pakrolsky, une aventuras y humor en 160 páginas. Quien busque un cómic dramático o una novela sin dibujos no encajará con esta propuesta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Capitán Patata 2 - Quietecito o te dejo frito, de Neil Coslett, el humor dibujado y las aventuras breves y disparatadas. El libro de Borja Pakrolsky sigue a las ratas de Cosas de Ratas en un recorrido propio. El otro título reúne cinco miniaventuras con un superhéroe y sus amigos. Quien busque humor gráfico con protagonistas animales empezará mejor por el primero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788427254985"
@@ -35,6 +28,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ba209c7b458d005",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ceda66c3dfe285f2",
+  "origen": "meta-web"
 }

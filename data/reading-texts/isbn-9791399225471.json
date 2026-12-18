@@ -4,46 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en la identidad, el desarraigo y las imágenes de carácter onírico. Se aleja de las lecturas que buscan una historia lineal o una explicación directa de las emociones.",
+      "texto": "Encaja con lectores de Poesía atraídos por la búsqueda de frontera y el yo extranjero en su propio ser. No encaja con quien busca una novela negra con investigación o con quien evita imágenes oníricas como ballenas y cárabos nocturnos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura poética de carácter introspectivo y simbólico. Las referencias al mar, los territorios insulares y los animales de naturaleza onírica sirven para explorar la percepción del hogar y la fragmentación de la identidad personal.",
+      "texto": "Propone un poemario de 64 páginas donde el hablante aparece como extranjero en su propio ser y resbala por el hielo del mundo. El libro de Salvador García Fernández presenta motivos como ballenas oníricas, cárabos nocturnos y archipiélagos disgregados, con tono insular.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 64 páginas y presenta una extensión reducida. El soporte físico permite alternar la lectura de poemas individuales con la relectura y el subrayado de imágenes o versos concretos.",
+      "texto": "Solo aparece en Tapa blanda, edición de Huerga y Fierro Editores. Con 64 páginas en tapa blanda resulta ligero para leer de una sentada y llevar en el bolso.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con La noche del niño el formato de lectura poética. Frente a la colección numerada que anuncia aquel título, Salvador García Fernández articula su propuesta alrededor del extrañamiento personal, el desarraigo y las imágenes insulares.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, La noche del niño de Salvador García Fernández coincide en poemario breve en castellano, pero centra el foco en frontera y no-lugar. Con (B)andadas, de David Rejas Plazas comparte la forma poética concisa, aunque este de Huerga y Fierro presenta motivos de archipiélagos y página en blanco.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12ef354b1676ab50",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f86d9c440b98bfb4",
+  "origen": "meta-web"
 }

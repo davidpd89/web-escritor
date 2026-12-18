@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tú al cielo y yo a los infiernos, de Elvira Gutiérrez Bartolomé, se dirige a lectores interesados en novelas románticas en castellano. Sus 430 páginas permiten distinguirla de una lectura breve; por su género, no responde a quien busca principalmente misterio o thriller.",
+      "texto": "Encaja con lectores de romance que buscan una novela larga en castellano de Elvira Gutiérrez Bartolomé. No encaja con quien evite las historias centradas en la relación sentimental, porque Tú al cielo y yo a los infiernos se presenta como romance.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tú al cielo y yo a los infiernos está disponible en tapa blanda y Kindle. La edición física reúne sus 430 páginas en un volumen que puede prestarse o regalarse; Kindle permite llevar el texto en un lector electrónico o en el móvil sin transportar el ejemplar impreso.",
+      "texto": "En tapa blanda, sus 430 páginas sirven para leer en casa sin depender de una pantalla. En Kindle, ese mismo texto se lleva entero en el móvil y permite avanzar en trayectos cortos sin cargar el volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 citas y un café (ACTUAL), de Laura Alonso, comparte el terreno del romance contemporáneo y las citas como motor de la trama. Tú al cielo y yo a los infiernos, de Elvira Gutiérrez Bartolomé, propone otra pareja y otro conflicto, con 430 páginas frente a una lectura más breve de encuentros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96c9ff018f3c05b6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6ba80c3b63424c09",
+  "origen": "meta-web"
 }

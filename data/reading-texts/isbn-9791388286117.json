@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado principalmente a estudiantes universitarios y profesionales interesados en el derecho administrativo. Su carácter académico y sus 910 páginas lo alejan de las introducciones jurídicas breves dirigidas al público general.",
+      "texto": "Está destinado a estudiantes universitarios y lectores que necesitan estudiar derecho administrativo. Su condición de manual universitario y sus 910 páginas responden a necesidades formativas distintas de las de quien busca una introducción breve al derecho.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,20 +13,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 910 páginas de la cuarta edición del manual. Por su extensión, resulta un formato orientado al estudio en escritorio, con espacio de trabajo para tomar apuntes y consultar distintos apartados.",
+      "texto": "La tapa blanda permite trabajar con el manual en papel, subrayar conceptos y añadir anotaciones durante el estudio. Por sus 910 páginas, resulta más apropiado para la consulta en un escritorio que para llevarlo habitualmente encima.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte público especializado con Actas de derecho industrial y derecho de autor y Abogacía Internacional: Nuevos horizontes de una profesión global. El manual aborda específicamente el derecho administrativo, frente a la especialización en propiedad industrial y derechos de autor del primero y la dimensión internacional de la profesión jurídica del segundo.",
+      "texto": "Abogacía Internacional: Nuevos horizontes de una profesión global y Actas de derecho industrial y derecho de autor comparten con este manual su orientación jurídica. Se diferencian por las materias que abordan: el ejercicio internacional de la abogacía y el derecho industrial y de autor, frente al estudio universitario del derecho administrativo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791388078644",
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "163662cbc13edabe",
+  "fuente_hash": "6044b6818829e638",
   "origen": "chatgpt-web"
 }

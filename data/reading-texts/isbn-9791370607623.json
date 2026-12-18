@@ -1,26 +1,41 @@
 {
   "id": "isbn-9791370607623",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Reino de Dreamia: El Rescate Mágico encaja con lectores interesados en historias imaginarias que incorporan elementos mágicos. La referencia a un rescate en el título apunta hacia un conflicto de aventuras, mientras que su componente sobrenatural se aleja de los intereses de quien busca una narración estrictamente realista.",
+      "texto": "El Reino de Dreamia: El Rescate Mágico, de Carmen Abellán Carrasco, encaja con lectores infantiles que disfrutan de la fantasía y de las aventuras con un rescate mágico. No encaja con quien busque una lectura breve o realista, porque tiene 192 páginas de mundo fantástico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 192 páginas en tapa blanda, el libro presenta una extensión que permite organizar la lectura en pocas sesiones. Su encuadernación flexible resulta práctica para llevarlo en una mochila y alternar la lectura en casa con los desplazamientos.",
+      "texto": "En tapa blanda, El Reino de Dreamia: El Rescate Mágico se lleva bien en la mochila y se lee por capítulos con sus 192 páginas. Al ser el único formato disponible, la elección es directa: tapa blanda para la lectura continuada en casa o en el colegio.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena) comparte con El Reino de Dreamia: El Rescate Mágico la magia y la aventura para lectores infantiles, aunque sigue a Abril Abremundos y no al Reino de Dreamia. Academia Unicornio. El templo secreto: Narrativa 1 también ofrece magia y aventura, pero en torno a Academia Unicornio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972936",
+        "isbn-9788408314707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99df341c1a2b3512",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6a4f91d4bf0c1748",
+  "origen": "meta-web"
 }

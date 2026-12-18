@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9798256257323",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lector interesado en historia que busca un texto breve en castellano de Eugenio Roque de Escobar. No encaja con quien espera electrónica o programación, aunque el autor tiene otros tratados técnicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, con 138 páginas en tapa blanda. Ese soporte facilita la lectura seguida y el transporte.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Tratado Completo de Electrónica Libro I y Tratado Completo de Programación, ambos de Eugenio Roque de Escobar. Se parece en autoría pero se diferencia en materia, porque Caguaguas se incluye en historia y los otros son técnica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798182963473",
+        "isbn-9798183027624"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "66dfd686d70f18e1",
+  "origen": "meta-web"
+}

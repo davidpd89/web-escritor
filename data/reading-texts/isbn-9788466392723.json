@@ -4,46 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en conocer a los escritores a través de sus propias palabras y del formato conversacional. Se aleja de quienes buscan una novela o una biografía centrada exclusivamente en una figura literaria.",
+      "texto": "Palabra de Nobel: Conversaciones con treinta y dos escritores laureados por la Academia Sueca encaja con quien quiere biografías y memorias a través de entrevistas a autores reconocidos por la Academia Sueca. No encaja con quien busca ficción del propio Xavi Ayén o un manual de escritura, porque el centro son las conversaciones recogidas por Penguin Bolsillo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Xavi Ayén reúne conversaciones con treinta y dos escritores distinguidos por la Academia Sueca. El enfoque permite acercarse a diferentes figuras literarias mediante sus intervenciones, en lugar de construir el relato alrededor de una única trayectoria personal.",
+      "texto": "Trata las trayectorias y las ideas sobre literatura de treinta y dos escritores laureados por la Academia Sueca, recogidas en conversaciones. El enfoque es el diálogo directo, con Xavi Ayén como entrevistador, en formato de libro de bolsillo de Penguin Bolsillo de 384 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda contiene 384 páginas. Su presentación facilita llevar el libro durante los desplazamientos y distribuir la lectura en sesiones dedicadas a las distintas conversaciones.",
+      "texto": "En Tapa blanda, en este caso Libro de bolsillo, sus 384 páginas de Penguin Bolsillo se llevan fácil en bolso y aguantan el uso continuo para consultar entrevistas. Es el único formato disponible en la ficha, pensado para lectura fragmentada por conversaciones.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el acercamiento a experiencias personales mediante la no ficción. La diferencia está en la perspectiva: Xavi Ayén reúne las voces de treinta y dos escritores, frente al planteamiento centrado en una trayectoria vital del otro título.",
+      "texto": "Frente a \" Las victimas del ángel exterminador, Palabra de Nobel: Conversaciones con treinta y dos escritores laureados por la Academia Sueca también parte de testimonios personales, pero aquí son treinta y dos voces de escritores laureados y no un único relato. Frente a 1 de 700. Mi historia, ambas son biografías y memorias, una coral de Nobel y otra individual.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9780557238149",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a03001d040eaf8c6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

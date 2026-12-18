@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan textos ensayísticos de extensión contenida. Sus 140 páginas responden a un tipo de lectura distinto del que busca una historia de ficción centrada en personajes y acontecimientos.",
+      "texto": "Los guardianes de lo efímero es para quien busca ensayo breve, de 140 páginas, firmado por Francisco Giménez Gracia. Su extensión lo hace lectura de una sentada para interesados en reflexión ensayística. Quien espere novela extensa o guía práctica no encaja con lo que propone.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 140 páginas en tapa blanda forman un volumen de extensión reducida que facilita el transporte. La edición impresa permite realizar anotaciones personales y recuperar fragmentos durante sucesivas lecturas.",
+      "texto": "Solo aparece en tapa blanda. Con 140 páginas, es un volumen ligero que cabe en cualquier bolso y se lee sin peso. No hay edición en tapa dura, Kindle o audiolibro recogida para este título.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los guardianes de lo efímero comparte con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) el marco de la lectura ensayística. El primero plantea desde su título la cuestión de lo efímero, mientras que el segundo delimita su campo de estudio mediante dos disciplinas filosóficas.",
+      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, Los guardianes de lo efímero no aborda historia de México sino ensayo breve de 140 páginas. Ambos figuran en tapa blanda, pero el de Francisco Giménez Gracia se centra en lo efímero y no en mitos históricos",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e662a95fa1431a94",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

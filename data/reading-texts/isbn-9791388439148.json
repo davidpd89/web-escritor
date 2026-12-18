@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en cómic historias reales de la Segunda Guerra Mundial contadas desde la mirada infantil. Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques presenta a Josette, de 13 años, y a Jean-Jacques, de 12 años, en acciones de la Resistencia; no encaja con quien quiera ficción inventada o aventuras sin contexto histórico.",
+      "texto": "Encaja con lectores jóvenes interesados en la Segunda Guerra Mundial y en la historia contada en viñetas, a través de dos protagonistas de 12 y 13 años. Quien busque una aventura inventada sin trasfondo histórico, o una lectura para niños pequeños, encontrará aquí un tono más serio.",
       "evidencias": [
         "titulo",
-        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura. Con 56 páginas, la edición de Editorial Base (es) en castellano resiste mejor el uso escolar, el préstamo y la lectura compartida de Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques. El cartoné protege el dibujo y aguanta bien como regalo o fondo de biblioteca.",
+      "texto": "Solo está disponible en tapa dura, un formato resistente para sus 56 páginas ilustradas y para releer las viñetas con calma. Su extensión corta lo hace adecuado para una lectura en una sola sesión y para regalar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los niños de la Resistencia 10. La guerra no ha acabado comparte con Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques el mismo mundo de niños en la Resistencia, aunque el décimo volumen sigue la espera de la liberación y este primero presenta a Josette y Jean-Jacques. Diario de Anne Frank (pack con: Diario de Anne Frank | Dónde está Anne Frank) (Best Seller | Ficción) también aborda la guerra desde la mirada de una joven, pero no es un cómic de historias reales de la Resistencia.",
+      "evidencias": [
         "titulo",
-        "formato_edicion",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388439254",
+        "isbn-9788466374217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa7c16044034952c",
+  "fuente_hash": "be67f2c628c760a7",
   "origen": "meta-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quizás vivir sea esto (Edición actualizada) (Obras diversas) se orienta a lectores interesados en biografías, memorias y experiencias vinculadas al tiempo libre. Sus 248 páginas ofrecen una extensión relativamente breve dentro de la no ficción; encaja menos con quienes buscan una novela fantástica o una historia de misterio.",
+      "texto": "Quizás vivir sea esto (Edición actualizada) (Obras diversas) encaja con lectores interesados en las experiencias personales abordadas desde la literatura biográfica. Su orientación hacia las memorias responde a intereses distintos de los de quienes buscan una novela de ficción o un manual de instrucciones.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quizás vivir sea esto (Edición actualizada) (Obras diversas) se publica en tapa blanda, con 248 páginas en castellano y el sello Plaza & Janés. Esta presentación permite llevar el libro en papel durante viajes o desplazamientos, con una extensión más manejable que la de obras de varios cientos de páginas adicionales.",
+      "texto": "La edición actualizada en tapa blanda contiene 248 páginas y permite disponer de la obra en papel para leerla por sesiones. El formato físico facilita señalar pasajes, recuperar fragmentos mediante marcadores y entregar el volumen como regalo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quizás vivir sea esto (Edición actualizada) (Obras diversas) comparte el terreno de la no ficción con Amor de pana: Cómo construyendo mi gran sueño, un refugio de animales, descubrí el amor más incondicional que existe (No ficción juvenil). La diferencia está en la orientación biográfica del primero frente al asunto concreto del segundo, centrado en la creación de un refugio de animales y dirigido al público juvenil.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427241572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc50a4524cd5069a",
+  "fuente_hash": "540fd6c7995f9978",
   "origen": "chatgpt-web"
 }

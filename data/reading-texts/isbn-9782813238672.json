@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores adultos que buscan relatos de terror basados en cuentos clásicos y con presencia de violencia y venganza. No encaja con quienes prefieren historias infantiles o versiones amables de Cenicienta, ya que aquí el conflicto familiar desemboca en una atmósfera de horror.",
+      "texto": "Se dirige a lectores de terror interesados en versiones macabras de cuentos tradicionales, con conflictos marcados por la crueldad familiar y la venganza. Encaja menos con quienes prefieren historias alejadas de la violencia y el horror.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La cenicienta transforma un cuento clásico en una historia de terror protagonizada por una joven sometida a la crueldad de su familia. El conflicto gira alrededor del horror, la violencia y la venganza dentro de una reinterpretación moderna y macabra.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra sus 96 páginas en un volumen físico de extensión breve, fácil de transportar y manejar durante la lectura. Es el único formato disponible para esta edición en castellano.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Ahí fuera gritando (Terror) comparte la orientación hacia el horror, por lo que ambos títulos se relacionan con la lectura de terror para adultos. La cenicienta desarrolla esa vertiente mediante una reinterpretación de un cuento clásico y un conflicto familiar marcado por la violencia, mientras que 25 días hasta Navidad se presenta como un thriller de adviento.",
+      "texto": "La cenicienta propone una reinterpretación contemporánea del cuento tradicional desde el género de terror. Sylvain Johnson convierte el sometimiento familiar y el deseo de venganza en los ejes de una historia marcada por la violencia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda contiene 96 páginas, una extensión que permite abordar la historia en pocas sesiones de lectura. El formato físico resulta manejable para llevar el libro durante desplazamientos sin cargar con un volumen extenso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad comparte con La cenicienta la transformación de un referente tradicional en una historia de género oscuro. Mientras el primero adopta la forma de un thriller de adviento, Sylvain Johnson reinterpreta un cuento popular mediante el horror, la violencia familiar y la venganza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055063",
-        "isbn-9788445018347"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4a286c484c6a596",
+  "fuente_hash": "6fb286328f45008f",
   "origen": "chatgpt-web"
 }

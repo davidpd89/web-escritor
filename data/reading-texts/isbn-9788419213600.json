@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788419213600",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con público infantil que busca un libro breve sobre ciencia, con el título Ellas (Ciencia) como eje. Sus 36 páginas lo alejan de quien espera una novela o una lectura larga continuada.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en tapa dura, un formato que protege bien un libro infantil de 36 páginas pensado para hojearse y releerse. No hay otra opción entre los formatos disponibles para llevarlo en el móvil o escucharlo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), de Paul Mason, por el interés científico dirigido a público infantil. Se diferencia de A orillas del mar (A ver, a ver), de Anna MILBOURNE, cuyo título apunta al mar frente al planteamiento general de Ellas (Ciencia).",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781474996495",
+        "isbn-9788408294825"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "b0ce7243d281e65b",
+  "origen": "meta-web"
+}

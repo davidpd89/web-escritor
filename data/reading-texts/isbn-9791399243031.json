@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo y filosofía y quiere una lectura breve de 246 páginas sobre pequeños éxitos. No encaja con quien espera novela extensa o manual técnico, porque la edición de Circulo de Tiza lo sitúa en narrativa contemporánea y ensayo.",
+      "texto": "Encaja con quien lee ensayo y filosofía y quiere detenerse a pensar en los logros pequeños de la vida diaria. Inventario de pequeños éxitos (1), de Carlos Risco, no encaja con quien busque una novela con trama ni con quien prefiera un texto de consulta rápida.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Inventario de pequeños éxitos (1) solo está en Tapa blanda, con 246 páginas en la edición de Circulo de Tiza en castellano del 2026-11-06. Al ser tapa blanda y no tener Kindle listado, funciona para lectura seguida, anotaciones al margen y préstamo entre lectores de Ensayo y Filosofía. El volumen de 246 páginas se guarda fácil en mochila y se maneja en una sola mano.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para subrayar y releer con calma. Con 246 páginas, se lee bien en sesiones cortas y se lleva en la bolsa; no hay en este caso otra edición entre la que elegir.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el terreno del ensayo y la reflexión, pero Inventario de pequeños éxitos (1) pone el foco en los éxitos pequeños. La obra de Pablo Gianera se presenta como ensayo y teoría, mientras la de Carlos Risco ordena su material como inventario.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3257767673e5e46",
+  "fuente_hash": "575077c1bb7475a0",
   "origen": "meta-web"
 }

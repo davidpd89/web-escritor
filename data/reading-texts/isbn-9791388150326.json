@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector de aventuras en infantil y juvenil que busca libro corto de 40 páginas en tapa dura. El título lo identifica como el n.º 0 de Triceratops, inicio de serie. No encaja con quien busca novela larga o ensayo.",
+      "texto": "Encaja con lectores infantiles interesados en las aventuras de extensión reducida. Sus 40 páginas permiten organizar sesiones cortas de lectura y se alejan del tipo de experiencia que buscan quienes prefieren novelas juveniles largas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, en edición de Editorial Rimpompante, con 40 páginas. Ese cartón protege mejor en manos pequeñas y aguanta el uso repetido. Es el único formato que figura en los formatos disponibles.",
+      "texto": "La tapa dura protege las 40 páginas del volumen durante su manipulación habitual. Esta encuadernación resulta funcional para la lectura compartida, las relecturas frecuentes y la conservación del ejemplar en una biblioteca infantil.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el componente aventurero y la orientación hacia lectores jóvenes con 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril). El título comparado presenta la amistad como tema y pertenece al cómic, mientras que Pablo Muñoz Muñoz ofrece un volumen infantil de 40 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788468377667"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "39a1e7ba14b29103",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

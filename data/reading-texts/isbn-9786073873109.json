@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca en castellano un texto de 176 páginas de Jordi Soler titulado Las armas de la ilusión / The Weapons of Illusion. La editorial lo incluye en Biografías y memorias y Ensayo, así que encaja con lectores de no ficción breve y no con quien busque una novela larga o literatura infantil.",
+      "texto": "Para quien sigue la obra de Jordi Soler y busca un texto breve de 176 páginas enmarcado en ensayo y relatos. No encaja con quien espere una novela larga o una guía práctica paso a paso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y también en Kindle según los formatos disponibles. La tapa blanda de Penguin Random House Grupo Editorial sirve para subrayado y préstamo; en Kindle se lleva entero en el móvil y permite búsquedas rápidas dentro de sus 176 páginas.",
+      "texto": "Cuenta con tapa blanda y Kindle. La tapa blanda, con 176 páginas, se lee en pocas sentadas y se presta bien; en Kindle se lleva entero en el móvil para subrayar y retomar fragmentos.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con El fuego de Bandung (Hispánica), de Jordi Soler, por lo que mantiene la voz de Jordi Soler pero con otro tema. Frente a ese título de corte hispánico, Las armas de la ilusión / The Weapons of Illusion es una edición de 176 páginas incluida en ensayo, más breve y centrada en otro asunto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387846602"
       ]
     }
   ],

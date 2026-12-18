@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien investiga poesía y salvación en Claudio R y quiere un estudio extenso de 378 páginas firmado por Luis Ramos de la Torre. No encaja con quien busca poemas sueltos o una introducción rápida, porque es un ensayo en tapa blanda.",
+      "texto": "Encaja con lectores interesados en las relaciones entre poesía, pensamiento filosófico y salvación. Su planteamiento ensayístico y sus 378 páginas lo sitúan en un ámbito distinto al de quienes buscan exclusivamente un poemario o una introducción breve a la literatura.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, en edición de Lastura Editorial, con 378 páginas. Ese grosor admite notas al margen y lectura por capítulos, con marca-páginas para consultas posteriores.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Acontecimientos del pensar, de Cesar Gomez Algarra, ambos son ensayo en tapa blanda centrados en pensamiento. Frente a De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde), de Francisco Varela, Evan Thompson, Eleanor Rosch, comparten interés filosófico, pero este título estudia a Claudio R desde la poesía.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 378 páginas de ensayo y permite distribuir la lectura en sesiones dedicadas a la reflexión literaria. El papel facilita incorporar anotaciones marginales y marcadores para relacionar pasajes durante la relectura.",
       "evidencias": [
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sacramento de la materia. Poesía y salvación en Claudio R comparte el interés por las cuestiones espirituales y filosóficas con Afectividad y cristianismo. Fenomenología de la religión. Luis Ramos de la Torre aborda la salvación en relación con la poesía, mientras que Paul Gilbert vincula la afectividad con la experiencia religiosa.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370331689",
-        "isbn-9788425454851"
+        "isbn-9791399254525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cd117e3d742d63c",
-  "origen": "meta-web"
+  "fuente_hash": "23d41558c4faa925",
+  "origen": "chatgpt-web"
 }

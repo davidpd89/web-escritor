@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trucos de magia para niños está dirigido al público infantil interesado en aprender trucos con cartas, objetos y enigmas. Sus explicaciones ilustradas incluyen materiales y niveles de dificultad, por lo que se orienta a la práctica de actividades y no a quienes buscan una novela de fantasía.",
+      "texto": "Encaja con quien quiere aprender magia con objetos y magia con cartas siguiendo pasos ilustrados. Trucos de magia para niños, de Viola y Barbieri Autieri, tiene 104 páginas y marca grado de dificultad para avanzar poco a poco. No encaja con quien busque solo lectura sin práctica o sin materiales fáciles de encontrar.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trucos de magia para niños está disponible en tapa dura, con 104 páginas ilustradas. Esta edición física permite consultar las instrucciones mientras se preparan los materiales y volver a los pasos de cada truco durante su ejecución.",
+      "texto": "Se ofrece en Tapa dura. En tapa dura, sus 104 páginas con ilustraciones quedan a la vista mientras se ensaya el truco y aguantan el uso repetido. Es la edición en tapa dura de Susaeta Ediciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Arta Game - Busca y encuentra, de Arta Game, ambos son libros de ocio y actividad, pero Trucos de magia para niños enseña prestidigitación y el otro busca y encuentra. Frente a LEGO® Ninjago - Universos, de DK, que trae 135 piezas LEGO® y modelo 4 en 1, el de Viola y Barbieri Autieri no incluye piezas, usa materiales fáciles de encontrar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387972165",
+        "isbn-9780241838013"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbf76c53b296900f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "335437878933864b",
+  "origen": "meta-web"
 }

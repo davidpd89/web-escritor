@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A quien buscas pequeña ula: 0 (El gato leon), de Patricia Astorga Morcillo, encaja con quien busca un libro de 36 páginas dentro de Infantil y juvenil. Quien busque un manual extenso de cocina o ensayo no lo encontrará en estas 36 páginas.",
+      "texto": "Está dirigido al público infantil y a familias que buscan libros para compartir momentos de lectura. Sus 36 páginas permiten plantear sesiones breves, frente a las lecturas infantiles de mayor extensión.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 36 páginas en la edición de Editorial Rimpompante. Ese acabado de tapa dura resiste mejor el uso repetido y el préstamo entre manos pequeñas.",
+      "texto": "La edición en tapa dura reúne 36 páginas en un volumen físico de poca extensión. La cubierta rígida aporta protección durante la manipulación frecuente y la lectura compartida en familia.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, A quien buscas pequeña ula: 0 (El gato leon) comparte el tramo de Infantil y juvenil pero no se estructura como preguntas y respuestas. Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, coincide en la edición en castellano y en tapa dura, aunque el segundo revisa una revista y el primero es obra de Patricia Astorga Morcillo.",
+      "texto": "Comparte público infantil con 100 juegos divertidos - el fútbol y 100 juegos divertidos- princesas y unicornios. Estos dos títulos de BALLON se centran en actividades lúdicas de temática específica, mientras que A quien buscas pequeña ula: 0 (El gato leon) pertenece a la producción infantil de Patricia Astorga Morcillo y tiene 36 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo",
-        "idioma",
-        "formato_edicion"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788353755235",
-        "isbn-9788402425171"
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4e699af487165f07",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

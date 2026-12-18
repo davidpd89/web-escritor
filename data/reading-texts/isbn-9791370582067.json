@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las aventuras de fantasía contadas mediante viñetas y a quienes siguen la producción de Geoff Johns. No responde a la búsqueda de una novela realista escrita íntegramente en prosa.",
+      "texto": "Se dirige a lectores de cómics que disfrutan de las aventuras fantásticas y siguen el trabajo de Geoff Johns y Gary Frank. Encaja menos con quienes prefieren historias realistas o buscan una novela convencional en prosa.",
       "evidencias": [
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 208 páginas se presentan en tapa blanda con formato bunko, una encuadernación práctica para transportar el cómic. La edición física permite apreciar la composición de las viñetas sin depender del tamaño de una pantalla.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Hyde Street nº 01: 1 (Terror) comparte la autoría de Geoff Johns, pero pertenece al terror frente a la fantasía de Dc compact. shazam de geoff johns. También cambia el equipo creativo, con Gary Frank como coautor de este último.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición presenta 208 páginas en tapa blanda con formato Bunko. Su presentación compacta favorece la lectura durante los desplazamientos y responde a las preferencias de quienes buscan cómics impresos fáciles de transportar.",
       "evidencias": [
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Geiger 02 (Ciencia ficción) comparte con Dc compact. shazam de geoff johns la autoría de Geoff Johns y Gary Frank. Ambas obras permiten seguir el trabajo de la misma pareja creativa, aunque la primera se sitúa en la ciencia ficción y la segunda pertenece a la fantasía de aventuras.",
+      "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388101793"
+        "isbn-9791387919597"
       ]
     }
   ],

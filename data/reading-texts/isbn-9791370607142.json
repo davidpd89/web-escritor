@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias que siguen la trayectoria de Miguel Ángel Cercas Rueda en POPEYE. Una vida al límite.: Cuando la palme, que me esnifen. No encaja con quien busca ficción, porque es relato de vida.",
+      "texto": "Encaja con quien lee biografías y memorias y quiere conocer la vida al límite que narra Miguel Ángel Cercas Rueda en POPEYE. Una vida al límite.: Cuando la palme, que me esnifen. No encaja con quien busque ficción o un relato breve, porque son 292 páginas de relato biográfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 292 páginas en la edición de Grupo Editorial Círculo Rojo SL. La tapa blanda queda para lectura en papel y anotación; el Kindle permite llevar las 292 páginas en el móvil.",
+      "texto": "En tapa blanda, sus 292 páginas se prestan a la lectura pausada en casa y a subrayar pasajes. En Kindle se lleva entero en el móvil y permite retomar la biografía en cualquier momento.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en enfoque biográfico con \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, ambos centrados en una vida. Se diferencia de 1 de 700. Mi historia, de Rocío Ortega López, por protagonista y contexto, manteniendo el género de memorias pero con otra voz.",
+      "texto": "Comparte el relato de una vida con Mientras el Imperio siga ahí (Una conversación): 46 (el paseo central), de Carl Schmitt, aunque este se presenta como conversación. Frente a (Historias) Bajo cero: De Barcelona a la Costa Brava: 28 (Narrativa), de Juan Vallejo Llanos, POPEYE. Una vida al límite.: Cuando la palme, que me esnifen se inscribe en biografías y memorias, no en narrativa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9782315023707",
-        "isbn-9791388202933"
+        "isbn-9788482169446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8c5d181a2a14230",
+  "fuente_hash": "97c7bc39465d7c1f",
   "origen": "meta-web"
 }

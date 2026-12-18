@@ -4,24 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El contenido encaja con estudiantes y profesionales sanitarios interesados en las consecuencias bucales de los trastornos alimentarios. Su delimitación temática lo diferencia de los libros sobre alimentación cotidiana, nutrición general o desarrollo personal.",
+      "texto": "Encaja con lectores que buscan un texto breve y formativo sobre trastornos de conducta alimentaria y su repercusión en la cavidad oral. Su enfoque es de Manuales y formación, por lo que no encaja con quien busque una novela o una lectura de divulgación general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 32 páginas, una extensión que facilita su transporte junto a otros materiales de estudio. El soporte impreso permite subrayar y realizar anotaciones durante la consulta del contenido sanitario.",
+      "texto": "La edición es en tapa blanda, publicada por Palmito Books en castellano. Con 32 páginas, se lee y se consulta en una sesión corta y ocupa poco espacio en la mochila o en el cajón de consulta. Esa brevedad lo hace práctico para repasar los trastornos de conducta alimentaria y su repercusión en la cavidad oral sin buscar entre un manual extenso.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "edicion",
+        "idioma",
         "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blanqueamiento dental comparte con este libro la autoría de Rosa Izquierdo Soler y el interés por el ámbito bucodental. La diferencia reside en el objeto de estudio: uno aborda el blanqueamiento de los dientes y el otro relaciona los trastornos alimentarios con sus consecuencias en la boca.",
+      "texto": "Comparte autora y ámbito con Blanqueamiento dental, de Rosa Izquierdo Soler, pues ambos abordan cuestiones de la cavidad oral. Este libro se centra en los trastornos de conducta alimentaria y su repercusión oral, mientras que el otro trata el blanqueamiento dental.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43e0a68861b87cdc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "96020c7efb9afcbe",
+  "origen": "meta-web"
 }

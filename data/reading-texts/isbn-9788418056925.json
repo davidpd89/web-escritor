@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia de la humanidad que prefieren acercarse a ella mediante la narrativa gráfica. Su contenido histórico lo diferencia de los cómics de ficción destinados principalmente al entretenimiento.",
+      "texto": "Encaja con lectores que prefieren acercarse a la historia en viñetas, con texto e imagen combinados, en lugar de un ensayo extenso. No encaja con quien busque el Sapiens original en prosa o un manual académico de historia.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,39 +12,38 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La formación de las civilizaciones constituye el núcleo temático de esta entrega, desarrollada mediante recursos propios del cómic. El título lo identifica como el n.º 2 de una historia gráfica dedicada a la evolución de la humanidad.",
+      "texto": "Sapiens. Una historia gráfica 2 - Los pilares de la civilización trata los pilares de la civilización en formato gráfico. Yuval Noah Harari, David Vandermeulen y Daniel Casanave cuentan esa historia con viñetas, más que con un texto corrido.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un soporte rígido para conservar y consultar sus 256 páginas de narrativa gráfica. Kindle facilita la lectura digital sin transportar el ejemplar físico, aunque una pantalla amplia permite apreciar mejor los elementos visuales.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el tratamiento gráfico de la historia humana con Sapiens. Una historia gráfica 4 - La era de las revoluciones, de Yuval Noah Harari y David Vandermeulen. La diferencia temática reside en el periodo abordado: los fundamentos de la civilización frente a las revoluciones.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 256 páginas protegen las viñetas y hacen el volumen más adecuado para releer y guardar. En Kindle se lleva entero en el móvil, aunque el dibujo se aprecia mejor en papel.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sapiens. Una historia gráfica 1 - El nacimiento de la humanidad es el volumen anterior de la misma serie gráfica, con los mismos autores. Sapiens. Una historia gráfica 3 - Los amos de la historia continúa esa serie, por lo que conviene leerlos en orden.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388387494",
-        "isbn-9791387904661"
+        "isbn-9788418006814",
+        "isbn-9788419951182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a025a7e2db87b60",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c1f5e06765a26674",
+  "origen": "meta-web"
 }

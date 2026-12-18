@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan tanto de la poesía como de la prosa poética, dos formas de expresión que reúne el volumen. Encaja menos con quienes buscan una novela articulada alrededor de una trama y sus personajes.",
+      "texto": "Encaja con quien busca poesía y prosa poética en castellano de Carlos Fernando Fondón Zaballa. No encaja con quien busca novela o ensayo extenso, porque consta de 186 páginas y la editorial la incluye en poesía.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 186 páginas de poesía y prosa poética en un volumen manejable. El soporte impreso permite marcar composiciones, anotar fragmentos y alternar la lectura continuada con sesiones más breves.",
+      "texto": "En tapa blanda las 186 páginas se hojean y regalan con facilidad. En Kindle se lleva entera en el móvil para leer poemas sueltos, dentro de los formatos disponibles Tapa blanda, Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con esta obra el interés por la expresión poética. La diferencia está en la combinación de poesía y prosa poética que presenta el libro de Carlos Fernando Fondón Zaballa frente al planteamiento centrado en poemas del otro título.",
+      "texto": "Con 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el formato breve de poemario en tapa blanda, mientras Palabras al viento: Un canto a la vida (Poesía y prosa poética) alterna poesía y prosa poética. Frente a (B)andadas, de David Rejas Plazas, ambos se inscriben en poesía, aunque el segundo es una propuesta distinta dentro del mismo género",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
+        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f49d42f41adc210a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e71ae84cc241f411",
+  "origen": "meta-web"
 }

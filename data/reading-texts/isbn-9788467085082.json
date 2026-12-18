@@ -4,44 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que disfrutan interpretando objetos cotidianos y comportamientos aparentemente inocentes como posibles pistas criminales. Aunque el conflicto comienza con una broma entre amigos, su transformación en tragedia lo aleja de una lectura centrada exclusivamente en el humor.",
+      "texto": "Encaja con quien disfruta del misterio clásico en mansión inglesa y de las bromas que derivan en tragedia. No encaja con quien evita las intrigas con muertes o prefiere relatos contemporáneos sin escenario de fin de semana en Chimneys.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El misterio nace de una alteración aparentemente pequeña dentro de una reunión social: la desaparición de un despertador. La ambientación en una mansión de la campiña inglesa y las circunstancias de la broma convierten los objetos y las acciones de los invitados en elementos centrales del enigma.",
+      "texto": "Propone un misterio con punto de partida lúdico: ocho despertadores programados a partir de las 6:30 para despertar a Gerry Wade durante una fiesta en Chimneys. La desaparición de uno de los relojes transforma la broma en tragedia y abre la investigación propia de la Biblioteca Agatha Christie.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 288 páginas y permite retroceder para comprobar detalles relacionados con los despertadores y los acontecimientos de la reunión. El audiolibro permite seguir la narración durante desplazamientos o tareas domésticas, sin necesidad de mantener la atención sobre un soporte impreso.",
+      "texto": "En tapa blanda, las 288 páginas de El misterio de las siete esferas (Biblioteca Agatha Christie) de Agatha Christie, edición de Editorial Espasa, se manejan bien para lectura seguida y para volver a la fiesta de fin de semana en Chimneys. En Kindle ocupa poco y permite llevar el caso de Gerry Wade en el móvil, y en audiolibro deja avanzar la trama de los despertadores sin tener el libro abierto.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "edicion",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con El enigmático míster Quin la autoría de Agatha Christie y el interés por las situaciones misteriosas. Se diferencian en la estructura narrativa: aquel volumen contiene doce relatos, mientras esta novela desarrolla un conflicto que comienza durante una reunión de amigos en una mansión.",
+      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie), de Agatha Christie comparte autora, colección y género de misterio y thriller, con otro caso cerrado. El asesinato de Roger Ackroyd (Edición especial con cantos tintados), de Agatha Christie coincide en autoría y planteamiento detectivesco, pero se diferencia por su edición especial coleccionista con cantos tintados y resolución en sobre sellado.",
       "evidencias": [
         "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408331520"
+        "isbn-9788467083507",
+        "isbn-9788467083934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78a53e5d0a9d147c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a0ca66bd73b9bada",
+  "origen": "meta-web"
 }

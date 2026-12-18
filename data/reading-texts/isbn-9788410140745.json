@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche El valle del hierro y Al subir la marea: Déjate arrastrar por la Euskadi más inquietante de Ane Odriozola (NdeNovela) reúne dos títulos para lectores interesados en el misterio, la novela histórica y la narrativa contemporánea. Sus 904 páginas en conjunto lo alejan de quienes buscan una lectura breve o un único volumen independiente.",
+      "texto": "Encaja con quien busca Misterio y thriller y Novela histórica ambientada en Euskadi, con Estuche El valle del hierro y Al subir la marea: Déjate arrastrar por la Euskadi más inquietante de Ane Odriozola de Ane Odriozola. No encaja con quien prefiere volumen breve o relato único, por sus 904 páginas en dos novelas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este estuche de Ane Odriozola se presenta en tapa dura y reúne El valle del hierro y Al subir la marea, con 904 páginas en total. El formato físico permite conservar ambos títulos juntos y entregarlos como regalo; su extensión hace que resulte más adecuado para leer en casa que para llevar a diario.",
+      "texto": "En Tapa dura, sus 904 páginas sostienen mejor el peso del estuche y la conservación, según la edición Tapa dura · NdeNovela de NdeNovela. Es el único formato, pensado para regalo y estantería.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Al subir la marea: Edición limitada a precio especial (Colección Especial), comparte autora Ane Odriozola y escenario, pero este estuche suma El valle del hierro y Al subir la marea en 904 páginas. La diferencia está en que el estuche reúne dos títulos en lugar de uno.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410140691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fb32891997ff42a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "554df0f794c112f5",
+  "origen": "meta-web"
 }

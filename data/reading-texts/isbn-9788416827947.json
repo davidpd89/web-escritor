@@ -4,26 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes interesados en las aventuras ambientadas en el pasado y en la narrativa de Mark Twain. Sus 256 páginas plantean una lectura más extensa que la de los cuentos infantiles breves.",
+      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras de Mark Twain y de las historias de intercambio de vidas entre un príncipe y un mendigo. No encaja con quien busque una novela adulta actual, porque es un clásico de aventuras en castellano pensado para lectores jóvenes.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 256 páginas en castellano y resulta manejable para repartir la lectura entre casa y los desplazamientos. El soporte impreso permite marcar pasajes y recuperar fragmentos durante una lectura escolar o compartida.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para leer en casa, en clase o de viaje. Sus 256 páginas permiten avanzar por capítulos sin que el libro resulte pesado para manos jóvenes.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Tom Sawyer comparte autor con esta novela y permite continuar explorando la narrativa de Mark Twain a través de otros personajes. El príncipe y el mendigo (Clásicos), en cambio, presenta el mismo título principal dentro de otra edición.",
+      "texto": "Frente a Las aventuras de Tom Sawyer, de Mark Twain, El príncipe y el mendigo: 89 (NUEVA FONTANA) comparte autor y espíritu de aventuras, pero cambia el escenario y el juego de identidades entre un príncipe y un mendigo. Quien disfrutó de Tom Sawyer encontrará aquí otra aventura de Twain con un punto de partida distinto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -37,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc5c52238fd176b4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b19d06a84d5126bd",
+  "origen": "meta-web"
 }

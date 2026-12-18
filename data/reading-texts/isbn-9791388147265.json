@@ -4,52 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela romántica contemporánea y prefieren las relaciones sentimentales como principal atractivo de la lectura. Se ajusta menos a quienes priorizan la investigación criminal, la fantasía o las aventuras sobre el componente amoroso.",
+      "texto": "Encaja con lectores de romance y narrativa contemporánea que siguen a Carley Fortune y quieren la edición especial película. No encaja con quien busca un ensayo sobre cine ni con quien evita las historias centradas en relación sentimental.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición es su vinculación con la película, recogida expresamente en el título. Penguin Bolsillo la publica en junio de 2026 con 336 páginas en castellano y una presentación de bolsillo en tapa blanda.",
+      "texto": "Esta edición se identifica como edición especial película de Todos nuestros veranos (edición especial película) (Best Seller | Ficción), en libro de bolsillo de Penguin Bolsillo. Consta de 336 páginas en castellano y fecha de publicación editorial de 2026-06-04.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "edicion",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda de bolsillo resulta práctica para transportar esta novela romántica durante las vacaciones o los desplazamientos diarios. Sus 336 páginas permiten distribuir la lectura entre varias jornadas sin recurrir a un volumen de gran tamaño.",
+      "texto": "Solo consta en Tapa blanda, con 336 páginas en libro de bolsillo. Ese tamaño facilita llevarlo en bolso y compartirlo tras el visionado vinculado a la edición especial película.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esta vez será diferente (Best Seller | Ficción) comparte autoría con esta novela de Carley Fortune y permite continuar explorando su obra. Frente a 24 historias para enamorarte en navidad: Relatos navideños, presenta una novela romántica en lugar de una colección de relatos vinculados a las fiestas navideñas.",
+      "texto": "Comparte autora y línea con Esta vez será diferente (Best Seller | Ficción) y con Te veo en el lago (Best Seller | Ficción), ambos y centrados en romance. Todos nuestros veranos (edición especial película) (Best Seller | Ficción) se distingue por presentarse como edición especial película, mientras los otros dos mantienen la edición estándar dentro de narrativa contemporánea.",
       "evidencias": [
-        "autores",
+        "titulo",
         "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791388147111",
-        "isbn-9788409929177"
+        "isbn-9788410381377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "54d507ddb2f14b9e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

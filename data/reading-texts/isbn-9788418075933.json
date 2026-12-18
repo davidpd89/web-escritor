@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido tanto a quienes empiezan a interesarse por el vino como a aficionados que desean ampliar sus conocimientos geográficos y enológicos. Su enfoque territorial y cartográfico responde a intereses distintos de los de quien busca principalmente un recetario de cocina.",
+      "texto": "Encaja con quien quiere entender el vino por territorio, suelos y viñedos, con mapas como base. No encaja con quien busca recetario o manual rápido de cata, porque Atlas Mundial Del Vino de Hugh Johnson es un atlas de 416 páginas centrado en geografía vinícola.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La octava edición actualiza el panorama vitivinícola con información sobre sostenibilidad, evolución climática y avances enológicos. Blume (naturart) la publica en castellano, con 416 páginas encuadernadas en tapa dura.",
+      "texto": "Esta es la octava edición de Blume (naturart) en tapa dura, de 2026-11-06, con 416 páginas. Introduce páginas iniciales completamente nuevas sobre cambio climático, sostenibilidad y nuevas técnicas, y 230 mapas detallados únicos con mapas de suelo creados expresamente para el libro.",
       "evidencias": [
-        "sinopsis_editorial",
         "editorial",
-        "idioma",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "El atlas reúne 230 mapas que permiten estudiar la distribución geográfica de las zonas productoras de vino, incluidos mapas específicos de sus suelos. Los textos introductorios abordan cuestiones de interés para el consumidor, mientras que la información regional permite relacionar productores, viñedos y características del territorio.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye 230 mapas del mundo del vino, con cartografía de suelos preparada para esta octava edición, y textos sobre viñedos, pueblos, terroirs y productores. Sirve para ubicar nombres de etiquetas, ver relaciones entre parcela y paisaje y consultar cambios recientes ligados a clima, sostenibilidad y ciencia enológica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 416 páginas favorece la consulta sobre una mesa y el examen de la cartografía en papel. Kindle permite acceder a la obra desde dispositivos compatibles sin transportar el volumen físico, aunque la visualización de los mapas depende del tamaño de la pantalla.",
+      "texto": "En tapa dura, sus 416 páginas y cartografía exquisita se conservan mejor para consulta y regalo y aguantan el uso en mesa. En Kindle se lleva entero en el móvil para consultar mapas y nombres en tienda o viaje, aunque el detalle del mapa se aprecia más en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -38,20 +42,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas mundial del café: Exploración, comprensión y disfrute del café, del grano a la preparación (BEBIDAS) comparte el interés por conocer una bebida desde una perspectiva amplia. Mientras el libro de Hugh Johnson concede especial importancia a la geografía vitivinícola, el de James Hoffmann aborda el café desde su materia prima hasta su preparación.",
+      "texto": "Atlas mundial del café: Exploración, análisis y disfrute del café, del grano a la elaboración (GASTRONOMIA), de James Hoffmann comparte formato de atlas geográfico, pero sobre café y no sobre vino. Bocabulario (Ensayo), de Pau Arenós se centra en léxico gastronómico y no en cartografía de regiones vinícolas como hace Hugh Johnson.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387934064",
-        "isbn-9788419043559"
+        "isbn-9788419043559",
+        "isbn-9788408317128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a207633f8f93253",
-  "origen": "chatgpt-web"
+  "fuente_hash": "72a19683ae718abe",
+  "origen": "meta-web"
 }

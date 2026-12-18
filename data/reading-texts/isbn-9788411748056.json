@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pictures Of Me, de Lino García Morales, se sitúa entre la fantasía, el misterio y el cómic o la novela gráfica. Puede interesar a quienes buscan obras vinculadas a esos géneros, pero encaja menos con lectores que prefieren narrativa realista sin elementos fantásticos ni misteriosos.",
+      "texto": "Es para quien busca relatos en castellano y una lectura contenida de 172 páginas. No encaja con quien espera una novela extensa, porque Pictures Of Me figura en Relatos y consta de 172 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pictures Of Me está disponible en tapa blanda, con 172 páginas en castellano. Es una edición física que permite recorrer sus páginas sin pantalla y conservar el ejemplar en papel para posteriores lecturas.",
+      "texto": "La opción disponible es Tapa blanda, con 172 páginas en edición de Bod - Books On Demand. Ese formato de Pictures Of Me facilita el transporte y la anotación, y corresponde a la edición publicada el 2026-09-25.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte brevedad con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), que reúne historias para leer en poco tiempo, mientras Pictures Of Me se encuadra en Relatos. Frente a 13 Elefantes Rosados, de Gaba Agudo Adriani, ambos se mueven en ficción corta, pero el de Lino García Morales se identifica por su autoría en Relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427256774",
+        "isbn-9789801883333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8299c2d1847b2248",
-  "origen": "chatgpt-web"
+  "fuente_hash": "717ccc8aef063f46",
+  "origen": "meta-web"
 }

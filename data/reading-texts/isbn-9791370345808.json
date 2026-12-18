@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791370345808",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos para soñar se dirige a primeros lectores que disfrutan de relatos mágicos acompañados de ilustraciones. La letra manuscrita facilita el acercamiento a la lectura; por su planteamiento, encaja menos con quien busca una novela larga de argumento continuo.",
+      "texto": "Encaja con primeros lectores que disfrutan de relatos de fantasía con ilustraciones y escritura en letra manuscrita para iniciarse, en 240 páginas. No encaja con quien busca cocina e historia sobre el café o aventuras en tapa blanda para público adulto.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos para soñar está disponible en tapa dura, con 240 páginas que combinan relatos e ilustraciones. La encuadernación rígida resulta práctica para conservar el volumen y compartir sus cuentos en lecturas repetidas.",
+      "texto": "Solo está en Tapa dura, con 240 páginas de Cuentos para soñar, de Equipo Susaeta. La tapa dura resiste el uso diario y las 240 páginas permiten reunir varios relatos en un único volumen de Susaeta Ediciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Tesoros de princesas (Mi estuche de libros), de Equipo Susaeta, ambos son de Equipo Susaeta en tapa dura para público infantil, pero Cuentos para soñar propone mundo mágico con bellas ilustraciones y el otro se organiza como estuche temático. Comparado con Máquinas ¡a toda marcha! (Mi estuche de libros), de Equipo Susaeta, comparten editorial y formato, aunque uno es de relatos de fantasía y el otro de máquinas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370344610",
+        "isbn-9791370344627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a083fb51f3061a67",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7d5bc899fd401300",
+  "origen": "meta-web"
 }

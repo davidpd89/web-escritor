@@ -4,7 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en una poesía de carácter reflexivo, con atención al cuerpo, la identidad y la relación entre lenguaje y experiencia vital. Su planteamiento simbólico y conceptual se aleja de la poesía narrativa de argumento y de los versos concebidos principalmente para un público infantil.",
+      "texto": "Encaja con lectores de poesía que disfrutan de una escritura breve y concentrada sobre el cuerpo, la palabra y el oficio de coser. Sus 76 páginas piden una lectura pausada, así que no encaja con quien busque una novela o un poemario extenso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El último hilo, de Diana Burzuri, propone una lectura poética en torno a la poesía como acto, marca e incisión en la piel. El hilo, la hebra y el coser articulan su manera de pensar la escritura y la vida.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +24,21 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una reflexión poética sobre la escritura, el cuerpo y las marcas que deja la experiencia. Diana Burzuri relaciona el acto de escribir con la acción de coser, zurcir e hilvanar, y recurre a la imagen de las hilanderas mitológicas para abordar la vida, el destino y el paso del tiempo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 76 páginas en un volumen físico de extensión breve, fácil de transportar y conservar. Es el formato disponible para quien prefiera leer el poemario en papel y volver sobre sus textos sin depender de una pantalla.",
+      "texto": "En tapa blanda, sus 76 páginas resultan un volumen ligero y fácil de llevar para leer y releer. Al ser el único formato disponible, la elección se reduce a esa edición de Quadrivium, Editorial.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el formato poético y la lectura a través de composiciones independientes. El último hilo, de Diana Burzuri, se distingue por su reflexión sobre el cuerpo, la escritura y el destino, con la costura como imagen que articula su planteamiento literario.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, este libro de Diana Burzuri comparte la forma poética y la brevedad. Se diferencia porque su centro es el cuerpo, la palabra y el coser, no una sucesión de poemas sobre el tiempo.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -47,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d85b47918487f4b9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f8c1b91d3f7d3686",
+  "origen": "meta-web"
 }

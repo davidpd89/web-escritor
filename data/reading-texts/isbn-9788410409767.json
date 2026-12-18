@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788410409767",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y profesionales interesados en las aplicaciones empresariales de las matemáticas. Su especialización temática responde a necesidades de formación cuantitativa, frente a quienes buscan una introducción general a la gestión de empresas.",
+      "texto": "Cálculo aplicado a la empresa y los negocios, de Alfonso Herrero de Egaña Espinosa de los Monteros, Mariano Matilla García, Alberto Muñoz Cabanes, encaja con quien estudia cálculo para aplicarlo a la empresa y los negocios. Sus 672 páginas indican un manual de trabajo continuado, no una lectura breve. Quien busca narrativa o divulgación general encontrará aquí otro tipo de libro.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 672 páginas en un volumen físico. Su extensión favorece un uso de consulta sobre el escritorio, donde resulta posible marcar contenidos y recuperar apartados durante el estudio.",
+      "texto": "Solo está disponible en tapa blanda, la edición de Editorial Sanz y Torres. Sus 672 páginas piden un uso de mesa, con papel y calculadora al lado, más que una lectura de bolsillo. No hay otra edición para comparar en este libro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el ámbito de economía y empresa, pero allí manda lo fiscal y aquí el cálculo aplicado. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, la diferencia está en la materia y en el enfoque. Quien curse empresa debe elegir según la asignatura que tenga entre manos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6544eb96d8c921d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5392a8fe6c6169d",
+  "origen": "meta-web"
 }

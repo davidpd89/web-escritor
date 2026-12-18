@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen el cómic y novela gráfica de aventuras y ciencia ficción con Teenage Mutant Ninja Turtles: Casey Jones. No encaja con quien busca narrativa sin imágenes, porque la edición es de 168 páginas en tapa blanda ilustrada.",
+      "texto": "Encaja con lectores juveniles que siguen las aventuras y la ciencia ficción en cómic y novela gráfica. No encaja con quien busque una novela de texto corrido, porque la editorial lo incluye en cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda de Moztros Producciones SL, con 168 páginas. Ese tamaño corto facilita leerlo del tirón y guardarlo junto a otros tomos de la colección.",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer las 168 páginas de Teenage Mutant Ninja Turtles: Casey Jones en casa o fuera. La edición es de Moztros Producciones en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Patrulla-x especial. centinelas, de Alex Paknadel, repite autoría de Alex Paknadel pero cambia de franquicia. Frente a Cult of the Lamb nº 01 (Novela gráfica), de Alex Paknadel, Troy Little, ambos son novela gráfica del mismo guionista, con diferente universo y protagonistas.",
+      "texto": "Comparte autor con Patrulla-x especial. centinelas, de Alex Paknadel, aunque cambia de universo y de protagonistas. Frente a Creepshow: ¡¡¡Narraciones escalofriantes y perturbadoras!!!, de Jeremy Adams, Rachel Pinnelas, Alex Paknadel, se mantiene en la aventura juvenil en lugar del relato de terror.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "titulo",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
         "isbn-9788410519466",
         "isbn-9791370130190",
-        "isbn-9791388102035"
+        "isbn-9791387953362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73c50464b74bd925",
+  "fuente_hash": "635710d4c70c41e9",
   "origen": "meta-web"
 }

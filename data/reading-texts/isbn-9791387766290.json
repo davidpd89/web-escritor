@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un poema no escrito (Libre libro), de W. H. Auden, se dirige a lectores que buscan poesía en castellano. Por su clasificación literaria y sus 136 páginas, se distingue de las novelas extensas y de los manuales de carácter práctico.",
+      "texto": "Encaja con lectores de poesía que siguen a W. H. Auden y buscan edición breve en castellano. Un poema no escrito (Libre libro) tiene 136 páginas en tapa blanda, así que es lectura corta y no antología extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ya Lo Dijo Casimiro Parker se presenta en tapa blanda y reúne 136 páginas en castellano. Su extensión permite llevar el volumen en papel y regresar a sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "Solo está en Tapa blanda. Con 136 páginas se lee en pocas sesiones y cabe en bolsillo, en edición de Ya Lo Dijo Casimiro Parker del 2026-09-18.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de leer: Ensayos literarios (Narrativa) comparte autoría de W. H. Auden, pero es ensayo sobre lectura, mientras Un poema no escrito (Libre libro) es poesía. Ambos están en castellano y en tapa blanda, con extensión contenida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426426260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "129d807f8042b159",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0f486abf6070a5cf",
+  "origen": "meta-web"
 }

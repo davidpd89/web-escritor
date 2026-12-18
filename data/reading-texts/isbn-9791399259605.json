@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a quienes prefieren las biografías y memorias en volúmenes de extensión reducida. Sus 126 páginas encajan menos con lectores que buscan una narración extensa o prefieren la ficción a la literatura memorialística.",
+      "texto": "Encaja con lectores que siguen las memorias de Antonio González Cerezo y buscan entregas breves dentro de una serie larga. No encaja con quien espere novela histórica o reportaje, porque la editorial lo incluye en biografías y memorias.",
       "evidencias": [
+        "autores",
         "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 126 páginas hacen de la edición en tapa blanda un volumen manejable para llevar fuera de casa. El ejemplar físico permite conservarlo junto a las otras entregas de Antonio González Cerezo y marcar fragmentos para futuras consultas.",
+      "texto": "Solo en Tapa blanda, con 126 páginas según la edición de Equilibros Editorial en castellano. Por su corta extensión se lee en pocas sesiones y ocupa poco en la estantería junto a los otros volúmenes.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las burbujas del agua al cocer V pertenece al mismo conjunto de títulos de Antonio González Cerezo que Las burbujas del agua al cocer II y Las burbujas del agua al cocer IV. Comparten autoría y denominación principal, pero cada volumen lleva una numeración diferente.",
+      "texto": "Respecto a Las burbujas del agua al cocer IV, del mismo Antonio González Cerezo, mantiene serie y sello, con distinto volumen dentro de la secuencia. Con Las burbujas del agua al cocer II también comparte autor y enfoque memorialístico, variando el tramo de memoria narrado.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791399101089",
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0c78deda431683b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1f560591b93a42d0",
+  "origen": "meta-web"
 }

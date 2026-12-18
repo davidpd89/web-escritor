@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes, estudiantes de educación y adultos interesados en las dificultades del aprendizaje de la lectura y la escritura. Su temática se aleja de los cuadernos infantiles destinados a practicar directamente estas habilidades.",
+      "texto": "Encaja con personas que trabajan la lecto-escritura y necesitan una referencia breve y práctica. No encaja con quien busque una novela ni un ensayo extenso, porque son 72 páginas centradas en las dificultades en la lecto-escritura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 72 páginas en castellano. Su extensión reducida facilita una lectura breve y permite conservar el ejemplar físico para consultas y anotaciones relacionadas con el aprendizaje.",
+      "texto": "Solo está en tapa blanda, con 72 páginas que se consultan en una sentada y se localizan rápido cuando surge una duda sobre la lecto-escritura. El libro de Maider Berrio Goñi, editado por Palmito Books, cabe en una mochila o en un cajón del aula para tenerlo a mano durante la sesión. Al no haber Kindle, la consulta depende de llevar el ejemplar en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital el interés por la formación y el desarrollo de habilidades. Mientras este último aborda competencias vinculadas al entorno profesional, Dificultades en la lecto-escritura se centra en el aprendizaje de habilidades lingüísticas.",
+      "texto": "En este catálogo aparece junto a títulos de formación como (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, orientado al ámbito laboral. Dificultades en la lecto-escritura, de Maider Berrio Goñi se diferencia por tratar un aprendizaje concreto, la lecto-escritura, en 72 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791388334726"
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f95944189b7507ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ce84ed4e89fcd83f",
+  "origen": "meta-web"
 }

@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales de enfermería interesados en la atención urgente de adultos con complicaciones diabéticas. Su orientación clínica resulta distinta de la que busca un lector interesado en alimentación, hábitos saludables o divulgación general sobre diabetes.",
+      "texto": "Encaja con quien estudia o ejerce enfermería y necesita pautas concretas sobre el paciente adulto en urgencias con cetoacidosis diabética. No encaja con quien busca una lectura narrativa o de divulgación general, porque su planteamiento es técnico y centrado en intervenciones.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de consulta profesional dentro de Manuales y formación, estructurada en torno a un cuadro clínico específico. Intervenciones de enfermería en el paciente adulto en urgencias: cetoacidosis diabética. parte de ese diagnóstico para ordenar actuaciones en urgencias.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,37 +21,30 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura técnica sobre la actuación sanitaria ante la cetoacidosis diabética. El contenido delimita tanto el perfil del paciente, la población adulta, como el entorno asistencial y la disciplina profesional desde la que se aborda.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Las 48 páginas de la edición en tapa blanda permiten abordar el contenido en sesiones de estudio acotadas. El ejemplar físico facilita el subrayado de conceptos relacionados con la atención de enfermería ante la cetoacidosis diabética.",
+      "texto": "Solo está disponible en Tapa blanda, con 48 páginas según la edición de Palmito Books. Ese formato ligero facilita llevarlo en el bolsillo de la uniformidad o tenerlo a mano en el servicio para consulta rápida.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene en común con Intervenciones de enfermería en técnicas de aplicación de plasma rico en plaquetas (PRP) el equipo de autoría y la perspectiva asistencial. La diferencia reside en el objeto de estudio: la atención urgente de una complicación diabética frente a los procedimientos de aplicación de plasma.",
+      "texto": "Comparte autoría y sello con Bacteriemia Zero: innovación y liderazgo de la enfermería en la prevención de infecciones en unidades de cuidados intensivos., pero este segundo trata prevención de infecciones en unidades de cuidados intensivos y el primero cetoacidosis diabética en urgencias. Frente a Intervenciones de enfermería en técnicas de aplicación de plasma rico en plaquetas (PRP), ambos describen intervenciones de enfermería, uno en técnica programada y otro en paciente adulto agudo.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9791388608346",
         "isbn-9791388608353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfb39b6d8cc6ad6e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "56c644b554a5de2c",
+  "origen": "meta-web"
 }

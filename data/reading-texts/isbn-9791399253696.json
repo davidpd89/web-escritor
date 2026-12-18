@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Protocolo del cuerpo y otras ceremonias del bajo vientre de Varios autores y quiere teatro breve en 172 páginas. No encaja con quien espera novela extensa, porque el libro se encuadra en Humor, Teatro y Arte y diseño y consta de 172 páginas.",
+      "texto": "Protocolo del cuerpo y otras ceremonias del bajo vientre encaja con lectores interesados en publicaciones artísticas de autoría colectiva. Su orientación hacia el arte y el diseño lo distancia de las lecturas destinadas exclusivamente al entretenimiento narrativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Protocolo del cuerpo y otras ceremonias del bajo vientre ofrece 172 páginas fáciles de llevar a un ensayo o lectura. Solo aparece Tapa blanda, así que la edición de Lastura Editorial se maneja en papel.",
+      "texto": "Protocolo del cuerpo y otras ceremonias del bajo vientre está disponible en tapa blanda, con 172 páginas en castellano. Para una publicación de autoría colectiva vinculada al arte y el diseño, el soporte impreso permite hojear el contenido, alternar entre distintas secciones y señalar aquellas que susciten mayor interés. La encuadernación flexible favorece su transporte y su uso como ejemplar personal de lectura y consulta.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en planteamiento con Adolescentes. Antología de obras breves teatrales, al reunir piezas cortas de varios autores como Protocolo del cuerpo y otras ceremonias del bajo vientre. Frente a El tamaño no importa 16, mantiene la antología breve pero con otro recorte temático dentro del mismo catálogo.",
+      "texto": "El tamaño no importa 16 y Protocolo del cuerpo y otras ceremonias del bajo vientre comparten la autoría colectiva. El primero reúne piezas teatrales breves destinadas al público joven, mientras que el segundo pertenece al ámbito del arte y el diseño.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417481896",
         "isbn-9788496837546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "780d22ea717dc811",
-  "origen": "meta-web"
+  "fuente_hash": "f0b2223fe4640e68",
+  "origen": "chatgpt-web"
 }

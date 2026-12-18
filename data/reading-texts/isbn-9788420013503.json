@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788420013503",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y profesionales interesados en la fisiología reproductiva de los animales domésticos. Su especialización en la espermatogénesis responde a necesidades de estudio biológico y veterinario, frente a quienes buscan conocimientos generales sobre el cuidado de animales de compañía.",
+      "texto": "Compendio de fisiología de la espermatogénesis en animales domésticos: Factores intrínsecos y ambientales en una perspectiva comparativa, de José Ernesto Hernández Pichardo, encaja con quien estudia o trabaja con fisiología animal. Su enfoque comparativo entre factores intrínsecos y ambientales marca un uso de consulta y estudio. Quien busca narrativa o divulgación general encontrará aquí otro tipo de libro.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 204 páginas dedicadas a la fisiología de la espermatogénesis animal. El formato impreso permite subrayar terminología especializada, incorporar anotaciones y mantener el compendio abierto durante consultas relacionadas con el estudio de la reproducción animal.",
+      "texto": "Solo está disponible en tapa blanda, la edición de Editorial Acribia. Sus 204 páginas se consultan con facilidad y se llevan a clase o al trabajo. No hay otra edición para comparar en este libro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte el carácter formativo, pero cambia por completo el campo: aquí fisiología animal, allí gestión. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, la diferencia está en la materia y en la autoría. Quien busque un manual debe elegir por la disciplina, no por el formato.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcd32a0a06ca3b6d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b64dda33911a862f",
+  "origen": "meta-web"
 }

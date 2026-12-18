@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un clásico de aventuras en edición cuidada para releer en casa. No encaja con quien quiere un libro de juegos o no ficción infantil actual, porque la obra es de Frances Hodgson Burnett y se encuadra en aventuras, clásicos e infantil.",
+      "texto": "Encaja con lectores de infantil y juvenil que disfrutan de clásicos de aventuras con jardín, casa y familia, a los que Penguin Clásicos sitúa también en familia y crianza. No encaja con quien busca ensayo, terror o narrativa contemporánea para adultos.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la edición especial conmemorativa de Penguin Clásicos en tapa dura. Consta de 360 páginas y conserva el título El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas). Se publicó el 2026-09-10.",
+      "texto": "Es la edición especial conmemorativa en tapa dura de Penguin Clásicos, en castellano, de El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas). Con 360 páginas, recoge íntegro el texto de Frances Hodgson Burnett con presentación conmemorativa.",
       "evidencias": [
         "titulo",
         "edicion",
+        "formato_edicion",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "formato_edicion"
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, y sus 360 páginas aguantan mejor la relectura y el regalo en estantería. Es la opción lógica para conservar un clásico de Frances Hodgson Burnett.",
+      "texto": "En tapa dura de Penguin Clásicos, las 360 páginas de El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas) aguantan mejor el uso compartido y el regalo. Al ser el único formato de esta conmemorativa, prioriza la conservación en estantería frente al bolsillo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
+        "editorial",
+        "titulo",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, ambos son infantil, pero este es una novela clásica de Frances Hodgson Burnett y aquel es divulgación histórica. Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, comparte la etiqueta de clásicos, aunque aquel trata sobre una revista y este es una novela de aventuras en tapa dura.",
+      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), ambos son para público infantil, pero aquel es no ficción histórica y este es ficción clásica de aventuras. Con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) comparte el sello infantil ilustrado, aunque aquel es repertorio biográfico y este una novela completa.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "categorias",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788402425171",
-        "isbn-9788427218062"
+        "isbn-9788427218062",
+        "isbn-9788427215023"
       ]
     }
   ],

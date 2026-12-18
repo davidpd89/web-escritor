@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Charlie, Charlie encaja con lectores que buscan misterio y thriller en una obra de extensión moderada. Sus 220 páginas sitúan la lectura en un formato más breve que el de muchas novelas extensas, por lo que responde menos a quien busca una historia especialmente larga.",
+      "texto": "Charlie, Charlie encaja con adolescentes que disfrutan de las historias de misterio con elementos de terror. Su combinación de géneros se aleja de las preferencias de quienes buscan lecturas juveniles tranquilas o desean evitar situaciones inquietantes.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Charlie, Charlie se presenta en tapa blanda, con 220 páginas en castellano. La edición de Fuerte Letra reúne el texto en un único volumen físico, adecuado para quien prefiere leer en papel y llevar el libro consigo.",
+      "texto": "Sus 220 páginas se presentan en una edición de tapa blanda destinada a la lectura en papel. La extensión permite distribuir la historia en sesiones relativamente cortas y transportar el ejemplar sin recurrir a un dispositivo electrónico.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Charlie, Charlie comparte el componente de suspense con 25 días hasta Navidad, de Per Jacobsen. Mientras que la obra de Andres Carrasco Romero combina misterio y terror para lectores juveniles, la de Per Jacobsen vincula el thriller con la cuenta atrás propia del periodo de adviento.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21e1109d274ab187",
+  "fuente_hash": "1007b05017e9e592",
   "origen": "chatgpt-web"
 }

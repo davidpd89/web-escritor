@@ -1,28 +1,44 @@
 {
   "id": "isbn-9781036953188",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en el Antiguo Egipto, la figura de Horus y las relaciones entre simbolismo zodiacal y sabiduría antigua. Su planteamiento como guía vinculada a un recorrido por el Zodíaco se diferencia de un manual de historia política o de una cronología general de las civilizaciones.",
+      "texto": "Encaja con quien busca una guía sobre el Rey Horus, el zodíaco y la sabiduría del Antiguo Egipto, firmada por Carolina B. Boschetti. Quien busque una novela o una lectura breve encontrará un texto de 296 páginas con otro planteamiento.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de Planeta Aleph de 296 páginas. El volumen físico reúne el recorrido zodiacal de Horus y su relación con la sabiduría egipcia en un formato que permite detenerse en los distintos temas y recuperar pasajes.",
+      "texto": "King Horus and his Journey around the Zodiac / El Rey Horus y su Viaje por el Zodíaco: Guía a la Sabiduría del Antiguo Egipto se ofrece en tapa blanda, en la edición de Planeta Aleph en castellano. Sus 296 páginas quedan en un ejemplar impreso que se puede subrayar, marcar con pestañas y consultar por apartados sobre Horus y el zodíaco. Para quien lo use como guía de consulta de Carolina B. Boschetti, el papel facilita volver a una página concreta sin depender de una pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 2027: Cielo y Tierra: Anuario de Ciclos, de Varios autores, por el interés en los ciclos, aunque aquel es un anuario y este se centra en Horus y el zodíaco. Frente a 13 Técnicas Anunnaki-Ulema De Poder Mental Para Una Larga Vida, Felicidad, Salud, Prosperidad, de Maximillien De Lafayette, el enfoque aquí es el Antiguo Egipto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781105873638",
+        "isbn-9791399255539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01ec739cd453ad8b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7863dac47dc198ad",
+  "origen": "meta-web"
 }

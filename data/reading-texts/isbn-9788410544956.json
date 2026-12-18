@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes y profesionales sanitarios interesados en la relación entre genética y oncología. Encaja menos con quienes buscan una explicación general del cáncer o una lectura centrada en la experiencia personal de los pacientes.",
+      "texto": "Encaja con personal de laboratorio y formación sanitaria interesado en cáncer hereditario. No encaja con quien busca novela o guía general de salud, porque es un texto de 51 páginas de Manuales y formación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura científica especializada en la dimensión hereditaria de las enfermedades oncológicas. El enfoque clínico distingue su objeto de estudio del tratamiento general de la genética y de otras formas de cáncer.",
+      "texto": "Propone lectura de manual sobre Genética clínica del cáncer hereditario. Con 51 páginas en Tapa blanda de Monsalvez2007 S.l., expone contenidos clínicos para consulta en laboratorio.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda y sus 51 páginas configuran un volumen manejable para sesiones de estudio. El formato físico permite conservar subrayados y anotaciones junto al material de formación sanitaria.",
+      "texto": "Solo consta en Tapa blanda, en edición Tapa blanda · Monsalvez2007 S.l., de 51 páginas. Es Genética clínica del cáncer hereditario, de Monsalvez2007. Al ser breve, la tapa blanda se maneja con una mano en el laboratorio, se puede anotar y guardar junto a otros manuales de la misma serie.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Genética clínica del cáncer hereditario comparte varios autores y el interés por las enfermedades oncológicas con Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico. La diferencia está en el objeto de estudio: la herencia genética del cáncer frente al diagnóstico de un grupo específico de neoplasias.",
+      "texto": "Se alinea con Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica y con Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico, que comparten autores como Mireia García López y Carlos Jiménez González. Este título se centra en genética del cáncer hereditario, los afines en autoinmunidad y neoplasias mieloproliferativas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788410545007",
         "isbn-9788410544925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2514a667bbaf35b4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ba5c87ec48bb5724",
+  "origen": "meta-web"
 }

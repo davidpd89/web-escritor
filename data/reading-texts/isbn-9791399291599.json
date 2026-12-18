@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La última y nos vamos, una obra breve de narrativa contemporánea en castellano. No encaja con quien quiere manuales técnicos o historia local, porque es ficción de 106 páginas.",
+      "texto": "Encaja con quien busca una narración contemporánea de 106 páginas para leer en dos o tres ratos cortos, en castellano. Su encaje en ocio y tiempo libre lo acerca a quien lee para desconectar, no para estudiar un tema. No encaja con quien espera una novela larga ni un libro de consulta sobre ocio.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 106 páginas en castellano editadas por Castellón Digital SL y publicadas el 2026-10-15. Ese tamaño deja leer La última y nos vamos de una sentada, marcar alguna página y prestarlo sin preocuparte por el peso.",
+      "texto": "Solo existe en tapa blanda, así que la decisión no es entre formatos sino de uso. Con 106 páginas, resulta ligero para llevar en el bolso y leer en el tren o en una espera. La edición es de Castellón Digital y salió el 2026-10-15, por lo que llega como lectura reciente y fácil de regalar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte estante con Cada día es un buen día (Novela) y con Crónicas del gato viajero (Narrativa), ambos de narrativa breve. La última y nos vamos, de Arcadi Lozano Pujol, se distingue por su voz propia y por no apoyarse en animales viajeros ni en aprendizajes cotidianos.",
+      "texto": "Se acerca a Crónicas del gato viajero (Narrativa), de Hiro Arikawa, por su aire de narración contemporánea centrada en un recorrido vital. Se diferencia en autoría, voz y materia, pues La última y nos vamos, de Arcadi Lozano Pujol, es una obra breve de 106 páginas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408313922",
         "isbn-9788426430601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c12b64e76494569",
+  "fuente_hash": "f022451eb3b00e54",
   "origen": "meta-web"
 }

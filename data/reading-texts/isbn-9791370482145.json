@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791370482145",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Se orienta a aficionados al manga y al anime con interés específico en Death Note. Su carácter de volumen temático de una colección encaja menos con lectores que buscan una novela independiente ajena a la cultura del manganime.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura reúne 144 páginas en una encuadernación rígida. Este formato facilita la conservación del ejemplar como parte de una colección física y su consulta en sucesivas ocasiones.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte colección y autoría con Colección Mundo Manganime: Ghost in the shell: XI y Colección Mundo Manganime: Neon Genesis Evangelion: X. Los tres volúmenes se distinguen por la obra de manganime a la que dedican su atención.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370482138",
+        "isbn-9791370078195"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "1f135d94cfb33342",
+  "origen": "chatgpt-web"
+}

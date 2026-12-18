@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la cognición y su estudio desde perspectivas científicas y filosóficas. Por su planteamiento ensayístico, encaja menos con quienes buscan una obra de ficción o un libro centrado exclusivamente en ejercicios de entrenamiento mental.",
+      "texto": "Para quien sigue ensayos de ciencia y filosofía y busca un texto breve de 184 páginas. SACU: Sistema de Asistencia Cognitiva Universal, de Aníbal San Frutos, encaja con lectores de Ensayo y Filosofía; no encaja con quien busque ficción o manual práctico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 184 páginas en castellano dedicadas a un tema concreto de carácter ensayístico. Su extensión permite alternar sesiones de lectura con momentos de reflexión, subrayar conceptos y volver a los pasajes que requieran una segunda lectura.",
+      "texto": "Está solo en tapa blanda, con 184 páginas en castellano de Unquinto y fecha de publicación 2026-11-16. La obra de Aníbal San Frutos lleva por título SACU: Sistema de Asistencia Cognitiva Universal y en este formato deja subrayar, anotar y llevarse en bolso por su grosor manejable. Al no haber otros formatos disponibles, no existe opción en tapa dura, Kindle o audiolibro para este ensayo de filosofía.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "formato_edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, comparte el enfoque filosófico, pero SACU plantea un sistema contemporáneo y no un estudio sobre Kant. Frente a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, coincide en el ensayo filosófico breve, aunque SACU parte del marco ciencia y asistencia cognitiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d30485268a15d90f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

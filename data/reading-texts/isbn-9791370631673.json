@@ -4,41 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Francisco Posadas y quiere un libro breve sobre el Mundial de fútbol desde el ángulo humano. No encaja con quien busca crónica técnica de partidos, porque Mundial de fútbol: Pasiones humanas al desnudo: 01 (Deporte) tiene 152 páginas y está incluido en tiempo libre.",
+      "texto": "Encaja con quien vive el Mundial de fútbol como experiencia humana y quiere leer sobre las pasiones que despierta. No encaja con quien busque un manual de táctica o un relato de ficción, porque Mundial de fútbol: Pasiones humanas al desnudo: 01 (Deporte), de Francisco Posadas, se publica como libro de tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Mundial de fútbol: Pasiones humanas al desnudo: 01 (Deporte) ofrece 152 páginas ligeras para leer entre partidos. Es el formato que figura para la edición de Letrame S.l. del 2026-10-14.",
+      "texto": "Solo está en tapa blanda, en edición de Letrame, con 152 páginas. Esa extensión permite leerlo en un par de sesiones y llevarlo al campo, al bar o de viaje durante el Mundial. Quien quiera un libro corto sobre las pasiones humanas del fútbol tiene en esta edición la única opción.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se parece a Antropología del fútbol: La cara oculta del jugador: 18 (Base Deportes), de Alberto del Campo Tejedor, por tratar el fútbol más allá del resultado, pero Mundial de fútbol: Pasiones humanas al desnudo: 01 (Deporte) es de Francisco Posadas y se centra en el Mundial. Frente a Antimadridismo, de Carlos Agrasar Celemín, difiere en enfoque y alcance, sin centrarse en un club concreto.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788409916955",
-        "isbn-9788410043275"
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95a68cae30664669",
+  "fuente_hash": "6e14208505389093",
   "origen": "meta-web"
 }

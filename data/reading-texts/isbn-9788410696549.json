@@ -4,50 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Destinado al público infantil que se acerca a El Principito mediante libros breves y manipulables. Su edición de cartón de 10 páginas y la propuesta de levantar elementos lo diferencian de las lecturas extensas y de los libros concebidos únicamente para leer texto seguido.",
+      "texto": "Encaja con quien busca el libro de Equipo Todolibro en libro de cartón de 10 páginas incluido en Infantil y juvenil. Acompaña lectura compartida de primeras edades con interacción de pestañas; no encaja con quien quiera texto largo sin manipulación.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El niño participa levantando los elementos móviles de las páginas mientras explora el pequeño planeta. Las 10 páginas de cartón permiten organizar una sesión breve de lectura compartida, alternando la observación y la manipulación del libro.",
+      "texto": "Se usa levantando las pestañas que esconde cada una de las 10 páginas. La edición en libro de cartón de Todolibro organiza una acción por página para abrir y cerrar con la mano.",
       "evidencias": [
-        "titulo",
+        "edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en Tapa dura como libro de cartón de Todolibro Ediciones. Sus 10 páginas resisten el uso diario y se sostienen de pie como pequeño expositor, sin necesidad de Kindle.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa dura, como libro de cartón de 10 páginas publicado por Todolibro Ediciones. Este soporte permite manejar las páginas y levantar los elementos interactivos durante la lectura, una característica vinculada a la propuesta de la colección.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Blancanieves y los siete enanitos (Levanta las solapas), de Equipo Todolibro, comparte el formato interactivo y la autoría, aunque se centra en otro cuento. El bosque (Tira y escucha), también de Equipo Todolibro, propone una interacción distinta, basada en tirar y escuchar en lugar de levantar elementos para explorar el pequeño planeta.",
+      "texto": "Comparte autoría con Arte con mandalas, de Equipo Todolibro, ambos de Equipo Todolibro y con 10 páginas en cartoné, pero uno propone colorear y el otro levantar pestañas sobre el pequeño planeta. Frente a Blancanieves y los siete enanitos (Levanta las solapas), de Equipo Todolibro, coincide en público de primeras edades y en libro de cartón de 10 páginas, mientras cambia el universo narrado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788410697201",
-        "isbn-9788410695702"
+        "isbn-9788410696235",
+        "isbn-9788410697201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "788d2f220c34887a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dd179da4d6371a78",
+  "origen": "meta-web"
 }

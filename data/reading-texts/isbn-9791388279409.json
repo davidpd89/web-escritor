@@ -4,65 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Murdoku 2 (edición especial SORTEO) encaja con lectores que prefieren resolver problemas de lógica y enigmas criminales antes que seguir una novela convencional. Manuel Garand plantea desafíos detectivescos relacionados con crímenes situados en distintas épocas. No está orientado a quienes buscan una narración continua sin participación del lector.",
+      "texto": "Encaja con lectores que disfrutan de resolver enigmas de detectives con reglas de sudoku y retos que exigen pensar. No encaja con quien busque una novela ni con quien prefiera resolver enigmas sin usar la lógica del sudoku.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un libro de entretenimiento interactivo basado en acertijos, razonamiento lógico y resolución de casos detectivescos. La propuesta de Manuel Garand incorpora crímenes situados en diferentes momentos históricos y exige que el lector participe en su resolución. Su estructura responde al formato de librojuego, no al de una novela policial tradicional.",
+      "texto": "El título lo identifica como el número 2 y su propuesta es resolver crímenes situados en distintos momentos mediante acertijos de lógica. Cada caso combina deducción y sudoku, y acertar tiene premio. La editorial lo sitúa en ocio y entretenimiento, con 224 páginas para resolver paso a paso.",
       "evidencias": [
-        "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Murdoku 2 (edición especial SORTEO) es una edición de Temas de Hoy publicada en rústica con solapas. Contiene 224 páginas en castellano y tiene fecha editorial del 28 de octubre de 2026. La denominación de esta edición incorpora la referencia SORTEO, vinculada a la posibilidad de obtener un premio mediante la resolución de crímenes.",
+      "texto": "Es la edición especial SORTEO de Temas de Hoy, publicada el 2026-10-28. Se presenta en rústica con solapas y en castellano, con 224 páginas manejables para resolver con lápiz y marcar la página donde quedó cada caso.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Murdoku 2 (edición especial SORTEO) se ofrece en tapa blanda, con encuadernación rústica y solapas. Sus 224 páginas permiten trabajar los acertijos directamente sobre un ejemplar físico y volver a consultar los casos mientras se razona la solución. El formato en papel facilita mantener a la vista los problemas detectivescos.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para escribir y resolver los acertijos en cualquier parte. Sus 224 páginas en rústica con solapas se manejan bien sobre la mesa.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Murdoku (edición especial SORTEO), también de Manuel Garand, combina asesinatos, sudokus y problemas de lógica, mientras que Murdoku 2 (edición especial SORTEO) incorpora crímenes relacionados con distintas épocas. Murdoku: Vuelta al mundo mantiene la combinación de investigación y razonamiento, pero traslada sus desafíos a escenarios de diferentes lugares del planeta.",
+      "texto": "Murdoku (edición especial SORTEO), de Manuel Garand, comparte autor y mecánica, pero es el primer libro y no sitúa los casos a través del tiempo. Murdoku: Viaje al pasado: 80 acertijos de lógica y asesinatos (Voces de hoy), de Manuel Garand, se acerca más por sus 80 acertijos de lógica y asesinatos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388279386",
-        "isbn-9791388279720"
+        "isbn-9791388279119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a8ff0a355c053ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "de950a87c5dce7e5",
+  "origen": "meta-web"
 }

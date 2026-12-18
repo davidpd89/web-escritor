@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788426741059",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a responsables de equipos, directivos y profesionales interesados en incorporar la inteligencia artificial generativa a sus decisiones y procesos de trabajo. Su orientación ejecutiva encaja menos con quienes buscan una introducción exclusivamente científica a esta tecnología o un manual centrado en programación.",
+      "texto": "Está orientado a directivos y profesionales interesados en incorporar la inteligencia artificial generativa a la gestión empresarial. Su enfoque ejecutivo prioriza la productividad y la toma de decisiones, por lo que responde a necesidades distintas de las de quien busca ficción o divulgación científica general.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,19 +12,21 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 380 páginas y permite utilizar el libro como material de consulta profesional en el escritorio. El soporte impreso facilita señalar apartados relacionados con la productividad, añadir notas de trabajo y recuperar contenidos durante la planificación de decisiones.",
+      "texto": "La tapa blanda contiene 380 páginas destinadas a la formación en el uso ejecutivo de la inteligencia artificial generativa. El soporte impreso permite marcar conceptos relacionados con la productividad, añadir notas y mantener el volumen a mano durante las consultas profesionales.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gestión de proyectos de inteligencia artificial comparte con esta obra la perspectiva profesional y la participación de Adrián González Sánchez. Aquel título se concentra en dirigir proyectos tecnológicos, mientras que Inteligencia artificial generativa en Microsoft Azure aborda una plataforma concreta. Este volumen sitúa el foco en el liderazgo ejecutivo, la productividad y las decisiones empresariales.",
+      "texto": "Gestión de proyectos de inteligencia artificial e Inteligencia artificial generativa en Microsoft Azure comparten la autoría de Adrián González Sánchez y el interés por la aplicación profesional de esta tecnología. El primero aborda la dirección de proyectos y el segundo una plataforma tecnológica concreta, mientras que este manual se centra en las decisiones ejecutivas y la productividad.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee8938f3fccf6a3e",
+  "fuente_hash": "cd14d28c5a7818b5",
   "origen": "chatgpt-web"
 }

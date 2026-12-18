@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan fantasía con romance y siguen una saga cuya entrega anterior ya conocen. No encaja con quien prefiere novela contemporánea sin elementos fantásticos, porque este volumen de Rachel Schneider se inscribe en fantasía y novela juvenil.",
+      "texto": "Encaja con quien sigue sagas de fantasía con romance y lee narrativa juvenil; el título lo identifica como el n.º 2 y pide conocer la entrega anterior. No encaja con quien busca novela autoconclusiva o evita los libros de 560 páginas con trama romántica central.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es en tapa dura de Crossbooks y se identifica como Edición con cantos tintados. Consta de 560 páginas y se publicó el 2026-07-08, y el título lo identifica como el n.º 2.",
+      "texto": "Esta edición es la de Crossbooks en tapa dura que indica el título Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción). Consta de 560 páginas y fecha de publicación 2026-07-08, con el acabado de cantos tintados que la separa de otras ediciones sin ese detalle.",
       "evidencias": [
-        "formato_edicion",
-        "edicion",
+        "titulo",
         "editorial",
+        "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "titulo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 560 páginas aguantan mejor la relectura y luce como regalo por los cantos tintados. Es el único formato recogido para este volumen, pensado para conservar en estantería.",
+      "texto": "Entre los formatos disponibles solo figura Tapa dura para este libro de Rachel Schneider. En tapa dura, las 560 páginas aguantan mejor el regalo y la relectura, y conservan los cantos tintados.",
       "evidencias": [
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "formato_edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Despertar (Crónicas Vampíricas, 1) (Novela) comparte el público juvenil y el componente fantástico con romance, aunque aquel inicia saga vampírica y este es la segunda entrega de Fuego y metal. Respecto a Donde nace la noche (Romantasy), ambos se mueven entre fantasía y romance, pero la edición de Rachel Schneider se presenta en tapa dura con cantos tintados.",
+      "texto": "Frente a Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial), de Nerea Llanes, comparte la condición de segunda entrega juvenil con edición especial, pero Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción) se mueve en fantasía y romantasy. Frente a Donde nace la noche (Romantasy), de Emily Rath, coincide en romantasy y romance, aunque el de Rachel Schneider es continuación identificada en el título.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788408316329",
+        "isbn-9788408325635",
         "isbn-9788445018798"
       ]
     }

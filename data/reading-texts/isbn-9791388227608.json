@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca ensayo y psicología y quiere un texto breve de Miguel Morate como El símbolo y la herida. No encaja con quien espera una novela o una guía práctica extensa, porque la edición es un ensayo de 194 páginas.",
+      "texto": "Encaja con lectores interesados en la reflexión psicológica desde el ensayo. Por su orientación temática, se ajusta menos a quienes buscan exclusivamente ficción de entretenimiento o lecturas alejadas de la psicología.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El símbolo y la herida está disponible en Tapa blanda, en edición de Libros Indie con 194 páginas. Ese formato facilita subrayar y volver a pasajes concretos. Al ser la única opción listada, no hay alternativa en Kindle o audiolibro dentro de los formatos disponibles.",
+      "texto": "Sus 194 páginas en tapa blanda forman un volumen manejable para alternar sesiones de lectura y reflexión. El soporte impreso permite subrayar pasajes, incorporar anotaciones y volver a fragmentos concretos.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la dimensión psicológica de la experiencia humana con A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento), de Casilda Sánchez Varela. Ambos se sitúan en el terreno de la reflexión, aunque este último centra expresamente su atención en la soledad.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418967931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e483a3b7c0c439d",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

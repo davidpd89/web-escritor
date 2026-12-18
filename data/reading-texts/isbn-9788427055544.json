@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de aventuras que buscan una historia de 192 páginas en castellano dentro de infantil. No es un libro de no ficción ni un manual, sino una narración de Iker Unzu incluida en aventuras e infantil.",
+      "texto": "Para quien busca aventuras con toque de terror en 192 páginas y lectura rápida. Vacaciones infernales entra en aventuras, terror, infantil y pide ganas de sustos ligeros, no de terror adulto. No encaja con quien quiere aventura sin elementos de miedo.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 192 páginas, resulta manejable para mochila y lectura por tramos. El formato mantiene el peso bajo para llevarlo de vacaciones.",
+      "texto": "En tapa blanda, sus 192 páginas caben en mochila y aguantan el trote de vacaciones. Es el formato disponible para esta edición de Ediciones Martínez Roca en castellano. No hay aquí tapa dura ni Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics) comparte la etiqueta de aventuras para público joven, pero Verne es clásico de exploración y Vacaciones infernales es terror veraniego actual. Frente a 4 cobayas mutantes. La bestia de las profundidades: (4 guinea pigs. The beast of the deep - Spanish Edition) (HARPERKIDS), coincide en criaturas y misterio, aunque ese título parte de serie animal y este de vacaciones.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9788418279614"
       ]
     }
   ],

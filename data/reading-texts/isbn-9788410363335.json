@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la narrativa contemporánea en castellano. Por su género, queda fuera de las preferencias de quienes buscan específicamente manuales prácticos o textos de divulgación.",
+      "texto": "Perra vieja, de Aida Sandoval, encaja con quien busca narrativa contemporánea en castellano y prefiere una lectura de 285 páginas. Quien busque otro género o una obra breve puede no encontrar aquí lo que espera.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Difácil en tapa blanda reúne 285 páginas en castellano, una extensión que permite repartir la lectura en varias sesiones. Su cubierta flexible ocupa menos espacio que una encuadernación rígida al guardarla en un bolso o una mochila. Para quienes acostumbran a subrayar pasajes o señalar fragmentos durante la lectura, el formato físico también permite incorporar anotaciones y marcapáginas.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa contemporánea, Perra vieja (Clásicos del siglo XXIII) comparte espacio de lectura con 1+1 Clásicos POP. La diferencia comprobable está en la autoría: el primero lleva la firma de Aida Sandoval, mientras que el segundo reúne a varios autores.",
+      "modulo": "que_formato_elegir",
+      "texto": "Perra vieja (Clásicos del siglo XXIII), de Aida Sandoval, se presenta en tapa blanda en la edición de Editorial Difácil. Sus 285 páginas en castellano caben en un bolso y se sostienen con una mano en el transporte, y el formato blando facilita abrir el libro en cualquier página para retomar la lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Perra vieja, de Aida Sandoval, presenta una sola autoría frente a una obra firmada por dos autoras. Ambas aparecen en el catálogo junto a 25 últimos veranos (Memorias), de Stephan Schäfer, que se distingue por su forma de memorias.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387788476"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a1ce4f78785eb7c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac98890dddfa18e5",
+  "origen": "meta-web"
 }

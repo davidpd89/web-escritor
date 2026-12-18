@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía escrita en Granada entre 1940 y 1979 y en su contexto. El volumen de Juan J. León se encuadra en la colección Pío Cid y la editorial lo incluye en poesía y ensayo. No encaja con quien busca poemas sueltos para lectura infantil o una antología general sin marco temporal.",
+      "texto": "Poesía en Granada: De 1940 a 1979: 2 (Pío Cid), de Juan J. León, encaja con quien busca poesía y ensayo en castellano sobre un periodo concreto. Con 294 páginas en tapa blanda, no es lectura para quien espera novela o relato infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se encuentra en tapa blanda dentro del catálogo de Publicaciones de Diputación Provincial de Granada, con 294 páginas. Ese volumen da margen para desarrollar un recorrido por autores y etapas entre 1940 y 1979. La tapa blanda facilita el manejo en lectura de consulta y la toma de notas.",
+      "texto": "Solo figura Tapa blanda, con 294 páginas. Ese soporte pesa poco y admite anotaciones y lectura seguida, sin alternativa aquí en tapa dura, Kindle o audiolibro para este título.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a Desde que te vi morir (Hispánica), de Javier Marías, por compartir foco literario en castellano, aunque Poesía en Granada: De 1940 a 1979: 2 (Pío Cid) acota el tramo 1940 a 1979 en Granada. Frente a Augusto Ferrán, Gustao Adolfo Bécquer y los dioses desterraados en el Moncayo: 422 (Olifante), de Jesús Rubio, el libro de Juan J León mantiene el estudio poético con 294 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791399217858",
+        "isbn-9788420477695"
       ]
     }
   ],

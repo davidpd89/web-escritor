@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue sagas de fantasía y aventuras con Aras. Leyendas de la ciudad blanca: IV El trono de Aras, de Jaume Castejón Martí. El título lo identifica como el n.º IV, así que encaja mejor habiendo leído lo anterior; no encaja con quien busca relato autoconclusivo sin continuidad.",
+      "texto": "Aras. Leyendas de la ciudad blanca: IV El trono de Aras, de Jaume Castejón Martí, encaja con quien sigue relatos de fantasía y aventuras y quiere continuar una serie ya iniciada. El título lo identifica como el n.º IV, así que no encaja con quien busque una historia independiente ni con quien prefiera empezar por el primer volumen.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, con 384 páginas. Ese volumen de Grupo Editorial Círculo Rojo SL se lleva mejor en papel para seguir la saga y marcar el hilo de Aras.",
+      "texto": "Solo está disponible en tapa blanda, en la edición de Grupo Editorial Círculo Rojo. Con 384 páginas, es un volumen manejable para leer en casa o llevar de viaje y para seguir la trama sin un ejemplar demasiado pesado.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, que presenta magia, humor y aventuras en una serie middle grade, este libro pertenece a una saga de fantasía y aventuras ya en su cuarta entrega. Frente a A returner's Magic should BE special 06: 6, de WOOKJAKGA, USONAN, comparte el hecho de ser una entrega avanzada de una serie, pero aquí el mundo es la ciudad blanca de Aras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981827",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b3ae44a964913fe",
+  "fuente_hash": "3eb0bdcf9c47f0cb",
   "origen": "meta-web"
 }

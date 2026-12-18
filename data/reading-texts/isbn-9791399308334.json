@@ -4,47 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en el duelo, la soledad durante la vejez y la reconstrucción emocional tras una pérdida. Aunque el desplazamiento en bicicleta estructura la historia, su interés principal reside en la transformación personal y no en la aventura deportiva.",
+      "texto": "Encaja con lectores adultos que disfrutan de relatos breves sobre duelo, vejez y segundas decisiones vitales. No encaja con quien busque una novela larga, coral o centrada en personajes jóvenes.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Beatus Iberus plantea una historia de transformación personal vinculada al duelo y al envejecimiento. El recorrido ciclista junto al Ebro proporciona el marco narrativo para explorar cómo los encuentros con otras personas modifican la relación del protagonista con su propia existencia.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta una narración de 90 páginas, una extensión que permite completar la historia en pocas sesiones de lectura. El formato físico también facilita llevar el ejemplar durante desplazamientos o reservarlo para momentos de lectura breves.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Beatus Iberus y 1+1 Clásicos POP permiten comparar propuestas de distinta autoría dentro de la narrativa. Frente a la autoría colectiva de 1+1 Clásicos POP, Francisco Hermoso de Mendoza desarrolla una historia individual centrada en la viudez, el envejecimiento y la recuperación de los vínculos humanos.",
+      "texto": "Beatus Iberus, de Francisco Hermoso de Mendoza, propone una narrativa contemporánea breve sobre un hombre de setenta años que vive replegado tras perder a su mujer. La historia arranca cuando decide atravesar el Ebro en bicicleta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 90 páginas se leen en una o dos sesiones y se llevan sin peso en una mochila o un bolso. Es el único formato disponible entre los recogidos, así que la elección pasa por ese ejemplar en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, comparte la mirada sobre el paso del tiempo y los balances vitales, pero aquí la historia es una ficción breve con un viaje concreto y no un relato memorialístico. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide en la narrativa contemporánea breve, aunque este libro se centra en un solo protagonista mayor.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387788476"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5187ac2702633448",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3bb5b8b0a7d25de",
+  "origen": "meta-web"
 }

@@ -4,45 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores juveniles interesados en la fantasía presentada mediante narrativa gráfica. Su formato responde a preferencias distintas de las de quienes buscan novelas fantásticas escritas íntegramente en prosa.",
+      "texto": "Encaja con lectores juveniles que buscan cómic de fantasía con un caballero como protagonista. Al ser el vol.01, permite empezar la serie desde el principio sin haber leído entregas anteriores.",
       "evidencias": [
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de fantasía juvenil en formato de cómic, con la narración visual como parte de la experiencia. El título lo identifica como el n.º 01, dentro de una edición que consta de 190 páginas.",
-      "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 190 páginas y se presenta en formato Bunko. Su encuadernación flexible permite transportar el volumen y disfrutar de la narración gráfica en papel durante sesiones de lectura fuera de casa.",
+      "texto": "Solo está en tapa blanda, en formato bunko de Ediciones Babylon, con 190 páginas. Ese formato manejable sirve para la lectura en casa o fuera y para iniciar la colección sin ocupar mucho espacio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con After God 7 (Shônen) por su orientación hacia la narrativa gráfica juvenil. El título de Sumi Eno plantea una distopía centrada en la supervivencia humana, mientras que Old knight, new post: la nueva espada de la reina vol.01 se presenta dentro de la fantasía y lleva una numeración inicial.",
+      "texto": "A returner's Magic should BE special 06: 6 comparte el terreno de la fantasía juvenil en cómic, pero es el sexto tomo de otra serie. After God 7 (Shônen) también es cómic juvenil, aunque se sitúa en un Tokio apocalíptico y va por el séptimo volumen.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9788467981827",
         "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ec81298decee49e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d85968ccf2eb878",
+  "origen": "meta-web"
 }

@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de álbumes ilustrados que buscan Aventuras y Relatos navideños en formato corto. La loca navidad del señor viladomat (Álbumes ilustrados), de Robert Barry, tiene 42 páginas en tapa dura. No encaja con quien necesita novela con capítulos o texto largo sin apoyo visual.",
+      "texto": "La loca navidad del señor viladomat (Álbumes ilustrados), de Robert Barry, encaja con niños que disfrutan de los álbumes ilustrados y de las historias de Navidad con aventuras. No encaja con quien busque una novela larga ni con lectores adultos que prefieran relatos sin ilustraciones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, con 42 páginas pensadas para lectura compartida y para resistir el uso repetido. El cartoné protege las páginas ilustradas y aguanta el paso de manos y mochila. Funciona bien como regalo que se abre sobre mesa y se relee cada diciembre.",
+      "texto": "En tapa dura, sus 42 páginas se sostienen bien en la lectura compartida y resisten el uso repetido. Solo está disponible en ese formato, pensado para leer el álbum en papel y ver las ilustraciones a tamaño completo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Cuentos de dinosaurios, mamuts y otros seres prehistóricos (Cuentos para todos) por ser relato breve pensado para leer en voz alta, pero aquel lleva el tema a la prehistoria y La loca navidad del señor viladomat (Álbumes ilustrados) a una navidad disparatada. Con El pirata Pepe y la princesa: 59 (Cuentos de ahora) comparte extensión corta y tono de aventura para primeras lecturas, mientras cambia piratas y princesas por una celebración invernal.",
+      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, comparte con La loca navidad del señor viladomat (Álbumes ilustrados) el público infantil. Se diferencia en el tema y en la autoría: Fabregat presenta momentos de historia, mientras Robert Barry cuenta una aventura navideña ilustrada.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412901153",
-        "isbn-9788467539233"
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f46bf3e45e272d8d",
+  "fuente_hash": "f832fa7eabd75716",
   "origen": "meta-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una cita con las células: Reflexiones ciéntificas de una mujer artista y libre de 1900 se orienta a lectores interesados en la relación entre ciencia, creación artística y memoria personal. Su vinculación con las biografías y el arte la distingue de un manual científico especializado o de una novela centrada en una trama ficticia.",
+      "texto": "Encaja con lectores de Ensayo y Divulgación científica interesados en arte y diseño y en reflexiones científicas contadas por Chelín Always. No encaja si busca una novela larga, porque Una cita con las células: Reflexiones ciéntificas de una mujer artista y libre de 1900 tiene 114 páginas y formato de ensayo breve.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una cita con las células: Reflexiones ciéntificas de una mujer artista y libre de 1900 cuenta con una edición en tapa blanda de 114 páginas. El volumen en castellano ofrece una extensión contenida para leerlo en papel, transportarlo y conservarlo junto a otros libros de arte y memorias.",
+      "texto": "Solo existe en Tapa blanda, con 114 páginas y edición de Blurb en castellano. Una cita con las células: Reflexiones ciéntificas de una mujer artista y libre de 1900 de Chelín Always resulta ligero en mano, fácil de subrayar y de consultar en mesa por su extensión breve.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
+        "titulo",
+        "autores",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede cotejarse con Euskal Herriko zuhaitz monumentalak / Árboles monumentales de Euskal Herria (Ensayo), de Vicente Guinea González de Artaza, que también es ensayo con foco en naturaleza. A diferencia de La condición urbana: 180 (¿Que sabemos de?), de Francisco Colom González, aquí la autora Chelín Always cruza ciencia con mirada artística desde 1900.",
+      "evidencias": [
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387673383",
+        "isbn-9788400116224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64cb77b730a5fb69",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e548831aadf1f4b3",
+  "origen": "meta-web"
 }

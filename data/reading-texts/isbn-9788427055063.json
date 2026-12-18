@@ -4,35 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 16 años que disfrutan del suspense psicológico, las amenazas en entornos familiares y las historias navideñas alejadas del tono festivo. No responde a las expectativas de quien busca una lectura de Navidad reconfortante o centrada exclusivamente en las relaciones familiares.",
+      "texto": "Encaja con quien disfruta de los thrillers con cuenta atrás y de la tensión en torno a unas vacaciones familiares. Quien prefiera una lectura navideña ligera o sin amenaza encontrará aquí un planteamiento distinto.",
       "evidencias": [
-        "edad_recomendada",
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada comienza a los 16 años. La combinación de terror, deterioro de las relaciones familiares y un juego con consecuencias mortales puede resultar inquietante para lectores sensibles a las amenazas contra familias.",
+      "texto": "La edad recomendada es a partir de 16 años. El juego del amigo invisible se plantea como mortal, así que conviene tener en cuenta esa amenaza antes de elegirlo para lectores sensibles.",
       "evidencias": [
         "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "25 días hasta Navidad propone una lectura de suspense organizada alrededor de un calendario de adviento. Su estructura permite avanzar mediante un capítulo diario, mientras el intento de recuperar la unión familiar queda condicionado por una amenaza mortal.",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, propone un thriller de adviento con un capítulo por día antes de Navidad. La trama gira en torno a Adam Gray y unas vacaciones familiares para recomponer lazos desgastados.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas contiene 408 páginas y permite seguir físicamente el progreso de la lectura durante el adviento. La versión Kindle facilita mantener esa rutina diaria desde un lector electrónico o el móvil, especialmente durante los desplazamientos navideños.",
+      "texto": "La tapa blanda de Ediciones Martínez Roca viene en rústica con solapas y suma 408 páginas, así que permite marcar cada día y seguir el calendario en papel. En Kindle, el mismo texto se lleva entero en el móvil para leer el capítulo del día fuera de casa. Quien lo quiera para regalo o para releerlo encontrará más cuerpo en la edición en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles",
@@ -41,13 +45,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 días hasta Navidad puede compararse con A ciegas: 51 (Noches Negras), de Josh Malerman, dentro de las lecturas asociadas al terror. La particularidad de la obra de Per Jacobsen reside en su ambientación navideña y en la organización del suspense mediante capítulos destinados a una lectura diaria.",
+      "texto": "El catálogo acerca 25 días hasta Navidad, de Per Jacobsen, a A ciegas: 51 (Noches Negras), de Josh Malerman, como lectura afín en terror y misterio. Frente a ese título, el libro de Per Jacobsen ordena la lectura con un capítulo por día antes de Navidad y centra la tensión en unas vacaciones familiares.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791387690458"
@@ -56,6 +60,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a5052fe34df5b79",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d85a02fa3555f62",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan resolviendo enigmas criminales mediante la observación de escenas y la búsqueda de pistas. Su propuesta de investigar doce casos encaja menos con quien prefiere una novela policíaca de lectura continua, sin tener que intervenir en la resolución.",
+      "texto": "Está pensado para lectores aficionados a los acertijos criminales, la observación visual y la deducción. La participación activa en la resolución de los casos lo diferencia de las novelas policiacas convencionales, destinadas a seguir una investigación mediante la lectura.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición manejable de 224 páginas para examinar los casos en papel; la tapa dura aporta una encuadernación más rígida para las consultas repetidas. Kindle permite llevar los enigmas en un dispositivo de lectura, aunque para observar las escenas conviene tener en cuenta el tamaño de su pantalla.",
+      "texto": "La tapa dura favorece la conservación del libro durante consultas repetidas, mientras que la tapa blanda facilita el transporte de sus 224 páginas. Kindle permite resolver los casos en un dispositivo electrónico, preferiblemente con una pantalla que facilite la inspección de los detalles visuales.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas) comparte autor y método de resolución con este libro. Ambas propuestas requieren examinar escenas criminales, aunque sus respectivos títulos plantean preguntas distintas: identificar al responsable o determinar la naturaleza de una muerte.",
+      "evidencias": [
         "titulo",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401042157",
+        "isbn-9788401042164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c46fbf93673048b",
+  "fuente_hash": "3c94d34febaa9663",
   "origen": "chatgpt-web"
 }

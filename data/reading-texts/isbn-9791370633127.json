@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta al público infantil interesado en explorar el significado del amor desde una perspectiva de desarrollo personal. Su enfoque de autoayuda responde menos a los intereses de quienes buscan exclusivamente aventuras, misterios o actividades recreativas.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 106 páginas en castellano. Su extensión permite repartir la lectura en sesiones breves y reservar momentos para conversar en familia sobre el tema central del libro.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte la orientación educativa infantil con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil). La diferencia reside en el aprendizaje que plantea cada obra: Laura Montero Ramos se centra en el amor desde la autoayuda, mientras que Mercè Fabregat aborda acontecimientos históricos.",
+      "texto": "Encaja con lectores jóvenes que quieren pensar sobre el amor desde la autoayuda, con un texto en castellano. No encaja con quien busca una novela romántica o un manual para adultos, porque Yago descubriendo el amor: 01 (Autoayuda), de Laura Montero Ramos, es un libro infantil y juvenil de autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Yago descubriendo el amor: 01 (Autoayuda), de Laura Montero Ramos, se ofrece en tapa blanda y en castellano, con 106 páginas; el título lo identifica como el n.º 01. El formato blando y esa extensión lo hacen cómodo para llevar en la mochila y leer por capítulos, en casa o en clase. Quien lo lea como autoayuda para lectores jóvenes encontrará un libro manejable, no un manual grueso para adultos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, por estar dirigido a lectores infantiles. Se diferencia de 100 juegos divertidos - el fútbol, de BALLON, en que este último es un libro de juegos, mientras Yago descubriendo el amor: 01 (Autoayuda), de Laura Montero Ramos, trata el amor desde la autoayuda.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9789403239484",
         "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "191bb1478cda2aa9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "300989759c3c5d34",
+  "origen": "meta-web"
 }

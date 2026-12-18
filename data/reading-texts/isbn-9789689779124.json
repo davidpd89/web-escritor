@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Cuerpos Fugitivos: Trece Relatos de Terror una colección breve de terror, fantasía y ciencia ficción en formato relatos; con 204 páginas se lee a ratos. No encaja con quien evita el terror o quiere una novela larga de un solo arco de Javier Sainz Luna.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 204 páginas de Cuerpos Fugitivos: Trece Relatos de Terror de Javier Sainz Luna se llevan como libro de mesilla y subrayable; en Kindle ocupa poco y permite llevar los trece relatos en el móvil. Ambas opciones corresponden a los formatos disponibles que indica la ficha.",
+      "texto": "Encaja con lectores de Terror que buscan relatos breves y variados, con trece historias en 204 páginas. No encaja con quien quiere una novela larga de un solo arco, porque Cuerpos Fugitivos: Trece Relatos de Terror de Javier Sainz Luna está planteado como antología.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El volumen de 204 páginas circula en Tapa blanda y en Kindle, los dos valores de los formatos disponibles. Cuerpos Fugitivos: Trece Relatos de Terror es de Javier Sainz Luna; la tapa blanda sostiene la relectura de cuentos y el Kindle deja leer un relato por noche sin peso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Ahí fuera gritando (Terror) por reunir miedo en formato breve, aunque uno es antología de trece piezas y el otro compila voces diversas. Con Anatomía del miedo comparte la idea de antología donde lo cotidiano se tuerce, pero Cuerpos Fugitivos: Trece Relatos de Terror de Javier Sainz Luna concentra el terror en 204 páginas de autor único.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788445018347",
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29950853716a9f13",
+  "fuente_hash": "01e01d1f910c926c",
   "origen": "meta-web"
 }

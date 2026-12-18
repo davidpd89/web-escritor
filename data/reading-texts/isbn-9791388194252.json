@@ -4,45 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca el título de Rubén Domínguez publicado por Terra Ignota Ediciones S.l. No encaja con quien espera una novela o un libro de historia.",
+      "texto": "Soles en barrena, de Rubén Domínguez, encaja con quien lee poesía en castellano y prefiere un libro breve para leer en pocas sesiones. La editorial Terra Ignota Ediciones lo publica en tapa blanda y con 98 páginas, un tamaño propio de un poemario concentrado, no de una novela. No encaja con quien busca una trama continuada, personajes o un poemario extenso para leer durante semanas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "idioma",
         "editorial",
-        "idioma"
+        "formato_edicion",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Soles en barrena se ofrece en Tapa blanda, con 98 páginas en tapa blanda de Terra Ignota Ediciones S.l. publicado el 2026-10-01. Con ese volumen en castellano, resulta ligero para llevar y para relecturas cortas sin ocupar sitio.",
+      "texto": "La única opción es la tapa blanda de Terra Ignota Ediciones, publicada el 2026-10-01 en castellano, sin edición en tapa dura, Kindle ni audiolibro en los datos de esta ficha. Sus 98 páginas lo hacen un libro ligero, fácil de llevar y de releer por poemas sueltos. Funciona bien para quien lee poesía en ratos cortos y quiere tener el ejemplar a mano.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
         "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el uso del poema como forma y en dirigirse a quien lee poesía en castellano, aunque Soles en barrena es de Rubén Domínguez. Con (B)andadas, de David Rejas Plazas, comparte formato breve y tono intimista, cambiando la mirada y la firma del autor.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, Soles en barrena comparte el género poético y la brevedad propia de un poemario. La diferencia está en la autoría y en la voz, por lo que conviene comparar ambos por estilo antes de elegir.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores",
-        "idioma"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "750504867b333f6f",
+  "fuente_hash": "0d31bf59de7a2ce8",
   "origen": "meta-web"
 }

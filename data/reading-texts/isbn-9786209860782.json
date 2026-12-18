@@ -1,28 +1,40 @@
 {
   "id": "isbn-9786209860782",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores con formación matemática interesados en métodos de descomposición y cálculo con operadores. La especificidad de su objeto de estudio lo aleja de las introducciones científicas destinadas a personas sin conocimientos previos.",
+      "texto": "Se dirige a lectores con formación matemática interesados en la descomposición no algebraica de Lie y su relación con la exponencial de operadores. Por la especialización de su objeto de estudio, encaja menos con quienes buscan una introducción general a las matemáticas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 128 páginas de contenido matemático especializado. El soporte impreso permite mantener el texto a mano durante los cálculos, señalar pasajes y añadir anotaciones de trabajo.",
+      "texto": "La edición en tapa blanda reúne 128 páginas en un volumen manejable para el estudio y la consulta. La encuadernación permite transportarlo entre distintos espacios de trabajo sin el peso adicional de unas cubiertas rígidas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa especializada con (ADGD349PO) Programa avanzado en transformación digital y (ADGD352PO) Transformación digital de la empresa. La diferencia reside en la materia estudiada: la exponencial de operadores pertenece al ámbito matemático, mientras que los otros títulos se centran en la transformación digital.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "740244caeb107c6d",
+  "fuente_hash": "3d3a4bd8085b470c",
   "origen": "chatgpt-web"
 }

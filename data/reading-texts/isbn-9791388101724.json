@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde la órbita juvenil que siguen Romance y Cómic y novela gráfica y van al día con la serie de Köji Miura. No encaja con quien busca novela en prosa o historia autoconclusiva; el título lo identifica como el n.º 15 y tiene 192 páginas.",
+      "texto": "Encaja con lectores de Juvenil que siguen Romance en Cómic y novela gráfica, formato manga Shonen de 192 páginas. No encaja con quien busca novela sin viñetas ni con quien quiere historia infantil sin romance.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, La caja azul nº 15 (Manga Shonen) son 192 páginas en edición de Planeta Cómic, fáciles de guardar junto al resto de la colección. En Kindle se lee a una mano en el móvil y ocupa poco.",
+      "texto": "Está en Tapa blanda y Kindle, edición de Planeta Cómic en tapa blanda de 192 páginas. La tapa blanda conserva el orden de viñetas en mano; Kindle permite llevar el tomo en el móvil y continuar serie.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A Business Proposal nº 08: 8 (Manhwa), que también es romance en formato manwha, La caja azul nº 15 (Manga Shonen) es manga Shonen de Köji Miura con 192 páginas. Con Afterimage slow motion, vol 2 comparte ser entrega numerada de serie romántica ilustrada, pero difiere en autoría y sello editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387781552",
+        "isbn-9791388495366"
       ]
     }
   ],

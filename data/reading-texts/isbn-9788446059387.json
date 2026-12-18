@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita en castellano una base sobre historia, misión, visión y valores en la empresa familiar. No encaja con quien busca ficción o manual de autoayuda, porque Historia, misión, visión y valores en la familia empresaria: 9 (Derecho, empresa familiar y deporte) de Pablo Álvarez de Linera Granda pertenece a derecho y empresa familiar.",
+      "texto": "Se dirige a empresarios, asesores y lectores interesados en los principios que definen la identidad de una empresa familiar. Su atención a la misión y los valores corporativos lo aleja de las lecturas sobre inversión financiera o emprendimiento general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 192 páginas de lectura manejable para consulta en mesa de trabajo. Ese formato de Ediciones Akal facilita el préstamo y la anotación directa en el ejemplar.",
+      "texto": "La edición en tapa blanda reúne 192 páginas en castellano. Su extensión permite abordar el contenido en varias sesiones de estudio y utilizar el ejemplar físico para realizar anotaciones durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y ámbito temático con La función del secretario en el gobierno corporativo y familiar: 8 (Derecho, empresa familiar y deporte). Mientras este último se ocupa de una figura concreta del gobierno empresarial, el libro aborda la identidad y los principios de la familia empresaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788446058335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37054b33931c0554",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

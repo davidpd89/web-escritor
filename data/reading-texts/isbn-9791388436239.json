@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan con libros de 150 páginas de Pilar Abad pensados para público pequeño. No encaja con quien busca ensayo extenso para adultos, porque Plutón y Júpiter (GINKGO) es una propuesta breve en tapa blanda.",
+      "texto": "Encaja con quien busca Plutón y Júpiter (GINKGO), de Pilar Abad, dentro de Infantil y juvenil. No encaja con quien espera una novela para adultos o un manual técnico, por extensión y enfoque.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda de Babidi-bu Libros, con 150 páginas fáciles de manejar en casa o en el colegio. Al no haber Kindle ni audiolibro entre los formatos disponibles, es un libro para leer en papel y compartir.",
+      "texto": "Plutón y Júpiter (GINKGO), de Pilar Abad, está en Tapa blanda en castellano, con 150 páginas, en edición de Babidi-bu Libros. Ese formato blando pesa poco y se abre bien para leer en casa o en clase. Publicación editorial: 2026-10-19.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, que es no ficción histórica para niños, este de Pilar Abad comparte sello infantil pero se centra en GINKGO. Se diferencia de 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, que trata sobre cómic y no sobre familia y crianza.",
+      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, comparte curiosidad por el entorno pero no es un libro de preguntas y respuestas. Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), coincide en no ficción infantil y se separa por el recorte temático de Plutón y Júpiter (GINKGO).",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402425171",
+        "isbn-9788353755235",
         "isbn-9788427218062"
       ]
     }

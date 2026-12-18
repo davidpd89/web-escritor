@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer filosofía y ensayo en castellano a través de Artículos filosóficos 2025, de Juan F. Cordero. Con 278 páginas, no encaja con quien busca narrativa, humor o manual práctico.",
+      "texto": "Se orienta a lectores interesados en la filosofía escrita en forma de artículos. Este planteamiento responde a quien busca textos de reflexión diferenciados, más que a quien prefiere una narración de ficción con personajes y una trama continuada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 278 páginas de Artículos filosóficos 2025 se manejan bien para anotar al margen y releer. En Kindle, el mismo contenido de Ibera queda a mano en el móvil y permite localizar términos.",
+      "texto": "La edición en tapa blanda contiene 278 páginas y permite trabajar los artículos mediante anotaciones manuscritas. Kindle facilita alternar la lectura de los textos con otras actividades y localizar términos concretos mediante la búsqueda electrónica.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la reflexión filosófica con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera. Artículos filosóficos 2025 se distingue por reunir textos en forma de artículos vinculados a un año concreto, mientras que Alfabeto natural plantea su reflexión en torno a la naturaleza.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d3925920406c692b",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

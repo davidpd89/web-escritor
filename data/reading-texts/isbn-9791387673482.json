@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Misterio y thriller en castellano y firmado por Acelino Ramos Ruiz. No encaja con quien quiere otro género, porque la editorial lo sitúa en misterio, narrativa contemporánea.",
+      "texto": "Muerte en la mina (Novela) encaja con lectores que buscan ficción contemporánea vinculada al misterio. Sus 282 páginas ofrecen una lectura de extensión media, orientada a quienes prefieren una novela de intriga frente a otros géneros, como la fantasía o el romance.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 282 páginas en una edición manejable para llevar y subrayar. Al ser tapa blanda, pesa menos para el traslado que otras encuadernaciones.",
+      "texto": "La tapa blanda contiene las 282 páginas de la novela en castellano. Es un formato físico manejable para alternar la lectura en casa con los desplazamientos y permite prestar el ejemplar o conservarlo en una biblioteca personal.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 días hasta Navidad, que se presenta como thriller de adviento, Muerte en la mina (Novela) mantiene el misterio sin calendario estacional. Frente a (In) esperado (Colección Titania NOVELA), comparte la etiqueta de novela pero se separa por género y planteamiento.",
+      "texto": "Muerte en la mina (Novela) comparte con 25 días hasta Navidad el interés por la ficción de intriga. La obra de Acelino Ramos Ruiz se sitúa en el misterio contemporáneo, mientras que la de Per Jacobsen vincula el thriller con el calendario de Adviento.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388058615",
         "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a848c19b33ddbe1",
-  "origen": "meta-web"
+  "fuente_hash": "b62fdb9242611a53",
+  "origen": "chatgpt-web"
 }

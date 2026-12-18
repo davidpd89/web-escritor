@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la ciencia ficción breve en español y tiene curiosidad por ¿Por qué no escribe usted un libro? de Enrique \"Terry\". No encaja con quien busca ensayo sobre escritura o evita la ciencia ficción.",
+      "texto": "¿Por qué no escribe usted un libro?, de Enrique \"Terry\", encaja con quien busca una novela en castellano de ciencia ficción y de lectura no muy larga. Con 230 páginas se lee en pocas sesiones, y no encaja con quien busque un manual sobre escritura o un libro de consulta.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 230 páginas en castellano en edición de Grupo Editorial Círculo Rojo SL. Ese formato permite subrayar y prestar y resulta cómodo para la lectura seguida de ciencia ficción sin depender de pantalla. Con 230 páginas, entra fácil en la mochila y aguanta el uso diario.",
+      "texto": "Solo está disponible en tapa blanda, en castellano y en la edición de Grupo Editorial Círculo Rojo SL. Con 230 páginas cabe en un bolso o una mochila y se lee en pocas sesiones, tanto en casa como fuera. Al no haber Kindle ni audiolibro en los formatos disponibles, quien prefiera leer en el móvil o escuchar tendrá que optar por este ejemplar en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "categorias"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, que se presenta como un thriller de adviento, ¿Por qué no escribe usted un libro? se sitúa en la ciencia ficción. Ambos son novelas en castellano de extensión contenida, pero uno se apoya en el suspense ligado a la Navidad y el otro en un marco de ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d48d58e9b7dbe9e",
+  "fuente_hash": "319f307bb99816c6",
   "origen": "meta-web"
 }

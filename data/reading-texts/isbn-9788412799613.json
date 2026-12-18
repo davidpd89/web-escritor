@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las cuestiones ambientales y en el papel de la ciencia ante los problemas relacionados con el crecimiento económico. Encaja menos con quienes buscan un manual académico de ciencias naturales o una guía práctica de meteorología.",
+      "texto": "Se orienta a lectores adultos interesados en las transformaciones ambientales, el decrecimiento económico y la participación de la comunidad científica en el debate público. Su planteamiento argumentativo lo distancia de los manuales académicos de climatología y de las introducciones infantiles a las estaciones del año.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro relaciona la alteración de las estaciones con el debate sobre el decrecimiento y la respuesta de la comunidad científica. Su planteamiento reúne cuestiones ambientales y económicas desde una perspectiva de divulgación científica.",
+      "texto": "El libro relaciona los cambios ambientales con el papel de la ciencia y las propuestas de decrecimiento. Aborda estas cuestiones desde una perspectiva que conecta el conocimiento científico con el debate económico y político, en lugar de limitarse a describir fenómenos naturales.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -20,16 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 188 páginas en castellano. Su extensión permite abordar la lectura por sesiones y disponer de un ejemplar físico en el que subrayar argumentos o señalar cuestiones para consultar posteriormente.",
+      "texto": "La edición en tapa blanda contiene 188 páginas y permite trabajar los argumentos del ensayo directamente sobre el papel. Resulta funcional para una lectura con subrayados, anotaciones personales o consultas posteriores sobre las cuestiones científicas y económicas abordadas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin energía: Pequeña guía para el Gran Descenso (SIN COLECCION) comparte la autoría de Antonio Turiel y el interés por los límites del modelo económico. Frenar el odio: Un alegato por la inteligencia colectiva en tiempos de indignación (Imago Mundi), de Fernando Valladares, relaciona la crisis climática con problemas sociales y democráticos, mientras que este ensayo concede protagonismo al decrecimiento y a la movilización científica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417951320",
+        "isbn-9788423370993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27d7ba9fd2031414",
+  "fuente_hash": "ef57f5b2979fcd52",
   "origen": "chatgpt-web"
 }

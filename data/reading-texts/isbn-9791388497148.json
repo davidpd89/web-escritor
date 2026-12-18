@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles y adultos interesados en investigaciones policiales, crímenes relacionados y enigmas con numerosos sospechosos. Se aleja de las historias centradas en las relaciones sentimentales o los conflictos cotidianos sin componente criminal.",
+      "texto": "Encaja con lectores de Misterio y thriller que siguen al inspector Carlos Robles y a la subinspectora Sara Nieto ante un nuevo cadáver tras el caso Lucía Romero. No encaja con quien busca poemario o con quien evita tramas con varios sospechosos en un municipio.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela de misterio policial en la que una investigación anterior condiciona la interpretación de un nuevo crimen. La estructura coral y la multiplicidad de sospechosos permiten explorar distintas hipótesis sobre la identidad del responsable.",
+      "texto": "Propone una novela de 300 páginas sobre una investigación que se reabre año y medio después del asesinato de Lucía Romero. El planteamiento gira en torno a si hay un nuevo autor o si el anterior sigue suelto, con más sospechosos que la vez anterior.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 300 páginas en un volumen físico. La cubierta flexible permite transportarlo y marcar los pasajes relacionados con las distintas hipótesis de la investigación.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el componente de suspense. Mientras este último plantea un thriller vinculado al calendario de adviento, Víctor Martínez Sentelles construye el misterio alrededor de una investigación policial relacionada con un asesinato anterior.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda, edición de Editorial Loto Azul. Con 300 páginas en tapa blanda permite lectura seguida en casa y transporte cómodo, sin versión en tapa dura, Kindle o audiolibro listada.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, El eco de unos ojos verdes: 243 (Narrativa) de Víctor Martínez Sentelles comparte estructura de thriller, pero con investigación continuada en un municipio y mandos fijos. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo coincide en narrativa actual de Loto Azul, aunque este propone caso con más sospechosos que la vez anterior.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "editorial"
       ],
       "enlaces": [
+        "isbn-9791388058615",
         "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4c885af44e6d68d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3ee765efd889d11c",
+  "origen": "meta-web"
 }

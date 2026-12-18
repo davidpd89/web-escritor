@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Solos, sueltos y narcisistas encaja con lectores adultos interesados en el narcisismo y la reflexión psicológica sobre la individualidad. Su condición de ensayo lo distancia de las historias de ficción protagonizadas por personajes narcisistas.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda tiene 110 páginas, una extensión que facilita su transporte y la lectura fuera de casa. También permite conservar anotaciones junto a los fragmentos del ensayo que susciten interés durante la lectura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Presenta afinidad temática con Amar sin ansiedad: Cómo pasar de la inseguridad a la calma en tus relaciones (Autoayuda y superación) por su atención a cuestiones psicológicas. El ensayo de Veronica Buchanan tiene como referencia el narcisismo, mientras el otro libro centra su atención en la inseguridad afectiva dentro de las relaciones.",
+      "texto": "Encaja con lectores interesados en psicología y ensayo que quieran un texto corto en castellano sobre vínculos actuales; Solos, sueltos y narcisistas, de Veronica Buchanan, tiene 110 páginas. No encaja con quien busque novela o un manual de autoayuda extenso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es Tapa blanda, con 110 páginas que se lee en pocas sesiones y cabe en cualquier bolso. Al figurar solo Tapa blanda, no hay opción en tapa dura, Kindle o audiolibro para este libro.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento) trata también la experiencia contemporánea de estar solo, con un desarrollo más extenso sobre soledad. Asexualidad: Una guía fácil y rápida: 69 (La pasión de Mary Read) comparte la etiqueta de ensayo sobre afectividad, pero como guía breve y temática, frente a Solos, sueltos y narcisistas, que aborda el narcisismo en las relaciones.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408317562"
+        "isbn-9788418967931",
+        "isbn-9788419323835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e1c9b30c0d792bbe",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

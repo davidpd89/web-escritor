@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan aventuras en formato corto y de iniciación, por sus 64 páginas y su encuadre en infantil y juvenil. No encaja con quien quiere novela extensa para adultos o thriller complejo. Las aventuras de Victoria, de Jasiana Alves da Silva, se edita en tapa blanda en castellano.",
+      "texto": "Las aventuras de Victoria, de Jasiana Alves da Silva, encaja con lectores infantiles que prefieren aventuras breves con una protagonista que da nombre al libro. Sus 64 páginas lo hacen manejable para lecturas cortas y para quienes se inician en libros de aventuras. Quien busque una novela larga o una trama adulta no lo encontrará aquí.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en tapa blanda, lo que permite que sus 64 páginas se lean de una sentada y se regalen con facilidad. Al ser una edición de Diversidad Literaria SL, resulta manejable para mochila o biblioteca escolar. No hay versión Kindle ni audiolibro en los formatos disponibles.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar el libro en la mochila y leerlo fuera de casa. Sus 64 páginas se terminan en pocas sesiones y el ejemplar se guarda sin ocupar mucho sitio. Sirve también como regalo sencillo para un lector infantil que empieza con las aventuras.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte el planteamiento de aventuras protagonizadas por una niña y la extensión pensada para lectores jóvenes. Las aventuras de Victoria, de Jasiana Alves da Silva, se centra en su protagonista titular, mientras el libro de Mar Benegas presenta una serie con su propio mundo. Quien ya conozca a Abril encontrará aquí otra aventura breve con una heroína distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dde0f9e5a88004ae",
+  "fuente_hash": "b029b18dbd08b8af",
   "origen": "meta-web"
 }

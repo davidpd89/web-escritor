@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender noticias y datos cotidianos con las herramientas de Tim Harford y sin formación estadística previa. No encaja con quien busca un manual de economía técnica o un libro de ejercicios de probabilidad.",
+      "texto": "Se dirige a lectores interesados en interpretar la actualidad mediante cifras y razonamientos cuantitativos. Encaja menos con quienes buscan un manual especializado de matemáticas o una guía de gestión empresarial.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la utilidad de los números para interpretar acontecimientos y comprender la realidad. Tim Harford organiza este planteamiento alrededor de 10 reglas que relacionan el conocimiento cuantitativo con cuestiones económicas y científicas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,26 +20,30 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata cómo los números explican lo que sucede y cómo pueden mejorar decisiones, bajo el título 10 reglas para comprender el mundo. El enfoque es de divulgación, desde la economía hacia la ciencia, con reglas aplicables a casos reales.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de bolsillo facilita el transporte de sus 336 páginas y la lectura fuera de casa. El soporte impreso también permite marcar las reglas y recuperar pasajes durante consultas posteriores.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, como libro de bolsillo de 336 páginas. Ese formato facilita llevarlo en mochila y releer capítulos sueltos. No hay en esta ficha edición en tapa dura, Kindle o audiolibro.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Inteligencia Artificial2027: Presente y futuro el interés por comprender cuestiones del mundo contemporáneo. Mientras ese título se concentra en la inteligencia artificial y su evolución, Tim Harford aborda la interpretación de la realidad mediante los números.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409942893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ded9e32d862cfd51",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

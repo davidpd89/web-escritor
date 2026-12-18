@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía clásica y su relación con los viajes. Se aleja de quienes buscan una novela de aventuras o una guía turística con información práctica sobre destinos.",
+      "texto": "Encaja con lectores de poesía clásica y de literatura de viajes que quieren leer a Bashô Matsuo en castellano. No encaja con quien busca una guía actual de destinos o una novela con trama, porque Diario de un esqueleto a la intemperie (Clasicos satori) se mueve entre el dietario y el verso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura con encuadernación en tela está orientada a la conservación y al regalo. Sus 176 páginas permiten alternar sesiones breves de lectura poética con la consulta posterior de pasajes concretos.",
+      "texto": "Solo está en tapa dura, en libro de tela, con 176 páginas que resisten el uso repetido y el subrayado. Ese formato conserva mejor el ejemplar en estantería y facilita la lectura pausada que pide un clásico.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la relación entre poesía y viajes con La vuelta al mundo en 30 poemas (Literatura ilustrada), de Alicia Aradilla. La diferencia está en la adscripción de Bashô Matsuo a la literatura clásica frente al planteamiento de literatura ilustrada de la otra obra.",
+      "texto": "Frente a La vuelta al mundo en 30 poemas (Literatura ilustrada), de Alicia Aradilla, comparte el cruce de viajes y poesía, pero Diario de un esqueleto a la intemperie (Clasicos satori) es obra de un solo autor clásico y no una antología ilustrada. Respecto a 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, no propone planes prácticos, sino un recorrido interior.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387761882"
+        "isbn-9791387761882",
+        "isbn-9791388015946"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5726137dc67b66d2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dde563a8686ee8f1",
+  "origen": "meta-web"
 }

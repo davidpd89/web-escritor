@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca la vida de Eric Liddell contada en cómic y novela gráfica, con biografías y memorias en formato visual. Sus 84 páginas en tapa blanda se leen de una sentada; no encaja con quien quiere novela extensa sin ilustraciones.",
+      "texto": "Encaja con lectores de Juvenil interesados en Biografías y memorias y Cómic y novela gráfica, con historia de 84 páginas sobre figura real. No encaja con quien busca novela sin imágenes ni con quien quiere ensayo doctrinal extenso.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, edición de Editorial Jucum de 84 páginas en castellano sobre Graphic Novel - Eric Liddell: Carrera a la Eternidad de Cristian Blasco, Rich Dalt. Al ser tapa blanda de 84 páginas resulta manejable para lectura breve y para compartir como biografía gráfica.",
+      "texto": "Figura en Tapa blanda, edición de Editorial Jucum en tapa blanda de 84 páginas. Ese formato facilita llevarlo y leerlo en ratos cortos, sin edición en tapa dura o lectura en dispositivo electrónico específica.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
         "editorial",
-        "numero_paginas",
-        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ikkyu Cofre: 1, que también es biografía histórica en cómic, Graphic Novel - Eric Liddell: Carrera a la Eternidad aborda una biografía contemporánea vinculada a Religión y espiritualidad. Con Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección) comparte el fondo de Religión y espiritualidad, pero aquí con autoría de Cristian Blasco, Rich Dalt y lenguaje de novela gráfica.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "formato_edicion"
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370520441",
+        "isbn-9788425439919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "137907ad414698d0",
+  "fuente_hash": "f8a1a37949a34cdd",
   "origen": "meta-web"
 }

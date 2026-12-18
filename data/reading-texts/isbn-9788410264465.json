@@ -4,58 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que disfrutan del humor basado en las costumbres navideñas y los pequeños contratiempos cotidianos. Su propuesta se aleja de las aventuras gráficas extensas y se concentra en situaciones reconocibles de las fiestas.",
+      "texto": "Encaja con quien ya sigue a Croqueta y Empanadilla y quiere una historia navideña breve de 52 páginas. No encaja con quien busque novela larga o ensayo; Una navidad con Croqueta y Empanadilla (NOVELA GRAFICA), de Ana Oncina, trabaja el humor cotidiano de adornar el árbol y los propósitos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El humor surge del contraste entre las expectativas de las celebraciones navideñas y lo que sucede en la práctica. La decoración del árbol, los propósitos incumplidos y los excesos con los dulces proporcionan situaciones cotidianas a los personajes.",
-      "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Se trata de una edición especial navideña protagonizada por Croqueta y Empanadilla, los personajes de Ana Oncina. Ediciones la Cúpula, S.l. reúne estas situaciones festivas en un volumen de 52 páginas en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de cómic y novela gráfica de humor, breve y de situación navideña. La pareja protagonista adorna el árbol, se propone cambiar de hábitos y celebra con dulces, en formato de gag continuado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "editorial",
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Es la edición en tapa blanda con 52 páginas en castellano, publicada el 2026-11-12. Consta como cómic y novela gráfica y presenta a los personajes de Ana Oncina en un especial de Navidad.",
+      "evidencias": [
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disfrutar de la narración gráfica en papel y compartir el ejemplar durante las reuniones navideñas. Su extensión reducida facilita una lectura de una sentada o en pequeños ratos entre celebraciones.",
+      "texto": "Solo consta en Tapa blanda. Con 52 páginas, la tapa blanda resulta manejable para regalo y lectura rápida en sobremesa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Croqueta y Empanadilla 1 y Croqueta y Empanadilla 3 comparten los personajes y la autoría de Ana Oncina. Este volumen especial se diferencia por concentrar sus situaciones humorísticas en las celebraciones navideñas y las costumbres asociadas a esas fechas.",
+      "texto": "Frente a Croqueta y empanadilla - 20ª edición (NOVELA GRAFICA), de Ana Oncina, que recoge el inicio de la pareja, esta entrega se centra en la Navidad. Con Croqueta y Empanadilla 1, de Ana Oncina, comparte autores y tono de humor cotidiano, pero aquí condensa la acción en un especial navideño.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410264755",
-        "isbn-9788410264830"
+        "isbn-9788418809118",
+        "isbn-9788410264755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b57f3e141f018850",
-  "origen": "chatgpt-web"
+  "fuente_hash": "851f9d3c2e89566f",
+  "origen": "meta-web"
 }

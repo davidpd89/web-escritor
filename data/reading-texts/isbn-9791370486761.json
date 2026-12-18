@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la Colección Leyendas de la Moda y quiere el volumen dedicado a Off-White, de RBA Coleccionables España. Es libro de arte y diseño de 128 páginas, no novela ni guía de costura.",
+      "texto": "Encaja con quien sigue la Colección Leyendas de la Moda y quiere un volumen breve sobre Off-White. No encaja con quien busca una biografía extensa o una novela, porque el libro es un título de 128 páginas centrado en moda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 128 páginas de RBA Coleccionables aguantan consulta visual repetida y quedan bien en estantería de arte y diseño. No hay tapa blanda ni Kindle, así que el formato está pensado para conservar imágenes.",
+      "texto": "En tapa dura, sus 128 páginas se conservan bien en colección y lucen como libro de mesa y regalo. Al ser el único formato, es la opción para guardar y para consulta visual.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte colección y estructura con Alberta Ferretti | Colección Leyendas de la Moda | Libro LXII, aunque aquel recorre la delicadeza y elegancia de la diseñadora italiana y este se centra en Off-White. Frente a Donna Karan | Colección Leyendas de la Moda | Libro LX, que aborda la moda americana práctica de Donna Karan, este mantiene el mismo formato breve de 128 páginas aplicado a otra casa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370079321",
+        "isbn-9791370077914"
       ]
     }
   ],

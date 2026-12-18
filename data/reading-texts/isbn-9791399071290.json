@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9791399071290",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca poesía en un volumen breve, de 76 páginas, firmado por África Valls. No encaja con quien prefiera narrativa larga o un libro para leer de una sentada como una novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, un formato ligero para un libro de 76 páginas como Detrás del espejo. En papel se hojea y se relee por poemas sueltos sin necesidad de lector electrónico.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 poemas para matar el tiempo, de Manuel Vivanco, porque ambos se presentan desde la poesía, aunque aquel anuncia una cifra cerrada de poemas en el título y Detrás del espejo no. También se acerca a (B)andadas, de David Rejas Plazas, con la diferencia de la autoría de África Valls frente a la suya.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "11dcea8a38438573",
+  "origen": "meta-web"
+}

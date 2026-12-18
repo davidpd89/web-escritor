@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes y adultos aficionados a las aventuras caballerescas, los encantamientos y los conflictos sentimentales. Resulta menos afín a quienes prefieren una recreación histórica realista, pues los acontecimientos sobrenaturales intervienen de forma directa en la acción.",
+      "texto": "Esta versión encaja con lectores jóvenes y adultos aficionados a las aventuras caballerescas, los encantamientos y los conflictos sentimentales dentro de mundos fantásticos. Resulta menos adecuada para quienes prefieren relatos históricos realistas, pues incorpora sucesos imposibles, criaturas voladoras y poderes mágicos.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la aventura caballeresca con una fantasía en la que los límites físicos del mundo pueden romperse mediante la magia. La pasión amorosa de Orlando condiciona sus actos y convierte la pérdida de la razón en uno de los conflictos centrales, junto con las pruebas de amistad y lealtad.",
+      "texto": "La lectura combina fantasía caballeresca y aventuras a partir de dos obras del Renacimiento italiano. El enamoramiento de Orlando por Angélica introduce un conflicto entre la razón y la pasión, dentro de un mundo donde los hechizos y los acontecimientos extraordinarios forman parte de la acción.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,18 +20,20 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Gadir Editorial, S.l. reúne en 152 páginas una versión accesible de las obras de Matteo Maria Boiardo y Ludovico Ariosto. La encuadernación en tapa blanda y las ilustraciones de Eugenia Ábalos caracterizan esta presentación conjunta de los clásicos renacentistas.",
+      "texto": "Gadir Editorial reúne las obras de Matteo Maria Boiardo y Ludovico Ariosto en una versión accesible de 152 páginas con ilustraciones de Eugenia Ábalos. Publicada en castellano el 11 de noviembre de 2026, esta edición en tapa blanda acerca ambos clásicos a lectores de distintas edades.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
         "autores",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y la extensión de 152 páginas favorecen una lectura portátil, tanto en casa como durante desplazamientos. El soporte impreso permite alternar el seguimiento de las aventuras con la observación de las ilustraciones de Eugenia Ábalos.",
+      "texto": "La tapa blanda reúne ambas obras en un volumen de 152 páginas, con una extensión manejable para acercarse a la literatura caballeresca. El formato físico permite alternar la lectura del relato con las ilustraciones de Eugenia Ábalos que acompañan esta versión.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -40,10 +42,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orlando furioso (Clásica) comparte el universo caballeresco y la aportación literaria de Ludovico Ariosto. La diferencia está en que este volumen incorpora también la obra de Matteo Maria Boiardo mediante una versión conjunta e ilustrada, permitiendo conocer las dos composiciones dentro de una misma lectura.",
+      "texto": "Orlando furioso (Clásica), de Ludovico Ariosto, comparte una de las obras que forman parte de Orlando enamorado, Orlando furioso (El Bosque Viejo). La diferencia es que este último reúne también la aportación de Matteo Maria Boiardo en una versión ilustrada que permite abordar conjuntamente ambas historias caballerescas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -53,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1b1ff883e4c8f8e",
+  "fuente_hash": "a4ab0a8be93bb734",
   "origen": "chatgpt-web"
 }

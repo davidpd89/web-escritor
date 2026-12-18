@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387513658",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la industria del videojuego desde una perspectiva empresarial. Su enfoque económico y de gestión responde a inquietudes distintas de las de quienes buscan instrucciones para jugar o guías de videojuegos concretos.",
+      "texto": "Interesa a lectores que quieren conocer la expansión internacional de una empresa japonesa vinculada al entretenimiento. Su orientación hacia el liderazgo y la gestión encaja menos con quienes buscan guías para jugar o instrucciones sobre el funcionamiento de los videojuegos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,16 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 320 páginas en papel para una lectura detenida y con anotaciones. La edición Kindle permite llevar el ensayo en un dispositivo electrónico y buscar términos empresariales dentro del texto.",
+      "texto": "Sus 320 páginas en tapa blanda permiten mantener una copia física para consultar y anotar contenidos relacionados con la gestión empresarial. Kindle facilita la lectura durante desplazamientos y evita añadir otro volumen a la biblioteca profesional.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por el funcionamiento empresarial con (ADGD352PO) Transformación digital de la empresa y (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, ambos de María José Rivas. La diferencia está en el enfoque: Keza Macdonald centra su obra en la expansión de una compañía concreta del sector del entretenimiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a605bc456ba1b15f",
+  "fuente_hash": "3facacbdc9ad1037",
   "origen": "chatgpt-web"
 }

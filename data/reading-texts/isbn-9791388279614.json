@@ -4,47 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en la relación conflictiva con la alimentación, la presión profesional y los límites familiares. El control obsesivo de las calorías puede resultar incómodo para personas especialmente sensibles a los problemas de conducta alimentaria.",
+      "texto": "Encaja con lectores interesados en novelas sobre la relación con la comida y con los límites familiares. No encaja con quien busque una trama de suspense o una historia ligera sobre Hollywood.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una lectura centrada en los conflictos personales que atraviesan la vida cotidiana de su protagonista. El control de la alimentación, las exigencias profesionales y la intromisión materna sitúan la autonomía personal en el centro de la historia.",
+      "texto": "Comilona, de Melissa Broder, propone una novela contemporánea centrada en Rachel y en su día a día. La protagonista trabaja como asistente en una agencia de Hollywood, vive atenta a la comida y mantiene una relación difícil con su madre.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 304 páginas en castellano e incorpora solapas y sobrecubierta. Las solapas permiten marcar el avance de la lectura, mientras que la sobrecubierta añade una protección exterior al ejemplar físico.",
+      "texto": "Solo está en tapa blanda, en la edición en rústica con solapas con sobrecubierta de Temas de Hoy, con 304 páginas. Es un volumen manejable para una novela de lectura seguida sobre Rachel, su control de la comida y su trabajo en Hollywood. Como no hay Kindle ni audiolibro, la opción es el papel para leer en casa o en trayectos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa contemporánea, Comilona puede compararse con (A)típicas desde el criterio de la autoría. Frente a la escritura compartida de Laura Távora de la Riva y Paula Domínguez Domínguez, Melissa Broder firma individualmente una novela centrada en la alimentación y los límites personales.",
+      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, comparte la atención a la vida familiar y a las relaciones cercanas. Comilona, de Melissa Broder, es una novela sobre Rachel, su control de la comida y su trabajo en Hollywood, no un relato de recuerdos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "892da0108eb5f639",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7efac362669660e6",
+  "origen": "meta-web"
 }

@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere tener en un solo volumen Las obras maestras de Jane Austen (Cofanetto) de Jane Austen, con 2304 páginas de clásicos en castellano. Es una lectura de fondo para lectores de narrativa contemporánea clásica; no encaja si se busca una novela suelta o una edición breve de una sola obra.",
+      "texto": "Las obras maestras de Jane Austen (Cofanetto) encaja con lectores interesados en profundizar en la narrativa clásica de una misma autora. Sus 2304 páginas responden mejor a un proyecto de lectura prolongado que a la búsqueda de una novela breve e independiente.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Las obras maestras de Jane Austen (Cofanetto) concentra 2304 páginas en un cofanetto de Newton Compton Editores, pensado para consulta continua en casa. Al ser el único formato, no hay versión Kindle para llevar en el móvil ni audiolibro para escucha.",
+      "texto": "La presentación en tapa blanda de Las obras maestras de Jane Austen (Cofanetto) reúne 2304 páginas de narrativa clásica en castellano. Por su extensión y carácter recopilatorio, es una edición orientada a completar una biblioteca personal o regalar varias lecturas de una misma autora.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mansfield Park (Clásicos) y Persuasión (Clásicos románticos) comparten autoría con Las obras maestras de Jane Austen (Cofanetto). Las ediciones individuales permiten centrarse en una novela concreta, mientras que la recopilación de 2304 páginas responde al interés por una lectura más extensa de Jane Austen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410481206",
+        "isbn-9791370310288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7f7d8991f42e7957",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

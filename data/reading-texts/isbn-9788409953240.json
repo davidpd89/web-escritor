@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea con toques de ciencia ficción y religión y espiritualidad en formato breve. No encaja con quien espera una novela extensa, porque El método koru, de Montserrat Escoda, consta de 101 páginas.",
+      "texto": "El método koru encaja con lectores interesados en la narrativa que combina ciencia ficción y espiritualidad. Sus 101 páginas permiten abordar ambos intereses en una lectura breve, frente a quienes buscan una novela extensa o prefieren la ficción estrictamente realista.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 101 páginas se leen en una tarde y se guardan sin ocupar sitio. Al ser el único entre los formatos disponibles, no hay alternativa en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "La edición en tapa blanda reúne 101 páginas en castellano. Su extensión reducida facilita llevar el ejemplar durante los desplazamientos y reservarlo para sesiones de lectura breves.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El método koru comparte espacio temático con Pochabamba: La Montaña, Un caso de fe o ciencia: Un thriller de ciencia ficción sobre secretos de la Iglesia, civilizaciones ancestrales y el misterio extraterrestre oculto en los Andes por la relación entre ficción especulativa y espiritualidad. El segundo plantea expresamente una investigación de misterios religiosos y extraterrestres, mientras que la obra de Montserrat Escoda combina también narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781971710983"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a938195242117890",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

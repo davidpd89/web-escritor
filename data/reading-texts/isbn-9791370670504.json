@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "3 en números arábigos encaja con lectores interesados tanto en la ciencia ficción como en el ensayo. Su doble orientación temática resulta menos ajustada a quienes buscan exclusivamente narrativa realista o una obra de divulgación científica estrictamente académica.",
+      "texto": "Encaja con lectores que buscan una obra de Jose Gamia Sunday de 286 páginas y aceptan entrar en ella sin conocer de antemano su argumento. Quien necesite una sinopsis detallada antes de decidir encontrará poca información en esta ficha.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 286 páginas se presentan en una edición en tapa blanda y en castellano. El formato impreso facilita marcar pasajes, incorporar anotaciones personales y recuperar fragmentos durante una relectura, usos pertinentes en una obra vinculada también al ensayo.",
+      "texto": "Solo está disponible en tapa blanda, en una edición de Grupo Editorial Círculo Rojo de 286 páginas. Ese formato permite leerlo en casa o fuera y guardarlo en la estantería sin que ocupe tanto como una edición de gran tamaño.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, este libro de Jose Gamia Sunday no se presenta como una entrega de una serie de enseñanza mágica. Frente a A donde te lleve el tiempo / Wherever Time Takes You, de Ana Lilia Cepeda, comparte el interés por el tiempo que sugiere el título, pero con autoría y planteamiento distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517",
+        "isbn-9786073862240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b53f2ebba8acd64",
-  "origen": "chatgpt-web"
+  "fuente_hash": "19495c9b34d89c31",
+  "origen": "meta-web"
 }

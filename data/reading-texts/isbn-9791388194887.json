@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica en castellano y busca la propuesta de Francisco Martínez-García. No encaja con quien quiere historia académica o un relato contemporáneo sin marco histórico.",
+      "texto": "Queronea, de Francisco Martínez-García, encaja con quien busca novela histórica en castellano y prefiere una lectura de extensión media. Sus 276 páginas lo alejan de quien busca un relato breve o una novela muy extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Queronea se presenta en Tapa blanda como único formato, con 276 páginas en tapa blanda de Terra Ignota Ediciones S.l. del 2026-10-01. Con esa extensión en castellano, pesa poco y cabe en mochila para lectura seguida sin añadir volumen.",
+      "texto": "La única opción es la tapa blanda de Terra Ignota Ediciones, publicada el 2026-10-01 en castellano, así que la decisión no es entre formatos sino entre comprarlo o no. Sus 276 páginas lo sitúan como una novela histórica de extensión media, cómoda de sostener en sesiones largas y de llevar en una bolsa. Quien busque tapa dura, Kindle o audiolibro no lo encontrará en esta edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
         "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Queronea comparte con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, el interés por hechos del pasado narrados en forma de historia, aunque uno es novela y el otro cómic. Con 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, coincide en la ambición de reconstruir un recorrido vital extenso, pero cambia la época y la autoría de Francisco Martínez-García.",
+      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, Queronea comparte el interés por el pasado, aunque parte de otro autor y de otro planteamiento. Quien busque otra mirada histórica dentro del catálogo puede comparar ambos por época y enfoque antes de elegir.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788467985542",
-        "isbn-9798951264879"
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99100a098621e997",
+  "fuente_hash": "9cbfa19e071e07a7",
   "origen": "meta-web"
 }

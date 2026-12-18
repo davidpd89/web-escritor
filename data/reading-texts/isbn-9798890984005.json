@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La única manera de bailar / The Only Way to Dance se dirige al público infantil interesado en la danza y en propuestas relacionadas con el arte. Su extensión de 40 páginas la sitúa en un formato de lectura breve, diferente de los manuales artísticos extensos o de las narraciones juveniles de mayor longitud.",
+      "texto": "Encaja con público infantil que busca un libro de arte y diseño centrado en el baile, firmado por Cristina Quintero. Quien busque novela juvenil o texto extenso no encontrará ese formato.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única manera de bailar / The Only Way to Dance se publica en tapa dura y tiene 40 páginas. Esta presentación física permite conservar el libro de Cristina Quintero como parte de una colección infantil, consultarlo de nuevo y utilizarlo como regalo relacionado con el interés por el baile.",
+      "texto": "Solo consta en tapa dura: 40 páginas en castellano en la edición de Vintage Espanol de La única manera de bailar / The Only Way to Dance. El cartoné aguanta mejor el uso infantil, el paso de páginas frecuente y el regalo. Con 40 páginas, es un álbum breve pensado para lectura compartida más que para lectura prolongada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A Mateo le gusta el Bolero de Ravel (MUSICA MAESTRO), de David Celis Borbolla, comparte el vínculo entre música y público infantil, pero uno se centra en danza y el otro en una pieza concreta. Con Antoni Gaudí - ¡Mira qué artista!, de Patricia Geis Conti, coincide en arte y diseño para niños, con temática de arquitectura en lugar de baile.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388310805",
+        "isbn-9788411583152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56af67b6e268721e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d097a32eaaa5248",
+  "origen": "meta-web"
 }

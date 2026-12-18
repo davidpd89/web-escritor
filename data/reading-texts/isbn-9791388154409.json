@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "También las princesas van al cole (Huesitos), de Susie Morgenstern, pertenece a la literatura infantil y se relaciona con las aventuras y el entorno escolar. Su temática se acerca a lectores que buscan historias sobre la escuela y personajes de cuentos, mientras que quienes prefieren narrativa adulta encontrarán un planteamiento de otro público.",
+      "texto": "Encaja con lectores que buscan una historia corta de 72 páginas en castellano, publicada en tapa dura por Blackie Books y firmada por Susie Morgenstern. No encaja con quien no quiera un título infantil ni También las princesas van al cole (Huesitos).",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "También las princesas van al cole (Huesitos) está disponible en tapa dura, en una edición de Blackie Books de 72 páginas. La encuadernación rígida facilita conservar el ejemplar y manejarlo durante lecturas compartidas, mientras que su extensión permite distribuir la lectura en sesiones breves.",
+      "texto": "Solo consta en Tapa dura, con 72 páginas que facilitan la lectura en voz alta y el manejo por manos pequeñas. Ese acabado de Blackie Books resiste mejor el uso repetido que otras opciones no listadas para este ISBN.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 juegos divertidos- princesas y unicornios, de BALLON, coincide en el motivo de princesas y en público infantil, pero es un libro de juegos y no una narración de Susie Morgenstern. 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, también es infantil y se diferencia por ser no ficción centrada en historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45971b3bb0e93afc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e26293297c67ce4a",
+  "origen": "meta-web"
 }

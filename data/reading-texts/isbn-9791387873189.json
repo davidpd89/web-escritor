@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las experiencias autobiográficas, la navegación en solitario y la vida en otros países. Se aleja de lo que busca quien necesita una guía turística o instrucciones técnicas para manejar un velero.",
+      "texto": "Sirve a lectores de biografías y memorias, viajes y ocio y tiempo libre que busquen un relato de navegación en solitario. Hasta donde me lleve el viento: La vuelta al mundo en un velero de ocho metros de Eduardo Rejduch de la Mancha narra décadas de travesías desde Toronto a Montevideo. No encaja con quien busque un manual técnico de vela o una crónica breve de récord.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición incorpora una revisión y actualización realizadas por el propio Eduardo Rejduch de la Mancha. Incluye un prólogo de Julio Villar y reúne 424 páginas en tapa blanda bajo el sello Editorial Almayer S.l.u.",
+      "texto": "Sello Editorial Almayer S.l.u. en tapa blanda, con 424 páginas en castellano y fecha 2026-11-17. Se trata de la versión revisada y actualizada por Eduardo Rejduch de la Mancha, con prólogo de Julio Villar.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La navegación sirve para abordar el exilio, la libertad individual y las relaciones humanas fuera del país de origen. El enfoque autobiográfico concede espacio tanto a las travesías marítimas como a las estancias prolongadas en tierra y al trabajo necesario para financiar la vida a bordo.",
+      "texto": "Aborda una vuelta al mundo en un velero de ocho metros de veinticinco años, desde el canal Erie, Barcelona, Canarias, Brasil, Río de la Plata, Sudáfrica, Caribe, Panamá, Tuamotú, Tonga, Fiyi, barrera de coral australiana, Malaca, Ceilán y Suez. El enfoque es memorialístico, con humor, ironía y talante libertario, y con años fondeado, trabajos de patrón y encuentros en puerto.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite conservar las 424 páginas del relato en una edición física. Kindle facilita llevar el libro durante los desplazamientos y leerlo en dispositivos compatibles sin añadir peso al equipaje.",
+      "texto": "Está en tapa blanda y en Kindle. En tapa blanda, sus 424 páginas se leen bien como libro de viaje para subrayar y llevar; en Kindle pesa poco para releer rutas y nombres en el móvil durante un trayecto. Ambos sirven para una lectura larga por etapas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -39,10 +43,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Viaje Al Rededor Del Mundo: Recuerdos De Un Ciego el interés por los desplazamientos alrededor del planeta y la memoria personal. También se relaciona con Del nacimiento al mar: Diario de un caminante por el Guadalquivir (Otras narrativas), aunque este último plantea un recorrido a pie frente a la experiencia marítima de Eduardo Rejduch de la Mancha.",
+      "texto": "Frente a Del nacimiento al mar: Diario de un caminante por el Guadalquivir (Otras narrativas), que es un diario a pie por un río, Hasta donde me lleve el viento de Eduardo Rejduch de la Mancha es navegación oceánica en solitario durante décadas. Con Viaje Al Rededor Del Mundo: Recuerdos De Un Ciego comparte la vuelta al mundo, pero difiere por época, autoría vivencial y velero de ocho metros.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -53,6 +58,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ba2377d485848eb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7a6afc3f56c4bbec",
+  "origen": "meta-web"
 }

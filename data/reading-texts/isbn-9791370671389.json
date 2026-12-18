@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía que buscan un libro corto como Plétora de Cicatrices, de Will. Encaja con quien sigue la poesía actual en 50 páginas; no encaja con quien busca narrativa larga o manual.",
+      "texto": "Encaja con quien lee poesía de Will y prefiere libros breves para leer despacio, poema a poema. Sus 50 páginas se prestan a la relectura y a la lectura en voz alta. Quien busque una novela o un texto largo con trama seguida no lo encontrará aquí.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 50 páginas en castellano, edición de Grupo Editorial Círculo Rojo SL. Es un volumen fino, fácil de transportar y de regalar; no hay edición en tapa dura, Kindle ni audiolibro.",
+      "texto": "La edición disponible es en tapa blanda, de 50 páginas, ligera para llevar en el bolso o la mochila. Ese formato sirve para leer un poema suelto en cualquier momento y volver a él después. Al ser un libro corto, la tapa blanda resulta suficiente para su uso habitual.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al lado de 100 poemas para matar el tiempo, ambos figuran en poesía en tapa blanda, pero uno reúne cien piezas y Plétora de Cicatrices es de Will con 50 páginas. Con TIF Y TONDU vol. 9: Amenazas sin fin comparte la firma Will, aunque uno es poesía y el otro es cómic con guion de Stephen Desberg.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte la brevedad y la lectura de poemas sueltos. Plétora de Cicatrices, de Will, se presenta como un conjunto de 50 páginas con una sola firma. Quien prefiera comparar dos voces poéticas distintas en formato corto tiene ahí una opción directa.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410390744",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7915e99417a75fb7",
+  "fuente_hash": "e128f275a2dee1e4",
   "origen": "meta-web"
 }

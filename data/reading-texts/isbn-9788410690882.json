@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que se acercan a los cuentos clásicos mediante la manipulación de elementos físicos del libro. Sus 12 páginas y sus ventanas favorecen las sesiones breves de lectura compartida frente a las narraciones de mayor extensión.",
+      "texto": "Para primeras lecturas en casa y en aula de infantil que buscan un clásico en formato muy manejable. El flautista de Hamelín (Miniclásicos con ventanas), de Equipo Todolibro, no encaja con quien quiere una versión íntegra y extensa del cuento.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura del cuento se combina con la apertura de las ventanas incorporadas al libro. Un adulto puede acompañar la actividad invitando al niño a anticipar qué encontrará detrás de cada ventana y a participar en la narración.",
+      "texto": "Se usa como libro de cartón con ventanas que el niño abre para descubrir la escena siguiente. Sus 12 páginas permiten un juego corto de anticipación y sorpresa, con el adulto guiando la lectura en castellano.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura está confeccionada en cartón y tiene 12 páginas. La rigidez de las hojas facilita que los niños pequeños manipulen el ejemplar durante la lectura compartida y la apertura de las ventanas.",
+      "texto": "En Tapa dura como libro de cartón resiste la manipulación repetida y la apertura de ventanas. Con 12 páginas, cabe en una mano y aguanta el uso en biblioteca de aula de Todolibro Ediciones.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Rapunzel (Miniclásicos con ventanas), de Equipo Todolibro, comparte colección Miniclásicos con ventanas, autoría de Equipo Todolibro y editorial Todolibro. El flautista de Hamelín (Miniclásicos con ventanas) mantiene el mismo tipo de edición como libro de cartón en Tapa dura, cambiando la historia que da título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "formatos_disponibles",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410690905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b978c470707be650",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f00ef81d8bde91ab",
+  "origen": "meta-web"
 }

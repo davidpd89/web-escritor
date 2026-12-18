@@ -4,38 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la obra de George Orwell y en lecturas relacionadas con la historia. Por sus 769 páginas, responde a quien busca un volumen extenso antes que una lectura breve.",
+      "texto": "Lo mejor de George Orwell: 10 (UNIVERSO), de George Orwell, encaja con quien quiere una antología amplia del autor en un solo volumen. Con 769 páginas, no encaja con quien busque una lectura breve ni con quien prefiera empezar por una sola obra de Orwell.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es un volumen de 769 páginas en tapa blanda. Su extensión supone transportar un ejemplar de considerable grosor, aunque permite conservar la obra en formato físico y realizar anotaciones sobre el papel.",
+      "texto": "Solo está disponible en tapa blanda, en la edición de Olmak Trade. Sus 769 páginas lo hacen un volumen de consulta y lectura en casa, más que un libro para llevar en el bolsillo o leer de un tirón.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Homenaje a Cataluña (Clásicos ilustrados) y 1984 (Platino Clásicos Ilustrados). Frente a un volumen presentado como selección de la obra de George Orwell, estas ediciones se centran en títulos individuales y anuncian un tratamiento ilustrado.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387752170",
-        "isbn-9791387952860"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0347db2d4323aea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "16ed48384dd24767",
+  "origen": "meta-web"
 }

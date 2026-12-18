@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El palazzo inacabado: Arte, amor y vida en Venecia: 112 (El Ojo del Tiempo) se dirige a lectores interesados en biografías, memorias y ensayos relacionados con lugares y experiencias vitales. Su enfoque anunciado sobre el arte y la vida en Venecia se aleja de una guía turística práctica o una novela de ficción.",
+      "texto": "Encaja con lectores de biografías y memorias interesados en arte, amor y vida en Venecia, con el enfoque de Judith Mackrell. No encaja con quien busca una guía práctica de viaje actual o un manual técnico de arte.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El palazzo inacabado: Arte, amor y vida en Venecia: 112 (El Ojo del Tiempo) está publicada en tapa blanda por Ediciones Siruela. Sus 408 páginas forman un volumen físico para leer y consultar las partes dedicadas al arte, el amor y la vida en Venecia.",
+      "texto": "Está en tapa blanda en castellano, en la edición de Ediciones Siruela, con 408 páginas. La encuadernación blanda facilita subrayar y transportar un texto extenso sobre arte, amor y vida en Venecia incluido en la colección El Ojo del Tiempo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Itálica (Arte y patrimonio), de Rosa García Perea, que recorre calles, casas, mosaicos y anfiteatro bajo el sol de Santiponce, este título traslada el foco a Venecia y a vidas ligadas al arte. Frente a Madrid en el Prado (NO FICCIÓN), de Sonia Taravilla, que vincula ciudad y museo, aquí el relato se articula desde biografía y memoria en un palazzo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370205577",
+        "isbn-9788467082210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fa130b537d22471",
-  "origen": "chatgpt-web"
+  "fuente_hash": "edf5ad9e75150cf6",
+  "origen": "meta-web"
 }

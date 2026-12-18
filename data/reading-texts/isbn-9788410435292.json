@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bella ciao: Historia de un himno popular: 32 (Tascabili) se dirige a lectores interesados en la historia de la música popular y su dimensión cultural. Por su enfoque histórico y ensayístico, encaja menos con quien busca una novela o un manual de interpretación musical.",
+      "texto": "Para quien busca en castellano la historia de un himno popular escrita por Marcello Flores, dentro de historia y ensayo. No encaja con quien espera un cancionero o partituras, porque el libro se presenta como estudio histórico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Bella ciao: Historia de un himno popular: 32 (Tascabili) está disponible en tapa blanda, con 88 páginas en castellano. Su extensión permite transportarla fácilmente y consultar pasajes concretos sin manejar un volumen extenso.",
+      "texto": "Solo consta en tapa blanda y son 88 páginas, por lo que es un volumen corto que se lee de una sentada y se guarda sin ocupar. Al ser breve, el formato físico facilita llevarlo y prestarlo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a Caos. La justicia internacional bajo ataque: 37 (Derecho Penal y Procesal Penal), del mismo Marcello Flores, que comparte autoría pero cambia de foco histórico-jurídico. Con Cuerpo y máquina: Mecanización y economía del cuerpo en la época de las vanguardias (Textos de Arquitectura y Diseño) comparte el interés cultural, aunque este aborda cuerpo y mecanización en vanguardias y no un himno.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434031678",
+        "isbn-9798901510803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7736605b8e0d7ee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9bcb7c9f5600d22b",
+  "origen": "meta-web"
 }

@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita un recurso breve sobre actividad físico-recreativa vinculada al rendimiento laboral, obra de Abisai M Ortega, Dalia C Morales, Ghilda M R Limón. No encaja con quien busca narrativa o ensayo extenso, porque consta de 56 páginas y la editorial la incluye en tiempo libre.",
+      "texto": "Se dirige a profesionales interesados en relacionar la actividad física y recreativa con el desempeño en el trabajo. Su enfoque laboral lo aleja de las lecturas destinadas exclusivamente al entretenimiento o al entrenamiento deportivo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, edición de Editorial Academica Espanola con 56 páginas. Ese formato permite consulta rápida en el puesto de trabajo sin depender de pantalla.",
+      "texto": "La edición en tapa blanda tiene 56 páginas y resulta manejable para consultas breves durante la jornada laboral. Su extensión permite transportarla con facilidad y realizar anotaciones directamente sobre el papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Actividades de ocio y tiempo libre (CFGS ENSEÑANZA Y ANIMACIÓN SOCIODEPORTIVA) el interés por las prácticas recreativas, aunque se centra en su aplicación laboral frente al enfoque formativo del otro título. También guarda relación con 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, cuyo objetivo se orienta hacia la convivencia mediante el juego.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267525",
+        "isbn-9788417872038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "608c283a2b03c363",
-  "origen": "meta-web"
+  "fuente_hash": "b78f827a293c19b2",
+  "origen": "chatgpt-web"
 }

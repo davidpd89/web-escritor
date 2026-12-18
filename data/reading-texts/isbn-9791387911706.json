@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores de narrativa contemporánea que prefieren concentrar su lectura en pocas sesiones. Con 72 páginas, ofrece una extensión reducida frente a las novelas largas que buscan quienes desean permanecer durante semanas en una misma obra.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 72 páginas hacen de esta edición un volumen fácil de transportar. Su escaso grosor permite llevarlo en un bolso o una mochila sin ocupar el espacio habitual de una novela extensa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Ánforas y (A)típicas ofrecen alternativas dentro de la narrativa contemporánea. La diferencia comprobable reside en la autoría: el volumen de 72 páginas está firmado únicamente por Nacho Acevedo Ruz, mientras que la otra obra reúne a Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "texto": "Encaja con quien busca narrativa contemporánea breve en castellano y quiere una lectura de una sentada. No encaja con quien necesita novela larga o cómic, porque Ánforas de Nacho Acevedo Ruz consta de 72 páginas en tapa blanda y la editorial la incluye en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda, con 72 páginas en castellano. Al ser breve, se lee de una vez, se lleva en el bolsillo y se presta sin peso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A)típicas comparte la autoría contemporánea en castellano y el formato de lectura breve, pero es obra de dos autoras y no de Nacho Acevedo Ruz. 25 últimos veranos (Memorias) coincide en narrativa contemporánea centrada en memoria personal, pero se presenta como memorias y no como ficción corta como Ánforas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e9647c2cf7deec7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c6ca3af877d08fc9",
+  "origen": "meta-web"
 }

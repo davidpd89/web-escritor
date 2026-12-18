@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia del sector editorial y la cultura escrita. Su marco temporal de 50 años y su atención a una editorial concreta lo sitúan en la historia cultural y empresarial, lejos de la ficción narrativa.",
+      "texto": "Encaja con quien quiere leer Todo es debatible (Serie ENDEBATE): 50 años de una editorial sin límite, de Álvaro Colomer, una obra de 112 páginas sobre una editorial. No encaja si busca novela o manual de empresa al uso, porque Debate la incluye en historia, ensayo y economía y empresa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra en 112 páginas un recorrido por 50 años de trayectoria editorial. Su extensión permite abordar el contenido en pocas sesiones y conservar el ejemplar para posteriores consultas sobre historia editorial.",
+      "texto": "Todo es debatible (Serie ENDEBATE): 50 años de una editorial sin límite solo figura en tapa blanda en los formatos disponibles, con 112 páginas. Ese formato de Debate permite lectura breve y regalo, sin Kindle ni audiolibro en esta ficha.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cinco Duros: La historia del videojuego en españa para todos vol. 1 (Games), de Diego Vargas, comparte con la obra de Álvaro Colomer el interés por la historia de una actividad cultural. La diferencia está en el ámbito estudiado: la industria del videojuego frente a la trayectoria de una editorial.",
+      "texto": "Se puede comparar con Aprende a escribir: Métodos, disciplinas y talentos de los grandes autores contemporáneos (Lengua y Comunicación) y con In vitro (Serie ENDEBATE): Una historia cultural de la destrucción de las mujeres. Los tres comparten autoría de Álvaro Colomer, pero Todo es debatible (Serie ENDEBATE): 50 años de una editorial sin límite trata los 50 años de una editorial, mientras los otros abordan métodos de escritura y historia cultural.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410031463"
+        "isbn-9788410214484",
+        "isbn-9788410433182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "68069bd8a5d94e3a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

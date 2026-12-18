@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic y novela gráfica breve, con 56 páginas de Sextories Magazine. La autoría de Guillem Ferrer, Sol Peralta apunta a lector habituado al formato visual. No encaja si busca novela extensa o ensayo sin imágenes.",
+      "texto": "Encaja con lectores que prefieren el cómic de extensión reducida y la lectura mediante imágenes y texto. Sus 56 páginas responden a un tipo de lectura distinto del que busca quien prefiere novelas extensas en prosa.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Sextories Magazine presenta el cómic en tapa blanda, con 56 páginas en castellano. Su extensión facilita el transporte y permite leerlo en una sesión o repartirlo en varias lecturas breves.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jorogumo comparte el medio narrativo gráfico con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic). La segunda obra adapta un texto literario identificado en su propio título, mientras que Jorogumo presenta una propuesta de 56 páginas firmada por Guillem Ferrer y Sol Peralta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 56 páginas. Ese formato deja ver la ilustración a doble página y se guarda fácil. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Está en la misma zona que #drcl midnight children, vol.7 y 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), ambos cómic. Jorogumo, de Guillem Ferrer, Sol Peralta, con 56 páginas, es una entrega corta de Sextories Magazine, frente a volúmenes de serie larga o a una historia de revista.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388495007",
-        "isbn-9788402425171"
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f8bc262b44a9105c",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

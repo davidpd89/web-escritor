@@ -4,47 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El museo del crimen se dirige a lectores interesados en el arte y en cómo las obras representan los aspectos más violentos de la experiencia humana. Su tratamiento de la muerte y las atrocidades históricas puede resultar incómodo para lectores sensibles a estos asuntos; tampoco plantea una investigación policial de ficción.",
+      "texto": "Encaja con quien se interesa por el arte y por cómo han quedado en él la violencia y la muerte a lo largo de los siglos. No encaja con quien busca un relato de crímenes reales sin detenerse en las obras.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Manuel López estudia la relación entre las manifestaciones artísticas y la violencia humana a través de obras creadas en distintas épocas. El libro utiliza la idea de un museo como recorrido temático para examinar cómo el arte ha conservado representaciones del crimen, el sufrimiento y la muerte.",
+      "texto": "El libro propone un recorrido por obras de arte ligadas al crimen, la violencia y la muerte. Manuel López muestra cómo lo más atroz de la experiencia humana quedó fijado en piezas artísticas a lo largo de los siglos.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 328 páginas en rústica con solapas, adecuada para una lectura física continuada y para conservar el volumen. Kindle ofrece una alternativa digital para leerlo en el móvil o en un dispositivo electrónico sin llevar el ejemplar impreso.",
+      "texto": "En tapa blanda, con rústica con solapas, sus 328 páginas se prestan a leer por obras y a volver atrás para compararlas, con el libro de Manuel López en casa. En Kindle se lleva entero en el móvil y permite retomar el recorrido entre capítulos sin cargar el volumen. La tapa blanda conviene a quien consulta y marca en papel; el Kindle, a quien lee en trayectos y quiere llevarlo siempre encima.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El museo del crimen y Monstruos Yokai coinciden en explorar manifestaciones culturales relacionadas con el miedo y la muerte. Manuel López aborda estas cuestiones mediante obras de arte vinculadas a la violencia humana, mientras que Philippe Charlier se ocupa de las figuras sobrenaturales de la tradición japonesa.",
+      "texto": "Frente a Black Sabbath & Ozzy Osbourne, de Carol Clerk, Paul Elliott, que busca las historias que esconden las letras de las canciones, El museo del crimen busca lo que esconden las obras de arte. Frente a Monstruos Yokai, de Philippe Charlier, que sitúa el miedo en bosques, pozos y templos de Japón, el de Manuel López lo sitúa en el arte y en la violencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788448048181",
         "isbn-9791388220029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0908a63adec45ec4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0f51c9e10fc391ed",
+  "origen": "meta-web"
 }

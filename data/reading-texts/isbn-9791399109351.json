@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia local del deporte pontevedrés contada en relatos breves. No encaja con quien espere una biografía extensa de un solo deportista o una historia general del deporte.",
+      "texto": "Encaja con lectores interesados en Historia y en Ocio y aficiones que quieran relatos cortos sobre deporte local. Lo que fue: Pequeños relatos para entender la historia del deporte pontevedrés, de David Acevedo López, tiene 246 páginas, así que no encaja con quien busque una biografía individual extensa o una guía de entrenamiento.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Libros del Futuro con 246 páginas, cómodo para leer por relatos sueltos. Ese volumen se guarda bien en estantería y se transporta sin peso para consulta ocasional.",
+      "texto": "Lo que fue: Pequeños relatos para entender la historia del deporte pontevedrés está en Tapa blanda con 246 páginas. Ese formato resulta cómodo para leer por relatos sueltos y para llevarlo a partidos o a biblioteca sin el volumen de una edición en tapa dura.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, Lo que fue: Pequeños relatos para entender la historia del deporte pontevedrés comparte la estructura de relatos breves sobre deporte, aunque cada obra reúne un conjunto distinto. Frente a 366 historias del fútbol mundial que deberías conocer (Divulgación), de Alfredo Relaño, ambos presentan episodios cortos, pero el de David Acevedo López se presenta como pequeños relatos según indica su propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735479",
+        "isbn-9788467076899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "101e2b61ba8e1ad4",
+  "fuente_hash": "338e6eb4baa12d7d",
   "origen": "meta-web"
 }
