@@ -21,7 +21,7 @@ spec.loader.exec_module(refresh)
 
 PR = 'automation/reading-catalogue-2026-12-16-49673334539'
 PUNTO = 'automation/reading-datos-2026-12-16-1'
-HOY = '2026-12-17'
+HOY = '2026-12-17T00:20:00+00:00'
 
 
 def libro(id_, revision, estado='publicado'):
@@ -29,24 +29,26 @@ def libro(id_, revision, estado='publicado'):
 
 
 class ContratoDeLaFecha(unittest.TestCase):
-    def test_barrido_anterior_a_la_carga_se_consulta(self):
-        self.assertTrue(refresh.barrido_vencido('2026-12-13', HOY))
-        self.assertTrue(refresh.barrido_vencido('2026-12-16', HOY))
+    def test_barrido_de_mas_de_un_dia_se_consulta(self):
+        self.assertTrue(refresh.barrido_vencido('2026-12-13T05:30:00Z', HOY))
+        self.assertTrue(refresh.barrido_vencido('2026-12-16T00:10:00Z', HOY))
 
-    def test_barrido_de_hoy_se_reanuda_sin_consultar(self):
+    def test_barrido_del_job_de_precios_de_ayer_no_se_repite_en_la_carga(self):
+        # El job Precios Amazon barrió ayer a las 05:30: la carga de las 00:17 no lo repite (18/12).
+        self.assertFalse(refresh.barrido_vencido('2026-12-16T05:30:00Z', HOY))
         self.assertFalse(refresh.barrido_vencido(HOY, HOY))
-        self.assertFalse(refresh.barrido_vencido('2026-12-18', HOY))
 
     def test_sin_barrido_se_consulta(self):
         self.assertTrue(refresh.barrido_vencido('', HOY))
 
-    def test_el_dia_del_barrido_es_la_revision_mas_reciente_de_los_publicados(self):
-        libros = {'libros': [libro('a', '2026-12-12T03:00:00+00:00'), libro('b', '2026-12-13'),
-                             libro('c', '2026-12-19', estado='borrador'), libro('d', '')]}
-        with patch.object(refresh.catalogue_store, 'load', return_value=libros):
-            self.assertEqual(refresh.dia_del_barrido(), '2026-12-13')
-        with patch.object(refresh.catalogue_store, 'load', return_value={'libros': []}):
-            self.assertEqual(refresh.dia_del_barrido(), '')
+    def test_el_ultimo_barrido_sale_de_los_puestos_de_ventas_no_de_las_altas(self):
+        # Las altas fechan precios_amazon_revision hoy: solo refresh_offers escribe los puestos de ventas.
+        mercado = {'sales_ranks': [{'libro_id': 'a', 'actualizado_en': '2026-12-12T03:00:00Z'},
+                                   {'libro_id': 'b', 'actualizado_en': '2026-12-13T05:31:00Z'}]}
+        with patch.object(refresh, 'read_json', return_value=mercado):
+            self.assertEqual(refresh.ultimo_barrido(), '2026-12-13T05:31:00Z')
+        with patch.object(refresh, 'read_json', return_value={}):
+            self.assertEqual(refresh.ultimo_barrido(), '')
 
     def test_las_altas_reanudadas_se_suman_a_las_de_la_consulta(self):
         informe = {'new_books': ['b', 'x'], 'updated_books': [], 'stats': {'accepted': 2}}
@@ -79,12 +81,12 @@ class RefreshConBarridoVencido(unittest.TestCase):
             carry=lambda origen, skipped=None: ['isbn-1', 'isbn-2'],
             report_skipped=lambda *a, **k: None,
             chain_report=lambda *a, **k: llamadas.append(('chain_report', k)),
-            dia_del_barrido=lambda root=refresh.ROOT: barrido,
-            hoy_utc=lambda: HOY,
+            ultimo_barrido=lambda root=refresh.ROOT: barrido,
+            ahora_utc=lambda: HOY,
             amazon_intake=intake,
             write_if_changed=lambda *a, **k: None,
             save_checkpoint=lambda day, root=refresh.ROOT, branch=None: 'automation/reading-datos-nuevo',
-            market_refresh=lambda config: False,
+            market_refresh=lambda config, barrido=True: llamadas.append(('market_refresh', barrido)) or False,
             sinopsis_refresh=lambda config, publish=False: False,
             autores_refresh=lambda: False,
             sellos_refresh=lambda: False,
@@ -124,6 +126,15 @@ class RefreshConBarridoVencido(unittest.TestCase):
         self.assertIn(('drop', PUNTO), llamadas)
         (_, informe, _), = [c for c in llamadas if c[0] == 'assemble']
         self.assertEqual(informe['new_books'], ['isbn-1', 'isbn-2', 'nuevo'])
+
+    def test_la_carga_no_barre_precios_si_el_job_propio_barrio(self):
+        # 18/12 (run 50182197198): el barrido dentro de la carga se comió el job. Lo hace el job Precios Amazon.
+        llamadas = self.correr(barrido='2026-12-16T05:30:00Z')
+        self.assertIn(('market_refresh', False), llamadas)
+
+    def test_la_carga_barre_de_respaldo_si_el_job_propio_no_corrio_en_un_dia(self):
+        llamadas = self.correr(barrido='2026-12-15T05:30:00Z')
+        self.assertIn(('market_refresh', True), llamadas)
 
     def test_punto_de_guardado_con_barrido_de_hoy_no_consulta(self):
         llamadas = self.correr(barrido=HOY, puntos=[PUNTO])

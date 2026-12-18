@@ -460,7 +460,8 @@ def superseding_pages(repo, merged_sha, after_id):
 # La carga nocturna lleva su propia PR por ~75 min de CI: cada avance de main se la repite (2026-11-09: el radar
 # fusionó #1239 a las 02:12 UTC en mitad de la carga). Un publicador automático que no es la carga cede el paso:
 # espera a que no haya carga en curso antes de fusionar; si main avanza mientras, el StaleMerge de siempre regenera.
-CARGA = ('reading-catalogue-sync.yml',)
+# El job Precios Amazon (18/12) publica por el mismo camino y con la misma PR de datos: también se le cede el paso.
+CARGA = ('reading-catalogue-sync.yml', 'reading-prices-sync.yml')
 
 
 def entrada_de_builders(path):
