@@ -99,6 +99,10 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(texts.family({'infantil', 'cocina'}, 'x' * 300), 'infantil')
         self.assertEqual(texts.family({'fantasia'}, 'x' * 300), 'narrativa')
         self.assertEqual(texts.family({'fantasia'}, 'breve'), 'residual')
+        # Materias sin género de ficción: un manual o un código no es narrativa; una novela con tema político sí.
+        self.assertEqual(texts.family({'manuales-y-formacion', 'psicologia'}, 'x' * 300), 'practico')
+        self.assertEqual(texts.family({'economia-y-empresa'}, 'x' * 300), 'no_ficcion')
+        self.assertEqual(texts.family({'fantasia', 'politica-y-actualidad'}, 'x' * 300), 'narrativa')
         for b, p in self.sweep():
             for m in p['modulos_permitidos']:
                 self.assertIn(p['familia'], texts.MODULES[m['modulo']][0], b['id'])
