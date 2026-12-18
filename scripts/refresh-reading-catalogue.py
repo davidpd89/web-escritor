@@ -1383,6 +1383,14 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     held_before = {h['libro']['id'] for h in read_json(held_path)['libros']} if held_path.exists() else set()
     cover_store.reconcile_local(ROOT)
     conservar_publicados(report)
+    if guardado:
+        # La recuperación no pasa por aplicar: reparar antes de validar y reconstruir.
+        from catalogo_amazon import reparar_local
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        repairs = reparar_local(catalogue, ROOT)
+        catalogue_store.save(ROOT / 'data/reading-catalogue.json', catalogue)
+        report['stats'].update(repairs)
+        print(json.dumps(repairs), flush=True)
     quarantined = reading_quarantine.apply(ROOT)
     # Una regla corregida libera libros apartados: eso también se publica, aunque no haya novedades.
     released = held_before - {h['libro']['id'] for h in quarantined}
