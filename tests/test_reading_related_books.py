@@ -193,6 +193,27 @@ class RelatedBooksTest(unittest.TestCase):
         debiles = lambda n: sum(1 for v in n.values() if v <= 1)
         self.assertLessEqual(debiles(despues), debiles(antes))
 
+    def test_la_puntuacion_compartida_da_el_mismo_hash_que_la_ficha_a_ficha(self):
+        """related_reciprocal comparte la puntuación entre libros con la misma clave (16/12/2026, era la fase
+        dominante del build): sobre una muestra, carrusel y afines salen idénticos a calcular cada ficha sola."""
+        import hashlib
+        pool = builder.related_pool(self.data)
+        builder.related_reciprocal(self.data, pool)
+        muestra = self.books[::40]
+
+        def huella(fila):
+            h = hashlib.sha256()
+            for b in muestra:
+                picks, wider = fila(b)
+                h.update(repr((b['id'], [c['id'] for c in picks], [c['id'] for c in wider])).encode())
+            return h.hexdigest()
+
+        def sola(b):
+            wider = []
+            return builder._related_base(self.data, b, wider=wider)[0], wider
+        self.assertGreater(len(muestra), 100)
+        self.assertEqual(huella(lambda b: (pool['base'][b['id']], pool['wider'][b['id']])), huella(sola))
+
     def test_los_libros_cedidos_estan_entre_los_afines_del_reforzado(self):
         pool = builder.related_pool(self.data)
         final = builder.related_reciprocal(self.data, pool)

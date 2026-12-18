@@ -10,12 +10,9 @@
       "motivo": "el ensayo de la carga bloquea todas las PR 75 min (05/12)"
     },
     {
-      "texto": "gh pr ready",
-      "motivo": "prohibido: borradores congelados por la carga"
-    },
-    {
       "texto": "--draft",
-      "motivo": "las PR del agente se abren sin borrador"
+      "motivo": "el bot reparador no abre borradores: nunca se fusionan (#1617). Los trabajadores sí (ADR 0008 F2), por eso solo cuenta en las instrucciones del bot",
+      "ambito": [".github/copilot-instructions.md", ".github/empleados"]
     },
     {
       "texto": "carga_en_curso.py",

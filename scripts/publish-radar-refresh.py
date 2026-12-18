@@ -10,10 +10,12 @@ import argparse
 import json
 import os
 import re
+import signal
 import subprocess
 import sys
+import threading
 import time
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -136,12 +138,48 @@ def saltado_por_plan(jobs, job):
         j.get('name', '').split(' / ')[0] == 'plan' and j.get('conclusion') == 'success' for j in jobs)
 
 
-def report_job(repo, sha, context, state, url):
+def report_job(repo, sha, context, state, url, description='Generated update: verified workflow_dispatch job result'):
     # Dispatch runs are not associated with the PR's checks tab. Report the
     # actual job result on its exact commit, with a link to the real evidence.
     gh('api', '--method', 'POST', f'repos/{repo}/statuses/{sha}',
        '-f', f'state={state}', '-f', f'context={context}', '-f', f'target_url={url}',
-       '-f', 'description=Generated update: verified workflow_dispatch job result')
+       '-f', f'description={description}')
+
+
+# Hueco 2 del 17/12 (.ci/cargas-2407-2399-2026-12-17.md): publish_generated marca `pending` antes de esperar y, si
+# salía sin veredicto (excepción, plazo, rama desaparecida) o lo mataban, nadie los cerraba. Se cierran con `error` y
+# esta descripción: no es un veredicto de la CI, así que failed_checks (publish-reading-refresh) no lo cuenta como
+# rojo y la siguiente publicación lo vuelve a marcar `pending` y lo valida. Nunca se convierte un pending en success.
+INTERRUMPIDA = 'publicación interrumpida'
+
+
+def cerrar_interrumpidos(abiertos):
+    """Cierra con `error` INTERRUMPIDA los estados que quedaron `pending` ({(repo, sha, contexto): url})."""
+    for (repo, sha, context), url in list(abiertos.items()):
+        try:
+            report_job(repo, sha, context, 'error', url, description=INTERRUMPIDA)
+            print(f'{context} @ {sha[:12]}: pending cerrado como «{INTERRUMPIDA}»', flush=True)
+        except Exception as error:  # noqa: BLE001 - el cierre nunca tapa la excepción que interrumpió la publicación
+            print(f'::warning::No se pudo cerrar el pending de {context} @ {sha[:12]} ({error})', flush=True)
+        abiertos.pop((repo, sha, context), None)
+
+
+def cerrar_pendientes_viejos(repo, sha, plazo, ahora=None):
+    """Recuperación de un proceso matado (el `finally` no corre): los obligatorios propios que siguen `pending` desde
+    hace más de `plazo` segundos se cierran con `error` INTERRUMPIDA. Devuelve los contextos cerrados."""
+    ahora = ahora or datetime.now(timezone.utc)
+    paginas = json.loads(gh('api', '--paginate', '--slurp', f'repos/{repo}/commits/{sha}/status?per_page=100'))
+    propios = required_contexts()
+    viejos = {}
+    for estado in (s for pagina in paginas for s in pagina.get('statuses', [])):
+        if estado.get('state') != 'pending' or estado.get('context') not in propios:
+            continue
+        marcado = datetime.fromisoformat((estado.get('updated_at') or estado['created_at']).replace('Z', '+00:00'))
+        if (ahora - marcado).total_seconds() > plazo:
+            viejos[(repo, sha, estado['context'])] = estado.get('target_url') or f'https://github.com/{repo}/commit/{sha}'
+    cerrados = sorted(context for _, _, context in viejos)
+    cerrar_interrumpidos(viejos)
+    return cerrados
 
 
 class StaleMerge(RuntimeError):
@@ -709,8 +747,26 @@ def rama_desaparecida(repo, branch, number, workflow):
         raise StaleMerge(f'La PR #{number} se cerró sin fusionar y su rama desapareció; se regenera desde main')
 
 
-def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_before=False, pr_wait=120,
-                      ceder_a=(), qa_refreshes=QA_REFRESHES):
+def publish_generated(branch, allowed_path, workflows, **opciones):
+    """Valida la PR generada con sus workflows y la fusiona (ver _publish_generated). Si sale sin veredicto
+    (excepción, plazo, rama desaparecida, SIGTERM de un job cancelado), cierra sus `pending` con `error`
+    INTERRUMPIDA. Un SIGKILL no pasa por aquí: lo recoge cerrar_pendientes_viejos en la siguiente publicación."""
+    abiertos = {}
+    instalado = threading.current_thread() is threading.main_thread()
+    if instalado:
+        def terminar(signum, _frame):
+            raise SystemExit(128 + signum)
+        previo = signal.signal(signal.SIGTERM, terminar)
+    try:
+        return _publish_generated(branch, allowed_path, workflows, abiertos=abiertos, **opciones)
+    finally:
+        cerrar_interrumpidos(abiertos)
+        if instalado:
+            signal.signal(signal.SIGTERM, signal.SIG_DFL if previo is None else previo)
+
+
+def _publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_before=False, pr_wait=120,
+                       ceder_a=(), qa_refreshes=QA_REFRESHES, abiertos):
     # La rama acaba como argumento de `gh`: solo ramas generadas, sin espacios ni opciones.
     if not GENERATED_BRANCH.fullmatch(branch):
         raise ValueError(f'Rama no generada: {branch!r}')
@@ -720,6 +776,14 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
     if pr['baseRefName'] != 'main' or pr['state'] != 'OPEN':
         raise ValueError('Expected an open PR targeting main')
     sha = pr['headRefOid']
+
+    def informar(context, state, url):  # anota los pending abiertos: publish_generated los cierra si sale sin veredicto
+        report_job(repo, sha, context, state, url)
+        if state == 'pending':
+            abiertos[(repo, sha, context)] = url
+        else:
+            abiertos.pop((repo, sha, context), None)
+
     comprobar_ruleset(repo, workflows)
     paths = ficheros_pr(repo, pr)
     if not paths or any(not allowed_path(item['filename']) or (item.get('previous_filename') and not allowed_path(item['previous_filename'])) for item in paths):
@@ -766,7 +830,7 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
             print(f'REUSE pull_request run {pinned[workflow]} of {workflow} @ {sha}', flush=True)
             continue
         for context in REQUIRED_JOBS.get(workflow, ()):
-            report_job(repo, sha, context, 'pending', f'https://github.com/{repo}/pull/{pr["number"]}')
+            informar(context, 'pending', f'https://github.com/{repo}/pull/{pr["number"]}')
         previa = despachada(workflow)
         if previa is not None:
             print(f'REUSE workflow_dispatch run {previa} of {workflow} @ {sha}', flush=True)
@@ -880,7 +944,7 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                                          f'({", ".join(entradas[:5])}); se regenera desde main')
                     if manual:
                         for context in contexts:
-                            report_job(repo, sha, context, 'failure', url)
+                            informar(context, 'failure', url)
                     for other in pending - {workflow}:  # la cabeza vieja ya no se fusiona: libera la cola
                         for item in runs_on_sha(other, *source[other]):
                             if item['status'] != 'completed':
@@ -903,7 +967,7 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                     continue
                 if manual:
                     for context in contexts:
-                        report_job(repo, sha, context, 'failure', url)
+                        informar(context, 'failure', url)
                 pasos = pasos_fallidos(repo, result['databaseId'])
                 raise RuntimeError(f'{workflow} failed ({result["databaseId"]}); PR left open'
                                    + (f' [pasos: {"; ".join(pasos[:6])}]' if pasos else ''))
@@ -922,11 +986,11 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                 if malos:
                     if manual:
                         for context in contexts:
-                            report_job(repo, sha, context, 'failure', url)
+                            informar(context, 'failure', url)
                     raise RuntimeError(f'{workflow}: required job missing, skipped or unsuccessful: {", ".join(malos)}')
                 if manual:
                     for context, m in por_contexto.items():
-                        report_job(repo, sha, context, 'success', m[0]['html_url'])
+                        informar(context, 'success', m[0]['html_url'])
             pending.remove(workflow)
             print(f'PASS {workflow} @ {sha}', flush=True)
         if pending:

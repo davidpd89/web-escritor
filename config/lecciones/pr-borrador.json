@@ -1,10 +1,10 @@
 {
   "id": "pr-borrador",
   "clase": "integración",
-  "invariante": "Las PR del agente se abren sin --draft: un borrador no se fusiona y el bot repite el fallo (#1617).",
+  "invariante": "El bot reparador no abre PR en borrador: nunca se fusionan y repite el fallo (#1617). Los trabajadores sí abren borrador y luego ready + auto-merge (ADR 0008 F2); la regla solo rige en las instrucciones del bot.",
   "control": [
-    "scripts/agente/guarda.py",
-    "tests/test_agente_guarda.py"
+    "config/lecciones/_meta.json",
+    "tests/test_lecciones.py"
   ],
   "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
   "estado": "automatica"

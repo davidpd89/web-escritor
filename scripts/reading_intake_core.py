@@ -373,7 +373,9 @@ def canonical_authors(names, index=None) -> list[str]:
 
 
 def author_index(names=None) -> dict:
-    """Clave plegada -> nombres de ficha. Sin `names`, los del registro de autores del repositorio."""
+    """Clave plegada -> nombres de ficha. Sin `names`, los del registro de autores del repositorio, con el nombre que
+    se muestra (`display_author`: «Adams.» → «Adams»), igual que el constructor y que el catálogo publicado; si no,
+    `canonical_authors` devolvería la grafía de origen de la ficha y el libro dejaría de coincidir con ella."""
     if names is not None:
         return _author_index(names)
     path = Path(__file__).resolve().parents[1] / "data/reading-authors.json"
@@ -384,7 +386,7 @@ def author_index(names=None) -> dict:
     if _AUTHOR_INDEX.get("key") != key:
         records = json.loads(path.read_text(encoding="utf-8"))
         records = records.get("autores", []) if isinstance(records, dict) else records
-        _AUTHOR_INDEX.update(key=key, index=author_index(a["nombre"] for a in records))
+        _AUTHOR_INDEX.update(key=key, index=author_index(display_author(a["nombre"]) for a in records))
     return _AUTHOR_INDEX["index"]
 
 
@@ -622,3 +624,52 @@ def google_books_candidate(volume: dict, allowed: list[dict]) -> dict | None:
         "google_categories": info.get("categories", []),
         "estado_ingesta": "descubierto",
     }
+
+
+# --- Nombre tal como se muestra en las páginas de autor y de sello ----------------------------------------------------------
+# Las fuentes traen firmas todo en minúsculas («osvaldo cibils»), con un punto de cierre de frase («DOBBS.», «Adams.») o con
+# una tilde mayúscula dentro de la palabra («SÁnchez»). `clean_author` no las toca (el contrato de datos las compara con él y
+# no se quiere reescribir el catálogo desde la presentación); el constructor aplica estas funciones al leer los datos, y
+# libros y fichas pasan por la misma, así que el nombre sigue siendo la clave para unir un libro con su autor.
+NOMBRES_EN_MINUSCULAS = frozenset({'bell hooks', 'rupi kaur', 'danah boyd'})  # estilo propio de la persona, no un fallo
+_ABREVIATURAS_FINALES = frozenset({'inc', 'ltd', 'corp', 'coop', 'cía', 'sra', 'dra'})
+_TILDE_MAYUSCULA_DENTRO = re.compile(r"(?<=[A-Za-zñ])[ÁÉÍÓÚ](?=[a-zñáéíóú])")
+
+
+def _sin_punto_final(name: str) -> str:
+    """Quita el punto que cierra la firma tras una palabra entera («Adams.»), no el de una inicial ni una abreviatura."""
+    last = name.rsplit(" ", 1)[-1]
+    if last.endswith(".") and len(last) >= 5 and last[:-1].isalpha() and last[:-1].lower() not in _ABREVIATURAS_FINALES:
+        return name[:-1]
+    return name
+
+
+def _con_mayusculas(name: str) -> str:
+    words = []
+    for i, word in enumerate(name.split(" ")):
+        if i and word in _NAME_PARTICLES:
+            words.append(word)
+        else:
+            words.append("-".join(re.sub(r"^(\W*)(\w)", lambda m: m.group(1) + m.group(2).upper(), part)
+                                  for part in word.split("-")))
+    return " ".join(words)
+
+
+def _en_minusculas(name: str) -> bool:
+    letters = [ch for ch in name if ch.isalpha() and ch not in "ªº"]
+    return bool(letters) and " " in name and not any(ch.isupper() or ch.isdigit() for ch in name) and name.casefold() not in NOMBRES_EN_MINUSCULAS
+
+
+def display_author(value: str) -> str:
+    """Firma de autor como se muestra: `clean_author` más las tres formas rotas de arriba. Idempotente."""
+    name = _sin_punto_final(clean_author(value))
+    if _en_minusculas(name):
+        name = _con_mayusculas(name)
+    return _TILDE_MAYUSCULA_DENTRO.sub(lambda m: m.group(0).lower(), name)
+
+
+def display_publisher(value: str) -> str:
+    """Nombre de sello como se muestra: sin el punto de cierre y con mayúsculas si viene todo en minúsculas
+    («editorial minúscula»). Idempotente."""
+    name = _sin_punto_final(clean_title(value))
+    return _con_mayusculas(name) if _en_minusculas(name) else name
