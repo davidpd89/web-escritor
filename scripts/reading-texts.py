@@ -353,8 +353,54 @@ def source_hash(p):
     return hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
 
 
+PENDING_CACHE = '.cache/pendientes.json'
+# Lo que decide el payload y el validador además del catálogo: si cambia el código, la caché no vale.
+PENDING_CODE = ('scripts/reading-texts.py', 'scripts/build-reading-catalogue.py', 'scripts/check-copy-tildes.py',
+                'scripts/reading_taxonomy.py')
+
+
+def pending_key(data):
+    """Huella del catálogo y del código que lo convierte en payloads: cambia con la carga o con un despliegue."""
+    digest = hashlib.sha256(json.dumps(data, ensure_ascii=False, sort_keys=True).encode())
+    for rel in PENDING_CODE:
+        path = ROOT / rel
+        digest.update(path.read_bytes() if path.exists() else rel.encode())
+    return digest.hexdigest()[:24]
+
+
+def load_pending_cache(out, key):
+    """(libros, guardados) de la caché de pending() en disco si es de este catálogo y este código; si no, vacíos."""
+    try:
+        cache = read_json(Path(out) / PENDING_CACHE)
+    except (OSError, ValueError):
+        cache = None
+    if not isinstance(cache, dict) or cache.get('clave') != key:
+        return {}, {}
+    return cache.get('libros', {}), cache.get('guardados', {})
+
+
+def saved_summary(path, p, h):
+    """Lo que pending() mira de un texto guardado: firma de la fuente, versión, descartados y bloques que ya no valen."""
+    saved = read_json(path)
+    if not saved:
+        return None
+    stale = [f"{x.get('modulo')}: " + '; '.join(errors)
+             for x in map(cleaned, saved.get('bloques', [])) if (errors := validate_block(p, x))]
+    return {'fuente_hash': saved.get('fuente_hash'), 'version': saved.get('version'),
+            'descartados': bool(saved.get('descartados')), 'stale': stale, 'h': h}
+
+
 def pending(data, out=OUT, state=None, only=None):
+    """Libros publicados con textos por hacer o por corregir, en orden de prioridad.
+
+    18/12: cada carril (Gemini, Meta, Copilot) arranca cada hora y pasaba ~13 min al 100 % de CPU calculando los
+    26.000 payloads (afines y validador) antes de pedir el primer texto, y otra vez al refrescar el catálogo de main.
+    El resultado por libro depende solo del catálogo, del código y del fichero guardado: se guarda en disco en la
+    carpeta out, que comparten los carriles, y solo se recalcula lo que cambió (catálogo nuevo, texto guardado nuevo)."""
     state = {} if state is None else state
+    key = pending_key(data)
+    books_cache, saved_cache = load_pending_cache(out, key)
+    dirty = False
     # Cada payload busca afines entre todo el catálogo: sin el índice, categories() recorre todas las relaciones
     # por libro y afín, y el coste crece con el cubo del catálogo (con 1.800 libros, horas).
     catalogue.index_categories(data)
@@ -362,23 +408,46 @@ def pending(data, out=OUT, state=None, only=None):
     for b in published(data):
         if only is not None and b['id'] not in only:  # solo esos libros: el resto del catálogo cuenta para los afines
             continue
-        p = payload(data, b)
-        if not p['modulos_permitidos']:
+        p = None
+        cached = books_cache.get(b['id'])
+        if cached is None:
+            p = payload(data, b)
+            cached = books_cache[b['id']] = [source_hash(p), len(p['modulos_permitidos'])]
+            dirty = True
+        h, modules = cached
+        if not modules:
             continue
-        h = source_hash(p)
-        saved = read_json(out / (b['id'] + '.json'))
         entry = state.get(b['id'], {})
         if entry.get('hash') == h and entry.get('intentos', 0) >= MAX_ATTEMPTS:
             continue
-        # Un texto vigente vuelve a la cola mientras le falten bloques que se descartaron o que el validador ya no acepta.
-        stale = [f"{x.get('modulo')}: " + '; '.join(errors)
-                 for x in map(cleaned, (saved or {}).get('bloques', [])) if (errors := validate_block(p, x))]
-        if saved and saved.get('fuente_hash') == h and saved.get('version') == VERSION and not saved.get('descartados') and not stale:
+        path = out / (b['id'] + '.json')
+        try:
+            st = os.stat(path)
+            stamp = [st.st_mtime_ns, st.st_size]
+        except OSError:
+            stamp = None
+        summary = None
+        if stamp is not None:
+            known = saved_cache.get(b['id'])
+            if known and known.get('stamp') == stamp and known.get('h') == h:
+                summary = known
+            else:
+                # Un texto vigente vuelve a la cola mientras le falten bloques que se descartaron o que el validador ya no acepta.
+                summary = saved_summary(path, p or payload(data, b), h)
+                if summary is not None:
+                    saved_cache[b['id']] = {**summary, 'stamp': stamp}
+                    dirty = True
+        stale = summary['stale'] if summary else []
+        if (summary and summary['fuente_hash'] == h and summary['version'] == VERSION and not summary['descartados']
+                and not stale):
             continue
         if stale:  # el motivo llega al prompt como «corregir»
             base = entry if entry.get('hash') == h else {'hash': h, 'intentos': 0}
             state[b['id']] = {**base, 'errores': list(dict.fromkeys([*base.get('errores', []), *stale]))}
-        rows.append((bool(catalogue.amazon_destination(b)), len(p['modulos_permitidos']), b.get('fecha_publicacion') or '', b))
+        rows.append((bool(catalogue.amazon_destination(b)), modules, b.get('fecha_publicacion') or '', b))
+    if dirty:
+        # Escritura atómica: otro carril puede estar leyéndola; si dos escriben a la vez, gana uno y el otro recalcula lo suyo.
+        write_json(Path(out) / PENDING_CACHE, {'clave': key, 'libros': books_cache, 'guardados': saved_cache})
     # Primero lo que se puede comprar, con más evidencia aprovechable y más reciente.
     return [r[-1] for r in sorted(rows, key=lambda r: r[:3], reverse=True)]
 
@@ -1550,8 +1619,15 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     elif args.cmd == 'validate':
         by_id = {b['id']: b for b in published(data)}
         bad = 0
-        for path in args.files:
-            t = read_json(path)
+        base = os.path.realpath(os.getcwd())
+        for arg in args.files:
+            # Sonar S8707: solo ficheros .json bajo la carpeta actual, no cualquier ruta que llegue por argv.
+            path = os.path.realpath(arg)
+            if not (path.startswith(base + os.sep) and path.endswith('.json')):
+                print(arg, 'fuera de la carpeta actual o no es .json')
+                bad += 1
+                continue
+            t = read_json(Path(path))
             for row in (t['fichas'] if 'fichas' in t else [t]):
                 blocks, errors = validate_text(payload(data, by_id[row['id']]), row) if row.get('id') in by_id else ([], ['libro desconocido'])
                 bad += bool(errors)
