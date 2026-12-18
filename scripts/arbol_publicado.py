@@ -83,9 +83,15 @@ def _materializar_si_falta(root: Path) -> None:
     # lista de cambios permitidos rechazó data/content-registry.json. Lo que estaba limpio vuelve como estaba.
     limpios = [p for p in REGENERADOS_VERSIONADOS
                if (root / p).exists() and subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--', p], cwd=root).returncode == 0]
-    subprocess.run([sys.executable, str(script), '--asegurar'], cwd=root, stdout=sys.stderr, check=True)
-    if limpios:
-        subprocess.run(['git', 'checkout', 'HEAD', '--', *limpios], cwd=root, check=True)  # argv-acotado: subconjunto de REGENERADOS_VERSIONADOS (2 rutas)
+    # Un fallo al materializar no es «git falló»: _salida cae al `git ls-files` de siempre ante CalledProcessError y
+    # devolvería el árbol sin lo generado, en silencio (hallazgo Codex en #2433). RuntimeError no lo atrapa nadie.
+    try:
+        subprocess.run([sys.executable, str(script), '--asegurar'], cwd=root, stdout=sys.stderr, check=True)
+        if limpios:
+            subprocess.run(['git', 'checkout', 'HEAD', '--', *limpios], cwd=root, check=True)  # argv-acotado: subconjunto de REGENERADOS_VERSIONADOS (2 rutas)
+    except subprocess.CalledProcessError as exc:
+        raise RuntimeError(f'materializar_generados.py --asegurar falló ({exc.returncode}): '
+                           'el árbol publicado estaría incompleto') from exc
     if not (root / TESTIGO).exists():
         raise RuntimeError(f'materializar_generados.py --asegurar no dejó {TESTIGO}: el árbol publicado estaría incompleto')
 

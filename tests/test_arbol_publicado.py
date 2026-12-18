@@ -125,6 +125,19 @@ class Repo(unittest.TestCase):
         self.assertIn(b'recomendaciones/a/index.html', cli.stdout.splitlines())
         self.assertNotIn(b'construyendo', cli.stdout)   # la salida del builder no ensucia el listado
 
+    def test_si_materializar_falla_no_cae_al_listado_de_git(self):
+        """Hallazgo Codex #2433: el fallo del builder se tragaba y salía el árbol sin lo generado, en silencio."""
+        _git(self.dir, 'rm', '-r', '-q', '--cached', 'recomendaciones', 'assets/page-order.generated.js')
+        shutil.rmtree(self.dir / 'recomendaciones')
+        (self.dir / 'assets/page-order.generated.js').unlink()
+        builder = self.dir / 'scripts' / 'materializar_generados.py'
+        builder.parent.mkdir()
+        builder.write_text("raise SystemExit(3)\n", encoding='utf-8')
+        cli = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'arbol_publicado.py'), '*.html'],
+                             cwd=self.dir, capture_output=True)
+        self.assertNotEqual(cli.returncode, 0)
+        self.assertIn(b'--asegurar', cli.stderr)
+
     def test_listar_no_deja_modificado_el_registro_versionado(self):
         """09/12: la poda de .lycheeignore del radar materializó al listar y dejó data/content-registry.json cambiado."""
         (self.dir / 'data').mkdir()
