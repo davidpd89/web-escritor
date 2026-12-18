@@ -77,8 +77,24 @@ class Plan(unittest.TestCase):
         self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], exists=lambda f: False)['routes'], [])
         self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], lane='content')['routes'], [])
 
+    def test_la_qa_pesada_no_corre_en_la_pr_segun_el_fichero_de_config(self):
+        # ADR 0009: la lista sale de la base, no de la PR; sin lista legible, suite completa.
+        solo = json.dumps({'pr': {'suites_ci_plan': ['visual', 'indices']}})
+        for suite in ('pa11y', 'lighthouse', 'reflow'):
+            r = ci_plan.plan(suite, 'pull_request', 'base', 'head', 'rama', files=['assets/css/site.css'],
+                             lane='full', leer=lambda path: solo)
+            self.assertEqual((r['run'], r['lane']), (False, 'postmerge'), suite)
+        r = ci_plan.plan('visual', 'pull_request', 'base', 'head', 'rama', files=['assets/css/site.css'],
+                         lane='full', leer=lambda path: solo)
+        self.assertTrue(r['run'])
+        r = ci_plan.plan('reflow', 'pull_request', 'base', 'head', 'rama', files=['assets/css/site.css'],
+                         lane='full', leer=lambda path: 'no es json', exists=lambda f: True)
+        self.assertTrue(r['run'])  # falla hacia lo seguro
+        self.assertTrue(ci_plan.plan('reflow', 'push', '', '', 'main')['run'])  # main y la noche, siempre completo
+
     def test_lighthouse_y_visual_solo_sus_rutas_tocadas(self):
-        leer = lambda path: (ROOT / path).read_text(encoding='utf-8')  # noqa: E731
+        todas = json.dumps({'pr': {'suites_ci_plan': ['lighthouse', 'visual']}})  # estas reglas valen cuando la suite corre
+        leer = lambda path: todas if path == ci_plan.CHECKS_CONFIG else (ROOT / path).read_text(encoding='utf-8')  # noqa: E731
 
         def p(suite, files, **kw):
             return ci_plan.plan(suite, 'pull_request', 'base', 'head', 'rama', files=files, lane='full',

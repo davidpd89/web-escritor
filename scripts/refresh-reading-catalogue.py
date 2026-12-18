@@ -468,6 +468,40 @@ def exigir_tiempo(origen, vuelta=0.0):
         raise MontajeAplazado(origen, restante, necesita)
 
 
+def hoy_utc():
+    """Día de la carga con el criterio de refresh_offers, que escribe `precios_amazon_revision` en UTC."""
+    return datetime.now(timezone.utc).date().isoformat()
+
+
+def dia_del_barrido(root=ROOT):
+    """Día (ISO) del barrido de precios más reciente que lleva el catálogo del árbol: la mayor `precios_amazon_revision`
+    de los publicados. Cada noche revisa una parte del catálogo, así que esa fecha es la del último barrido."""
+    libros = catalogue_store.load(root / 'data/reading-catalogue.json')['libros']
+    return max((str(b.get('precios_amazon_revision') or '')[:10] for b in libros if b.get('estado') == 'publicado'), default='')
+
+
+def barrido_vencido(dia_barrido, dia_carga):
+    """¿Hay que consultar Amazon para los precios aunque se reanuden unos datos guardados?
+
+    Reanudar sirve para no repetir trabajo dentro del mismo día. Si el barrido de esos datos es de un día anterior al
+    de la carga (o no hay barrido), reanudar sin consulta deja los precios y ofertas envejeciendo: del 13 al 17/12 cada
+    PR de datos salió roja, la carga siguiente la trasladó «sin nueva consulta» y main se quedó sin barrido nuevo."""
+    return not dia_barrido or dia_barrido < dia_carga
+
+
+def anunciar_barrido_vencido(origen):
+    print(f'::notice::Los datos de {origen} traen el barrido de precios de {dia_del_barrido() or "ningún día"}, anterior a hoy '
+          f'({hoy_utc()}): se trasladan y además se consulta Amazon (altas, precios y portadas).', flush=True)
+
+
+def unir_heredado(report, heredado):
+    """Informe de una carga que consulta sobre datos reanudados: sus altas se suman a las de la consulta."""
+    heredadas = list(heredado['new_books'])
+    stats = {**report['stats'], 'reanudada_con_barrido_vencido': True}
+    stats['accepted'] = int(stats.get('accepted', 0)) + len(heredadas)
+    return {**report, 'new_books': heredadas + [b for b in report['new_books'] if b not in heredadas], 'stats': stats}
+
+
 def refresh(*, publish=False):
     config = read_json(ROOT / 'data/reading-intake-config.json')
     if publish and subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).strip():
@@ -479,6 +513,7 @@ def refresh(*, publish=False):
     # A failed previous batch stays inspectable; never pile up duplicate writers.
     opened = gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--base', 'main', '--json', 'headRefName')
     pending = pending_batches(opened)
+    heredado = None  # datos reanudados (traslado o punto de guardado) con el barrido de precios vencido: siguen a la consulta
     if pending:
         current = reconcile_pending(pending) if publish else pending[-1]
         action = publisher.resume_pending(current) if publish else 'resumed'
@@ -508,13 +543,17 @@ def refresh(*, publish=False):
             report_skipped(current, skipped)
             if carried is not None:
                 print(f'Datos de #{replaced} trasladados a main sin nueva consulta: {len(carried)} libros nuevos', flush=True)
-                chain_report(len(carried), trasladada_de=current, new_books=carried)
-                return assemble({'new_books': carried, 'updated_books': [], 'stats': {}}, changed=True,
-                                replaced=replaced, source=current)
-            if replaced is not None:
+                if not barrido_vencido(dia_del_barrido(), hoy_utc()):
+                    chain_report(len(carried), trasladada_de=current, new_books=carried)
+                    return assemble({'new_books': carried, 'updated_books': [], 'stats': {}}, changed=True,
+                                    replaced=replaced, source=current)
+                # Reanudar evita repetir trabajo del mismo día, no dejar los precios en el de ayer (13→17/12).
+                heredado = {'new_books': carried, 'replaced': replaced, 'source': current}
+                anunciar_barrido_vencido(current)
+            elif replaced is not None:
                 publisher.close_proposal(replaced, 'Sus datos fuente ya están en main (o main ganó en los mismos libros). Se conserva '
                                          'esta propuesta y su rama como referencia; el escritor vuelve a consultar las fuentes.')
-    if publish:
+    if publish and not heredado:
         # Una ejecución anterior consultó y no llegó a abrir PR: se publica eso, sin consultar de nuevo.
         for saved in checkpoints():
             if sin_tiempo_para_trasladar(saved):
@@ -535,6 +574,10 @@ def refresh(*, publish=False):
                 drop_checkpoint(saved)
                 continue
             print(f'Datos de {saved} recuperados sin nueva consulta: {len(carried)} libros nuevos', flush=True)
+            if barrido_vencido(dia_del_barrido(), hoy_utc()):
+                heredado = {'new_books': carried, 'consumed': saved}
+                anunciar_barrido_vencido(saved)
+                break
             # La cadena nocturna lee el informe: un lote recuperado también encadena el siguiente.
             chain_report(len(carried), consumed=saved, recuperado_de=saved, new_books=carried)
             return assemble({'new_books': carried, 'updated_books': [], 'stats': {}}, changed=True, checkpoint=saved)
@@ -545,19 +588,25 @@ def refresh(*, publish=False):
         # refresh() antes de market_refresh). Se deshacen sus escrituras, siguen precios y portadas y la noche acaba
         # degradada (issue por causa), no en rojo: un rojo cortaba la cadena y lanzaba un reintento inútil (R2-07).
         # SystemExit también: catalogo_amazon sale así sin credenciales o con una respuesta ilegible (R2-04 GPT, 26/11).
+        antes_altas = git_estado.foto(ROOT, *SOURCE_PATHS) if heredado else None
         try:
             report = amazon_intake(config, publish)
         except (Exception, SystemExit) as exc:  # noqa: BLE001
             failure = exc
             print(f'::error::Altas de Amazon fallidas ({type(exc).__name__}: {exc}); se descartan y siguen precios y portadas',
                   flush=True)
-            discard_intake_writes()
+            if heredado:  # discard_intake_writes volvería a HEAD y se llevaría los datos reanudados
+                git_estado.restaurar(ROOT, antes_altas, *SOURCE_PATHS)
+            else:
+                discard_intake_writes()
             report = {'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': 'amazon_catalogo',
                                                                       'error': f'{type(exc).__name__}: {exc}'}}
     elif amazon:
         report = amazon_intake(config, publish)
     else:
         report = ingest(config, ROOT, ROOT / '.ci/reading-editorial-cache', apply=publish, isbns=radar_isbns(config))
+    if heredado:
+        report = unir_heredado(report, heredado)
     write_if_changed(ROOT / '.ci/reading-intake/publisher-report.json', report)
     print(json.dumps(report['stats'], ensure_ascii=True), flush=True)
     if not publish:
@@ -612,6 +661,16 @@ def refresh(*, publish=False):
         authors_failure = exc
         print(f'::error::Autores fallidos ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
         git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+    # Fichas de sello: la cola de sellos sin ficha la consumía solo un lote a mano (6,8 mil libros sin enlace, 16/12).
+    # Cada noche enlaza con las fichas existentes y crea las de los sellos que todostuslibros confirma, por nº de libros.
+    publishers_failure = None
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    try:
+        changed = sellos_refresh() or changed
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        publishers_failure = exc
+        print(f'::error::Fichas de sello fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
+        git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
     # Primero a salvo y luego a main: si follow_main no puede ni restaurar la ingesta sobre su base, lo consultado
     # ya está en la rama de datos y la siguiente ejecución lo recupera con carry (r25-03). Reescribe el guardado
     # previo, si lo hubo, en vez de dejar dos ramas con la misma noche.
@@ -626,7 +685,9 @@ def refresh(*, publish=False):
         estado.guardar(f'Estado de la ingesta {day}: {len(report["new_books"])} altas')
     aplazada = None
     try:
-        result = assemble(report, changed=changed, checkpoint=saved)
+        result = assemble(report, changed=changed, checkpoint=saved, **{k: v for k, v in (heredado or {}).items()
+                                                                         if k in ('replaced', 'source')})
+        drop_checkpoint((heredado or {}).get('consumed'))  # sus datos ya viajan en este lote
     except publisher.publication.PrAbierta as exc:
         # La PR queda para la siguiente carga, pero los avisos de fallo y el rojo con las dos fases caídas siguen
         # (CodeRabbit #1597): el reintento nocturno depende de ellos.
@@ -640,6 +701,7 @@ def refresh(*, publish=False):
             + ('siguen guardadas, pendientes de publicar' if aplazada else 'sí se publicaron'))
     degrade('sinopsis', synopsis_failure, 'el resto de la carga siguió')
     degrade('fichas de autor', authors_failure, 'el resto de la carga siguió')
+    degrade('fichas de sello', publishers_failure, 'el resto de la carga siguió')
     if both:
         raise failure  # nada se publicó: en rojo para que entre el reintento (puede ser la red o el proveedor)
     if aplazada:
@@ -815,6 +877,27 @@ def autores_refresh():
         # tumbó la carga entera horas después, con los precios de toda la noche. Si falla, la fase se deshace y sigue.
         reading_quarantine.build.load_author_records(paths[0])
     return after != before
+
+
+SELLOS_POR_NOCHE = 30      # claves de sello probadas por noche (≈1 petición/s, hasta 3 ISBN cada una)
+SELLOS_MINIMO = 3 * 60     # rato garantizado aunque el plazo común ya haya vencido
+
+
+def sellos_refresh():
+    """Una pasada de `editoriales_desde_libros.procesar` sobre el catálogo del job: devuelve si cambió algún dato
+    publicado (libros enlazados o fichas de sello nuevas). Un sello que la fuente no confirma se anota en la memoria de
+    intentos del estado y no se repite en 30 días: la cola avanza cada noche en vez de pedir los mismos nombres."""
+    from editoriales_desde_libros import procesar
+    from reading_ttl_source import consulta_ttl
+    limite = publisher.publication.limite_del_job()
+    inicio = time.monotonic()
+    plazo = lambda: (limite is not None and time.monotonic() - inicio >= SELLOS_MINIMO  # noqa: E731
+                     and limite - time.monotonic() < RESERVA_PUBLICAR)
+    stats, changed = procesar(ROOT, max_sellos=SELLOS_POR_NOCHE, consulta=consulta_ttl(), escribir=True, stop=plazo,
+                              today=datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat())
+    print('Sellos: ' + json.dumps(dict(stats), ensure_ascii=True), flush=True)
+    write_if_changed(ROOT / '.ci/reading-intake/sellos-report.json', dict(stats))
+    return changed
 
 
 def sinopsis_refresh(config, *, publish):

@@ -23,10 +23,10 @@ def bloquea(orden, cfg=CFG):
 
 
 # Borradores
-assert bloquea('gh pr create --draft --title x --body y')
-assert bloquea('cd repo && gh pr create -d -t x -b y')
-assert not bloquea('gh pr create --title "draft de algo" --body y'), 'la palabra en el título no es la opción'
-assert bloquea('gh pr ready 1900')
+# ADR 0008 F2: los trabajadores abren en borrador y hacen ready + auto-merge; el hook no lo impide
+assert not bloquea('gh pr create --draft --title x --body y')
+assert not bloquea('cd repo && gh pr create -d -t x -b y')
+assert not bloquea('gh pr ready 1900')
 assert not bloquea('gh pr view 1900 --json isDraft')
 
 # Ensayo de la carga
@@ -75,8 +75,8 @@ def correr(datos):
                           capture_output=True, text=True, encoding='utf-8', timeout=60)
 
 
-r = correr(json.dumps({'tool_name': 'Bash', 'tool_input': {'command': 'gh pr ready 5'}}))
-assert r.returncode == 2 and 'borrador' in r.stderr, (r.returncode, r.stderr)
+r = correr(json.dumps({'tool_name': 'Bash', 'tool_input': {'command': 'git push --no-verify'}}))
+assert r.returncode == 2 and '--no-verify' in r.stderr, (r.returncode, r.stderr)
 r = correr(json.dumps({'tool_name': 'PowerShell', 'tool_input': {'command': 'git status'}}))
 assert r.returncode == 0, r.stderr
 r = correr('esto no es json')

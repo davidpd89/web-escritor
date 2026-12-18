@@ -27,6 +27,7 @@ reintento que llegan sin su pendiente ya los cargó otro: no cargan.
   python scripts/noche.py cerrar --resultado success|failure|cancelled
   python scripts/noche.py cadena --aceptados N [--guardadas M] [--consulta-pendiente 0|1]   # código 0 si toca encadenar (y anota el pendiente)
   python scripts/noche.py reintento               # código 0 si toca reintentar (y anota el pendiente)
+  python scripts/noche.py main-verde --cabeza SHA --main SHA   # main-contratos volvió a verde: 0 si toca reanudar
   python scripts/noche.py abiertas                # «run intento» de los apuntes en curso (vigía por cron)
 
 Mismo código, mismo fallo (25/11): la puerta de la PR de datos cayó en un test concreto (`FALLA: tests/...`) y los dos
@@ -205,6 +206,24 @@ def toca_reintento(libro: dict | None, now: datetime, run: int | None = None, in
     return True, f"{r['fallidos'] - r['cortes']} cargas fallidas y {r['cortes']} cortadas esta noche: se reintenta"
 
 
+def toca_main_verde(libro: dict | None, now: datetime, cabeza: str, main: str) -> tuple[bool, str]:
+    """main-contratos volvió a verde tras un rojo y la PR de datos `cabeza` sigue roja: ¿se reanuda ya, también de
+    día? (Hueco 1 del 17/12: la PR esperaba de 06:00 a 01:17 con main ya verde.) Una sola vez por cabeza de PR y verde
+    de main (sin bucles), nunca con otro despacho pendiente ni con una carga en curso, ni con la noche agotada."""
+    noche = de_hoy(libro, now)
+    if any(i.get('resultado') == 'en_curso' for i in noche['intentos']):
+        return False, 'hay una carga en curso: ella reanuda la PR'
+    r = resumen(libro, now)
+    if r['pendientes']:
+        return False, 'ya hay otra carga despachada'
+    tope = agotada(r)
+    if tope:
+        return False, tope
+    if any((i.get('main_verde') or {}) == {'cabeza': cabeza, 'main': main} for i in noche['intentos']):
+        return False, f'ya se reintentó la cabeza {cabeza[:12]} con el verde de main {main[:12]}'
+    return True, f'main volvió a verde ({main[:12]}) y la PR de datos ({cabeza[:12]}) sigue roja: se reanuda ya'
+
+
 def toca_cadena(libro: dict | None, now: datetime, aceptados: int, guardadas: int = 0,
                 consulta_pendiente: bool = False) -> tuple[bool, str]:
     """Encadena si el lote trajo altas o si quedan ramas de datos guardadas (Fable R4-11, F8): una carga recuperada
@@ -235,7 +254,8 @@ def abrir(libro, now, run, intento, sha, motivo, codigo=None):
         # Antes que la cadena o un despacho desalojado: con el mismo código, cualquiera de ellos repetiría el fallo.
         cargar, porque = False, (f'la última carga cayó en {firma} con este mismo código: repetirla daría el mismo '
                                  'fallo; se carga cuando entre un arreglo en main')
-    elif (motivo in DESPACHADOS or pendientes) and de_dia(now, MARGEN_DESPACHO_H):
+    elif (motivo in DESPACHADOS or pendientes) and de_dia(now, MARGEN_DESPACHO_H)             and not any(i.get('main_verde') for i in pendientes):
+        # Excepto el reintento de main verde (toca_main_verde): reanuda una PR de datos que ya existe, no consulta.
         cargar, porque = False, (f"despacho {pendientes[0].get('motivo') if pendientes else motivo} que arrancó de día "
                                  f'({now.astimezone(MADRID):%H:%M} en Madrid): lo aplazado entra la noche siguiente')
     elif motivo in DESPACHADOS:
@@ -247,10 +267,12 @@ def abrir(libro, now, run, intento, sha, motivo, codigo=None):
     else:
         cargar, porque = decidir(noche, now)
     if cargar:  # solo quien carga consume los despachos que esperaban
+        # El apunte en curso hereda la marca del reintento de main verde: así no se repite con la misma cabeza y main.
+        marca = next((i['main_verde'] for i in pendientes if i.get('main_verde')), None)
         noche['intentos'] = [i for i in noche['intentos'] if i.get('resultado') != 'pendiente']
         noche['intentos'].append({'run': run, 'intento': intento, 'sha': sha, 'motivo': motivo, 'inicio': iso(now),
                                   'fin': None, 'resultado': 'en_curso', 'clase': None, 'firma': None,
-                                  'codigo': codigo})
+                                  'codigo': codigo, **({'main_verde': marca} if marca else {})})
     return cargar, porque, noche
 
 
@@ -309,10 +331,11 @@ def abiertas(libro) -> list[tuple[int, int]]:
             if e.get('resultado') == 'en_curso' and e.get('run')]
 
 
-def pendiente(libro, now, motivo):
+def pendiente(libro, now, motivo, main_verde=None):
     noche = de_hoy(libro, now)
     noche['intentos'].append({'run': None, 'intento': None, 'sha': None, 'motivo': motivo, 'inicio': iso(now),
-                              'fin': None, 'resultado': 'pendiente', 'clase': None, 'firma': None})
+                              'fin': None, 'resultado': 'pendiente', 'clase': None, 'firma': None,
+                              **({'main_verde': main_verde} if main_verde else {})})
     return noche
 
 
@@ -501,6 +524,28 @@ def _despacho(now, run, intento, args) -> int:
     return 0 if toca else 1
 
 
+def _main_verde(now, _run, _intento, args) -> int:
+    """Lo lanza main-contratos.yml (scripts/reintento_main_verde.py) al volver a verde: 0 si toca despachar el
+    reintento (ya apuntado como pendiente `reintento` con su marca main_verde), 1 si no."""
+    marca = {'cabeza': args.cabeza, 'main': args.main}
+    decision = {}
+
+    def decide(lib):
+        decision['r'] = toca_main_verde(lib, now, args.cabeza, args.main)
+        return pendiente(lib, now, 'reintento', marca) if decision['r'][0] else lib
+
+    try:
+        noche = decide(leer())
+        toca, porque = decision['r']
+        if toca:
+            escribir(noche, f'Noche {noche["dia"]}: reintento por main verde ({args.main[:12]})', decide)
+            toca, porque = decision['r']
+    except Exception as exc:  # noqa: BLE001
+        toca, porque = False, f'libro de la noche no disponible ({type(exc).__name__}): no se despacha'
+    _resumen_job(f'Main verde: {porque}.')
+    return 0 if toca else 1
+
+
 def _huerfana(now, _run, _intento, args) -> int:
     """Lo lanza el vigía de cargas muertas (reading-catalogue-reaper.yml) con la carga que terminó en rojo: 0 si toca
     despachar el reintento (ya apuntado como pendiente), 1 si no. Solo actúa sobre apuntes que quedaron en curso."""
@@ -541,7 +586,8 @@ def _abiertas(_now, _run, _intento, _args) -> int:
     return 0
 
 
-ACCIONES = {'abiertas': _abiertas, 'juez': _juez, 'abrir': _abrir, 'cerrar': _cerrar, 'cadena': _despacho, 'reintento': _despacho, 'huerfana': _huerfana}
+ACCIONES = {'abiertas': _abiertas, 'juez': _juez, 'abrir': _abrir, 'cerrar': _cerrar, 'cadena': _despacho, 'reintento': _despacho, 'huerfana': _huerfana,
+            'main-verde': _main_verde}
 
 
 def main(argv=None) -> int:
@@ -554,6 +600,8 @@ def main(argv=None) -> int:
     p.add_argument('--consulta-pendiente', type=int, default=0)
     p.add_argument('--run-muerto', type=int, default=0)
     p.add_argument('--intento-muerto', type=int, default=1)
+    p.add_argument('--cabeza', default='')
+    p.add_argument('--main', default='')
     args = p.parse_args(argv)
     run = int(os.environ.get('GITHUB_RUN_ID') or 0)
     intento = int(os.environ.get('GITHUB_RUN_ATTEMPT') or 1)

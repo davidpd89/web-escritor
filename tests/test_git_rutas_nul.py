@@ -171,13 +171,14 @@ def _llamadas_sin_nul(rel: str, fuente: str):
 
 class TrinqueteTest(unittest.TestCase):
     def test_ninguna_lista_de_rutas_de_git_sin_nul(self):
-        ficheros = arbol_publicado.listar(ROOT, 'scripts/*.py', 'scripts/**/*.py', 'qa/*.py')
+        # Solo inspecciona código versionado; no necesita construir HTML ni Pagefind.
+        ficheros = arbol_publicado.versionados(ROOT, 'scripts/*.py', 'scripts/**/*.py', 'qa/*.py')
         malos = []
         for rel in ficheros:
             fuente = (ROOT / rel).read_text(encoding='utf-8')
             if '--name-only' in fuente or 'ls-files' in fuente:
                 malos.extend(_llamadas_sin_nul(rel, fuente))
-        self.assertEqual(malos, [], 'usa git_estado.nombres() o arbol_publicado.listar() (CI-027)')
+        self.assertEqual(malos, [], 'usa git_estado.nombres() o arbol_publicado.versionados() (CI-027)')
 
     def test_el_trinquete_detecta_el_patron_viejo(self):
         viejo = ("import subprocess\n"
