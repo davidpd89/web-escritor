@@ -1368,7 +1368,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
         from catalogo_amazon import reparar_local
         catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         repairs = reparar_local(catalogue, ROOT)
-        catalogue_store.save(ROOT / 'data/reading-catalogue.json', catalogue, sort_keys=True)
+        catalogue_store.save(ROOT / 'data/reading-catalogue.json', catalogue)
         report['stats'].update(repairs)
         print(json.dumps(repairs), flush=True)
     quarantined = reading_quarantine.apply(ROOT)
