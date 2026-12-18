@@ -1,5 +1,7 @@
 """Agrupación optativa de lotes; sin red, catálogo real ni navegador."""
 import importlib.util
+import os
+import time
 import tempfile
 import unittest
 from pathlib import Path
@@ -90,6 +92,38 @@ class AgruparTest(unittest.TestCase):
                         lote = rt.next_batch(cola_propia, apartados, 10, out, agrupar_autor=agrupar)
                         self.assertEqual([b['id'] for b in lote], ['b1'])
                         rt.liberar(out, ['b1'])
+
+    def test_el_autor_sigue_con_su_ia_al_acabar_el_lote(self):
+        # 18/12 noche: 12 de 103 autores con varios libros pasaron por dos IA en relevo (Alice Kellen: Copilot con
+        # lote de 2 a las 15:33, ChatGPT el resto a las 15:43). Tras el lote, el autor queda con su IA un rato.
+        cola = [libro('b1', 'Bea'), libro('a1', 'Ana'), libro('a2', 'Ana'), libro('a3', 'Ana'), libro('x', None)]
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            copilot = rt.next_batch(cola[1:], set(), 1, out, dueno='copilot-web:9264')
+            self.assertEqual([b['id'] for b in copilot], ['a1'])
+            rt.marcar_afinidad(out, copilot, 'copilot-web:9264')
+            rt.liberar(out, ['a1'])
+            gpt = rt.next_batch(cola[2:], set(), 5, out, dueno='chatgpt-web:1')
+            self.assertEqual([b['id'] for b in gpt], ['x'])  # Ana sigue con Copilot; el libro sin autor no cuenta
+            rt.liberar(out, ['x'])
+            otra = rt.next_batch([cola[0]] + cola[2:], set(), 2, out, dueno='copilot-web:9264')
+            self.assertEqual([b['id'] for b in otra], ['a2', 'a3'])  # su autor primero, antes que la cola
+            rt.liberar(out, ['a2', 'a3'])
+
+    def test_la_afinidad_caduca_y_sin_dueno_no_se_marca(self):
+        cola = [libro('a1', 'Ana'), libro('a2', 'Ana')]
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            rt.marcar_afinidad(out, cola[:1], None)
+            self.assertFalse((out / '.afinidad').exists())
+            rt.marcar_afinidad(out, cola[:1], 'meta-web:9239')
+            marca = next((out / '.afinidad').iterdir())
+            self.assertEqual(rt.next_batch(cola[1:], set(), 5, out, dueno='gemini-web:9229'), [])
+            viejo = time.time() - rt.AFINIDAD_TTL - 60
+            os.utime(marca, (viejo, viejo))
+            self.assertEqual([b['id'] for b in rt.next_batch(cola[1:], set(), 5, out, dueno='gemini-web:9229')],
+                             ['a2'])
+            self.assertFalse(marca.exists())  # la caducada se borra al leer
 
     def test_normaliza_coautorias_y_no_mezcla_anonimos(self):
         cola = [libro('1', autores=['Ána', 'Luis']), libro('2'),
