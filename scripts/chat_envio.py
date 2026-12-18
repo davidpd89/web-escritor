@@ -104,9 +104,58 @@ def es_del_servicio(host, dominios):
     return any(host == d or host.endswith('.' + d) for d in dominios)
 
 
+def _leer(url):
+    import urllib.request
+    with urllib.request.urlopen(url, timeout=10) as r:  # noqa: S310 - solo 127.0.0.1 del puerto CDP propio
+        return r.read()
+
+
+def pestanas(puerto, dominios, abrir=None):
+    """Pestañas del servicio en el Edge del puerto, leídas por HTTP (no se cuelga aunque una pestaña lo esté)."""
+    import json
+    abrir = abrir or _leer
+    try:
+        targets = json.loads(abrir(f'http://127.0.0.1:{puerto}/json/list'))
+    except Exception:  # Edge sin responder: lo decide la conexión de abajo
+        return []
+    return [t for t in targets if t.get('type') == 'page'
+            and es_del_servicio(urlparse(t.get('url', '')).hostname or '', dominios)]
+
+
+def cerrar_colgadas(puerto, dominios, todas=False, abrir=None):
+    """Cierra por HTTP las pestañas del servicio que se quedaron a medio cargar (título vacío o about:blank).
+
+    Una pestaña así deja la navegación sin terminar y bloquea connect_over_cdp de todo el navegador: el carril
+    se quedaba parado sin enviar (Gemini 9229, 18/12/2026). Con todas=True cierra todas las del servicio: solo
+    se usa cuando la conexión ya ha fallado; cada envío trabaja en su propia pestaña y la cierra al acabar.
+    """
+    abrir = abrir or _leer
+    cerradas = 0
+    for t in pestanas(puerto, dominios, abrir):
+        if todas or (t.get('title') or 'about:blank') in ('about:blank', t.get('url')):
+            try:
+                abrir(f'http://127.0.0.1:{puerto}/json/close/{t["id"]}')
+                cerradas += 1
+            except Exception:  # ya cerrada
+                pass
+    return cerradas
+
+
+def conectar(pw, puerto, timeout_ms, dominios, abrir=None):
+    """connect_over_cdp sin quedarse colgado por una pestaña muerta del servicio."""
+    cerrar_colgadas(puerto, dominios, abrir=abrir)
+    url = f'http://127.0.0.1:{puerto}'
+    try:
+        return pw.chromium.connect_over_cdp(url, timeout=min(timeout_ms, 60000))
+    except Exception:
+        if not cerrar_colgadas(puerto, dominios, todas=True, abrir=abrir):
+            raise
+        return pw.chromium.connect_over_cdp(url, timeout=min(timeout_ms, 60000))
+
+
 def abrir_pagina(pw, puerto, timeout_ms, control, dominios):
     """Pestaña nueva en el Edge del puerto; un 429 del propio servicio (no de terceros) pausa el proveedor."""
-    browser = pw.chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=timeout_ms)
+    browser = conectar(pw, puerto, timeout_ms, dominios)
     page = browser.contexts[0].new_page()
     page.set_default_timeout(timeout_ms)
 
