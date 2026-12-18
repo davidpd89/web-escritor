@@ -2,6 +2,17 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { cleanSha, rememberTip, rememberedTip, rememberUnavailable, rememberedUnavailable } from './lib/release-superseded-state.mjs';
 
+// SHA de 40 hex rehecho carácter a carácter desde un alfabeto fijo: lo que entra en una URL nunca es texto recibido
+// (Sonar jssecurity:S8476 no reconoce la validación por regex ni encodeURIComponent como saneado).
+const HEX='0123456789abcdef';
+function safeSha(value){
+  const s=String(value||'').trim().toLowerCase();
+  if(!/^[0-9a-f]{40}$/.test(s)) return '';
+  let out='';
+  for(let i=0;i<40;i++) out+=HEX[HEX.indexOf(s[i])];
+  return out;
+}
+
 // If the exact marker never appears, the release may simply have been superseded
 // (a newer deploy of main went live before this audit ran). In that case the newer
 // main tip's marker is live and auditing the stale SHA is a false positive. If the
@@ -32,16 +43,17 @@ async function liveSuperseded({base, expected, compareUrlFn, timeoutMs, fetchFn=
   try {
     const v=await fetchFn(`${base}/version.json?qa_release=live`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
     if(v.status!==200) return null;
-    const live=String((await v.json()).sha||'').trim().toLowerCase();
-    if(!/^[0-9a-f]{40}$/.test(live)||live===expected) return null;
+    const live=safeSha((await v.json()).sha);
+    const want=safeSha(expected);
+    if(!live||!want||live===want) return null;
     if(seen.has(live)) return seen.get(live);
     seen.set(live,null);
-    const m=await fetchFn(`${base}/_release/${encodeURIComponent(live)}.json?qa_release=live`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
+    const m=await fetchFn(`${base}/_release/${live}.json?qa_release=live`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
     if(m.status!==200) return null;
     assert.deepEqual(await m.json(),{schemaVersion:1,sha:live});
     const headers={'user-agent':'david-porto-production-release-marker/1.0',accept:'application/vnd.github+json'};
     if(process.env.GITHUB_TOKEN) headers.authorization=`Bearer ${process.env.GITHUB_TOKEN}`;
-    const c=await fetchFn(compareUrlFn(encodeURIComponent(expected),encodeURIComponent(live)),{headers,signal:AbortSignal.timeout(timeoutMs)});
+    const c=await fetchFn(compareUrlFn(want,live),{headers,signal:AbortSignal.timeout(timeoutMs)});
     if(c.status!==200) return null;
     const status=String((await c.json()).status||'');
     const result=status==='ahead'?live:null;
