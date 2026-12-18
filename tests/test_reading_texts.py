@@ -665,6 +665,19 @@ class ReadingTextsTest(unittest.TestCase):
         with mock.patch.object(texts, 'AFFINES', 50):
             self.assertEqual(len(texts._one_per_work(index, rows, own)), 6)
 
+    def test_affines_merge_special_editions_that_work_key_keeps(self):
+        """«Alas de sangre. Edición coleccionista» y «Alas de sangre» ocupaban dos afines (muestra del 18/12)."""
+        ediciones = [{'titulo': t, 'autores': ['Rebecca Yarros']} for t in [
+            'Alas de sangre. Edición coleccionista', 'Alas de sangre', 'Alas de hierro. Edición limitada a 500 ejemplares',
+            'Alas de hierro (Empíreo 2)', 'Alas de ónix']]
+        index = [(x,) for x in ediciones]
+        rows = [(False, -10.0 + i, x['titulo'].casefold(), i, 1) for i, x in enumerate(ediciones)]
+        own = {'titulo': 'Cuarta ala. Edición 2026', 'autores': ['Rebecca Yarros']}
+        picked = [ediciones[r[3]]['titulo'] for r in texts._one_per_work(index, rows, own)]
+        self.assertEqual(picked, ['Alas de sangre. Edición coleccionista', 'Alas de hierro. Edición limitada a 500 ejemplares',
+                                  'Alas de ónix'])
+        self.assertEqual(texts._affine_work('Manual de edición'), 'manual de')
+
     def test_affines_tie_on_categories_is_broken_by_content_not_alphabet(self):
         """Con la misma puntuación de categorías ganaba el título en orden alfabético: «100 Mitos de México» era afín
         de un libro sobre el hielo (51 % de los afines empezaban por dígito o «A», 18/12)."""

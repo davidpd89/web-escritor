@@ -298,6 +298,17 @@ def affine_books(data, b, cat_ids):
     return [(index[i][0], list(labels)) for i, labels in memo[memo_key]]
 
 
+EDITION_TAIL = re.compile(r'\s*\bedicion\b.*$')
+
+
+def _affine_work(title):
+    """Clave de obra de los afines: la de `work_key` sin lo que sigue a «edición». La muestra del 18/12 tenía
+    «Alas de sangre. Edición coleccionista», «… Edición ampliada», «… Edición 2026» o «… Edición limitada a 500»
+    junto a su edición normal: `work_key` solo quita las marcas que conoce (es la agrupación pública y no se toca)."""
+    key = work_key(title or '', subtitle=False)
+    return EDITION_TAIL.sub('', key).strip() or key
+
+
 def _same_work(a, b):
     """Misma obra: clave de obra igual («1984 (Vintage)» = «1984») y algún autor en común (o sin autores)."""
     return a[0] == b[0] and (not a[1] or not b[1] or bool(a[1] & b[1]))
@@ -307,7 +318,7 @@ def _one_per_work(index, rows, b):
     """Los AFFINES mejores sin repetir obra: cinco ediciones de «1984» ocupaban los cinco afines y el modelo no tenía
     con qué comparar (rechazos por «no nombra ningún título de afines_catalogo», 18/12). Tampoco vale otra edición
     del propio libro. Se mira un tramo creciente de los mejores para no ordenar todo el catálogo."""
-    seen = [(work_key(b.get('titulo') or '', subtitle=False), frozenset(b.get('autores') or ()))]
+    seen = [(_affine_work(b.get('titulo')), frozenset(b.get('autores') or ()))]
     n = AFFINES * 4
     while True:
         head = heapq.nsmallest(n, rows, key=lambda r: r[:3])
@@ -315,7 +326,7 @@ def _one_per_work(index, rows, b):
         picked = list(seen)
         for r in head:
             x = index[r[3]][0]
-            work = (work_key(x.get('titulo') or '', subtitle=False), frozenset(x.get('autores') or ()))
+            work = (_affine_work(x.get('titulo')), frozenset(x.get('autores') or ()))
             if any(_same_work(work, s) for s in picked):
                 continue
             picked.append(work)
