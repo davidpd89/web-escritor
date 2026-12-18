@@ -214,7 +214,7 @@ def procesar(root, *, minimo=3, max_sellos=None, consulta=None, today=None, escr
             except Exception:
                 publishers_path.write_text(original_store, encoding='utf-8', newline='\n')
                 raise
-            catalogue_store.save(catalogue_path, catalogue, sort_keys=True)
+            catalogue_store.save(catalogue_path, catalogue)
         attempts_path.parent.mkdir(parents=True, exist_ok=True)
         attempts_path.write_text(json.dumps(attempts, ensure_ascii=False, indent=1, sort_keys=True) + '\n',
                                  encoding='utf-8', newline='\n')

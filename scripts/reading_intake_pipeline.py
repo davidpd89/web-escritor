@@ -997,7 +997,7 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                 if book.get(field):
                     book[field] = tidy_prose(book[field])
         builder.validate(catalogue, root)
-        catalogue_store.save(root / 'data/reading-catalogue.json', catalogue, sort_keys=True)
+        catalogue_store.save(root / 'data/reading-catalogue.json', catalogue)
         write_if_changed(root / 'data/reading-authors.json', authors)
         write_if_changed(root / 'data/reading-intake-state.json', state)
     return {'schema_version': 1, 'generated_at': datetime.now(ZoneInfo('Europe/Madrid')).isoformat(), 'mode': 'applied' if apply else 'dry-run', 'stats': stats, 'updated_books': [b['id'] for b in updated_books], 'new_books': [{'id': b['id'], 'isbn13': b['isbn13'], 'titulo': b['titulo'], 'editorial': b['editorial'], 'url': builder.url(b)} for b in new_books], 'state': state}
