@@ -76,7 +76,7 @@ jobs:
       contents: read
       pages: write
       id-token: write
-      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+      actions: write  # ADR 0003 fase 1c: esperar la caché de «Generados en main»; y cancelarse si main ya avanzó
     needs: dia
     # `dia` omitido (push o manual) = publicar; programado, solo si `dia` dijo seguir.
     if: ${{ !cancelled() && (needs.dia.result == 'skipped' || needs.dia.outputs.seguir == 'true') }}
@@ -99,6 +99,25 @@ jobs:
             /*
             !/assets/no usadas/
           fetch-depth: 0
+
+      # 18/12: el despliegue de b23d3a205 seguía en cola cuando el de e960f0809 (más nuevo) ya construía; al acabar
+      # este, el viejo habría vuelto a publicar un commit anterior y ocupado el grupo otros 15 min. Un push que ya no
+      # es la punta de main no publica: el despliegue del push más nuevo ya lleva su commit. Manuales y
+      # programados publican siempre (los despachos por API se siguen por su id).
+      - name: Un push superado por otro no publica
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --quiet origin main
+          punta=$(git rev-parse FETCH_HEAD)
+          if [ "$punta" != "$GITHUB_SHA" ] && git merge-base --is-ancestor "$GITHUB_SHA" "$punta"; then
+            echo "::notice::main ya está en $punta; publica el despliegue de ese push"
+            gh run cancel "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY"
+            sleep 60  # la cancelación llega en segundos; sin esperar, el job seguiría construyendo
+          fi
 
       # Lo que depende del día (portal, páginas, próximos, ofertas, descuentos caducados) se rehace con la fecha
       # de Madrid de hoy, no con la de los datos del último commit: así el día cambia aunque una noche no haya
