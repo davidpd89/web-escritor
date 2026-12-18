@@ -4,6 +4,8 @@ import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {readCatalogue} from './lib/reading-catalogue.mjs';
 import {checkCatalogueDateInput} from './lib/catalogue-date-input.mjs';
+import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 
 const BASE = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const OUT = process.env.RECOMMENDATIONS_ARTIFACT_DIR || '.ci/reading-catalogue';
@@ -51,7 +53,7 @@ try {
     const context = await browser.newContext({ serviceWorkers: 'block' });
     await context.addInitScript(() => { localStorage.setItem('nl-popup-ts', String(Date.now())); });
     const page = await context.newPage();
-    const total = Math.ceil(realCount / 96);
+    const total = Math.ceil(realCount / PAGE_SIZE);
     if (total > 2) {
       await page.goto(`${BASE}/recomendaciones/pagina/2/`);
       const jump = page.locator('form[data-catalogue-jump]');
@@ -81,18 +83,18 @@ try {
     await page.goto(`${BASE}/recomendaciones/`, { waitUntil: 'networkidle' });
     // Bajo demanda: sin tocar filtros ni buscador no se descarga el resto del catálogo y la página estática está entera.
     assert.equal(fetched, 0);
-    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,96));
+    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,PAGE_SIZE));
     await page.locator('[data-filter="q"]').focus();
     await page.waitForFunction(() => document.querySelector('[data-catalogue-count]').textContent.includes('No se pudo'));
     assert(fetched > 0);
     assert(await page.locator('[data-catalogue-filters] fieldset').evaluate(el => el.disabled));
     assert(await page.locator('[data-catalogue-static-pagination]').isVisible());
-    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,96));
+    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,PAGE_SIZE));
     await page.locator('a[data-catalogue-page]').first().click();
     await page.waitForLoadState('domcontentloaded');
     assert.equal(new URL(page.url()).pathname, '/recomendaciones/pagina/2/');
     assert.equal(await page.locator('[data-reading-catalogue]').count(), 0);
-    assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(realCount - 96,96));
+    assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(realCount - PAGE_SIZE,PAGE_SIZE));
     await context.close();
   }
   // Tras publicar, el navegador puede servir el índice desde caché con la versión anterior y las páginas

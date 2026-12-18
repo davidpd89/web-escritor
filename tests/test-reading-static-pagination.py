@@ -48,7 +48,7 @@ for path, route in zip(pages, routes):
     assert len(html.encode()) <= budget, path
     assert page.canonical == 'https://davidportodiaz.com' + route, path
     assert page.total == len(expected), path
-    assert 0 <= len(page.cards) <= 96, path
+    assert 0 <= len(page.cards) <= 48, path
     # Paginador en ventana (patrón GOV.UK): primera, última, vecinas y Anterior/Siguiente; nunca todos los números.
     n = routes.index(route) + 1
     window = {1, len(routes), *range(max(1, n - 1), min(len(routes), n + 1) + 1)} - {n}
