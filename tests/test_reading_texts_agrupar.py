@@ -24,6 +24,14 @@ class AgruparTest(unittest.TestCase):
         self.assertEqual([b['autores'][0] for b in small], ['A'] * 6 + ['B'] * 4)
         self.assertEqual(cola[1]['id'], '1')  # no muta la cola
 
+    def test_lote_se_ajusta_al_limite_del_chat(self):
+        payloads = [{'id': str(i), 'sinopsis': 'x' * 1000} for i in range(20)]
+        with patch.object(rt, 'build_prompt', side_effect=lambda ps, _s: 'p' * (500 + 1000 * len(ps))):
+            self.assertEqual(len(rt.cabe_en_el_chat(payloads, {}, 8000)), 7)
+            self.assertEqual(len(rt.cabe_en_el_chat(payloads, {}, None)), 20)
+            self.assertEqual(len(rt.cabe_en_el_chat(payloads, {}, 10)), 1)  # nunca vacío: el validador decide
+        self.assertEqual(len(payloads), 20)  # no muta el lote
+
     def test_sin_opcion_conserva_cola_y_tamano(self):
         cola = [libro(i, str(i % 2)) for i in range(12)]
         self.assertEqual(rt.next_batch(cola, set(), 5), cola[:5])

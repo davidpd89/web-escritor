@@ -932,6 +932,17 @@ SIN_SESION = 'sin-sesion'
 LOGIN_ERRORS = {'ChatGPTLoginRequired', 'SinSesion'}  # SinSesion: scripts/meta_web.py
 
 
+def cabe_en_el_chat(payloads, state, max_chars):
+    """Los libros del lote cuyo mensaje cabe en el editor del chat; los que sobran siguen en la cola.
+
+    18/12: el editor de Gemini corta en silencio a 32.000 caracteres y un lote de 20 ocupa más: se perdía el final
+    (formato de respuesta y parte de los libros) y Gemini no llegaba a dar el JSON en todo el turno."""
+    payloads = list(payloads)
+    while max_chars and len(payloads) > 1 and len(build_prompt(payloads, state)) > max_chars:
+        payloads.pop()
+    return payloads
+
+
 def consult_batch(payloads, state, args):
     """Respuesta del lote, None si falló la consulta (un fallo de infraestructura no gasta intentos de los libros) o
     SIN_SESION si el chat pide iniciar sesión o se agotó el cupo: entonces el lote tampoco cuenta como atascado."""
@@ -1516,7 +1527,8 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                     books = [b for b in books if b['id'] in still_pending]
                     if not books:
                         continue
-                    payloads = [payload(data, b) for b in books]
+                    payloads = cabe_en_el_chat([payload(data, b) for b in books], state,
+                                               getattr(getattr(args, 'send', None), 'max_chars', None))
                     rows = consult_batch(payloads, state, args)
                     if rows is not SIN_SESION and rows is not None:
                         saved, rejected = save_results(payloads, rows, state, out=out,
