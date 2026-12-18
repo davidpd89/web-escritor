@@ -36,7 +36,8 @@ try {
     await context.route('**/assets/reading-market.json',r=>r.fulfill({json:{schema_version:1,offers:[],ratings:[]}}));
     await page.goto(`${base}/recomendaciones/`,{waitUntil:'networkidle'});
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
-    assert.equal(await page.locator('[data-catalogue-book]').count(),count);
+    assert.equal(await page.locator('[data-catalogue-book]').count(),Math.min(count,24));
+    assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'),String(count));
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(),24);
     await page.locator('.catalogue-pagination').getByRole('link',{name:'Siguiente →'}).click();
     assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('pagina'),'2');
@@ -111,9 +112,13 @@ try {
     await context.route('**/assets/reading-market.json',r=>r.fulfill({json:{schema_version:1,offers:[],ratings:[]}}));
     await page.goto(base+'/recomendaciones/',{waitUntil:'networkidle'});
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
-    const records=await page.locator('[data-catalogue-book]').evaluateAll(cards=>cards.map(card=>({
-      id:card.dataset.bookId,group:card.dataset.group,cats:card.dataset.categories.split(' '),search:[card.dataset.title,card.dataset.author,card.dataset.isbn||card.querySelector("[data-isbn]")?.dataset.isbn].join(" ")
-    })));
+    // En el DOM solo hay las tarjetas de la página visible: los registros salen del HTML estático (portada + páginas).
+    const records=await page.evaluate(htmls=>{
+      const byId=new Map();
+      for(const html of htmls)for(const card of new DOMParser().parseFromString(html,'text/html').querySelectorAll('[data-catalogue-book]'))
+        byId.set(card.dataset.bookId,{id:card.dataset.bookId,group:card.dataset.group,cats:card.dataset.categories.split(' '),search:[card.dataset.title,card.dataset.author,card.dataset.isbn||card.querySelector("[data-isbn]")?.dataset.isbn].join(" ")});
+      return [...byId.values()];
+    },[fixture.catalogues[100].html,...Object.values(fixture.catalogues[100].pages)]);
     assert.equal(records.length,100);
     assert(records.some(r=>r.group==='novela')&&records.some(r=>r.group==='cocina'));
     const expected=(groups=[],seasons=[],query='')=>records.filter(r=>
@@ -124,6 +129,8 @@ try {
     ).map(r=>r.id);
     const verify=async (groups=[],seasons=[],query='')=>{
       const wanted=expected(groups,seasons,query);
+      // Las tarjetas de la página se pintan tras filtrar (HTML estático bajo demanda): se espera a que el motor termine.
+      await page.waitForFunction(()=>{const r=document.querySelector('[data-reading-catalogue]');return !r.dataset.facetsPending&&!r.dataset.cataloguePainting;},null,{timeout:60000});
       const label=await page.locator('[data-catalogue-count]').innerText();
       const count=Number(label.replace(/\./g, '').match(/^(\d+) libros?/)?.[1]);
       assert.equal(count,wanted.length,`Incorrect results for ${JSON.stringify({groups,seasons,query})}: ${label}`);

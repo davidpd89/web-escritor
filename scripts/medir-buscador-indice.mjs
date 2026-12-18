@@ -1,11 +1,13 @@
 // Medición del buscador del catálogo en móvil con 4G emulada: carga en frío (sin interacción) y primera búsqueda.
-// Uso: node scripts/medir-buscador-indice.mjs [urlBase] [pasadas]   (mediana de las pasadas; Playwright de node_modules)
+// Uso: node scripts/medir-buscador-indice.mjs [urlBase] [pasadas] [reading-catalogue.js]   (mediana de las pasadas; Playwright de node_modules)
+// Con el tercer argumento se sirve ese JS en lugar del de la web (A/B de versiones con los mismos datos); saca también cada pasada.
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_PATH || 'playwright');
 
 const base = (process.argv[2] || 'https://davidportodiaz.com').replace(/\/$/, '');
 const pasadas = Number(process.argv[3] || 3);
+const jsLocal = process.argv[4] ? (await import('node:fs')).readFileSync(process.argv[4], 'utf8') : null;
 // Cloudflare da 403 al agente por defecto: se usa el de un Chrome móvil real.
 const UA = 'Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36';
 const mediana = (xs) => { const s = [...xs].sort((a, b) => a - b); return s[Math.floor(s.length / 2)]; };
@@ -21,6 +23,7 @@ async function pasada(browser) {
   const urls = new Map();
   cdp.on('Network.requestWillBeSent', (e) => urls.set(e.requestId, e.request.url));
   cdp.on('Network.loadingFinished', (e) => { bytes += e.encodedDataLength; if (/indice-catalogo/.test(urls.get(e.requestId) || '')) indiceBytes += e.encodedDataLength; });
+  if (jsLocal) await page.route('**/assets/reading-catalogue.js*', (route) => route.fulfill({ status: 200, contentType: 'application/javascript', body: jsLocal }));
   await page.addInitScript(() => {
     window.__lt = []; window.__lcp = 0; window.__json = 0;
     new PerformanceObserver((l) => { for (const e of l.getEntries()) window.__lt.push([e.startTime, e.duration]); }).observe({ type: 'longtask', buffered: true });
@@ -62,6 +65,6 @@ try {
   for (let i = 0; i < pasadas; i++) runs.push(await pasada(browser));
   const resumen = { base, pasadas, mediana: {} };
   for (const k of Object.keys(runs[0])) if (typeof runs[0][k] === 'number') resumen.mediana[k] = mediana(runs.map((x) => x[k]));
-  resumen.resultado = runs.map((x) => x.resultado); resumen.indice_en_frio = runs.map((x) => x.indice_pedido_en_frio);
+  resumen.pasadas_tbt_busqueda = runs.map((x) => x.tbt_busqueda_ms); resumen.resultado = runs.map((x) => x.resultado); resumen.indice_en_frio = runs.map((x) => x.indice_pedido_en_frio);
   console.log(JSON.stringify(resumen));
 } finally { await browser.close(); }
