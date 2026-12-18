@@ -3,6 +3,7 @@ import sys
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import copilot_web
@@ -82,6 +83,63 @@ class IniciarSesionTest(unittest.TestCase):
     def test_sign_in_text_matches_only_the_button(self):
         self.assertTrue(copilot_web.ENTRAR_TEXTO.search(' Iniciar sesión '))
         self.assertFalse(copilot_web.ENTRAR_TEXTO.search('Iniciar sesión con otra cuenta'))
+
+
+class Chat:
+    """Editor y conversación de Copilot: `pierde` envíos se quedan sin llegar a la conversación."""
+
+    def __init__(self, pierde=0):
+        self.pierde, self.texto, self.preguntas, self.enviados = pierde, '', 0, []
+        self.keyboard = SimpleNamespace(insert_text=self._insertar, press=self._tecla)
+
+    def _insertar(self, texto):
+        self.texto += texto
+
+    def _tecla(self, tecla):
+        if tecla == 'Delete':
+            self.texto = ''
+
+    def wait_for_timeout(self, _ms):
+        pass
+
+    def locator(self, selector):
+        assert selector == copilot_web.PREGUNTA, selector
+        return SimpleNamespace(count=lambda: self.preguntas)
+
+
+class Editor:
+    def __init__(self, chat):
+        self.chat = chat
+
+    def click(self):
+        pass
+
+    def inner_text(self, timeout=None):
+        return self.chat.texto
+
+
+class MandarTest(unittest.TestCase):
+    def enviar(self, page, *_a):
+        page.enviados.append(page.texto)
+        page.texto = ''  # el editor se vacía siempre, llegue o no el mensaje
+        if page.pierde:
+            page.pierde -= 1
+        else:
+            page.preguntas += 1
+
+    def test_a_lost_message_is_written_and_sent_again(self):
+        page = Chat(pierde=1)
+        with mock.patch.object(copilot_web, 'enviar', self.enviar):
+            self.assertEqual(copilot_web.mandar(page, Editor(page), 'corrige', espera_ms=1000), 1)
+        self.assertEqual(page.enviados, ['corrige', 'corrige'])
+        self.assertEqual(page.preguntas, 1)
+
+    def test_a_message_that_never_arrives_fails_instead_of_waiting_for_an_answer(self):
+        page = Chat(pierde=9)
+        with mock.patch.object(copilot_web, 'enviar', self.enviar):
+            with self.assertRaisesRegex(RuntimeError, 'no recibió el mensaje'):
+                copilot_web.mandar(page, Editor(page), 'corrige', espera_ms=1000)
+        self.assertEqual(len(page.enviados), 3)
 
 
 if __name__ == '__main__':

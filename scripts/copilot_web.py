@@ -11,7 +11,7 @@ portada comercial aunque haya cuenta, por eso se entra por /home. Solo se pide a
 import re
 import time
 
-from chat_envio import abrir_pagina, cerrar, enviar, esperar_respuesta, ultima_respuesta
+from chat_envio import abrir_pagina, cerrar, editor_vacio, enviar, esperar_respuesta, ultima_respuesta
 from meta_control import Control, control_dir
 
 # Cargar la página tarda segundos: una navegación que no acaba en 90 s está colgada; no se espera el turno entero.
@@ -19,6 +19,7 @@ NAVEGAR_MS = 90000
 URL = 'https://copilot.cloud.microsoft/home'
 EDITOR = '[role="textbox"][contenteditable="true"], [role="textbox"][aria-label*="Copilot"]'
 RESPONSE = '[data-testid="markdown-reply"]'
+PREGUNTA = '[data-testid="chatQuestion"]'  # cada mensaje enviado que ya está en la conversación
 STOP = 'button[aria-label="Dejar de generar" i]:visible, button[aria-label*="Stop generating" i]:visible'
 SEND = 'button[aria-label="Enviar" i]:visible, button[aria-label="Send" i]:visible'
 TEMPORAL = 'button[aria-label="Chat temporal" i], button[aria-label="Temporary chat" i]'
@@ -126,6 +127,33 @@ def preparar(page):
     page.wait_for_timeout(1000)
 
 
+def escribir(page, editor, message):
+    editor.click()
+    if not editor_vacio(editor):  # restos de un intento anterior: se sustituyen, no se suman
+        page.keyboard.press('Control+A')
+        page.keyboard.press('Delete')
+    # fill no dispara los eventos de entrada de este editor; insert_text sí (como pegar).
+    page.keyboard.insert_text(message)
+
+
+def mandar(page, editor, message, intentos=3, espera_ms=15000):
+    """Escribe y envía hasta que el mensaje aparece en la conversación.
+
+    18/12: en los lotes con tres correcciones el cuarto mensaje no llegaba a la conversación (editor vacío, sin
+    botón de detener) y enviar() lo daba por enviado; el turno esperaba entonces una respuesta que no iba a
+    llegar hasta agotar el plazo. Lo que cuenta es el mensaje en la conversación, no el editor vacío."""
+    antes = page.locator(PREGUNTA).count()
+    for intento in range(intentos):
+        if intento == 0 or editor_vacio(editor):
+            escribir(page, editor, message)
+        enviar(page, editor, SEND, STOP)
+        for _ in range(max(1, espera_ms // 500)):
+            if page.locator(PREGUNTA).count() > antes:
+                return intento
+            page.wait_for_timeout(500)
+    raise RuntimeError(f'Copilot no recibió el mensaje tras {intentos} envíos')
+
+
 def make_send(puerto):
     """Se conecta únicamente al puerto explícito. Nunca abre, cierra o recupera el navegador."""
     if not isinstance(puerto, int) or not 1 <= puerto <= 65535:
@@ -155,11 +183,7 @@ def make_send(puerto):
                 while message:
                     comprobar_pausa(control)
                     previous = respuesta(page)['n']
-                    editor.click()
-                    # fill no dispara los eventos de entrada de este editor; insert_text sí (como pegar).
-                    page.keyboard.insert_text(message)
-                    comprobar_pausa(control)
-                    enviar(page, editor, SEND, STOP)
+                    mandar(page, editor, message)
                     answer = esperar(page, previous, time.monotonic() + turn_seconds, control)
                     turn += 1
                     message = follow_up(answer, turn)

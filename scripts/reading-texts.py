@@ -1034,7 +1034,14 @@ def converse(payloads, state, port, wait_min, send=chat):
             print(f'  turno {n + 1}: mejora {phase["mejora"]}/{IMPROVE_PASSES} de bloques escuetos', flush=True)
         return message
 
-    send(build_prompt(payloads, state), port, wait_min, follow_up)
+    try:
+        send(build_prompt(payloads, state), port, wait_min, follow_up)
+    except Exception as exc:
+        # 18/12: un turno de corrección que fallaba tiraba también las fichas ya aceptadas en los turnos
+        # anteriores. Lo absorbido se guarda (validate_text decide); sin nada absorbido, el fallo sigue su curso.
+        if not fichas or type(exc).__name__ in LOGIN_ERRORS | {'QuietHoursError'}:
+            raise
+        print(f'  turno fallido ({type(exc).__name__}): se guardan las {len(fichas)} fichas ya recibidas', flush=True)
     return list(fichas.values())
 
 

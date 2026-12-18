@@ -457,6 +457,23 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(next(x for x in blocks if x['modulo'] == 'que_formato_elegir')['texto'], longer['texto'])
         self.assertNotIn('1987', ' '.join(x['texto'] for x in blocks))
 
+    def test_a_failed_repair_turn_keeps_the_fichas_already_received(self):
+        wrong = {**self.others[2], 'texto': self.others[2]['texto'] + ' Se publicó en 1987.'}
+        first = {'id': self.book['id'], 'bloques': [self.block, self.others[0], self.others[1], wrong]}
+
+        def send(question, port, wait_min, follow_up):
+            self.assertTrue(follow_up('```json\n' + json.dumps({'fichas': [first]}, ensure_ascii=False) + '\n```', 1))
+            raise TimeoutError('el chat no terminó la respuesta en el plazo del turno')
+
+        fichas = texts.converse([self.payload], {}, 0, 1, send=send)
+        self.assertEqual([f['id'] for f in fichas], [self.book['id']])
+
+        def nada(question, port, wait_min, follow_up):
+            raise TimeoutError('sin respuesta')
+
+        with self.assertRaises(TimeoutError):
+            texts.converse([self.payload], {}, 0, 1, send=nada)
+
     def test_second_opinion_is_recorded_and_never_changes_the_text_or_its_hash(self):
         import tempfile
         mine = self.payload['clasificacion_actual']
