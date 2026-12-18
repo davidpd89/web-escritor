@@ -207,8 +207,17 @@ with tempfile.TemporaryDirectory() as tmp:
     solapado = {'modulo': 'lecturas_afines', 'enlaces': ['afin-largo', 'afin-corto'],
                 'texto': 'Explora Japón 2027-2028 (Guías Explora Lonely Planet) también aborda un destino asiático.'}
     html_solapado = m.own_block_html(solapado, live_afines)
-    assert '<a href="/recomendaciones/libros/afin-largo/">Explora Japón 2027-2028 (Guías Explora Lonely Planet)</a>' in html_solapado
+    # 18/12: el afín se cita como en su tarjeta (display_title), sin la colección entre paréntesis.
+    assert '<a href="/recomendaciones/libros/afin-largo/">Explora Japón 2027-2028</a> también' in html_solapado
+    assert 'Lonely Planet' not in html_solapado
     assert html_solapado.count('<a ') == 1, 'ningún <a> debe anidarse dentro del <a> ya insertado: ' + html_solapado
+    # El título propio y el afín copiados con la etiqueta de Amazon salen limpios y el afín sigue enlazado.
+    live_campana = {'afin-campana': {'id': 'afin-campana', 'slug': 'afin-campana', 'titulo': 'Bajo el muérdago (Campaña | Black Friday)'}}
+    campana = {'modulo': 'lecturas_afines', 'enlaces': ['afin-campana'],
+               'texto': 'Si te gustó El mago de Oz (OZ MAXI), Bajo el muérdago (Campaña | Black Friday) es otra opción.'}
+    html_campana = m.own_block_html(campana, live_campana, 'El mago de Oz (OZ MAXI)')
+    assert 'Campaña' not in html_campana and 'OZ MAXI' not in html_campana, html_campana
+    assert 'Si te gustó El mago de Oz, <a href="/recomendaciones/libros/afin-campana/">Bajo el muérdago</a> es otra' in html_campana, html_campana
     # Dos títulos que sí aparecen por separado siguen enlazándose ambos, en el orden del texto.
     separados = {'modulo': 'lecturas_afines', 'enlaces': ['afin-largo', 'afin-corto'],
                  'texto': 'Japón 2027-2028 y Explora Japón 2027-2028 (Guías Explora Lonely Planet) tratan el mismo país.'}
