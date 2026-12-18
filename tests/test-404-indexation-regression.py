@@ -1,5 +1,6 @@
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
+from urllib.parse import urlparse
 import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos; scripts/ lo pone contratos_html)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,5 +33,6 @@ assert any('noindex' in [x.strip().lower() for x in value.split(',')] for value 
 assert ''.join(p.titles).strip(), '404.html: falta title'
 assert len(p.descriptions) == 1 and p.descriptions[0], f'404.html: description inválida: {p.descriptions!r}'
 locs = sitemap_urls.locs(ROOT)
-assert not any(x.rstrip('/').endswith('/404') or x.rstrip('/').endswith('/404.html') for x in locs), 'sitemap.xml: contiene la página 404'
+# Solo la 404 de la raíz: /recomendaciones/pagina/404/ es una página real del catálogo (18/12, 48 por página).
+assert not any(urlparse(x).path.rstrip('/') in ('/404', '/404.html') for x in locs), 'sitemap.xml: contiene la página 404'
 print('OK: 404 excluida del índice')
