@@ -705,12 +705,12 @@ def markdown_inventario(inv: list[dict]) -> str:
 
 
 def _ruta_segura(valor: str) -> Path:
-    """Ruta de un argumento de línea de órdenes, solo dentro de la carpeta actual o de la temporal."""
-    real = os.path.realpath(valor)
-    for base in (os.path.realpath(os.getcwd()), os.path.realpath(tempfile.gettempdir())):
-        if os.path.commonpath([real, base]) == base:
-            return Path(real)
-    raise SystemExit(f'ruta fuera de la carpeta actual o de la temporal: {valor}')
+    """Ruta de un argumento de CLI: se resuelve y debe quedar dentro del repo o de la carpeta temporal (patrón de #2455)."""
+    ruta = (RAIZ / valor).resolve()  # una ruta absoluta sustituye a RAIZ; se valida abajo
+    for base in (RAIZ.resolve(), Path(tempfile.gettempdir()).resolve()):
+        if ruta.is_relative_to(base):
+            return ruta
+    raise SystemExit(f'ruta fuera del repo ({RAIZ}) y de la carpeta temporal: {valor}')
 
 
 def main(argv=None) -> int:

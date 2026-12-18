@@ -158,3 +158,7 @@ Windows. «PR» = pendiente de fusión.
   - La ventana es de 7 días y puede contener fechas de estrés (carga nocturna, ADR 0008 F1/F2, main rojo del 14/12 y 17/12).
 - **Procesos**: sin procesos de la tarea en marcha al terminar. No hay ejecuciones remotas lanzadas por mí. La PR queda en
   borrador por encargo (no `gh pr ready`).
+
+## Sonar 18/12
+
+Causa: Sonar marcaba 5 Path Traversal en `ci_tiempos.main()` (new_security_rating=3) porque `_ruta_segura` usaba `os.path.commonpath`, que no reconoce como saneamiento -> arreglo: mismo patron que #2455 (`resolve()` + `is_relative_to` dentro del repo o la carpeta temporal, `SystemExit` si no) + test con `../` rechazado -> estado Sonar: pendiente de reanalisis (se comprueba tras el push).

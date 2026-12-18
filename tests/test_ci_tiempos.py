@@ -220,6 +220,18 @@ class Salida(unittest.TestCase):
             self.assertEqual(ct.main(['--desde-datos', str(f), '--json', str(salida)]), 0)
             self.assertEqual(json.loads(salida.read_text(encoding='utf-8'))['resumen']['prs'], 2)
 
+    def test_cli_rechaza_ruta_fuera_del_repo(self):
+        with self.assertRaises(SystemExit):
+            ct.main(['--desde-datos', '../../fuera.json'])
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / 'datos.json'
+            f.write_text(json.dumps(datos_ejemplo()), encoding='utf-8')
+            for flag in ('--json', '--md', '--md-inventario'):
+                with self.assertRaises(SystemExit):
+                    ct.main(['--desde-datos', str(f), flag, '../../fuera.out'])
+        with self.assertRaises(SystemExit):
+            ct._ruta_segura(str(Path(Path.home().anchor) / 'fuera-del-repo' / 'x.json'))
+
     def test_inventario(self):
         with tempfile.TemporaryDirectory() as tmp:
             wf = Path(tmp) / '.github' / 'workflows'
