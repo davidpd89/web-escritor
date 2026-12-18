@@ -131,6 +131,10 @@ const readingOffers = (() => {
 (async () => {
   const root = document.querySelector('[data-reading-catalogue]');
   if (!root) return;
+  // Portadas con margen propio (imagen casi cuadrada o apaisada): sin sombra, que dibujaba una caja alrededor del margen.
+  const markWideCover = img => { if (img.naturalWidth && img.naturalWidth / img.naturalHeight > 0.8) img.dataset.coverWide = ''; };
+  root.addEventListener('load', e => { if (e.target.tagName === 'IMG' && e.target.closest('.catalogue-card__cover')) markWideCover(e.target); }, true);
+  root.querySelectorAll('.catalogue-card__cover img').forEach(img => { if (img.complete) markWideCover(img); });
 
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
