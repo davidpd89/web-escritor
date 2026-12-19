@@ -1256,6 +1256,22 @@ def cabe_en_el_chat(payloads, state, max_chars):
     return payloads
 
 
+def avisar_sin_sesion(args):
+    """19/12: Copilot 9264 y 9266 pasaron 4 h en la verificación de PingID repitiendo «SinSesion» sin avisar a nadie
+    (solo Meta avisaba, desde su driver). Cualquier chat web sin sesión avisa por ntfy, uno cada AVISO_H h por
+    puerto. Sin puerto (pruebas, API) no hay Edge al que entrar y no se avisa. Nunca tumba el lote."""
+    puerto = getattr(args, 'meta_port', None) or getattr(args, 'port', None)
+    if not puerto:
+        return False
+    try:
+        import meta_web
+        nombre = str(getattr(args, 'origen_lote', None) or 'Chat web').removesuffix('-web').capitalize()
+        return meta_web.avisar_login(puerto, nombre=nombre)
+    except Exception as exc:  # noqa: BLE001 - el aviso es un extra
+        print(f'Aviso de sesión sin enviar: {type(exc).__name__}', flush=True)
+        return False
+
+
 def consult_batch(payloads, state, args):
     """Respuesta del lote, None si falló la consulta (un fallo de infraestructura no gasta intentos de los libros) o
     SIN_SESION si el chat pide iniciar sesión o se agotó el cupo: entonces el lote tampoco cuenta como atascado."""
@@ -1268,6 +1284,8 @@ def consult_batch(payloads, state, args):
         wait = idle_seconds(exc)
         # El mensaje, no solo el tipo: «RuntimeError» no distingue un 413 (lote demasiado grande) de un 401.
         print(f'Lote {ids[0]}…: {type(exc).__name__}: {str(exc)[:300]}; espera {wait // 60:.0f} min', flush=True)
+        if type(exc).__name__ in LOGIN_ERRORS:
+            avisar_sin_sesion(args)
         esperar(args, wait)
         # Sin sesión o sin cupo, ningún lote podía salir: no es culpa de estos libros y no cuenta para apartarlos
         # (09/12: un chat web sin cupo apartó lote tras lote toda la noche).

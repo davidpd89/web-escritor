@@ -407,6 +407,32 @@ class ReadingTextsTest(unittest.TestCase):
             self.assertIs(texts.consult_batch([self.payload], state, args), texts.SIN_SESION)
         self.assertEqual((waits, state), ([texts.LOGIN_WAIT], {}))
 
+    def test_chat_without_session_alerts_by_ntfy_with_its_port(self):
+        """19/12: Copilot 9264/9266 en PingID 4 h sin aviso; cualquier chat sin sesión avisa (con puerto)."""
+        from types import SimpleNamespace
+        from unittest import mock
+        import meta_web
+        SinSesion = type('SinSesion', (RuntimeError,), {'segundos': 300})
+        args = SimpleNamespace(port=9264, wait_min=1)
+
+        def converse(*_a, **_k):
+            args.origen_lote = 'copilot-web'
+            raise SinSesion('Copilot no volvió a entrar')
+        with mock.patch.object(texts, 'converse', side_effect=converse), \
+                mock.patch.object(texts.time, 'sleep', lambda s: None), \
+                mock.patch.object(meta_web, 'avisar_login', return_value=True) as avisar:
+            self.assertIs(texts.consult_batch([self.payload], {}, args), texts.SIN_SESION)
+            avisar.assert_called_once_with(9264, nombre='Copilot')
+            avisar.reset_mock()
+            args.port = 0  # sin Edge (pruebas, API): no hay a dónde entrar
+            texts.consult_batch([self.payload], {}, args)
+            avisar.assert_not_called()
+            boom = mock.patch.object(meta_web, 'avisar_login', side_effect=OSError('sin red'))
+        with mock.patch.object(texts, 'converse', side_effect=converse), boom, \
+                mock.patch.object(texts.time, 'sleep', lambda s: None):
+            args.port = 9266
+            self.assertIs(texts.consult_batch([self.payload], {}, args), texts.SIN_SESION)
+
     def test_meta_without_session_retries_in_minutes_not_half_an_hour(self):
         """11/12: sin sesión de Meta AI, David entra en la pestaña que queda abierta; el bucle debe notarlo pronto."""
         from types import SimpleNamespace
