@@ -280,9 +280,17 @@ ETIQUETA_EDICION = re.compile(
     r'|(?:edici[oó]n )?(?:en )?tapa (?:blanda|dura)|bolsillo|r[uú]stica)\s?\)', re.I)
 
 
+# Categorías de la tienda unidas por barra al final del título (19/12/2026, 923 fichas publicadas): «La casa de los
+# espíritus (Contemporánea | Narrativa)», «(Best Seller | Ficción)», «(Campaña | Black Friday)». Son la ruta de categorías del vendedor, no una
+# colección del libro (la colección real va sin barra). Misma clase que la etiqueta de formato: dato del vendedor pegado.
+CATEGORIAS_CON_BARRA = re.compile(r'\s*\((?:[^\W\d_][\w.-]*(?: [^\W\d_][\w.-]*)? \| )+[^\W\d_][\w.-]*(?: [^\W\d_][\w.-]*)?\)\s*$')
+
+
 def etiqueta_de_edicion(titulo):
-    """La etiqueta de idioma o formato («(Spanish Edition)», «(Tapa dura)») que lleva el título, o None."""
-    hallado = ETIQUETA_EDICION.search(titulo) if isinstance(titulo, str) else None
+    """La etiqueta de idioma o formato («(Spanish Edition)», «(Tapa dura)») o de categorías con barra que lleva el título."""
+    if not isinstance(titulo, str):
+        return None
+    hallado = ETIQUETA_EDICION.search(titulo) or CATEGORIAS_CON_BARRA.search(titulo)
     return hallado.group(0).strip() if hallado else None
 
 
@@ -290,7 +298,7 @@ def sin_etiqueta_de_edicion(titulo):
     """El título sin las etiquetas de idioma o formato; si quedara vacío, el original."""
     if not isinstance(titulo, str):
         return titulo
-    limpio = re.sub(r' {2,}', ' ', ETIQUETA_EDICION.sub('', titulo)).strip()
+    limpio = re.sub(r' {2,}', ' ', CATEGORIAS_CON_BARRA.sub('', ETIQUETA_EDICION.sub('', titulo))).strip()
     return limpio if limpio.strip(' :.') else titulo
 
 

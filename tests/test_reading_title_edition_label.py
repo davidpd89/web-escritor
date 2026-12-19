@@ -29,11 +29,15 @@ CASOS = (  # títulos reales del catálogo publicado el 19/12/2026
     ('Dungeons & Dragons Ravenloft: The Horrors Within | Libro de expansión de juego de D&D (Versión en Español)',
      'Dungeons & Dragons Ravenloft: The Horrors Within | Libro de expansión de juego de D&D'),
     ('Tratado de osteopatía Tomo 3 (rústica): Las líneas de gravedad', 'Tratado de osteopatía Tomo 3: Las líneas de gravedad'),
+    ('La casa de los espíritus (Contemporánea | Narrativa)', 'La casa de los espíritus'),
+    ('Sapiens (Contemporánea | Ensayo)', 'Sapiens'),
+    ('Bajo el mismo cielo (Erótica | Romántica)', 'Bajo el mismo cielo'),
 )
 INTACTOS = (  # variantes de edición que son del libro, y etiquetas que no van entre paréntesis
     'Drácula (edición coleccionista)', '5 semanas para desinflamarte (edición limitada)',
     'Las puertas de Anubis (edición ilustrada)', 'La Sombra del Viento (edición con cantos tintados)',
     'School Bus Graveyard 1: Edición en español', 'El libro de bolsillo', 'Muerte en Cornualles (HARPERBOLSILLO)',
+    'Dungeons & Dragons: Libro | Expansión', 'El juego (Contemporánea) | Notas', 'Entre A | B (Contemporánea | Narrativa) y más',
 )
 
 
