@@ -29,6 +29,15 @@ CASOS = (  # títulos reales del catálogo publicado el 19/12/2026
     ('Dungeons & Dragons Ravenloft: The Horrors Within | Libro de expansión de juego de D&D (Versión en Español)',
      'Dungeons & Dragons Ravenloft: The Horrors Within | Libro de expansión de juego de D&D'),
     ('Tratado de osteopatía Tomo 3 (rústica): Las líneas de gravedad', 'Tratado de osteopatía Tomo 3: Las líneas de gravedad'),
+    # «Spanish Edition» suelta, fuera de su paréntesis propio
+    ('Labyrinths Borne: Spanish Edition', 'Labyrinths Borne'),
+    ('Atlas de mitos (Myth Atlas - Spanish Edition)', 'Atlas de mitos (Myth Atlas)'),
+    ('The Pairing (Menú para dos) Spanish Edition: Algunas cosas saben mejor juntas',
+     'The Pairing (Menú para dos): Algunas cosas saben mejor juntas'),
+    ('Empresas y tribulaciones de Maqroll el Gaviero: Enterprises and Tribulations of Maqroll El Gaviero, Spanish Edition (FONDO)',
+     'Empresas y tribulaciones de Maqroll el Gaviero: Enterprises and Tribulations of Maqroll El Gaviero (FONDO)'),
+    ('Y todo porque un insecto hizo ¡achís! (Because a Little Bug Went Ka-Choo! Spanish Edition) (Beginner Books(R))',
+     'Y todo porque un insecto hizo ¡achís! (Because a Little Bug Went Ka-Choo!) (Beginner Books(R))'),
 )
 INTACTOS = (  # variantes de edición que son del libro, y etiquetas que no van entre paréntesis
     'Drácula (edición coleccionista)', '5 semanas para desinflamarte (edición limitada)',
