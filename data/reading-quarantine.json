@@ -5,10 +5,10 @@
         "poesia"
       ],
       "causa": "contrato de datos test_published_commercial_cards_have_real_copy (book='isbn-<isbn>'): AssertionError: False is not true : isbn-<isbn>: título vacío o ilegible",
-      "desde": "2026-12-18",
+      "desde": "2026-12-19",
       "fuente": "https://www.amazon.es/dp/1329655435",
-      "huella": "ceaa78eccf9730a191fec6343df8a86d4e31d328c350f938c545c45fd1ad79ac",
-      "intentos": 2,
+      "huella": "ce9aa23bc32015a87bfbe2fbfbf114840ad243f1c393e2afa477771397be8e33",
+      "intentos": 1,
       "isbn": "9781329655430",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9781329655430&tag=davidporto-21",
@@ -60,69 +60,79 @@
         "titulo": "A"
       },
       "motivo": "isbn-9781329655430: contrato de datos test_published_commercial_cards_have_real_copy (book='isbn-9781329655430'): AssertionError: False is not true : isbn-9781329655430: título vacío o ilegible",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
-        "ciencia-ficcion"
+        "romance"
       ],
-      "causa": "contrato de datos py: - recomendaciones/libros/la-republica-socialista-espanola-N-que-habria-pasado-si-una-revolucion-o-<isbn>/index.html:N: \"ficcion\" deberia s",
-      "desde": "2026-12-18",
-      "fuente": "https://www.amazon.es/dp/8409955598",
-      "huella": "2f5cf905199082047528bd631b3f89aa4d1928570342be874c14e7fb8e562292",
-      "intentos": 1,
-      "isbn": "9788409955596",
+      "causa": "obra duplicada; reunir las ediciones en una ficha",
+      "desde": "2026-12-19",
+      "fuente": "https://www.amazon.es/dp/1668270498",
+      "intentos": 2,
+      "isbn": "9781668270493",
       "libro": {
-        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788409955596&tag=davidporto-21",
-        "anio_publicacion": 2026,
+        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9781668270493&tag=davidporto-21",
+        "anio_publicacion": 2027,
         "autores": [
-          "David Rico Deira"
+          "Colleen Hoover"
         ],
         "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
-        "descripcion_breve": "La República socialista española, 1936.: ¿Qué habría pasado si una revolución obrera triunfa en 1936?, de David Rico Deira. Edición de Historia Ficción en castellano, en tapa blanda. Consta de 222 páginas. La editorial la incluye en ensayo, historia, ciencia ficción. Publicación editorial: 9 de diciembre de 2026.",
+        "descripcion_breve": "Losing Hope: Buscando la redención, de Colleen Hoover. Edición de Simon & Schuster en castellano, en tapa blanda. Consta de 320 páginas. La editorial la incluye en ensayo, narrativa contemporánea. Publicación editorial: 2027-01-28.",
         "descripcion_original_confirmada": true,
-        "edicion": "Tapa blanda · Historia Ficcion",
-        "editorial": "Historia Ficcion",
+        "edicion": "Tapa blanda · Simon & Schuster",
+        "editorial": "Simon & Schuster",
         "estado": "publicado",
-        "fecha_actualizacion": "2026-12-18",
-        "fecha_publicacion": "2026-12-09",
-        "fecha_verificacion": "2026-12-18",
+        "fecha_actualizacion": "2026-11-28",
+        "fecha_publicacion": "2027-01-28",
+        "fecha_verificacion": "2026-11-06",
         "formato_edicion": "tapa-blanda",
+        "formatos_amazon_buscados": "2026-12-12",
         "formatos_compra": [
           {
-            "fecha_verificacion": "2026-12-18",
+            "fecha_verificacion": "2026-12-13",
             "formato": "tapa-blanda",
-            "fuente_url": "https://www.amazon.es/dp/8409955598",
-            "precio_centimos": 1039,
-            "url": "https://www.amazon.es/dp/8409955598?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+            "fuente_url": "https://www.amazon.es/dp/1668270498",
+            "precio_centimos": 2368,
+            "url": "https://www.amazon.es/dp/1668270498?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+          },
+          {
+            "fecha_verificacion": "2026-12-13",
+            "formato": "ebook",
+            "fuente_url": "https://www.amazon.es/dp/B0HN7VNDN9",
+            "precio_centimos": 854,
+            "precio_referencia_centimos": 899,
+            "url": "https://www.amazon.es/dp/B0HN7VNDN9?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
           }
         ],
-        "fuente_bibliografica_url": "https://www.amazon.es/dp/8409955598",
-        "fuente_publicacion_url": "https://www.amazon.es/dp/8409955598",
-        "id": "isbn-9788409955596",
+        "formatos_pagina_buscados": "2026-11-14",
+        "fuente_bibliografica_url": "https://www.amazon.es/dp/1668270498",
+        "fuente_publicacion_url": "https://www.amazon.es/dp/1668270498",
+        "id": "isbn-9781668270493",
         "idioma": "es",
-        "isbn13": "9788409955596",
-        "numero_paginas": 222,
+        "isbn13": "9781668270493",
+        "numero_paginas": 320,
         "portada_alto": 500,
-        "portada_ancho": 352,
+        "portada_ancho": 322,
         "portada_edicion_verificada": true,
-        "portada_fecha_revision": "2026-12-18",
-        "portada_fuente_url": "https://m.media-amazon.com/images/I/51UrFAsQpLL.jpg",
-        "portada_local": "/assets/reading-covers/isbn-9788409955596.webp",
+        "portada_fecha_revision": "2026-12-12",
+        "portada_fuente_url": "https://m.media-amazon.com/images/I/414oKYH+7XL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9781668270493-vedbf8d75.webp",
         "portada_sustituida": true,
-        "precios_amazon_revision": "2026-12-18",
+        "portadas_amazon_buscadas": "2026-12-12",
+        "precios_amazon_revision": "2026-12-13",
         "resenas": [
           {
-            "fecha_verificacion": "2026-12-18",
+            "fecha_verificacion": "2026-11-06",
             "titulo": "Buscar reseñas en Goodreads",
-            "url": "https://www.goodreads.com/search?q=9788409955596"
+            "url": "https://www.goodreads.com/search?q=9781668270493"
           }
         ],
-        "slug": "la-republica-socialista-espanola-1936-que-habria-pasado-si-una-revolucion-o-9788409955596",
-        "titulo": "La República socialista española, 1936.: ¿Qué habría pasado si una revolución obrera triunfa en 1936?"
+        "slug": "losing-hope-spanish-edition-buscando-la-redencion-9781668270493",
+        "titulo": "Losing Hope: Buscando la redención"
       },
-      "motivo": "isbn-9788409955596: contrato de datos py: - recomendaciones/libros/la-republica-socialista-espanola-1936-que-habria-pasado-si-una-revolucion-o-9788409955596/index.html:188: \"ficcion\" deberia ser \"ficción\" — Historia Ficcion",
-      "ultimo_intento": "2026-12-18"
+      "motivo": "isbn-9788410391796: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9781668270493)",
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -132,7 +142,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8491056351",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788491056355",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788491056355&tag=davidporto-21",
@@ -195,7 +205,7 @@
         "titulo": "Frankenstein o el moderno Prometeo"
       },
       "motivo": "isbn-9788491056355: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788491058069)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -206,7 +216,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/849105085X",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788491050858",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788491050858&tag=davidporto-21",
@@ -262,7 +272,7 @@
         "titulo": "Libro de la vida"
       },
       "motivo": "isbn-9788491050858: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9791388017483)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -272,7 +282,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8432237671",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788432237676",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788432237676&tag=davidporto-21",
@@ -327,7 +337,7 @@
         "titulo": "En las montañas de la locura"
       },
       "motivo": "isbn-9788432237676: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788432251337)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -338,7 +348,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/843225133X",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788432251337",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788432251337&tag=davidporto-21",
@@ -393,7 +403,7 @@
         "titulo": "En las montañas de la locura"
       },
       "motivo": "isbn-9788432251337: obra duplicada; reunir las ediciones en una ficha",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -403,7 +413,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8408293915",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788408293910",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788408293910&tag=davidporto-21",
@@ -465,7 +475,69 @@
         "titulo": "La abadía de Northanger"
       },
       "motivo": "isbn-9781387889938: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788408293910)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
+    },
+    {
+      "categorias": [
+        "narrativa"
+      ],
+      "causa": "obra duplicada; reunir las ediciones en una ficha",
+      "desde": "2026-12-19",
+      "fuente": "https://www.amazon.es/dp/6073872305",
+      "intentos": 2,
+      "isbn": "9786073872300",
+      "libro": {
+        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9786073872300&tag=davidporto-21",
+        "anio_publicacion": 2026,
+        "autores": [
+          "Rainbow Rowell"
+        ],
+        "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+        "descripcion_breve": "Cherry Baby, de Rainbow Rowell. Edición de Penguin Random House Grupo Editorial en castellano, en tapa blanda. Consta de 464 páginas. La editorial la incluye en familia y crianza, narrativa contemporánea. Publicación editorial: 18 de agosto de 2026.",
+        "descripcion_original_confirmada": true,
+        "edicion": "Tapa blanda · Penguin Random House Grupo Editorial",
+        "editorial": "Penguin Random House Grupo Editorial",
+        "estado": "publicado",
+        "fecha_actualizacion": "2026-12-07",
+        "fecha_publicacion": "2026-08-18",
+        "fecha_verificacion": "2026-12-07",
+        "formato_edicion": "tapa-blanda",
+        "formatos_amazon_buscados": "2026-12-08",
+        "formatos_compra": [
+          {
+            "fecha_verificacion": "2026-12-13",
+            "formato": "tapa-blanda",
+            "fuente_url": "https://www.amazon.es/dp/6073872305",
+            "precio_centimos": 2213,
+            "url": "https://www.amazon.es/dp/6073872305?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+          }
+        ],
+        "fuente_bibliografica_url": "https://www.amazon.es/dp/6073872305",
+        "fuente_publicacion_url": "https://www.amazon.es/dp/6073872305",
+        "id": "isbn-9786073872300",
+        "idioma": "es",
+        "isbn13": "9786073872300",
+        "numero_paginas": 464,
+        "portada_alto": 500,
+        "portada_ancho": 326,
+        "portada_edicion_verificada": true,
+        "portada_fecha_revision": "2026-12-07",
+        "portada_fuente_url": "https://m.media-amazon.com/images/I/4124S4HOFdL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9786073872300.webp",
+        "portada_sustituida": true,
+        "precios_amazon_revision": "2026-12-13",
+        "resenas": [
+          {
+            "fecha_verificacion": "2026-12-07",
+            "titulo": "Buscar reseñas en Goodreads",
+            "url": "https://www.goodreads.com/search?q=9786073872300"
+          }
+        ],
+        "slug": "cherry-baby-spanish-edition-9786073872300",
+        "titulo": "Cherry Baby"
+      },
+      "motivo": "isbn-9786073872300: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788491299837)",
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -475,7 +547,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/B0GJ612RYQ",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9791399060812",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791399060812&tag=davidporto-21",
@@ -537,7 +609,7 @@
         "titulo": "Cumbres borrascosas"
       },
       "motivo": "isbn-9791399060812: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788491055280)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -547,7 +619,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8491055282",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788491055280",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788491055280&tag=davidporto-21",
@@ -602,7 +674,7 @@
         "titulo": "Cumbres borrascosas"
       },
       "motivo": "isbn-9788491055280: obra duplicada; reunir las ediciones en una ficha",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -611,7 +683,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8424926366",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788424926366",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788424926366&tag=davidporto-21",
@@ -665,7 +737,7 @@
         "titulo": "Ética a Nicómaco"
       },
       "motivo": "isbn-9788424926366: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788491058113)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -674,7 +746,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8491058117",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788491058113",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788491058113&tag=davidporto-21",
@@ -737,7 +809,7 @@
         "titulo": "Ética a Nicómaco"
       },
       "motivo": "isbn-9788491058113: obra duplicada; reunir las ediciones en una ficha",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -748,7 +820,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8410391244",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788410391246",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788410391246&tag=davidporto-21",
@@ -811,7 +883,7 @@
         "titulo": "El sonido del amor"
       },
       "motivo": "isbn-9788410391246: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9791388001284)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -822,7 +894,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/B0HNDNCVGY",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9791388001284",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791388001284&tag=davidporto-21",
@@ -889,7 +961,7 @@
         "titulo": "El sonido del amor"
       },
       "motivo": "isbn-9791388001284: obra duplicada; reunir las ediciones en una ficha",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -898,7 +970,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/8441442223",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9788441442221",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788441442221&tag=davidporto-21",
@@ -968,7 +1040,86 @@
         "titulo": "El arte de la prudencia"
       },
       "motivo": "isbn-9798846891456: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9788441442221)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
+    },
+    {
+      "categorias": [
+        "narrativa"
+      ],
+      "causa": "obra duplicada; reunir las ediciones en una ficha",
+      "desde": "2026-12-19",
+      "fuente": "https://www.amazon.es/dp/6073873697",
+      "intentos": 2,
+      "isbn": "9786073873697",
+      "libro": {
+        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9786073873697&tag=davidporto-21",
+        "anio_publicacion": 2026,
+        "autores": [
+          "Laia Jufresa"
+        ],
+        "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+        "descripcion_breve": "Wishbone, de Laia Jufresa. Edición de Penguin Random House Grupo Editorial en castellano, en tapa blanda. Consta de 424 páginas. La editorial la incluye en narrativa contemporánea. Publicación editorial: 2026-12-08.",
+        "descripcion_original_confirmada": true,
+        "edicion": "Tapa blanda · Penguin Random House Grupo Editorial",
+        "editorial": "Penguin Random House Grupo Editorial",
+        "estado": "publicado",
+        "fecha_actualizacion": "2026-11-06",
+        "fecha_publicacion": "2026-12-08",
+        "fecha_verificacion": "2026-11-06",
+        "formato_edicion": "tapa-blanda",
+        "formatos_amazon_buscados": "2026-11-08",
+        "formatos_compra": [
+          {
+            "fecha_verificacion": "2026-12-08",
+            "formato": "tapa-blanda",
+            "fuente_url": "https://www.amazon.es/dp/6073873697",
+            "precio_centimos": 1893,
+            "url": "https://www.amazon.es/dp/6073873697?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+          },
+          {
+            "fecha_verificacion": "2026-12-13",
+            "formato": "ebook",
+            "fuente_url": "https://www.amazon.es/dp/B0FK1XMGJ1",
+            "precio_centimos": 1044,
+            "precio_referencia_centimos": 1099,
+            "url": "https://www.amazon.es/dp/B0FK1XMGJ1?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+          },
+          {
+            "fecha_verificacion": "2026-12-13",
+            "formato": "audiolibro",
+            "fuente_url": "https://www.amazon.es/dp/B0H1SXHS48",
+            "precio_centimos": 1899,
+            "url": "https://www.amazon.es/dp/B0H1SXHS48?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+          }
+        ],
+        "formatos_pagina_buscados": "2026-11-14",
+        "fuente_bibliografica_url": "https://www.amazon.es/dp/6073873697",
+        "fuente_publicacion_url": "https://www.amazon.es/dp/6073873697",
+        "id": "isbn-9786073873697",
+        "idioma": "es",
+        "isbn13": "9786073873697",
+        "numero_paginas": 424,
+        "portada_alto": 500,
+        "portada_ancho": 293,
+        "portada_edicion_verificada": true,
+        "portada_fecha_revision": "2026-11-09",
+        "portada_fuente_url": "https://m.media-amazon.com/images/I/31481vuMpjL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9786073873697.webp",
+        "portada_sustituida": true,
+        "portadas_amazon_buscadas": "2026-11-09",
+        "precios_amazon_revision": "2026-12-13",
+        "resenas": [
+          {
+            "fecha_verificacion": "2026-11-06",
+            "titulo": "Buscar reseñas en Goodreads",
+            "url": "https://www.goodreads.com/search?q=9786073873697"
+          }
+        ],
+        "slug": "wishbone-spanish-edition-9786073873697",
+        "titulo": "Wishbone"
+      },
+      "motivo": "isbn-9788439746423: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9786073873697)",
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -978,7 +1129,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/B0HSSH7RPW",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9791388103742",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791388103742&tag=davidporto-21",
@@ -1037,7 +1188,7 @@
         "titulo": "Lorca, un poeta en Nueva York (novela gráfica)"
       },
       "motivo": "isbn-9788411404280: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9791388103742)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     },
     {
       "categorias": [
@@ -1047,7 +1198,7 @@
       "causa": "obra duplicada; reunir las ediciones en una ficha",
       "desde": "2026-12-17",
       "fuente": "https://www.amazon.es/dp/B0HSSCZKYF",
-      "intentos": 8,
+      "intentos": 16,
       "isbn": "9791388545900",
       "libro": {
         "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791388545900&tag=davidporto-21",
@@ -1107,7 +1258,7 @@
         "titulo": "Las tres heridas de Miguel Hernández (novela gráfica)"
       },
       "motivo": "isbn-9788491749325: obra duplicada; reunir las ediciones en una ficha (igual que isbn-9791388545900)",
-      "ultimo_intento": "2026-12-18"
+      "ultimo_intento": "2026-12-19"
     }
   ],
   "schema_version": 1
