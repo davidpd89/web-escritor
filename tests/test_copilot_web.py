@@ -307,6 +307,8 @@ class MismoChatTest(unittest.TestCase):
         pila.enter_context(mock.patch.object(copilot_web, 'preparar', lambda p: self.preparados.append(p)))
         pila.enter_context(mock.patch.object(copilot_web, 'respuesta', return_value={'n': 0}))
         pila.enter_context(mock.patch.object(copilot_web, 'mandar'))
+        pila.enter_context(mock.patch.object(copilot_web, 'espaciar'))
+        self.control = control
         pila.enter_context(mock.patch.object(copilot_web, 'esperar', esperar or (lambda *a, **k: 'ok')))
         return copilot_web.make_send(9264, aviso=lambda: None)
 
@@ -364,3 +366,46 @@ class MismoChatTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class LimiteSolicitudesTest(MismoChatTest):
+    """19/12: «No podemos responder temporalmente a este volumen de solicitudes» pausa a los dos carriles."""
+
+    def test_throttle_notice_pauses_both_lanes_with_growing_wait(self):
+        nav = Navegador()
+        send = self.montar(nav, lambda *a, **k: (_ for _ in ()).throw(TimeoutError('turno')))
+        avisos = iter([0, 1, 1, 2])  # antes de mandar / tras el turno, en dos lotes
+        with mock.patch.object(copilot_web, 'avisos_limite', lambda _p: next(avisos)):
+            with self.assertRaises(copilot_web.SinCupo) as primero:
+                send('lote', 9264, 5, self.un_turno)
+            with self.assertRaises(copilot_web.SinCupo) as segundo:
+                send('lote', 9264, 5, self.un_turno)
+        self.assertEqual(primero.exception.segundos, 5 * 60)
+        self.assertEqual(segundo.exception.segundos, 10 * 60)
+        self.assertEqual([c.args[0] for c in self.control.pause.call_args_list], [300, 600])
+
+    def test_old_notice_in_the_same_chat_does_not_pause_again(self):
+        nav = Navegador()
+        send = self.montar(nav)
+        with mock.patch.object(copilot_web, 'avisos_limite', lambda _p: 1):
+            send('lote', 9264, 5, self.un_turno)
+        self.control.pause.assert_not_called()
+
+    def test_every_wait_stays_under_the_supervisor_hang_window(self):
+        self.assertLess(max(copilot_web.LIMITE_ESPERAS_S), 15 * 60)
+        self.assertEqual(copilot_web.espera_limite(99), max(copilot_web.LIMITE_ESPERAS_S))
+
+    def test_notice_text_is_recognised(self):
+        self.assertTrue(copilot_web.LIMITE.search('No podemos responder temporalmente a este volumen de solicitudes.'))
+
+
+class EspaciarTest(unittest.TestCase):
+    def test_second_lane_waits_for_the_gap(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            control = SimpleNamespace(root=Path(d))
+            esperas, ahora = [], [1000.0]
+            copilot_web.espaciar(control, sleep=esperas.append, clock=lambda: ahora[0])
+            ahora[0] += 10
+            copilot_web.espaciar(control, sleep=esperas.append, clock=lambda: ahora[0])
+        self.assertEqual(esperas, [copilot_web.ESPACIO_ENVIOS_S - 10])
