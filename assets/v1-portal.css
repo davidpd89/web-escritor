@@ -181,10 +181,9 @@ html.v1 .portal-tile:hover{transform:translateY(-3px)}
 html.v1 .portal-tile:hover,html.v1 .portal-tile:focus-within,html.v1 .portal-tile.is-camino{outline-color:#b8860b;box-shadow:0 18px 40px -20px rgba(15,42,82,.7)}
 html.v1 .portal-tile:hover .portal-tile__arrow,html.v1 .portal-tile__link:focus-visible .portal-tile__arrow{transform:translateX(3px);background:#e0b54a}
 
-html.v1 .portal__ayuda{margin:clamp(1rem,2vw,1.4rem) 0 0;text-align:center}
+/* La fuente va en el párrafo: su strut usa la misma fuente que el enlace y el alto no depende de si la serif del cuerpo llegó a cargarse. */
+html.v1 .portal__ayuda{margin:clamp(1rem,2vw,1.4rem) 0 0;text-align:center;font-family:var(--font-ui);font-size:var(--text-sm,.9rem);line-height:1.5}
 html.v1 .portal__ayuda a{
-  font-family:var(--font-ui);
-  font-size:var(--text-sm,.9rem);
   font-weight:600;
   color:#1d4f96;
   text-decoration:underline;
