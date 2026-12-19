@@ -1,8 +1,10 @@
 """Microsoft 365 Copilot Chat (cuenta Business) por CDP en un navegador propio ya abierto (18/12/2026).
 
 Mismo contrato que gemini_web: send(question, port, wait_min, follow_up) de reading-texts.converse.
-Cada lote abre su pestaña en «Chat temporal»: Copilot no guarda esa conversación en el historial, así que no
-queda nada que borrar al terminar. Work IQ (datos de la cuenta de trabajo: correo, archivos, reuniones) se apaga:
+Una pestaña fija por carril y varios lotes seguidos en el mismo «Chat temporal» (19/12: un chat por lote obligaba
+a login y chat nuevos cada vez); chat nuevo al gastar MAX_TURNOS_CHAT o tras un error. Copilot no guarda esa
+conversación en el historial, así que no queda nada que borrar al terminar. Si Microsoft pide el PingID se avisa
+por ntfy («PING ID pc personal») y se espera en la misma pestaña hasta 20 min a que David lo meta. Work IQ (datos de la cuenta de trabajo: correo, archivos, reuniones) se apaga:
 las fichas solo necesitan la web. Las pausas del servicio van en su propio directorio de control.
 La sesión del chat vive en la pestaña: cada pestaña nueva de /home pasa por el login de Microsoft con la cuenta
 recordada (un clic, y el SSO de la empresa entra sin pedir nada). La raíz copilot.cloud.microsoft enseña la
@@ -10,8 +12,9 @@ portada comercial aunque haya cuenta, por eso se entra por /home. Solo se pide a
 """
 import re
 import time
+from urllib.parse import urlparse
 
-from chat_envio import abrir_pagina, cerrar, editor_vacio, enviar, esperar_respuesta, ultima_respuesta
+from chat_envio import conectar, editor_vacio, enviar, esperar_respuesta, ultima_respuesta, vigilar_pagina
 from meta_control import Control, control_dir
 
 # Cargar la página tarda segundos: una navegación que no acaba en 90 s está colgada; no se espera el turno entero.
@@ -79,7 +82,7 @@ def en_chat(page, timeout_ms, clock=time.monotonic):
     while clock() < deadline:
         if page.locator(EDITOR).count():
             return True
-        if LOGIN in page.url or page.locator(ENTRAR).filter(has_text=ENTRAR_TEXTO).count():
+        if LOGIN in page.url or en_verificacion(page.url) or page.locator(ENTRAR).filter(has_text=ENTRAR_TEXTO).count():
             return False
         page.wait_for_timeout(1000)
     return False
@@ -97,20 +100,65 @@ def clic(locator):
         pass
 
 
-def iniciar_sesion(page, timeout_ms=60000, clock=time.monotonic):
-    """Entra con la cuenta recordada. False si la página no es ni la portada pública ni el login de Microsoft."""
-    if LOGIN not in page.url:
+MICROSOFT = ('cloud.microsoft', 'microsoft.com', 'microsoftonline.com', 'office.com', 'live.com', 'msauth.net',
+             'msftauth.net', 'office.net', 'sharepoint.com')
+# 19/12: tras la cuenta, la empresa pide PingID en otra web; David lo mete a mano. Antes se esperaban 4 min, se
+# cerraba la pestaña y el siguiente lote abría otra con un PingID nuevo: el código metido ya no servía para nada.
+PINGID_ESPERA_S = 20 * 60
+PINGID_LATIDO_S = 4 * 60  # una línea en el registro: el lanzador corta al hijo que no escribe en 30 min
+PINGID_AVISO_H = 10 / 60
+
+
+def en_verificacion(url):
+    """True fuera de Microsoft durante el login: la verificación de la empresa (PingID u otra)."""
+    host = (urlparse(url).hostname or '').lower()
+    if not host or host in ('about', 'blank'):
+        return False
+    return 'ping' in host or not any(host == d or host.endswith('.' + d) for d in MICROSOFT)
+
+
+def avisar_pingid(puerto):
+    """ntfy a David: «PING ID pc personal», como mucho uno cada 10 min por puerto. Nunca tumba el lote."""
+    try:
+        import meta_web
+        return meta_web.avisar_login(
+            puerto, horas=PINGID_AVISO_H, nombre='Copilot', titulo='PING ID pc personal',
+            texto=f'Copilot pide PingID en el Edge del puerto {puerto} del PC personal. Mételo en esa pestaña: '
+                  'el carril espera y sigue solo.',
+            marca=meta_web.Path(meta_web.__file__).resolve().parents[1] / '.local' / f'copilot-pingid-aviso-{puerto}.txt')
+    except Exception as exc:  # noqa: BLE001 - el aviso es un extra
+        print(f'Aviso de PingID sin enviar: {type(exc).__name__}', flush=True)
+        return False
+
+
+def iniciar_sesion(page, timeout_ms=60000, clock=time.monotonic, aviso=None):
+    """Entra con la cuenta recordada. False si la página no es ni la portada pública ni el login de Microsoft.
+
+    En la verificación de la empresa (PingID) avisa con `aviso()` y espera hasta PINGID_ESPERA_S sin volver a pulsar
+    la cuenta, que reiniciaría la verificación."""
+    if LOGIN not in page.url and not en_verificacion(page.url):
         boton = page.locator(ENTRAR).filter(has_text=ENTRAR_TEXTO)
         if not boton.count():
             return False
         boton.first.click(timeout=CLIC_MS)
     deadline = clock() + timeout_ms / 1000
-    ultimo_clic = None
+    ultimo_clic = verificando = latido = None
     while clock() < deadline:
         page.wait_for_timeout(1000)
         if LOGIN not in page.url:
             if page.locator(EDITOR).count():
                 return True
+            if en_verificacion(page.url):
+                ahora = clock()
+                if verificando is None:
+                    verificando = latido = ahora
+                    deadline = max(deadline, ahora + PINGID_ESPERA_S)
+                    print('Copilot espera la verificación de la empresa (PingID); aviso por ntfy', flush=True)
+                    if aviso:
+                        aviso()
+                elif ahora - latido >= PINGID_LATIDO_S:
+                    latido = ahora
+                    print(f'Copilot sigue esperando PingID ({int((ahora - verificando) // 60)} min)', flush=True)
             continue
         if page.locator(CLAVE).count():
             raise SinSesion('Copilot pide contraseña: hay que iniciar sesión a mano en el Edge del carril')
@@ -170,44 +218,113 @@ def mandar(page, editor, message, intentos=3, espera_ms=15000):
     raise RuntimeError(f'Copilot no recibió el mensaje tras {intentos} envíos')
 
 
-def make_send(puerto):
-    """Se conecta únicamente al puerto explícito. Nunca abre, cierra o recupera el navegador."""
+DOMINIOS = ('cloud.microsoft', 'microsoft.com', 'office.com')
+# 19/12 (David): un chat por lote era lento (pestaña, login y chat nuevos cada vez) y Copilot no aprendía el formato.
+# Varios lotes van seguidos en el mismo chat; uno nuevo al llegar a este número de turnos, tras un error o si el chat
+# se llena (entonces el lote falla y el siguiente empieza chat nuevo). Cada lote usa de 1 a 4 turnos.
+MAX_TURNOS_CHAT = 24
+TURNOS_LOTE = 4
+
+
+def adoptar(browser):
+    """Pestaña de Copilot que ya está en el Edge del carril (de un hijo anterior o de un PingID a medias): con el
+    editor primero, luego la del login o la verificación; None si no hay ninguna."""
+    paginas = [p for p in browser.contexts[0].pages if not p.is_closed()]
+    for p in paginas:
+        try:
+            if 'cloud.microsoft' in (urlparse(p.url).hostname or '') and p.locator(EDITOR).count():
+                return p
+        except Exception:  # pestaña cerrándose
+            continue
+    for p in paginas:
+        if LOGIN in p.url or en_verificacion(p.url):
+            return p
+    return None
+
+
+def make_send(puerto, aviso=None):
+    """Se conecta únicamente al puerto explícito. Nunca abre ni cierra el navegador.
+
+    La conexión y la pestaña duran entre lotes (la sesión del chat es por pestaña: cada pestaña nueva pasaba por el
+    login y el PingID). Al acabar el proceso la pestaña queda en el Edge y el siguiente hijo la adopta."""
     if not isinstance(puerto, int) or not 1 <= puerto <= 65535:
         raise ValueError('Se requiere un puerto CDP explícito válido')
     control = Control(puerto, root=control_dir() / 'copilot')
     lifecycle = Control(puerto)
+    aviso = aviso or (lambda: avisar_pingid(puerto))
+    estado = {'pw': None, 'browser': None, 'page': None, 'turnos': None}
+
+    def soltar():
+        """Desconecta Playwright sin cerrar la pestaña (un PingID a medias sigue valiendo)."""
+        try:
+            if estado['pw'] is not None:
+                estado['pw'].stop()
+        except Exception:  # CDP ya caído
+            pass
+        estado.update(pw=None, browser=None, page=None, turnos=None)
+
+    def pagina(timeout_ms):
+        page, browser = estado['page'], estado['browser']
+        try:
+            if page is not None and browser.is_connected() and not page.is_closed():
+                return page
+        except Exception:  # conexión rota: se rehace abajo
+            pass
+        soltar()
+        from playwright.sync_api import sync_playwright
+        estado['pw'] = sync_playwright().start()
+        try:
+            browser = conectar(estado['pw'], puerto, timeout_ms, DOMINIOS)
+            page = adoptar(browser) or browser.contexts[0].new_page()
+        except Exception:
+            soltar()
+            raise
+        estado.update(browser=browser, page=vigilar_pagina(page, timeout_ms, control, DOMINIOS), turnos=None)
+        return estado['page']
+
+    def chat_nuevo(page, timeout_ms):
+        if not en_verificacion(page.url):  # a mitad de PingID no se navega: se perdería lo que David mete
+            page.goto(URL, wait_until='domcontentloaded', timeout=min(timeout_ms, NAVEGAR_MS))
+        comprobar_pausa(control)
+        if not en_chat(page, min(timeout_ms, 90000)) and not iniciar_sesion(page, min(timeout_ms, 240000),
+                                                                             aviso=aviso):
+            raise RuntimeError(f'Copilot sin editor ni login en {page.url[:80]}')
+        if en_verificacion(page.url) or LOGIN in page.url or 'cloud.microsoft' not in page.url:
+            page.goto(URL, wait_until='domcontentloaded', timeout=min(timeout_ms, NAVEGAR_MS))
+        page.locator(EDITOR).first.wait_for(state='visible', timeout=min(timeout_ms, 90000))
+        preparar(page)
+        estado['turnos'] = 0
 
     def send(question, _port, wait_min, follow_up):
-        from playwright.sync_api import sync_playwright
         turn_seconds = max(120, wait_min * 60)
         timeout_ms = turn_seconds * 1000
         comprobar_pausa(control)
-        with lifecycle.worker(), sync_playwright() as pw:
-            page = abrir_pagina(pw, puerto, timeout_ms, control, ('cloud.microsoft', 'microsoft.com', 'office.com'))
+        with lifecycle.worker():
+            page = pagina(timeout_ms)
             try:
-                page.goto(URL, wait_until='domcontentloaded', timeout=min(timeout_ms, NAVEGAR_MS))
-                comprobar_pausa(control)
-                editor = page.locator(EDITOR).first
-                # Cada pestaña nueva pasa por el login con la cuenta recordada (la sesión del chat es por pestaña):
-                # en cuanto aparece se entra, sin esperar a que el editor agote su plazo.
-                if not en_chat(page, min(timeout_ms, 90000)) and not iniciar_sesion(page, min(timeout_ms, 240000)):
-                    raise RuntimeError(f'Copilot sin editor ni login en {page.url[:80]}')
-                editor.wait_for(state='visible', timeout=min(timeout_ms, 90000))
-                preparar(page)
+                turnos = estado['turnos']
+                if turnos is None or turnos + TURNOS_LOTE > MAX_TURNOS_CHAT or not page.locator(EDITOR).count():
+                    chat_nuevo(page, timeout_ms)
                 editor = page.locator(EDITOR).first
                 message, turn = question, 0
                 while message:
                     comprobar_pausa(control)
                     previous = respuesta(page)['n']
                     mandar(page, editor, message)
+                    estado['turnos'] += 1
                     answer = esperar(page, previous, time.monotonic() + turn_seconds, control)
                     turn += 1
                     message = follow_up(answer, turn)
             except Exception:
+                estado['turnos'] = None  # el siguiente lote empieza chat nuevo
+                try:
+                    if not estado['browser'].is_connected() or page.is_closed():
+                        soltar()
+                except Exception:
+                    soltar()
                 comprobar_pausa(control)
                 raise
-            finally:
-                cerrar(page)
 
     send.origen = 'copilot-web'
+    send.soltar = soltar
     return send

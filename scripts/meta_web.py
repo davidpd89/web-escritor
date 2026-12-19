@@ -327,7 +327,7 @@ def _edge_cerrado(exc):
 
 # ---------------------------------------------------------------- la sesión
 
-def avisar_login(puerto, horas=AVISO_H, ahora=None, ntfy=None, marca=None, nombre='Meta AI'):
+def avisar_login(puerto, horas=AVISO_H, ahora=None, ntfy=None, marca=None, nombre='Meta AI', titulo=None, texto=None):
     """Aviso por ntfy de que un chat web (`nombre`) pide iniciar sesión: como mucho uno cada `horas` por puerto
     (la marca va en .local). Devuelve True si se envió. Sin tema de ntfy el aviso queda solo en el registro.
     19/12: Copilot 9264/9266 se quedaron en la verificación de PingID desde las 03:15 y repitieron «SinSesion» cada
@@ -343,8 +343,9 @@ def avisar_login(puerto, horas=AVISO_H, ahora=None, ntfy=None, marca=None, nombr
         if ntfy is None:
             sys.path.insert(0, str(Path(__file__).resolve().parent))
             from pulso import ntfy
-        enviado = bool(ntfy(f'{nombre} sin sesión', f'{nombre} pide iniciar sesión en el Edge del puerto {puerto}. '
-                                                     'Entra en la pestaña que ha quedado abierta; el bucle sigue solo.'))
+        enviado = bool(ntfy(titulo or f'{nombre} sin sesión',
+                            texto or f'{nombre} pide iniciar sesión en el Edge del puerto {puerto}. '
+                                     'Entra en la pestaña que ha quedado abierta; el bucle sigue solo.'))
     except Exception as exc:  # noqa: BLE001 - el aviso es un extra: nunca tumba el lote
         print(f'Aviso de sesión sin enviar: {type(exc).__name__}', flush=True)
         enviado = False

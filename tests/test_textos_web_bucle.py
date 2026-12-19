@@ -187,6 +187,53 @@ class WebLauncherTests(unittest.TestCase):
             with self.assertRaises(bucle.argparse.ArgumentTypeError):
                 bucle.parte_valida(malo)
 
+    def tandas_copilot(self, codigos, responde=True):
+        """Varias tandas de Copilot con el mismo `vivo`: devuelve (Popen de Edge, taskkill de Edge, matar_perfil)."""
+        value = args()
+        value.proveedor, value.puerto = 'copilot-web', 9264
+        vivo, edges = {}, []
+
+        def popen(cmd, **_k):
+            if cmd[0] == bucle.meta_web.EDGE:
+                edges.append(Mock(pid=100 + len(edges), poll=Mock(return_value=None)))
+                return edges[-1]
+            child = Mock(pid=999)
+            child.poll.return_value = 0
+            return child
+        with ExitStack() as stack:
+            stack.enter_context(patch.object(bucle.meta_web, 'puerto_abierto', return_value=False))
+            stack.enter_context(patch.object(bucle.meta_web, 'edge_responde', return_value=responde))
+            stack.enter_context(patch.object(bucle.subprocess, 'STARTUPINFO',
+                                            return_value=SimpleNamespace(dwFlags=0), create=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'STARTF_USESHOWWINDOW', 1, create=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'CREATE_NO_WINDOW', 0, create=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'Popen', side_effect=popen))
+            run = stack.enter_context(patch.object(bucle.subprocess, 'run'))
+            close = stack.enter_context(patch.object(bucle.meta_web, 'matar_perfil'))
+            stack.enter_context(patch.object(bucle, 'esperar_hijo', Mock(side_effect=list(codigos))))
+            stack.enter_context(redirect_stdout(io.StringIO()))
+            for _ in codigos:
+                bucle.tanda(value, vivo)
+        kills = [c for c in run.call_args_list if c.args[0][2] in {str(e.pid) for e in edges}]
+        return edges, kills, close, vivo
+
+    def test_copilot_keeps_its_edge_between_tandas(self):
+        edges, kills, close, vivo = self.tandas_copilot([0, 124, 0])
+        self.assertEqual(len(edges), 1)  # misma sesión: sin PingID nuevo
+        self.assertEqual(kills, [])
+        close.assert_not_called()
+        self.assertIs(vivo['browser'], edges[0])
+
+    def test_copilot_hung_child_restarts_edge(self):
+        edges, kills, close, _ = self.tandas_copilot([125, 0])
+        self.assertEqual(len(edges), 2)
+        self.assertEqual(len(kills), 1)
+        close.assert_called_once_with(9264)
+
+    def test_copilot_edge_that_stops_responding_is_not_kept(self):
+        with self.assertRaises(RuntimeError):  # Edge nuevo que no responde: la tanda falla y lo cierra
+            self.tandas_copilot([0], responde=False)
+
     def test_normal_exit_code_is_preserved(self):
         result, _ = self.run_with_waits(lambda **kw: 7)
         self.assertEqual(result, 7)
