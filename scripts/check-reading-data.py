@@ -70,11 +70,14 @@ SCRIPT_LIMITE = 900  # segundos por script
 # un fixture de ingesta llamaba a cover_store.put() con una portada sintética y el almacén vivo la habría publicado).
 VIVOS = ('READING_COVERS_STORE', 'GH_TOKEN', 'GITHUB_TOKEN')
 SECRETOS = ('_PRIVATE_KEY', '_CLIENT_SECRET', '_API_KEY')
+# El plazo del job que corre la puerta tampoco: con PUBLICAR_HASTA ya vencido, la bisección de los tests de
+# biseccion_carga abandonaba por SinTiempo y cuatro contratos fallaban solo dentro de Precios Amazon (run 50297179798).
+PLAZOS = ('PUBLICAR_HASTA',)
 
 
 def entorno_de_prueba(**extra):
-    """Entorno de los procesos de test: el de este, sin almacén de portadas vivo ni credenciales."""
-    env = {k: v for k, v in os.environ.items() if not k.startswith(VIVOS) and not k.endswith(SECRETOS)}
+    """Entorno de los procesos de test: el de este, sin almacén de portadas vivo, credenciales ni plazo del job."""
+    env = {k: v for k, v in os.environ.items() if not k.startswith(VIVOS) and not k.endswith(SECRETOS) and k not in PLAZOS}
     return {**env, 'PYTHONIOENCODING': 'utf-8', **extra}
 
 

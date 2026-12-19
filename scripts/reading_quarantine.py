@@ -391,6 +391,11 @@ def restore_accents_as_published(text):
     return tildes.WORD_RE.sub(fix, text)
 
 
+# 19/12 (run 50297179798): el sello «Historia Ficcion» y su edición «Tapa blanda · Historia Ficcion» también se
+# publican en la ficha y tumbaban check-copy-tildes; van aparte para no cambiar PROSE_FIELDS[1:] (mojibake).
+PUBLISHER_FIELDS = ('editorial', 'edicion')
+
+
 def repair_title_accents(books, root, today):
     """«"edicion" debería ser "edición"»: el texto de la fuente recupera las tildes que exige check-copy-tildes.
 
@@ -398,7 +403,7 @@ def repair_title_accents(books, root, today):
     integral», «nueva edicion») tumbaron content-index-check con 38 avisos en fichas, relacionados y mapa."""
     fixed = 0
     for book in books:
-        for field in PROSE_FIELDS:
+        for field in PROSE_FIELDS + PUBLISHER_FIELDS:
             value = book.get(field)
             if isinstance(value, str) and value != (repaired := restore_accents_as_published(value)):
                 book[field] = repaired
