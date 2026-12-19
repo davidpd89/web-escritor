@@ -657,7 +657,9 @@ const readingOffers = (() => {
       const list = group.querySelector('.catalogue-facet__options'), labels = own.map(b => b.closest('label'));
       // Orden estable: el de la primera pintura. Reordenar por el recuento vivo o subir la marcada hacía saltar las casillas bajo el cursor.
       labels.forEach((label, i) => { if (label.dataset.order == null) label.dataset.order = i; if (label.dataset.base == null) label.dataset.base = label.dataset.count || 0; });
-      const ordered = [...labels].sort((a, b) => (FIXED_ORDER.includes(k) ? 0 : b.dataset.base - a.dataset.base) || a.dataset.order - b.dataset.order);
+      // Las vacías sí bajan al final (y quedan desactivadas): la marcada ya no sube, así que no se mueve bajo el cursor.
+      const empty = label => label.classList.contains('is-empty') && !label.querySelector('input').checked ? 1 : 0;
+      const ordered = [...labels].sort((a, b) => empty(a) - empty(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.base - a.dataset.base) || a.dataset.order - b.dataset.order);
       if (ordered.some((label, i) => list.children[i] !== label)) {
         // Mover un nodo en el DOM le quita el foco: con el teclado, marcar una casilla (que sube a «elegidas») dejaba el foco en <body>.
         const focused = list.contains(document.activeElement) ? document.activeElement : null;
