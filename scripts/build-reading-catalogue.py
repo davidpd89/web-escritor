@@ -193,11 +193,12 @@ def with_community_css(page):
         page = page.replace('</head>', COMMUNITY_CSS + '</head>', 1)
     return page
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
-TYPES = {"genero": "Género", "tematica": "Temática", "edad": "Edad", "contenido": "Contenido", "epoca": "Época"}
+TYPES = {"genero": "Género", "tematica": "Temática", "edad": "Edad", "contenido": "Contenido", "epoca": "Época", "temporada": "Temporada"}
 # Lo único que se enseña y se filtra: género (materias de Amazon y de la editorial) y edad (la declarada).
-# Temática, temporada, contenido y época son reglas propias sobre palabras clave: «Día de la Madre» salía
-# en cualquier libro de crianza y San Valentín en cualquier romance (David, 08/11). Siguen en los datos
-# solo para agrupar (Tipo de libro) y relacionar fichas; nunca como etiqueta, filtro ni texto.
+# Temática, contenido y época son reglas propias sobre palabras clave: «Día de la Madre» salía en cualquier
+# libro de crianza y San Valentín en cualquier romance (David, 08/11). Siguen en los datos solo para agrupar
+# (Tipo de libro) y relacionar fichas; nunca como etiqueta, filtro ni texto. Las temporadas (David, 17/12) salen
+# solo del título o la colección (reading_taxonomy.SEASONS) y se enseñan únicamente como página propia.
 PUBLIC_TYPES = ("genero", "edad")
 
 
@@ -3939,6 +3940,30 @@ def genre_hubs(data, books):
     return sorted(hubs, key=lambda h: (-len(h[1]), h[0]['nombre'].casefold(), h[0]['id']))
 
 
+# Temporadas (Navidad, Halloween…): página propia bajo /generos/ con menos libros que un género, porque son listas
+# de regalo por fecha; no son filtro del catálogo, así que su página no enlaza a #genero=.
+SEASON_HUB_MIN = 8
+
+
+def season_hubs(data, books):
+    """Temporadas activas con al menos SEASON_HUB_MIN libros publicados: [(categoría, libros)], por tamaño."""
+    index = category_index(data)
+    members = {}
+    for b in books:
+        for c in categories(data, b, index):
+            if c['tipo'] == 'temporada':
+                members.setdefault(c['id'], (c, []))[1].append(b)
+    hubs = [(c, selected) for c, selected in members.values() if len(selected) >= SEASON_HUB_MIN]
+    return sorted(hubs, key=lambda h: (-len(h[1]), h[0]['nombre'].casefold(), h[0]['id']))
+
+
+def map_genres(data, books):
+    """Géneros y temporadas con página propia: el mapa del sitio tiene que enlazarlas todas (check-global-discoverability)."""
+    hubs = [c for c, _ in genre_hubs(data, books)]
+    slugs = {c['slug'] for c in hubs}
+    return hubs + [c for c, _ in season_hubs(data, books) if c['slug'] not in slugs]
+
+
 def genre_hub_ids(data, books):
     return cached(data, 'genre_hub_ids', lambda: {c['id'] for c, _ in genre_hubs(data, books)})
 
@@ -3950,6 +3975,8 @@ def _genre_label(c):
     """Nombre del género dentro de una frase («Libros de romantasy»), sin bajar siglas."""
     if c['id'] in GENRE_LABELS:
         return GENRE_LABELS[c['id']]
+    if c.get('tipo') == 'temporada':  # nombres propios: «Libros de Navidad», no «de navidad»
+        return c['nombre']
     return c['nombre'][:1].lower() + c['nombre'][1:] if c['nombre'][:2] != c['nombre'][:2].upper() else c['nombre']
 
 
@@ -4052,10 +4079,15 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
         context += '<p>Editoriales con más títulos: ' + ', '.join(esc(n) + ' (' + str(k) + ')' for n, k in top_publishers) + '.</p>'
     if near_genres:
         context += '<p>Géneros cercanos: ' + ', '.join('<a href="' + genre_url(g) + '">' + esc(g['nombre']) + '</a>' for g in near_genres) + '.</p>'
-    context += '<p><a href="/recomendaciones/#genero=' + esc(c['id']) + '">Ver los ' + str(count) + ' libros de ' + esc(label) + ' con filtros de formato, edad y precio</a>.</p></section>'
+    # Una temporada no es filtro del catálogo: sin enlace a #genero= (no existiría).
+    season = c['tipo'] == 'temporada'
+    if not season:
+        context += '<p><a href="/recomendaciones/#genero=' + esc(c['id']) + '">Ver los ' + str(count) + ' libros de ' + esc(label) + ' con filtros de formato, edad y precio</a>.</p>'
+    context += '</section>'
     # Accesos directos bajo el H1 (GPT UX r3 G3): solo a secciones que existen, más el catálogo filtrado.
     actions = ([('#genre-start', 'Por dónde empezar')] if picks else []) + ([('#genre-recent', 'Ver novedades')] if shown_recent else []) + ([('#genre-upcoming', 'Próximos lanzamientos')] if shown_upcoming else [])
-    actions.append(('/recomendaciones/#genero=' + esc(c['id']), 'Todos los libros'))
+    if not season:
+        actions.append(('/recomendaciones/#genero=' + esc(c['id']), 'Todos los libros'))
     genre_actions = '<nav class="genre-actions" aria-label="Explorar ' + esc(label) + '">' + ''.join('<a href="' + h + '">' + esc(t) + '</a>' for h, t in actions) + '</nav>'
     # Intención de búsqueda (GPT UX r4 P1): con selección editorial la página responde también a «libros de X recomendados».
     heading = ('Libros de ' + label + ' recomendados: por dónde empezar, novedades y próximos lanzamientos' if picks
@@ -4151,27 +4183,34 @@ def genre_cover_books(hubs, anchor, positions):
     return chosen
 
 
-def render_genres_index(hubs, books, template, positions=None):
+def render_genres_index(hubs, books, template, seasons=(), positions=None):
     canonical = SITE + GENRES_BASE
     anchor = data_anchor(books)
-    rows = ''
-    covers = genre_cover_books(hubs, anchor, amazon_sales_positions() if positions is None else positions)
-    for c, selected in hubs:
+    covers = genre_cover_books(list(hubs) + list(seasons), anchor, amazon_sales_positions() if positions is None else positions)
+
+    def cards(items):
+        return ''.join(card(c, selected) for c, selected in items)
+
+    def card(c, selected):
         upcoming = sum(1 for b in selected if b.get('fecha_publicacion', '') > anchor)
         cover = image(covers[c['id']], True, '120px', 'catalogue-index__image', '') if c['id'] in covers else ''
         # Tarjeta como la de editoriales: enlace grande (portada + nombre); una lista de enlaces sueltos de 22 px no
         # pasaba el tamaño mínimo de objetivo táctil (sitewide-reflow).
-        rows += ('<li' + genre_attr([c]) + '><a href="' + genre_url(c) + '">' + cover + '<span>' + esc(c['nombre']) + '</span></a><p class="genre-stats"><strong>'
-                 + f'{len(selected):,}'.replace(',', '.') + '</strong> libros'
-                 + (' <span class="genre-upcoming">' + str(upcoming) + ' próximamente</span>' if upcoming else '') + '</p></li>')
+        return ('<li' + genre_attr([c]) + '><a href="' + genre_url(c) + '">' + cover + '<span>' + esc(c['nombre']) + '</span></a><p class="genre-stats"><strong>'
+                + f'{len(selected):,}'.replace(',', '.') + '</strong> libros'
+                + (' <span class="genre-upcoming">' + str(upcoming) + ' próximamente</span>' if upcoming else '') + '</p></li>')
+    rows = cards(hubs)
+    season_section = ('<section aria-labelledby="genres-seasons"><h2 id="genres-seasons">Libros de temporada</h2><ul class="catalogue-author-books">'
+                      + cards(seasons) + '</ul></section>') if seasons else ''
     summary = str(len(hubs)) + ' géneros con novedades y próximos lanzamientos de libros en España: fantasía, romance, thriller, novela histórica, cómic, infantil y más.'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Géneros</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Libros por género: novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p></header>'
             '<section aria-labelledby="genres-list"><h2 id="genres-list">Géneros del catálogo</h2><ul class="catalogue-author-books">' + rows + '</ul></section>'
+            + season_section +
             '<div class="catalogue-end"><a class="text-action" href="' + WEEK_URL + '">Libros que salen esta semana</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros por género', 'description': summary, 'inLanguage': 'es',
-         'dateModified': genre_modified(books, anchor), 'hasPart': [{'@id': SITE + genre_url(c)} for c, _ in hubs]},
+         'dateModified': genre_modified(books, anchor), 'hasPart': [{'@id': SITE + genre_url(c)} for c, _ in list(hubs) + list(seasons)]},
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Géneros', GENRES_BASE)])]}
     return render_detail_page(template, main, canonical, 'Libros por género: novedades y próximos | David Porto Díaz', summary, schema)
 
@@ -4925,7 +4964,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
-        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, [c for c, _ in genre_hubs(data, books)], publisher_index_pages)
+        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, map_genres(data, books), publisher_index_pages)
     fases.marca('créditos y mapa')
     active_publishers = [p for p in catalogue_publishers if any(book_publisher_slug(b) == p['slug'] for b in books)]
     publisher_pages = {p['slug']: publisher_page_count(p, books) for p in active_publishers}
@@ -4939,13 +4978,16 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     hubs = genre_hubs(data, books)
     for c, selected in hubs:
         outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors)
+    seasons = [(c, selected) for c, selected in season_hubs(data, books) if c['slug'] not in {h['slug'] for h, _ in hubs}]
+    for c, selected in seasons:
+        outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors)
     anchor_day = data_anchor(books)
-    for c, selected in hubs:
+    for c, selected in hubs + seasons:
         outputs[genre_feed_path(c)] = render_feed('Novedades de ' + _genre_label(c) + ' · David Porto Díaz', genre_url(c), 'Últimos libros de ' + _genre_label(c) + ' publicados, con ficha de edición.', selected, anchor_day, genre_feed_path(c))
     outputs[NEWS_FEED_PATH] = render_feed('Novedades de libros · David Porto Díaz', '/recomendaciones/', 'Últimos libros publicados en el catálogo, con ficha de edición.', books, anchor_day, NEWS_FEED_PATH)
-    fases.marca(f'géneros y feeds ({len(hubs)})')
+    fases.marca(f'géneros y feeds ({len(hubs)} + {len(seasons)} temporadas)')
     if hubs:
-        outputs[GENRES_BASE.lstrip('/') + 'index.html'] = render_genres_index(hubs, books, template)
+        outputs[GENRES_BASE.lstrip('/') + 'index.html'] = render_genres_index(hubs, books, template, seasons)
     if week_page := render_week_page(books, data, template, hubs):
         outputs[WEEK_URL.lstrip('/') + 'index.html'] = week_page
     outputs[ICS_PATH] = render_release_ics(books)
@@ -4975,7 +5017,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id': 'reading-author-' + a['slug'], 'url': author_url(a), 'label': a['nombre'], 'shortLabel': a['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': author_url(a).lstrip('/') + 'index.html'} for a in active_authors]
     registry['entries'] += [{'id': 'reading-publisher-' + p['slug'], 'url': publisher_url(p), 'label': p['nombre'], 'shortLabel': p['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': publisher_url(p).lstrip('/') + 'index.html', **({'searchIndex': False, 'sitemap': False} if publisher_is_thin(p, books, anchor) else {})} for p in active_publishers]
     registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
-    registry['entries'] += [{'id': 'reading-genre-' + c['slug'], 'url': genre_url(c), 'label': 'Libros de ' + _genre_label(c), 'shortLabel': c['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': genre_url(c).lstrip('/') + 'index.html'} for c, _ in hubs]
+    registry['entries'] += [{'id': 'reading-genre-' + c['slug'], 'url': genre_url(c), 'label': 'Libros de ' + _genre_label(c), 'shortLabel': c['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': genre_url(c).lstrip('/') + 'index.html'} for c, _ in hubs + seasons]
     if hubs:
         registry['entries'] += [{'id': 'reading-index-generos', 'url': GENRES_BASE, 'label': 'Libros por género', 'shortLabel': 'Géneros', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': GENRES_BASE.lstrip('/') + 'index.html'}]
     if week_page:

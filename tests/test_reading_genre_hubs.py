@@ -26,10 +26,12 @@ def graph(path):
 def expected_hubs():
     data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     published = {b['id'] for b in data['libros'] if b['estado'] == 'publicado'}
-    genres = {c['id']: c for c in data['categorias'] if c['tipo'] == 'genero' and c['activa']}
+    # Géneros (mínimo GENRE_HUB_MIN) y temporadas (David, 17/12: mínimo SEASON_HUB_MIN), las dos bajo /generos/.
+    floor = {'genero': builder.GENRE_HUB_MIN, 'temporada': builder.SEASON_HUB_MIN}
+    genres = {c['id']: c for c in data['categorias'] if c['tipo'] in floor and c['activa']}
     counts = collections.Counter(r['categoria_id'] for r in data['libro_categorias']
                                  if r['libro_id'] in published and r['categoria_id'] in genres)
-    return {genres[i]['slug']: n for i, n in counts.items() if n >= builder.GENRE_HUB_MIN}
+    return {genres[i]['slug']: n for i, n in counts.items() if n >= floor[genres[i]['tipo']]}
 
 
 class GenreHubsTest(unittest.TestCase):
@@ -42,6 +44,15 @@ class GenreHubsTest(unittest.TestCase):
         # Ejemplos que deben existir siempre con este catálogo: las búsquedas «novedades de romantasy/fantasía/thriller».
         for slug in ('fantasia', 'romantasy', 'misterio-y-thriller', 'novela-historica'):
             self.assertIn(slug, pages)
+
+    def test_season_pages_do_not_link_to_a_missing_filter(self):
+        """Una temporada no es filtro del catálogo: su página no enlaza a #genero= y el índice la lista aparte."""
+        html = (ROOT / 'recomendaciones/generos/navidad/index.html').read_text(encoding='utf-8')
+        self.assertNotIn('#genero=navidad', html)
+        self.assertIn('Libros de Navidad', html)
+        index = (ROOT / 'recomendaciones/generos/index.html').read_text(encoding='utf-8')
+        self.assertIn('id="genres-seasons"', index)
+        self.assertIn('href="/recomendaciones/generos/navidad/"', index.split('id="genres-seasons"', 1)[1])
 
     def test_page_markup_and_item_list(self):
         for slug in ('romantasy', 'fantasia'):
