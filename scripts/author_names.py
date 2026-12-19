@@ -49,7 +49,7 @@ def is_collective(name) -> bool:
 NOT_A_PERSON = re.compile(
     r'\b(departamento|editorial|ediciones|coleccionables|equipo|grupo|instituto|asociaci[oó]n|fundaci[oó]n|universidad|'
     r'ministerio|consejo|comit[eé]|redacci[oó]n|colectivo|lefebvre|wolters|kluwer|aranzadi|iberley|studios?|'
-    r'entertainment|publishing|press|comics|magazine|s\.\s?[al](?=\.?\s*$)|ltd|inc|gmbh)\b', re.I)
+    r'entertainment|publishing|press|comics|magazine|s\.\s?[al](?=\.?\s*$)|sl(?=\.?\s*$)|[eé]ditions|edizioni|ltd|inc|gmbh)\b', re.I)
 
 
 def may_have_card(name) -> bool:
