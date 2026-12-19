@@ -38,11 +38,16 @@ CASOS = (  # títulos reales del catálogo publicado el 19/12/2026
      'Empresas y tribulaciones de Maqroll el Gaviero: Enterprises and Tribulations of Maqroll El Gaviero (FONDO)'),
     ('Y todo porque un insecto hizo ¡achís! (Because a Little Bug Went Ka-Choo! Spanish Edition) (Beginner Books(R))',
      'Y todo porque un insecto hizo ¡achís! (Because a Little Bug Went Ka-Choo!) (Beginner Books(R))'),
+    # «Edición/versión en español» suelta tras un separador (isbn-9788411404235, 9788408222422, 9788419441683)
+    ('Red Room (Novela gráfica) - Edición en Español', 'Red Room (Novela gráfica)'),
+    ('La buena suerte: Claves de la prosperidad (Autoayuda y superación), versión en español',
+     'La buena suerte: Claves de la prosperidad (Autoayuda y superación)'),
+    ('School Bus Graveyard 1: Edición en español (Random Cómics)', 'School Bus Graveyard 1 (Random Cómics)'),
 )
 INTACTOS = (  # variantes de edición que son del libro, y etiquetas que no van entre paréntesis
     'Drácula (edición coleccionista)', '5 semanas para desinflamarte (edición limitada)',
     'Las puertas de Anubis (edición ilustrada)', 'La Sombra del Viento (edición con cantos tintados)',
-    'School Bus Graveyard 1: Edición en español', 'El libro de bolsillo', 'Muerte en Cornualles (HARPERBOLSILLO)',
+    'Gramática: edición en español revisada', 'Edición en español de los clásicos', 'El libro de bolsillo', 'Muerte en Cornualles (HARPERBOLSILLO)',
 )
 
 
