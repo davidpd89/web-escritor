@@ -15,7 +15,7 @@ import time
 from urllib.parse import urlparse
 
 from chat_envio import conectar, editor_vacio, enviar, esperar_respuesta, ultima_respuesta, vigilar_pagina
-from meta_control import Control, control_dir
+from meta_control import Control, control_dir, file_lock
 
 # Cargar la página tarda segundos: una navegación que no acaba en 90 s está colgada; no se espera el turno entero.
 NAVEGAR_MS = 90000
@@ -50,6 +50,39 @@ class SinCupo(RuntimeError):
 # Un 429 con Retry-After de segundos es un tropiezo, no falta de cupo: se espera aquí y el lote sigue.
 PAUSA_CORTA_S = 90
 
+# 19/12: con dos carriles y turnos de corrección, Copilot contesta en el chat «No podemos responder temporalmente a
+# este volumen de solicitudes». Antes se tomaba por respuesta (o se agotaba el turno) y se seguía mandando, lo que
+# alargaba el bloqueo. Ahora pausa a los dos carriles (pause.json compartido) con espera creciente, siempre por
+# debajo de la ventana de cuelgue del supervisor (15 min), y entre mensajes de cualquier carril queda un hueco.
+LIMITE = re.compile(r'volumen de solicitudes|volume of requests|too many requests', re.I)
+LIMITE_ESPERAS_S = (5 * 60, 10 * 60, 12 * 60)
+ESPACIO_ENVIOS_S = 30
+
+
+def avisos_limite(page):
+    try:
+        return page.get_by_text(LIMITE).count()
+    except Exception:  # página cerrada o navegando: el siguiente vistazo lo verá
+        return 0
+
+
+def espera_limite(seguidos):
+    return LIMITE_ESPERAS_S[min(seguidos, len(LIMITE_ESPERAS_S)) - 1]
+
+
+def espaciar(control, sleep=time.sleep, clock=time.time):
+    """Deja ESPACIO_ENVIOS_S entre mensajes de cualquier carril; el último envío vive junto a pause.json."""
+    path = control.root / 'ultimo-envio.json'
+    with file_lock(control.root / 'envio.lock'):
+        try:
+            ultimo = float(path.read_text())
+        except (OSError, ValueError):
+            ultimo = 0
+        hueco = ultimo + ESPACIO_ENVIOS_S - clock()
+        if hueco > 0:
+            sleep(hueco)
+        path.write_text(str(clock()))
+
 
 def comprobar_pausa(control, sleep=time.sleep):
     remaining = control.remaining()
@@ -73,9 +106,12 @@ def respuesta(page):
     return ultima_respuesta(page, RESPONSE)
 
 
-def esperar(page, previous, deadline, control, clock=time.monotonic):
-    return limpiar(esperar_respuesta(page, lambda p: respuesta(p), STOP, previous, deadline,
-                                     lambda: comprobar_pausa(control), 'Copilot', clock))
+def esperar(page, previous, deadline, control, clock=time.monotonic, vigilar=None):
+    def latido():
+        if vigilar:
+            vigilar()
+        comprobar_pausa(control)
+    return limpiar(esperar_respuesta(page, lambda p: respuesta(p), STOP, previous, deadline, latido, 'Copilot', clock))
 
 
 def en_chat(page, timeout_ms, clock=time.monotonic):
@@ -311,10 +347,29 @@ def make_send(puerto, aviso=None):
                 message, turn = question, 0
                 while message:
                     comprobar_pausa(control)
+                    espaciar(control)
                     previous = respuesta(page)['n']
+                    limites = avisos_limite(page)
                     mandar(page, editor, message)
                     estado['turnos'] += 1
-                    answer = esperar(page, previous, time.monotonic() + turn_seconds, control)
+
+                    def vigilar():
+                        if avisos_limite(page) > limites:
+                            estado['limites'] = estado.get('limites', 0) + 1
+                            control.pause(espera_limite(estado['limites']))
+                            print(f'Copilot: límite de solicitudes; pausa de {espera_limite(estado["limites"]) // 60} '
+                                  'min para los dos carriles', flush=True)
+                            raise SinCupo(espera_limite(estado['limites']))
+
+                    try:
+                        answer = esperar(page, previous, time.monotonic() + turn_seconds, control, vigilar=vigilar)
+                    except SinCupo:
+                        raise
+                    except Exception:
+                        vigilar()  # el aviso a veces no cuenta como respuesta: el turno se agota y el aviso está ahí
+                        raise
+                    vigilar()
+                    estado['limites'] = 0
                     turn += 1
                     message = follow_up(answer, turn)
             except Exception:
