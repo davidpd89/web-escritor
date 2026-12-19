@@ -30,6 +30,8 @@ runs:
       shell: bash
       run: python3 scripts/materializar_generados.py --versionado
     # Clave = huella de materializar_generados.py: día de Madrid (o CATALOGO_HOY) + fuentes versionadas según git.
+    # v4 (19/12): la caché no llevaba convocatorias-escritores/ (salida del radar, depende del día) y tras medianoche
+    # los jobs restauraban el pagefind de hoy con el HTML del commit: «pagefind/ is stale» en toda PR.
     # 07/12: con hashFiles('**/*.html', …) la clave dependía de lo que hubiera en el árbol (node_modules, pasos previos)
     # y un mismo SHA dio tres claves: cada job fallaba la caché y reconstruía (87 min de runner por PR).
     - id: huella
@@ -46,11 +48,12 @@ runs:
           editoriales-sitemap.xml
           sitemap*.xml
           mapa-del-sitio/index.html
+          convocatorias-escritores
           assets/page-order.generated.js
           pagefind
           data/content-registry.json
           .local/materializado.huella
-        key: generados-v3-${{ steps.huella.outputs.huella }}
+        key: generados-v4-${{ steps.huella.outputs.huella }}
     # ADR 0003 fase 1c: tras una fusión, los QA que arrancan a la vez no construyen cada uno: esperan a que
     # «Generados en main» guarde la caché en main (scripts/esperar_cache_main.py). Fase 2a: en una PR esperan al
     # job `construir` de «Required merge gate», que la guarda en refs/pull/N/merge. Sin productor, sin permiso
@@ -78,6 +81,7 @@ runs:
           editoriales-sitemap.xml
           sitemap*.xml
           mapa-del-sitio/index.html
+          convocatorias-escritores
           assets/page-order.generated.js
           pagefind
           data/content-registry.json
@@ -101,6 +105,7 @@ runs:
           editoriales-sitemap.xml
           sitemap*.xml
           mapa-del-sitio/index.html
+          convocatorias-escritores
           assets/page-order.generated.js
           pagefind
           data/content-registry.json

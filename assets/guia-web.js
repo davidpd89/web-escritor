@@ -1,5 +1,6 @@
 /* Guía de la web por zonas con Driver.js 1.14 (MIT, https://github.com/kamranahmedse/driver.js),
    la misma librería que automatizasinhumo. La carga v1-shell.js en todas las páginas.
+   - La primera vez que se entra en la web (nada guardado) la guía se abre sola, una vez (P10-10, 19/12).
    - Al entrar en una zona se ofrece la guía con un aviso discreto «¿Te enseño esta página?» hasta que se
      ve entera hasta el último paso (se guarda por zona en localStorage, CLAVE); cerrarla antes la aplaza. «Ahora no» solo vale para esta sesión
      (sessionStorage); «No volver a ofrecer» la apaga en toda la web.
@@ -48,96 +49,96 @@
       id: 'catalogo',
       ruta: /^\/recomendaciones\/(index\.html)?$/,
       pasos: [
-        ['[data-filter="q"]', 'Busca lo que quieras', 'Título, autor o ISBN. Las palabras valen en cualquier orden: «allende isabel» encuentra a Isabel Allende.'],
-        ['#catalogue-refine', 'Afina la búsqueda', 'Tipo de libro, género, formato y precio. Los filtros se combinan entre sí.'],
+        ['[data-filter="q"]', 'Busca lo que quieras', 'Escribe un título, un autor o un ISBN. No hace falta acertar el orden: «allende isabel» encuentra a Isabel Allende.'],
+        ['#catalogue-refine', 'Afina la búsqueda', '¿Buscas novela negra en bolsillo por menos de 10 €? Marca tipo, género, formato y precio a la vez: se suman.'],
         // En móvil los filtros van plegados en un cajón: el paso señala el botón que lo abre (en escritorio no se ve y se salta).
-        ['[data-catalogue-refine-toggle]', 'Filtros', 'Abre el cajón de filtros: tipo de libro, género, formato y precio. Se combinan entre sí.'],
-        ['[data-panel-section="precio"]', 'Precio', 'Pon un precio mínimo o máximo para ver solo los libros de ese rango.'],
-        ['[data-catalogue-views]', 'Cambia de vista', 'Ya publicados, novedades de los últimos 7 días, próximos lanzamientos o todo junto.'],
-        ['[data-catalogue-count]', 'Resultados', 'Cuántos libros cumplen tus filtros. La dirección de la página guarda la búsqueda: puedes compartirla.'],
-        ['nav.section-context', 'Otras formas de explorar', 'Por géneros, autores, editoriales o el atlas literario.'],
+        ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para elegir tipo, género, formato y precio. Puedes marcar varios a la vez.'],
+        ['[data-panel-section="precio"]', 'Precio', 'Pon cuánto quieres gastar como máximo (o como mínimo) y la lista se ajusta sola.'],
+        ['[data-catalogue-views]', 'Cambia de vista', 'Lo que ya está en librerías, lo que salió esta semana o lo que sale próximamente. Para reservar, mira «Próximamente».'],
+        ['[data-catalogue-count]', 'Resultados', 'Cuántos libros quedan con tus filtros. Copia la dirección de la página y quien la abra verá la misma búsqueda.'],
+        ['nav.section-context', 'Otras formas de explorar', 'Si no sabes qué buscar, entra por géneros, autores, editoriales o por el lugar donde ocurre la historia.'],
       ],
     },
     {
       id: 'ficha',
       ruta: /^\/recomendaciones\/libros\/[^/]+\/?$/,
       pasos: [
-        ['header.catalogue-book-heading', 'La ficha del libro', 'Título, autor, fecha de publicación y valoración.'],
-        ['.catalogue-formats', 'Formatos y precios', 'Las ediciones disponibles, con su precio actual.'],
-        ['.catalogue-buy-link', 'Dónde comprarlo', 'El enlace lleva a la tienda. Si compras, esta web recibe una pequeña comisión sin coste para ti.'],
-        ['.catalogue-synopsis', 'Sinopsis', 'El texto de la editorial, para decidir si es tu próxima lectura.'],
-        ['#related-books', 'Libros parecidos', 'Lecturas de otros autores con algo en común; cada una dice qué comparte con esta.'],
+        ['header.catalogue-book-heading', 'La ficha del libro', 'Lo esencial de un vistazo: quién lo escribe, cuándo sale y qué nota le dan los lectores.'],
+        ['.catalogue-formats', 'Formatos y precios', 'Tapa dura, bolsillo, ebook o audiolibro: compara precios antes de elegir.'],
+        ['.catalogue-buy-link', 'Dónde comprarlo', 'Te lleva a la tienda. Si lo compras, esta web gana una pequeña comisión y a ti te cuesta lo mismo.'],
+        ['.catalogue-synopsis', 'Sinopsis', 'De qué va, contado por la editorial. Léela para saber si es para ti.'],
+        ['#related-books', 'Libros parecidos', '¿Te ha gustado? Aquí tienes otros libros parecidos, y en cada uno te decimos en qué se parecen.'],
       ],
     },
     {
       id: 'generos',
       ruta: /^\/recomendaciones\/generos\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'Libros por género', 'Cada género tiene su página con novedades y próximos lanzamientos.'],
-        ['section[aria-labelledby="genres-list"]', 'Elige un género', 'Elige uno para ver sus libros; debajo de cada uno verás cuántos hay y cuántos están por salir.'],
-        ['.catalogue-end', '¿Prefieres filtrar?', 'En el buscador de libros combinas género, formato y precio.'],
+        ['header.catalogue-author-hero', 'Libros por género', 'Si te gusta un tipo de libro, empieza aquí: cada género tiene sus novedades y lo que va a salir.'],
+        ['section[aria-labelledby="genres-list"]', 'Elige un género', 'Toca un género para ver sus libros. Debajo ves cuántos hay y cuántos salen pronto.'],
+        ['.catalogue-end', '¿Prefieres filtrar?', 'En el buscador puedes mezclar género, formato y precio para afinar más.'],
       ],
     },
     {
       id: 'genero',
       ruta: /^\/recomendaciones\/generos\/[^/]+\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'Este género', 'Cuántos libros hay y de qué va el género en el catálogo.'],
-        ['section[aria-labelledby="genre-upcoming"]', 'Próximos lanzamientos', 'Lo que está por salir, del más cercano al más lejano.'],
-        ['section[aria-labelledby="genre-recent"]', 'Novedades', 'Lo publicado en las últimas semanas.'],
-        ['section[aria-labelledby="genre-latest"]', 'Más libros', 'El resto de ediciones recientes del género.'],
-        ['section[aria-labelledby="genre-faq"]', 'Preguntas frecuentes', 'Respuestas rápidas sobre el género.'],
+        ['header.catalogue-author-hero', 'Este género', 'Qué tiene este género y cuántos libros suyos hay.'],
+        ['section[aria-labelledby="genre-upcoming"]', 'Próximos lanzamientos', 'Lo que sale pronto, empezando por lo más cercano. Útil para reservar.'],
+        ['section[aria-labelledby="genre-recent"]', 'Novedades', 'Lo que acaba de llegar a las librerías.'],
+        ['section[aria-labelledby="genre-latest"]', 'Más libros', 'Más libros del género, de los más nuevos a los más antiguos.'],
+        ['section[aria-labelledby="genre-faq"]', 'Preguntas frecuentes', 'Dudas típicas sobre el género, resueltas en una línea.'],
       ],
     },
     {
       id: 'autor',
       ruta: /^\/recomendaciones\/autores\/[^/]+\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'El autor', 'Quién es, de dónde viene y cuántos libros suyos hay en el catálogo.'],
-        ['nav.catalogue-author-toc', 'En esta página', 'Salta directamente a la sección que te interese.'],
-        ['#empezar', 'Por dónde empezar', 'Los libros más recomendables para empezar a leerle.'],
-        ['#sagas', 'Sagas', 'El orden de lectura de cada serie.'],
-        ['#author-books', 'Todos sus libros', 'Las ediciones disponibles, de la más reciente a la más antigua.'],
-        ['#parecidos', 'Si te gusta', 'Otros autores que suelen gustar a sus lectores.'],
+        ['header.catalogue-author-hero', 'El autor', 'Quién es, de dónde es y cuántos libros suyos tenemos.'],
+        ['nav.catalogue-author-toc', 'En esta página', 'Toca una sección para ir directo a ella.'],
+        ['#empezar', 'Por dónde empezar', 'Si nunca le has leído, empieza por uno de estos.'],
+        ['#sagas', 'Sagas', 'En qué orden leer cada serie, para no perderte nada.'],
+        ['#author-books', 'Todos sus libros', 'Todo lo suyo que tenemos, de lo más nuevo a lo más antiguo.'],
+        ['#parecidos', 'Si te gusta', 'Otros autores que suelen gustar a quien le lee.'],
       ],
     },
     {
       id: 'autores',
       ruta: /^\/recomendaciones\/autores\/?$/,
       pasos: [
-        ['header.catalogue-hero', 'Los autores', 'Todos los autores con libros en el catálogo, cada uno con su página.'],
-        ['[data-filter="q"]', 'Busca un autor', 'Por nombre o apellido, en cualquier orden.'],
-        ['[data-filter="estado"]', 'Con libros o por salir', 'Muestra los que tienen libros publicados, los que tienen próximos lanzamientos o todos.'],
-        ['[data-filter="orden"]', 'Ordena la lista', 'Por su último libro, por nombre o por año de nacimiento.'],
-        ['[data-catalogue-count]', 'Resultados', 'Cuántos autores cumplen tus filtros.'],
+        ['header.catalogue-hero', 'Los autores', 'Todos los autores con libros aquí. Cada uno tiene su página con sus libros y por dónde empezar.'],
+        ['[data-filter="q"]', 'Busca un autor', 'Escribe el nombre o el apellido, en el orden que quieras.'],
+        ['[data-filter="estado"]', 'Con libros o por salir', '¿Solo los que tienen libro nuevo en camino? Elígelo aquí.'],
+        ['[data-filter="orden"]', 'Ordena la lista', 'Por su libro más reciente, por orden alfabético o por edad.'],
+        ['[data-catalogue-count]', 'Resultados', 'Cuántos autores quedan con lo que has elegido.'],
       ],
     },
     {
       id: 'sellos',
       ruta: /^\/recomendaciones\/editoriales\/?$/,
       pasos: [
-        ['header.catalogue-hero', 'Las editoriales', 'Los sellos con libros en el catálogo.'],
+        ['header.catalogue-hero', 'Las editoriales', 'Las editoriales con libros aquí, cada una con su página.'],
         // Desde #2262 el índice usa el mismo componente que autores: el buscador es [data-filter="q"] (en móvil también a la vista).
-        ['[data-filter="q"]', 'Encuentra un sello', 'Escribe parte del nombre para filtrar la lista.'],
-        ['.catalogue-grid', 'Elige uno', 'Cada sello tiene su página con sus novedades y próximos lanzamientos.'],
+        ['[data-filter="q"]', 'Encuentra un sello', 'Basta con parte del nombre: «anag» encuentra Anagrama.'],
+        ['.catalogue-grid', 'Elige uno', 'Toca una para ver qué acaba de publicar y qué va a sacar.'],
       ],
     },
     {
       id: 'sello',
       ruta: /^\/recomendaciones\/editoriales\/[^/]+\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'Esta editorial', 'Qué publica y cuántos libros suyos hay en el catálogo.'],
-        ['section[aria-labelledby="publisher-context"]', 'Sobre el sello', 'Grupo, línea editorial y enlaces útiles.'],
-        ['section[aria-labelledby="publisher-books"]', 'Sus libros', 'Las ediciones del sello, de la más reciente a la más antigua.'],
+        ['header.catalogue-author-hero', 'Esta editorial', 'Qué tipo de libros publica y cuántos suyos tenemos.'],
+        ['section[aria-labelledby="publisher-context"]', 'Sobre el sello', 'A qué grupo pertenece, qué línea sigue y dónde saber más.'],
+        ['section[aria-labelledby="publisher-books"]', 'Sus libros', 'Sus libros, de lo más nuevo a lo más antiguo.'],
       ],
     },
     {
       id: 'atlas',
       ruta: /^\/atlas-literario\/?$/,
       pasos: [
-        ['header.catalogue-hero', 'El atlas literario', 'Destinos literarios y los libros que ocurren en ellos.'],
-        ['#atlas-search-form', 'Busca un lugar', 'Escribe un lugar, una ciudad, una obra o un autor, o filtra por país.'],
-        ['ul.atlas-grid', 'Los lugares', 'Cada destino tiene su página: los libros que ocurren allí y qué es real y qué es ficción.'],
+        ['header.catalogue-hero', 'El atlas literario', 'Lugares reales donde pasan los libros: para leer antes de viajar o viajar sin moverte.'],
+        ['#atlas-search-form', 'Busca un lugar', 'Escribe una ciudad, un libro o un autor, o elige un país.'],
+        ['ul.atlas-grid', 'Los lugares', 'Toca un lugar para ver qué libros pasan allí y qué es real y qué inventado.'],
       ],
     },
     {
@@ -163,10 +164,10 @@
       id: 'novedades-semana',
       ruta: /^\/recomendaciones\/novedades-de-la-semana\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'Novedades de la semana', 'Los libros con fecha de salida esta semana, de lunes a domingo.'],
-        ['section[aria-labelledby="week-genres"]', 'Géneros de la semana', 'Elige un género para ver sus novedades y lo que está por salir.'],
-        ['section[aria-labelledby^="week-20"]', 'Día a día', 'Qué libros salen cada día y cuántos hay previstos.'],
-        ['section[aria-labelledby="week-ahead"]', 'Lo que viene', 'Los lanzamientos anunciados para las próximas semanas.'],
+        ['header.catalogue-author-hero', 'Novedades de la semana', 'Todo lo que sale esta semana, de lunes a domingo.'],
+        ['section[aria-labelledby="week-genres"]', 'Géneros de la semana', 'Toca un género para ver solo sus novedades.'],
+        ['section[aria-labelledby^="week-20"]', 'Día a día', 'Qué sale cada día, para no perderte el que esperas.'],
+        ['section[aria-labelledby="week-ahead"]', 'Lo que viene', 'Lo anunciado para las próximas semanas, por si quieres reservar.'],
       ],
     },
     {
@@ -513,6 +514,10 @@
     return true;
   };
 
+  // Primera visita a la web: sin nada guardado (ni zonas vistas, ni «no volver a ofrecer», ni ya abierta sola).
+  // La guía se abre sola una vez; después, en cada zona nueva, vuelve el aviso discreto.
+  const primeraVisita = () => zona.id !== 'general' && !navigator.webdriver && Object.keys(leer()).length === 0;
+
   function iniciar() {
     enlazarPie();
     addEventListener('hashchange', () => { if (pedidaPorEnlace()) lanzar(); });
@@ -529,6 +534,11 @@
       if (noOfrecer()) return;
       if (hayOtroAviso()) {
         setTimeout(probar, 2000);
+        return;
+      }
+      if (primeraVisita()) {
+        guardar({ primera: 'hecha' });
+        lanzar();
         return;
       }
       void ofrecer();

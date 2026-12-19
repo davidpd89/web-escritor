@@ -327,5 +327,82 @@ class Ritmo(unittest.TestCase):
         self.assertEqual(abrir.call_count, 1)
         dormir.assert_not_called()
 
+
+def item(qid, rank='normal', fin=False):
+    claim = {'rank': rank, 'mainsnak': {'snaktype': 'value', 'datavalue': {'value': {'id': qid}}}}
+    if fin:
+        claim['qualifiers'] = {'P582': [{}]}
+    return claim
+
+
+class Lugares(unittest.TestCase):
+    """P10-16 (18/12): el Atlas necesita país y zona por autor; ninguno de los 4.008 autores los tenía. Se toman de
+    Wikidata (P27 ciudadanía, P19 lugar de nacimiento) por lotes de QID ya casados, con nombre en español."""
+
+    def test_ciudadania_vigente_preferente_o_sin_fin(self):
+        self.assertEqual(enrich.item_claim({'claims': {'P27': [item('Q15180', fin=True), item('Q159')]}}, 'P27'), 'Q159')
+        self.assertEqual(enrich.item_claim({'claims': {'P27': [item('Q29'), item('Q414', 'preferred')]}}, 'P27'), 'Q414')
+        self.assertEqual(enrich.item_claim({'claims': {'P27': [item('Q29', 'deprecated')]}}, 'P27'), None)
+        self.assertEqual(enrich.item_claim({'claims': {}}, 'P27'), None)
+
+    def labels(self, mapa):
+        def get_json(url, params):
+            self.assertEqual(params['languages'], 'es|mul')
+            return {'entities': {q: {'labels': mapa[q]} for q in params['ids'].split('|') if q in mapa}}
+        return get_json
+
+    def test_rellena_solo_lo_que_falta_y_marca_la_version(self):
+        payload = {'autores': [{'slug': 'a', 'nombre': 'A', 'wikidata': 'Q1'},
+                               {'slug': 'b', 'nombre': 'B', 'wikidata': 'Q2', 'pais': 'Chile', 'pais_wikidata': 'Q298'},
+                               {'slug': 'c', 'nombre': 'C', 'wikidata': 'Q3'},
+                               {'slug': 'd', 'nombre': 'D'}]}
+        report = {'a': {'qid': 'Q1'}, 'b': {'qid': 'Q2'}, 'c': {'qid': 'Q3', 'lugar': enrich.LUGAR}}
+        ents = {'Q1': {'claims': {'P27': [item('Q29')], 'P19': [item('Q2807')]}},
+                'Q2': {'claims': {'P27': [item('Q29')], 'P19': [item('Q90')]}}}
+        mapa = {'Q29': {'es': {'value': 'España'}}, 'Q2807': {'es': {'value': 'Madrid'}}, 'Q90': {'mul': {'value': 'Paris'}}}
+        with patch.object(enrich, 'entities', return_value=ents) as pedidos, patch.object(enrich, 'get_json', side_effect=self.labels(mapa)):
+            self.assertEqual(enrich.fill_places_by_qid(payload, report), 2)
+        self.assertEqual(pedidos.call_args[0][0], ['Q1', 'Q2'])  # ni el ya mirado (c) ni el sin QID (d)
+        a, b = payload['autores'][:2]
+        self.assertEqual((a['pais'], a['pais_wikidata'], a['lugar_nacimiento']), ('España', 'Q29', 'Madrid'))
+        self.assertEqual((b['pais'], b['lugar_nacimiento']), ('Chile', 'Paris'))  # lo que ya tenía no se pisa
+        self.assertEqual((report['a']['lugar'], report['b']['lugar']), (enrich.LUGAR, enrich.LUGAR))
+
+    def test_sin_nombre_en_espanol_no_se_escribe_y_sin_respuesta_se_reintenta(self):
+        payload = {'autores': [{'slug': 'a', 'nombre': 'A', 'wikidata': 'Q1'}, {'slug': 'b', 'nombre': 'B', 'wikidata': 'Q2'}]}
+        report = {'a': {'qid': 'Q1'}, 'b': {'qid': 'Q2'}}
+        ents = {'Q1': {'claims': {'P27': [item('Q183')]}}}
+        with patch.object(enrich, 'entities', return_value=ents), patch.object(enrich, 'get_json', side_effect=self.labels({})):
+            self.assertEqual(enrich.fill_places_by_qid(payload, report), 0)
+        self.assertNotIn('pais', payload['autores'][0])
+        self.assertEqual(report['a']['lugar'], enrich.LUGAR)  # mirado: no se vuelve a pedir cada noche
+        self.assertNotIn('lugar', report['b'])  # Wikidata no respondió por Q2: otra noche
+
+    def test_la_pasada_escribe_el_pais_y_pasa_el_contrato(self):
+        bspec = importlib.util.spec_from_file_location('reading_builder_lugar', ROOT / 'scripts/build-reading-catalogue.py')
+        build = importlib.util.module_from_spec(bspec)
+        bspec.loader.exec_module(build)
+        real = json.loads((ROOT / 'data/reading-authors.json').read_text(encoding='utf-8'))
+        base = next(a for a in real['autores'] if a.get('tipo') != 'bibliografico')
+        autor = {k: base[k] for k in ('slug', 'nombre', 'descripcion', 'fuentes', 'fecha_verificacion', 'nacimiento')}
+        ent = human('Q7', autor['nombre'])
+        ent['claims']['P27'] = [item('Q29')]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            ruta = root / 'data/reading-authors.json'
+            ruta.write_text(json.dumps({'schema_version': 1, 'autores': [autor]}), encoding='utf-8')
+            with patch.object(enrich, 'search', return_value=['Q7']), patch.object(enrich, 'entities', return_value={'Q7': ent}), \
+                    patch.object(enrich, 'get_json', side_effect=self.labels({'Q29': {'es': {'value': 'España'}}})):
+                stats = enrich.run(root, photos=False, today=HOY, log=lambda m: None)
+            escrito = json.loads(ruta.read_text(encoding='utf-8'))['autores'][0]
+            self.assertEqual((escrito['pais'], escrito['pais_wikidata'], stats['lugares']), ('España', 'Q29', 1))
+            build.load_author_records(ruta)
+            escrito['pais_wikidata'] = 'España'
+            ruta.write_text(json.dumps({'schema_version': 1, 'autores': [escrito]}), encoding='utf-8')
+            with self.assertRaises(Exception):
+                build.load_author_records(ruta)
+
+
 if __name__ == '__main__':
     unittest.main()
