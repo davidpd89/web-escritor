@@ -1447,7 +1447,7 @@ def load_author_records(path):
         required = {'slug', 'nombre', 'descripcion', 'fuentes', 'fecha_verificacion'}
         optional = {'biografia_breve', 'biografia_fuente_url', 'biografia_fecha_revision', 'biografia_fuente_nombre', 'biografia_ultimo_intento',
                     'nacimiento', 'fallecimiento', 'foto', 'wikidata', 'wikidata_descripcion', 'amazon_autor_id', 'identificadores', 'entidad',
-                    'biografia_descartada', 'amazon_autor_id_probado'}
+                    'biografia_descartada', 'amazon_autor_id_probado', 'pais', 'pais_wikidata', 'lugar_nacimiento'}
         required |= {'tipo'} if a.get('tipo') == 'bibliografico' else {'nacimiento'}
         require(required <= set(a) <= required | optional, 'Campos de autor inválidos')
         require(a['slug'] != 'pagina', 'Slug de autor reservado para la paginación del índice')
@@ -1461,6 +1461,9 @@ def load_author_records(path):
         require(not (a.get('nacimiento') and a.get('fallecimiento')) or a['nacimiento'][:4] <= a['fallecimiento'][:4], 'Fallecimiento anterior al nacimiento')
         require(not a.get('wikidata') or re.fullmatch(r'Q[1-9]\d*', a['wikidata']), 'Wikidata de autor inválido')
         require(not a.get('amazon_autor_id') or re.fullmatch(r'[A-Z0-9]{10}', a['amazon_autor_id']), 'ID de autor de Amazon inválido')
+        for key in ('pais', 'lugar_nacimiento'):
+            require(key not in a or (isinstance(a[key], str) and 2 <= len(a[key]) <= 80 and a[key].strip() == a[key]), f'{key} de autor inválido')
+        require(('pais' in a) == ('pais_wikidata' in a) and (not a.get('pais_wikidata') or re.fullmatch(r'Q[1-9]\d*', a['pais_wikidata'])), 'País de autor sin QID o QID inválido')
         ids = a.get('identificadores', {})
         require(isinstance(ids, dict) and set(ids) <= set(AUTHOR_ID_LABELS) and all(isinstance(v, str) and https(v) for v in ids.values()), 'Identificadores de autor inválidos')
         if a.get('foto'):
@@ -2584,9 +2587,9 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
              '<a href="#" data-catalogue-view="publicados" aria-current="true">Ya publicados</a>'
              '<a href="#estado=novedades" data-catalogue-view="novedades" aria-label="Novedades · 7 días" title="Publicados en los últimos 7 días">Novedades<span class="catalogue-views__long"> · 7 días</span></a>'
-             '<a href="#estado=proximos" data-catalogue-view="proximos">Próximos</a>'
+             '<a href="#estado=proximos" data-catalogue-view="proximos">Próximamente</a>'
              '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>')
-    # Sin enlace «Ver los próximos»: la pestaña «Próximos» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
+    # Sin enlace «Ver los próximos»: la pestaña «Próximamente» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
     # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
     upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana</a>' + catalogue_channel_links(icons=True) + '</div>'
     # Los filtros solo van en la página 1: facet_counts recorre todo el catálogo y no se calcula para las demás.
@@ -4104,19 +4107,50 @@ def genre_redirect(slug):
             '<title>Género sin página propia</title></head><body><p><a href="' + target + '">Ver este género en el catálogo</a></p></body></html>\n')
 
 
-def render_genres_index(hubs, books, template):
+def amazon_sales_positions(root=ROOT):
+    """Mejor puesto de cada libro en los más vendidos de Amazon.es (assets/reading-market.json); vacío si no hay datos.
+
+    No se filtra por caducidad: para elegir la portada que representa un género basta con saber qué libro vende más,
+    aunque el puesto sea de hace unos días.
+    """
+    try:
+        payload = json.loads((root / 'assets/reading-market.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    best = {}
+    for entry in payload.get('sales_ranks', []) if isinstance(payload, dict) else []:
+        if isinstance(entry, dict) and isinstance(entry.get('libro_id'), str) and isinstance(entry.get('posicion'), int) and entry['posicion'] > 0:
+            best[entry['libro_id']] = min(best.get(entry['libro_id'], entry['posicion']), entry['posicion'])
+    return best
+
+
+def genre_cover_books(hubs, anchor, positions):
+    """Portada de cada tarjeta de género: el libro publicado que más vende en Amazon.es (P10-3, 18/12), sin repetir
+    libro entre géneros. Sin puestos de venta, el más reciente, como antes."""
+    used, chosen = set(), {}
+    for c, selected in hubs:
+        released = _newest_first([b for b in selected if is_released(b, anchor)])
+        ranked = sorted((b for b in released if b['id'] in positions and b['id'] not in used), key=lambda b: positions[b['id']])
+        pick = ranked[0] if ranked else next((b for b in released if b['id'] not in used), released[0] if released else None)
+        if pick:
+            used.add(pick['id'])
+            chosen[c['id']] = pick
+    return chosen
+
+
+def render_genres_index(hubs, books, template, positions=None):
     canonical = SITE + GENRES_BASE
     anchor = data_anchor(books)
     rows = ''
+    covers = genre_cover_books(hubs, anchor, amazon_sales_positions() if positions is None else positions)
     for c, selected in hubs:
         upcoming = sum(1 for b in selected if b.get('fecha_publicacion', '') > anchor)
-        released = _newest_first([b for b in selected if is_released(b, anchor)])
-        cover = image(released[0], True, '120px', 'catalogue-index__image', '') if released else ''
+        cover = image(covers[c['id']], True, '120px', 'catalogue-index__image', '') if c['id'] in covers else ''
         # Tarjeta como la de editoriales: enlace grande (portada + nombre); una lista de enlaces sueltos de 22 px no
         # pasaba el tamaño mínimo de objetivo táctil (sitewide-reflow).
         rows += ('<li' + genre_attr([c]) + '><a href="' + genre_url(c) + '">' + cover + '<span>' + esc(c['nombre']) + '</span></a><p class="genre-stats"><strong>'
                  + f'{len(selected):,}'.replace(',', '.') + '</strong> libros'
-                 + (' <span class="genre-upcoming">' + str(upcoming) + ' próximos</span>' if upcoming else '') + '</p></li>')
+                 + (' <span class="genre-upcoming">' + str(upcoming) + ' próximamente</span>' if upcoming else '') + '</p></li>')
     summary = str(len(hubs)) + ' géneros con novedades y próximos lanzamientos de libros en España: fantasía, romance, thriller, novela histórica, cómic, infantil y más.'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Géneros</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Libros por género: novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p></header>'
@@ -4633,12 +4667,18 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     cards = all_cards[offset:offset + size]
     first = page_number == 1
     filters = render_hub_filters(data, rows, hub_facet_counts(rows), spec) if first else ''
-    sort = ('<label>Ordenar por<select name="orden" data-filter="orden" form="catalogue-search-form" disabled>' + ''.join(f'<option value="{v}">{esc(t)}</option>' for v, t in spec['sorts'](rows)) + '</select></label>') if first else ''
-    show = ('<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Con libros publicados</option><option value="proximos" id="estado=proximos">Con próximos lanzamientos</option><option value="todos">Todos</option></select></label>') if first else ''
-    upcoming = f'<div class="catalogue-shortcuts"><a class="catalogue-upcoming-link" href="#estado=proximos" data-catalogue-upcoming>Ver {nounn} con próximos lanzamientos →</a></div>' if first and any(r['upcoming'] for r in rows) else ''
+    # P10-12: los índices se manejan y se ven como el catálogo: mismo control de orden y mismas vistas (barra de enlaces
+    # con un select oculto que las sigue). Cambian las opciones, no el manejo. La pestaña «Próximamente» sustituye al
+    # enlace «Ver … con próximos lanzamientos», que el JS ya ocultaba cuando hay barra de vistas.
+    sort = ('<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled>' + ''.join(f'<option value="{v}">{esc(t)}</option>' for v, t in spec['sorts'](rows)) + '</select></label>') if first else ''
+    show = ('<select hidden aria-label="Vista de ' + nounn + '" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Con libros publicados</option><option value="publicados">Solo con libros publicados</option><option value="proximos" id="estado=proximos">Con próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>') if first else ''
+    views = ('<nav class="catalogue-views" aria-label="Vistas de ' + nounn + '" data-catalogue-views>'
+             '<a href="#" data-catalogue-view="publicados" aria-current="true" title="Con libros ya publicados">Ya publicados</a>'
+             + ('<a href="#estado=proximos" data-catalogue-view="proximos" title="Con próximos lanzamientos">Próximamente</a>' if any(r['upcoming'] for r in rows) else '')
+             + '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>') if first else ''
     static_count = hub_static_count(rows, noun1, nounn, first, offset, len(visible))
     catalogue = ('<section class="catalogue-section" id="catalogo" aria-label="Buscar ' + nounn + '"><div class="' + ('catalogue-layout' if first else 'catalogue-static-layout') + '">' + filters
-                 + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>' + spec['h2'] + '</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + upcoming
+                 + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>' + spec['h2'] + '</h2>' + views + '<div class="catalogue-results-controls">' + show + sort + '</div>'
                  + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if first else '') + '</div>'
                  + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if first else '') + '</div><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count, base)
                  + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if rows else '') + '><h2>No hay ' + nounn + ' con estos filtros</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'

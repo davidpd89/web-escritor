@@ -342,8 +342,44 @@ async function probarCarga() {
   }
 }
 
+// Primera visita (P10-10, 19/12): sin nada guardado y con un navegador «humano» (navigator.webdriver falso), la guía
+// se abre sola una vez; tras cerrarla, recargar no la vuelve a abrir. Con webdriver (resto de la QA) nunca se abre.
+async function probarPrimeraVisita() {
+  const ruta = '/recomendaciones/', etiqueta = `primera visita ${ruta}`;
+  const context = await browser.newContext({viewport: {width: 1280, height: 900}, reducedMotion: 'reduce'});
+  if (process.env.GUIA_JS_LOCAL) await context.route(/\/assets\/guia-web\.js/, r => r.fulfill({path: process.env.GUIA_JS_LOCAL, contentType: 'application/javascript'}));
+  await context.addInitScript(() => {
+    localStorage.setItem('nl-popup-ts', String(Date.now()));
+    Object.defineProperty(Navigator.prototype, 'webdriver', {get: () => false});
+  });
+  const page = await context.newPage(), errores = [];
+  page.on('pageerror', e => errores.push(e.message));
+  try {
+    await page.goto(base + ruta, {waitUntil: 'domcontentloaded'});
+    // El banner de analítica retiene la guía hasta que se cierra (así debe ser); aquí se quita para no esperar.
+    await page.evaluate(() => document.querySelectorAll('[data-analytics-consent-banner]').forEach(e => e.remove()));
+    await page.locator('.driver-popover-progress-text').waitFor({timeout: 25000});
+    assert.equal(await page.locator('.dp-guia-aviso').count(), 0, `${etiqueta}: además de abrirse sola, sale el aviso`);
+    assert.equal(await estadoZona(page, 'primera'), 'hecha', `${etiqueta}: no deja constancia de que ya se abrió sola`);
+    await page.keyboard.press('Escape');
+    await page.locator('.driver-popover').waitFor({state: 'detached', timeout: 5000});
+    await page.reload({waitUntil: 'domcontentloaded'});
+    await page.evaluate(() => document.querySelectorAll('[data-analytics-consent-banner]').forEach(e => e.remove()));
+    await page.waitForTimeout(6500);
+    assert.equal(await page.locator('.driver-popover').count(), 0, `${etiqueta}: se vuelve a abrir sola al recargar`);
+    assert.deepEqual(errores, [], `${etiqueta}: errores de página`);
+    console.log(`ok ${etiqueta}`);
+  } catch (e) {
+    fallos.push(e.message);
+    console.error(`FALLO ${e.message}`);
+  } finally {
+    await context.close();
+  }
+}
+
 try {
   if (!filtro.length || filtro.includes('/recomendaciones/')) {
+    await probarPrimeraVisita();
     await probarRobustez();
     await probarCarga();
   }

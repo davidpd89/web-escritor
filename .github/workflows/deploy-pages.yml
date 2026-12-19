@@ -22,14 +22,11 @@ permissions:
   pages: write
   id-token: write
 
-# Un run en marcha y como mucho uno esperando por clase de disparo. Sin esto cada push a main encolaba un run entero
-# (el job «dia» no tiene grupo): el 02/12, con Actions saturado, había 5 despliegues de main en cola desde las 13:37.
-# Push/manual y cambio de día van en grupos distintos: un disparo de medianoche que «dia» descarta no sustituye a un
-# despliegue por push pendiente. El pendiente más nuevo sustituye al anterior (publica el main más reciente).
-concurrency:
-  group: deploy-pages-${{ github.event_name == 'schedule' && 'dia' || 'publicar' }}
-  cancel-in-progress: false
-
+# Sin concurrencia de workflow (18/12): retenía el run entero, y con él el siguiente despliegue, hasta que acababa
+# `indexnow`, que corre después de publicar (medido: 9-15 min más por despliegue, 12 runs del 18/12). El candado
+# va en los jobs: `build` uno en marcha y el pendiente más nuevo (02/12: sin pilas de runs en cola; el push no
+# ocupa runner en `dia`), `deploy` en serie. Un disparo de medianoche que «dia» descarta se cancela antes de
+# entrar en el grupo de `build`, así que no sustituye a un despliegue por push pendiente.
 jobs:
   # De los dos horarios, solo publica el que corresponde a las 00:05 de Madrid (22:05 UTC en verano, 23:05 en
   # invierno), decidido por el cron que disparó y el horario vigente, no por la hora de llegada: un retraso de
@@ -79,14 +76,15 @@ jobs:
       contents: read
       pages: write
       id-token: write
-      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+      actions: write  # ADR 0003 fase 1c: esperar la caché de «Generados en main»; y cancelarse si main ya avanzó
     needs: dia
     # `dia` omitido (push o manual) = publicar; programado, solo si `dia` dijo seguir.
     if: ${{ !cancelled() && (needs.dia.result == 'skipped' || needs.dia.outputs.seguir == 'true') }}
     # La concurrencia va en el build, no en el workflow: un disparo descartado no cancela un despliegue por push.
+    # Sin cortar el que corre: con pushes seguidos, cancelarlo podía dejar sin publicar ninguno.
     concurrency:
       group: pages-build
-      cancel-in-progress: true
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 45  # rehacer la cadena con el día (~4-8 min), construir, subir a Pages y a Workers
     outputs:
@@ -101,6 +99,25 @@ jobs:
             /*
             !/assets/no usadas/
           fetch-depth: 0
+
+      # 18/12: el despliegue de b23d3a205 seguía en cola cuando el de e960f0809 (más nuevo) ya construía; al acabar
+      # este, el viejo habría vuelto a publicar un commit anterior y ocupado el grupo otros 15 min. Un push que ya no
+      # es la punta de main no publica: el despliegue del push más nuevo ya lleva su commit. Manuales y
+      # programados publican siempre (los despachos por API se siguen por su id).
+      - name: Un push superado por otro no publica
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --quiet origin main
+          punta=$(git rev-parse FETCH_HEAD)
+          if [ "$punta" != "$GITHUB_SHA" ] && git merge-base --is-ancestor "$GITHUB_SHA" "$punta"; then
+            echo "::notice::main ya está en $punta; publica el despliegue de ese push"
+            gh run cancel "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY"
+            sleep 60  # la cancelación llega en segundos; sin esperar, el job seguiría construyendo
+          fi
 
       # Lo que depende del día (portal, páginas, próximos, ofertas, descuentos caducados) se rehace con la fecha
       # de Madrid de hoy, no con la de los datos del último commit: así el día cambia aunque una noche no haya

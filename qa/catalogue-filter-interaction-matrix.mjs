@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import {fichasDelIndice} from './lib/catalogo-indice.mjs';
+import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 
 const origin = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const browser = await chromium.launch({
@@ -111,7 +113,7 @@ try {
     }
     assert.equal(await resultCount(), expected, `${hash}: contador de resultados incorrecto`);
     const shown = await visibleIds();
-    assert.ok(shown.length <= 24, `${hash}: se muestran ${shown.length} libros en una página`);
+    assert.ok(shown.length <= PAGE_SIZE, `${hash}: se muestran ${shown.length} libros en una página`);
     assert.ok(shown.every(id => model.some(card => card.id === id)), `${hash}: tarjeta visible ajena al catálogo`);
     return shown;
   };

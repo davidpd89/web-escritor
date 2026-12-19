@@ -1555,7 +1555,8 @@ PREFIX = re.compile(r'^(?:Editorial|Ediciones)\s+(?=\S{4})', re.I)
 # no comerse un nombre que acabe en «As», «Sa» o «Cb».
 from reading_catalogue_publishers import LEGAL_FORM as KEY_LEGAL_FORM  # noqa: E402  (un solo patrón con la ficha)
 KEY_TRADE_WORDS = {'editorial', 'editoriales', 'ediciones', 'edicions', 'edicion', 'editores', 'editora', 'edition',
-                   'comercial', 'publicaciones', 'publishing', 'publishers', 'books', 'de', 'del', 'la', 'el', 'y'}
+                   'comercial', 'publicaciones', 'publishing', 'publishers', 'books', 'de', 'del', 'la', 'el', 'y',
+                   'los', 'las'}  # «Los Libros del Lince» = «Libros del Lince» (P13, 18/12)
 
 
 def publisher_key(name):
@@ -1567,7 +1568,9 @@ def publisher_key(name):
     for _ in range(2):
         text = KEY_LEGAL_FORM.sub('', text).strip(' ,')
     text = normalize_text(re.sub(r'[,\-/&]', ' ', text))
-    words = re.sub(r"(?:^| )edicion(?:es)? de libros(?= |$)", " ", text).split()  # «Altamarea Edición de Libros SL»
+    text = re.sub(r"(?:^| )edicion(?:es)? de libros(?= |$)", " ", text)  # «Altamarea Edición de Libros SL»
+    # «Letrame Grupo Editorial» = «Letrame»; «Grupo» suelto sí es nombre («Grupo Anaya» no es «Anaya»). P13, 18/12.
+    words = re.sub(r"(?:^| )grupo editorial(?= |$)", " ", text).split()
     words = [w for w in words if w not in KEY_TRADE_WORDS]
     if len(words) > 1 and words[-1] == 'libros':  # «Atelier Libros» = «Atelier»; «Libros Cúpula» delante sí es nombre
         words.pop()

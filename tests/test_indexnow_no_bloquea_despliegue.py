@@ -73,7 +73,10 @@ class IndexNowFueraDelDespliegueTest(unittest.TestCase):
         self.assertEqual(on['workflow_run']['workflows'], [self.despliegue['name']])
         self.assertEqual(on['workflow_run']['types'], ['completed'])
         self.assertEqual(on['workflow_run']['branches'], ['main'])
-        self.assertNotEqual(self.aviso['concurrency']['group'], self.despliegue['concurrency']['group'])
+        # 18/12: el despliegue no lleva candado de workflow; si lo llevara, el job `indexnow` (después de publicar)
+        # retendría el despliegue siguiente 9-15 min. El candado va en `build` y `deploy`.
+        self.assertNotIn('concurrency', self.despliegue)
+        self.assertNotIn('concurrency', self.despliegue['jobs']['indexnow'])
         self.assertFalse(self.aviso['concurrency']['cancel-in-progress'])
         self.assertEqual(self.aviso['permissions'], {'actions': 'read', 'contents': 'read'})
         self.assertIn("workflow_run.conclusion == 'success'", self.job['if'])

@@ -4,6 +4,8 @@ import { chromium } from 'playwright';
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || process.env.QA_BASE_URL || 'http://127.0.0.1:4173';
 import { openFilters, setFacet } from './lib/catalogue-panel.mjs';
+import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+const PAGE_SIZE = cataloguePageSize();
 const browser = await chromium.launch(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {});
 try {
   for (const viewport of [{ width: 1280, height: 900 }, { width: 390, height: 844 }]) {
@@ -61,7 +63,7 @@ try {
     assert.match(await page.evaluate(() => location.hash), /genero=fantasia.*genero=terror|genero=terror.*genero=fantasia/);
     await page.goto(`${base}/recomendaciones/#genero=fantasia&genero=terror`, { waitUntil: 'load' });
     await page.waitForFunction(() => document.querySelector('input[data-facet="genero"][value="terror"]')?.checked);
-    assert.equal(await visibleBooks().count(), Math.min(either, 24), 'Recuperar la URL restaura la selección múltiple');
+    assert.equal(await visibleBooks().count(), Math.min(either, PAGE_SIZE), 'Recuperar la URL restaura la selección múltiple');
     await page.waitForFunction(() => [...document.querySelectorAll('[data-rating-book]')].every(box => box.hidden || box.textContent.trim()));
     const ratings = (await page.locator('[data-rating-book] a').allTextContents()).map(t => t.replace(/\s+/g, ' ').trim());
     // Las tarjetas sin nota verificada no pintan nada (David, 2026-11-08): puede no haber ninguna en esta página.

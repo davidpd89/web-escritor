@@ -68,7 +68,7 @@ class ReadingTextsTest(unittest.TestCase):
                      'texto': 'Propone una historia con un conflicto central claro y personajes obligados a elegir qué están dispuestos a arriesgar.'}
         cls.others = [
             {'modulo': 'para_quien', 'evidencias': ['categorias'],
-             'texto': 'Encaja con lectores adultos que buscan un relato de género con conflicto claro; quien prefiera lecturas tranquilas tiene opciones más serenas en el catálogo.'},
+             'texto': 'Pensado para lectores adultos que buscan un relato de género con conflicto claro; quien prefiera lecturas tranquilas tiene opciones más serenas en el catálogo.'},
             {'modulo': 'que_formato_elegir', 'evidencias': ['formatos_disponibles'],
              'texto': 'La edición impresa sirve para regalar y releer con calma, mientras que la versión digital cabe en el móvil y pesa menos en un viaje largo.'},
             {'modulo': 'lecturas_afines', 'evidencias': ['afines_catalogo'],
@@ -94,11 +94,30 @@ class ReadingTextsTest(unittest.TestCase):
         block.update(changes)
         return texts.validate_text(self.payload, {**self.good, 'bloques': [block, *self.others]})
 
+    def test_formula_gastada_se_rechaza_al_escribir_y_lo_guardado_se_conserva(self):
+        gastado = {**self.others[0], 'texto': 'Encaja con quien' + self.others[0]['texto'][len('Pensado para'):]}
+        blocks, errors = texts.validate_text(self.payload, {**self.good, 'bloques': [self.block, gastado, *self.others[1:]]})
+        self.assertNotIn('para_quien', [x['modulo'] for x in blocks])
+        self.assertTrue(any('fórmula gastada («Encaja con quien»)' in e for e in errors), errors)
+        # En mitad del texto no es apertura; y lo ya guardado no se retira (valid_blocks no la aplica).
+        self.assertFalse(texts.APERTURA_GASTADA.match(self.others[0]['texto']))
+        self.assertEqual(texts.validate_block(self.payload, gastado), [])
+        self.assertEqual(len(texts.valid_blocks(self.payload, [gastado])), 1)
+        # El prompt lista exactamente las mismas fórmulas que el validador rechaza.
+        prompt = texts.build_prompt([self.payload])
+        self.assertNotIn('{{APERTURAS_GASTADAS}}', prompt)
+        for apertura in texts.APERTURAS_GASTADAS:
+            self.assertIn(f'«{apertura}»', prompt)
+
     def test_families_and_modules_follow_the_evidence(self):
         self.assertEqual(texts.family({'cocina', 'narrativa'}, 'x' * 300), 'practico')
         self.assertEqual(texts.family({'infantil', 'cocina'}, 'x' * 300), 'infantil')
         self.assertEqual(texts.family({'fantasia'}, 'x' * 300), 'narrativa')
         self.assertEqual(texts.family({'fantasia'}, 'breve'), 'residual')
+        # Materias sin género de ficción: un manual o un código no es narrativa; una novela con tema político sí.
+        self.assertEqual(texts.family({'manuales-y-formacion', 'psicologia'}, 'x' * 300), 'practico')
+        self.assertEqual(texts.family({'economia-y-empresa'}, 'x' * 300), 'no_ficcion')
+        self.assertEqual(texts.family({'fantasia', 'politica-y-actualidad'}, 'x' * 300), 'narrativa')
         for b, p in self.sweep():
             for m in p['modulos_permitidos']:
                 self.assertIn(p['familia'], texts.MODULES[m['modulo']][0], b['id'])
@@ -665,6 +684,35 @@ class ReadingTextsTest(unittest.TestCase):
         with mock.patch.object(texts, 'AFFINES', 50):
             self.assertEqual(len(texts._one_per_work(index, rows, own)), 6)
 
+    def test_affines_merge_special_editions_that_work_key_keeps(self):
+        """«Alas de sangre. Edición coleccionista» y «Alas de sangre» ocupaban dos afines (muestra del 18/12)."""
+        ediciones = [{'titulo': t, 'autores': ['Rebecca Yarros']} for t in [
+            'Alas de sangre. Edición coleccionista', 'Alas de sangre', 'Alas de hierro. Edición limitada a 500 ejemplares',
+            'Alas de hierro (Empíreo 2)', 'Alas de ónix']]
+        index = [(x,) for x in ediciones]
+        rows = [(False, -10.0 + i, x['titulo'].casefold(), i, 1) for i, x in enumerate(ediciones)]
+        own = {'titulo': 'Cuarta ala. Edición 2026', 'autores': ['Rebecca Yarros']}
+        picked = [ediciones[r[3]]['titulo'] for r in texts._one_per_work(index, rows, own)]
+        self.assertEqual(picked, ['Alas de sangre. Edición coleccionista', 'Alas de hierro. Edición limitada a 500 ejemplares',
+                                  'Alas de ónix'])
+        self.assertEqual(texts._affine_work('Manual de edición'), 'manual de')
+
+    def test_affines_tie_on_categories_is_broken_by_content_not_alphabet(self):
+        """Con la misma puntuación de categorías ganaba el título en orden alfabético: «100 Mitos de México» era afín
+        de un libro sobre el hielo (51 % de los afines empezaban por dígito o «A», 18/12)."""
+        def libro(i, titulo, sinopsis):
+            return {'id': f'b{i}', 'titulo': titulo, 'autores': [f'Autor {i}'], 'sinopsis_completa': sinopsis}
+        candidatos = [libro(0, '100 mitos de la historia de México', 'Episodios nacionales mexicanos desmontados.'),
+                      libro(1, 'Abril y los relojes', 'Una relojera descubre engranajes antiguos.'),
+                      libro(2, 'Zona helada', 'Glaciares, expediciones polares y témpanos a lo largo de los siglos.')]
+        index = [(x, {'hist'}, None, None, frozenset(x['autores']), x['titulo'].casefold()) for x in candidatos]
+        words = [texts.content_words(x) for x in candidatos]
+        own = libro(9, 'El hechizo del frío', 'Una historia de la humanidad y el hielo: glaciares y expediciones polares.')
+        with mock.patch.object(texts, 'MIN_AFFINITY', 0.0), mock.patch.object(texts, 'AFFINES', 1):
+            best = texts._affine_positions(index, {'hist': 3}, {'hist': [0, 1, 2]}, {}, {}, {'hist': 'Historia'},
+                                           {'hist'}, own, {'hist'}, words)
+        self.assertEqual([candidatos[i]['titulo'] for i, _ in best], ['Zona helada'])
+
     def test_affines_survive_catalogue_growth(self):
         """Un libro con afines no los pierde porque su tema se vuelva común: llevado al límite (ningún afín pasa el
         umbral de rareza), sigue teniendo afines y su segundo módulo. Así una carga no tumba a un libro ya publicado."""
@@ -830,6 +878,52 @@ class RegenerarEnActionsTest(unittest.TestCase):
         fuente = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
         cuerpo = fuente[fuente.index('def _publish_once'):fuente.index('def regenerar_en_actions')]
         self.assertNotIn("run('scripts/check-reading-data.py'", cuerpo)
+
+
+class WornOpeningsTest(unittest.TestCase):
+    """18/12: «la edición en» abría el 47 % de los bloques de formato de GPT pese a la regla genérica de variar."""
+
+    def setUp(self):
+        self.saved = dict(texts.WORN)
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+        self.addCleanup(texts.WORN.update, self.saved)
+
+    def write(self, n, texto, modulo='que_formato_elegir', start=0):
+        for i in range(start, start + n):
+            (self.tmp / f'isbn-{i:013d}.json').write_text(json.dumps(
+                {'id': f'isbn-{i:013d}', 'bloques': [{'modulo': modulo, 'texto': texto.format(i=i)}]}), encoding='utf-8')
+
+    def test_openings_over_the_share_are_banned_per_module_and_rare_ones_are_not(self):
+        self.write(30, 'La edición en tapa blanda {i} trae mapa.')
+        self.write(40, 'Libro {i} con dato propio sobre el formato.', start=30)
+        self.write(10, 'Encaja con lectores de {i}.', modulo='para_quien', start=100)  # menos de WORN_MIN_BLOCKS
+        worn = texts.worn_openings(self.tmp)
+        self.assertEqual(worn, {'que_formato_elegir': ['la edición en']})
+
+    def test_the_prompt_carries_the_list_only_when_the_loop_turns_it_on(self):
+        self.write(60, 'La edición en tapa blanda {i}.')
+        texts.WORN.update({'dir': None, 'at': 0.0, 'openings': {}})
+        self.assertEqual(texts.worn_section(), '')
+        texts.WORN.update({'dir': self.tmp, 'at': 0.0})
+        section = texts.worn_section(now=10**9)
+        self.assertIn('- que_formato_elegir: «la edición en»', section)
+        self.write(600, 'Otro comienzo distinto {i}.', start=100)  # 60 de 660 < WORN_SHARE
+        self.assertEqual(texts.worn_section(now=10**9 + 60), section)  # caché: no relee en cada lote
+        self.assertNotIn('la edición en', texts.worn_section(now=10**9 + texts.WORN_TTL))
+
+    def test_each_ai_gets_its_own_worn_openings(self):
+        for i in range(100):
+            origen, texto = ('meta-web', 'Encaja con lectores {i}.') if i < 60 else ('gemini-web', 'Dato propio {i} del libro.')
+            (self.tmp / f'isbn-{i:013d}.json').write_text(json.dumps({'id': str(i), 'origen': origen, 'bloques': [
+                {'modulo': 'para_quien', 'texto': texto.format(i=i)}]}), encoding='utf-8')
+        self.assertEqual(texts.worn_openings(self.tmp, 'meta-web'), {'para_quien': ['encaja con lectores']})
+        self.assertEqual(texts.worn_openings(self.tmp, 'gemini-web'), {})
+
+    def test_unreadable_files_and_missing_output_do_not_break_the_prompt(self):
+        (self.tmp / 'isbn-roto.json').write_text('{no es json', encoding='utf-8')
+        self.assertEqual(texts.worn_openings(self.tmp), {})
+        self.assertEqual(texts.worn_openings(self.tmp / 'no-existe'), {})
 
 
 if __name__ == '__main__':

@@ -560,8 +560,8 @@ def refresh(*, publish=False):
                 print(f'Datos de #{replaced} trasladados a main sin nueva consulta: {len(carried)} libros nuevos', flush=True)
                 if not barrido_vencido(ultimo_barrido(), ahora_utc()):
                     chain_report(len(carried), trasladada_de=current, new_books=carried)
-                    return assemble({'new_books': carried, 'updated_books': [], 'stats': {}}, changed=True,
-                                    replaced=replaced, source=current)
+                    return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}},
+                                               replaced=replaced, source=current)
                 # Reanudar evita repetir trabajo del mismo día, no dejar los precios en el de ayer (13→17/12).
                 heredado = {'new_books': carried, 'replaced': replaced, 'source': current}
                 anunciar_barrido_vencido(current)
@@ -595,7 +595,7 @@ def refresh(*, publish=False):
                 break
             # La cadena nocturna lee el informe: un lote recuperado también encadena el siguiente.
             chain_report(len(carried), consumed=saved, recuperado_de=saved, new_books=carried)
-            return assemble({'new_books': carried, 'updated_books': [], 'stats': {}}, changed=True, checkpoint=saved)
+            return publicar_recuperado({'new_books': carried, 'updated_books': [], 'stats': {}}, checkpoint=saved)
     amazon = config.get('amazon_catalogo', {}).get('enabled')
     failure = None
     if amazon and publish:
@@ -773,6 +773,32 @@ def degrade(phase, exc, kept):
                    f'{text}\n\nRun: {run}\n\n```\n{trace}\n```')
     except Exception as issue_exc:  # noqa: BLE001 - R3-09 GPT (26/11): sin issue, el aviso queda en el log y el resumen
         print(f'::warning::No se pudo abrir la issue de carga degradada: {type(issue_exc).__name__}: {issue_exc}', flush=True)
+
+
+def fichas_de_autor_y_sello():
+    """Autores y sellos para un lote recuperado o trasladado sin nueva consulta. Esas rutas publicaban con `assemble`
+    sin pasar por estas fases: del 15/12 al 18/12 la noche acabó en recuperaciones y ningún autor nuevo se buscó en
+    Wikidata (2.522 sin mirar). Misma regla que en la carga normal: si una falla, se deshace solo lo suyo.
+    Devuelve las fases caídas, para avisar con `degrade` tras publicar."""
+    caidas = []
+    for fase, paso in (('fichas de autor', autores_refresh), ('fichas de sello', sellos_refresh)):
+        antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+        try:
+            paso()
+        except (Exception, SystemExit) as exc:  # noqa: BLE001
+            caidas.append((fase, exc))
+            print(f'::error::{fase} fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
+            git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+    return caidas
+
+
+def publicar_recuperado(report, **kwargs):
+    """`assemble` de un lote recuperado, con sus fases de autor y sello antes y su aviso de fase caída después."""
+    caidas = fichas_de_autor_y_sello()
+    result = assemble(report, changed=True, **kwargs)
+    for fase, exc in caidas:
+        degrade(fase, exc, 'el resto de la carga siguió')
+    return result
 
 
 def anotar_fase(phase):
@@ -1567,6 +1593,8 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
                      if replaced else '')
                     + ('Barrido de precios y portadas de Amazon (job Precios Amazon, reading-prices-sync.yml).\n\n'
                        if report['stats'].get('fuente') == PRECIOS_FUENTE else '')
+                    + ('Fichas de autor (Wikidata, fotos) y de sello pendientes (job Autores pendientes, reading-authors-sync.yml).\n\n'
+                       if report['stats'].get('fuente') == AUTORES_FUENTE else '')
                     + 'Incorpora ' + str(len(report['new_books'])) + ' ediciones verificadas en sus fichas editoriales oficiales.\n\n'
                     'Carga sin LLM ni API de pago; portadas optimizadas, ISBN comprobados, autores y enlaces internos generados. '
                     'No importa precios ni valoraciones sin un proveedor autorizado. Los candidatos incompletos quedan pendientes.\n\n'
@@ -1603,6 +1631,23 @@ def firma_codigo(exc):
 
 
 PRECIOS_FUENTE = 'precios_amazon'
+AUTORES_FUENTE = 'autores_pendientes'
+
+
+def puede_publicar_aparte(job, config, *, publish, vuelve):
+    """Guarda común de los jobs que publican aparte de la carga (precios, autores): checkout limpio y autopublicación
+    al publicar, y nunca otra PR de datos encima de una carga en vuelo (PR abierta o punto de guardado)."""
+    if publish and subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).strip():
+        raise ValueError('La publicación automática exige un checkout limpio')
+    if publish and not config.get('autopublish'):
+        raise ValueError('Autopublicación desactivada en la configuración')
+    opened = gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--base', 'main', '--json', 'headRefName')
+    en_vuelo = pending_batches(opened) + checkpoints()
+    if en_vuelo:
+        print(f'::notice::{job}: la carga tiene datos en vuelo ({", ".join(en_vuelo)}); no se abre otra PR de '
+              f'datos encima. {vuelve}', flush=True)
+        return False
+    return True
 
 
 def precios_job(*, publish=False):
@@ -1618,15 +1663,8 @@ def precios_job(*, publish=False):
     if not config.get('amazon_price_refresh', {}).get('enabled'):
         print('Precios Amazon: barrido desactivado en la configuración (amazon_price_refresh.enabled)', flush=True)
         return None
-    if publish and subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True).strip():
-        raise ValueError('La publicación automática exige un checkout limpio')
-    if publish and not config.get('autopublish'):
-        raise ValueError('Autopublicación desactivada en la configuración')
-    opened = gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--base', 'main', '--json', 'headRefName')
-    en_vuelo = pending_batches(opened) + checkpoints()
-    if en_vuelo:
-        print(f'::notice::Precios Amazon: la carga tiene datos en vuelo ({", ".join(en_vuelo)}); no se abre otra PR de '
-              'datos encima. El barrido vuelve mañana (o lo hace la carga de respaldo si pasa un día).', flush=True)
+    if not puede_publicar_aparte('Precios Amazon', config, publish=publish,
+                                 vuelve='El barrido vuelve mañana (o lo hace la carga de respaldo si pasa un día).'):
         return None
     if not publish:
         print(f'Precios Amazon (ensayo): se barrería con reserva de {RESERVA_PUBLICAR // 60} min para publicar; '
@@ -1648,10 +1686,40 @@ def precios_job(*, publish=False):
                     changed=True, checkpoint=saved)
 
 
-def main(publish, precios=False):
+def autores_job(*, publish=False):
+    """Job Autores pendientes (reading-authors-sync.yml): fichas de autor (Wikidata, fotos, webs) y de sello con
+    presupuesto propio, de día. La carga solo les garantiza AUTORES_MINIMO y SELLOS_MINIMO por noche: con ~30 s por
+    autor (Wikidata, Commons y Wikipedia en serie), el 18/12 quedaban 2.522 autores sin buscar, meses al ritmo de la noche.
+
+    Mismo camino de publicación que la carga y el barrido de precios (punto de guardado, `assemble`, PR de datos con la
+    identidad del bot) y el mismo grupo de concurrencia, así que nunca escriben a la vez. Una fase que falla se deshace
+    sola (fichas_de_autor_y_sello) y se avisa con `degrade`; lo de la otra se publica."""
+    config = read_json(ROOT / 'data/reading-intake-config.json')
+    if not puede_publicar_aparte('Autores pendientes', config, publish=publish, vuelve='Los autores vuelven mañana.'):
+        return None
+    if not publish:
+        print(f'Autores pendientes (ensayo): se buscaría hasta {RESERVA_PUBLICAR // 60} min antes del límite del job', flush=True)
+        return None
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    caidas = fichas_de_autor_y_sello()
+    for fase, exc in caidas:
+        degrade(fase, exc, 'lo de la otra fase se publica')
+    if git_estado.foto(ROOT, *SOURCE_PATHS) == antes:
+        print('Autores pendientes: nada cambió; no hay PR', flush=True)
+        return None
+    day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
+    saved = save_checkpoint(day)
+    follow_main()
+    return assemble({'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': AUTORES_FUENTE}},
+                    changed=True, checkpoint=saved)
+
+
+def main(publish, precios=False, autores=False):
     try:
         if precios:
             precios_job(publish=publish)
+        elif autores:
+            autores_job(publish=publish)
         else:
             refresh(publish=publish)
     except publisher.publication.StaleMerge as exc:
@@ -1688,5 +1756,7 @@ if __name__ == '__main__':
     parser.add_argument('--publish', action='store_true')
     parser.add_argument('--precios', action='store_true',
                         help='solo el barrido de precios y portadas de Amazon (job Precios Amazon, reading-prices-sync.yml)')
+    parser.add_argument('--autores', action='store_true',
+                        help='solo las fichas de autor y sello pendientes (job Autores pendientes, reading-authors-sync.yml)')
     args = parser.parse_args()
-    main(args.publish, precios=args.precios)
+    main(args.publish, precios=args.precios, autores=args.autores)
