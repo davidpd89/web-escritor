@@ -48,7 +48,7 @@ try {
     await next.click();
     await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '2');
     const second = await visible(page);
-    assert.equal(second.length, 24);
+    assert.equal(second.length, PAGE_SIZE, `la segunda página trae ${PAGE_SIZE} libros`);
     assert.ok(second.every(b => !first.some(f => f.id === b.id)), 'la página 2 no repite libros');
     assert.ok(second[0].published >= first.at(-1).published, 'la página 2 sigue después de la 1');
     assert.match(page.url(), /pagina=2/);
