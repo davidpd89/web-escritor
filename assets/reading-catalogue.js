@@ -990,6 +990,10 @@ const readingOffers = (() => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
 
         if (event.target.closest?.('[data-catalogue-jump]')) return;
+        // El aviso de carga cambia el recuento y desplaza la fila de pestañas entre pointerdown y click:
+        // el click caía en la cabecera y el primer toque en «Próximos» se perdía (19/12). La pestaña se elige ya aquí.
+        const tab = event.type === 'pointerdown' && event.button === 0 && !(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) ? event.target.closest?.('a[data-catalogue-view]') : null;
+        if (tab && tab.getAttribute('aria-current') !== 'true') location.hash = new URL(tab.href, location.href).hash;
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();
