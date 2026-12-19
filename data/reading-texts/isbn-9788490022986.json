@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en W. a. Mozart: obra completa I, de Fernando Perez Carceles, y en recorrer su obra completa con calma. No encaja con quien busca una biografía breve o una introducción ligera, porque tiene 570 páginas.",
+      "texto": "W. a. Mozart: obra completa I encaja con lectores interesados en profundizar en la figura y la producción artística del compositor. Sus 570 páginas y su concentración en un único referente cultural lo alejan de las introducciones breves y de las panorámicas generales sobre distintas figuras artísticas.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, que hace más manejable un volumen de 570 páginas para la lectura continuada en casa. Esa extensión invita a leerlo por entregas y a consultarlo, más que a llevarlo siempre encima.",
+      "texto": "W. a. Mozart: obra completa I se presenta en tapa blanda, con 570 páginas en castellano. Por su extensión, es un volumen más apropiado para la lectura reposada y la consulta en casa que para llevarlo a diario en desplazamientos cortos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "W. a. Mozart: obra completa I comparte con 10 lecciones en mi vida: Lo que de verdad importa la atención a una figura individual dentro del ámbito cultural. Fernando Perez Carceles presenta un volumen dedicado a la obra de Mozart, mientras que el título de Kent Nagano e Inge Kloepfer adopta una perspectiva personal centrada en las enseñanzas vitales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "55f7cbef08c940f0",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

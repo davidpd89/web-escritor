@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un Hijo Americano, de Marco Rubio, encaja con quien busca biografías y memorias vinculadas a poder y política, con 372 páginas de recorrido personal. No encaja si se busca ficción o un libro de ocio ligero.",
+      "texto": "Encaja con quien busque biografías y memorias de Marco Rubio en una lectura extensa, de 372 páginas, y con interés por la política. Un Hijo Americano es una edición en castellano de Penguin Publishing Group publicada en 2013, así que sirve para conocer esa etapa y no una posterior. Esa fecha es clave para decidir si se busca su recorrido hasta entonces o una mirada más reciente. No encaja con quien prefiera ficción, una biografía breve o una lectura ajena a la vida pública.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "titulo",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un Hijo Americano, de Marco Rubio, está en Tapa blanda y en Kindle, con 372 páginas, en edición de Penguin Publishing Group en castellano con publicación editorial de 2013-05-28. La tapa blanda sostiene las 372 páginas de biografías y memorias para lectura reposada, anotación y préstamo. El Kindle lleva el libro completo en el móvil y permite buscar nombres, fechas y pasajes.",
+      "texto": "La tapa blanda conviene a quien lea sus 372 páginas en papel y quiera prestar o guardar el ejemplar. Kindle conviene a quien lo lea en trayectos, en el móvil o en un lector, sin cargar el volumen físico. La elección depende del peso frente a la pantalla, porque no hay tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, sirve como comparación biográfica. Un Hijo Americano se diferencia porque su autor, Marco Rubio, es también la persona cuyo recorrido se cuenta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788430628537"
       ]
     }
   ],

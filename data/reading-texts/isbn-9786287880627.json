@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sin remedio / No Remedy de Antonio Caballero encaja con quien lee narrativa contemporánea con fondo de poder y política y busca una novela extensa. No encaja con quien busque un ensayo breve o una guía práctica sobre política.",
+      "texto": "Sin remedio / No Remedy encaja con lectores adultos que buscan narrativa contemporánea relacionada con el poder y la política. Sus 648 páginas plantean una lectura extensa, más adecuada para quien quiere dedicar tiempo a una novela larga. No responde a la búsqueda de una obra breve ni de una lectura centrada en contenidos infantiles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sin remedio / No Remedy está solo en Tapa blanda, con 648 páginas. Editado por Alfaguara en castellano e incluido en clásicos y narrativa contemporánea, el blando hace más llevadero un volumen largo de poder y política y permite abrirlo entero para lectura seguida.",
+      "texto": "Sin remedio / No Remedy se presenta en tapa blanda, con 648 páginas en castellano. Por su extensión, conviene tener en cuenta el volumen físico si se va a transportar durante los desplazamientos diarios. Esta edición de Alfaguara permite leer y conservar el libro en papel.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin remedio / No Remedy puede compararse con La hija de la española (Best Seller | Ficción), de Karina Sainz Borgo, por su presencia entre las lecturas narrativas relacionadas del catálogo. La diferencia comprobable está en la autoría: Antonio Caballero firma Sin remedio / No Remedy, mientras que Karina Sainz Borgo firma La hija de la española (Best Seller | Ficción). La primera se identifica además con el poder y la política.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466350426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b387e2ef5d19ecc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

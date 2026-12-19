@@ -3,29 +3,38 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está únicamente en tapa dura, de 64 páginas, resistente al uso compartido y a la lectura en voz alta. Ese acabado de Lóguez Ediciones conserva mejor las ilustraciones que suele llevar un libro de este tipo.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles curiosos por el universo que se hacen preguntas grandes, como la que plantea ¿A quién pertenece el universo?, de Anne Scheller. Con 64 páginas, es una lectura breve de divulgación para comentar en casa o en clase. No encaja con quien busca un cuento de ficción sin preguntas de fondo ni un manual extenso de astronomía.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura protege bien sus 64 páginas en lecturas repetidas y facilita compartir ¿A quién pertenece el universo? en casa o en clase. La cubierta rígida ayuda a apoyarlo, abrirlo por una parte concreta y evitar dobleces en las esquinas. Para llevarlo a diario abulta algo más, pero gana resistencia en manos infantiles.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon) y Aprende ciencia con Mon. Las estaciones (Aprende con Mon) por explicar ciencia a público infantil. La diferencia es el enfoque: aquí parte de una pregunta filosófica sobre a quién pertenece el universo, no de un tema curricular concreto.",
+      "texto": "Se relaciona con Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), de Paul Mason, por la divulgación para público infantil. Se diferencia porque este pregunta a quién pertenece el universo y el otro se centra en el cuerpo humano.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408294825",
-        "isbn-9788408295709"
+        "isbn-9788408294825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97d21f0314557a5c",
+  "fuente_hash": "5f8e579dadb4b8e5",
   "origen": "meta-web"
 }

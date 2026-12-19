@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica de no ficción sobre vínculo con animales, firmado por Laura Agustí. No encaja con quien espera manual técnico o novela de fantasía pura, porque su inclusión editorial es en biografías y tiempo libre.",
+      "texto": "Encaja con quien busca cómic de Laura Agustí sobre un gato, en 160 páginas y en la edición de Lumen de 2022. Es una lectura gráfica para quien convive con gatos o quiere regalar algo sobre ese vínculo. No encaja con quien quiere una novela solo en texto o un manual de cuidados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, en edición de Lumen, y sus 160 páginas en tapa dura aguantan bien la relectura y la conservación de ilustración. Al no existir versión Kindle ni audiolibro, no hay lectura adaptable en el móvil ni escucha.",
+      "texto": "Solo está en Tapa dura, adecuada para conservar y regalar sus 160 páginas en la edición de Lumen. Se hojea bien en casa y aguanta la relectura. Quien lea en desplazamientos cargará con el ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con El cielo en casa (MISCELANEA), de Manuel Marsol, como lectura gráfica breve. Se diferencia porque Historia de un gato: El nuevo libro de Laura Agustí es de Laura Agustí y trata de un gato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419737588"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b10b1d3ad7869551",
+  "fuente_hash": "e26fb37dfe6f909a",
   "origen": "meta-web"
 }

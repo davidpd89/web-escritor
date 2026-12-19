@@ -4,23 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan terror clásico en 256 páginas, en la edición de Editorial Edaf. Quien prefiera narrativa contemporánea o evite el terror encontrará aquí un planteamiento distinto, centrado en ese género.",
+      "texto": "Encaja con lectores de terror clásico y de narraciones breves de Edgar Allan Poe, en una edición de 256 páginas. Quien busque una novela contemporánea con una sola trama encontrará relatos de otra época y estructura.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas), también de Edgar Allan Poe y con trece relatos de terror, suspense y lo sobrenatural. Frente a esa edición especial en tapa dura, esta es en tapa blanda y suma 256 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite leer en papel una edición de 256 páginas y llevarla con facilidad. Kindle resulta práctico para consultar los relatos en el móvil o en un lector electrónico.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) por reunir relatos de Edgar Allan Poe. Se diferencia en el formato, ya que aquella se anuncia en tapa dura y esta en tapa blanda.",
+      "evidencias": [
         "autores",
-        "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -30,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b4f2a135de3f990",
+  "fuente_hash": "30fa1d8d78418e15",
   "origen": "meta-web"
 }

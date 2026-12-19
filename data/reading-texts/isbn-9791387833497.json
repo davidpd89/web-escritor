@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer Política (Clásicos), de Aristóteles, dentro de Filosofía y Política y actualidad, no una explicación actual sobre partidos o elecciones. Son 368 páginas en castellano en la edición de Arpa Editores, así que pide lectura pausada y consultas repetidas. No encaja con quien busca una novela, un resumen escolar breve o un texto ligero para leer de una sentada.",
+      "texto": "Encaja con quien busca a Aristóteles en clave filosófica y política, en una edición de Arpa Editores de 368 páginas en castellano. Sirve para lectura de estudio continuada, con tiempo para volver sobre pasajes. No encaja con quien espera comentarios sobre partidos, elecciones recientes o noticias del día.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Política (Clásicos), de Aristóteles, ocupa 368 páginas en la edición de Arpa Editores en castellano, un volumen para subrayar, poner separadores y volver a pasajes concretos sobre la mesa. En Kindle se lleva entero en el móvil o en un lector electrónico, útil para leer fuera de casa y consultar el texto sin cargar el grosor del papel. Para estudio con notas a mano conviene la Tapa blanda; para lectura continua en trayectos, el Kindle.",
+      "texto": "En tapa blanda resulta práctico para anotar márgenes durante el estudio. En Kindle se lleva con menos peso y permite localizar pasajes con rapidez.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Política. Aristóteles: 036 por autor y tema, así que la elección depende de la edición que se prefiera. Frente a Acerca del alma: 027, este título se orienta a la política y no al alma.",
+      "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788424939489",
+        "isbn-9788424939397"
       ]
     }
   ],

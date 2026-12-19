@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791370609573",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque una lectura corta de ciencia ficción en castellano, de Pilar Riveros, que se pueda terminar en una tarde. No encaja con quien quiera una novela extensa de ciencia ficción con mundo desarrollado durante muchas páginas.",
+      "texto": "Encaja con lectores adultos interesados en biografías y memorias y desarrollo personal que prefieren una lectura breve, porque Un viaje al reencuentro, de Pilar Riveros, tiene 70 páginas. Esa extensión se termina en pocos ratos y no exige seguir una historia larga. Quien busque un relato extenso o mucho detalle seguido lo encontrará corto.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 70 páginas se llevan con facilidad y se leen de una sentada. En Kindle, el mismo texto corto cabe entero en el móvil para leer en trayectos. La elección depende de si se prefiere el papel o la lectura en pantalla.",
+      "texto": "La tapa blanda es ligera para las 70 páginas de Pilar Riveros y fácil de prestar o llevar en una bolsa pequeña. En Kindle, ese mismo texto breve se lee en el móvil sin llevar el ejemplar, útil para ratos sueltos. La elección depende de si se quiere conservar y prestar el papel o leerlo en pantalla.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Aprendiendo a crecer desde la magia interior, de Carmen Roca Nadal, también vinculado al desarrollo personal. Este se diferencia por su autoría de Pilar Riveros y su extensión de 70 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399265217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9aa6a72669dec746",
+  "fuente_hash": "81eab316e00a3be9",
   "origen": "meta-web"
 }

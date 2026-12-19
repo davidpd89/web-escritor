@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788467037982",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue la historia moral de la propiedad de Antonio Escohotado en un volumen de 752 páginas. No encaja con quien busque una lectura corta o empezar sin contexto previo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Editorial Espasa es en tapa dura, pensada para un libro de 752 páginas que se consulta, se subraya y se conserva en la estantería. La cubierta rígida ayuda a que un volumen tan grueso no se deforme con el uso. Para transportarlo a diario resulta voluminoso y pide una mochila amplia.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Los enemigos del comercio I: 1, de Antonio Escohotado, por formar parte del mismo recorrido. Se diferencia porque el título lo identifica como el n.º 2 y suma 752 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788467048735",
+        "isbn-9788467029772"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3624de6f67839848",
+  "origen": "meta-web"
+}

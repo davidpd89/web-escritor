@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terrarium: El iluminador de las cavernas de Nefta Nervo encaja con lectores de ciencia ficción que quieren una novela de 238 páginas en castellano. No encaja con quien evita el género o busca poesía o guía, porque la editorial la incluye en ciencia ficción.",
+      "texto": "Terrarium: El iluminador de las cavernas, de Nefta Nervo, pertenece a la ciencia ficción y tiene 238 páginas. Por su clasificación, se orienta a lectores que buscan ficción especulativa en una novela de extensión media. No es la elección correspondiente a quien busca una novela realista o un ensayo científico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda de 238 páginas sirve para lectura lineal y préstamo; el Kindle permite llevar el texto completo en el móvil y ajustar tipografía.",
+      "texto": "Terrarium: El iluminador de las cavernas puede leerse en tapa blanda o Kindle. La edición física de Newrules tiene 238 páginas y permite conservar el volumen en papel; Kindle ofrece la alternativa digital para llevar la lectura en un dispositivo compatible. La elección depende de si se prefiere manejar un libro físico o leer en pantalla.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984, de George Orwell, y 2.350, ¡El año del contacto!, de Carlos García Barbé, permiten situar Terrarium: El iluminador de las cavernas junto a otras obras del ámbito de la ciencia ficción. La comparación es de género, no de argumento: cada título corresponde a un autor diferente. La obra de Nefta Nervo ofrece 238 páginas y una edición disponible tanto en papel como en Kindle.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "472d9335d6f4cd9e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

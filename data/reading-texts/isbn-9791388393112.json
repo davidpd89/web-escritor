@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791388393112",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores dispuestos a entrar en una obra larga, de 666 páginas, construida sobre un cuaderno y dos mitologías. No encaja con quien busca una lectura autoconclusiva y breve, porque el título lo identifica como Libro Primero de Las dos mitades de la esfera.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, en la edición de Caligrama. Sus 666 páginas hacen de él un volumen grueso para leer en casa, sin la ligereza de un Kindle ni la escucha de un audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El mundo después del mundo y con El señor del mundo, títulos que también ponen un mundo en el centro. Aquí, en cambio, el eje declarado son dos mitologías y las dos mitades de la esfera, con Jonadab como autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908642",
+        "isbn-9786319039979"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "24bb5169b0b8c000",
+  "origen": "meta-web"
+}

@@ -1,47 +1,44 @@
 {
   "id": "isbn-9788467083859",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer poesía en castellano en una edición manejable. No encaja con quien busca novela histórica o ensayo, porque Hojas de hierba (Austral Singular) de Walt Whitman está incluido por la editorial en poesía.",
+      "texto": "Hojas de hierba encaja con lectores interesados en la poesía de Walt Whitman y en la lectura pausada de textos poéticos. Sus 352 páginas ofrecen una extensión considerable para quienes buscan un volumen de poesía, frente a quienes prefieren una novela con una trama definida.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hojas de hierba (Austral Singular) de Walt Whitman solo está en Tapa dura, con 352 páginas, en edición de Austral Editorial. La tapa dura protege las 352 páginas en castellano y soporta abrir el libro por cualquier poema. No hay edición en tapa blanda ni en Kindle en los formatos disponibles.",
+      "texto": "La edición en tapa dura de Austral Editorial resulta adecuada para conservar el volumen en una biblioteca personal o entregarlo como regalo. Sus 352 páginas permiten distribuir la lectura en distintas sesiones y regresar a los poemas sin necesidad de seguir una lectura consecutiva.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diario de canadá: 6 (Eidos), de Walt Whitman, comparte autoría de Walt Whitman, pero Hojas de hierba (Austral Singular) es poesía y el otro es diario. Con (B)andadas, de David Rejas Plazas, coincide en el género de poesía y cambia de voz y de autor.",
+      "texto": "Diario de canadá: 6 (Eidos) comparte autoría con Hojas de hierba, pero presenta desde su título una propuesta vinculada al diario personal frente a la escritura poética. Por su parte, 100 poemas para matar el tiempo, de Manuel Vivanco, comparte la expresión en verso, aunque pertenece a otro autor y plantea una selección numerada de poemas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788494425288",
-        "isbn-9791388532122"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d3efe8442485260",
-  "origen": "meta-web"
+  "fuente_hash": "f72c45cae4b7db0a",
+  "origen": "chatgpt-web"
 }

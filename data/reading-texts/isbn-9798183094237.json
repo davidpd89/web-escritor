@@ -1,41 +1,43 @@
 {
   "id": "isbn-9798183094237",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Desarrollo personal y Psicología que quieran entender el papel de la voz en las relaciones humanas. No encaja con quien busca narrativa de ficción, ya que La Psicología de la Voz: En las Relaciones Humanas de Malisa Migues es un ensayo.",
+      "texto": "La Psicología de la Voz: En las Relaciones Humanas se orienta a lectores interesados en la relación entre la voz y la interacción humana. Su clasificación editorial en psicología y ensayo la distingue de una novela; tampoco responde a quien busque específicamente una guía de psiquiatría clínica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda. Con sus 206 páginas se maneja bien para subrayar y llevar en el bolso, sin necesidad de otro soporte.",
+      "texto": "La Psicología de la Voz: En las Relaciones Humanas tiene una edición en tapa blanda de 206 páginas. Es una opción física para leer y consultar pasajes sobre el tema, con una extensión intermedia. El libro está publicado en castellano por Malisa Migues.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Confía en tu mente: Abraza los matices en un mundo diseñado para que calles tu verdad por compartir el foco en la voz propia dentro del Ensayo. Frente a El algoritmo no te quiere: Intimidad humana en un mundo hiperconectado, que mira la intimidad desde lo digital, La Psicología de la Voz: En las Relaciones Humanas de Malisa Migues la aborda desde la expresión oral.",
+      "texto": "La Psicología de la Voz: En las Relaciones Humanas puede compararse con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor por su interés en aspectos de la experiencia humana. La obra de Malisa Migues se centra en la voz y las relaciones; la de Jesús C. Guillén plantea el funcionamiento del cerebro a lo largo del día.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387974145",
-        "isbn-9791388406478"
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be8777aa0a28def7",
-  "origen": "meta-web"
+  "fuente_hash": "8b8808385943d775",
+  "origen": "copilot-web"
 }

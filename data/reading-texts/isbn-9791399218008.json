@@ -4,24 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Guillermo Pérez Villalta y busca un volumen de Arte y diseño en castellano. No encaja con quien espera novela o ensayo generalista, porque Desde lo alto de una escalera consta de 232 páginas enfocadas a arte y diseño.",
+      "texto": "Encaja con quien se interesa por el arte y el diseño y quiere acercarse a Guillermo Pérez Villalta en un libro de 232 páginas. Desde lo alto de una escalera se plantea como lectura para mirar y pensar, no como novela ni como manual con ejercicios. No encaja con quien busca instrucciones paso a paso para producir obra o una biografía al uso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Desde lo alto de una escalera ofrece 232 páginas con cubierta resistente para consulta y regalo. Al ser el único formato, concentra la edición de Ediciones Atalanta, S.l. del 2026-10-14.",
+      "texto": "La tapa dura protege mejor un volumen de 232 páginas pensado para conservarse y consultarse apoyado sobre una mesa. Ese acabado ayuda si el libro se abre a menudo por distintas partes y se quiere evitar que las esquinas se doblen. Para llevarlo a diario resulta menos flexible, así que funciona mejor como ejemplar de casa o estudio.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 historias breves sobre diseño, de Cristóbal Páez, por el interés por el diseño. Se diferencia porque este título no anuncia historias breves, sino una mirada desde lo alto de una escalera.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],

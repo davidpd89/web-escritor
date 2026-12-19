@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788419688422",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Taylor Swift: Un diario swiftie (No ficción ilustrados) se dirige a lectores juveniles interesados en Taylor Swift y en publicaciones relacionadas con la música y el diseño visual. Su formato de diario temático encaja menos con quienes buscan una biografía extensa o un estudio técnico sobre composición musical.",
+      "texto": "Encaja con lectores juveniles interesados en Taylor Swift que quieren Taylor Swift: Un diario swiftie (No ficción ilustrados), de Marcos Bueno y Laia López, en 120 páginas en tapa dura de Alfaguara. No encaja con quien busque una novela con trama, una biografía extensa en solo texto o un libro infantil de cuentos para leer antes de dormir.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Taylor Swift: Un diario swiftie (No ficción ilustrados) está publicado en tapa dura, con 120 páginas en castellano. La encuadernación rígida de esta edición de Alfaguara resulta práctica para conservar el volumen, consultarlo repetidamente o entregarlo como regalo a una persona interesada en su temática.",
+      "texto": "Consta en tapa dura de Alfaguara, un formato en papel que protege las 120 páginas ilustradas al hojearlo y guardarlo. Sirve para escribir en el diario y conservarlo en la estantería, sin versión en pantalla para completarlo en el móvil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Strawberry Moon. Coloring book (Libros ilustrados) comparte a Laia López y el carácter ilustrado. Taylor Swift: Un diario swiftie (No ficción ilustrados) se diferencia porque también firma Marcos Bueno y gira en torno a Taylor Swift.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408317234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34dc8ee3b335e730",
-  "origen": "chatgpt-web"
+  "fuente_hash": "28f302b71f257f3c",
+  "origen": "meta-web"
 }

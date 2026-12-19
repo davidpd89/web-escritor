@@ -3,30 +3,41 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura. En tapa dura, sus 584 páginas ofrecen volumen resistente para conservar en estantería y para préstamo continuado.",
+      "modulo": "para_quien",
+      "texto": "Resulta apropiado para lectores dispuestos a sostener una novela extensa de misterio y ambientación contemporánea; no encaja con quien busque relatos breves o tramas sin desarrollo prolongado. Kai Meyer firma esta edición de Editorial Planeta de 584 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Disponible únicamente en tapa dura, Los libros, el niño y la noche ofrece un soporte sólido para sus 584 páginas en Editorial Planeta. Es una opción adecuada para biblioteca personal o regalo, aunque menos ligera en desplazamientos que una edición de bolsillo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La biblioteca de la niebla (Novela histórica), de Kai Meyer, comparte autoría de Kai Meyer y fondo de libros, pero este título se encuadra en misterio y narrativa contemporánea y no en novela histórica. Respecto a Baile de máscaras, de Enrique Roberto Urrutia, coincide en la estantería de misterio, con distinta autoría y enfoque.",
+      "texto": "Guarda relación directa con La biblioteca de la niebla (Novela histórica) por compartir autoría con Kai Meyer y con Día de mareas por su inscripción en la narrativa extensa. Se separa de Día de mareas al combinar el registro contemporáneo con el misterio.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408323419",
-        "isbn-9791388206290"
+        "isbn-9788433951137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "591d1bcd9e75ee64",
-  "origen": "meta-web"
+  "fuente_hash": "6ad6ecab3ce520cc",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El crimen de las tijeras, de Simón Blasco Perales, se dirige a lectores que buscan misterio combinado con fantasía y aventuras. Su clasificación reúne esos tres géneros, por lo que se aleja de las lecturas centradas exclusivamente en el realismo cotidiano.",
+      "texto": "encaja con quien busca misterio en torno a un crimen, en 192 páginas de Simón Blasco Perales, sin enfrentarse a una novela muy extensa. su extensión permite terminarlo en pocas sesiones y seguir el caso sin perder el hilo. no encaja con quien espera un libro de ocio práctico, fantasía extensa o una saga larga.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El crimen de las tijeras está disponible en tapa blanda, con 192 páginas en castellano. Esta edición de Con Pluma y Píxel permite llevar el libro en una mochila y leerlo por sesiones sin cargar con un volumen de gran extensión.",
+      "texto": "consta en tapa blanda, con 192 páginas sobre el crimen de las tijeras. es un ejemplar ligero para llevar fuera de casa, leer en trayectos y terminar en pocas sesiones sin cargar un tomo grueso. la cubierta flexible se marca antes que una rígida si se mete a diario en la mochila.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "frente a 100 historias de un Rayo centenario: 36 (Cien x 100), este título se centra en un crimen y no en historias deportivas. también se diferencia de 100 juegos divertidos - el fútbol, cuyo título apunta a juegos y fútbol.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418735479",
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67d5dc7586db882c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "11ed4bdae1de03ba",
+  "origen": "meta-web"
 }

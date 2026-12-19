@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela de Richard Coles de 312 páginas. Quien prefiera fantasía, romance o una lectura infantil encontrará aquí otro tipo de propuesta, centrada en el enigma.",
+      "texto": "Encaja con seguidores del misterio de corte clásico que buscan una novela breve de 312 páginas firmada por Richard Coles; quienes prefieran ciencia ficción, ensayo o tramas de gran extensión encontrarán otro registro. Muerte antes de vísperas: 117 se presenta como edición en castellano de Atico de los Libros.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Atico de los Libros. Con 312 páginas, ese formato resulta manejable para leer en casa o llevarlo en un bolso, sin el peso de una edición rígida.",
+      "texto": "En tapa blanda, sus 312 páginas ofrecen una lectura ligera de transportar y fácil de almacenar en estantería. No consta disponibilidad en tapa dura, Kindle ni audiolibro dentro de este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Muerte en la parroquia: 124, de Richard Coles, es la comparación más directa por autor y registro de misterio, con la diferencia de que su ficha presenta un caso distinto al de Muerte antes de vísperas: 117. Por su parte, (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, responde a otra línea de novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387592660",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08879c29b8376fbd",
-  "origen": "meta-web"
+  "fuente_hash": "0f5e778c8541d80a",
+  "origen": "gemini-web"
 }

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura de viajes que buscan una obra extensa en castellano. Sus 326 páginas ofrecen una alternativa a las lecturas breves, mientras que su temática se aleja de géneros como el romance o la ficción fantástica.",
+      "texto": "Resulta adecuado para lectores interesados en libros de viajes con un recorrido extenso, respaldado por sus 326 páginas. Quienes busquen ficción narrativa, manuales prácticos o lecturas muy breves encontrarán otro enfoque.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 326 páginas en un volumen de cubierta flexible, adecuado para llevar durante los desplazamientos. Este formato permite alternar sesiones de lectura en casa con otras fuera de ella sin la rigidez de una encuadernación en tapa dura.",
+      "texto": "La edición en tapa blanda ofrece un formato flexible para consultar y transportar sus 326 páginas en casa o en desplazamientos. En este catálogo no figura disponible en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa cerca de 33 islas: Un periplo mediterráneo. De Marettimo a Venecia., de Lucio Bellomo, por compartir el interés por los desplazamientos y los itinerarios. A diferencia de 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, su título apunta a una cartografía personal más que a un listado urbano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388015946",
+        "isbn-9791387873127",
+        "isbn-9791387873103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91590be6d10e13ba",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d96e4200507f28df",
+  "origen": "gemini-web"
 }

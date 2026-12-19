@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer la producción literaria de Franz Kafka mediante un volumen de selección. Sus 512 páginas responden mejor a quien busca una lectura extensa que a quien prefiere iniciarse con una obra breve del autor.",
+      "texto": "Encaja con quien quiere acercarse a Franz Kafka en un volumen amplio de 512 páginas. Quien busque una lectura breve y cerrada en pocas sesiones puede preferir una selección más corta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 512 páginas en castellano. La encuadernación flexible facilita el manejo de un volumen de esta extensión durante sesiones prolongadas de lectura en casa.",
+      "texto": "Lo mejor de Franz Kafka: 9 (UNIVERSO) se ofrece en tapa blanda, en la edición de Olmak Trade. Con 512 páginas, el papel facilita saltar entre textos, volver a un pasaje marcado y consultar el volumen por partes. En casa ocupa como un libro grueso de consulta; fuera, pide bolso amplio por su extensión.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con El castillo, de Franz Kafka, por lo que sirve para contrastar una recopilación amplia con una obra concreta. La diferencia está en el planteamiento: aquí el título anuncia una selección de lo mejor de Franz Kafka.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408317319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cccbac94be554116",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer los cuentos completos y las novelas de Oscar Wilde en un solo volumen de Punto de Vista Editores. Quien busque una sola novela breve o una obra actual no encajará con esta recopilación clásica.",
+      "texto": "Encaja con lectores de Oscar Wilde que quieren tener cuentos y novelas reunidos y leerlos por partes según el tiempo disponible. Sus 616 páginas lo convierten en un volumen de fondo, no en una lectura rápida para terminar en un fin de semana. Quien busque una sola novela breve encontrará aquí una recopilación amplia, útil para alternar piezas cortas y textos más largos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Punto de Vista Editores. Sus 616 páginas lo convierten en un volumen de consulta y relectura para tener en casa más que para llevar a todas partes.",
+      "texto": "Solo consta en tapa blanda, en Punto de Vista Editores, pese a reunir 616 páginas de cuentos y novelas. Conviene leerlo apoyado en una mesa o en el regazo, porque el grosor castiga el lomo si se fuerza la apertura o se lleva suelto en una mochila. A cambio, la cubierta flexible reduce peso frente a una tapa dura y permite dejarlo en casa como volumen de consulta por piezas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El retrato de Dorian Gray, este volumen reúne cuentos y novelas de Oscar Wilde en lugar de centrarse en un título. Cuentos completos comparte autor y parte del planteamiento, pero su título no anuncia novelas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467083903",
+        "isbn-9788408309543"
       ]
     }
   ],

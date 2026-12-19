@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una introducción general a la historia japonesa y desean comprender el origen de sus tradiciones y transformaciones sociales. Su amplitud cronológica responde mejor a ese interés que a la búsqueda de una guía turística o una monografía dedicada exclusivamente a los samuráis.",
+      "texto": "Encaja con quien quiere una visión general de Japón, desde sus orígenes hasta la reconstrucción de posguerra, en un solo volumen de Mikiso Hane. No encaja con quien busque solo samuráis o solo la era Meiji, porque el recorrido abarca también creencias, costumbres y vida cotidiana.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Mikiso Hane estudia la evolución de Japón desde sus orígenes hasta la reconstrucción posterior a las guerras del siglo XX. Relaciona los cambios políticos y militares con las prácticas religiosas, las costumbres y la organización social, prestando atención a la modernización durante la era Meiji.",
+      "texto": "Trata el paso de una sociedad de samuráis y señores feudales a una gran potencia, pasando por la corte imperial y la modernización de la era Meiji. Mikiso Hane no se limita a lo político y militar: incluye transformaciones sociales y la sociedad japonesa en su conjunto.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -21,19 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alianza Editorial presenta esta historia de Japón en tapa blanda, dentro de su colección El libro de bolsillo - Historia. Las 416 páginas en castellano permiten repartir el recorrido histórico por etapas y conservar el ejemplar para consultar periodos concretos.",
+      "texto": "Solo consta en tapa blanda, con 416 páginas en la edición de Alianza Editorial. En papel resulta manejable para subrayar y volver a capítulos concretos, como los de la era Meiji o las guerras del siglo XX.",
       "evidencias": [
-        "editorial",
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, también mira al pasado, pero desde una revista y no desde la historia completa de un país. 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos), de Pablo Javier Davoli, cambia Japón por Washington y por la relación de Ee.Uu. con América y el mundo.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388375002",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3b478dd036fac505",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

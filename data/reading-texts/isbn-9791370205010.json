@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere historia divulgativa sobre la guerra de Vietnam y busca un volumen de Álvaro García de Luján en castellano. No encaja con quien espera memorias en primera persona del frente o una novela bélica.",
+      "texto": "Encaja con lectores adultos interesados en la guerra de Vietnam desde un ángulo histórico, como indica Eso no estaba en mi libro de la guerra de Vietnam (Historia). No encaja con quien busca ficción bélica ni un resumen de pocas páginas, porque suma 304 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eso no estaba en mi libro de la guerra de Vietnam (Historia), de Álvaro García de Luján, consta de 304 páginas. La tapa blanda facilita la lectura seguida y el préstamo; la edición Kindle permite consultar en el móvil y ajustar el tamaño de letra.",
+      "texto": "Eso no estaba en mi libro de la guerra de Vietnam (Historia), de Álvaro García de Luján, se puede leer en tapa blanda o en Kindle. El papel, con 304 páginas, conviene para anotar al margen, marcar pasajes y hojear hacia atrás cuando aparece un nombre o una fecha. El Kindle conviene para llevarlo de viaje, ajustar el tamaño de letra y seguir en el móvil sin cargar el volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo, centrado en una revista, Eso no estaba en mi libro de la guerra de Vietnam (Historia) se ocupa de un conflicto. Comparten la mirada al pasado, pero difieren en tema y en tipo de lector.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

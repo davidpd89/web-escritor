@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las figuras históricas vinculadas a la caída de dinastías y en los acontecimientos políticos que rodean estos procesos. Su naturaleza histórica y biográfica lo diferencia de las novelas que recrean el pasado mediante personajes ficticios.",
+      "texto": "Encaja con lectores adultos de historia y biografías interesados en Rasputín y en los Románov. No encaja con quien prefiera ficción, porque Antony Beevor presenta el tema como historia en 400 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar las 400 páginas del estudio histórico y realizar consultas posteriores. Kindle permite transportar el volumen sin su peso físico, ajustar la letra y localizar nombres o términos mediante la búsqueda digital.",
+      "texto": "La tapa dura protege mejor un volumen de 400 páginas pensado para conservar o regalar. El Kindle resulta más ligero para leerlo en desplazamientos sin llevar el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La guerra civil española, de Antony Beevor, por la autoría y el interés histórico. Se diferencia de El Día D (Biblioteca Antony Beevor) en que el título pone el foco en Rasputín y en los Románov.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408105947",
+        "isbn-9788491998853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "697f7b2259a403b7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2e7ac0d48a6aef4d",
+  "origen": "meta-web"
 }

@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia las obras de Wesley y busca una guía de estudio en castellano de William Jones. No encaja con quien quiere narrativa de ficción, porque la editorial lo incluye en religión y espiritualidad y consta de 182 páginas.",
+      "texto": "William Jones ofrece una guía de estudio para las Obras de Wesley, pensada para quien quiere trabajar esas doctrinas con orden; no encaja con quien busca un devocional breve o una novela. Sus 182 páginas permiten avanzar por sesiones sin un volumen muy extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 182 páginas y edición de The Wesley Heritage Foundation, Inc. Ese formato facilita subrayar y llevar notas al margen durante el estudio.",
+      "texto": "Tapa blanda es el formato disponible y facilita anotar junto a las 182 páginas durante el estudio en grupo o en solitario; no consta edición digital entre los formatos disponibles. William Jones se lee así en papel, con el libro abierto sobre la mesa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, comparte el interés religioso, pero mira hacia la Iglesia y no funciona como guía de estudio de Wesley; 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion se orienta a la evangelizacion. William Jones se distingue por acompañar unas obras concretas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798988975045",
+        "isbn-9788413686349"
       ]
     }
   ],

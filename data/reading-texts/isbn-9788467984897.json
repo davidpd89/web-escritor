@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan de las aventuras fantásticas narradas mediante viñetas. La esclavitud forma parte del planteamiento temático anunciado en el título, un elemento que conviene considerar cuando se buscan lecturas alejadas de situaciones de sometimiento.",
+      "texto": "Está dirigido a lectores juveniles interesados en las aventuras fantásticas narradas mediante viñetas. Sus 136 páginas ofrecen una extensión contenida para quienes disfrutan del cómic, frente a quienes buscan una novela de fantasía escrita exclusivamente en prosa.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 136 páginas de narrativa gráfica en castellano. El soporte impreso permite apreciar la composición de las viñetas y conservar el ejemplar junto a otros volúmenes de la colección.",
+      "texto": "Las 136 páginas de la edición en tapa blanda permiten llevar el cómic durante desplazamientos o leerlo fuera de casa. El soporte impreso facilita recorrer las viñetas y volver a páginas anteriores durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Primer Cuchillo: 10 comparte con este cómic la participación de Jason Wordie. La diferencia está en el equipo creativo: Wes Craig firma este volumen junto a Jason Wordie, mientras que en el otro intervienen Simon Roy, Daniel Bensen y Artyom Trakhanov.",
+      "evidencias": [
+        "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417507053"
       ]
     }
   ],

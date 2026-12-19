@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399183481",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Poesía en formato breve y el título Antígona González (LAS AFUERAS) de Sara Uribe. No encaja con quien quiera novela extensa o narración lineal, porque son 112 páginas con foco poético.",
+      "texto": "Encaja con lectores adultos de poesía que quieren un volumen breve, de 112 páginas, para leer por partes y volver a textos concretos. Antígona González, de Sara Uribe, pone una figura con nombre propio en el centro desde el título, algo a tener en cuenta frente a poemarios sin personaje titular. No encaja con quien busque novela con trama continuada o una obra de teatro para representar.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,32 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 112 páginas de Las afueras. En tapa blanda se hojea y se regala mejor; en Kindle se lleva entero en el móvil para relecturas cortas.",
+      "texto": "La tapa blanda conviene para leer en papel, marcar poemas y prestar el libro; el Kindle conviene para llevar sus 112 páginas en el móvil. Si se relee a saltos, el papel facilita volver a páginas concretas. Si se lee en trayectos, el digital evita cargar otro volumen.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, ambos son Poesía, pero Antígona González (LAS AFUERAS) de Sara Uribe es un título unitario de 112 páginas y el otro es antología de cien piezas. Respecto a 12 sones para 12 poetas, comparten base poética, aunque el de Sara Uribe es voz autoral única y el otro reúne a varios autores.",
+      "texto": "Se acerca a 100 poemas para matar el tiempo por el terreno poético. Se diferencia porque aquí firma Sara Uribe y el título une un nombre clásico, Antígona González, a un apellido actual.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741",
-        "isbn-9791387753689"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e35ead9878b76ff3",
+  "fuente_hash": "cb47d20d79a13732",
   "origen": "meta-web"
 }

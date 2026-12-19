@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción en castellano y prefiere una lectura de 168 páginas. Quien busque una novela larga o un relato de otro género puede no encontrar aquí lo que espera.",
+      "texto": "Encaja con lectores adultos de ciencia ficción que buscan una novela corta y cerrada de Roma Galée, no una serie larga. Sus 168 páginas permiten leerla en pocas sesiones y probar a una autora nueva sin comprometerse con un volumen extenso. No encaja con quien prefiera realismo, ensayo o una trama desarrollada durante cientos de páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, en la edición de Grupo Editorial Círculo Rojo SL, con 168 páginas en castellano. Por extensión es fácil de llevar en una bolsa y de leer en transporte o fuera de casa. Al no constar formato digital, la lectura depende del ejemplar en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, en la edición de Grupo Editorial Círculo Rojo SL, con 168 páginas en castellano. Esa extensión sitúa El cómplice de korimaya, de Roma Galée, como una lectura de ciencia ficción que se puede terminar en pocos días. El papel resulta práctico para leer en casa y para llevarlo en la mochila sin que abulte.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1984, de George Orwell, comparte el terreno de la ciencia ficción, así que sirve como comparación para quien viene de ese título. Se diferencia en autoría y escala: Roma Galée firma una novela de 168 páginas en tapa blanda. Quien busque una obra breve y actual en catálogo encontrará aquí una opción más corta que un clásico extenso.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "titulo",
+        "afines_catalogo",
         "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],

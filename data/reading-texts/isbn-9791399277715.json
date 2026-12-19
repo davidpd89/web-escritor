@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de narrativa gráfica que buscan historias donde coinciden la fantasía y el romance. Su presentación en varios volúmenes encaja menos con quienes prefieren novelas en prosa o cómics de temática exclusivamente realista.",
+      "texto": "Pack Nieve en verano, vol. 1 y 2, de Haruka Kawachi, reúne dos volúmenes dentro del cómic y la novela gráfica. Sus 368 páginas se orientan a lectores que prefieren la narración gráfica y buscan una obra vinculada al romance y la fantasía. Quien quiera una novela convencional escrita principalmente en prosa encontrará otro tipo de lectura.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Tomodomo reúne los volúmenes 1 y 2 de Haruka Kawachi, con 368 páginas en total y en castellano. El pack permite leer ambas entregas consecutivamente sin tener que adquirirlas por separado. Como edición de narrativa gráfica en papel, permite apreciar las viñetas y su composición sin depender del tamaño de una pantalla, además de conservar ambos volúmenes juntos en la biblioteca personal.",
+      "texto": "Los dos volúmenes de Pack Nieve en verano, vol. 1 y 2 se ofrecen juntos en tapa blanda, con 368 páginas en total. El formato físico permite consultar las páginas ilustradas directamente sobre papel y conservar ambos volúmenes como conjunto. La compra corresponde al pack identificado en el título, no a un volumen individual.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack Nieve en verano, vol. 1 y 2 puede compararse con Blood Bank 2 (Distrito Manhwa) por su pertenencia a la narrativa gráfica y su relación con el romance. Haruka Kawachi reúne dos volúmenes en un pack; la obra de Silb presenta una atracción creciente entre Shell y One acompañada de amenazas. Para quien lee, la diferencia comprobable está entre un conjunto de dos entregas y una historia cuyo conflicto romántico aparece expresamente planteado.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419819994"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3afed857fbe5c349",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

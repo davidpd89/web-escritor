@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el duelo, la amistad y las posibilidades de la ficción para explorar experiencias personales. Su combinación de humor, memoria y reflexión se distancia de la fantasía centrada en aventuras y enfrentamientos épicos.",
+      "texto": "Encaja con lectores adultos que buscan una novela sobre el duelo y el intento de conservar a un amigo muerto. Quien prefiera una fantasía de aventuras sin autoficción, humor ni reflexión puede encontrar menos afinidad en esta propuesta de Javier Puebla.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una novela híbrida entre autoficción y fantasía que convierte la recuperación de un amigo fallecido en una cuestión literaria. El conflicto nace de la resistencia a aceptar la pérdida y de las posibilidades imaginativas de la escritura frente a la muerte.",
+      "texto": "Propone una lectura que combina fantasía, autoficción, humor, memoria y reflexión en torno a una teoría para traer de vuelta a un amigo muerto. El centro no es una trama de acción, sino recordar, interrogar, inventar y escribir a quien se ha marchado.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 208 páginas, una extensión manejable para distribuir la lectura en varias sesiones. Su encuadernación flexible facilita el transporte y permite alternar la lectura con momentos de reflexión sobre los temas planteados.",
+      "texto": "Está disponible en tapa blanda, un formato manejable para sus 208 páginas y para leerlo en desplazamientos. Al no figurar otra opción entre los formatos disponibles, la elección se reduce a ese ejemplar en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con A donde te lleve el tiempo / Wherever Time Takes You, de Ana Lilia Cepeda, porque ambos títulos remiten al tiempo como eje. Se diferencia de 3 en números arábigos, de Jose Gamia Sunday, en que Las carpetas del tiempo: 100 se presenta como novela de Javier Puebla sobre duelo, memoria y autoficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370670504",
+        "isbn-9786073862240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "304ffdda346f1cc3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d2bd4035eb3efc90",
+  "origen": "meta-web"
 }

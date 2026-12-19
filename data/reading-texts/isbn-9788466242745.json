@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788466242745",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien sigue la colección de criminología centrada en asesinos en serie. Con 224 páginas en tapa dura, es lectura de divulgación. No es para quien busca novela negra o manual jurídico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa dura. Las 224 páginas lo hacen consistente en mano y duradero en estantería. No hay versión en tapa blanda ni en Kindle según los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se empareja con Crímenes sin Resolver: 2 (Criminología), del mismo Alberto Jiménez García y misma editorial Libsa. Frente a ese título que repasa casos sin cerrar, Asesinos en Serie: 1 (Criminología) perfila autores según su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466243278"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "bcd02fa660e9793a",
+  "origen": "meta-web"
+}

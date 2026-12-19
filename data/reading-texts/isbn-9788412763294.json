@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Appius y Virginia, de Gertrude Eileen Trevelyan, se sitúa en el ámbito de la narrativa contemporánea y se dirige a lectores interesados en obras literarias de esa orientación. Su clasificación también lo relaciona con el cómic y la novela gráfica, aunque encaja menos con quienes buscan específicamente un manual práctico o una guía de consulta.",
+      "texto": "Encaja con quien lee narrativa contemporánea adulta y quiere Appius y Virginia, de Gertrude Eileen Trevelyan, en una edición de Editorial Tránsito de 292 páginas. No encaja igual con quien busque cómic, poesía, lectura infantil o una novela juvenil breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Appius y Virginia se publica en tapa blanda, con 292 páginas en castellano. La edición de Editorial Tránsito ofrece un volumen físico manejable para leer de forma continuada, transportar o conservar junto a otras obras narrativas.",
+      "texto": "Appius y Virginia, de Gertrude Eileen Trevelyan, consta solo en tapa blanda de Editorial Tránsito, en castellano y con 292 páginas de narrativa contemporánea. El papel cabe en una bolsa para leer fuera de casa y permite marcar el punto con un papel, pero no hay Kindle ni audiolibro para seguir en el móvil o escuchando en un trayecto.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, como otra opción narrativa del catálogo. Se diferencia en la autoría, porque Appius y Virginia es de Gertrude Eileen Trevelyan.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afdf8c67b15eb6b7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6c09525a638ec5ca",
+  "origen": "meta-web"
 }

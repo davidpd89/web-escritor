@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía romántica con conflictos entre los sentimientos personales y las obligaciones colectivas. Se aleja del romance realista al incorporar profecías, poderes antiguos y amenazas que afectan al conjunto de una sociedad.",
+      "texto": "Encaja con lectores juveniles que buscan fantasía romántica con profecías, conflictos colectivos y decisiones sentimentales difíciles. Se aleja del romance realista y de las aventuras en las que las relaciones amorosas tienen un papel secundario.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es la segunda entrega de una saga de fantasía romántica en la que las decisiones sentimentales tienen consecuencias colectivas. La construcción del universo fantástico se combina con conflictos de lealtad, alianzas cambiantes y una profecía que enfrenta los deseos de los protagonistas con sus responsabilidades.",
+      "texto": "Es la segunda entrega de una saga de fantasía romántica en la que los compromisos afectivos entran en conflicto con las obligaciones hacia una comunidad. La aventura combina amenazas sobrenaturales, cambios de alianzas y decisiones cuyas consecuencias trascienden a los protagonistas.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,16 +20,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 512 páginas y ofrece una encuadernación rígida para conservar el volumen como parte de la saga. Este formato resulta especialmente adecuado para mantener una colección física y consultar de nuevo los acontecimientos de la historia durante la lectura de la serie.",
+      "texto": "La edición en tapa dura contiene 512 páginas y está orientada al lector que prefiere conservar la saga en formato físico. La cubierta rígida protege el volumen durante las sucesivas lecturas y también permite incorporarlo a una colección o destinarlo a regalo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una canción para invocar una tempestad: 1 comparte autora con esta novela y su título lo identifica como el n.º 1. La segunda entrega amplía el universo narrativo de Julia Dippel e introduce nuevas amenazas y conflictos entre los sentimientos y las obligaciones colectivas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410399297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdd32af69e3a8fb7",
+  "fuente_hash": "2289c3fcce1f4e33",
   "origen": "chatgpt-web"
 }

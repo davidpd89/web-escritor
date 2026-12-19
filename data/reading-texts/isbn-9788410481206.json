@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la literatura clásica y en ampliar su conocimiento de la narrativa de Jane Austen. Sus 448 páginas corresponden a una lectura extensa, alejada de lo que busca quien prefiere relatos breves o narrativa de pocas páginas.",
+      "texto": "Mansfield Park (Clásicos), de Jane Austen, encaja con lectores adultos que quieren una novela suya de 448 páginas en tapa blanda. Pide varias sesiones y no funciona como lectura breve de una tarde ni como estuche con varios títulos. Quien busque tapa dura para coleccionar o formato digital para el móvil no lo encontrará en los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libros de Seda publica esta obra en tapa blanda con una extensión de 448 páginas. La edición física permite repartir la lectura en varias sesiones, utilizar un marcapáginas y conservar el ejemplar junto a otros clásicos de la biblioteca personal.",
+      "texto": "La edición de Libros de Seda es en tapa blanda para Mansfield Park (Clásicos), de Jane Austen. Con 448 páginas, la cubierta flexible reduce peso frente a una tapa dura y facilita llevarlo o leerlo apoyado sin rigidez. A cambio, el lomo y las esquinas se marcan antes si se presta, se relee o se mete a diario en la mochila.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La abadía de Northanger (Austral Singular) y Persuasión (Clásicos románticos) comparten autoría con Mansfield Park (Clásicos). Las tres obras permiten recorrer la narrativa de Jane Austen mediante títulos independientes, con una orientación romántica expresamente identificada en la colección de Persuasión (Clásicos románticos).",
+      "texto": "Se compara con Emma, también de Jane Austen, porque compartir autora permite encadenar otra novela suya sin cambiar de escritora. Mansfield Park (Clásicos) se diferencia en esta edición por la tapa blanda de Libros de Seda y sus 448 páginas. Emma aparece como título independiente en el catálogo, mientras que aquí la elección se apoya en un formato flexible y transportable.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408293910",
-        "isbn-9791370310288"
+        "isbn-9791399290813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7628a1956517d5f3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

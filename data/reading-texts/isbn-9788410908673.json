@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca narrativa juvenil contemporánea con 132 páginas de lectura breve. Encaja con lectores de novela juvenil sobre infancia y revolución; no encaja con quien busque infantil ilustrado o ensayo.",
+      "texto": "Encaja con lectores juveniles que buscan narrativa contemporánea de extensión breve. Con 132 páginas, resulta menos adecuada para quienes prefieren novelas extensas o ensayos especializados.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "autores"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Editorial Letra Minúscula en castellano tiene 132 páginas, manejable para leer en papel, subrayar y prestar entre lectores de narrativa juvenil. En Kindle se lleva entero en el móvil y ocupa poco, útil para leer fuera de casa o en trayectos sin añadir peso. Ambos recogen el mismo texto de Un mundo ciego: La revolución de los niños, de Alberto Gussmann, publicado el 2026-11-10.",
+      "texto": "En tapa blanda, la edición de Editorial Letra Minúscula reúne 132 páginas para leer en papel o prestar. En Kindle, el libro se lleva en un lector digital o en el móvil sin sumar peso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion",
-        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, Un mundo ciego: La revolución de los niños comparte el enfoque de lectura juvenil pero cambia la autoría a Alberto Gussmann. Con 132 páginas, se plantea como una alternativa breve dentro de ese mismo terreno de ficción.",
+      "evidencias": [
         "titulo",
         "autores",
-        "fecha_publicacion",
-        "formato_edicion"
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c0fb06b28f8c71f5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

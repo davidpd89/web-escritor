@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía romántica con intrigas palaciegas, poderes sobrenaturales y conflictos de identidad. La amenaza de asesinato, las lealtades enfrentadas y el peligro de una infiltración lo alejan de las historias sentimentales centradas exclusivamente en las relaciones de pareja.",
+      "texto": "Encaja con lectores juveniles de fantasía y romance con infiltración en una corte y una protagonista entrenada para suplantar a la princesa. No encaja con quien busque una lectura breve, porque el estuche suma 2112 páginas.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La saga combina fantasía de corte, romance y suplantación de identidad. La capacidad de transformación de Lira convierte la magia en una herramienta para acceder al poder, mientras que su relación con el capitán Kirian complica la misión. El conflicto enfrenta las obligaciones adquiridas con los deseos personales.",
+      "texto": "La lectura sigue a Lira, entrenada por los Cuervos para cambiar de aspecto y ocupar el lugar de la heredera. En la corte debe tratar con el capitán Kirian mientras salen a la luz secretos vinculados a la identidad que ha asumido.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche reúne la saga Gaueko en tapa blanda, con una extensión total de 2112 páginas. Esta presentación permite conservar los volúmenes juntos y disponer de la saga en una misma adquisición, tanto para lectura continuada como para regalo.",
+      "texto": "Está disponible en tapa blanda como estuche de la saga Gaueko, con 2112 páginas. En papel permite conservar la saga reunida, aunque su extensión lo hace menos práctico para llevar a diario.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El secreto de Destructor (Crónicas de Lilium 3), de Paula Gallego, por compartir autoría y criaturas mágicas. Imperio de luz y silencio, también de Paula Gallego, es otra opción de la autora frente a esta saga centrada en Lira y Kirian.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419868992",
+        "isbn-9789689758464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80f0c3337bf44aa0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

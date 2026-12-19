@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en poder y política y en la trayectoria de Roberto Ampuero. No encaja con quien busca ficción policial, aunque el autor también tenga títulos de ese ámbito.",
+      "texto": "Adecuada para lectores interesados en biografías, memorias y política con el recorrido de 456 páginas de Roberto Ampuero. Quien busque ficción pura o un repaso rápido sin desarrollo extenso encontrará menos sintonía con Entre la pluma y la política / Between the Pen and Politics.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre la pluma y la política / Between the Pen and Politics solo aparece en tapa blanda en esta ficha, con 456 páginas, en edición de Penguin Random House Grupo Editorial. Ese formato aligera el volumen, facilita llevarlo en mochila y leerlo seguido, sin el coste añadido de la tapa dura.",
+      "texto": "Solo figura en tapa blanda, con 456 páginas editadas por Penguin Random House Grupo Editorial en castellano. Ese formato prioriza la lectura en papel frente a opciones como Kindle o audiolibro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con ¿Quién mató a Cristián Kustermann?: 1 (Best Seller | Ficción), de Roberto Ampuero, comparte autoría pero cambia el registro hacia la ficción. Frente a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, mantiene el foco en la vida pública desde la perspectiva de Roberto Ampuero.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466349796",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70547ec5c3cf55a9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan un ensayo breve sobre el odio desde la mirada de Biografías y memorias. Desde el odio: 09 (Maestrale), de Luisgé Martín, con 200 páginas, no encaja con quien espera una novela de terror o un manual técnico extenso.",
+      "texto": "Memorias y ensayo convergen en Desde el odio: 09 (Maestrale), de Luisgé Martín, pensada para lectores atraídos por el testimonio personal y la reflexión; sobrará para quien espere entretenimiento ligero o trama de ficción. Son 200 páginas de extensión contenida.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,21 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desde el odio: 09 (Maestrale), de Luisgé Martín, solo está en Tapa blanda en la edición de Altamarea Ediciones en castellano. Son 200 páginas publicadas el 2026-09-23, un volumen ligero que se lee en dos tardes y se guarda sin ocupar mucho. Al ser tapa blanda, resulta práctico para subrayar y llevar en mochila.",
+      "texto": "Tapa blanda es el formato disponible de Desde el odio: 09 (Maestrale), editado por Altamarea Ediciones. Con 200 páginas, se lee en pocas sesiones y cabe sin esfuerzo en un bolso o abrigo. Carece de versión digital o audiolibro en esta ficha.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conciencia de clase: Historias de las comisiones obreras (vol. 2): 830 (Mayor) reúne a Luisgé Martín entre otras firmas, aunque adopta un marco colectivo e histórico distinto al texto individual. Frente a Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), varía la autoría y el tono íntimo.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413522265",
+        "isbn-9788410415836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1fa5aff2b48d7014",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

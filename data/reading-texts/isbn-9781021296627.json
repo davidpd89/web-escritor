@@ -1,29 +1,40 @@
 {
   "id": "isbn-9781021296627",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que buscan formularios relacionados con el enjuiciamiento civil y sus distintas vías procesales. Encaja con el estudio de la jurisdicción voluntaria, las instancias y los recursos judiciales, pero no con quien busque una narración histórica o una explicación general de las leyes.",
+      "texto": "Encaja con lectores que necesitan formularios arreglados a la ley de enjuiciamiento civil, incluidos jurisdicción voluntaria y casación. No encaja con quien busca teoría jurídica sin modelos de escritos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 112 páginas en tapa blanda forman un volumen físico de extensión reducida para localizar y revisar formularios durante una consulta. La edición de Legare Street Press está publicada en castellano y permite trabajar directamente sobre el papel con los distintos procedimientos que anuncia el título.",
+      "texto": "La tapa blanda reúne 112 páginas de formularios arreglados a la ley de enjuiciamiento civil, de Santos Hidalgo y Baldomero Blanco. En papel se localiza un formulario de jurisdicción voluntaria, segunda instancia o casación y se tiene a la vista mientras se redacta. Su brevedad también permite llevarlo junto a otros documentos de trabajo.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "titulo"
+        "numero_paginas",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Actas de derecho industrial y derecho de autor porque ambos son materiales jurídicos de consulta. Se diferencia porque este ofrece formularios de enjuiciamiento civil y aquel se centra en derecho industrial y de autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388286506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7db1b2687f3fcba0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bbc19c0c3fee89bd",
+  "origen": "meta-web"
 }

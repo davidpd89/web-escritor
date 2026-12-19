@@ -1,42 +1,51 @@
 {
   "id": "isbn-9791387639617",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en poder, política y revolución, con Antonio Gómez Villar y Ernesto Laclau como autores. Quien busque ficción o historia narrada por épocas encontrará un planteamiento de reflexión en 234 páginas.",
+      "texto": "Está dirigido a lectores interesados en la filosofía política, las relaciones de poder y el concepto de revolución. Su orientación reflexiva y universitaria encaja con quienes buscan examinar ideas políticas, antes que con quienes prefieren una narración de acontecimientos históricos.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La revolución contemporánea constituye el asunto central de estas reflexiones de Antonio Gómez Villar y Ernesto Laclau. El libro se sitúa en el terreno del pensamiento político, con el poder y la revolución como cuestiones de estudio desde una perspectiva universitaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, práctica para subrayar y releer un texto de 234 páginas de la Serie General Universitaria. Nuevas reflexiones sobre la revolución de nuestro tiempo (Serie General Universitaria) figura aquí sin alternativa en tapa dura o digital.",
+      "texto": "Bellaterra Edicions publica el volumen en tapa blanda, con 234 páginas en castellano. El soporte físico permite subrayar argumentos, incorporar anotaciones al margen y volver a determinados pasajes durante una lectura de estudio o consulta.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ernesto Laclau y Chantal Mouffe: Populismo y Hegemonía: 301608 (Pensamiento Político Posfundacional), de Antonio Gómez Villar, comparte autor y referencia a Ernesto Laclau, pero se centra en populismo y hegemonía. ¿Qué hacemos con la clase media? (Ensayo), de Antonio Gómez Villar, plantea otra pregunta social concreta frente a la revolución de nuestro tiempo.",
+      "texto": "Ernesto Laclau y Chantal Mouffe: Populismo y Hegemonía: 301608 (Pensamiento Político Posfundacional) comparte con este volumen la autoría de Antonio Gómez Villar y el interés por el pensamiento político. Mientras que aquel aborda el populismo y la hegemonía, este libro centra sus reflexiones en la revolución contemporánea. Ambos permiten aproximarse a cuestiones políticas desde perspectivas conceptuales diferentes.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418525056",
-        "isbn-9788483813133"
+        "isbn-9788418525056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e556d2bf0429544",
-  "origen": "meta-web"
+  "fuente_hash": "2a514de8056ce3ff",
+  "origen": "chatgpt-web"
 }

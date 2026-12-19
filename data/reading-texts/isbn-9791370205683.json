@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en episodios de codicia y corrupción ligados al palacete vasco de París, narrados por Pedro Chacón y Carlos Olazabal. No es para quien busca ficción sobre París o una guía de patrimonio arquitectónico.",
+      "texto": "Encaja con lectores adultos atraídos por una historia de codicia y corrupción ligada a un palacete, como anuncia El palacete vasco de París; una historia de codicia y corrupción. No encaja con quien busca ficción breve, porque alcanza 360 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El palacete vasco de París; una historia de codicia y corrupción circula en tapa blanda y suma 360 páginas. Ese formato sostiene bien una lectura de investigación con capítulos extensos y resulta manejable para anotar.",
+      "texto": "El palacete vasco de París; una historia de codicia y corrupción, de Pedro Chacón y Carlos Olazabal, viene solo en tapa blanda. Sus 360 páginas se manejan mejor apoyadas en casa que llevadas a diario, aunque la cubierta flexible ayuda a abrirlo y a marcar dónde se dejó la lectura. Sin edición digital, no hay opción de seguirlo en el móvil ni de ajustar la letra.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se diferencia de Adolfo Suárez: La opción más difícil (Biografías), centrado en una persona, porque El palacete vasco de París; una historia de codicia y corrupción parte de un lugar y de un caso de corrupción. Ambos miran al pasado reciente desde ángulos distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "504e1304188b1fae",
+  "fuente_hash": "ca23a1a474195eb0",
   "origen": "meta-web"
 }

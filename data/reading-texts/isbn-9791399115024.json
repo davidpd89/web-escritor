@@ -4,32 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Historia centrada en El siglo XIV en la península ibérica: Caballeros, damas y hombre de armas tomo I: 1300-1340, de Bonifacio de Esteban, José da. No encaja con quien espera novela o relato de ficción sobre caballeros, porque la obra se presenta como estudio histórico.",
+      "texto": "Se ajusta a lectores adultos interesados en la historia medieval de la península ibérica y en sus grupos sociales. Quienes prefieran relatos breves o divulgación superficial pueden sentir el peso de sus 432 páginas. Está firmado por Bonifacio de Esteban y José da.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el siglo XIV en la península ibérica entre 1300 y 1340 a través de las figuras de caballeros, damas y hombre de armas. El enfoque es el del primer tomo de una serie histórica, centrado en ese tramo cronológico.",
+      "texto": "Examina el siglo XIV en la península ibérica a través de caballeros, damas y hombres de armas entre 1300 y 1340. El título lo identifica como el tomo I de la obra, editado por Tercios Viejos Editorial. Su amplitud favorece una consulta detallada del periodo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 432 páginas se llevan con facilidad en mochila y permiten subrayado y notas al margen. Al ser el único formato disponible, es el que sirve tanto para consulta como para lectura seguida.",
+      "texto": "La edición en tapa blanda reúne 432 páginas en castellano con vocación de lectura continuada. Aguanta bien el manejo frecuente en escritorio o estantería, sin ofrecer aquí formato digital ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos), de Pablo Javier Davoli: 'quo vadis', Washington: Ee.Uu., este volumen acota el tramo medieval entre 1300 y 1340. Con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral: 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral. comparte el interés por el pasado, aunque con distinto periodo y autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388375002",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "780c94e743a44723",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

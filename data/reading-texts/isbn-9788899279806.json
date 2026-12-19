@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en castellano una lectura de 96 páginas ambientada en Madrid, de Blanca Cortázar, con etiqueta de Aventuras. Encaja con lector juvenil interesado en narrativa juvenil; no encaja con quien espere novela extensa para adultos.",
+      "texto": "Encaja con lectores juveniles que buscan una aventura breve situada en Madrid y pensada para la escuela, también para quien practica castellano con apoyo de audio descargable. Tiene 96 páginas y firma de Blanca Cortázar; quien quiera una novela extensa, con muchos capítulos y una trama larga, encontrará una lectura corta y escolar.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 96 páginas en tapa blanda, resulta manejable para llevar a clase y guardar junto al material de Liberty.",
+      "texto": "Solo consta en tapa blanda, en la edición de Liberty en castellano, y el título anuncia archivo de audio para descargar. Sus 96 páginas lo hacen ligero para la mochila y para trabajar en clase en papel, mientras el audio permite escuchar la aventura de Madrid sin depender solo de la lectura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "idioma",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ahora llega el silencio por dirigirse también a lectores juveniles. Frente a Acero y magia 1 - El aprendiz de Argéntea, cuyo título anuncia magia, este sitúa la aventura en Madrid y se presenta para la escuela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387517175",
+        "isbn-9788417922283"
       ]
     }
   ],

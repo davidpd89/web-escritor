@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere revisar su relación con el dinero a través de una fábula de príncipes, reyes y monedas, con la historia de un príncipe que busca la Isla del Buen Dinero. No encaja con quien busca un manual de finanzas con cifras y productos, porque el libro plantea el sufrimiento ligado a lo que se espera que el dinero resuelva.",
+      "texto": "Encaja con adultos que desean examinar cómo sus preocupaciones económicas afectan a su autoestima y a sus relaciones personales. Fernando Trías de Bes utiliza una fábula para abordar cuestiones como la necesidad de aceptación, el miedo al futuro y la culpa, en lugar de ofrecer un manual técnico de inversión o contabilidad.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -14,16 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, con 120 páginas, queda bien como regalo y aguanta la relectura de una fábula corta. En Kindle se lleva entero en el móvil para leerla de una sentada sin cargar el volumen.",
+      "texto": "La tapa dura ofrece una presentación rígida para regalar o conservar una fábula de 120 páginas que permite volver sobre sus reflexiones acerca del dinero. La edición Kindle facilita la lectura en dispositivos compatibles, con la posibilidad de ajustar el tamaño de letra y recuperar pasajes mediante marcadores digitales.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y temática de desarrollo personal con La buena suerte (edición ilustrada): Claves de la prosperidad, escrita también por Fernando Trías de Bes junto a Álex Rovira. La diferencia está en el asunto central: la prosperidad frente a la influencia emocional del dinero sobre la autoestima y los vínculos personales. La edición de La buena suerte incorpora además ilustraciones.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408328810",
+        "isbn-9788408222422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e3aeae1ffab9742b",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

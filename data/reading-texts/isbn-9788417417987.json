@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan narrativa contemporánea en una extensión contenida. Sus 160 páginas se ajustan menos a las preferencias de lectores que desean dedicar varias semanas a una obra extensa.",
+      "texto": "Todo aquello que ya estaba se orienta a lectores adultos que buscan narrativa contemporánea en una extensión contenida. Lucrecia Masson Córdoba firma una obra de 160 páginas, por lo que encaja con quien prefiere libros breves frente a novelas extensas. No es una elección basada en la búsqueda de fantasía o aventuras, géneros ajenos a su clasificación editorial.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 160 páginas que resulta manejable para llevar fuera de casa. Kindle permite prescindir del ejemplar físico y adaptar el tamaño de la letra a las preferencias del lector.",
+      "texto": "Las 160 páginas de Todo aquello que ya estaba pueden leerse en tapa blanda o Kindle. La edición física de Caballo de Troya permite conservar el volumen en papel o regalarlo, mientras que Kindle facilita llevarlo en un dispositivo de lectura o en el móvil. Ambas opciones corresponden a la obra de Lucrecia Masson Córdoba.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo aquello que ya estaba puede ponerse junto a (A)típicas por su presencia en un mismo entorno de narrativa contemporánea. La diferencia comprobable está en la autoría: Lucrecia Masson Córdoba firma el primero, mientras que Laura Távora de la Riva y Paula Domínguez Domínguez firman el segundo. El primero tiene 160 páginas y permite elegir entre papel y Kindle.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "112a3531f82b11b0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d045118ebbdeb65",
+  "origen": "copilot-web"
 }

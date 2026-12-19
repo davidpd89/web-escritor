@@ -3,32 +3,40 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 256 páginas en edición de Bruguera. El formato en papel permite consultar rápido y tenerlo a mano en casa o en la mochila.",
+      "modulo": "para_quien",
+      "texto": "Este libro es tu plan B: Manual de supervivencia para situaciones extremas, firmado por Paula Pozanco, responde a quienes buscan pautas prácticas y consultas rápidas sobre emergencias. No resulta adecuado para quien espere una novela con arco dramático o un tratado académico especializado.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La única opción disponible es la tapa blanda de 256 páginas, un formato manejable para guardar en una mochila o estantería de consulta. Quien prefiera lectura en pantalla o audio no encontrará aquí esas alternativas.",
+      "evidencias": [
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compañía botánica: La guía definitiva de la jardinería urbana comparte el carácter de guía práctica de tiempo libre, pero centrada en jardinería urbana en lugar de supervivencia. Copa Mundial de la FIFA 2026: La guía oficial (Lo más visto), de Jesús Cañadas también es guía de referencia, aunque orientada a evento deportivo y no a situaciones extremas como Paula Pozanco.",
+      "texto": "Comparado con Compañía botánica: La guía definitiva de la jardinería urbana, de Cecilia Bernard, Meena Ferrea, comparte el carácter de consulta aplicada, pero cambia el foco de las emergencias al cultivo doméstico. Frente a Clave para identificar anfibios, de Ion Garin Barrio, Iñaki Romero Iraola, Iñaki Sanz Azkue, se aleja del reconocimiento de especies para centrarse en protocolos de supervivencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417338886",
-        "isbn-9791387973117"
+        "isbn-9788410192416",
+        "isbn-9788417338886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "987909ab49b9c551",
-  "origen": "meta-web"
+  "fuente_hash": "cd06dd756499b7fe",
+  "origen": "gemini-web"
 }

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere relatos breves de 128 páginas con historias médicas en Nueva York. No encaja con quien busca romance o novela larga continuada, porque Un pájaro bajo la cama: Historias médicas en Nueva York (NARRATIVA) se encuadra en narrativa contemporánea y consta de 128 páginas.",
+      "texto": "Un pájaro bajo la cama: Historias médicas en Nueva York (NARRATIVA) se orienta a lectores adultos interesados en relatos de temática médica y ambientación urbana. El título sitúa las historias en Nueva York y la obra cuenta con 128 páginas. Encaja menos con quienes buscan un manual de medicina o una novela extensa articulada alrededor de una única trama.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 128 páginas que se leen de una sentada y pesan poco en la mochila. La edición de Jekyll & Jill en tapa blanda facilita el subrayado de cada historia sin el volumen de la tapa dura.",
+      "texto": "Un pájaro bajo la cama: Historias médicas en Nueva York (NARRATIVA) se publica en tapa blanda, con 128 páginas en castellano. La edición de Jekyll & Jill permite leer las historias en papel y consultar pasajes concretos sin depender de un dispositivo electrónico. Su extensión es reducida frente a la de una novela larga, lo que facilita repartir la lectura en sesiones breves.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un pájaro bajo la cama: Historias médicas en Nueva York (NARRATIVA) puede ponerse junto a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. Ambas obras se relacionan con la narrativa breve, pero sus temas declarados son distintos: Nuria Mendoza se centra en historias médicas situadas en Nueva York, mientras que el otro título anuncia relatos románticos navideños. La diferencia principal está en el asunto de las historias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "210b8807f254b927",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

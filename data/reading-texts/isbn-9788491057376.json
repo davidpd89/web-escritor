@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788491057376",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de biografías y memorias e historia interesados en Diario de Anne Frank: Ediciones icónicas. No encaja con quien busca una novela breve, porque son 400 páginas de Anne Frank.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda como libro de bolsillo de Penguin Clásicos, en castellano y con 400 páginas de Anne Frank. Esa combinación busca equilibrio: papel para marcar y releer pasajes, con un tamaño de bolsillo más transportable que una edición grande. Por grosor seguirá pidiendo bolso o mochila si se lleva a diario.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Diario (HISTORIAS INOLVIDABLES), también de Anne Frank, por ser el mismo diario de base. Se diferencia en la presentación que nombra el título, Ediciones icónicas, y en sus 400 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387788148"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "744917622fdb195f",
+  "origen": "meta-web"
+}

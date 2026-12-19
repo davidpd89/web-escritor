@@ -4,41 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y romance que sigan a Belén Martínez y busquen una trama de criada en el Palacio Rojo con poder oscuro y venganza. No encaja con quien evita historias donde aparecen traición, deseo y ambición como motores del conflicto.",
+      "texto": "Encaja con lectores que buscan fantasía de palacio, traición, deseo y ambición, con una criada que esconde un poder oscuro y prohibido. No encaja con quien evite venganza, sangre y guerras como motor de la historia.",
       "evidencias": [
         "categorias",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Novela de fantasía con romance protagonizada por Cixi, sirvienta de Lilan, hija de la familia Yehonala. Tras morir el Emperador, ambas entran en el Palacio Rojo, Lilan queda como prenda de intercambio y Cixi decide cruzar sus muros para vengarse.",
+      "texto": "Propone una lectura de fantasía centrada en Cixi, su ama Lilan y el Palacio Rojo tras la muerte del Emperador. El conflicto avanza cuando Lilan sucumbe y Cixi decide cobrarse su venganza.",
       "evidencias": [
-        "sinopsis_editorial",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial en Tapa dura · Umbriel, con 624 páginas, publicada el 2026-11-03. La editorial la incluye en fantasía y la presenta como edición especial del título Placeres mortales.",
+      "texto": "Placeres mortales -edición especial, de Belén Martínez, corresponde a la edición especial de Umbriel en tapa dura y castellano, con ISBN 9791387749330. Consta de 624 páginas, se publicó el 2026-11-03 y presenta la historia de Cixi y Lilan en el Palacio Rojo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
+        "isbn13",
         "numero_paginas",
         "fecha_publicacion",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y en Kindle. La Tapa dura de 624 páginas, de Umbriel, aguanta la relectura y funciona como regalo por su presencia en estantería. El Kindle permite llevar las 624 páginas en el móvil y avanzar sin peso, útil si se lee fuera de casa.",
+      "texto": "La tapa dura conviene si se quiere conservar esta edición especial de 624 páginas en la estantería o entregarla como regalo. Kindle conviene para leer una novela tan extensa en el móvil o en trayectos, sin cargar con el volumen de Umbriel.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Noches oscuras: Diez relatos macabros, donde también figura Belén Martínez entre sus autores. Difieren en forma: aquí hay una novela de 624 páginas sobre Cixi y el Palacio Rojo, allí diez relatos.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749361"
       ]
     }
   ],

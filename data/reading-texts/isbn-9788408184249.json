@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender a escribir y busca un ensayo de Daniel Cassany de 240 páginas. No encaja si espera una novela o un manual centrado en otro oficio distinto a escribir.",
+      "texto": "Encaja con lectores interesados en cómo se aprende a escribir, como anuncia el subtítulo de Daniel Cassany. Quien busque ficción encontrará un ensayo de 240 páginas sobre la escritura.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Describir el escribir: Cómo se aprende a escribir (Contemporánea) ofrece 240 páginas para subrayar y consultar en mesa. Es el único formato entre los disponibles que recoge la edición de Austral Editorial.",
+      "texto": "Describir el escribir: Cómo se aprende a escribir (Contemporánea) se ofrece en tapa blanda, con 240 páginas de Daniel Cassany para estudiar con lápiz en la mano. Ese formato facilita subrayar, doblar la atención sobre pasajes concretos y volver a ellos durante la práctica de escritura. También se transporta bien a clase o a un taller, aunque la cubierta flexible pide cuidado en la mochila.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano) es un ensayo de otro autor y tema filosófico. Este libro se centra, en cambio, en describir el escribir según su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431340995"
       ]
     }
   ],

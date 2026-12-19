@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer Oráculo manual y arte de prudencia: 395 (Letras Hispánicas), de Baltasar Gracián, como clásico breve de ensayo y filosofía. No encaja con quien busca una novela actual extensa, porque son 264 páginas de aforismos en la edición de Catedra.",
+      "texto": "Encaja con lectores adultos de filosofía y clásicos interesados en Baltasar Gracián y en la prudencia que anuncia el título. No encaja con quien busque narrativa actual, porque se trata de una obra clásica de 264 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 264 páginas de Catedra se llevan bien para anotar; en Kindle cabe entero en el móvil para consultas rápidas; en Audiolibro permite escuchar los aforismos sin tener el libro delante.",
+      "texto": "La tapa blanda de Oráculo manual y arte de prudencia: 395 (Letras Hispánicas) sirve para subrayar aforismos, poner marcas y volver a pasajes concretos de Baltasar Gracián en sus 264 páginas. El Kindle lo lleva entero en el móvil para leer fragmentos sueltos, mientras que el audiolibro permite escuchar esos textos breves sin mirar la pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El arte de la prudencia, de Baltasar Gracián, por el tema que nombran ambos títulos. También se acerca a El arte de la prudencia (Clásica), aunque este volumen se presenta como Oráculo manual y arte de prudencia: 395 (Letras Hispánicas).",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798846891456",
+        "isbn-9788441442221",
+        "isbn-9788427054790",
+        "isbn-9788491058670",
+        "isbn-9788434400962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "656662b4d3ee1acf",
+  "fuente_hash": "b70206a94238f0e6",
   "origen": "meta-web"
 }

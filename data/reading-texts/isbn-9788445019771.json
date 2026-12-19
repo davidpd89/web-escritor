@@ -4,48 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Tolkien que coleccionan ediciones especiales y usan el tarot como afición o como objeto de consulta. No encaja con quien busque una novela de Tolkien, porque este volumen es un tarot en edición especial.",
+      "texto": "Está dirigido a personas interesadas en el tarot de temática fantástica y en las ediciones especiales vinculadas a Tolkien. Responde a intereses relacionados con las aficiones y el coleccionismo, antes que a la búsqueda de una novela de aventuras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial se publica en tapa dura por Minotauro y forma parte de la colección dedicada a Tolkien. La distingue su carácter de objeto coleccionable, con J R R Tolkien y Tomás Hijo como autores del volumen.",
+      "texto": "Minotauro presenta esta edición especial de temática literaria y tarot en tapa dura. Publicada en junio de 2025, pertenece a la colección dedicada a Tolkien y está editada en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion"
+        "edicion",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege el ejemplar y lo hace adecuado para la colección y el regalo. Su presentación dentro de la colección dedicada a Tolkien lo sitúa junto a otros volúmenes del mismo sello.",
+      "texto": "La presentación en tapa dura resulta adecuada para conservar esta edición especial como parte de una colección temática. Su encuadernación aporta rigidez y protección exterior cuando se guarda o se manipula con frecuencia.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Tarot El Señor de los Anillos (Biblioteca J R R Tolkien), de Tomás Hijo, con el que comparte el formato de tarot y la colección. Se diferencia en el alcance: esta edición especial lleva la firma de J R R Tolkien junto a Tomás Hijo, mientras la otra se centra en El Señor de los Anillos.",
+      "texto": "Tarot El Señor de los Anillos (Biblioteca J. R. R. Tolkien) comparte colección, temática y la participación de Tomás Hijo, aunque su título delimita la referencia literaria a una obra concreta. Tarot La casa del dragón mantiene el vínculo con el tarot y el mismo autor, pero cambia el universo temático.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788445013786"
+        "isbn-9788445013786",
+        "isbn-9788445019597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3700cf1b29381833",
-  "origen": "meta-web"
+  "fuente_hash": "04cfe413aaa7724c",
+  "origen": "chatgpt-web"
 }

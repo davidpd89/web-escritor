@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la ciencia ficción con intriga, en una novela de 360 páginas de Charles Stross. El título lo identifica como el n.º 3 de Los expedientes de la Lavandería, así que no encaja con quien busque una historia totalmente independiente.",
+      "texto": "Encaja con lectores de ciencia ficción y misterio que siguen a Charles Stross. El título lo identifica como el n.º 3, así que quien busque un inicio independiente debe tenerlo en cuenta.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Insólita Editorial. Sus 360 páginas se leen con comodidad en casa y el formato facilita retomar la serie sin depender de otro soporte.",
+      "texto": "Solo consta en tapa blanda, en la edición de Insólita Editorial. Sus 360 páginas de ciencia ficción se transportan mejor así que en tapa dura, sobre todo si se lee fuera de casa. El título lo identifica como el n.º 3, dato a tener en cuenta si se colecciona la serie en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
+        "edicion",
+        "numero_paginas",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Accelerando: 122, de Charles Stross, por la autoría compartida. Se diferencia porque el título lo identifica como el n.º 3 de Los expedientes de la Lavandería y esta edición tiene 360 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788498891621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc3a9a2489d83f10",
+  "fuente_hash": "56b0dbdcdd49954e",
   "origen": "meta-web"
 }

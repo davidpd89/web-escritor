@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los compis 3 Consumir sin moderación encaja con lectores que disfrutan del humor en el comedor y de historias donde se aprovechan los buenos momentos. Nob firma un cómic de 64 páginas incluido por Kómikids en infantil, comic, así que no encaja con quien busca una novela larga sin imágenes.",
+      "texto": "El humor cotidiano de Los compis 3 Consumir sin moderación, de Nob, se desarrolla alrededor de las situaciones que ocurren en un comedor. Sus 64 páginas y su clasificación como cómic infantil lo orientan a lectores que prefieren historias gráficas breves. Encaja menos con quienes buscan novelas extensas o aventuras de fantasía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Kómikids de 64 páginas, formato pensado para pasar páginas y compartir chistes visuales. Al ser tapa blanda ligera, cabe en la mochila del colegio y aguanta el uso diario.",
+      "texto": "Los compis 3 Consumir sin moderación se publica en tapa blanda, con 64 páginas en castellano. Este formato permite transportar un cómic de extensión reducida y guardarlo junto a otros volúmenes de una colección. La edición corresponde a Kómikids y está pensada para su lectura en papel.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición) comparte con Los compis 3 Consumir sin moderación la referencia a un grupo de personajes y su vinculación con las historias humorísticas. La diferencia está en el entorno destacado: Los compis 3 Consumir sin moderación sitúa sus situaciones en un comedor, mientras que el otro título presenta una pandilla. Sus autores son Anouk Ricard y Nob, respectivamente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2846b6e38f53ff14",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

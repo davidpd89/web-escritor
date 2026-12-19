@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Novela histórica que siguen a Sonsoles Ónega y con quien busca sagas familiares con trasfondo histórico. No encaja con quien quiere un ensayo corto, porque Las Hijas de la Criada. Premio Planeta 2023 / The Maid's Daughters. 2023 Planeta Prize Winner tiene 480 páginas.",
+      "texto": "Encaja con lectores adultos de novela histórica y narrativa contemporánea dispuestos a una lectura extensa de 480 páginas. No encaja con quien busca un libro corto, infantil o de no ficción.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 480 páginas que piden lectura por capítulos y buen marcapáginas. Las Hijas de la Criada. Premio Planeta 2023 / The Maid's Daughters. 2023 Planeta Prize Winner, de Sonsoles Ónega, queda en un bloque manejable para mesa y sofá sin recurrir a cartoné.",
+      "texto": "Está disponible en tapa blanda, una opción práctica para un volumen de 480 páginas que se lee durante varios días. Al no figurar otro formato, la elección queda limitada a esta edición en castellano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, comparte el interés por el pasado como marco narrativo. Se diferencia de 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, porque aquella obra se presenta como segunda parte y gira en torno a náufragos.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985542",
+        "isbn-9791387643850"
       ]
     }
   ],

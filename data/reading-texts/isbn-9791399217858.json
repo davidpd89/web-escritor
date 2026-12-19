@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ensayo y Poesía interesados en Augusto Ferrán, Gustao Adolfo Bécquer y el Moncayo. No encaja con quien busca una novela, porque son 108 páginas de estudio literario firmadas por Jesús Rubio.",
+      "texto": "Breve y de 108 páginas, Augusto Ferrán, Gustao Adolfo Bécquer y los dioses desterraados en el Moncayo: 422 se dirige a quienes leen poesía y ensayo literario en castellano. El trabajo de Jesús Rubio encaja peor con lectores que buscan narrativa extensa o tramas de ficción.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, y sus 108 páginas permiten una lectura de consulta y anotación. Esa edición de Olifante Ediciones de Poesía en tapa blanda facilita llevarlo a biblioteca o archivo.",
+      "texto": "Su extensión de 108 páginas en tapa blanda de Olifante Ediciones de Poesía favorece la consulta pausada y el transporte diario. Como tapa blanda es el único formato disponible, no ofrece edición electrónica ni audio.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Desde que te vi morir (Hispánica), de Javier Marías, comparte la edición en castellano en tapa blanda y el tono literario, pero Augusto Ferrán, Gustao Adolfo Bécquer y los dioses desterraados en el Moncayo: 422 (Olifante) es un estudio de 108 páginas centrado en Ferrán y Bécquer en el Moncayo. Con Dicen que nevers es mas triste: 31 (Libros robados), de Angélica Liddell, coincide en público lector de obra breve y en formato de 108 páginas, aunque uno es ensayo y el otro es creación poética.",
+      "texto": "Junto a Diálogos naturales IV, de Ricardo Martinez Conde, se sitúa en el entorno de la prosa y el intercambio de ideas, aunque cambia la autoría de Jesús Rubio. Con (Prosa) Primeras prosas. Impresiones y paisajes. Conferencias. Alocuciones. Homenajes. Varia (Poesía) Libro de poemas. Primeras canciones. Suites. ... Poeta en Nueva Yo: 286 (Biblioteca Castro), de Federico García Lorca, comparte el vínculo con la poesía y la prosa, con un registro histórico distinto.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "categorias",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788420477695",
-        "isbn-9788495291790"
+        "isbn-9791399023169",
+        "isbn-9791399134124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b7c7845816f63d4",
-  "origen": "meta-web"
+  "fuente_hash": "38fe78ed737d87c6",
+  "origen": "gemini-web"
 }

@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que disfrutan de fantasía y ciencia ficción en formato breve. No encaja con quien busca una novela larga, porque La Gran Partida, de Felipe Bueno Palomino, tiene 64 páginas.",
+      "texto": "Encaja con quien busca cómic y novela gráfica con fantasía y ciencia ficción, firmado por Felipe Bueno Palomino. Sus 64 páginas permiten leerlo de una sentada y ver el dibujo como parte central de la experiencia. No encaja con quien prefiera una novela larga solo en texto o busque realismo sin elementos fantásticos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 64 páginas se leen de una sentada y se guardan sin peso en la mochila. Es el formato disponible para La Gran Partida y encaja con el uso habitual del cómic en papel.",
+      "texto": "La edición de Editorial Chessy es en tapa blanda, sin otra opción indicada. Con 64 páginas resulta fácil de transportar y de guardar entre otros cómics sin ocupar el espacio de una novela gráfica extensa. La tapa blanda lo hace más manejable para leer, aunque menos resistente si se presta o se relee mucho.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Aprendiz de cuervo (Comic europeo), de DANIDE, por tratarse también de cómic. Frente a Bienvenidos a C.A.S.A. (Spanish Bombs), de Tomeu Riera, cambia la autoría, aquí de Felipe Bueno Palomino.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467981995",
+        "isbn-9791388003226"
       ]
     }
   ],

@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Busca a quien cocina con superfoods y quiere recetas orientadas a vivir mejor hoy, como indica el título Superfoods: Recetas y alimentos del futuro para vivir mejor hoy (Planeta Cocina). Su encuadre en Cocina, Ocio y tiempo libre no encaja con quien espere narrativa, ensayo histórico o memorias personales.",
+      "texto": "Encaja con adultos que buscan recetas y alimentos presentados como del futuro para vivir mejor hoy, en el libro de Carla Zaplana publicado por Editorial Planeta el 2016-01-26. Con 224 páginas sirve para consultar ideas en cocina, elegir qué preparar y volver a una receta concreta sin leerlo seguido. No encaja con quien quiere una novela, un plan de ejercicios o una guía centrada solo en el ayuno.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Superfoods: Recetas y alimentos del futuro para vivir mejor hoy (Planeta Cocina) reúne recetas y alimentos presentados como alimentos del futuro, según su propio título. Consta de 224 páginas en tapa blanda de Editorial Planeta y está incluido en cocina, tiempo libre, para uso de consulta en cocina.",
+      "texto": "Incluye recetas y trata alimentos, según anuncia el título de Carla Zaplana, con un enfoque en vivir mejor hoy. Sus 224 páginas sirven para consultar en cocina, elegir qué preparar y revisar un alimento concreto antes de comprar. Se usa más a saltos, según la receta buscada, que de principio a fin.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda entre los formatos disponibles, con 224 páginas que se abren bien en la encimera. Esa edición en tapa blanda de Editorial Planeta sirve para subrayar, marcar recetas y guardar como libro de cocina de uso continuo.",
+      "texto": "Consta solo en tapa blanda, práctica para abrir en la cocina, apoyar sobre la encimera y consultar mientras se prepara una receta. Sus 224 páginas se manejan mejor en papel si se cocina a la vez y se tienen las manos ocupadas. No hay opción digital indicada para verlo en el móvil junto a los fogones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora con Ayuno intermitente saludable: Gana energía y salud, mejora tu descanso y potencia tu longevidad (Salud natural), de Carla Zaplana. Se diferencia porque este reúne recetas y alimentos, mientras que el otro se centra en el ayuno intermitente.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418118401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "114e615321d01951",
+  "fuente_hash": "d20fbc8d521272a0",
   "origen": "meta-web"
 }

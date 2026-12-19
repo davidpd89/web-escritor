@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la filosofía política y en el buen gobierno desde el derecho y el poder y política. Quien busque una novela, un manual práctico o una lectura ligera no encontrará ese tipo de libro aquí.",
+      "texto": "Está orientado a lectores interesados en los fundamentos filosóficos del gobierno y su relación con el derecho y la política. Por su temática y sus 388 páginas, responde a una búsqueda de estudio teórico antes que a la de una lectura breve sobre actualidad política.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para subrayar y llevar a clase o a la biblioteca. Sus 388 páginas lo hacen manejable para una lectura de estudio sin recurrir a un volumen pesado.",
+      "texto": "Sus 388 páginas se presentan en tapa blanda, un formato que permite trabajar con el ejemplar físico durante sesiones de estudio. Facilita la incorporación de anotaciones y marcadores para recuperar pasajes en consultas posteriores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En los márgenes del Estado moderno: Teoría crítica y derecho comparte con Political Philosophy and Good Government el interés por la reflexión política y jurídica. El primero aborda el Estado moderno desde la teoría crítica, mientras que el segundo centra su atención en la filosofía política y el buen gobierno.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425452932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bd7df3abfd6280b",
-  "origen": "meta-web"
+  "fuente_hash": "8af5d5718bf384aa",
+  "origen": "chatgpt-web"
 }

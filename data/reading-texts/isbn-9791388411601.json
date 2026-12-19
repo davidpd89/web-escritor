@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Operación el centén de oro, de Alberto Alonso, novela histórica con misterio en 324 páginas. No encaja con quien quiere un ensayo académico o un libro infantil breve, porque la edición es en tapa blanda y de extensión media.",
+      "texto": "Operación el centén de oro se dirige a lectores adultos que buscan ficción relacionada con el misterio y la novela histórica. Alberto Alonso firma una obra de 324 páginas, una extensión propia de una lectura continuada durante varias sesiones. Por su clasificación temática, no encaja con quien busca exclusivamente divulgación histórica o literatura infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Operación el centén de oro está en Tapa blanda y en Kindle. La tapa blanda, con 324 páginas, sirve para lectura continuada y préstamo; el Kindle permite llevar las 324 páginas en el móvil y buscar términos.",
+      "texto": "Operación el centén de oro está disponible en tapa blanda y Kindle, dos maneras de leer sus 324 páginas. La edición física de Editorial Adarve permite conservarlo o prestarlo; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen impreso. La elección depende de si se prefiere el papel o la lectura digital.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Alarcón y el caso protestante, de Adrián Fonseca: Alarcón y el caso protestante, de Adrián Fonseca. por combinar novela histórica y caso, pero Operación el centén de oro, de Alberto Alonso, plantea su propio entramado. Con Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi: Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi. comparte el marco histórico, aunque difiere en época, tono y autoría.",
+      "texto": "Operación el centén de oro puede compararse con Alarcón y el caso protestante, de Adrián Fonseca, por su vinculación con el ámbito del misterio. El libro de Alberto Alonso también está clasificado como novela histórica y tiene 324 páginas. La comparación permite distinguir una obra que combina ambas etiquetas de otra cuyo título presenta explícitamente un caso.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388290671",
-        "isbn-9788408326649"
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cd2ef02c6d5ac0cc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

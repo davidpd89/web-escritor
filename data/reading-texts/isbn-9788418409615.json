@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatro calles 20, de Jesus Muñoz Romero, Miguel Larriba Terrel, encaja con quien busca un libro breve de historia local en castellano. No encaja con quien necesita una obra extensa de referencia, porque consta de 100 páginas.",
+      "texto": "Cuatro calles 20 se dirige a lectores interesados en publicaciones de historia de extensión breve. La obra de Jesus Muñoz Romero y Miguel Larriba Terrel reúne 100 páginas en castellano. No encaja con quien busca específicamente una novela de ficción o un manual de aprendizaje práctico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,16 +15,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda entre los formatos disponibles. Con 100 páginas, la tapa blanda de Editorial Ledoria / Jesús Muñoz Romer se lee en una tarde y se guarda fácil en mochila.",
+      "texto": "Cuatro calles 20 se presenta en tapa blanda y tiene 100 páginas. Su extensión permite transportarlo con facilidad y organizar su lectura en sesiones cortas. La edición de Editorial Ledoria / Jesús Muñoz Romer está publicada en castellano y corresponde a un volumen físico.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuatro calles 20 comparte el ámbito histórico con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral. El libro de Jesus Muñoz Romero y Miguel Larriba Terrel tiene un título de referencia espacial, mientras que el de Antoni Guiral identifica expresamente una revista como objeto de estudio. Ambos pertenecen al entorno de las publicaciones históricas, pero sus títulos apuntan a asuntos distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c03d40ad74a6e4e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

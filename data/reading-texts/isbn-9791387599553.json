@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un clásico extenso de Margaret Mitchell para leer con calma y seguir una historia larga de época. No encaja con quien prefiera lecturas breves o una novela juvenil actual, porque sus 816 páginas piden tiempo y constancia.",
+      "texto": "Lo que el viento se llevó: Nueva Edición: 173, de Margaret Mitchell, se orienta a lectores adultos que buscan narrativa clásica de aventuras y aceptan una lectura extensa. Sus 816 páginas exigen más tiempo que una novela breve. Por género y extensión, encaja menos con quien busca ficción juvenil corta o una lectura centrada exclusivamente en la acción.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 816 páginas se conservan mejor para la relectura y el regalo. En Kindle se lleva entero en el móvil sin cargar con el volumen, y el audiolibro permite avanzar en la historia sin tener el libro en las manos.",
+      "texto": "Con 816 páginas, Lo que el viento se llevó: Nueva Edición: 173 ofrece tres opciones de lectura. La tapa dura resulta apropiada para conservar el volumen o regalarlo; Kindle permite llevar una obra tan extensa en un dispositivo de lectura o en el móvil. El audiolibro ofrece una alternativa para escucharla durante desplazamientos o actividades cotidianas.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Ciudad de las Bestias (Black Friday) (Memorias del Águila y del Jaguar 1), de Isabel Allende, comparte con Lo que el viento se llevó: Nueva Edición: 173 su vinculación con las aventuras. La diferencia para el lector está en que la obra de Margaret Mitchell figura también entre los clásicos y alcanza las 816 páginas, mientras que el título de Isabel Allende se identifica con una serie mediante su numeración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466359603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02af5845f92ef72c",
-  "origen": "meta-web"
+  "fuente_hash": "70633c98f6210eca",
+  "origen": "copilot-web"
 }

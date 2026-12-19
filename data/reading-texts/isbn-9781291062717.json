@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita un repaso muy breve de enfermería nefrológica y busca el tomo inicial, pues Compendio de enfermeria nefrologica tomo I: consta de 32 páginas. Su extensión corta y su edición en Lulu.com lo orientan a uso de apunte formativo, no a lectura general sobre salud.",
+      "texto": "Encaja con quien estudia enfermería nefrológica y busca un compendio breve de 32 páginas, identificado en el título como tomo I. Puede servir como pieza inicial o de repaso junto a otros tomos de Victor Manuel Ayala Milla. No encaja con quien necesita un tratado completo en un solo volumen o una guía para pacientes.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Compendio de enfermeria nefrologica tomo I: solo consta en Tapa blanda, con 32 páginas en edición de Lulu.com. Al ser un tomo fino en castellano, se consulta rápido y cabe en bata o mochila para llevar a clase o a turno. No hay alternativa en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "La tapa blanda contiene 32 páginas, un cuadernillo fácil de transportar entre clases, prácticas o sesiones de estudio. Sirve como consulta rápida junto a otros tomos de la serie, sin ocupar el espacio de un manual completo. Para quien lo use a menudo, conviene guardarlo con el resto de compendios para no separar la secuencia.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Compendio de enfermeria nefrologica tomo II, ambos pertenecen a la misma serie de Victor Manuel Ayala Milla y mantienen estructura de compendio, cambiando el tomo. Con Antropologia y cuidados enfermeros en hemodialisis comparte autor y área renal, pero aquel aborda cuidados en hemodiálisis y este abre la serie de compendios.",
+      "texto": "La continuación natural es Compendio de enfermeria nefrologica tomo II, de Victor Manuel Ayala Milla. Compendio de enfermeria nefrologica tomo I abre esa secuencia, como indica su propio título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781291083309",
         "isbn-9781291063257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "025eeb9ce8f3bedb",
+  "fuente_hash": "403adf02b0bc0ff2",
   "origen": "meta-web"
 }

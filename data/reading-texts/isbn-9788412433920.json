@@ -1,51 +1,52 @@
 {
   "id": "isbn-9788412433920",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Viajes que disfrutan rastreando lugares míticos de la literatura y lecturas corales con varias firmas. No encaja con quien busque guía práctica de destinos o una novela con un solo narrador.",
+      "texto": "Enrique Vila-Matas, Gabi Martínez y Use Lahoz figuran entre las autorías de un volumen adulto sobre lugares míticos de la literatura. Quien prefiera una sola voz narrativa o una novela encontrará aquí una obra colectiva de viajes y ensayo.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de viajes literarios en torno a regiones imaginarias y lugares míticos de la literatura. Regiones imaginarias: En busca de los lugares míticos de la literatura (Insólitos), de Enrique Vila-Matas, Gabi Martínez, Use Lahoz, Chika Unigwe y otros seis autores, reúne diez voces y 288 páginas en tapa blanda de Ediciones Menguantes.",
-      "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
+        "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Regiones imaginarias: En busca de los lugares míticos de la literatura (Insólitos) aborda lugares vinculados con la literatura desde varias autorías. El enfoque reúne ensayo y viajes en 288 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 288 páginas facilitan llevarlo de viaje y marcar capítulos por autor. Al contar solo con ese soporte entre los formatos disponibles, no hay opción en audiolibro o Kindle para este título.",
+      "texto": "Tapa blanda es el único formato disponible en la edición de Ediciones Menguantes, publicada el 2022-04-01. Sus 288 páginas dan un volumen manejable para leer en casa, llevar en una bolsa o consultar por partes. La cubierta flexible exige más cuidado si se transporta junto a otros objetos o se presta con frecuencia.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Ahora llega el silencio (Montena), de Álvaro Colomer, comparte autor pero cambia de registro: uno explora espacios literarios colectivos y el otro desarrolla narración propia. Con Un cambio de verdad (Novela), de Gabi Martínez, coincide en otra firma del elenco, aunque aquel es novela y Regiones imaginarias: En busca de los lugares míticos de la literatura (Insólitos) es un recorrido por geografías imaginadas.",
+      "texto": "Un cambio de verdad (Novela), de Gabi Martínez, comparte una autoría con Regiones imaginarias: En busca de los lugares míticos de la literatura (Insólitos), pero se presenta como novela. Aprende a escribir: Métodos, disciplinas y talentos de los grandes autores contemporáneos (Lengua y Comunicación), de Álvaro Colomer, comparte otra autoría y se centra en la escritura.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788432239717",
-        "isbn-9788417922283"
+        "isbn-9788410214484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "211d8c43a361ce89",
+  "fuente_hash": "7edfd69792c7b437",
   "origen": "meta-web"
 }

@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita ordenar la historia de España entre 1814 Fernando VII a Alfonso XII 1885 y trabaja con cronologías. No encaja con quien busca una novela histórica o un relato ensayístico sin estructura de guía y referencia.",
+      "texto": "Está orientado a lectores adultos que necesitan consultar la historia de España mediante una organización cronológica. Cronología de la historia de españa. Volumen II – 1814 Fernando VII a Alfonso XII 1885, de Miguel Angel López Serrano, delimita su recorrido entre 1814 y 1885. No encaja con quien busque una novela histórica ni con quien necesite estudiar exclusivamente periodos anteriores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda la historia de España entre 1814 y 1885 mediante un planteamiento cronológico. Fernando VII y Alfonso XII sirven como referencias para delimitar el periodo tratado. Su enfoque corresponde a una obra de historia y consulta, centrada en la ordenación temporal de los acontecimientos más que en una narración de ficción.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la historia de España en el tramo que va de 1814 a 1885, de Fernando VII a Alfonso XII, presentado como volumen II. Lo hace con enfoque cronológico, a modo de guía de consulta, encuadrado en historia y guías y referencia.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 414 páginas. Esa extensión permite consultar fechas y entradas con comodidad y llevar el volumen a archivo o aula sin edición voluminosa.",
+      "texto": "Se presenta en tapa blanda, con 414 páginas en castellano y edición de Grupo Editorial Círculo Rojo. El soporte impreso permite consultar fechas y periodos, retroceder entre apartados y mantener referencias abiertas durante el estudio. Su extensión favorece un uso por sesiones de consulta, además de una lectura continuada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Diccionario de historia medieval ibérica: 385 (Universitaria), de George Martin, Francisco López Martín, Àlex Tarradellas Gordo en el carácter de obra de referencia histórica, pero aquel cubre el medievo ibérico y este cubre 1814 a 1885. Frente a Espill 77, de Varios autores, que no delimita un tramo cronológico en el título, Cronología de la historia de españa. Volumen II – 1814 Fernando VII a Alfonso XII 1885, de Miguel Angel López Serrano acota el periodo entre Fernando VII y Alfonso XII.",
+      "texto": "Diccionario de historia medieval ibérica: 385 (Universitaria) comparte su carácter de obra de consulta histórica, pero se centra en un periodo anterior y utiliza una estructura de diccionario. Cronología de la historia de españa. Volumen II – 1814 Fernando VII a Alfonso XII 1885, de Miguel Angel López Serrano, organiza su contenido cronológicamente y delimita el recorrido entre 1814 y 1885, desde Fernando VII hasta Alfonso XII.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788446050858",
-        "isbn-9788411187411"
+        "isbn-9788446050858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4b0bc95fd836243",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

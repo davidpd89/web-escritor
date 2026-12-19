@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el miedo desde la perspectiva del desarrollo personal y la espiritualidad. Su temática encaja menos con quienes buscan una obra de ficción o un manual especializado en el diagnóstico de trastornos psicológicos.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 192 páginas y permite alternar la lectura con anotaciones personales. Su extensión facilita distribuir el contenido en sesiones breves y recuperar posteriormente los fragmentos relacionados con las propias inquietudes.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por el bienestar personal y la espiritualidad con A ti que rompes el ciclo: Sabiduría y magia práctica para recuperar la salvaje y divina naturaleza femenina. Mientras Dusah Wiseman aborda la transformación personal mediante rituales vinculados a la espiritualidad femenina, Ana Amelia De La Lastra San Román sitúa el miedo en el centro temático de su obra.",
+      "texto": "Encaja con lectores de desarrollo personal y espiritualidad interesados en el miedo como tema central. Quien busque una novela o un manual técnico encontrará un planteamiento distinto, en 192 páginas de Ana Amelia De La Lastra San Román.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Donde muere el miedo, de Ana Amelia De La Lastra San Román, se presenta en tapa blanda en la edición de Kepler. Con 192 páginas, tiene tamaño suficiente para leer por apartados, marcar frases y retomarlo en casa o llevarlo en el bolso sin que resulte voluminoso. No aparece una opción en pantalla entre los formatos disponibles, así que encaja con quien quiere papel en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A ti que rompes el ciclo: Sabiduría y magia práctica para recuperar la salvaje y divina naturaleza femenina, de Dusah Wiseman, comparte el terreno espiritual. Anandamida, el neurotransmisor de Dios: La evidencia científica del despertar espiritual, de Borja Vilaseca, se diferencia por anunciar un enfoque científico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387974411"
+        "isbn-9791387974411",
+        "isbn-9788410467637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01618665e6682129",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c00842b58ee6a111",
+  "origen": "meta-web"
 }

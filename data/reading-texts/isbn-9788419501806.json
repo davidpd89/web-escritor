@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terapia para llevar: 100 herramientas psicológicas (GROU), de Ana Pérez (nacídramática), para llevar mejor tu día a día encaja con quien busca recursos breves y prácticos de psicología cotidiana. No encaja con quien espera ficción o un manual académico extenso, porque la editorial lo incluye en juvenil, psicología y familia y crianza.",
+      "texto": "Encaja con lectores jóvenes que quieren 100 herramientas psicológicas para el día a día, en un libro de 224 páginas de Ana Pérez (nacídramática). El enfoque es práctico y de consulta por partes, no una lectura seguida de principio a fin. No encaja con quien busque una novela, poesía o un tratado académico extenso de psicología.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas permiten subrayar y volver a las 100 herramientas con calma. Es el único de los formatos disponibles, pensado para tener a mano en casa y trabajar por secciones.",
+      "texto": "Solo consta en tapa blanda, en la edición de Montena, con 224 páginas para marcar, subrayar y volver a una herramienta concreta. Ese uso de consulta frecuente se hace mejor en papel que en una pantalla compartida. Al no constar en Kindle, no se puede llevar en el móvil desde esta ficha.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y planteamiento con Cuídate para crecer: 100 herramientas psicológicas para desarrollar la autoestima que mereces (GROU), centrado en autoestima, mientras este se centra en el día a día. Frente a Terapia para llevar (edición limitada): 100 herramientas psicológicas para llevar mejor tu día a día (Best Seller | No Ficción), mantiene el mismo contenido base con distinta presentación editorial.",
+      "texto": "Comparte autora y planteamiento con Cuídate para crecer: 100 herramientas psicológicas para desarrollar la autoestima que mereces (GROU). Se diferencia de Tiempo para vivir: 100 herramientas psicológicas para optimizar tu tiempo de ocio, trabajo y descanso (GROU), centrado en organizar el tiempo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410050044",
-        "isbn-9788413149370"
+        "isbn-9788410395671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a349bfe96507c613",
+  "fuente_hash": "9e0a595590101372",
   "origen": "meta-web"
 }

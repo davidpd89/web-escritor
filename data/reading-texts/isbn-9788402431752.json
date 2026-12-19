@@ -3,20 +3,33 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en formatos disponibles, con 280 páginas que permiten una lectura manejable y subrayado cómodo. Ese formato de Bruguera resulta práctico para llevar y consultar los 30 mitos sin depender de dispositivo.",
+      "modulo": "para_quien",
+      "texto": "Treinta mitos sobre la identidad española recorren de los íberos a Franco en La España que no nos contaron: De los íberos a Franco y más allá: 30 mitos que han conformado nuestra identidad, de Belén Bricio. Encaja con quienes buscan revisar tópicos históricos en un ensayo de 280 páginas y no convence a quien prefiera ficción o un manual cronológico exhaustivo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el único formato de esta edición de Bruguera para La España que no nos contaron: De los íberos a Franco y más allá: 30 mitos que han conformado nuestra identidad, de Belén Bricio. Sus 280 páginas se prestan a anotar márgenes, consultar capítulos sueltos o regalar en papel con fecha de publicación 2026-10-01. Quien busque lectura en pantalla o escucha en trayectos no encontrará aquí alternativa en Kindle ni en audiolibro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 coincide en el enfoque de desmontar mitos nacionales, pero sobre México y no sobre España. 1927: La revolución de la cultura (Historia) también revisa historia cultural española, aunque concentrado en un año clave y no en el arco de los íberos a Franco.",
+      "texto": "Comparte el interés por el pasado con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, y con 1927: La revolución de la cultura (Historia), de José-Carlos Mainer. A diferencia de esos títulos, La España que no nos contaron: De los íberos a Franco y más allá: 30 mitos que han conformado nuestra identidad se centra en el marco español y su firma es de Belén Bricio.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -27,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f649f9fb05537b4",
-  "origen": "meta-web"
+  "fuente_hash": "aa14a3cf7ef728e9",
+  "origen": "gemini-web"
 }

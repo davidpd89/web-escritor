@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9791387602260",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca ciencia ficción en 284 páginas de Ben Arthur. No es para quien prefiere realismo contemporáneo o una lectura infantil.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 284 páginas se leen en papel, se prestan y se dejan en la estantería con presencia física. En Kindle conviene a quien lee en el móvil, viaja ligero o ajusta el tamaño de letra en pantalla. No consta audiolibro, así que escuchar mientras se camina o se conduce queda fuera.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El catálogo lo acerca a 1984, también en el terreno de la ciencia ficción. Se diferencia por autoría, Ben Arthur frente a George Orwell, y por no ser una edición de ese clásico.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d213d766199ad0f5",
+  "origen": "meta-web"
+}

@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Metabarón. Ornato-8. El Tecnocardenal - Numero 3 de Alejandro Jodorowsky y busca cómic y novela gráfica de ciencia ficción en castellano. No encaja con quien busca prosa larga sin imágenes, porque consta de 56 páginas.",
+      "texto": "Encaja con lectores adultos de cómic y ciencia ficción que siguen a Alejandro Jodorowsky. El título lo identifica como el n.º 3, así que no encaja igual con quien quiera empezar por el principio de la serie.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa dura entre los formatos disponibles para Metabarón. Ornato-8. El Tecnocardenal - Numero 3. Con 56 páginas, esa encuadernación protege mejor las páginas y facilita apoyar el tomo abierto.",
+      "texto": "La tapa dura conviene para guardar Metabarón. Ornato-8. El Tecnocardenal - Numero 3 en la estantería y hojear sus 56 páginas sin que las cubiertas se doblen con el uso. Al no constar formatos en pantalla ni en audio, la lectura del cómic de Alejandro Jodorowsky se hace en el álbum impreso, también si se quiere prestar o releer por escenas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La casta de los Metabarones, de Alejandro Jodorowsky y Juan Giménez, por el nombre que comparten los títulos. Se diferencia de El Incal (Integral) en que aquel aparece firmado también por MOEBIUS.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416709298",
+        "isbn-9788418052187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db2c10fcf38f5484",
+  "fuente_hash": "fb759f075965920e",
   "origen": "meta-web"
 }

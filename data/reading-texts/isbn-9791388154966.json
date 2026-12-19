@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los millones (colección Narrativa Blackie Books) se dirige a quienes buscan una lectura de ficción contemporánea con componente humorístico. Encaja menos con lectores que prefieren el humor presentado mediante consejos, juegos o piezas breves independientes.",
+      "texto": "Los millones se dirige a lectores adultos que disfrutan del humor integrado en una obra narrativa. Encaja menos con quienes prefieren los libros de consejos prácticos o buscan textos humorísticos independientes para leer de manera salteada.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,19 +13,18 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 240 páginas, la edición en tapa blanda resulta manejable para leer durante los desplazamientos cotidianos. El formato Kindle permite prescindir del volumen físico y adaptar la presentación del texto a las preferencias del lector.",
+      "texto": "Kindle facilita la lectura durante los desplazamientos sin necesidad de transportar el libro impreso. La alternativa en tapa blanda consta de 240 páginas y permite conservar un ejemplar físico, prestarlo o regalarlo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los asquerosos (colección Narrativa Blackie Books) comparte autor y colección editorial con Los millones (colección Narrativa Blackie Books). Ambos permiten explorar la narrativa de Santiago Lorenzo, mientras que 111 cosas que podrías hacer en lugar de depilarte (111 cosas) (No ficción juvenil) presenta el humor desde una propuesta de no ficción dirigida a lectores jóvenes.",
+      "texto": "Los asquerosos permite seguir explorando la producción literaria de Santiago Lorenzo después de Los millones. Otra comparación es 111 cosas que podrías hacer en lugar de depilarte (111 cosas) (No ficción juvenil), que se distingue por dirigirse a un público joven desde la no ficción, frente al planteamiento narrativo de Los millones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -37,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e168ff058e0b3ca1",
+  "fuente_hash": "5ef90163b2e34cc4",
   "origen": "chatgpt-web"
 }

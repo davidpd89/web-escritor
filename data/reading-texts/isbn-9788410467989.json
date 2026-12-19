@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores Adultos que siguen Ya se te pasará de Silvia Severino y quieren un libro incluido en Desarrollo personal para explorar los cimientos que sostienen su día a día y desarrollar una relación más estable con uno mismo. No encaja con quien busca novela o un manual clínico, porque propone reflexión y propuestas prácticas para detenerse y escucharse con mayor conciencia emocional.",
+      "texto": "Orienta a adultos interesados en la introspección emocional y en propuestas prácticas sobre el autoconocimiento. Quien prefiera ficción narrativa o un manual de referencia rápida sin reflexión personal encajará peor con el planteamiento de Silvia Severino.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,17 +15,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda con solapas, sus 256 páginas permiten subrayar y volver a ejercicios. En Kindle se lleva entero en el móvil y en audiolibro permite escucharlo en desplazamientos; los tres figuran para esta edición de Vergara.",
+      "texto": "En tapa blanda con solapas, sus 256 páginas funcionan bien para subrayar, releer o regalar. El formato Kindle facilita llevarlo en el móvil, mientras que el audiolibro encaja para escuchar sus reflexiones en trayectos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo",
+        "numero_paginas",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 fábulas para despertar, de Borja Vilaseca, Ya se te pasará comparte el interés por el crecimiento interior, pero prescinde de la estructura de fábulas breves. Con #Quiérete Mucho: Y otros clichés, de Daniela Ginestar, la distancia está en el tono y en el recorrido de 256 páginas de Silvia Severino.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789561238459",
+        "isbn-9791388038556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b2c51bbe96735903",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

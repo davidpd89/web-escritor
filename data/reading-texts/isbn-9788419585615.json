@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y romance que quieren una novela corta en castellano; sus 162 páginas se leen en pocas sesiones. No encaja con quien busca manuales prácticos o ciencia ficción sin componente romántico.",
+      "texto": "Donde se posan las mariposas responde a lectores que buscan una historia ágil en castellano que combine romance y fantasía. No encaja con quien prefiere ensayo, ciencia ficción dura o libros sin componente sentimental.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 162 páginas de Donde se posan las mariposas, de Tamara Fernández Zamora, manejable para llevar y regalar. Entre los formatos disponibles no hay Kindle ni audiolibro, y la edición es de Azur Grupo Editorial.",
+      "texto": "La edición en tapa blanda reúne 162 páginas en un formato manejable para leer en cualquier lugar o tener en la estantería. Se trata del único formato disponible para este título de Tamara Fernández Zamora publicado por Azur Grupo Editorial.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como en A siete años de ti, de Ashley Poston, y en A una traición de perdernos, de Lidia Castillo, el catálogo sitúa este título en un entorno de lecturas cercanas al romance. Donde se posan las mariposas se distingue por la autoría de Tamara Fernández Zamora, su combinación editorial de romance y fantasía y su extensión de 162 páginas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410391154",
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "75c5ddd7c5587095",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

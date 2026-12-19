@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021312570",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la interpretación de textos religiosos, especialmente del Apocalipsis. Por su planteamiento de reglas y observaciones, encaja menos con quienes buscan una narración histórica general o una obra de ficción.",
+      "texto": "Encaja con lectores adultos interesados en entender las Santas Escrituras y, en concreto, el Libro Del Apocalipsis. No encaja con quien busca una narración o una lectura devocional breve, porque se plantea como reglas y observaciones de estudio.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press se presenta en tapa blanda y contiene 224 páginas en castellano. Este formato permite manejar el volumen durante la lectura y volver a sus observaciones para consultar pasajes concretos.",
+      "texto": "Está disponible en Tapa blanda, un formato manejable para consultar sus 224 páginas y subrayar pasajes. Es la opción a elegir si se quiere leer en papel y volver sobre apartados concretos.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, también orientado al estudio religioso. Se diferencian en el objeto: este se centra en las Santas Escrituras y el Libro Del Apocalipsis, mientras que el otro se presenta como guía para las Obras de Wesley.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acaa53e1225207e7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1161edc171cb5c6c",
+  "origen": "meta-web"
 }

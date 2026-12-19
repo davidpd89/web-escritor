@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De Francisco Ruano, Joannes Ribadas, encaja con quien investiga linajes y genealogía histórica en castellano. Sus 612 páginas en tapa blanda y su encuadre en historia lo orientan a consulta de archivo; quien busque ficción no encontrará aquí ese planteamiento.",
+      "texto": "Se dirige a lectores interesados en la genealogía, la historia familiar y la transmisión de los linajes. Su temática especializada queda alejada de quienes buscan una introducción general a la historia o una narración de ficción.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "idioma"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra trata la casa de Cabrera en Cordoba desde la genealogía histórica y la línea de varones agnados de esta casa. Está editada por Legare Street Press en castellano y la editorial la incluye en historia, con dedicatoria a Fernando De Cabrera, Mendez De Sotomayor.",
+      "texto": "La obra aborda la historia de una casa familiar desde una perspectiva genealógica. Su estudio se centra en las relaciones de parentesco y en la continuidad del linaje por vía masculina.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda entre los formatos disponibles, con 612 páginas para consulta prolongada. El peso y la extensión piden lectura en mesa y marcador. Es la edición de Legare Street Press del 18 de julio de 2023.",
+      "texto": "La edición en tapa blanda reúne 612 páginas en un volumen físico. Su extensión permite plantear la lectura por sesiones y utilizar el ejemplar para consultas genealógicas con anotaciones o marcadores.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) comparte con esta obra el interés por la historia de ámbito local. La diferencia está en el objeto de estudio: las actas de una institución municipal frente a la genealogía de una familia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "186b1d06d41ba591",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

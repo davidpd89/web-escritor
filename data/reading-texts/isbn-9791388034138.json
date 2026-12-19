@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Trío Terrible, 3. Esta capa se escapa (BOKATA BOOKS - Humor), de Swapna Haddow, encaja con lectoras de humor y cómic y novela gráfica. El título lo identifica como el n.º 3, así que funciona mejor si ya se conocen los personajes.",
+      "texto": "Encaja con lectores infantiles que buscan humor gráfico en 192 páginas y siguen la serie que el título identifica como el n.º 3. No encaja con quien empieza la serie desde el principio o busca solo texto.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 192 páginas aguantan el uso repetido y el préstamo; en Kindle se lee a una mano y se lleva en el móvil. Los dos formatos recogen la edición de Hachette.",
+      "texto": "El Trío Terrible, 3. Esta capa se escapa (BOKATA BOOKS - Humor) está en tapa dura y en Kindle, con 192 páginas de Swapna Haddow. La tapa dura de Hachette aguanta mejor manos infantiles, mochila y relecturas, y sirve para completar la serie en papel. El Kindle conviene en viajes o cuando el lector ya lee en tableta y no necesita guardar el tomo físico.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición) por ser también un tomo numerado de humor gráfico. Se diferencia de 7 Rebolling street (Súper Humor Mortadelo 48) en que El Trío Terrible, 3. Esta capa se escapa (BOKATA BOOKS - Humor) lo firma Swapna Haddow.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9791388154355"
       ]
     }
   ],

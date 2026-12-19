@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los clásicos literarios y en conocer la producción narrativa de Virginia Woolf. Sus 624 páginas requieren mayor dedicación que una novela breve, por lo que resulta menos adecuada para quienes buscan iniciarse en la autora con una lectura corta.",
+      "texto": "Corresponde a lectores de narrativa extensa de Virginia Woolf incluidos en clásicos y narrativa contemporánea, con una extensión de 624 páginas. Queda más lejos de quienes buscan una lectura breve o un título fuera de esta autora y catálogo.",
       "evidencias": [
         "autores",
         "categorias",
@@ -13,16 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 624 páginas en castellano y permite abordar la novela mediante sesiones de lectura prolongadas. La cubierta flexible reduce la rigidez del volumen, aunque su extensión hace que resulte más manejable en casa que durante desplazamientos cortos.",
+      "texto": "En tapa blanda, sus 624 páginas ofrecen una lectura sostenida en casa o en viajes con un volumen manejable. Es una opción práctica para quienes prefieren papel frente a ediciones digitales o de bolsillo reducidas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con La señora Dalloway (edición especial limitada con cantos tintados), de Virginia Woolf, pero Noche y día / Night and Day se presenta aquí en una edición estándar de 624 páginas sin ese acabado especial. Respecto a Flush (FICCIÓN), de Virginia Woolf, difiere en extensión y en el planteamiento de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419990921",
+        "isbn-9788491057031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aec678993c4e3aa9",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

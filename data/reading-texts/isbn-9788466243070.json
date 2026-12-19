@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cocina y tiempo libre que quieren reproducir platos vistos en dibujos animados. No encaja con quien busca manual técnico o recetario tradicional, porque parte de referentes de animación.",
+      "texto": "Encaja con quien busca recetas vinculadas a dibujos animados y un libro de cocina para usar en casa. No encaja con quien prefiera un recetario general sin esa referencia a los dibujos animados.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Incluye recetas de dibujos animados favoritos, como indica su título Foodanime: Las Recetas de tus Dibujos Animados Favoritos: 5 (Hobbies). Está organizado como libro de cocina en tapa dura de Libsa con 192 páginas, pensado para consulta por recetas.",
+      "texto": "Reúne recetas de dibujos animados en 192 páginas, según indica el título Foodanime: Las Recetas de tus Dibujos Animados Favoritos: 5 (Hobbies). Sirve como recetario de consulta, dentro de cocina y ocio y tiempo libre.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura de Libsa, con 192 páginas y publicación del 17 de mayo de 2023. El cartoné protege de salpicaduras y manchas al cocinar recetas de dibujos animados y mantiene el libro abierto sobre la encimera mejor que una edición blanda.",
+      "texto": "Está disponible en tapa dura, un formato que aguanta mejor el uso repetido en la cocina y el regalo. Sus 192 páginas se consultan como libro físico, sin opción de lectura en el móvil entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a 25 Recetas de tus Pelis Favoritas: 1 (Recetas Animadas), de María Mañeru Cámara, porque ambos parten de recetas ligadas a títulos animados o de pantalla. Se diferencia de 101 recetas de pasta (SABORES), de Jeni Wright, centrado en un tipo de plato y no en dibujos animados.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425342738",
+        "isbn-9788466244671"
       ]
     }
   ],

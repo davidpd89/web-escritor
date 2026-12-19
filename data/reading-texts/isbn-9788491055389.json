@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos y de misterio que quieren el caso de Sir Arthur Conan Doyle en los páramos. No encaja con quien busca thriller contemporáneo extenso, porque son 208 páginas con estructura de novela clásica.",
+      "texto": "Funciona para lectores aficionados al misterio clásico y a las tramas detectivescas de extensión contenida; no convence a quienes buscan novelas extensas o ciencia ficción. Sus 208 páginas admiten una lectura seguida.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,28 +14,40 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la edición especial en tapa dura de Penguin Clásicos dentro de Ediciones Conmemorativas, publicada el 18 de mayo de 2023. Se distingue por el formato tapa dura y por sus 208 páginas en castellano.",
+      "texto": "Corresponde a la edición especial en tapa dura dentro de Ediciones Conmemorativas, publicada por Penguin Clásicos el 2023-05-18. Reúne 208 páginas en castellano con presentación pensada para biblioteca.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
+        "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 208 páginas aguantan mejor la relectura y el regalo; en Kindle se lleva entero en el móvil. El primero resiste el uso continuado y el segundo facilita la lectura fuera de casa.",
+      "texto": "En tapa dura destaca como objeto de colección o regalo por su encuadernación conmemorativa. En Kindle facilita la lectura en el móvil o en tablet sin cargar con los 208 páginas impresas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mantiene el mismo autor y universo detectivesco que Estudio en escarlata: Ediciones icónicas, de Sir Arthur Conan Doyle. Frente a ese título inicial del ciclo, El perro de los Baskerville (edición especial en tapa dura) (Ediciones Conmemorativas) concentra la acción en una sola investigación de tono gótico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491057888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "08d008cfe671fea3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

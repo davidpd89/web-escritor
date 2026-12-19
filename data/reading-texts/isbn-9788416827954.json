@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la filosofía de Friedrich Nietzsche y en la lectura pausada de textos breves. No encaja con quien busque una novela o una introducción ligera, porque es un texto filosófico de 160 páginas que pide atención.",
+      "texto": "Encaja con quien quiere leer filosofía de Friedrich Nietzsche en un volumen contenido de 160 páginas, más manejable en tiempo que una obra extensa del mismo autor. El título, El viajero y su sombra: 90 (NUEVA FONTANA), lo sitúa en una colección numerada y ayuda a distinguirlo de otros libros de Friedrich Nietzsche. No encaja con quien busca narrativa, una biografía o una introducción divulgativa que explique cada idea paso a paso.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viajero y su sombra: 90 (NUEVA FONTANA), de Friedrich Nietzsche, solo está disponible en tapa blanda en la edición de Olmak Trade en castellano. Sus 160 páginas hacen que el volumen sea ligero para llevarlo en el bolso y manejarlo con una mano, y que resulte cómodo para subrayar y volver a pasajes concretos. Al tratarse de la edición publicada el 2026-10-31, quien busque esta versión debe elegir la tapa blanda, porque no hay otra opción en los formatos disponibles.",
+      "texto": "La edición de Olmak Trade es en tapa blanda y es el único formato disponible para sus 160 páginas. Es ligero para llevar en una mochila y leer a ratos, con la cubierta flexible propia de un volumen breve de filosofía. No consta versión digital para consultarlo en el móvil.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Escritos sobre Wagner (Filosofía - Los esenciales de la Filosofía), del mismo Friedrich Nietzsche. Se diferencia en el tema anunciado: aquí el viajero y su sombra, allí Wagner.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430994182"
       ]
     }
   ],

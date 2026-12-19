@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la teología y en la relación entre transmisión religiosa, lenguaje y tradición cristiana. Su planteamiento ensayístico responde mejor a intereses conceptuales que a la búsqueda de oraciones, ejercicios devocionales o relatos de ficción religiosa.",
+      "texto": "Está dirigido a lectores interesados en la teología cristiana y en la relación entre el lenguaje y la transmisión de las creencias religiosas. Su planteamiento ensayístico se distancia de las lecturas destinadas principalmente a la oración o a la práctica devocional.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,24 +13,36 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial SAL Terrae publica esta obra de Gianluca De Candia en castellano, con 216 páginas y encuadernación en tapa blanda. El título incorpora la denominación Presencia Teologica y la referencia 330, que permiten identificar el volumen dentro de su contexto editorial.",
+      "texto": "El título identifica el volumen como el n.º 330 de Presencia Teologica. La edición de Editorial SAL Terrae reúne 216 páginas en castellano con encuadernación en tapa blanda.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "autores",
-        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "titulo"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 216 páginas de ensayo teológico en un volumen que puede utilizarse para lectura personal o estudio. El soporte físico permite señalar pasajes sobre la traducción y la transmisión de la tradición cristiana, además de incorporar anotaciones durante la relectura.",
+      "texto": "La presentación en tapa blanda reúne las 216 páginas del ensayo en un volumen de encuadernación flexible. El soporte físico permite alternar la lectura continuada con el subrayado y la anotación de conceptos teológicos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por el pensamiento cristiano con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley y 2050: Perspectivas para la Iglesia. El primero plantea el estudio doctrinal y el segundo aborda las perspectivas eclesiales, mientras que Gianluca De Candia centra su reflexión en la traducción como principio de transmisión religiosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781955761604",
+        "isbn-9788413686349"
       ]
     }
   ],

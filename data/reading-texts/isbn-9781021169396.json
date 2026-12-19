@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien investiga historia de la medicina y quiere leer el Libro De Medicina Llamado Tesoro De Pobres de Arnau De Vilanova y Joan. No encaja con quien busca consejos médicos vigentes o un manual de salud actual.",
+      "texto": "Se orienta a lectores interesados en la historia de la medicina y en las prácticas terapéuticas del pasado. Su interés histórico debe distinguirse del uso de una guía sanitaria contemporánea destinada a tratar enfermedades.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Recoge remedios muy aprobados para la sanidad de diversas enfermedades, tal como enuncia el propio título. El enfoque es histórico y recopilatorio, propio de un tesoro de pobres medieval.",
+      "texto": "La obra reúne remedios medicinales destinados a combatir distintas enfermedades. Su enfoque permite abordar el conocimiento terapéutico desde una perspectiva histórica, sin que la inclusión de esos remedios constituya una validación clínica actual.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 232 páginas en castellano de Legare Street Press publicado el 2023-07-18. El Libro De Medicina Llamado Tesoro De Pobres: En Que Se Hallaran Remedios Muy Aprobados Para La Sanidad De Diversas Enfermedades queda en un volumen corto que se hojea rápido en mesa y se marca sin peso. Ese formato en papel ayuda a comparar remedios sin depender de pantalla.",
+      "texto": "La edición en tapa blanda contiene 232 páginas y permite consultar físicamente los distintos remedios recogidos en la obra. El ejemplar admite el uso de marcadores y anotaciones durante el estudio de las prácticas medicinales desde una perspectiva histórica.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) comparte con esta obra el interés por conocer prácticas del pasado a través de textos históricos. A diferencia de la documentación administrativa municipal, este volumen recoge conocimientos relacionados con las enfermedades y sus remedios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "396fa9c348ac6ed4",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

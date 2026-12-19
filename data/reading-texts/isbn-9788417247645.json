@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las publicaciones gráficas de carácter ensayístico y las obras de autoría colectiva. Su combinación de expresión artística y reflexión social se distancia de las preferencias de quienes buscan exclusivamente una novela convencional.",
+      "texto": "Encaja con lectores adultos que siguen a autoras e ilustradoras como Ana Galvañ, Paula Bonet o María Hesse en una obra colectiva. Quien busque una sola voz narrativa o un ensayo académico al uso encontrará aquí catorce firmas reunidas en 160 páginas.",
       "evidencias": [
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra combina la reflexión ensayística sobre cuestiones sociales con recursos propios del cómic y la narrativa contemporánea. Su carácter colectivo permite abordar la materia desde distintas autorías dentro de una misma publicación gráfica.",
+      "texto": "Pecadoras capitales (Random Cómics) reúne a Ana Galvañ, Mabel Lozano, Malika Favre, Carme Chaparro y otras autoras en torno a la idea de pecadoras capitales. El enfoque es coral y visual, propio de una edición de Random Cómic, más que un tratado firmado por una sola persona.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas en castellano y ofrece un soporte físico para consultar y conservar una publicación gráfica. La versión Kindle evita transportar el volumen, aunque una pantalla de mayor tamaño puede facilitar la apreciación de los elementos visuales.",
+      "texto": "En tapa dura, sus 160 páginas se prestan mejor al regalo y a conservar el trabajo visual de las autoras. En Kindle se lee en el móvil o en tableta cuando prima llevarlo encima frente a hojearlo en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juegos reunidos feministas (temas de hoy), de Ana Galvañ y Patricia Escalona, comparte una firma y el interés feminista que sugiere su título, pero se presenta como juegos reunidos. A calzón quitado (La Volátil), de Agustina Guerrero, se diferencia porque concentra la autoría en una sola de las participantes de Pecadoras capitales (Random Cómics).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499987149",
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b3083a8249f1664b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

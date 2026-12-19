@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "«Mia» no es la culpa: 01 (No ficción), de Marco Antonio Heredia Núñez, encaja con quien busca un relato en primera persona en torno a la culpa y la memoria. Sus 145 páginas lo hacen abordable para quien prefiere lecturas breves y directas. Quien busque una novela de ficción o un ensayo académico encontrará otro tipo de libro.",
+      "texto": "«Mia» no es la culpa: 01 (No ficción) se dirige a lectores adultos interesados en el ensayo y las publicaciones de no ficción. Marco Antonio Heredia Núñez firma un volumen de 145 páginas en castellano. Su clasificación lo aleja de las novelas de fantasía y de los libros infantiles, aunque puede encajar con quien busca textos de reflexión de extensión moderada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Letrame, en castellano, así que no hay que elegir entre formatos. Con 145 páginas es un volumen ligero para llevar en el bolso, subrayar y releer pasajes concretos. Su fecha de publicación es 2026-10-23, por lo que llega como edición reciente.",
+      "texto": "«Mia» no es la culpa: 01 (No ficción) se ofrece en tapa blanda, con 145 páginas. La edición de Letrame S.l. proporciona un volumen físico relativamente breve, cómodo para transportar y leer por partes. El papel también permite marcar páginas y volver a determinados pasajes sin utilizar un dispositivo electrónico.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "fecha_publicacion"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "«Mia» no es la culpa: 01 (No ficción) puede ponerse junto a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, dentro de las lecturas de no ficción. La obra de María Belmonte anuncia su interés por figuras inconformistas; la de Marco Antonio Heredia Núñez se presenta como ensayo y tiene 145 páginas. Son propuestas de distinta autoría y planteamiento editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eea2363ad79f3bc1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

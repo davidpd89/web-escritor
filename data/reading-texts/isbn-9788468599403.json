@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sentir el corazón de nuestra madre encaja con lectores interesados en la espiritualidad que buscan una lectura de extensión reducida. Sus 82 páginas y su orientación religiosa se apartan de las preferencias de quienes buscan una novela de ficción extensa.",
+      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad que buscan una lectura breve de 82 páginas. No encaja con quien busca una novela o un libro infantil, porque Cristina Martínez Segura O. P. firma un texto de ese ámbito religioso.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 82 páginas, una extensión que facilita completar la lectura en pocas sesiones. La cubierta flexible permite llevar el volumen consigo para retomarlo en distintos momentos del día.",
+      "texto": "Sentir el corazón de nuestra madre solo consta en tapa blanda de Bubok Publishing, con 82 páginas en castellano de Cristina Martínez Segura O. P. Es un ejemplar breve para llevar en el bolso, leer por partes en un trayecto y subrayar pasajes de religión y espiritualidad sin cargar un tomo grueso. Para regalarlo o guardarlo como libro de consulta duradero, la cubierta flexible exige más cuidado que una tapa dura.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es Cuando ya no está, también de Cristina Martínez Segura O. P., por compartir autoría. Frente a 2050: Perspectivas para la Iglesia, Sentir el corazón de nuestra madre se centra en la figura materna que anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468599380",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c92a50e1dfa4be6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en Cortázar desde una perspectiva artística vinculada a la fotografía. Su extensión de 64 páginas responde a una propuesta breve, diferente de la búsqueda de una novela extensa o una recopilación narrativa.",
+      "texto": "Encaja con personas interesadas en la cultura visual y el juego gráfico en torno a la figura de Cortázar, y no con quienes busquen un tratado extenso o una biografía cronológica. Cortázar fotolúdico reúne piezas de Varios autores con vocación de objeto breve. Quienes esperen un desarrollo narrativo largo no lo encontrarán en esta propuesta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Asunto Impreso presenta esta aproximación fotográfica a Cortázar en un volumen de 64 páginas. La combinación de cubierta flexible y extensión reducida facilita su transporte y la consulta junto a otras publicaciones de arte y diseño. Su formato físico permite incorporarlo a una colección personal de publicaciones artísticas y volver sobre sus páginas en cualquier momento.",
+      "texto": "Solo se ofrece en tapa blanda, con 64 páginas editadas por Asunto Impreso. Su brevedad lo hace manejable para hojear en ratos libres o regalar como detalle visual compacto. No hay versión digital ni de audio en este catálogo.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guarda afinidad de objeto y ocio visual con Mi diario de lecturas: Un rincón para rememorar tus historias favoritas, de Varios autores. Ambos se sitúan cerca del consumo cultural ligero y del registro personal de lecturas. Se diferencian en que Cortázar fotolúdico gira en torno a un enfoque fotográfico y lúdico vinculado a Cortázar, mientras que la obra afín funciona como cuaderno para anotar historias.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05f00291f5c93ceb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "227bc2e04f8498ac",
+  "origen": "gemini-web"
 }

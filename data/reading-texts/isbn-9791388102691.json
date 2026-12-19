@@ -4,46 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en los cómics de aventuras ambientados en épocas de conflictos históricos. Su combinación de personajes animales y enfrentamientos feudales se aleja de las historias infantiles centradas en situaciones cotidianas.",
+      "texto": "Encaja con lectores juveniles y adultos que siguen cómics de aventuras e historia, con un conejo ronin como protagonista. No es la opción para quien busque un cuento infantil breve o una historia sin guerras entre señores feudales.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como una novela gráfica, siguiendo las viñetas que desarrollan las aventuras del conejo ronin. Es el noveno volumen de la colección Saga y sitúa la acción en el contexto de las guerras civiles de Japón.",
+      "texto": "Se lee como un volumen de cómic de 392 páginas, siguiendo la continuación de la colección Saga. El título lo identifica como el nº 09, por lo que conviene situarlo dentro de esa serie antes de empezar.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 392 páginas en una edición con solapas para quienes prefieren apreciar las viñetas sobre papel. Kindle permite llevar el volumen completo en un dispositivo electrónico sin cargar con el ejemplar físico.",
+      "texto": "En tapa blanda, la edición en rústica con solapas permite leer las viñetas en papel y guardar el volumen junto al resto de la colección. En Kindle se transporta mejor, aunque la lectura de páginas completas depende más del tamaño de pantalla.",
       "evidencias": [
-        "numero_paginas",
         "edicion",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los niños de la Resistencia 10. La guerra no ha acabado comparte con Usagi Yojimbo Saga nº 09 el trasfondo de los conflictos bélicos, aunque aborda la liberación tras el desembarco de Normandía. Johnny Red. El Hurricane (One Shot) traslada los enfrentamientos al combate aéreo de la Segunda Guerra Mundial, frente a las disputas feudales del conejo ronin.",
+      "texto": "Se acerca a Issak 17 por compartir formato de cómic seriado y numeración avanzada dentro de una colección. Se diferencia de Los niños de la Resistencia 10. La guerra no ha acabado, situado en torno al desembarco de Normandía frente al Japón de finales del siglo XVI de este volumen.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388439254",
-        "isbn-9791388003738"
+        "isbn-9788467982572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa4da228a11f0cc7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

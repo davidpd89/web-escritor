@@ -4,37 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía traducida y en poemarios acompañados de una introducción a la obra. Su composición en poemas responde a una forma de lectura distinta de la que busca quien prefiere una historia desarrollada mediante capítulos narrativos.",
+      "texto": "Se dirige a lectores adultos interesados en la poesía traducida y en ediciones que incorporan un prólogo. La serpiente de Gilgamesh y otros poemas: Traducción y prólogo de Abdul Hadi Sadoun: 58 reúne textos poéticos de Ghareeb Iskander en 82 páginas. No encaja con quien busca una novela de argumento continuo o una narración extensa.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Averso Poesía incorpora traducción y prólogo de Abdul Hadi Sadoun, tal como indica el título. Presenta los poemas de Ghareeb Iskander en castellano y consta de 82 páginas. Se publica en tapa blanda y el título incluye el número 58, que permite identificar esta edición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 82 páginas de la edición en tapa blanda conforman un volumen de extensión reducida. El formato impreso facilita alternar la lectura de los poemas con la consulta del prólogo y conservar anotaciones junto a los versos.",
+      "texto": "La serpiente de Gilgamesh y otros poemas: Traducción y prólogo de Abdul Hadi Sadoun: 58 está disponible en tapa blanda. Sus 82 páginas permiten llevar el volumen en papel y alternar la lectura de los poemas con la consulta del prólogo. Es una edición en castellano de Averso Poesía, pensada para la lectura física de una obra breve.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con la obra de Ghareeb Iskander la composición mediante poemas. El rasgo diferencial del volumen de Ghareeb Iskander es que incorpora una traducción y un prólogo firmados por Abdul Hadi Sadoun, además de presentar a Gilgamesh en su título.",
+      "texto": "Comparte el género poético con 100 poemas para matar el tiempo, de Manuel Vivanco, pero la obra de Ghareeb Iskander incorpora una traducción y un prólogo de Abdul Hadi Sadoun. También puede compararse con 12 sones para 12 poetas, de Anthony Geist y Paco Díez: ambos títulos presentan la poesía como eje, aunque este último anuncia sones dedicados a poetas, mientras que La serpiente de Gilgamesh y otros poemas: Traducción y prólogo de Abdul Hadi Sadoun: 58 reúne poemas de un único autor.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be2393aab03986e8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6dd2fd44ac9c639c",
+  "origen": "copilot-web"
 }

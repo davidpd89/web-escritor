@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el pensamiento cristiano, la reflexión sobre la fe y las cuestiones filosóficas relacionadas con la conducta humana. Su planteamiento se aleja de la narrativa de ficción y de los manuales religiosos de carácter práctico.",
+      "texto": "Encaja con lectores adultos que quieren acercarse a San Agustin y a cuestiones de fe, pecado y redención en un volumen breve. No encaja con quien busque una biografía moderna y lineal, porque el interés está en la reflexión teológica y filosófica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata el pecado, la redención y la revelación desde la teología cristiana. También se lee como aportación a la psicología y a la filosofía política de Occidente, con la fe como fuerza de transformación personal.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de bolsillo reúne sus 128 páginas en un volumen físico de Penguin Clásicos. Su extensión permite llevar una edición compacta, adecuada para quien prefiera consultar o leer el texto en papel sin transportar un libro voluminoso.",
+      "texto": "Está en tapa blanda y consta de 128 páginas, así que es una edición ligera para leer en trayectos o llevar en el bolso. Su extensión breve facilita una primera lectura completa y posteriores relecturas por partes.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es Confesiones, de San Agustin, porque ambas remiten al mismo autor y a la misma obra de fondo. Frente a De catechizandis rudibus. Guía para un Primer Anuncio: 20 (BAC SELECCIONES), también de San Agustin, este volumen se centra en la confesión personal y no en una guía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399300925",
+        "isbn-9788422023104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0529e5b7574a3f61",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cf78c8d8754653f7",
+  "origen": "meta-web"
 }

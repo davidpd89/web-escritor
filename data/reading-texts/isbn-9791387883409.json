@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan Ya es Navidad: Historias, recetas y manualidades para vivir la Navidad juntos. (Álbumes locomotora), de Birgitta Sif, con cuentos, recetas y manualidades en 112 páginas. No encaja con quien busca solo recetario o solo cuento sin parte práctica.",
+      "texto": "Encaja con familias que quieren cuentos, recetas y manualidades para vivir la Navidad juntos, con un osito y su mamá como hilo de las historias. Birgitta Sif intercala galletas y adornos para hacer en cocina y salón durante diciembre. Sus 112 páginas no encajan con quien busque solo una historia breve sin actividades.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 112 páginas que resisten el uso cada diciembre, las manchas de cocina y el recorte de adornos. La encuadernación rígida queda bien para dejar el libro a mano en el salón durante todo el mes y retomarlo por partes.",
+      "texto": "La edición de Album Locomotora es en tapa dura y suma 112 páginas en castellano. La cubierta rígida protege el volumen durante el uso en cocina, al hacer manualidades y al volver a él cada diciembre. También funciona como regalo familiar pensado para conservarse, no para una sola lectura.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cookids: El juego de recetas para hacer en familia, de Anaísa Eugenia López, comparte cocina en familia. Difiere porque Birgitta Sif suma cuentos y manualidades navideñas en 112 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788448045784"
       ]
     }
   ],

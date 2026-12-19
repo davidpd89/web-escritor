@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en Un Miedo Constante: Viviendo con una Madre Moribunda de Daniel Laubhan. Quien no busque un testimonio de 36 páginas sobre vivir con una madre moribunda no encaja tanto con esta propuesta.",
+      "texto": "Encaja con lectores adultos de memorias breves sobre convivir con una madre moribunda, como anuncia Daniel Laubhan en el subtítulo. Sus 36 páginas lo alejan de quien busque una biografía extensa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda con 36 páginas de Lulu Press, formato breve que se lee en una sentada y se guarda fácil. Al estar disponible solo en esa edición, la lectura se realiza en papel.",
+      "texto": "Se ofrece solo en tapa blanda, con 36 páginas de biografías y memorias de Daniel Laubhan. Su brevedad permite leerlo de una vez, guardarlo sin ocupar apenas y prestarlo sin cargar con un volumen grueso. Quien espere una edición extensa o rígida encontrará un cuadernillo flexible.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1 de 700. Mi historia, de Rocío Ortega López, también anuncia una historia personal en el título, con otra autoría. Este se diferencia porque centra esa experiencia en una madre moribunda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933"
       ]
     }
   ],

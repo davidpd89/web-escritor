@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que disfrutan de los misterios relacionados con figuras femeninas y el mundo de la pintura. Su planteamiento narrativo responde a una búsqueda distinta de la de quienes desean consultar una biografía artística o un estudio académico sobre pintura.",
+      "texto": "El misterio de la pintora rebelde, de Chiara Montani, encaja con lectores de novela histórica interesados en los misterios y en historias relacionadas con la pintura. Sus 368 páginas plantean una lectura de extensión media. Quien busque un ensayo sobre técnicas artísticas o una biografía documental encontrará un enfoque distinto al de esta novela.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación resistente para una novela de 368 páginas destinada a conservarse o regalarse. Kindle permite leer la obra durante desplazamientos y ajustar el tamaño de letra sin transportar el volumen impreso.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La sonata sin nombre (Grandes novelas), de Beatriz O'Shea, ofrece un punto de comparación por la presencia de referencias artísticas en su planteamiento. Chiara Montani vincula el misterio con una figura dedicada a la pintura, mientras que el título de Beatriz O'Shea remite al ámbito musical.",
+      "modulo": "que_formato_elegir",
+      "texto": "El misterio de la pintora rebelde tiene 368 páginas y puede leerse en tapa dura o Kindle. La edición física de Istoría permite conservarlo en una biblioteca o regalar un ejemplar encuadernado; Kindle facilita llevar la novela en un lector electrónico o dispositivo compatible sin ocupar espacio físico.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El silencio de la reina, de Fiona Davis, figura entre las lecturas relacionadas con El misterio de la pintora rebelde, de Chiara Montani. Ambas se sitúan en el entorno de la narrativa del catálogo, pero la propuesta de Montani se identifica expresamente con la novela histórica y presenta un misterio vinculado a una pintora. La comparación permite buscar otra autora sin atribuir a ambos libros el mismo argumento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466685108"
+        "isbn-9788467081589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3f99da5adf62ded",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e30624742f9eacb6",
+  "origen": "copilot-web"
 }

@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788433949189",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de poesía que prefieren un libro breve, de 80 páginas, de David Refoyo. No encaja con quien busca una novela extensa o un texto en prosa narrativa, porque la edición se incluye en poesía.",
+      "texto": "Es para quien busca poesía breve, en un libro de 80 páginas de David Refoyo. No es para quien espera narrativa extensa o un ensayo sobre alimentación, pese a la mención del título.",
       "evidencias": [
-        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 80 páginas forman un volumen ligero para llevar y releer por partes. En Kindle se puede abrir en el móvil en cualquier momento, sin cargar el ejemplar en papel.",
+      "texto": "En Tapa blanda, Las ganas de comer Oreo, de David Refoyo, funciona como poemario ligero de 80 páginas para llevar, abrir por un poema y releer sin orden fijo. En Kindle queda en el móvil para lecturas cortas en esperas o trayectos, sin cargar el ejemplar de La Bella Varsovia. Para subrayar o regalar en papel, la edición física resulta más tangible; para acceso inmediato, gana el digital.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Los restos, también de David Refoyo, por compartir autoría. Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, aquí el libro suma 80 páginas y firma David Refoyo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412837971",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "412d377579ac9775",
+  "fuente_hash": "28c4e9e934110d44",
   "origen": "meta-web"
 }

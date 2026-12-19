@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los clásicos del terror y en la narrativa breve. La estructura de cuentos permite alternar historias independientes, frente a la experiencia de quienes prefieren seguir una única trama novelesca durante todo el volumen.",
+      "texto": "Esta colección encaja con lectores adultos interesados en el terror clásico y los cuentos de ficción. Sus 512 páginas ofrecen una recopilación extensa de relatos de un mismo autor, frente a las novelas que desarrollan una única trama. Por su género, se aleja de las preferencias de quienes buscan romance o narrativa contemporánea.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 512 páginas de relatos en castellano y permite conservar la recopilación como volumen físico de consulta y relectura. El formato Kindle evita transportar un ejemplar de esa extensión y permite ajustar el tamaño de letra durante las sesiones de lectura.",
+      "texto": "Cuentos de Terror / Horror Stories puede leerse en tapa blanda o Kindle. La edición física de Penguin Clásicos reúne 512 páginas en castellano y permite conservar los relatos en papel; Kindle facilita llevar esa misma extensión en un lector electrónico o en el móvil. La elección depende de si se prefiere manejar un volumen impreso o leer en pantalla.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esta recopilación comparte autor con Dagón y otros relatos, otra obra vinculada al terror y la narrativa breve. La diferencia está en la firma: aquí aparece un único autor, mientras que el título afín acredita también a Tomás Hijo. Con 512 páginas, esta edición ofrece una extensión concreta para comparar ambas lecturas.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788445019856"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43f53a3acfe378f5",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

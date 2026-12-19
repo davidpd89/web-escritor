@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una monografía centrada en El escultor Alfonso Martínez (1612-1668): 131 (Arte Hispalense) de Francisco José Martín López, con interés por la escultura barroca sevillana. No encaja con quien espera novela o relato divulgativo general, porque el enfoque es biográfico y de arte y diseño.",
+      "texto": "Encaja con lectores atraídos por la trayectoria de Alfonso Martínez entre 1612 y 1668 a lo largo de 206 páginas. Queda lejos de quienes buscan una guía práctica o un relato ajeno a las artes visuales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la trayectoria de Alfonso Martínez entre 1612 y 1668 desde el estudio del arte sevillano. El volumen de Francisco José Martín López se inscribe en la serie Arte Hispalense y aparece con sello de Diputación de Sevilla.",
+      "texto": "Examina la figura del escultor Alfonso Martínez entre 1612 y 1668 dentro de la serie Arte Hispalense. Francisco José Martín López articula el volumen en el cruce entre biografía y arte.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 206 páginas de extensión media que se maneja bien en lectura de consulta y subrayado. Ese formato facilita llevarlo a archivo, biblioteca o clase sin peso extra.",
+      "texto": "Solo se edita en Tapa blanda con 206 páginas, un formato práctico para anotar y revisar láminas en mesa. Carece de edición digital o sonora, por lo que conviene a quien prefiere el papel físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el acercamiento vital con Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad), de María del Pilar García Herrador. Se aparta de ese título por centrarse en la escultura barroca y no en el cine.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51683a8c566e4abf",
-  "origen": "meta-web"
+  "fuente_hash": "193d2e4edf857eb3",
+  "origen": "gemini-web"
 }

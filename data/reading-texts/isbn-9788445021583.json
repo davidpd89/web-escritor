@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la ciencia ficción en series largas y con mundo propio. No encaja con quien quiera empezar desde cero, porque el título lo identifica como el n.º 02/03 de Silo.",
+      "texto": "Encaja con lectores adultos de ciencia ficción que ya conocen la trilogía, porque el título lo identifica como el n.º 2. Sus 576 páginas de Hugh Howey no encajan con quien busque empezar por una historia independiente y breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en libro de bolsillo de Booket, dentro de Ciencia Ficción. Sus 576 páginas forman un volumen grueso para llevar en un bolsillo pequeño, aunque el formato de bolsillo lo hace más manejable que una edición grande. Es una lectura para sesiones largas en casa, donde se puede seguir el orden de Silo nº 02/03: Shift sin perder el hilo.",
+      "texto": "Silo nº 02/03: Shift (Ed. Tie-in): 2 (Ciencia Ficción) se ofrece en tapa blanda como libro de bolsillo de Booket, con 576 páginas. El formato ayuda a manejar un volumen largo, aunque sigue siendo un libro para mochila amplia o lectura en casa. Quien siga la serie en papel mantendrá continuidad física con la entrega anterior.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se lee después de Silo nº 01/03: Wool: La primera entrega de la trilogía que ha inspirado la serie de TV.: 1 (Ciencia Ficción), de Hugh Howey. Frente a 1984, de George Orwell, este volumen depende de una entrega anterior de su serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021286",
+        "isbn-9788445021248"
       ]
     }
   ],

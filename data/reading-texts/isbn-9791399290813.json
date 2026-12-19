@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer Emma de Jane Austen en castellano en una edición extensa de 560 páginas. No encaja con quien busque una lectura breve o una edición de bolsillo, porque esta propuesta apuesta por el texto completo en un volumen amplio.",
+      "texto": "Es para lectores adultos de romance que buscan Emma, de Jane Austen, en una edición de 560 páginas. Quien prefiera un libro breve o una historia infantil encontrará aquí una extensión mayor y un público distinto.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 560 páginas quedan bien protegidas para la relectura y para tener el libro en la estantería. En Kindle, ese mismo texto se lleva entero en el móvil y resulta más manejable para leer fuera de casa.",
+      "texto": "La tapa dura protege mejor un ejemplar de 560 páginas de Emma, pensado para conservar, releer y regalar en papel. Kindle aligera el transporte y permite llevar Emma en el móvil o en lector electrónico sin cargar el volumen de Ediciones Mi-lla. Si se va a leer en casa, manda el papel; si se lee en trayectos, manda la pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma: 3 (Nueva), de Jane Austen, presenta la misma obra de la misma autora, así que la diferencia está en la edición y no en la historia. Emma (Biblioteca Jane Austen), también de Jane Austen, comparte autora y título, y sirve para comparar ediciones antes de decidir cuál conviene tener.",
+      "texto": "La Abadía de Northanger, de Jane Austen, comparte autora y época literaria con Emma. Se diferencia en el foco del título: una nombra a Emma y la otra sitúa la atención en una abadía.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387877347",
-        "isbn-9788408304982"
+        "isbn-9788491057345",
+        "isbn-9781387889938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "459efd06cd46909a",
+  "fuente_hash": "6a542a23fd03e330",
   "origen": "meta-web"
 }

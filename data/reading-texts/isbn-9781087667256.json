@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores que empiezan con fantasía breve: El libro mágico y místico de todas las cosas (Literary Texts), de Dona Rice, tiene 34 páginas y está clasificado en infantil. No encaja con quien busque una novela de fantasía larga o un texto sin ilustraciones.",
+      "texto": "Encaja con público infantil que disfruta de la fantasía y de libros cortos, porque El libro mágico y místico de todas las cosas (Literary Texts), de Dona Rice, tiene 34 páginas. Sirve para una lectura breve compartida o autónoma según la edad. No encaja con quien busca una novela larga para lectores mayores.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa blanda, con 34 páginas fáciles de sostener para manos pequeñas y de guardar en mochila. Ese formato de Teacher Created Materials, Inc resulta práctico para lectura compartida y para llevar a clase.",
+      "texto": "Solo está en Tapa blanda, ligera para manos pequeñas y para llevar sus 34 páginas a clase o de viaje. Es un ejemplar para hojear y releer en papel. Quien quiera leerlo en pantalla no tiene esa opción aquí.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, por el público infantil. Se diferencia porque El libro mágico y místico de todas las cosas (Literary Texts) es de Dona Rice y tiene 34 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410558595"
       ]
     }
   ],

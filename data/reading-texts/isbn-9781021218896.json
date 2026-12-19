@@ -1,34 +1,30 @@
 {
   "id": "isbn-9781021218896",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia constitucional y los fundamentos jurídicos de la independencia. Su contenido encaja con consultas sobre derecho e instituciones políticas, pero no con quienes buscan una narración histórica protagonizada por personajes o acontecimientos novelados.",
+      "texto": "Encaja con quien consulta textos constitucionales mexicanos ligados a la independencia proclamada el 16 de Setiembre de 1810. No encaja con quien busca la normativa mexicana vigente para un caso actual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 78 páginas en castellano, una extensión manejable para consultar el texto constitucional y localizar sus referencias históricas. Publicada por Legare Street Press, permite trabajar con un ejemplar físico y señalar pasajes durante la lectura.",
+      "texto": "La edición es en tapa blanda y suma 78 páginas. Su extensión breve permite leerla de una vez o revisarla como documento de consulta.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Constitución Federal De Los Estados Unidos Mexicanos: Con Todas Sus Adiciones, Reformas Y Leyes Organicas comparte el interés por los textos constitucionales, pero su título destaca las reformas y las leyes orgánicas. La obra principal, en cambio, vincula expresamente su fundamento político con la proclamación y consumación de la independencia.",
+      "texto": "Se compara con Constitución Federal De Los Estados Unidos Mexicanos: Con Todas Sus Adiciones, Reformas Y Leyes Organicas, también atribuido a Mexico. Ambos son textos constitucionales mexicanos, pero aquel anuncia adiciones, reformas y leyes orgánicas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781021237835"
@@ -37,6 +33,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04d0803f5574bd1d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "23c436f23605db37",
+  "origen": "meta-web"
 }

@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788408280156",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de romance de Anna Todd que quieren reunir varios títulos de After en un estuche. No encaja con quien busca un solo volumen breve, porque suma 2593 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Consta solo en tapa blanda, como libro de bolsillo para conservar el conjunto en papel. Sus 2593 páginas hacen que sea una opción para leer en casa más que para llevar a diario.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con After. Almas perdidas (Serie After 3), de Anna Todd, porque ese título forma parte de lo que anuncia el estuche. Se diferencia de Sunrise. El último amanecer, también de Anna Todd, porque aquel título no se presenta como estuche de After.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408135678",
+        "isbn-9788408320593"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f89747dde999cb21",
+  "origen": "meta-web"
+}

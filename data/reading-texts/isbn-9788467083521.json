@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a José Antonio Lucero y busca novela histórica extensa; consta de 608 páginas y la editorial la incluye en novela histórica. No encaja si se busca relato breve infantil o ensayo de arte, por género y extensión.",
+      "texto": "Quien busca novela histórica de largo recorrido encuentra en Tu risa me hace libre una opción acorde a ese interés, mientras que no encaja con quien prefiere lecturas breves o no ficción. José Antonio Lucero firma esta obra de Editorial Espasa que alcanza las 608 páginas. El volumen exige continuidad y tiempo sostenido.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura y Kindle permiten adaptar Tu risa me hace libre a distintos hábitos de lectura. Con 608 páginas, la tapa dura ofrece mayor presencia para biblioteca o regalo, mientras que Kindle facilita llevar el volumen completo en pantalla. Ninguno de los dos formatos contempla escucha en audio.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El alumno (Best Seller | Ficción), comparte autor, José Antonio Lucero, y género de novela histórica, con distinta historia y extensión. Con La maestra (Best Seller | Ficción) coincide también en autoría y sello, aunque cada título aborda otro momento histórico.",
+      "texto": "Con La madrina de guerra (Best Seller | Ficción), de José Antonio Lucero, Tu risa me hace libre comparte autoría y ambientación histórica. A diferencia de 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison y Thimothee Montaigne, se presenta como novela histórica de 608 páginas y no como historieta.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387871161",
-        "isbn-9788410381919"
+        "isbn-9788413148526",
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37c152aaf61879df",
-  "origen": "meta-web"
+  "fuente_hash": "b005b070c2bc2839",
+  "origen": "gemini-web"
 }

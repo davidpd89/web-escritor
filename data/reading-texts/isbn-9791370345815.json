@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil que busca fantasía con unicornios en edición en castellano de Susaeta Ediciones. No encaja con quien busca ensayo o narrativa sin elementos fantásticos, porque la editorial la incluye en infantil.",
+      "texto": "Encaja con lectores infantiles que buscan fantasía con unicornios mágicos en una lectura de 128 páginas. Quien prefiera historias sin elementos mágicos o libros mucho más largos encontrará aquí una propuesta distinta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 128 páginas en tapa dura. Ese soporte aguanta mejor el uso infantil y el préstamo, y sirve como regalo.",
+      "texto": "En tapa dura, La sociedad de los unicornios mágicos queda como ejemplar físico de 128 páginas para leer, releer y guardar junto a otros libros infantiles. La cubierta rígida protege mejor el volumen si va a pasar de mano en mano o se piensa regalar. No hay edición en tapa blanda ni digital entre los formatos disponibles, así que quien lo quiera en pantalla tendrá que valorar esa ausencia.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Abril Abremundos 1 - El bosque susurrador comparte la magia como motor de la aventura infantil. Se diferencia en el centro de interés, aquí una sociedad de unicornios mágicos frente al bosque susurrador de aquel título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],

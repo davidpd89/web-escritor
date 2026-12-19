@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788410390379",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niebla y ruinas: Historias en el corazón de fromsoftware (Games) se orienta a lectores interesados en la fantasía y en publicaciones relacionadas con los videojuegos, según indica su título. Sus 192 páginas ofrecen una extensión contenida; encaja menos con quien busca una novela de fantasía especialmente larga o una obra ajena a las referencias del ámbito de los videojuegos.",
+      "texto": "Encaja con quien busca ensayo y ocio y aficiones en torno a fromsoftware, como anuncia el subtítulo Historias en el corazón de fromsoftware, y con quien ya conoce ese universo de juego. Sus 192 páginas y la firma de Eva Cid lo plantean como lectura de análisis, no como partida guiada. No encaja con quien prefiera una novela o una guía práctica paso a paso.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Niebla y ruinas: Historias en el corazón de fromsoftware (Games) está editado en tapa dura, con 192 páginas en castellano. La encuadernación rígida permite conservar el volumen como libro de consulta o incorporarlo a una colección física. Por su extensión, también puede regalarse sin recurrir a un tomo de gran tamaño.",
+      "texto": "La edición de Dolmen Games es en tapa dura, con 192 páginas, pensada para consultarla a menudo y guardarla en estantería junto a otros libros de ocio. La cubierta rígida protege mejor en mochila y al prestarla, aunque pesa más que una blanda de igual extensión. También es la opción más presentable si se compra para regalar.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Tras esa montaña está la orilla, porque ambas obras llevan la firma de Eva Cid y permiten seguir a la misma autora en otro título. La diferencia está en el objeto anunciado: Niebla y ruinas: Historias en el corazón de fromsoftware se presenta como ensayo de ocio y aficiones, con 192 páginas en tapa dura. Quien llegue por la autora puede contrastar así tema y formato antes de elegir.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788494704345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d20dfe42f21efda5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3226694cd56ad0da",
+  "origen": "meta-web"
 }

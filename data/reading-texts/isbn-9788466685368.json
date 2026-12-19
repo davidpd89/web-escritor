@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La madre se dirige a lectores adultos de novela histórica interesados en la maternidad, la fe y los conflictos familiares bajo el poder de Roma. Su tratamiento de la crucifixión, la pérdida y la persecución puede resultar menos adecuado para quienes buscan una narración ligera o ajena a la temática religiosa.",
+      "texto": "Se dirige a lectores adultos interesados en la novela histórica de temática religiosa, las relaciones familiares y los conflictos vinculados con la fe. Encaja menos con quienes buscan una narración centrada en campañas militares, pues concede especial atención a la maternidad, el duelo y el perdón.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,21 +13,32 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La madre combina una recreación del siglo I con una perspectiva íntima sobre María de Nazaret y su experiencia como madre. La persecución de una familia por agentes del poder imperial introduce un conflicto externo, mientras que el dolor, el perdón y la fe articulan la dimensión personal de la novela.",
+      "texto": "Propone una novela histórica que combina la dimensión íntima de la maternidad con la persecución ejercida por el poder imperial. El conflicto exterior alrededor de una reliquia convive con el testimonio personal de María de Nazaret sobre la pérdida de su hijo.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 536 páginas, la tapa dura con sobrecubierta ofrece una edición física para conservar o regalar, mientras que la tapa blanda facilita una lectura en papel menos rígida. Kindle permite llevar la novela en el móvil o lector electrónico, y el audiolibro ofrece la posibilidad de escucharla durante desplazamientos u otras actividades.",
+      "texto": "La tapa dura con sobrecubierta proporciona una encuadernación rígida para conservar sus 536 páginas o entregar el libro como regalo. La tapa blanda favorece el transporte, mientras que Kindle permite leer sin cargar con el volumen físico. El audiolibro ofrece la posibilidad de seguir la narración durante desplazamientos o tareas cotidianas.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La madre comparte autor y temática cristiana con Estuche José María Zavala: Últimas noticias de Jesús + Los Doce. Mientras el estuche aborda la figura histórica de Jesús y los orígenes del cristianismo, la novela centra su atención en la experiencia maternal de María de Nazaret y el sufrimiento familiar.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467084511"
       ]
     }
   ],

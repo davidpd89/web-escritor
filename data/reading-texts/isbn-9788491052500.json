@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en ensayo y en política que quieren un texto corto de 152 páginas de Giulio Mazarino. No encaja si buscas actualidad inmediata o manual práctico, porque se incluye en ensayo, filosofía, historia.",
+      "texto": "Encaja con quien lee ensayo político breve, en 152 páginas, firmado por Giulio Mazarino. Quien busque actualidad inmediata o un manual de campaña encontrará un enfoque de breviario, más reflexivo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda ocupa poco con sus 152 páginas y sirve para anotar; en Kindle de Penguin Clásicos se lleva entero en el móvil para consultas rápidas. Ambos son los formatos disponibles para Breviario para políticos (Penguin Clásicos).",
+      "texto": "En tapa blanda se lee como libro de bolsillo de Penguin Clásicos, con 152 páginas para subrayar y releer pasajes de Giulio Mazarino. En Kindle resulta más cómodo para llevar Breviario para políticos en el móvil y consultar una idea suelta sin cargar el volumen. Para regalar o dejarlo en la estantería pesa más el papel; para lectura a ratos, la pantalla gana en comodidad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "numero_paginas",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse junto a 99 fraudes: Así nos engañan, de Rubén Sánchez, por mirar la vida pública. Breviario para políticos se dirige a políticos desde el título, mientras que el otro se centra en fraudes y engaños.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24e9efa0eb538d1b",
+  "fuente_hash": "d025402e014a094f",
   "origen": "meta-web"
 }

@@ -1,28 +1,38 @@
 {
   "id": "isbn-9781021241467",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el derecho administrativo y su enseñanza histórica. Su planteamiento académico, vinculado a una cátedra del Instituto De Oaxaca, se aleja de la narrativa de ficción y de los manuales de divulgación general.",
+      "texto": "Encaja con quien estudia derecho administrativo y busca un texto vinculado a las lecciones de Teodosio Lares. No encaja con quien necesita normativa administrativa vigente para resolver un trámite actual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y transportar las 132 páginas de esta obra jurídica sin recurrir a un volumen de cubierta rígida. Es una edición física de Legare Street Press, apropiada para subrayar pasajes y revisar conceptos durante el estudio.",
+      "texto": "La edición disponible es en tapa blanda y tiene 132 páginas. Resulta manejable para leerlo seguido o consultarlo por partes durante el estudio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Breve Reseña De Los Fenómenos Que Presentan Los Cuerpos En El Estado Esferoidal: Según Las Lecciones Que De Esta Nueva Parte De La Física Ha Dado En ... En El Curso Académico De 1855 Á 1856, también de Anónimo, este libro cambia la física por el derecho administrativo. Coinciden en proceder de lecciones y en presentarse como textos de estudio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021273420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9602f32a678545d7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dab046c328b37aef",
+  "origen": "meta-web"
 }

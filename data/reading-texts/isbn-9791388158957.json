@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia de los santos africanos, de Federico Garcia Antonio, Antonio Rodríguez Valdés, es para quien quiere conocer el panteón tratado en Religión y espiritualidad desde su historia. Sus 150 páginas en tapa blanda permiten una lectura seguida sin ser un tratado extenso. Quien no busque contenido religioso no encontrará aquí lo que espera.",
+      "texto": "Historia de los santos africanos se dirige a lectores interesados en la religión y la espiritualidad, especialmente en la figura de los santos africanos. Por su temática, encaja menos con quienes buscan una novela de ficción o una lectura centrada en aventuras. Es una obra de 150 páginas escrita por Federico Garcia Antonio y Antonio Rodríguez Valdés.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Las 150 páginas de Ceiba World Music se abren con comodidad para consulta y para llevar a reuniones. El formato blando también facilita marcar pasajes.",
+      "texto": "Historia de los santos africanos está disponible en tapa blanda, en una edición de 150 páginas publicada por Ceiba World Music. Este formato permite consultar y releer el contenido en papel sin el volumen físico de una obra mucho más extensa. Su extensión también facilita organizar la lectura en varias sesiones breves.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de los santos africanos puede compararse con Ceremonias de los santos I y El oráculo de Ifa y sus refranes I, ambos de Federico Garcia Antonio y Antonio Rodríguez Valdés. Los tres comparten autoría y referencias religiosas en sus títulos, pero orientan la lectura hacia asuntos distintos: la historia de los santos, sus ceremonias y los refranes asociados al oráculo de Ifa. La elección depende de cuál de esos temas interese consultar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388158902",
+        "isbn-9791388158933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1bf75f392b185909",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

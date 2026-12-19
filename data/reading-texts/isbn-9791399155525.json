@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una narración breve de ciencia ficción y no quieren comprometerse con una novela larga. Quien espere una trama extensa con muchos personajes encontrará otra cosa en La flor de la belleza, de Adrián Castrelo Ruadas.",
+      "texto": "Noventa y dos páginas de ciencia ficción concentran La flor de la belleza, de Adrián Castrelo Ruadas. Encaja con quienes prefieren lecturas breves de género especulativo en una tarde y no resulta idónea para quien busque una saga extensa o ensayo histórico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,21 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible de La flor de la belleza, de Adrián Castrelo Ruadas, es la tapa blanda en castellano de Terra Ignota Ediciones S.l. Con 92 páginas, es un volumen ligero que se lleva bien en el bolso o en la mochila y se termina en pocas sesiones. Quien busque una novela larga de ciencia ficción para muchos días encontrará aquí una lectura mucho más breve y manejable.",
+      "texto": "La flor de la belleza, de Adrián Castrelo Ruadas, se limita a Tapa blanda en su edición de Terra Ignota Ediciones con fecha 2026-10-01. Sus 92 páginas caben en cualquier bolsillo para una sesión corta de lectura física y resultan cómodas como detalle impreso breve. No dispone de edición para Kindle ni de versión en audio para escuchar en movimiento.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa en el mismo territorio especulativo que 1984, de George Orwell, y que 2.350, ¡El año del contacto!, de Carlos García Barbé. Frente a esos títulos, La flor de la belleza destaca por su extensión reducida de 92 páginas y por la autoría de Adrián Castrelo Ruadas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9fe7c9d6a1d72ac",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

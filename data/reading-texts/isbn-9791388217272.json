@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere Esta gata es Mía: Manual de cuidados gatunos, de Pedro Zuazua, una lectura breve y visual sobre convivencia con gatos contada en clave de humor. No encaja para quien busque un tratado veterinario extenso y técnico, ya que son 96 páginas en tono ligero y gráfico.",
+      "texto": "Encaja con lectores infantiles que buscan humor en formato de cómic y una gata como centro del título, Esta gata es Mía: Manual de cuidados gatunos. Quien espere una novela larga o una historia sin viñetas encontrará un libro breve, de 96 páginas, firmado por Pedro Zuazua.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 96 páginas en la edición de Editorial Eccomi S.l. Ese formato se abre bien sobre la mesa y sirve para consultar cuidados en casa, regalar y llevar en la mochila.",
+      "texto": "Solo consta en tapa blanda, un formato ligero para llevar y hojear sus 96 páginas en casa o fuera. Al no figurar tapa dura ni Kindle entre los formatos disponibles, la elección es esa edición en papel de Editorial Eccomi.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Mundiales del Humor (Súper Humor Mortadelo 69), de Francisco Ibáñez, por el humor gráfico, pero aquí el foco que anuncia el título es una gata y sus cuidados. Frente a Zipi y Zape. Futbolerías: ¡Las aventuras más futboleras de Zipi y Zape!, de Josep Escobar, cambia el fútbol por el tema gatuno.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402431585",
+        "isbn-9788402431592"
       ]
     }
   ],

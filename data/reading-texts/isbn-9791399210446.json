@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías literarias centradas en lugares, como la que propone Las ciudades de Concha Alós: 3 (Trazos). No encaja con quien espera una novela de Amparo Ayora del Olmo, porque la obra se incluye en biografías y memorias y ensayo.",
+      "texto": "Las ciudades de Concha Alós: 3 (Trazos) se dirige a lectores interesados en la literatura biográfica y el ensayo. Por su orientación hacia la no ficción, encaja menos con quienes buscan una novela de aventuras o una historia de evasión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda dentro de los formatos disponibles, con 140 páginas. Ese formato de Las ciudades de Concha Alós: 3 (Trazos) se lleva bien en bolso y se maneja cómodo para subrayar y anotar.",
+      "texto": "La edición en tapa blanda reúne 140 páginas en castellano. Su extensión permite llevar el ejemplar durante los desplazamientos y consultar pasajes concretos sin manejar un volumen demasiado extenso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las ciudades de Concha Alós: 3 (Trazos) admite una comparación con Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector) por el interés literario que suscitan ambas escritoras. La diferencia está en la autoría: Amparo Ayora del Olmo firma una obra dedicada a otra figura, mientras que Clarice Lispector firma su propio volumen.",
+      "evidencias": [
         "titulo",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410415836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "89d397f3a3664979",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

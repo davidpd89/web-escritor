@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Editorial Contraseña una novela breve de Brigitte Giraud sobre memoria y vida adulta. No encaja si espera manual o libro ilustrado, porque Vivir deprisa (SIN COLECCION) es narrativa contemporánea de 176 páginas.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una novela de 176 páginas de Brigitte Giraud frente a un volumen extenso. Es una lectura para terminar en pocas sesiones y sin exigencia de género. No encaja con quien busque fantasía, misterio, aventuras o un libro infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, que es el formato que aparece para Vivir deprisa (SIN COLECCION). Con 176 páginas de la edición de Editorial Contraseña en castellano, cabe en el bolso y se sostiene con una mano. La fecha de 2023-05-31 mantiene esa extensión breve sin necesidad de versión digital.",
+      "texto": "Solo consta en tapa blanda, en la edición de Editorial Contraseña, con 176 páginas de Brigitte Giraud que se llevan en bolso o mochila sin peso apreciable. En papel se puede subrayar, prestar y terminar en pocas sesiones fuera de casa. Al no constar en Kindle, quien lee solo en el móvil o en un lector electrónico no tiene esa opción en esta ficha.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "idioma",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 25 últimos veranos (Memorias) por el interés en lo vivido y el paso del tiempo que sugiere su título. Se diferencia de (A)típicas, firmado por dos autoras frente a la autoría única de Brigitte Giraud.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],

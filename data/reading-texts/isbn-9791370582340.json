@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics que buscan historias donde coinciden la ciencia ficción y el misterio. Su presentación como narrativa gráfica responde a intereses distintos de quienes prefieren novelas de investigación escritas exclusivamente en prosa.",
+      "texto": "El gran gaea-tima 09 encaja con aficionados al cómic que disfrutan de la ciencia ficción y el misterio. El título lo identifica como el n.º 09, un dato relevante para quienes buscan comenzar una colección desde el principio en lugar de continuar una lectura ya iniciada.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas en formato Bunko, pensado para una lectura manejable fuera de casa. Su encuadernación flexible facilita guardarla junto a otros volúmenes de cómic sin ocupar demasiado espacio.",
+      "texto": "La edición en tapa blanda de tipo Bunko contiene 160 páginas en castellano. Este formato compacto favorece la lectura durante los desplazamientos y permite almacenar el volumen junto a otras entregas sin dedicar demasiado espacio de la estantería.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El gran gaea-tima 09 comparte el terreno de la ciencia ficción gráfica con Blade runner 2019 integral: 1. Este último reúne una saga distópica ambientada entre una ciudad futurista y las colonias exteriores, mientras que El gran gaea-tima 09 presenta la combinación de misterio y ciencia ficción en un volumen de 160 páginas.",
+      "texto": "El gran gaea-tima 09 comparte con Blade runner 2019 integral: 1 la combinación de ciencia ficción y narración gráfica. La diferencia editorial es que el segundo reúne una saga completa ambientada en un futuro distópico, mientras que la obra de KENT presenta una entrega numerada de 160 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "afines_catalogo",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467986167"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fc321077a9431f8",
+  "fuente_hash": "d6007490cb852eaa",
   "origen": "chatgpt-web"
 }

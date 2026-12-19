@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Tupac Shakur; Solo Dios puede juzgarme: 0 (La otra h), de Antonio Solinas, una biografía en viñetas de 152 páginas sobre el rapero. Quien prefiera texto sin imágenes o biografías extensas sin formato cómic no encaja tanto aquí.",
+      "texto": "Encaja con lectores adultos interesados en Tupac Shakur y en leer una vida en cómic y novela gráfica. Sus 152 páginas lo dejan en una lectura breve; no encaja con quien busque una biografía extensa solo en texto.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tupac Shakur; Solo Dios puede juzgarme: 0 (La otra h) está disponible en Tapa blanda, con 152 páginas que se leen en una tarde y se guardan fácil. Ese formato deja ver el dibujo a buen tamaño y sirve para regalo o colección.",
+      "texto": "La opción es la tapa blanda de 152 páginas, manejable para leer y guardar sin el peso de un tomo grande. Para regalo funciona como volumen ligero; para llevarlo a diario, su extensión corta ayuda.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Almudena. Una biografía: Una biografía / A Biography porque ambos ponen una vida en el centro. Se diferencia de 200 de psa, donde Javier Marquina cuenta en primera persona el declive de su padre, mientras aquí el título sitúa a Tupac Shakur como figura biografiada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985665",
+        "isbn-9788426426536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb51d7f8eed42981",
+  "fuente_hash": "0f5fbc8328e3b9ee",
   "origen": "meta-web"
 }

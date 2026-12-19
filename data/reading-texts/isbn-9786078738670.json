@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias vinculadas a arte y diseño y quiere una lectura de 242 páginas en castellano. No encaja con quien espera novela extensa o manual técnico, porque Un río dos riveras, de Guadalupe Rivera Marín, se incluye en biografías y memorias.",
+      "texto": "Un río dos riveras, de Guadalupe Rivera Marín, se dirige a lectores adultos interesados en biografías y memorias con relación con el arte y el diseño. Quien busque ficción o una guía práctica encontrará otro tipo de libro, porque esta edición tiene 242 páginas de no ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 242 páginas de Editorial Atrament. Ese formato resulta manejable para lectura seguida y para guardar en estantería, sin la corpulencia de volúmenes mayores.",
+      "texto": "Solo consta en tapa blanda, un formato más ligero para leer fuera de casa y guardar sin ocupar el espacio de una edición rígida. Sus 242 páginas hacen que esa única opción resulte manejable para lectura continuada.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es Diego el rojo, también de Guadalupe Rivera Marín, por compartir autoría. Con 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, el parecido está en el terreno biográfico, pero cambian las voces que firman el texto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786078738663",
+        "isbn-9791370092962"
       ]
     }
   ],

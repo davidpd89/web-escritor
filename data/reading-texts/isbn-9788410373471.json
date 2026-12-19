@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patria de sangre encaja con lectores de novela histórica interesados en las sagas familiares, los secretos del pasado y las convenciones sociales de la aristocracia. Su recorrido por distintas etapas de la historia española favorece una lectura centrada en las relaciones familiares antes que en la acción bélica o la aventura física.",
+      "texto": "Encaja con lectores adultos que disfrutan de las sagas familiares ambientadas en periodos de transformación política y social. Su atención a la memoria, la herencia y los secretos aristocráticos la distancia de las novelas históricas centradas principalmente en aventuras militares.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Patria de sangre plantea una novela histórica en la que el conflicto familiar sirve para recorrer distintas etapas de la historia española. La narración parte de 1975 y recupera recuerdos que se remontan a 1920, con especial atención a la identidad y las obligaciones derivadas del linaje.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,20 +20,25 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La novela reconstruye el pasado de una familia aristocrática mediante los recuerdos de Fernando Cabello de los Cobos. El marco narrativo se sitúa en Sevilla en 1975, mientras que las evocaciones familiares se remontan a 1920. Los secretos de parentesco, la reputación social y las consecuencias de la herencia articulan el conflicto.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda tiene 458 páginas y permite conservar la novela en una biblioteca de narrativa histórica. La versión Kindle facilita continuar una lectura de esta extensión durante desplazamientos y ajustar el tamaño de letra según las preferencias del lector.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 458 páginas, la edición en tapa blanda ofrece una lectura extensa en papel con una encuadernación flexible. Kindle evita transportar el volumen físico y permite utilizar el buscador del dispositivo para recuperar nombres o referencias durante el seguimiento de la saga familiar.",
+      "modulo": "lecturas_afines",
+      "texto": "Patria de sangre puede compararse con 1898-El padre ausente, de Alfonso De Sas, por la presencia de referencias temporales históricas y motivos familiares. La novela de Mario Niebla Del Toro Carrión desarrolla los conflictos de una familia aristocrática durante varias décadas, mientras que el título de Alfonso De Sas pone el acento en la ausencia paterna y el año 1898.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],

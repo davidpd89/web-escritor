@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia de la orden de Malta y en el trabajo de Carmen de Aréchaga. Quien busque novela, relato de aventuras o una introducción ligera no encontrará ese enfoque aquí.",
+      "texto": "La historia de la orden de Malta durante un periodo de 150 años es el asunto central de 150 años de historia de la orden de Malta, de Carmen de Aréchaga. Sus 336 páginas se orientan a lectores adultos interesados en historia institucional, no a quienes buscan una novela de aventuras o una narración fantástica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tercios Viejos solo se ofrece en tapa blanda, en castellano y con 336 páginas. Ese volumen se sostiene bien en la mano durante sesiones largas y deja margen para marcar pasajes y volver a ellos al consultar la historia de la orden de Malta. Al no haber Kindle ni audiolibro en las opciones, quien lea sobre todo en el móvil tendrá que contar con el ejemplar físico.",
+      "texto": "Con 336 páginas, 150 años de historia de la orden de Malta se publica en tapa blanda. La edición de Tercios Viejos está en castellano y permite consultar físicamente un volumen dedicado a la historia de la orden de Malta, con la posibilidad de regresar a distintos pasajes durante la lectura.",
       "evidencias": [
-        "editorial",
-        "formato_edicion",
-        "idioma",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "150 años de historia de la orden de Malta puede compararse con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga y Óscar Villarroel González, por su interés histórico e institucional. El primero se centra en la orden de Malta durante 150 años; el segundo delimita su objeto a la actividad diplomática de embajadores en la Baja Edad Media.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "435fd88c6a11ac3a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

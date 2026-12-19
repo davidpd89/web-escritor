@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788467055214",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien quiere leer la Ilíada de Homero en una edición de 464 páginas. No encaja con quien busca narrativa actual o una lectura breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, la edición de Editorial Planeta con 464 páginas se conserva mejor para relectura, regalo y estantería. En Kindle se lleva entera en el móvil o en un lector, sin cargar el volumen físico en trayectos. La elección depende de si prima el objeto duradero o la portabilidad diaria.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La Odisea (edición coleccionista) (Inolvidables), también de Homero, por compartir autor. Este volumen contiene la Ilíada, como indica su título Ilíada (Austral Singular).",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387521455",
+        "isbn-9788427255982"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d6e14b903d54abfe",
+  "origen": "meta-web"
+}

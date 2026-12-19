@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos vidas para Lydia (Best Seller | Ficción), de Josie Silver, encaja con quien busca una novela de romance en formato de bolsillo y con extensión media-larga, de 432 páginas. Resulta menos adecuada para quien prefiera misterio, fantasía o lecturas breves de una sentada.",
+      "texto": "Encaja con lectores adultos de romance que aceptan una novela de 432 páginas centrada en Lydia, como indica el título. No encaja con quien busque una historia breve o un romance juvenil de pocas páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dos vidas para Lydia (Best Seller | Ficción) solo está disponible en tapa blanda, en la edición de bolsillo de Penguin Bolsillo. Sus 432 páginas caben en un formato manejable para llevar en el bolso o en viajes, aunque no hay versión en tapa dura, Kindle ni audiolibro.",
+      "texto": "La tapa blanda en libro de bolsillo hace más llevaderas sus 432 páginas para leer en trayectos. Es la opción cómoda si se va a mover mucho; para dejarlo en casa, también ocupa menos que un tomo rígido.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 10 citas a ciegas (Ficción), de Ashley Elston, por el terreno romántico de citas que anuncia su título. Se diferencia de 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, porque Dos vidas para Lydia (Best Seller | Ficción) se presenta como una novela de 432 páginas y no como relatos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f86d2c5ef33c28c7",
-  "origen": "perplexity-web"
+  "origen": "meta-web"
 }

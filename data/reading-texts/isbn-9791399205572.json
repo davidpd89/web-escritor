@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere ciencia ficción en relatos cortos, Otras crónicas marcianas de Ray Bradbury en edición de Libros del Zorro Rojo de 136 páginas. No encaja con quien busca una novela larga y unitaria o evita la estructura de cuentos dentro de ciencia ficción.",
+      "texto": "Encaja con lectores de ciencia ficción que buscan un volumen breve de Ray Bradbury, con 136 páginas. Quien prefiera una novela larga o una lectura ajena a ese género encontrará aquí una propuesta distinta a lo que busca.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 136 páginas de Otras crónicas marcianas se leen de una sentada y aguantan el transporte en mochila. Al estar solo en ese formato, no hay opción en tapa dura, Kindle o audiolibro para esta edición.",
+      "texto": "La edición disponible es en tapa blanda, un formato ligero para llevar y leer fuera de casa. Sus 136 páginas hacen que el volumen resulte manejable para sesiones cortas o para transportarlo a diario.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Fahrenheit 451 (novela gráfica), también firmado por Ray Bradbury, aunque aquel suma a Víctor Santos. Frente a Recuerdo: correspondencia seleccionada de Ray Bradbury (Biblioteca Ray Bradbury), este título se sitúa en la ciencia ficción y no en la correspondencia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408298700",
+        "isbn-9788445017302"
       ]
     }
   ],

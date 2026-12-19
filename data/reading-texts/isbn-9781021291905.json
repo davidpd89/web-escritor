@@ -1,27 +1,39 @@
 {
   "id": "isbn-9781021291905",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la oración cristiana, los salmos penitenciales y su interpretación moral. La presencia de textos en latín y castellano también permite una lectura comparada, mientras que su carácter litúrgico y devocional lo distancia de los libros de historia general o de narrativa religiosa.",
+      "texto": "Encaja con lectores de salmos penitenciales que quieren el texto en latín y en castellano, con letanias y preces. No encaja con quien busca solo castellano o una lectura sin glosa de afectos morales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 392 páginas para consultar los salmos, las letanías, las preces y sus comentarios morales en un mismo volumen. Su presentación física facilita alternar entre los textos en latín y castellano durante una lectura pausada o una consulta de carácter religioso.",
+      "texto": "Está en tapa blanda, con 392 páginas de salmos penitenciales en latín y en castellano, con letanias, preces y glosa de afectos morales. El papel ayuda a comparar ambas lenguas en la misma apertura y a volver a un salmo concreto sin perder el sitio. Para uso devocional frecuente en casa es práctico; para llevarlo a diario ya es un volumen considerable.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas por su uso devocional. Se diferencia porque este reúne salmos en latín y en castellano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb214118b8fe887f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0d72ecb4c21b80ae",
+  "origen": "meta-web"
 }

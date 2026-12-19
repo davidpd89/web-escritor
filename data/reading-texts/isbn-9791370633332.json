@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la religión y la espiritualidad que buscan una lectura de extensión reducida. Sus 90 páginas permiten abordarla en sesiones breves, frente a obras religiosas de mayor extensión.",
+      "texto": "Corona por corona: 01 (Religión y Espiritualidad) se dirige a lectores adultos interesados en publicaciones religiosas y espirituales. María Gabriela López Silveira firma un libro de 90 páginas en castellano. Por su clasificación temática, no responde a la búsqueda de una novela de aventuras o de una lectura centrada en la ficción.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Corona por corona: 01 (Religión y Espiritualidad), publicada por Letrame, contiene 90 páginas en castellano. Su extensión reducida facilita llevar el libro durante los desplazamientos o reservarlo para momentos de lectura espiritual cotidiana. El formato en papel también permite subrayar pasajes, incorporar anotaciones personales y señalar fragmentos para futuras relecturas.",
+      "texto": "Corona por corona: 01 (Religión y Espiritualidad) se presenta en tapa blanda, con 90 páginas. La edición de Letrame S.l. ofrece una lectura en papel de extensión reducida, manejable para llevar en un bolso o consultar en distintos momentos. También permite conservar el ejemplar físicamente.",
       "evidencias": [
         "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corona por corona: 01 (Religión y Espiritualidad) comparte ámbito religioso con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte. Este último anuncia expresamente un enfoque devocional cristiano y tarjetas bíblicas; el libro de María Gabriela López Silveira se identifica por su temática espiritual y sus 90 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c5639d8308a655e",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,30 +1,27 @@
 {
   "id": "isbn-9788410489165",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterios y aventuras contados en formato de cómic, con un componente de humor anunciado en el título. InvestiGators 3 - Hasta luego, cocodrilo (Misterios y risas), de John Patrick Green, se aleja de las novelas centradas exclusivamente en la narración escrita.",
+      "texto": "Encaja con lectores infantiles de cómic que buscan misterio con risas y una entrega identificada en el título con 3. Sus 208 páginas dan una lectura sostenida; no encaja con quien quiera empezar por la primera entrega.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de InvestiGators 3 - Hasta luego, cocodrilo (Misterios y risas) está disponible en tapa blanda, con 208 páginas en castellano. Este formato permite consultar las viñetas y volver a páginas anteriores en un volumen físico de extensión delimitada.",
+      "texto": "En tapa blanda, sus 208 páginas se transportan bien y aguantan el uso frecuente en casa. En Kindle se lleva en un dispositivo ligero para viajes, aunque las viñetas se comparten mejor en papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "InvestiGators 2 - De cabeza al váter (Misterios y risas) comparte autoría y colección con este libro, pero el título lo identifica como el n.º 2 frente al n.º 3. InvestiGators 4 - Hormigas contra robots (Misterios y risas) mantiene esa relación con John Patrick Green y se distingue por el número indicado en su título y por el asunto que este anuncia.",
+      "texto": "Queda después de InvestiGators 2 - De cabeza al váter (Misterios y risas) y antes de InvestiGators 4 - Hormigas contra robots (Misterios y risas), de John Patrick Green. Se parece a ambos en autor y serie; se diferencia por el hasta luego, cocodrilo del título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +29,14 @@
       ],
       "enlaces": [
         "isbn-9788410489455",
-        "isbn-9788410489172"
+        "isbn-9788410489172",
+        "isbn-9798890988461",
+        "isbn-9798890988478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5c86c70ef140b9b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d89371c6b3a1204",
+  "origen": "meta-web"
 }

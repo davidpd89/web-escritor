@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de la bruja novata: Un grimorio para sacar la magia que hay en ti (No ficción ilustrados) se orienta al público juvenil interesado en la brujería y la espiritualidad. Es una propuesta de no ficción de AIGUADVALENCIA, distinta de las novelas que desarrollan mundos mágicos mediante personajes y tramas inventadas.",
+      "texto": "Encaja con lectores juveniles interesados en la magia presentada como grimorio, en 208 páginas ilustradas de AIGUADVALENCIA. Es un manual para hojear y consultar, no una novela con trama ni un tratado religioso tradicional. No encaja con quien busca ficción de brujas con personajes o una explicación académica de la religión.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Manual de la bruja novata: Un grimorio para sacar la magia que hay en ti (No ficción ilustrados) es de tapa blanda y tiene 208 páginas. Publicada por Alfaguara en castellano, permite consultar el contenido del grimorio en papel y volver a sus apartados durante la lectura.",
+      "texto": "En tapa blanda, la edición de Alfaguara se maneja como un manual ilustrado de 208 páginas para hojear, marcar páginas y dejar a mano. En Kindle se lleva en el móvil y se consulta fuera de casa, pero se pierde parte del manejo físico propio de un grimorio. Si se va a usar como objeto de consulta, pesa más el papel; si se lee a ratos, la pantalla.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede contrastar con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, dentro del terreno espiritual. Se diferencia en el enfoque: aquí una bruja novata y su magia, allí la Iglesia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21e1dde2b4390323",
-  "origen": "chatgpt-web"
+  "fuente_hash": "12e8f7bb2ec67edc",
+  "origen": "meta-web"
 }

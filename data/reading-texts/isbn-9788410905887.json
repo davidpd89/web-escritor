@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en arte y diseño televisivo y en la figura de Guy Williams. No encaja con quien busca una novela o un ensayo general sobre arte.",
+      "texto": "Encaja con lectores adultos que recuerdan la serie del zorro y quieren conocer a Guy Williams detrás del antifaz. Quien busque una novela de aventuras encontrará un relato biográfico de Héctor Daniel Salgado, no ficción.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el legado de Guy Williams, el hombre detrás del antifaz, la serie inmortal y su conexión con Argentina, según el título de Héctor Daniel Salgado. El enfoque es biográfico y se publica en tapa blanda por Editorial Letra Minúscula.",
+      "texto": "Trata el legado del héroe, el hombre detrás del antifaz y su conexión con Argentina. El enfoque combina la serie inmortal con la trayectoria personal de Guy Williams.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 162 páginas se leen y transportan con facilidad; en Kindle se lleva entero en el móvil para consultas rápidas. Las dos opciones están en los formatos disponibles.",
+      "texto": "En tapa blanda son 162 páginas, un formato ligero para leer de seguido o regalar a un seguidor de la serie. En Kindle queda disponible en el móvil para retomar capítulos en ratos cortos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Amaia: Plano secuencia en ocuparse de una figura conocida por el público. Se diferencia de 10 lecciones en mi vida: Lo que de verdad importa, planteado como lecciones personales, mientras este sigue la vida y el legado de Guy Williams.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9791388205606"
       ]
     }
   ],

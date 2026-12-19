@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sacrificio de Narciso: 66 (Historia y pensamiento), de Florencia Abadi, encaja con quien lee ensayo de filosofía y sigue la colección Historia y pensamiento. No encaja con quien busca narrativa de ficción o un texto ajeno a la filosofía y al ensayo.",
+      "texto": "Encaja con lectores de ensayo y filosofía que prefieren un texto concentrado, de 128 páginas, centrado en Narciso según anuncia El sacrificio de Narciso: 66 (Historia y pensamiento). Pide interés por el pensamiento y por seguir un argumento, no por una panorámica general. No encaja con quien busca divulgación ligera, consejos prácticos o una historia narrada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El sacrificio de Narciso: 66 (Historia y pensamiento) suma 128 páginas y se maneja con facilidad para subrayar y llevar de un sitio a otro. Es el formato disponible en la edición de Punto de Vista Editores del 2026-10-14.",
+      "texto": "Punto de Vista Editores lo presenta en tapa blanda, cómoda para anotar y transportar un ensayo de 128 páginas. La cubierta flexible ayuda a leerlo por partes, marcar pasajes y llevarlo a una conversación o seminario. Para conservación prolongada es menos rígido, pero a cambio resulta más manejable en uso diario.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, por el terreno del ensayo filosófico. Se diferencia en el tema que anuncia el título, centrado aquí en Narciso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],

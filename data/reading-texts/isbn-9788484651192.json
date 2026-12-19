@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo y divulgación científica centrado en Huesca y en clave local hacia el siglo XXI. El libro de Enrique MUT REMOLÁ tiene 220 páginas y está editado por Mira en tapa blanda. No encaja con quien espera narrativa o una guía turística generalista.",
+      "texto": "Encaja con quien se interesa por Huesca y por una mirada de ensayo hacia el siglo XXI. Quien busque una guía práctica o una novela encontrará un planteamiento distinto, centrado en una comunidad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda, con 220 páginas. Ese formato en tapa blanda facilita el subrayado y la lectura de trabajo. No hay tapa dura, Kindle ni audiolibro listados para este título.",
+      "texto": "Está disponible en tapa blanda, en la edición de Mira Editores con 220 páginas. Huesca. Una comunidad hacia el siglo XXI queda así en un volumen cómodo para leer seguido, subrayar y volver a capítulos sin manejar un tomo pesado. No consta otro formato, de modo que quien prefiera pantalla tendrá que conformarse con el papel.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo), de Roger Bartra, por el terreno ensayístico. Huesca. Una comunidad hacia el siglo XXI se ancla en un lugar concreto, mientras que el otro título pone el foco en el cerebro y la cultura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388054129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43dce26900517eed",
+  "fuente_hash": "774bc149ee1c9f23",
   "origen": "meta-web"
 }

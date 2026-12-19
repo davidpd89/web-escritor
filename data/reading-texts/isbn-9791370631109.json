@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Novela histórica que quieran una lectura breve, de 200 páginas, firmada por Encarna Hernández Vizcaíno. No encaja con quien busca poesía o ensayo, porque se encuadra en novela histórica según la editorial.",
+      "texto": "Encaja con lectores adultos de novela histórica que prefieren una extensión contenida, de 200 páginas. Quien busque historia ensayística o ciencia ficción encontrará aquí una propuesta narrativa de otro tipo.",
       "evidencias": [
         "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 200 páginas se llevan con poco peso en bolso o mochila. En Kindle, el mismo texto de Niño de noche queda disponible en el móvil para leer sin cargar el libro físico.",
+      "texto": "Niño de noche, de Encarna Hernández Vizcaíno, tiene tapa blanda y Kindle. En papel, sus 200 páginas forman una novela histórica manejable para bolso o mochila y para prestar una vez terminada. En Kindle se lee en el móvil en trayectos y se evita cargar el volumen, a cambio de no tener ejemplar físico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 1898-El padre ausente por el marco histórico que sugiere su título. Frente a 257: Camino a la Inmortalidad, Niño de noche pone el foco en un niño y en la noche.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9798951264879"
       ]
     }
   ],

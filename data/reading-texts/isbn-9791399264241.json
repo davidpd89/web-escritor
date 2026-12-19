@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a aficionados al fútbol interesados en la figura de Mbappé desde una perspectiva biográfica. Encaja menos con quienes buscan ejercicios de entrenamiento o explicaciones sobre táctica deportiva.",
+      "texto": "Encaja con quien busca un libro centrado en Mbappé y firmado por Ulises Sánchez-Flor, en una extensión breve de 176 páginas. No encaja con quien prefiera una obra general sobre muchos futbolistas o una lectura de ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de AL Poste reúne en 176 páginas el acercamiento biográfico de Ulises Sánchez-Flor a Mbappé. Su extensión moderada permite repartir la lectura en sesiones cortas y llevar el ejemplar durante los desplazamientos sin cargar con un volumen demasiado grueso. También ofrece la posibilidad de conservarlo en una colección de biografías deportivas o regalarlo a un aficionado al fútbol.",
+      "texto": "Está disponible en tapa blanda, un formato manejable para sus 176 páginas y para llevarlo fuera de casa. Es la opción indicada si se quiere leer en papel sin el peso de una edición más rígida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 366 futbolistas de todos los tiempos que han hecho historia, de Alfredo Relaño, porque ambos títulos se ocupan de futbolistas. La diferencia está en el alcance: Mbappé: Todas sus batallas (DEPORTES - FUTBOL) se centra en un solo nombre, mientras que el otro reúne a 366 futbolistas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cea6b5f1942834db",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

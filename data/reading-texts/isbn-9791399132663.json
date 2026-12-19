@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca memorias en castellano centradas en biografías y memorias, con una lectura de 252 páginas firmada por Vicente Rey Beltrán \"Bocanegra\". No encaja con quien espera ficción o un manual breve, porque el subtítulo lo sitúa como Memorias - los libros del mississippi.",
+      "texto": "Encaja con lectores adultos de biografías y memorias que aceptan una extensión de 252 páginas. Quien busque ficción infantil encontrará otro planteamiento en El peón de dos coronas: 2, de Vicente Rey Beltrán \"Bocanegra\".",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 252 páginas de El peón de dos coronas: 2 (Memorias - los libros del mississippi) permiten subrayar y transportar el libro sin funda adicional. Es el formato listado para la edición de Libros del Mississippi.",
+      "texto": "El peón de dos coronas: 2, de Vicente Rey Beltrán \"Bocanegra\", se ofrece en tapa blanda en la edición de Libros del Mississippi en castellano. Sus 252 páginas dan para una lectura seguida en papel, con un volumen todavía manejable para el bolso o la mesilla. No aparece opción digital para alternar con el móvil ni tapa dura para guardarlo como ejemplar de conservación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 1 de 700. Mi historia, de Rocío Ortega López, por presentarse también como historia personal en el catálogo. Se diferencia de ese título en la autoría de Vicente Rey Beltrán \"Bocanegra\" y en sus 252 páginas.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c8d8f03b0170818",
+  "fuente_hash": "fbe6f8e6746cc16c",
   "origen": "meta-web"
 }

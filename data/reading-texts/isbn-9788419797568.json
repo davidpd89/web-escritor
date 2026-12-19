@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Religión y espiritualidad y quiere una lectura breve de Varios autores titulada Escuchar. Quien espere novela, ensayo histórico o manual extenso encontrará otra orientación en el catálogo.",
+      "texto": "Escuchar se dirige a lectores interesados en publicaciones de religión y espiritualidad. Sus 140 páginas y su edición en castellano permiten situarlo como un libro de extensión moderada dentro de ese ámbito. No está orientado a quienes buscan una novela de ficción o un manual técnico ajeno a cuestiones religiosas.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 140 páginas de Edice Ed. se leen en una tarde y caben en cualquier bolso. Al aparecer solo Tapa blanda, no hay versión en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Escuchar está disponible en tapa blanda y tiene 140 páginas. Su extensión facilita una lectura repartida en varias sesiones, mientras que la encuadernación flexible resulta práctica para transportarlo. La edición en castellano de Edice Ed. permite incorporarlo a una biblioteca personal de temática religiosa.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escuchar puede compararse con El camino de la corresponsabilidad, otra publicación de Varios autores dentro de un catálogo de lecturas religiosas. Ambos títulos remiten a cuestiones vinculadas a la vida espiritual, aunque el primero plantea la escucha como concepto central y el segundo destaca la corresponsabilidad. También se diferencia de Evangelio según san Mateo (Comprender la palabra), cuyo título identifica expresamente un texto evangélico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419797513",
+        "isbn-9788422024361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "94c707400f21519c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

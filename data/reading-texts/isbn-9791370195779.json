@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores interesados en los clásicos literarios y las obras de ficción breve. Sus 66 páginas ofrecen una alternativa a las novelas extensas para quienes disponen de poco tiempo de lectura.",
+      "texto": "Encaja con quien quiera una lectura breve de 66 páginas en castellano vinculada a la obra de Stefan Zweig y a los clásicos. Quienes busquen un desarrollo largo o géneros de evasión no encontrarán aquí ese formato.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ed. Perelló ofrece un volumen de 66 páginas en castellano, fácil de transportar y manejable durante los desplazamientos. Su extensión permite leer la obra de Stefan Zweig en una tarde o repartirla entre varias sesiones cortas. También encaja como ejemplar de iniciación al autor para quienes prefieren adquirir una obra breve antes de ampliar su colección de clásicos.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
         "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 66 páginas se leen de una sentada y caben sin peso en cualquier bolso o mochila. No figura disponible en tapa dura, Kindle ni audiolibro en esta edición de Ed. Perelló.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Amok, de Stefan Zweig, y con Veinticuatro horas en la vida de una mujer, de Stefan Zweig, manteniendo el mismo horizonte de lectura. Se diferencia en su extensión de 66 páginas y en la edición de Ed. Perelló.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9781021186362",
+        "isbn-9791387964443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2bad4163fb3dd76e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

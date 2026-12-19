@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca el trabajo a lápiz de Andrés Guinaldo reunido en un volumen de Comics europeos. The pencil art OF Andrés Guinaldo (Comics europeos), de Andrés Guinaldo, entra en Arte y diseño y se presenta en 96 páginas, por lo que no encaja con quien espera una novela larga o una historia con guion continuado.",
+      "texto": "Apunta a seguidores del dibujo de autor y del cómic europeo interesados en el trabajo a lápiz de Andrés Guinaldo; no encaja con quien busque una novela ilustrada con desarrollo narrativo extenso. Su planteamiento visual se centra en el oficio gráfico más que en una trama convencional.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, en edición de Tengu Ediciones. Con 96 páginas, la tapa dura protege el dibujo y funciona como libro de consulta visual y de regalo.",
+      "texto": "En tapa dura, sus 96 páginas protegen mejor el trazo y facilitan hojear láminas sin forzar el lomo, lo que lo hace apto para colección y regalo. Por su formato físico, no es la opción más cómoda para leer en movilidad.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Blade runner 2019 integral: 1, de Andrés Guinaldo, Mike Johnson, Marco Lesko, Michael Green, repite la firma de Andrés Guinaldo, pero aquí el foco recae en el lápiz del autor y no en una serie de ciencia ficción completa. Con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, comparte el interés por la memoria del medio, aunque con un recorrido histórico más amplio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467986167",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9091d2cbc640d9a0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

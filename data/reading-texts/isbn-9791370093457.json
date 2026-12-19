@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de clásicos que disfrutan de los relatos navideños con trasfondo social y reflexiones sobre la conducta humana. Encaja menos con quienes buscan fantasía de aventuras o historias festivas centradas exclusivamente en el entretenimiento.",
+      "texto": "Encaja con lectores de literatura clásica que buscan relatos navideños con elementos sobrenaturales y reflexiones sobre la solidaridad. Se aleja de las preferencias de quienes esperan una novela fantástica centrada en sistemas de magia, aventuras épicas o una ambientación ajena a la realidad social.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la tradición del cuento navideño con elementos sobrenaturales y preocupaciones sociales propias de la Inglaterra victoriana. La transformación moral, la generosidad y la sensibilidad ante el sufrimiento ajeno constituyen los principales ejes de lectura.",
+      "texto": "Reúne cuentos navideños que combinan ficción sobrenatural y reflexión social en un contexto victoriano. Las apariciones fantasmales sirven para explorar la transformación moral, mientras que la pobreza y las condiciones laborales infantiles forman parte del trasfondo que motivó la escritura del primer relato.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,33 +20,35 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alianza Editorial reúne los cuentos navideños de Charles Dickens en un volumen de 540 páginas en castellano. La encuadernación en tapa dura y los cantos tintados distinguen la presentación física de esta edición especial.",
+      "texto": "Esta edición especial de Alianza Editorial reúne los cuentos navideños de Charles Dickens en un volumen de 540 páginas. Publicada en castellano en noviembre de 2026, combina la encuadernación en tapa dura con los cantos tintados, un acabado decorativo que da color a los bordes de las páginas.",
       "evidencias": [
-        "editorial",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion",
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una presentación física orientada al regalo y a la conservación en una biblioteca personal. Los cantos tintados aportan un acabado ornamental al volumen de 540 páginas, cuya lectura puede distribuirse por cuentos.",
+      "texto": "La edición en tapa dura presenta los cuentos en un volumen de 540 páginas con cantos tintados. Su encuadernación y acabado decorativo responden a un uso como ejemplar de biblioteca personal o regalo, mientras que la estructura en relatos permite repartir la lectura en distintas sesiones.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canción de Navidad (Clasicos) comparte autor y el conflicto navideño protagonizado por un anciano avaro, mientras que este volumen reúne varios cuentos. Cuentos góticos (Álbumes ilustrados) también incluye a Charles Dickens, pero presenta una selección colectiva vinculada a la tradición gótica.",
+      "texto": "Canción de Navidad (Clasicos) comparte autoría y temática navideña, pero centra su propuesta en la historia de un anciano avaro. Cuentos góticos (Álbumes ilustrados) también incluye a Charles Dickens entre sus autores, aunque reúne aportaciones de distintos escritores frente a la unidad de autoría y temática navideña de este volumen.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -58,6 +60,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea277ecb789f2516",
+  "fuente_hash": "beb22ff6246decaf",
   "origen": "chatgpt-web"
 }

@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica con misterio y thriller ambientada en Roma y presentada en tapa dura. No encaja con quien prefiere historias autoconclusivas breves, porque Roma Caput Mundi 1. El último pretoriano tiene 544 páginas y abre saga.",
+      "texto": "Encaja con quien busca novela histórica y aventuras en Roma, con Andrea Frediani como autor y el título identificándolo como el n.º 1 de Roma Caput Mundi. Sus 544 páginas suponen una lectura larga, no un acercamiento breve al género. Queda fuera quien prefiera época actual o una novela autoconclusiva corta sin continuidad de saga.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 544 páginas aguantan mejor la relectura y queda bien como regalo de biblioteca. Es el único formato recogido para Roma Caput Mundi 1. El último pretoriano, de Andrea Frediani.",
+      "texto": "Solo consta en tapa dura en la edición de Newton Compton Editores. Con 544 páginas, la cubierta rígida protege mejor el lomo si se lee durante semanas o se guarda junto al resto de la saga. A cambio, es un volumen para leer en casa o llevar en mochila, no para bolsillo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El último césar: Roma Caput Mundi (KING), del mismo Andrea Frediani, comparte autora y época romana pero este es el arranque de la serie. Frente a Roma Caput Mundi. La saga completa: El último pretoriano · El último césar · La última batalla (Superinsuperables), que reúne tres novelas en 1, este volumen permite empezar solo con El último pretoriano.",
+      "texto": "Se relaciona con El último césar: Roma Caput Mundi (KING), de Andrea Frediani, por compartir saga y autor. También está La última batalla: Roma Caput Mundi (KING), mientras que este título lo identifica como el n.º 1.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387575359",
         "isbn-9791387788254",
-        "isbn-9791387788537",
-        "isbn-9791388259364"
+        "isbn-9791387788537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7487e82e391ebb2a",
+  "fuente_hash": "1be37f6676a33f97",
   "origen": "meta-web"
 }

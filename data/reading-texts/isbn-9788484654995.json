@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en obras extensas de historia, biografías y memorias. Su volumen de 648 páginas exige dedicar tiempo continuado a la lectura, por lo que no se ajusta a quienes busquen textos breves o introducciones ligeras.",
+      "texto": "Encaja con lectores adultos de historia que quieren un estudio extenso de Francisco Javier González Guillén y aceptan dedicarle muchas sesiones. Burdeles reales tiene 648 páginas en Mira Editores, una extensión de consulta y lectura pausada, no de una tarde. No encaja con quien busca una introducción breve ni con lectores que evitan volúmenes gruesos de historia.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se presenta únicamente en tapa blanda, un soporte flexible para manejar sus 648 páginas en sesiones de lectura prolongadas. Resulta adecuado para consultar en casa o en una mesa de trabajo, aunque su grosor requiere espacio en caso de transporte frecuente.",
+      "texto": "Burdeles reales, de Francisco Javier González Guillén, solo consta en tapa blanda de Mira Editores, con 648 páginas de historia. Es un volumen voluminoso para leer y consultar en casa, marcar pasajes y volver a partes concretas, no para llevar a diario en el bolso. No constan Kindle ni audiolibro que aligeren ese peso o permitan escucharlo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, por el interés histórico que anuncia su título. Se diferencia porque Burdeles reales es de Francisco Javier González Guillén y aquel título trata de una revista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bedbffdf21bebca",
-  "origen": "gemini-api:gemini-flash-latest"
+  "fuente_hash": "c06657ea73ff58a3",
+  "origen": "meta-web"
 }

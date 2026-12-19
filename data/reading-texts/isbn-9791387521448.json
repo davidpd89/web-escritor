@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que quieren leer a Walter Benjamin sobre el arte y su reproducibilidad técnica. Sus 304 páginas piden lectura pausada, por lo que no encaja con quien busca narrativa o una introducción muy breve.",
+      "texto": "Encaja con quien lee filosofía y ensayo sobre la obra de arte y su reproducibilidad técnica, en el texto de Walter Benjamin. No encaja con quien busca una historia general del arte sin ese enfoque teórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Abada Editores. Para un texto de 304 páginas que se suele subrayar y releer por partes, la tapa blanda facilita llevarlo y trabajar sobre él.",
+      "texto": "La opción disponible es Tapa blanda, con 304 páginas para leer y subrayar en papel. Es el formato a elegir si se quiere llevar el ensayo en la mochila sin depender de una pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Obra completa, también de Walter Benjamin, porque comparte autoría. Frente a ese conjunto amplio, La obra de arte en la época de su reproducibilidad técnica (LECTURAS DE FILOSOFÍA) se concentra en un tema concreto, el arte y su reproducción.",
+      "texto": "Se compara con Obra completa, también de Walter Benjamin, por autoría compartida. Se diferencia en el alcance: este libro se concentra en la obra de arte en la época de su reproducibilidad técnica.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387521530"
@@ -35,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d7ddf49a253fe0b",
+  "fuente_hash": "c0a80b5319555086",
   "origen": "meta-web"
 }

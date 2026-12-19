@@ -1,32 +1,47 @@
 {
   "id": "isbn-9791399271324",
-  "familia": "no_ficcion",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una lectura corta de 155 páginas sobre economía en formato ensayo, firmada por Javier Aranda Prieto. No encaja con quien busca ficción o un manual técnico extenso.",
+      "texto": "Tiempo Desigual: 99, de Javier Aranda Prieto, se sitúa en el ámbito del ensayo económico. Sus 155 páginas encajan con adultos que buscan una lectura de extensión contenida sobre cuestiones de economía. No responde a quien espera una novela de ficción ni a quien necesita un manual técnico de formación profesional.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tiempo Desigual: 99 (Última línea de ensayo) solo figura en Tapa blanda. Son 155 páginas en castellano de Última Línea, publicadas el 2026-09-17, que se leen de una sentada y se subrayan sin peso. Al no existir tapa dura, Kindle ni audiolibro, la blanda es la única vía y funciona bien como libro de bolsillo para llevar y prestar.",
+      "texto": "Tiempo Desigual: 99 tiene 155 páginas y se presenta en tapa blanda, una combinación que permite leerlo en papel sin manejar un volumen extenso. Última Línea publica esta edición en castellano. El formato facilita transportarlo y volver a sus páginas para consultar las cuestiones económicas tratadas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiempo Desigual: 99 puede ponerse junto a Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global, de Laleh Khalili, por su vinculación con la economía. Javier Aranda Prieto firma un ensayo económico de 155 páginas, mientras que el título de Laleh Khalili delimita su atención a las materias primas y el amiguismo. La comparación distingue una obra de temática económica general de otra con un asunto expresamente identificado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13017f9902020022",
-  "origen": "meta-web"
+  "fuente_hash": "512bbcf0cc2a4b6e",
+  "origen": "copilot-web"
 }

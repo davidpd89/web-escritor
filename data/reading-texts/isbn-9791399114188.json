@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El collar de Verónica encaja con lectores interesados en las aventuras dentro de la narrativa contemporánea. Su orientación narrativa responde a gustos distintos de los de quienes buscan una lectura documental o un ensayo histórico.",
+      "texto": "El collar de Verónica, de Javier Dampierre, figura en fantasía, aunque su descripción editorial también lo relaciona con las aventuras y la narrativa contemporánea. Sus 258 páginas encajan con lectores que buscan ficción dentro de esos géneros. No responde a quien prefiera un ensayo, una biografía o una lectura centrada en hechos documentales.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 258 páginas de la edición en tapa blanda permiten distribuir la lectura en varias sesiones sin manejar un volumen demasiado extenso. Es un formato práctico para llevar fuera de casa y utilizar un marcapáginas entre sesiones.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El collar de Verónica comparte con Cosamala su proximidad a la narrativa de fantasía histórica. La diferencia está en la orientación de aventuras del primero, frente al tratamiento gótico de un crimen real de la guerra civil en el segundo.",
+      "modulo": "que_formato_elegir",
+      "texto": "El collar de Verónica cuenta con una edición en tapa blanda de 258 páginas, publicada por Editorial Kaunan. El formato físico permite leer la novela sin depender de un dispositivo electrónico y conservarla en papel. Su extensión queda delimitada en un único volumen en castellano.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn), de Sophie Escabasse, comparte con El collar de Verónica su vinculación con la ficción fantástica. La diferencia más clara es el formato narrativo: el título de Sophie Escabasse se identifica como cómic y presenta consecuencias mágicas, mientras que la obra de Javier Dampierre es una novela de 258 páginas también vinculada editorialmente a las aventuras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432251436"
+        "isbn-9788468382968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d80eed2e8ca90cad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "97f3eb041a30992d",
+  "origen": "copilot-web"
 }

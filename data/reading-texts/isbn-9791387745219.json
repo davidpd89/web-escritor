@@ -4,24 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía reflexiva interesados en la memoria, la identidad y los límites del lenguaje. Encaja menos con quienes buscan versos de interpretación inmediata, debido a la complejidad de las construcciones sintácticas y sus significados.",
+      "texto": "Encaja con lectores adultos de poesía interesados en la memoria, la palabra y la identidad. Quien busque una historia con personajes y desenlace encontrará poemas, no una narración continuada.",
       "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El poemario examina cómo cambia un recuerdo cuando se convierte en palabras. Establece una relación conceptual con el principio de incertidumbre de la física cuántica para explorar la dificultad de expresar una memoria que nunca permanece completamente estable.",
+      "texto": "Propone una lectura poética breve, de 74 páginas, sobre cómo el recuerdo cambia al expresarse. Javier Vicedo Alós relaciona persona, palabra y memoria con la indeterminación y con una tensión sintáctica y semántica.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 74 páginas en tapa blanda permiten alternar sesiones breves de lectura con relecturas detenidas. El soporte impreso también facilita anotar interpretaciones y señalar los versos cuya construcción requiere mayor atención.",
+      "texto": "La edición de Visor Libros es en tapa blanda y suma 74 páginas, por lo que Cada cosa al moverse: 1321 ocupa poco en una bolsa y se puede abrir por poemas sueltos en trayectos breves. El papel permite marcar versos sobre memoria e identidad y regresar a ellos sin depender de una pantalla. Como regalo es un volumen fino y ligero; si se envía por correo, la cubierta flexible agradece un sobre rígido o una protección adicional.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -29,12 +34,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito poético con 100 poemas para matar el tiempo, de Manuel Vivanco. La diferencia documentada está en el planteamiento: Javier Vicedo Alós desarrolla una reflexión sobre la transformación de los recuerdos mediante el lenguaje, mientras que el otro título presenta la poesía como forma de ocupar el tiempo.",
+      "texto": "Se puede poner junto a 100 poemas para matar el tiempo, de Manuel Vivanco, porque ambos se presentan como libros de poemas. Cada cosa al moverse: 1321 concentra su propuesta en memoria e identidad en 74 páginas; el título de Manuel Vivanco anuncia una selección de 100 poemas.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789560116741"
@@ -43,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a299c3fbdf5ffe1d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3f358f2a699696ff",
+  "origen": "meta-web"
 }

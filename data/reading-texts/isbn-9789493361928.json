@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere pasatiempos en papel y resolver crucigramas de Varios autores sin pantalla. Bloc de Crucigramas 20 reúne 192 páginas en tapa blanda dentro de ocio y tiempo libre. No encaja con quien busca novela, poesía o lectura seguida.",
+      "texto": "Bloc de Crucigramas 20 encaja con aficionados a los juegos de palabras que prefieren resolverlos sobre papel. Sus 192 páginas lo sitúan entre las publicaciones de pasatiempos de extensión considerable. No responde a la búsqueda de una novela ni a la de un manual que explique sistemáticamente técnicas lingüísticas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es Tapa blanda de Megastar Editorial, con 192 páginas pensadas para escribir a mano. Para este bloc no hay versión digital ni audiolibro, lo que condiciona su uso a mesa y lápiz.",
+      "texto": "Bloc de Crucigramas 20 se publica en tapa blanda, con 192 páginas en castellano. El soporte impreso permite resolver los crucigramas con lápiz o bolígrafo y transportar el bloc para utilizarlo en distintos momentos. La edición corresponde a Megastar Editorial y está concebida como una publicación física de pasatiempos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores, comparte editorial, autoría y formato pero cambia de número y nivel de desafío. Frente a Bloc de Sudokus 12 (\"Desafío\"), de Varios autores, mantiene el tipo de producto en tapa blanda pero varía el juego, crucigramas contra sudokus.",
+      "texto": "Bloc de Crucigramas 20 tiene como referencia directa Bloc de Crucigramas 12 (\"Desafío\"), también de Varios autores. Ambos son blocs de crucigramas de 192 páginas, aunque sus títulos identifican entregas diferentes y solo uno incorpora la palabra Desafío. Frente a Bloc de sopas desafio 07 (Tiempo de diversion. Desafio), la diferencia principal es el tipo de pasatiempo: crucigramas frente a sopas de letras.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9789493361850",
-        "isbn-9789493482067"
+        "isbn-9789493361423"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c60d76457ac757ae",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

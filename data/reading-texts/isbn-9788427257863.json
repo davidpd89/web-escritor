@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan sagas de fantasía donde los vínculos sentimentales condicionan el ejercicio de la magia. Quienes prefieran romances realistas o historias independientes encontrarán una propuesta más extensa, marcada por los conflictos sobrenaturales y las obligaciones religiosas.",
+      "texto": "Encaja con lectores juveniles de fantasía y romance que quieran seguir a Nathan Tabiz y el Amuleto del tiempo. No encaja con quien busque una novela breve o sin componente amoroso, porque el estuche reúne la saga completa en 1888 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una fantasía romántica construida alrededor de las consecuencias de alterar el tiempo. Nathan Tabiz debe conciliar sus obligaciones como custodio de un objeto mágico con sus sentimientos hacia alguien cuya muerte es inminente. El conflicto enfrenta la responsabilidad colectiva con el deseo de proteger a una persona querida.",
+      "texto": "Propone una saga de fantasía centrada en un amuleto temporal cuyo uso perjudica al resto del mundo. Nathan Tabiz debe sostener su juramento de no emplearlo cuando sabe que la persona de la que está enamorado morirá en tres días.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche en tapa blanda permite reunir físicamente la saga completa, cuya extensión alcanza las 1888 páginas. Resulta adecuado como regalo o para conservar los libros juntos en una colección. El formato Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra.",
+      "texto": "En tapa blanda, el estuche permite tener juntas El eco del destino, El imperio del caos y La muerte del tiempo para leerlas en orden o regalarlas. En Kindle, sus 1888 páginas pesan menos al llevarlas y se leen en el móvil.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Rojo y Oro (nueva edición) (Ficción crossover), de Iria G. Parente, Selene M. Pascual, porque comparte autoría. Se diferencia porque este estuche reúne tres títulos de Time Keeper, mientras que aquel se presenta como una nueva edición singular.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ed87d8261d7555f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

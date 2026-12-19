@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021290564",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes estudian la enseñanza de la gramática castellana en las escuelas de Cataluña, especialmente desde una perspectiva histórica. Su planteamiento teórico-práctico responde menos a quien busca una historia general de la educación que a quien quiere examinar un método de enseñanza lingüística.",
+      "texto": "Encaja con instructores y lectores interesados en un método teórico-práctico de gramática castellana para escuelas de Cataluña. No encaja con quien busca narrativa o un curso general sin ese destino escolar concreto.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press se presenta en tapa blanda y reúne 212 páginas en castellano. El formato permite consultar el método por escrito, volver a sus explicaciones y trabajar con un ejemplar físico durante el estudio.",
+      "texto": "La Tapa blanda de 212 páginas encaja con su uso como guía del instructor: se abre por apartados al preparar gramática castellana para escuelas de Cataluña. En papel se pueden anotar ejemplos al margen y comparar una regla con la siguiente sin cambiar de pantalla. No es un libro para leer de corrido, sino para tenerlo a mano durante la clase o la preparación.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital por su carácter formativo. Se diferencian en la materia: este trata de gramática castellana para escuelas, no de gestión del talento.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5552d834f54f237",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0685748dcb4d9870",
+  "origen": "meta-web"
 }

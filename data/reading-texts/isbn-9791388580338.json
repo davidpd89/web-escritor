@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bloom encaja con lectores interesados en el desarrollo personal y las publicaciones de autoayuda. Su orientación responde a una búsqueda de reflexión personal, diferente de la experiencia literaria que esperan quienes se acercan a un libro para seguir una trama de ficción.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 116 páginas en tapa blanda conforman un volumen de extensión reducida que facilita la lectura en sesiones breves. El formato físico permite señalar pasajes, escribir reflexiones en los márgenes y recuperar fragmentos durante posteriores consultas.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Bloom comparte con #Quiérete Mucho: Y otros clichés el ámbito del desarrollo personal, aunque este último sitúa el amor propio en el centro de su título. 100 fábulas para despertar (Vergara), de Borja Vilaseca, aborda la reflexión personal mediante una propuesta diferenciada que recurre a los cuentos como instrumento de enseñanza.",
+      "texto": "Bloom encaja con lectores interesados en el crecimiento personal y el bienestar que buscan una lectura de autoayuda de extensión reducida. Sus 116 páginas permiten abordar el libro en pocas sesiones, frente a quienes prefieren una novela o un tratado especializado sobre salud.",
       "evidencias": [
         "titulo",
         "categorias",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 116 páginas en castellano. Su extensión reducida facilita llevar el ejemplar durante los desplazamientos cotidianos y permite subrayar o incorporar anotaciones personales directamente sobre el papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom comparte el ámbito del bienestar personal con Alegría de vivir: La ciencia para disfrutar de la segunda mitad de la vida con propósito (Crecimiento personal). Mientras este último delimita su público a una etapa vital concreta y anuncia un enfoque científico, Bloom se presenta como una obra breve de autoayuda.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9789561238459",
-        "isbn-9791388038556"
+        "isbn-9788425375293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b61b8a6c7d2d4d94",
+  "fuente_hash": "fed7afc225b7d466",
   "origen": "chatgpt-web"
 }

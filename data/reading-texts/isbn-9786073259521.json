@@ -1,0 +1,33 @@
+{
+  "id": "isbn-9786073259521",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien estudia álgebra lineal y busca un texto de ciencia en tapa blanda para trabajar la materia. No encaja con quien busque una novela o una lectura de ocio sin contenido matemático.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Anatomía. Estructuras y sistemas y con Cuántica: 23 porque los tres se presentan como títulos de ciencia de Varios autores. La diferencia está en la materia: este se centra en álgebra lineal, frente a la anatomía o la cuántica de los otros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023286",
+        "isbn-9791399089080"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2e998b51e03fd4e8",
+  "origen": "meta-web"
+}

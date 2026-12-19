@@ -4,30 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse al diario de Anne Frank a través de imágenes, en una edición de Lumen de 360 páginas creada por Anne Frank y María Hesse. No encaja con quien prefiera una edición solo de texto corrido sin componente gráfico.",
+      "texto": "Encaja con lectores jóvenes y adultos interesados en los testimonios personales, la memoria histórica y las ediciones ilustradas. Su naturaleza autobiográfica lo diferencia de las novelas de ficción histórica protagonizadas por personajes inventados.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es tapa dura de Lumen, publicada el 2025-05-22, con 360 páginas y con ilustraciones de María Hesse junto al texto de Anne Frank. Se distingue de otras ediciones del Diario por ese formato gráfico y por presentarse como Lumen Gráfica, no como edición de texto corrido.",
+      "texto": "Esta versión ilustrada del diario reúne a Anne Frank y María Hesse en una edición publicada por Lumen. El volumen contiene 360 páginas en castellano y se presenta con encuadernación en tapa dura.",
       "evidencias": [
-        "edicion",
-        "formato_edicion",
-        "fecha_publicacion",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura sus 360 páginas aguantan mejor la relectura y el regalo, y luce el trabajo ilustrado. En Kindle se lleva entero en el móvil y en audiolibro permite la escucha, ambos dentro de los formatos disponibles para Diario de Anne Frank (edición ilustrada) (Lumen Gráfica).",
+      "texto": "La tapa dura permite disfrutar de la presentación ilustrada de sus 360 páginas y conservar el volumen para futuras relecturas. Kindle facilita llevar la lectura en dispositivos electrónicos. El audiolibro permite escuchar el diario durante los desplazamientos, aunque prescinde de la experiencia visual.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -36,24 +33,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diario de Anne Frank (pack con: Diario de Anne Frank | Dónde está Anne Frank) (Best Seller | Ficción), de Anne Frank, que reúne dos libros en un pack, esta edición ilustrada concentra el diario en un solo volumen gráfico de 360 páginas. Respecto a Diario de Anne Frank (nueva edición) (Penguin Clásicos), de Anne Frank, la diferencia está en el enfoque: una es edición de texto clásico y esta es tapa dura ilustrada por María Hesse.",
+      "texto": "El diario de Anne Frank (novela gráfica) (Best Seller | Ficción) comparte el testimonio de Anne Frank, pero lo presenta mediante el lenguaje narrativo del cómic. El diario de Anne Frank. Primera versión de la autora ofrece otro punto de acercamiento al texto, centrado en su versión inicial frente a la presentación ilustrada de esta edición.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "numero_paginas",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788466374217",
-        "isbn-9788466378895",
-        "isbn-9788466378567",
-        "isbn-9788491057178",
-        "isbn-9788491057376"
+        "isbn-9788410206984",
+        "isbn-9788466358460",
+        "isbn-9788441444782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a492bbee4fd7d32f",
-  "origen": "meta-web"
+  "fuente_hash": "67bcd4ddf277d594",
+  "origen": "chatgpt-web"
 }

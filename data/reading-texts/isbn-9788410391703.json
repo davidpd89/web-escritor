@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance y Novela histórica que quieren continuar Bridgerton con Julia Quinn. No encaja con quien busca ensayo o contemporánea, porque Seduciendo a MR. Bridgerton (Bridgerton 4) (Titania época) es romance histórico en castellano.",
+      "texto": "Seduciendo a MR. Bridgerton (Bridgerton 4) encaja con quienes disfrutan de las historias sentimentales ambientadas en otras épocas. El título lo identifica como el n.º 4, un aspecto relevante para lectores que prefieren seguir una colección en orden antes que escoger sus novelas por separado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, Tapa blanda y Kindle, con 384 páginas en la edición de Titania. La edición en tapa blanda resulta más ligera para leer 384 páginas seguidas; la dura resiste mejor la relectura; en Kindle permite ajustar letra y llevarlo en el móvil.",
+      "texto": "Para una lectura de 384 páginas, Kindle permite llevar la novela en el móvil o en un lector electrónico sin cargar con el volumen físico. La tapa blanda facilita su transporte en papel. La tapa dura aporta rigidez a la cubierta y resulta adecuada para conservar el ejemplar en una biblioteca personal.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El duque y yo (Bridgerton 1) comparte con Seduciendo a MR. Bridgerton (Bridgerton 4) la autoría de Julia Quinn y la denominación Bridgerton. La diferencia para quien sigue la colección está en la numeración: sus respectivos títulos los identifican como el n.º 1 y el n.º 4.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410391710",
+        "isbn-9788410391581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d463fe128d0016f1",
-  "origen": "meta-web"
+  "fuente_hash": "f5f53ff1629497e5",
+  "origen": "chatgpt-web"
 }

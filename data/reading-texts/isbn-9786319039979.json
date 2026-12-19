@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en El señor del mundo, de Robert Benson, una novela situada en ciencia ficción y religión y espiritualidad. No encaja tanto con quien quiere una historia ajena a lo especulativo o a lo religioso, porque su marco temático ocupa el centro.",
+      "texto": "El señor del mundo se dirige a lectores de ciencia ficción interesados también en cuestiones religiosas y espirituales. Encaja menos con quienes prefieren obras centradas exclusivamente en la tecnología o buscan un texto religioso ajeno a la ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro circula en Tapa blanda, un formato que para sus 370 páginas resulta cómodo para leer seguido y subrayar. La edición de Editorial Stauros en castellano lo hace manejable para llevar en mochila y guardar en estantería.",
+      "texto": "La edición en tapa blanda consta de 370 páginas en castellano. Esta encuadernación reduce el peso respecto a una edición equivalente en tapa dura y permite repartir una lectura de cierta extensión en distintas sesiones.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la relación entre ficción y religión con Jerusalén. Caballo de Troya 1 (Edición especial ilustrada): Con ilustraciones de Raúl Allén (Biblioteca J. J. Benítez). La diferencia editorial reside en que este último incorpora ilustraciones, mientras la edición de Robert Benson se presenta en tapa blanda y comprende 370 páginas.",
+      "evidencias": [
+        "autores",
+        "categorias",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408328605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ade7c520d96d1202",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

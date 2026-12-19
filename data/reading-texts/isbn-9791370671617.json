@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan una novela extensa de Cinta Canalda. Quien prefiera relatos breves, ensayo o fantasía clásica no encontrará aquí ese tipo de lectura.",
+      "texto": "Encaja con lectores de ciencia ficción que buscan una novela de 374 páginas en castellano. Quien prefiera realismo contemporáneo sin elementos especulativos encontrará aquí otra propuesta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 374 páginas resultan manejables para una lectura continuada en casa o en el transporte. Al ser un solo formato disponible, la elección es entre llevar este ejemplar físico o esperar a otra edición.",
+      "texto": "Sin Aliento, de Cinta Canalda, se ofrece en tapa blanda con 374 páginas en castellano. El papel se maneja en casa, se deja en mesilla y permite marcar páginas para retomar la novela. Por extensión entra en mochila, aunque pesa más que un libro breve de bolsillo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984, de George Orwell, como referencia conocida dentro de la ciencia ficción del catálogo. Se diferencia en autoría y época de edición, ya que Sin Aliento es de Cinta Canalda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],

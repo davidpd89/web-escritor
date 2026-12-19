@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791387862688",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "José Ramón Alonso Belaustegui firma Mixtura, un libro de historia de 476 páginas. Quien busque ficción breve o divulgación ligera de pocas páginas encontrará una exigencia distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "476 páginas en tapa blanda forman un volumen grueso para leer en casa por partes. Al no figurar otro formato, conviene asumir ese peso en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, también mira al pasado, pero desde una revista concreta. Mixtura se presenta con un título breve y una extensión de 476 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "73ffa426ee405ed0",
+  "origen": "meta-web"
+}

@@ -1,42 +1,41 @@
 {
   "id": "isbn-9788412949070",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La Corriente: Ríos, Agua y Naturaleza salvaje (Colección Naturaleza Salvaje), de Amy-Jane Beer, por interés en tiempo libre y naturaleza salvaje. Sus 503 páginas requieren lector de no ficción extensa; quien quiera solo ficción breve no encaja.",
+      "texto": "Encaja con lectores de ensayo atraídos por los ríos y los entornos naturales sin prisas; no es la mejor elección para quien busque guías de ruta esquemáticas o ficción. Amy-Jane Beer desarrolla el volumen en 503 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. En tapa blanda, sus 503 páginas pesan pero siguen siendo manejables para lectura en casa y consulta por capítulos.",
+      "texto": "La Corriente: Ríos, Agua y Naturaleza salvaje (Colección Naturaleza Salvaje) se ofrece en tapa blanda de Editorial Carbrame, un formato manejable para un ensayo de 503 páginas. Permite subrayar y transportar el ejemplar con mayor soltura que una edición entelada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 motivos para que te guste el rugby: 38 (Cien x 100), de Fernando Castán, comparte estante de tiempo libre pero cambia ríos y naturaleza por deporte. Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, coincide en ocio y difiere en autoría y enfoque hacia agua y naturaleza salvaje.",
+      "texto": "Comparte con Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo) la forma ensayística y el vínculo con un ámbito concreto. A diferencia de ese título centrado en la cocina, aquí el eje recae en los ríos y la naturaleza salvaje.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418735837",
-        "isbn-9791399267525"
+        "isbn-9788408327172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d323f66e25bb1199",
-  "origen": "meta-web"
+  "fuente_hash": "e6bf181eb8ae022b",
+  "origen": "gemini-web"
 }

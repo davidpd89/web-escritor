@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una guía en castellano sobre orquídeas silvestres centrada en Navarra, con enfoque de ciencia. Encaja con lectores de divulgación científica que usan obras de referencia en el campo; no encaja con quien espera ficción o manual de jardinería general.",
+      "texto": "Encaja con quien busca una guía sobre orquídeas silvestres de Navarra, firmada por Estrella Robles Domínguez, Cruz Miguel Babace y Manuel Becerra Parra. Sus 338 páginas apuntan a consulta y divulgación científica, no a lectura rápida. No encaja con quien busque ficción, una guía general de plantas o un texto breve de ocio.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "idioma"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Orquídeas silvestres de Navarra solo figura en tapa blanda, con 338 páginas y edición de Ediciones Pinsapar en castellano. La tapa blanda aligera el transporte al campo y facilita abrir el libro para comparar ejemplares. Con ese número de páginas admite fotos y claves de identificación sin resultar un volumen de sobremesa.",
+      "texto": "Solo consta en tapa blanda, en la edición de Ediciones Pinsapar, con 338 páginas en castellano. Esa presentación facilita abrirlo para consultar y anotar, y pesa menos que una encuadernación rígida equivalente. Por extensión, resulta menos cómoda para llevar en salidas largas de campo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
         "editorial",
-        "idioma",
-        "categorias"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Atlas de aves nidificantes de la Comarca de Pamplona = Iruñerriko hegazti habiagileen atlasa, por el interés naturalista y territorial. Difiere porque aquí el foco son las orquídeas silvestres de Navarra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410192508"
       ]
     }
   ],

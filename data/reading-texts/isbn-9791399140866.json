@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en el autismo y en las posibilidades del dibujo como medio de comunicación. Su orientación biográfica y artística responde a intereses distintos de los de quien busca una novela de ficción.",
+      "texto": "Encaja con lectores interesados en el cruce entre autismo, dibujo y comunicación, así como en testimonios vinculados a las artes visuales; no es lo que busca quien prefiere ficción narrativa extensa. Escrito por Daniel Comín Pérez y publicado por Ediciones Ibhuku, abarca 186 páginas. La propia editorial lo vincula también con el público juvenil.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar sus 186 páginas en papel y marcar los pasajes de interés. Su encuadernación flexible facilita llevar el ejemplar fuera de casa y retomar la lectura en distintas sesiones.",
+      "texto": "En tapa blanda, El patrón perfecto.: Autismo, dibujar para comunicar. reúne sus 186 páginas en una edición física de Ediciones Ibhuku pensada para hojear y conservar. Es el único formato disponible en el catálogo, sin edición Kindle ni audiolibro. Resulta adecuado para consulta directa o regalo en papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la expresión artística con American Friends: Una antología de filias artísticas panamericanas: 1. Daniel Comín Pérez aborda la relación entre autismo, dibujo y comunicación, mientras que Alberto Casal González presenta una antología centrada en afinidades artísticas panamericanas.",
+      "texto": "Comparte el enfoque biográfico o de recorrido vital con 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, y Amaia: Plano secuencia, de Luis Álvarez Borrero. Se diferencia por centrar su propuesta en el dibujo como vía de comunicación vinculada al autismo y en su dimensión de arte y diseño.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399247213"
+        "isbn-9791370092962",
+        "isbn-9791388205606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4083fc621ed4f668",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en las biografías vinculadas al ámbito artístico y en la faceta menos conocida de una figura concreta. Su planteamiento personal encaja menos con quienes buscan manuales de técnica artística o panorámicas generales sobre historia del arte.",
+      "texto": "Encaja con quien busca biografías y memorias vinculadas también al arte y diseño, en un volumen breve de 158 páginas. Quien prefiera ficción o una lectura infantil o juvenil encontrará aquí otro tipo de propuesta, centrada en El Kraus desconocido de Octavio Kraus.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 158 páginas en tapa blanda permiten abordar esta lectura biográfica sin recurrir a un volumen de gran extensión. La edición en castellano resulta manejable para alternar su lectura con otras obras dedicadas a figuras del ámbito artístico.",
+      "texto": "Está disponible en tapa blanda, un formato manejable para sus 158 páginas y cómodo para leer en casa o llevar en una bolsa. No hay otra opción entre los formatos disponibles, así que la elección pasa por aceptar esa edición en papel de Isis Hathor Publishing.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, porque ambos se sitúan en el terreno de la experiencia personal contada en primera persona. Se diferencia de Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad), de María del Pilar García Herrador, cuyo título apunta de forma explícita al cine y la academia.",
+      "evidencias": [
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b9df1eee7af5299",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

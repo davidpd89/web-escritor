@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta hacia lectores adultos interesados en la espiritualidad y la reflexión religiosa. Sus 328 páginas ofrecen una lectura de cierta extensión, alejada de los intereses de quienes buscan entretenimiento narrativo o ficción de aventuras.",
+      "texto": "Encaja con lectores adultos de religión y espiritualidad que aceptan una lectura de 328 páginas de José María Rodríguez Olaizola. No encaja con quien busca una guía breve o ficción juvenil.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 328 páginas y permite alternar la lectura continuada con sesiones de reflexión personal. El ejemplar físico también facilita marcar pasajes y regresar a ellos en posteriores consultas.",
+      "texto": "La tapa blanda es práctica para leer por partes y subrayar en un volumen de 328 páginas. Al ser la opción disponible, conviene a quien prefiere papel ligero frente a un tomo rígido.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 2050: Perspectivas para la Iglesia por el ámbito religioso compartido. Se diferencia de 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas porque Bailar con dios (EL POZO DE SIQUEM): 505 (El Pozo de Siquén) no anuncia tarjetas ni un programa de días.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349",
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e908d0a3e2ab6738",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

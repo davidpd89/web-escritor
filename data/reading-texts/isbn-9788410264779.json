@@ -4,24 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan del cómic con intriga y del Hollywood como escenario. Quien busque una novela solo con texto o un libro infantil no encontrará aquí ese formato ni ese enfoque.",
+      "texto": "Encaja con lectores adultos de novela gráfica interesados en el ambiente que anuncia el título, en 144 páginas de Hervé Bourhis. No encaja con quien busca solo texto o un cómic infantil.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 144 páginas que se prestan a la lectura en sesiones cortas y a pasar las viñetas con calma. Ese formato resulta cómodo para llevarlo de viaje y para regalarlo sin que ocupe demasiado.",
+      "texto": "American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA) está en tapa blanda de Ediciones la Cúpula, con 144 páginas de Hervé Bourhis. La cubierta flexible hace el volumen gráfico más ligero para leer fuera de casa y transportarlo junto a otros cómics. Si se va a releer o prestar a menudo, habrá que cuidar lomo y esquinas porque no es una edición rígida.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con El britbook, de Hervé Bourhis, que comparte autor y mirada sobre la cultura popular, aunque este último recorre música y cultura británica y no una intriga en Hollywood. Frente a El pequeño libro de la ecologia, de Hervé Bourhis, American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA) apuesta por la ficción dibujada en vez de por la divulgación breve.",
+      "texto": "Comparte autor con El britbook, también de Hervé Bourhis, centrado en cultura popular. Se diferencia de El pequeño libro de la ecologia porque American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA) anuncia un escenario distinto en su título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba074fed755d2a34",
+  "fuente_hash": "f4ada8def32c279f",
   "origen": "meta-web"
 }

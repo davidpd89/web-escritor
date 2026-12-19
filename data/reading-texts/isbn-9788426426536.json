@@ -4,7 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías narradas mediante recursos gráficos. Sus 168 páginas ofrecen una alternativa a las biografías convencionales en prosa, aunque encaja menos con quienes prefieren relatos completamente ficticios.",
+      "texto": "Encaja con lectores adultos que buscan una biografía en cómic y novela gráfica, firmada por Ana Jarén y Aroa Moreno Durán. Con 168 páginas, no es para quien prefiere una biografía solo en texto o una historia de ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Presenta a Almudena desde el planteamiento de una biografía, como repite el título Almudena. Una biografía: Una biografía / A Biography. El enfoque combina biografías y memorias con cómic y novela gráfica en 168 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,40 +22,31 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Ana Jarén y Aroa Moreno Durán presentan una biografía mediante el lenguaje de la narrativa gráfica. La combinación del componente visual y el relato de una vida distingue su planteamiento del de una novela de ficción contemporánea.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite apreciar la composición gráfica de las 168 páginas en su presentación física y conservar el ejemplar para futuras consultas. Kindle ofrece una alternativa digital, especialmente práctica en dispositivos con una pantalla suficientemente amplia para visualizar las imágenes.",
+      "texto": "En tapa dura, sus 168 páginas se conservan mejor para releer y regalar un cómic y novela gráfica. En Kindle, se lleva en el móvil o en un lector electrónico sin cargar el volumen impreso de Lumen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escritoras: Una historia de amistad y creación (Lumen Gráfica) comparte la participación de Ana Jarén y la pertenencia a la misma colección editorial. Frente al interés de ese título por la amistad y la creación literaria, esta obra concentra su atención en una trayectoria vital individual.",
+      "texto": "Se compara con Escritoras: Una historia de amistad y creación, de Ana Jarén y Carmen G. de la Cueva, por compartir la firma de Ana Jarén. Se diferencia de Jane. Una biografía literaria de Jane Austen: Una Biografía Literaria/ a Literary Biography, de Cristina Oñoro y Ana Jarén, porque aquella se centra por su título en Jane Austen y esta en Almudena.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426424761"
+        "isbn-9788426424761",
+        "isbn-9788426431929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33efed9f962428c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b6a2b83119d0b002",
+  "origen": "meta-web"
 }

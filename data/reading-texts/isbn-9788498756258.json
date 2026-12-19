@@ -3,30 +3,38 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, con 400 páginas en la edición de Gestión 2000. La tapa blanda aguanta subrayado y consulta en mesa; el Kindle permite llevar las 400 páginas en el móvil y buscar términos.",
+      "modulo": "para_quien",
+      "texto": "La gestión de la experiencia del cliente a gran escala es el eje de Empatía en acción: Cómo ofrecer excelentes experiencias al cliente a gran escala. Tony Bates y Natalie Petouhoff firman un libro orientado a lectores adultos interesados en la relación entre empatía y actividad empresarial; no responde a quien busca una novela o una introducción general a la economía.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 400 páginas están disponibles en tapa blanda y Kindle. La primera permite consultar el volumen físico y mantenerlo en una biblioteca de trabajo; Kindle facilita llevar el contenido en un lector electrónico o en el móvil. Ambas opciones corresponden al libro de Tony Bates y Natalie Petouhoff.",
+      "evidencias": [
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte estante con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas y con (ADGD352PO) Transformación digital de la empresa, de María José Rivas, ambos de empresa y transformación. Se diferencia porque Empatía en acción: Cómo ofrecer excelentes experiencias al cliente a gran escala pone el foco en cliente a gran escala, no en talento interno o digitalización general.",
+      "texto": "La transformación de las empresas conecta este libro con (ADGD352PO) Transformación digital de la empresa, de María José Rivas. Mientras Tony Bates y Natalie Petouhoff centran su propuesta en la empatía y las experiencias del cliente, el título de María José Rivas señala un enfoque más amplio sobre la transformación digital empresarial. La diferencia está en el aspecto de la gestión que cada uno sitúa en primer plano.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726",
         "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "337ad196a8f91a83",
-  "origen": "meta-web"
+  "fuente_hash": "ab2fe414c6a323e8",
+  "origen": "copilot-web"
 }

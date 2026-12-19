@@ -4,33 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que disfrutan del cómic y novela gráfica breve, con historias de princesas de K. O'Neill. No encaja con quien busca texto largo sin imágenes, porque Érase una vez dos princesas tiene 64 páginas y está pensado como cómic.",
+      "texto": "Encaja con lectores infantiles que quieren fantasía en cómic y una historia de dos princesas, como dice el título. Sus 64 páginas lo hacen breve para una sentada; no encaja con quien busque una novela gráfica larga.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es Tapa dura, y para 64 páginas de cómic de K. O'Neill se nota: protege las ilustraciones, aguanta manos infantiles y queda bien como regalo. El cartoné de Brufalo en la Cupula en castellano facilita la relectura sin que se doble.",
+      "texto": "La tapa dura le sienta bien a Érase una vez dos princesas, de K. O'Neill, porque sus 64 páginas se leen de una sentada y es fácil que se relean o se presten. Como regalo, el tomo rígido protege mejor las esquinas y se presenta como álbum para conservar, no como cuadernillo de paso. En la estantería infantil también se localiza antes entre cómics de fantasía más gruesos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Guardiana de las Polillas (BRUFALO EN LA CUPULA), de K. O'Neill comparte autora, sello Brufalo en la Cupula y lenguaje de cómic, con otra historia de fantasía. La Sociedad de los Dragones de Té (BRUFALO EN LA CUPULA), de K. O'Neill mantiene esa misma autoría y formato, cambiando personajes y entorno.",
+      "texto": "Comparte autoría de K. O'Neill con La Sociedad de los Dragones de Té y con La Guardiana de las Polillas. Se diferencia de ambos por su brevedad de 64 páginas y por centrar el título en dos princesas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "editorial"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418809668",
@@ -40,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96cd747ca41d698f",
+  "fuente_hash": "bdda769daa8bf9ed",
   "origen": "meta-web"
 }

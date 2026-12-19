@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que buscan relatos visuales de Ula Zuhra con edición de Fulgencio Pimentel. Con 192 páginas en tapa blanda, funciona para quien alterna imagen y texto. No encaja con quien busca solo texto infantil o manual.",
+      "texto": "Encaja con lectores adultos de cómic y novela gráfica que también aceptan el formato de relatos. Sus 192 páginas lo alejan de quien busque una novela solo en texto o un álbum muy breve.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, en edición de Fulgencio Pimentel con 192 páginas y fecha 2026-10-19. Las 192 páginas en tapa blanda dejan ver la viñeta a buen tamaño y el libro se abre plano sobre mesa para seguir el dibujo de Ula Zuhra.",
+      "texto": "Aca/Ica (IMPRONUNCIABLES), de Ula Zuhra, se ofrece en tapa blanda con Fulgencio Pimentel. En un cómic de 192 páginas, la cubierta flexible facilita hojear hacia atrás, comparar viñetas y abrir el volumen sobre una mesa. Es la opción física recogida, adecuada para quien prefiera ver el dibujo en papel antes que en pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "autores"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Animales domésticos por compartir espacio con el cómic y el relato breve. Frente a Carne desgarrada, Aca/Ica (IMPRONUNCIABLES) presenta un título doble y menos descriptivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419981233",
+        "isbn-9791387995416"
       ]
     }
   ],

@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en castellano de Jenn Fresquet con una lectura de fondo de 469 páginas. No encaja con quien quiera relato breve o no ficción, porque Hasta que la muerte nos separe se incluye en Romance y narrativa contemporánea según sinopsis.",
+      "texto": "Hasta que la muerte nos separe, de Jenn Fresquet, se dirige a lectores de romance que buscan una novela extensa en castellano. Sus 469 páginas permiten distinguirla de las lecturas románticas breves. No es la opción más ajustada para quien prefiere relatos cortos o busca una obra de otro género.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hasta que la muerte nos separe de Jenn Fresquet ofrece Tapa blanda y Kindle en formatos disponibles, con 469 páginas en la edición de Ediciones Hic Sic. La tapa blanda sirve para lectura prolongada y anotaciones; el Kindle permite llevar esas 469 páginas en el móvil y ajustar tipografía.",
+      "texto": "Hasta que la muerte nos separe está disponible en tapa blanda y Kindle. La edición impresa de Ediciones Hic Sic tiene 469 páginas y permite leerla sin dispositivos electrónicos. Kindle ofrece la alternativa digital para llevar la novela en el móvil o en un lector electrónico, sin transportar el volumen físico.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta que la muerte nos separe puede compararse con 10 citas a ciegas (Ficción), de Ashley Elston, por su orientación hacia el romance. También comparte ese ámbito con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. La diferencia más clara está en la presentación: la obra de Jenn Fresquet tiene 469 páginas, mientras que la segunda lectura se identifica expresamente como una colección de relatos navideños.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c87224168be44fc5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

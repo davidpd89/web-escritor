@@ -4,23 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Fantasía con romance y vampiros de Bella Higgin en formato juvenil. No encaja si evita la novela romántica o busca ensayo, porque Belle Morte 1 - Belle Morte (edición en español): Fantasía, romance y vampiros (Wattpad) pertenece a Fantasía y Romance y tiene 352 páginas.",
+      "texto": "Encaja con lectores juveniles que buscan fantasía, romance y vampiros en 352 páginas. No encaja con quien evita el romance o prefiere fantasía sin vampiros.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda conserva las 352 páginas de Montena para leer y prestar. En Kindle, Belle Morte 1 - Belle Morte (edición en español): Fantasía, romance y vampiros (Wattpad) se lleva completo en el móvil para lectura en trayectos.",
+      "texto": "En tapa blanda queda el ejemplar físico para guardar y prestar. En Kindle, las 352 páginas se leen en el móvil sin cargar el libro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Academia selentia, de Judith Camacho, por moverse en un entorno juvenil de fantasía. Se diferencia en que este título anuncia de forma expresa romance y vampiros.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399059663"
       ]
     }
   ],

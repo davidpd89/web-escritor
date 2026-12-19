@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien compra vino en el supermercado y quiere una guía de 2019 para orientarse entre etiquetas. Con 192 páginas en cocina y tiempo libre, no encaja con quien busca un tratado de enología o recetas de cocina.",
+      "texto": "Está pensado para adultos que compran vino en el supermercado y quieren una guía de referencia de Joan C. Martin. No encaja con quien busque recetas para cocinar, porque el asunto anunciado es el vino.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Libros del Lince, con 192 páginas. Ese formato cabe en la cesta de la compra y permite llevarlo a la tienda para consultar mientras se mira la estantería.",
+      "texto": "Solo está en tapa blanda, en la edición de Libros del Lince de 192 páginas. Esa flexibilidad facilita abrirla para consultar vinos de supermercado antes de la compra y guardarla en la cocina sin ocupar como un tomo rígido. Quien quiera llevarla en el móvil tendrá que conformarse con el ejemplar en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a «101 platos de pescado y marisco (SABORES)», de Jeni Wright, que propone recetas, Los supervinos 2019: La guía de vinos del supermercado de Joan C. Martin se ocupa de elegir vino ya embotellado. Comparten el ámbito de cocina, pero uno cocina y el otro selecciona.",
+      "texto": "Frente a 101 platos de pescado y marisco (SABORES), de Jeni Wright, este libro se ocupa de elegir vinos y no de preparar platos. También se diferencia de 101 recetas de pasta (SABORES) porque su título lo presenta como guía de supermercado, no como recetario.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788425342295"
+        "isbn-9788425342295",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "992a7f451fb662a1",
+  "fuente_hash": "6fe5eaf72d714770",
   "origen": "meta-web"
 }

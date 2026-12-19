@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere saber cómo relacionarse sin miedo con la gran revolución tecnológica de la IA a partir de Los secretos de la IA. No encaja con quien busque biografías y memorias de una vida concreta o un ensayo de historia.",
+      "texto": "Se dirige a lectores interesados en comprender la inteligencia artificial y afrontar su incorporación a la vida cotidiana con menos temor. El planteamiento divulgativo responde a una inquietud general sobre la tecnología, más que a la búsqueda de formación especializada en programación.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,24 +12,35 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la relación cotidiana con la inteligencia artificial y la gran revolución tecnológica desde un enfoque divulgativo. El libro, de Manuela Delgado, está planteado para perder el miedo y situar qué implica la IA en el uso diario.",
+      "texto": "La inteligencia artificial constituye el asunto central del libro, abordado desde la relación que establecen las personas con esta transformación tecnológica. El enfoque anunciado por el título concede especial importancia al temor que puede provocar la tecnología y a la manera de afrontar ese cambio.",
       "evidencias": [
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 248 páginas permiten subrayar y volver a capítulos concretos. En Kindle, el mismo texto de Kailas Editorial se lleva completo para consultar dudas sobre IA en cualquier momento.",
+      "texto": "La edición en tapa blanda reúne 248 páginas y permite realizar anotaciones directamente sobre el texto durante la lectura. Kindle ofrece la posibilidad de consultar el libro desde dispositivos electrónicos, ajustar el tamaño de letra y realizar búsquedas dentro del contenido.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alessandro Volta (1745-1827): El triunfo de la electricidad (Divulgación Científica) comparte el interés por los avances científicos y tecnológicos, pero adopta una perspectiva histórica centrada en una figura concreta. Manuela Delgado sitúa el foco en la inteligencia artificial y en cómo afrontar la relación personal con una transformación tecnológica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387941017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94d695c5a12b4466",
-  "origen": "meta-web"
+  "fuente_hash": "cca88c3ccfa2f89d",
+  "origen": "chatgpt-web"
 }

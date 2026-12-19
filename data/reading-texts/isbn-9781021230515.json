@@ -1,30 +1,44 @@
 {
   "id": "isbn-9781021230515",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que estudian legislación, historia del derecho y relaciones entre distintas ramas jurídicas. Resulta pertinente para consultar normas constitucionales, civiles y penales, mientras que quienes buscan explicaciones divulgativas o relatos históricos encontrarán un planteamiento distinto.",
+      "texto": "La legislación constitucional, civil, penal y procesal es el contenido de Constitución Política Y Códigos Civil, Penal Y De Procedimientos Civiles Del Distrito Federal: Con Las Reformas Correspondientes.... Sus 156 páginas interesan a quienes estudian textos jurídicos y sus reformas, pero no responden a la búsqueda de una novela ni de una guía general de derecho español.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 156 páginas se presentan en tapa blanda y en castellano, con una extensión que permite consultar varias materias jurídicas en un solo volumen. La edición de Legare Street Press ofrece un soporte físico para marcar disposiciones y contrastar apartados durante el estudio.",
+      "texto": "Con 156 páginas en tapa blanda, Constitución Política Y Códigos Civil, Penal Y De Procedimientos Civiles Del Distrito Federal: Con Las Reformas Correspondientes... ofrece un volumen físico de extensión contenida. La edición de Legare Street Press está en castellano y permite consultar en papel los textos jurídicos y las reformas mencionadas en su título.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
         "editorial",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acceso a la justicia e integración digital de las personas mayores (Estudios), de Ana Isabel Blanco García, comparte el ámbito del derecho con Constitución Política Y Códigos Civil, Penal Y De Procedimientos Civiles Del Distrito Federal: Con Las Reformas Correspondientes.... La obra de Ana Isabel Blanco García se centra en el acceso a la justicia y la integración digital; el volumen atribuido a Colima (Mexico State) y Distrito Federal (Mexico) reúne materias constitucionales, civiles, penales y procesales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370610128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0748450fe83b4ea0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bca49fa3fcd11626",
+  "origen": "copilot-web"
 }

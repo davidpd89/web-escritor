@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9781471068218",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien quiere un libro de artista compilado con dibujos a grafito 0.5B sobre papel. No encaja con quien busque un texto narrativo, porque el título anuncia dibujos y suma 670 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa blanda y reúne 670 páginas de dibujos a grafito 0.5B sobre papel, según anuncia el título de Osvaldo Cibils. Es un volumen para mirar en casa, apoyado y con tiempo, más que para transportar o hojear de pie. Como regalo, su grosor y la cubierta flexible piden envolverlo y guardarlo con cuidado.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Pensó durante 6s Sí 2026: (libro de artista IA libro de texto), de Osvaldo Cibils, por compartir autor y condición de libro de artista. Se diferencia porque aquí mandan los dibujos a grafito 0.5B sobre papel y allí se anuncia un libro de texto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781291729030"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "c79575381b69264a",
+  "origen": "meta-web"
+}

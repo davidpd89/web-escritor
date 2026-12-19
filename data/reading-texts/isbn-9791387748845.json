@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la serie Grimwood y busca humor con pandilla de animales y una graja fiestera que pierde su duende. Encaja con lectores de cómic y novela gráfica en infantil; no encaja con quien evita las historias de amistades rotas y danzas rituales en tono de comedia.",
+      "texto": "Es para lectores infantiles que siguen a la pandilla de Grimwood y disfrutan del humor con animales y amistad en apuros. Nadia Shireen presenta la cuarta entrega de la serie Grimwood, con Sharon, la graja fiestera, perdiendo su duende. Quien no quiera entrar en una serie ya empezada o busque un álbum breve, con 264 páginas no lo tiene aquí.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 264 páginas. Ese acabado protege las ilustraciones y aguanta el uso repetido de la cuarta entrega de Grimwood; es el formato que Blackie Books ha elegido para esta edición.",
+      "texto": "Consta solo Tapa dura, de Blackie Books, con 264 páginas. La cubierta rígida ayuda si el libro se relee o se regala como parte de la serie Grimwood. Al no haber Kindle en los formatos disponibles, la lectura queda ligada al ejemplar en papel.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "titulo",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición), de Anouk Ricard, por la idea de pandilla y el humor infantil, aunque aquí manda la fiesta de Sharon y la serie Grimwood. Frente a Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto), de Maddie Frost, cambia el diario de protagonista por un grupo de animales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388222757",
+        "isbn-9791388154355"
       ]
     }
   ],

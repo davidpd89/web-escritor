@@ -1,28 +1,38 @@
 {
   "id": "isbn-9788410360860",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el certificado IFCD0099 y necesita aplicar inteligencia artificial generativa a tareas de productividad. No encaja con quien busca una introducción general a la ciencia sin enfoque de certificado profesional.",
+      "texto": "Encaja con quien se forma en inteligencia artificial generativa y mejora de la productividad dentro de certificados de profesionalidad. No es una lectura divulgativa general: el título incluye el código IFCD0099 y son 190 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda y suma 190 páginas. Ese soporte permite subrayar y tener el manual a mano durante las sesiones del certificado.",
+      "texto": "Se ofrece en tapa blanda, único formato, con 190 páginas. Sirve para estudiar con el manual en papel y subrayar durante la formación.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a ChatGPT e inteligencia artificial. IFCT0049 (FORMACION), también de Beatriz Coronado García, por el tema y el marco formativo. Se diferencia porque este título une inteligencia artificial generativa y mejora de la productividad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411846080"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "561772af6619b4a2",
+  "fuente_hash": "c98dd49aef3193db",
   "origen": "meta-web"
 }

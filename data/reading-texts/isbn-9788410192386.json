@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un relato encuadrado en historia y firmado por Ione Zuloaga. No encaja con quien espera romance o autoayuda, porque Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak) se incluye en historia.",
+      "texto": "Encaja con lectores adultos interesados en la historia y en un volumen breve de 140 páginas firmado por Ione Zuloaga. El título bilingüe, Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak), puede alejar a quien busca una obra de ficción o un manual general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 140 páginas en la edición de Sociedad de Ciencias Aranzadi. Ese tamaño contenido facilita la lectura seguida y el transporte como volumen de la colección Kontakizunak.",
+      "texto": "Se ofrece en tapa blanda, un formato ligero para leer y transportar sus 140 páginas sin el peso de una edición rígida. Para regalar o conservarlo en una estantería, conviene tener en cuenta que esa es la presentación disponible.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga y Óscar Villarroel González, también centrado en materia histórica. Se diferencia en la autoría única de Ione Zuloaga y en que su título remite al silencio, frente al perfil diplomático anunciado por el otro libro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],

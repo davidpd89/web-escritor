@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano una obra extensa de referencia en historia, juvenil según la editorial, con 1120 páginas; Orlando furioso (Clásica) de Ludovico Ariosto pide tiempo y continuidad. No encaja con quien busque una novela breve o una introducción ligera a la fantasía.",
+      "texto": "Orlando furioso (Clásica), de Ludovico Ariosto, encaja con lectores de poesía, fantasía y aventuras dispuestos a leer 1120 páginas por sesiones. No encaja con quien busca una lectura corta, narrativa actual o una novela para terminar en un fin de semana. Exige constancia y un sitio cómodo para apoyar el volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda; con 1120 páginas, la edición de Austral Editorial en tapa blanda divide mejor la lectura larga en casa. No hay edición en tapa dura ni en Kindle, por lo que el volumen se maneja como libro de fondo.",
+      "texto": "Está en tapa blanda, pero sus 1120 páginas lo convierten en un libro de casa más que de transporte diario. La cubierta flexible aligera el conjunto frente a una edición rígida, aunque el lomo sufre si se abre del todo. Conviene leerlo apoyado, marcar el avance y evitar llevarlo suelto en la mochila.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Orlando enamorado, Orlando furioso (El Bosque Viejo) porque reúne a Ludovico Ariosto con Matteo Maria Boiardo. Se diferencia de Odisea: Ediciones icónicas en autoría, aquí Ludovico Ariosto frente a Homero.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399188578",
+        "isbn-9788491058762"
       ]
     }
   ],

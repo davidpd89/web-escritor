@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectoras y lectores de Fantasía y Narrativa juvenil que siguen a Marta Álvarez y Judit Mallol y buscan cómic y novela gráfica en castellano. No encaja con quien quiera solo texto corrido, porque la edición es en tapa dura de 276 páginas con componente gráfico.",
+      "texto": "Está dirigido al público juvenil que disfruta de las aventuras fantásticas contadas mediante el lenguaje del cómic. Sus 276 páginas ofrecen una lectura gráfica de cierta extensión, distinta de la experiencia de quienes prefieren novelas de fantasía escritas exclusivamente en prosa.",
       "evidencias": [
         "categorias",
-        "autores",
-        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y edición, con 276 páginas. La tapa dura protege mejor el dibujo en estantería y para regalo, y al ser un único formato no hay opción Kindle o audiolibro para esta referencia.",
+      "texto": "La tapa dura proporciona una cubierta rígida para proteger las 276 páginas de esta obra gráfica. Es un formato orientado a conservar el ejemplar físico, releerlo o entregarlo como regalo a un lector de cómics.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Seda blanca, fuego malva comparte la autoría de Marta Álvarez, aunque en ese título colabora con Iguazel Serón en lugar de Judit Mallol. Esta última también firma Bookish Activity Book: Actividades, tests y retos para lectoras compulsivas (No ficción), cuya propuesta de actividades contrasta con la ficción gráfica de aventuras de La troupe de las sombras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445014738",
+        "isbn-9788408319276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99d0999087af3951",
-  "origen": "meta-web"
+  "fuente_hash": "675fe521dcb51876",
+  "origen": "chatgpt-web"
 }

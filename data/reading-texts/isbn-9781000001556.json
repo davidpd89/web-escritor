@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Revista salvaje 31 encaja con lectores interesados en la ciencia y en publicaciones de autoría colectiva. Su condición de revista de 120 páginas responde a un hábito de lectura diferente del de quienes buscan una novela extensa.",
+      "texto": "Revista salvaje 31 se dirige a lectores adultos interesados en publicaciones de ensayo y ciencia. Es una obra colectiva de Varios autores, editada en castellano por Revista Salvaje, con 120 páginas. Por su clasificación temática, encaja menos con quienes buscan una novela de ficción o una lectura narrativa centrada en personajes.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 120 páginas permite conservar Revista salvaje 31 como ejemplar físico de una publicación periódica. También facilita la consulta en papel y su incorporación a una colección de números de la revista.",
+      "texto": "Revista salvaje 31 está disponible en tapa blanda, con una extensión de 120 páginas. Esta edición física permite consultar los textos de Varios autores y volver a ellos sin depender de un dispositivo electrónico. La publica Revista Salvaje en castellano.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Revista salvaje 31 comparte con Corintios XIII - num.199 (julio-septiembre 2026) el formato de publicación periódica y la autoría colectiva. La diferencia es temática: Revista salvaje 31 se sitúa en el ámbito científico, mientras que el número de Corintios XIII - num.199 (julio-septiembre 2026) aborda cuestiones relacionadas con la teología de la caridad.",
+      "texto": "Revista salvaje 31 puede compararse con Cartografía social de Chile 2025 por su autoría colectiva y su vinculación con textos de ensayo. Ambos figuran como obras de Varios autores, pero Revista salvaje 31 se presenta como una publicación periódica numerada de 120 páginas, mientras que Cartografía social de Chile 2025 identifica en su título un ámbito geográfico y temporal concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
+        "numero_paginas",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788484407874"
+        "isbn-9789563575385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "14268d8c83ecd736",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

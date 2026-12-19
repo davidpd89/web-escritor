@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791387781569",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Seri y Biwan firman un manhwa de romance donde el título lo identifica como el n.º 06, con 308 páginas. Quien empiece la serie desde cero o busque novela solo en texto tendrá que valorar ese punto de entrada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "308 páginas en tapa blanda forman un tomo grueso de cómic para leer en casa. Para coleccionar la serie, ese formato mantiene uniformidad con otros números en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La leyenda de Shim Chong nº 05: 5 (Manhwa) precede en numeración a este volumen y comparte a Seri y Biwan. La leyenda de Shim Chong nº 07: 7 (Manhwa) continúa después, así que el orden importa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387779917",
+        "isbn-9791387918064"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "6c54c2674dc4c360",
+  "origen": "meta-web"
+}

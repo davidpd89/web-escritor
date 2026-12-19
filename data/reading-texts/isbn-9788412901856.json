@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hielo de los suyos, de Montse Sánchez Alonso, está dirigido a lectores de narrativa juvenil y contemporánea en castellano. Sus 336 páginas corresponden a una novela de extensión media dentro de ese ámbito. No es una elección centrada en quienes buscan exclusivamente poesía, ensayo o libros de consulta.",
+      "texto": "Encaja con lectores de narrativa contemporánea y novela juvenil que aceptan una extensión de 336 páginas. Quien busque un libro breve o una obra de consulta encontrará en El hielo de los suyos una propuesta distinta, firmada por Montse Sánchez Alonso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El hielo de los suyos se ofrece en tapa blanda, con 336 páginas publicadas por Editorial Tránsito. Esta edición permite leer la novela en papel y transportarla sin la rigidez de una cubierta dura. Por su extensión, admite una lectura distribuida en varias sesiones y puede guardarse en una estantería de narrativa juvenil.",
+      "texto": "En tapa blanda, sus 336 páginas se leen en papel y se transportan sin depender de pantalla. En Kindle, el mismo texto se lleva en el móvil o en un lector y ocupa menos espacio en viajes largos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Al otro lado de la niebla (Novela) porque ambos se presentan como novelas y piden una lectura seguida. Se diferencian en la autoría, Montse Sánchez Alonso frente a Juan Luis Arsuaga, y en que aquel relato se sitúa en la prehistoria.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423370849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c86c34d69d5a13b4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3af82588c3b2f3bb",
+  "origen": "meta-web"
 }

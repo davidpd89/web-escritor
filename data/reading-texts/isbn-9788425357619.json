@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo de psicología en castellano sobre el efecto del habla en el bienestar, firmado por Luis Rojas Marcos. No encaja con quien espere una novela o un manual técnico, porque el libro se encuadra en Psicología con 272 páginas.",
+      "texto": "Encaja con lectores adultos interesados en cómo hablar y hablarse puede tener un efecto terapéutico. Sus 272 páginas piden atención sostenida; quien busque ficción no encontrará una trama novelesca.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 272 páginas permiten subrayar y volver a capítulos con calma en casa. En Kindle se lleva entero en el móvil y facilita buscar un término o retomar la lectura en cualquier momento.",
+      "texto": "En tapa blanda resulta cómodo subrayar y volver a pasajes de las 272 páginas. En Kindle se lleva en el móvil y permite buscar palabras concretas sin cargar el volumen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor por tratar también de pensar y sentir. Se diferencia porque este se centra en hablar y hablarnos, con firma de Luis Rojas Marcos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388038129"
       ]
     }
   ],

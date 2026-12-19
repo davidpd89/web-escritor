@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788467973198",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien sigue la serie de Norma Editorial y busca la entrega 07 en castellano en tapa dura. Con 468 páginas, pide lector habituado a lecturas largas y continuadas; no encaja si se busca un relato breve autoconclusivo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición es Tapa dura de Norma Editorial con 468 páginas. El cartoné aporta resistencia para relectura y coleccionismo y mantiene mejor el bloque de páginas.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo aparece Pack la manga roja (Maeva red), también de Varios autores, con planteamiento de recopilación editorial. Ambos comparten autoría múltiple y pertenencia a manga, pero este volumen es entrega numerada de una serie fantástica y aquel es un pack, con diferente objetivo de compra y continuidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388136337"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "950f5825208a2ee8",
+  "origen": "meta-web"
+}

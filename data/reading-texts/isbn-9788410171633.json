@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niño parabólico: 215 (Largo recorrido), de Constantino Molina, se sitúa en la narrativa contemporánea y se dirige a lectores que buscan obras de ese ámbito. Sus 200 páginas ofrecen una extensión menor que la de muchas novelas largas. No corresponde a una búsqueda centrada específicamente en fantasía o aventuras.",
+      "texto": "Encaja con quien busca narrativa contemporánea en 200 páginas, con firma de Constantino Molina. No encaja con quien busque no ficción o literatura infantil, porque se presenta como narrativa para adultos en el catálogo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Niño parabólico: 215 (Largo recorrido) está editado en tapa blanda y tiene 200 páginas. Su extensión permite transportarlo sin el volumen de una novela de mayor paginación, mientras que la cubierta flexible facilita llevarlo en una bolsa. La edición en castellano pertenece a Editorial Periférica.",
+      "texto": "Niño parabólico: 215 (Largo recorrido), de Constantino Molina, consta solo en tapa blanda, en la edición de Editorial Periférica de 200 páginas. Son 200 páginas de narrativa contemporánea en un volumen flexible, cómodo para leer en transporte o en la cama y para regalar sin encuadernación rígida. No consta Kindle, de modo que la lectura en móvil queda fuera.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, por compartir espacio de narrativa actual. Se diferencia en que Niño parabólico: 215 (Largo recorrido) firma Constantino Molina en solitario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43f6f3a0cd58437e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1292c49e85db4305",
+  "origen": "meta-web"
 }

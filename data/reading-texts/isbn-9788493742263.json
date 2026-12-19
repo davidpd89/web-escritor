@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788493742263",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para lectores de cómic y novela gráfica y romance que buscan una obra de Bastien Vives en español y tapa dura. No encaja con quien quiera una novela sin componente gráfico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "autores",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En mis ojos (Sin coleccion) solo figura en Tapa dura, con 140 páginas en español. La tapa dura de Diabolo Ediciones protege el dibujo, mantiene el lomo y facilita la conservación de este cómic.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo está El gusto del cloro (Sin coleccion), también de Bastien Vives. En mis ojos (Sin coleccion) comparte formato gráfico con El gusto del cloro (Sin coleccion), pero con historia propia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788493676483"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "adb0daf584778d89",
+  "origen": "meta-web"
+}

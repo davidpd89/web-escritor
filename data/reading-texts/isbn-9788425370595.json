@@ -1,28 +1,38 @@
 {
   "id": "isbn-9788425370595",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la música popular española y en las historias que rodean a sus canciones. Su enfoque en anécdotas y secretos musicales lo aleja de los manuales de teoría musical y de las obras dedicadas exclusivamente a la interpretación de instrumentos.",
+      "texto": "Encaja con lectores adultos interesados en secretos y anécdotas de 40 canciones vinculadas a España. Quien busque ficción o un tratado técnico de música encontrará aquí un recorrido por canciones concretas en 208 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La banda sonora de nuestra vida: Los secretos y anécdotas de las 40 canciones más icónicas de España (Música, cine y series) se ofrece en tapa blanda, con 208 páginas. La edición de Grijalbo permite leer las historias por separado y volver a las canciones tratadas sin necesidad de seguir una lectura continua.",
+      "texto": "Solo está en tapa blanda, formato cómodo para consultar una canción cada vez y para prestarlo. Sus 208 páginas no constan en Kindle, así que la lectura es en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 100 historias breves sobre diseño, de Cristóbal Páez, comparte la estructura de piezas breves reunidas por un tema. Se diferencia en el asunto: aquí son 40 canciones y firma Dani Moreno, allí el diseño.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "401dd2f5b7eab574",
-  "origen": "chatgpt-web"
+  "fuente_hash": "07b5ad7ee1f4d541",
+  "origen": "meta-web"
 }

@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos literarios interesados en la ciencia ficción y las relaciones de poder. Resulta menos adecuado para quienes buscan ciencia ficción centrada exclusivamente en la tecnología o la exploración espacial, dado el enfoque político de las obras reunidas.",
+      "texto": "Encaja con lectores adultos que quieran reunir en 560 páginas los dos títulos que anuncia el estuche de George Orwell. No encaja con quien busque solo una de las obras en un volumen ligero.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche en tapa dura reúne ambas obras en una edición de 560 páginas destinada a conservarse en la biblioteca personal. Su presentación en ediciones singulares también responde a quienes buscan regalar los dos títulos juntos.",
+      "texto": "Austral Editorial lo presenta en tapa dura, con 560 páginas en total para los dos títulos del estuche. La cubierta rígida protege un conjunto grueso pensado para guardar y regalar. Solo consta este formato en papel, sin lectura en pantalla.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y contenido con 1984 (Áncora & Delfín), que presenta por separado una de las obras reunidas en el estuche. Dentro de la ballena: Escritos sobre política y literatura (1936-1946) (Ariel) aborda intereses políticos y literarios de George Orwell mediante sus escritos, frente a la ficción de este conjunto.",
+      "texto": "Frente a 1984 (Áncora & Delfín), este estuche añade el segundo título que figura en su nombre. Con Dentro de la ballena: Escritos sobre política y literatura (1936-1946) comparte autor, pero ese otro volumen reúne escritos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788423365050",
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd8d65827198fb35",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d679705573ffb44a",
+  "origen": "meta-web"
 }

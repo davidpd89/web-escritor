@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que disfrutan del humor de MAX y de una edición de aniversario para releer y conservar. No encaja con quien busque una novela tradicional, porque Bardín el superrealista: ED. 30o aniversario (Novela grafica) se presenta como novela gráfica.",
+      "texto": "Con humor y formato de novela gráfica, Bardín el superrealista: ED. 30o aniversario (Novela grafica) encaja con quienes siguen la trayectoria de MAX y buscan una edición conmemorativa. Quienes prefieran narrativa tradicional en prosa o tramas realistas convencionales encontrarán una propuesta distinta.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 168 páginas y que resulta cómodo para leer en casa y guardar en la estantería. La edición de Ediciones la Cúpula es la de 30o aniversario.",
+      "texto": "De los formatos disponibles, solo figura tapa dura para esta edición de 168 páginas publicada por Ediciones la Cúpula. Es la opción indicada para conservar en estantería o regalar una edición de aniversario, sin alternativa en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Peter Pank: Edición Integral. (VIBORA COMIX), de MAX: Peter Pank: Edición Integral., comparte autoría y enfoque de novela gráfica, aunque se trata de una edición de 30.º aniversario distinta. Con La biblioteca de Turpín, de MAX: La biblioteca de Turpín, de MAX. coincide en el mismo creador, mientras que aquí el reclamo principal es la efeméride editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410264809",
+        "isbn-9788410264021"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9625cbc469585309",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

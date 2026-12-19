@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la fantasía romántica con pactos sobrenaturales, dilemas morales y conflictos familiares. Queda fuera de las preferencias de quienes buscan relaciones sentimentales realistas o historias fantásticas en las que la magia carece de consecuencias personales.",
+      "texto": "Encaja con lectores juveniles que buscan romance con demonios, pactos y un rescate familiar contrarreloj. No encaja con quien prefiera fantasía sin componente romántico ni tratos con seres infernales.",
       "evidencias": [
         "edad_recomendada",
         "categorias",
@@ -13,34 +13,48 @@
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La obra está dirigida al público juvenil y aborda situaciones de explotación, desesperación económica y pérdida de libertad. Los acuerdos sobrenaturales implican renunciar a parte de la propia vida, mientras que la relación romántica se desarrolla bajo condiciones de dependencia y peligro.",
+      "texto": "La edad indicada es Juvenil, en un libro de 432 páginas clasificado en Fantasía, Romantasy y Romance. Eda Shaw y sus hermanos organizan para el Sr. Night pactos en los que personas de Blackbridge entregan años de vida por deseos. Hay pobreza, venta del cuerpo o del alma, arrestos y una relación entre una mortal y el demonio Kit'rath.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La novela combina fantasía sobrenatural y romance mediante un sistema de pactos cuyo precio se mide en tiempo de vida. El conflicto sentimental está ligado al rescate familiar y a la desigualdad entre quienes conceden los deseos y quienes deben pagar por ellos. El título lo identifica como el n.º 1.",
-      "evidencias": [
-        "titulo",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 432 páginas y ofrece una encuadernación rígida para conservar el volumen como parte de una colección. Kindle permite ajustar el tamaño de letra y transportar la novela sin cargar con el ejemplar físico. El audiolibro proporciona una alternativa para seguir la historia durante trayectos o actividades cotidianas.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de fantasía romántica centrada en Eda Shaw, su trabajo para el Sr. Night y su alianza con Kit'rath. El título lo identifica como el n.º 1 de Reap & Sow.",
       "evidencias": [
-        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Hay tres formatos: Tapa dura, Kindle y Audiolibro. La tapa dura de Alfaguara reúne 432 páginas en papel para quien lo quiera conservar o regalar; Kindle lo deja en el móvil para leer fuera de casa. Audiolibro permite seguir los pactos de Eda Shaw escuchando, sin leer en pantalla.",
+      "evidencias": [
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Adversaria del villano, de Hannah Nicole Maehrer, por la cercanía en el catálogo entre fantasía y romance. Aquí el eje son los pactos con demonios en Blackbridge y el rescate de los hermanos de Eda Shaw.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ca1e3dc2fabcb942",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

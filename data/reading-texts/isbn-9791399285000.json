@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere Filosofía en formato breve y directo de Epicteto. Enquiridión: 224 (Los pequeños libros de la sabiduría), con 102 páginas, no encaja con quien busque una novela o un manual técnico extenso.",
+      "texto": "Encaja con lectores adultos de filosofía que buscan un texto corto de Epicteto para leer por fragmentos y volver a pasajes concretos. Sus 102 páginas lo hacen manejable para sesiones breves o para intercalar con lecturas más largas. No encaja con quien quiere un tratado extenso, una novela o un manual técnico con ejercicios.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 102 páginas caben en bolsillo y resisten anotaciones al margen. Al ser el único de los formatos disponibles, no hay opción digital o audio.",
+      "texto": "Enquiridión: 224 (Los pequeños libros de la sabiduría) está en tapa blanda en Olañeta Ediciones. Con 102 páginas, es ligero para llevar, subrayar y consultar en ratos cortos sin cargar un volumen grueso. Para regalo funciona como libro breve; para estudio continuado conviene tenerlo a mano en papel.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Manual de vida, de Epicteto, porque ambos presentan al autor en volúmenes breves de consulta. Este se publica como Enquiridión: 224 (Los pequeños libros de la sabiduría), con 102 páginas en Olañeta Ediciones. Antes de elegir conviene comprobar si ya se tiene Manual de vida, porque la cercanía de autor y planteamiento puede duplicar la lectura buscada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491057079"
       ]
     }
   ],

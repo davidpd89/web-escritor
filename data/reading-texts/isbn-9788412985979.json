@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412985979",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en ensayo y filosofía que quieran una lectura breve de 232 páginas en castellano firmada por Víctor Martínez Vila. No encaja con quien busca una novela juvenil de trama o una guía práctica con ejercicios.",
+      "texto": "Catalogado en ciencia ficción con 232 páginas, La era de la eficiencia: 18 (Quasar) se ajusta a lectores que prefieren volúmenes de extensión media. Firmado por Víctor Martínez Vila, convence menos a quien busca obras de gran extensión o alejadas de la ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La era de la eficiencia: 18 (Quasar), de Víctor Martínez Vila, está solo en tapa blanda en castellano de Premium Editorial, con 232 páginas. Esa extensión cabe en mochila y permite subrayar y anotar a mano para trabajo de clase sin depender de pantalla ni batería. Al no estar en Kindle ni audiolibro, la lectura es siempre en papel.",
+      "texto": "En tapa blanda de Premium Editorial, sus 232 páginas resultan cómodas para sostener en sesiones cortas o regalar sin exceso de volumen. Al contar únicamente con tapa blanda, no incluye alternativa en Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 2037 Paraíso neuronal: 92 (Sueños de tinta), de Jose Maria de Teresa Nogueras, comparte el marco de ciencia ficción en el catálogo, pero difiere en autoría y planteamiento. Con 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, mantiene la afinidad genérica con una tradición clásica distinta de la de Víctor Martínez Vila.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9788484655800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72394f42af493a28",
-  "origen": "meta-web"
+  "fuente_hash": "0a0afbd954d55598",
+  "origen": "gemini-web"
 }

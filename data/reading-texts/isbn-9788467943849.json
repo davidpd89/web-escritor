@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Cobra Kai: La Saga De Karate Kid continúa. La Historia de Johnny Lawrence y disfruta del cómic y novela gráfica de Denton J. Tipton, Kagan Mcleod, Luis Antonio Delgado. No encaja si buscas una novela larga en prosa o humor sin artes marciales.",
+      "texto": "Encaja con lectores de cómic interesados en la historia de Johnny Lawrence que anuncia el título. Con 96 páginas es una lectura corta, y no encaja con quien busca humor sin relación con esa saga.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 96 páginas según la edición de Norma Editorial en tapa dura de Norma Editorial. El cartoné aguanta bien la relectura y el préstamo entre fans, y se abre plano para viñeta a página completa.",
+      "texto": "Consta solo en tapa dura, adecuada para conservar un cómic de 96 páginas y para regalar. No hay opción digital indicada para leerlo en el móvil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cofre Especial El Último Ronin porque ambos son cómics y comparten a Luis Antonio Delgado entre los autores citados. Se diferencia de A calzón quitado (La Volátil) porque este se centra en Johnny Lawrence.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388484025",
+        "isbn-9788426403377"
       ]
     }
   ],

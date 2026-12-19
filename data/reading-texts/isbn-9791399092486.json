@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector de arte y diseño que busca el trabajo de Ymey Besú Payo editado por Huron Azul en castellano. No encaja con quien espera novela, misterio o poesía, porque la obra figura en arte y diseño y se presenta en tapa blanda con 320 páginas.",
+      "texto": "Cartelón, de Ymey Besú Payo, se dirige principalmente a lectores adultos interesados en el arte y el diseño. Su clasificación temática y sus 320 páginas lo sitúan entre las publicaciones para explorar esta disciplina con una extensión considerable. Encaja menos con quienes buscan una novela de aventuras o un manual de formación profesional ajeno al ámbito artístico.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 320 páginas en la edición de Huron Azul, lo que facilita subrayar y consultar en mano. Cartelón, de Ymey Besú Payo, no ofrece en esta ficha tapa dura, Kindle ni audiolibro para alternar lectura en móvil o escucha.",
+      "texto": "Cartelón se publica en tapa blanda, con 320 páginas en castellano. Es un volumen físico de extensión considerable, por lo que conviene tener presente su tamaño de lectura al transportarlo o reservarle espacio en una biblioteca. La edición de Huron Azul permite incorporarlo a una colección personal de publicaciones sobre arte y diseño.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartelón puede compararse con 100 historias breves sobre diseño, de Cristóbal Páez, por su vinculación con el ámbito del diseño. La obra de Cristóbal Páez anuncia expresamente un conjunto de historias breves, mientras que Cartelón se presenta como un volumen de 320 páginas firmado por Ymey Besú Payo. La comparación sirve para distinguir una propuesta centrada explícitamente en relatos breves sobre diseño de otra identificada por su temática artística general.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ceeda36bbbb2ac1a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

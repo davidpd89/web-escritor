@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica y de temas de religión y espiritualidad, en una obra de Christian Gálvez. El título lo identifica como el n.º 2 de Saga Jesús de Nazaret, así que quien prefiera empezar por el principio tendrá que tenerlo en cuenta.",
+      "texto": "Encaja con quien lee novela histórica sobre Jesús de Nazaret y sigue la saga de Christian Gálvez, con el título identificado como el n.º 2. No encaja con quien quiere empezar la saga desde el principio.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 408 páginas quedan mejor protegidas para conservar el libro o regalarlo. En Kindle, He vencido al mundo (Saga Jesús de Nazaret 2) (SUMA) se lleva en el móvil o en el lector electrónico sin cargar con el volumen impreso.",
+      "texto": "En Tapa dura, sus 408 páginas de la edición de Suma de Letras aguantan mejor la relectura, el préstamo y el regalo. En Kindle se lleva entero en el móvil y se lee fuera de casa sin cargar el volumen. La elección depende de si se prioriza conservarlo en la estantería junto a la saga o leerlo en trayectos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Te he llamado por tu nombre (Saga Jesús de Nazaret 1) (Best Seller | Ficción), del mismo Christian Gálvez, porque ambos títulos pertenecen a Saga Jesús de Nazaret. La diferencia está en el orden que marcan los propios títulos: este es el n.º 2 y aquel el n.º 1.",
+      "texto": "La comparación natural es Te he llamado por tu nombre (Saga Jesús de Nazaret 1) (Best Seller | Ficción), también de Christian Gálvez. Este título se identifica como el n.º 2 de la saga y el otro como el n.º 1.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466379625"
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c3cb70b97c2ffec",
+  "fuente_hash": "3a0d66aeb1a2a032",
   "origen": "meta-web"
 }

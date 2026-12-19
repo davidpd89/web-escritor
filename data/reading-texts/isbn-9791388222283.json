@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere ver el desarrollo visual de la película KPop Demon Hunters a través de su arte, en edición de Montena en castellano. No encaja con quien busca una novela o una guía de actividades, porque KPop Demon Hunters - El arte de la película (Montena) consta de 160 páginas centradas en arte.",
+      "texto": "El interés por el arte de KPop Demon Hunters es el punto de partida de KPop Demon Hunters - El arte de la película, de Netflix. Sus 160 páginas y su enfoque artístico encajan con lectores infantiles interesados en la dimensión visual de esta obra; quien prefiera seguir una historia mediante viñetas o realizar actividades encontrará propuestas diferentes dentro de la misma colección de títulos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, y con 160 páginas el formato sostiene mejor las ilustraciones y la consulta. La edición de Montena en tapa dura lo deja como volumen de mesa más que de bolsillo.",
+      "texto": "La tapa dura es el formato de KPop Demon Hunters - El arte de la película, publicado por Montena con 160 páginas. Esta encuadernación ofrece una cubierta rígida para conservar y consultar el volumen, algo pertinente en una publicación dedicada al arte de una película y pensada para mantenerse en una biblioteca física.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "KPop Demon Hunters - Fan Book oficial: Edición OFICIAL en español comparte con KPop Demon Hunters - El arte de la película la autoría de Netflix y su vinculación con KPop Demon Hunters. El fan book se identifica como publicación oficial para seguidores, mientras que el volumen de 160 páginas concentra su propuesta en el arte de la película.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387924638",
+        "isbn-9791387973353",
+        "isbn-9791387804084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e83b6209fc3843f8",
-  "origen": "meta-web"
+  "fuente_hash": "dded9455a5cdf576",
+  "origen": "copilot-web"
 }

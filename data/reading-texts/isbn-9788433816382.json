@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Antonio Chicharro Chamorro o estudia la recepción de Antonio Machado en Baeza, porque Antonio Machado y Baeza a través de la crítica (Fuera de Colección) es trabajo de crítica. Con 315 páginas y encuadre en ensayo, pide lector de no ficción; no encaja si busca novela o relato autobiográfico.",
+      "texto": "Encaja con quien estudia a Antonio Machado y su relación con Baeza a través de la crítica, en 315 páginas de Antonio Chicharro Chamorro. No encaja con quien busca poemas sueltos o una biografía narrativa breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece en tapa blanda, práctica para subrayar un ensayo de 315 páginas sobre Antonio Machado y Baeza. Se maneja como libro de estudio, con notas al margen y señaladores, sin el peso de una edición rígida. No hay opción en pantalla para buscar un nombre concreto al momento.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura como Tapa blanda, en edición tapa blanda de Editorial Universidad de Granada con 315 páginas. Ese soporte permite subrayar, llevarlo a clase y consultarlo con calma, más cómodo que una lectura fragmentada en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Aspectos de Teoría de la Literatura: Institucionalización, investigación, innovación, comparte autoría de Antonio Chicharro Chamorro y método ensayístico, pero aquí el objeto es concreto: Antonio Machado y Baeza. Respecto a Fulgor de brasa: La poesía y poética de Antonio Carvajal (MIRTO ACADEMIA), mantiene el análisis de poesía española con otro poeta como centro.",
+      "texto": "Se compara con Antonio Machado y Andalucía (SIN COLECCION), del mismo autor y con el mismo poeta en el título. Este se centra en Baeza y en la crítica; aquel abre el marco a Andalucía.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387583590",
-        "isbn-9788494441967"
+        "isbn-9788479932442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af7a780758864364",
+  "fuente_hash": "8cfddbe70461eaf5",
   "origen": "meta-web"
 }

@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto breve sobre liderazgo encuadrado en autoayuda, familia y crianza. Quien espere una novela, un relato de amor o un ensayo sobre pantallas no encaja con el planteamiento de Rasgos del correcto liderazgo.",
+      "texto": "Encaja con lectores adultos que quieren revisar rasgos del correcto liderazgo sin enfrentarse a un manual extenso: son 116 páginas de Miguel Ángel Acebal Riesco, entre desarrollo personal y economía y empresa. No encaja con quien busca ficción, ni con quien necesita un tratado amplio y detallado sobre gestión.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 116 páginas en edición de Miguel Ángel Acebal Riesco. Con esa extensión cabe en cualquier bolso, se subraya sin dispositivos y se presta con facilidad.",
+      "texto": "Se ofrece solo en tapa blanda, en la edición de Miguel Ángel Acebal Riesco. Con 116 páginas es un libro ligero para llevar, leer en trayectos cortos y releer un rasgo concreto sin cargar un volumen grueso; el papel además permite anotar al margen.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene continuidad directa con Doce deslices que nos vuelven infelices, de Miguel Ángel Acebal Riesco, del mismo autor. Ambos títulos del catálogo comparten autoría y encuadre en desarrollo personal, y se diferencian por el tema concreto que aborda cada uno.",
+      "texto": "Comparte autor con Doce deslices que nos vuelven infelices, de Miguel Ángel Acebal Riesco. Frente a ese título, Rasgos del correcto liderazgo se centra en el liderazgo, mientras el otro apunta a errores ligados a la infelicidad.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788409924448"
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb97415ad85caf80",
+  "fuente_hash": "2d1aa178841eeaba",
   "origen": "meta-web"
 }

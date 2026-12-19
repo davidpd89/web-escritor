@@ -1,34 +1,49 @@
 {
   "id": "isbn-9788414212264",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aspirantes al Cuerpo de Profesores de Enseñanza Secundaria en Lengua Castellana y Literatura que preparan el Volumen 4 del temario. No encaja con quien busca un ensayo literario o un manual breve de didáctica.",
+      "texto": "Encaja con opositores y profesionales adultos que preparan el Cuerpo de Profesores de Enseñanza Secundaria en Lengua Castellana y Literatura. No sirve para quien busca una lectura recreativa ni un recorrido panorámico breve.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda el temario de Lengua Castellana y Literatura correspondiente al Volumen 4. Su planteamiento es el de compendio para oposición, firmado por Francisco Alejo Fernández y un equipo amplio.",
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece un material de estudio y consulta, estructurado como el Volumen 4 para opositores a Secundaria. Reúne el trabajo de Francisco Alejo Fernández, José Manuel Camacho Delgado y Alberto del Campo Tejedor junto a otros cinco especialistas.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Editorial MAD, con 776 páginas pensadas para consulta y subrayado. Al ser el único formato disponible, conviene prever espacio para manejarlo abierto junto a apuntes.",
+      "texto": "En tapa blanda, sus 776 páginas funcionan como material de escritorio para repasar epígrafes y marcar esquemas. Es un volumen pensado para preparación intensiva más que para lectura de sobremesa o regalo casual.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se vincula con Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 2. MASTER-D y con Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario Volumen 3. Comparten la preparación del temario y varios autores, aunque este tomo corresponde al cuarto bloque.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414224168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d54df2274089cee4",
-  "origen": "meta-web"
+  "fuente_hash": "c1467695b16e0673",
+  "origen": "gemini-web"
 }

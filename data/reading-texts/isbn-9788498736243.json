@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título El Madrid de Carlos III: Para estudiantes y estudiosos, de Jesús Díez de Palma, indica a quién se dirige: estudiantes y estudiosos de la historia de Madrid. Encaja con quien busca un enfoque histórico de la ciudad en época de Carlos III. No encaja con quien espera novela o guía de viaje actual.",
+      "texto": "La historia de Madrid vinculada a Carlos III es el asunto de El Madrid de Carlos III: Para estudiantes y estudiosos, de Jesús Díez de Palma. Su orientación hacia estudiantes y estudiosos encaja con lectores interesados en profundizar en ese periodo histórico; no responde a quien busque una novela de ficción o una panorámica histórica sin ese enfoque concreto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 296 páginas en la edición de Ediciones la Libreria. Ese volumen resulta manejable para consulta en biblioteca o para llevar a clase y tomar notas al margen.",
+      "texto": "Sus 296 páginas se publican en tapa blanda, dentro de la edición de Ediciones la Libreria. Este formato físico permite consultar el contenido, volver a pasajes concretos y tomar notas durante el estudio, aunque exige llevar el volumen consigo para utilizarlo fuera de casa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
+        "edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) comparte con El Madrid de Carlos III: Para estudiantes y estudiosos el interés por la investigación histórica. El primero se centra en la diplomacia medieval, mientras que el libro de Jesús Díez de Palma delimita su asunto a Madrid y Carlos III.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a48fd1377593b2d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

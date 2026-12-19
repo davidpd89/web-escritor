@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que siguen a The Crazy Haacks y buscan una lectura de Montena en la colección Jóvenes lectores. No encaja con quien busca novela adulta o un ensayo sobre crianza.",
+      "texto": "Se dirige al público infantil interesado en The Crazy Haacks y en libros vinculados a sus personajes o contenidos. Vive la vida crazy con The Crazy Haacks (The Crazy Haacks) (Jóvenes lectores), de Mónica Vicente, tiene 144 páginas y está publicado por Montena. No está planteado como una lectura dirigida específicamente al público adulto.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura con 144 páginas, editado por Montena el 2020-09-03 en castellano. El cartoné aguanta el trote de lectores jóvenes de The Crazy Haacks y permite dejar el libro abierto sobre la mesa mientras se sigue la historia.",
+      "texto": "La tapa dura es la opción de compra para esta edición de 144 páginas. Su encuadernación rígida resulta práctica para conservar el libro en una estantería infantil y entregarlo como regalo físico. Montena publica esta edición en castellano, pensada para quienes prefieren leer y conservar el ejemplar en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "fecha_publicacion",
         "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 juegos divertidos - el fútbol, de BALLON, comparte con Vive la vida crazy con The Crazy Haacks (The Crazy Haacks) (Jóvenes lectores) su orientación hacia lectores infantiles. La diferencia está en el enfoque: el primero anuncia juegos relacionados con el fútbol, mientras que el libro de Mónica Vicente gira en torno a The Crazy Haacks. Son propuestas con referentes distintos dentro de la lectura infantil.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "formato_edicion"
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3214b2a68f8298e3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

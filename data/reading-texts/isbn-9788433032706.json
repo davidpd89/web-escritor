@@ -1,33 +1,35 @@
 {
   "id": "isbn-9788433032706",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a adultos que acompañan el aprendizaje de niños y jóvenes autistas y buscan estrategias sensoriales y motoras aplicables. La propuesta de Corinna Laurie se centra en la intervención práctica, por lo que encaja menos con lectores interesados exclusivamente en teoría psicológica o en testimonios personales.",
+      "texto": "Encaja con adultos que buscan formas prácticas de ayudar a los niños y jóvenes autistas a aprender, como anuncia el título. No encaja con quien busca ficción, porque Corinna Laurie firma un manual de 248 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y contiene 248 páginas en castellano. El papel permite consultar de nuevo las estrategias sensoriales y motoras durante su aplicación y mantener el libro accesible como material de referencia. Es una opción de lectura física para quienes trabajan con estas cuestiones.",
+      "texto": "Solo consta en tapa blanda de Desclée de Brouwer, en castellano y con 248 páginas de Corinna Laurie sobre estrategias sensoriales y motoras. En papel se pueden marcar las páginas de uso frecuente, poner notas adhesivas y consultar una estrategia concreta sin abrir una pantalla. Su grosor medio permite llevarlo entre casa y un centro de trabajo, aunque no es un folleto ligero de bolsillo.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
+        "autores",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) la orientación hacia formas de ayuda aplicables a personas jóvenes. Corinna Laurie se concentra en estrategias sensoriales y motoras para niños y jóvenes autistas, mientras que la obra de Matthew D. Selekman se presenta desde la terapia breve para adolescentes.",
+      "texto": "Se parece a Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) por dirigirse ambos a quien trabaja con jóvenes. Se diferencia en el foco del título: aquí estrategias sensoriales y motoras para niños y jóvenes autistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788425453595"
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8960efbe6ce9edb3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "adb4210ff689d4bc",
+  "origen": "meta-web"
 }

@@ -4,15 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la piratería, las aventuras marítimas y las figuras vinculadas a la historia de los piratas. Su presentación como versión ilustrada añade un componente visual que puede resultar secundario para quienes buscan exclusivamente una lectura documental.",
+      "texto": "Encaja con quienes buscan relatos de piratas y ambientación histórica en castellano; no es la opción indicada si se prefiere un ensayo académico o una edición en tapa dura. En el catálogo figura bajo novela histórica y aventuras, con 250 páginas publicadas el 10 de diciembre de 2026 por Bod - Books On Demand. El título lo identifica como el n.º 1 dentro de Barba Negra - The Mika King Saga.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión ilustrada se presenta en tapa blanda y tiene 250 páginas. El formato impreso permite consultar las ilustraciones durante la lectura y conservar el volumen como parte de una colección.",
+      "texto": "La única opción disponible en el catálogo para Barbanegra: Las aventuras del capitán Barbanegra La historia de los piratas. Versión ilustrada: 1 (Barba Negra - The Mika King Saga) es la tapa blanda. Con 250 páginas, resulta manejable para llevar en mochila o estantería, aunque no ofrece edición electrónica ni audio para escuchar en trayectos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -21,20 +25,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al otro lado de la niebla (Novela) comparte con este libro el interés narrativo por épocas del pasado. La obra de Juan Luis Arsuaga se sitúa en la prehistoria, mientras que The Mika King centra la atención en las aventuras de un capitán pirata.",
+      "texto": "Frente a Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, comparte la ambientación histórica, pero cambia el marco de la obra de Manfredi por el imaginario de piratas de The Mika King. Con Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, coincide en el pulso narrativo, aunque se aleja de la prehistoria para centrarse en la figura de Barbanegra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423370849"
+        "isbn-9788423370849",
+        "isbn-9786287897090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6db763cb833c0d0c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f15026fcaee3d2aa",
+  "origen": "gemini-web"
 }

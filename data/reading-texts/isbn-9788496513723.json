@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien investiga exilio y emigración navarra en Argentina y quiere un estudio centrado en ese colectivo, como plantea Navarros en argentina: Exilio y emigración de JOSÉ LUIS Lizarbe Osés. No sirve a quien busca novela o guía de viaje actual, porque la obra se incluye en historia.",
+      "texto": "Encaja con quien busca historia sobre exilio y emigración de navarros en argentina. JOSÉ LUIS Lizarbe Osés desarrolla el tema en 268 páginas, por lo que no encaja con quien prefiera una novela o una lectura breve de divulgación.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Navarros en argentina: Exilio y emigración se presenta en Tapa dura, con 268 páginas en la edición de Editorial Mintzoa. La tapa dura protege mejor el lomo y las esquinas en lecturas largas y en estantería, y con esa paginación resulta manejable para consulta de exilio y emigración sin versión en blanda o digital para esta referencia.",
+      "texto": "La edición disponible es en tapa dura, con 268 páginas. Ese formato protege mejor el volumen para conservarlo y consultarlo repetidamente, aunque resulta menos ligero para llevarlo de un sitio a otro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, porque ambos títulos miran hacia el pasado. La diferencia es clara en el asunto: Navarros en argentina: Exilio y emigración trata de exilio y emigración, mientras que el otro título se centra en una revista.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

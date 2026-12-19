@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan novelas de fantasía en las que el componente romántico forma parte de la propuesta narrativa. Sus 608 páginas se ajustan menos a quienes prefieren historias breves o buscan romance sin elementos fantásticos.",
+      "texto": "Encaja con lectores de fantasía con romance que busquen una novela larga de Kerri Maniscalco, de 608 páginas. El título, El trono de las pesadillas, apunta a un mundo de poder y amenaza, no a una historia contemporánea ligera. No encaja con quien quiera una lectura breve, romance sin fantasía o fantasía sin componente romántico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite incorporar esta novela de 608 páginas a una colección física de Kerri Maniscalco. La edición Kindle evita transportar un volumen de esa extensión y permite ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
+      "texto": "Hay tapa blanda y Kindle, y con 608 páginas la elección afecta al peso diario. En papel se lee y se guarda en la estantería, pero el lomo sufrirá si se abre del todo o se lleva suelto. En Kindle se transporta entero en el móvil o en un lector y resulta más cómodo para leer fuera de casa o en la cama.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es El reino de los malditos Vol. 2: Los siete círculos del infierno, también de Kerri Maniscalco. Frente a A siete años de ti, de Ashley Poston, este título se sitúa en la fantasía con romance.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388001420",
+        "isbn-9788410391154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85a58f1f1ddfc040",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9713c5587a1a4351",
+  "origen": "meta-web"
 }

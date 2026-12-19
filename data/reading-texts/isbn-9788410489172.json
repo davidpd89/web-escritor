@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410489172",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "InvestiGators 4 - Hormigas contra robots (Misterios y risas) está orientado a lectores que buscan aventuras, misterio y cómic con un componente humorístico anunciado en el título. Sus 208 páginas lo separan de las novelas extensas y de las lecturas centradas exclusivamente en el realismo cotidiano.",
+      "texto": "Encaja con lectores infantiles que siguen la serie y quieren misterio con risas en cómic. El título lo identifica con 4 y suma 208 páginas; no encaja con quien busque una historia autoconclusiva muy breve.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,31 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de InvestiGators 4 - Hormigas contra robots (Misterios y risas) se publica en tapa blanda, con 208 páginas en castellano. La cubierta flexible permite llevar el libro durante los desplazamientos y colocarlo junto a otros volúmenes de la misma colección.",
+      "texto": "La tapa blanda mantiene manejables sus 208 páginas para mochila y para leer en cualquier sitio. Al ser cómic, el papel facilita releer viñetas y enseñárselas a otro lector sin pasar un dispositivo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "InvestiGators 3 - Hasta luego, cocodrilo (Misterios y risas) comparte con este libro la autoría de John Patrick Green y la combinación de misterio y humor que anuncia la colección. El título identifica Hormigas contra robots como el n.º 4 y Hasta luego, cocodrilo como el n.º 3. También puede compararse con InvestiGators 1 - Agentes con muchos dientes (Misterios y risas), del mismo autor, cuyo título señala el n.º 1.",
+      "texto": "Se lee después de InvestiGators 3 - Hasta luego, cocodrilo (Misterios y risas), de John Patrick Green, por la numeración del título. Frente a InvestiGators 1 - Agentes con muchos dientes (Misterios y risas), aquí el conflicto anunciado es hormigas contra robots.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410190139",
-        "isbn-9788410489165"
+        "isbn-9788410489165",
+        "isbn-9798890988461",
+        "isbn-9798890988478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b914565cdf7e124f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "43b2dd9cb81679ae",
+  "origen": "meta-web"
 }

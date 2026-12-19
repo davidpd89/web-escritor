@@ -4,45 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca relatos de ciencia ficción de George R. R. Martin. Canciones de sombras y estrellas: 30 (Gigamesh Omnium) reúne 336 páginas en formato de relatos y no encaja si se busca una novela larga de un solo arco.",
+      "texto": "Encaja con quien busca relatos de ciencia ficción de Martin en 336 páginas, en la edición de Ediciones Gigamesh de 2022-02-02. Al ser relatos, permite leer piezas independientes y alternarlas, frente a quien busca una sola historia continua. No encaja con quien espera una novela única, un cómic o una historia sin ciencia ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, dentro de la colección Libro de bolsillo de Ediciones Gigamesh. Sus 336 páginas en ese formato ligero facilitan llevarlo y alternar relatos. Como edición de bolsillo, ocupa poco en estantería.",
+      "texto": "La edición de Ediciones Gigamesh, de 2022-02-02, es un libro de bolsillo en tapa blanda con 336 páginas en castellano. Para unos relatos de ciencia ficción de Martin, ese formato permite llevar el volumen en una mochila, leer piezas sueltas en trayectos y guardarlo ocupando menos que una edición rígida. Si el destino es una estantería, un regalo o mucha relectura, conviene asumir que el lomo y las esquinas de la tapa blanda se resienten antes.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Canciones que cantan los muertos: 32 (Gigamesh Omnium), de George R. R. Martin, este Canciones de sombras y estrellas: 30 (Gigamesh Omnium) comparte colección Gigamesh Omnium y editorial Ediciones Gigamesh. Con Una canción para Lya: 29 (Gigamesh Omnium) comparte formato de libro de bolsillo de 336 páginas y el enfoque de relatos breves, variando número y contenido.",
+      "texto": "Se compara con Una canción para Lya: 29, también de George R. R. Martin, por compartir autor y la referencia a una canción en el título. Se diferencia en el número que acompaña a cada título, 30 frente a 29.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788418701177",
         "isbn-9788418701153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01776c75626200a4",
+  "fuente_hash": "74d4011c8d1fb650",
   "origen": "meta-web"
 }

@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea y de narrativa juvenil que siguen la obra de Ana María Matute. No encaja con quien busque un manual o un texto breve, porque son 320 páginas de ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Luciérnagas (Contemporánea), de Ana María Matute, con 320 páginas. Esa extensión en la edición de Austral Editorial en castellano da cuerpo para anotar y para el préstamo entre lectores de narrativa contemporánea y narrativa juvenil.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que quieren leer a Ana María Matute en 320 páginas, en la edición de Austral Editorial. Da para una lectura seguida de varios días, no para piezas sueltas. No encaja con quien busca relatos breves, literatura infantil o una novela muy corta.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda facilita llevar y releer sus 320 páginas sin el peso de un tomo rígido, en casa o en trayectos. Es la única opción recogida en castellano, sin alternativa en pantalla ni en audio. Para subrayar o dejar marcadores, el papel permite trabajar directamente sobre la página.",
+      "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "formato_edicion",
-        "categorias"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Los hijos muertos (Contemporánea), también de Ana María Matute, dentro de la misma línea editorial. Frente a Cuentos de Ana María Matute, este título se presenta como novela y no como cuentos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423348725",
+        "isbn-9788423370047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72d02243c7193880",
+  "fuente_hash": "15ae7531fa1c6dd5",
   "origen": "meta-web"
 }

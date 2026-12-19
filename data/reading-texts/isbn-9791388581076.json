@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de comedia teatral que disfrutan de los enredos matrimoniales y la intervención de personajes mitológicos en conflictos humanos. Por sus disputas relacionadas con el deseo sexual, se distancia de las lecturas infantiles sobre mitología.",
+      "texto": "Encaja con lectores adultos de humor y teatro interesados en Casandra, Atenea y Zeus en un conflicto de matrimonio y disputa entre bandos. Queda fuera de quien busca mitología infantil o un ensayo histórico sin tono cómico.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,25 +12,36 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la comedia de enredo con la intervención de divinidades en los asuntos humanos. Los intereses matrimoniales enfrentados sostienen el conflicto dramático, mientras la participación divina introduce una disputa sobre la autonomía de los mortales.",
+      "texto": "Propone una lectura teatral breve, de 118 páginas, con enredo matrimonial e intervención de Atenea frente a la opinión de Zeus. El tono se apoya en el humor y en el choque entre mortales y dioses.",
       "evidencias": [
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 118 páginas en castellano. La extensión del volumen permite utilizarlo tanto para una lectura individual como para trabajar el texto dramático mediante lecturas compartidas y anotaciones.",
+      "texto": "La edición disponible es en tapa blanda, ligera para una obra de 118 páginas y práctica para leerla de una sentada o llevarla. No consta otro formato entre los disponibles, así que la elección es el papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Grecia con gracia. VOL.3: 081, también de Florián Recio y con una llamada que altera la última noche de emisión de Gloria Blanco. Se diferencia en la protagonista y el conflicto, porque aquí mandan Casandra y Atenea y allí el punto de partida es Gloria Blanco.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388581090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd51fae9b0bd98db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cadfa79ae2cf552b",
+  "origen": "meta-web"
 }

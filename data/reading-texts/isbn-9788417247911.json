@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica breve con humor cotidiano sobre pareja y perro. Konichi¡guau!: Quédate con quien saque a pasear al perro un domingo por la noche (Random Cómics), de Araceli Paz, tiene 160 páginas; no encaja si se busca narrativa sin ilustración o un manual extenso.",
+      "texto": "Encaja con lectores de cómic y humor que conviven con un perro, como sugiere el título de Araceli Paz sobre sacarlo a pasear un domingo por la noche. Con 160 páginas se lee en ratos cortos y se puede prestar a quien comparte esa rutina. No encaja con quien busca un manual de adiestramiento o una novela solo con texto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se encuentra en Tapa blanda y en Kindle. La tapa blanda de 160 páginas de Random Cómic conserva el dibujo a página completa para regalo y estantería; en Kindle se lleva entero en el móvil para leer en trayectos.",
+      "texto": "En tapa blanda se lleva bien en el bolso y se lee en ratos cortos, en casa o en transporte. En Kindle, sus 160 páginas quedan en el móvil o en un lector electrónico para leer sin cargar el tomo. El papel conviene para hojear el cómic; el digital, para llevarlo siempre encima.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con A calzón quitado (La Volátil) por el humor gráfico en tomo breve. Frente a 7 Rebolling street (Súper Humor Mortadelo 48), este gira en torno a pasear al perro un domingo por la noche.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9788426403377"
       ]
     }
   ],

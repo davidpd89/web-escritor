@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que también disfrutan del misterio y las aventuras. Sus 272 páginas ofrecen una extensión intermedia para quienes prefieren una lectura fantástica más contenida, frente a quienes buscan exclusivamente ficción realista.",
+      "texto": "Piranesi encaja con lectores adultos de fantasía que también buscan misterio. Quien busque una novela breve de aventuras directas debe contar con un tono más enigmático y con 272 páginas.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege el ejemplar de 272 páginas y resulta práctica para conservarlo o regalarlo. La tapa blanda facilita su transporte, mientras que Kindle permite leerlo desde un dispositivo compatible. El audiolibro ofrece la posibilidad de seguir la narración durante actividades que dejan las manos ocupadas.",
+      "texto": "En tapa dura, las 272 páginas se conservan mejor para relectura o regalo; en tapa blanda pesa menos para transportar. Kindle permite llevarlo en el móvil y Audiolibro sirve para escucharlo sin leer en pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Amanda Black 1 - Una herencia peligrosa por el componente de misterio y peligro anunciado en el título. Se diferencia en la autoría: Piranesi es de Susanna Clarke, mientras que aquel título lo firman Juan Gómez-Jurado y Bárbara Montes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c98337e8b59cda23",
-  "origen": "chatgpt-web"
+  "fuente_hash": "597ee1d2afebc6d0",
+  "origen": "meta-web"
 }

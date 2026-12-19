@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un álbum ilustrado de 40 páginas en tapa dura, obra de William Steig editada por Blackie Little dentro de Grandes Álbumes. Al estar incluido en infantil y no en juvenil ni narrativa larga, no encaja si espera capítulos extensos o una novela infantil.",
+      "texto": "William Steig plantea El hueso prodigioso (Grandes Álbumes) para el público infantil y familiar que busca un álbum ilustrado. Queda lejos de quienes busquen lecturas técnicas, ensayos o tramas juveniles extensas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 40 páginas resisten bien la manipulación repetida y el préstamo entre manos pequeñas. Al estar solo en esa edición, no hay versión en tapa blanda ni en formato digital para llevar en el móvil.",
+      "texto": "La edición en Tapa dura de El hueso prodigioso (Grandes Álbumes) protege sus 40 páginas frente al manoseo frecuente, la consulta repetida y la lectura compartida en voz alta. Al tratarse de un álbum breve, el lomo rígido facilita abrirlo sobre una mesa o sostenerlo sin doblar los cantos. Publicado por Blackie Little en castellano el 2026-09-09, resulta más adecuado que una rústica ligera para conservar en estantería o regalar a lectores infantiles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 juegos divertidos - el fútbol, este título es un álbum narrativo de William Steig y no un libro de actividades. Respecto a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), comparte la etiqueta infantil pero deja la no ficción para centrarse en relato ilustrado.",
+      "texto": "Comparte el terreno de los primeros lectores con 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa: 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa. A diferencia de ese compendio múltiple, El hueso prodigioso (Grandes Álbumes) se presenta como un álbum de 40 páginas firmado por William Steig.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789403239484",
-        "isbn-9788427218062"
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22a65506f8193392",
-  "origen": "meta-web"
+  "fuente_hash": "fca021e2360a0355",
+  "origen": "gemini-web"
 }

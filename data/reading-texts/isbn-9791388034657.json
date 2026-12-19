@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños de 3 a 6 años que disfrutan de los cuentos protagonizados por animales, especialmente durante la lectura antes de acostarse. Aborda las dificultades para conciliar el sueño mediante las rutinas familiares y la escucha, por lo que responde mejor a quienes buscan trabajar hábitos cotidianos que a quienes prefieren historias de aventuras.",
+      "texto": "Conviene a quienes leen en voz alta con pequeños de 3 a 6 años al llegar el momento de acostarse y buscan relatos breves sobre rutinas de descanso y animales. Queda lejos de quienes prefieren tramas extensas o lecturas sin tono de cuento infantil. Catherine Kalengula articula la historia alrededor de un ratoncito con gafas que no consigue conciliar el sueño.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 32 páginas con ilustraciones y onomatopeyas que favorecen la lectura en voz alta. La cubierta rígida resulta práctica para las relecturas antes de dormir y para que los pequeños manipulen el ejemplar durante el día.",
+      "texto": "El único formato disponible es tapa dura, con 32 páginas editadas por Hachette en castellano. Esta encuadernación soporta mejor el manoseo repetido de los primeros lectores y resulta cómoda para regalar. Al no figurar edición digital ni audiolibro, queda pensada para lectura física compartida.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte universo, autora y formato de 32 páginas en tapa dura con Vida la Veterinaria. Koa y el diente maldito, de Catherine Kalengula, aunque ambos cambian el problema clínico del paciente. Mientras este título gira en torno al insomnio tras un esguince, el otro se centra en un dolor de muelas y en los hábitos de higiene.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410301863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fd7124bea3a48dc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2815c07db6de1958",
+  "origen": "gemini-web"
 }

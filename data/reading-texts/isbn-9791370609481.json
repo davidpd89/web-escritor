@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camino de Espejos encaja con lectores de ciencia ficción que buscan una novela de Juan José Fernández-Santiago en castellano. Quien no lee ciencia ficción encontrará poco anclaje aquí, porque la editorial lo sitúa en ese género.",
+      "texto": "Camino de Espejos, de Juan José Fernández-Santiago, encaja con lectores adultos de ciencia ficción que buscan una novela de extensión media, con 242 páginas, para leer en varios días sin enfrentarse a un volumen muy largo. No encaja con quien prefiera ensayo, lectura infantil o una saga extensa ya anunciada en el título. Es una elección para quien quiere ficción especulativa en un solo tomo manejable.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 242 páginas que se llevan bien en la mochila o en el bolso. Esa edición sirve tanto para leer en casa como para llevarlo de viaje sin depender de una pantalla.",
+      "texto": "Solo consta en tapa blanda, así que Camino de Espejos se lee en papel y no hay edición digital registrada para el móvil. Sus 242 páginas dan un volumen manejable para trayectos, para leer en casa y para prestar sin el peso de una novela larga de ciencia ficción. Para quien lee sobre todo en pantalla, esa ausencia de formato digital es el dato decisivo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa junto a 1984, de George Orwell, dentro de la ciencia ficción del catálogo. Camino de Espejos se diferencia por la firma de Juan José Fernández-Santiago y por un título centrado en un camino y en espejos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],

@@ -3,40 +3,48 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata las luchas populares, feminista y raciales en las revoluciones inglesas, norteamericana y francesa de los siglos xvii-xviii. Lo hace como historia académica de la democracia moderna, no como divulgación breve. Consta de 472 páginas y Sílex Ediciones lo publica en tapa blanda.",
+      "modulo": "para_quien",
+      "texto": "Se dirige a lectores adultos interesados en la formación histórica de la democracia moderna y en el papel de las luchas populares, feministas y raciales. Su enfoque histórico, centrado en las revoluciones inglesas, norteamericana y francesa de los siglos XVII y XVIII, encaja menos con quien busca un análisis de la política contemporánea.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el desarrollo de la democracia moderna a través de los conflictos sociales y políticos vinculados a las revoluciones inglesas, norteamericana y francesa. El enfoque anunciado por Ernesto M. Díaz Macías sitúa las luchas populares, feministas y raciales en el centro del estudio. Sus 472 páginas delimitan la extensión de este recorrido histórico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 472 páginas. Ese formato de Sílex Ediciones permite manejar notas y bibliografía con más comodidad. Por extensión, conviene para lectura de estudio en mesa más que para llevar en el móvil.",
+      "texto": "La edición disponible es en tapa blanda, publicada por Sílex Ediciones. Sus 472 páginas permiten consultar el estudio por periodos y cuestiones históricas, mientras que la encuadernación flexible facilita transportarlo. Es una edición física en castellano, publicada el 25 de marzo de 2026.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con A la sombra del imperio: Rusia, Occidente y el camino hacia el abismo comparte la lectura de conflictos políticos contemporáneos desde la historia, pero aquel se centra en Rusia y Occidente tras la Unión Soviética y este en las revoluciones de los siglos xvii-xviii. Con Adolfo Suárez: La opción más difícil (Biografías) coincide en el interés por procesos de democratización, aunque aquel es una biografía y este una historia de luchas colectivas.",
+      "texto": "Puede compararse con 3 de Marzo: Huelga, masacre, memoria (ORREAGA), de Jon Martinez Larrea, por su atención a los conflictos colectivos y su dimensión histórica. Mientras ese título se centra en una huelga, una masacre y su memoria, la obra de Ernesto M. Díaz Macías estudia las luchas vinculadas al nacimiento de la democracia moderna durante las revoluciones de los siglos XVII y XVIII.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410648043",
-        "isbn-9788430628537"
+        "isbn-9788410246904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1f690255716b9eb",
-  "origen": "meta-web"
+  "fuente_hash": "d616cdf70a42d7e4",
+  "origen": "copilot-web"
 }

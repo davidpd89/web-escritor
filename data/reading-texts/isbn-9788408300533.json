@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores jóvenes que disfrutan de las novelas románticas contemporáneas y de las historias organizadas en varios volúmenes. Encaja menos con quienes buscan una lectura centrada en otros géneros o prefieren evitar las series literarias.",
+      "texto": "Orienta su propuesta al público juvenil atraído por el romance con 416 páginas en español. Quien busque un relato breve o ajeno a la ficción romántica juvenil puede descartarlo. La edición de Editorial Planeta corresponde al arranque de la serie.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial",
-        "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Planeta publicó esta edición especial en castellano el 26 de marzo de 2025, con 416 páginas y encuadernación en tapa dura. El título lo identifica como el n.º 1 y su ISBN es 9788408300533.",
+      "texto": "Se presenta como Maxton Hall 1 (Edición especial): Save Me en tapa dura bajo el sello Editorial Planeta. El título lo identifica como el n.º 1 y reúne 416 páginas publicadas el 2025-03-26. Es una tirada pensada para quienes prefieren el volumen encuadernado de la obra de Mona Kasten.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "idioma",
+        "autores",
+        "edicion",
+        "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "isbn13"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura aporta rigidez y protección a sus 416 páginas, especialmente para conservar el ejemplar tras la lectura. También responde al interés por reunir las ediciones especiales de una misma serie en la biblioteca personal.",
+      "texto": "Solo figura disponible en tapa dura, con 416 páginas editadas por Editorial Planeta. Este formato soporta mejor el uso repetido y el regalo en estantería que una edición de bolsillo. No contempla alternativa en Kindle ni audiolibro dentro de los datos recogidos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se vincula de forma directa con Maxton Hall 2 (Edición especial): Save You, de Mona Kasten y con Maxton Hall 3 (Edición especial): Save Us, de Mona Kasten, que mantienen la misma autoría y línea editorial. A diferencia de esas continuaciones, Maxton Hall 1 (Edición especial): Save Me abre el ciclo. Frente a A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, cambia la firma autoral.",
+      "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408300540",
+        "isbn-9788408300557",
+        "isbn-9791387871673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3bfab38b5345654",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d3003cd0f7814171",
+  "origen": "gemini-web"
 }

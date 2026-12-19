@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Cuando el pasado te alcanza, de Manuel Salado Perez, como lectura de Misterio y thriller en tapa blanda. Con 374 páginas, no es poesía breve ni ensayo filosófico para quien espera verso o argumentación teórica.",
+      "texto": "Cuando el pasado te alcanza, de Manuel Salado Perez, encaja con lectores adultos que buscan misterio y thriller, especialmente si les interesa la relación entre acontecimientos anteriores y conflictos presentes. No está orientado a quienes prefieren manuales, ensayos o lecturas de carácter informativo. Con 374 páginas, ofrece una extensión media para una novela de intriga.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 374 páginas de desarrollo novelado. La edición de Lulu.com en tapa blanda permite llevar Cuando el pasado te alcanza y marcar pistas sin depender de pantalla.",
+      "texto": "Cuando el pasado te alcanza se ofrece en tapa blanda, en una edición de Lulu.com. Sus 374 páginas permiten leerlo por sesiones sin depender de un dispositivo electrónico. La cubierta flexible resulta práctica para transportarlo, aunque exige más cuidado que una tapa dura si se lleva habitualmente en una mochila.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "edicion",
         "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el pasado te alcanza puede compararse con Todos queremos ganarle a Teo, de Manuel Salado Perez, porque ambos comparten autor. El primero se presenta como misterio y thriller y su título apunta al peso del pasado, mientras que el segundo plantea desde su título una rivalidad. Esta comparación permite reconocer la continuidad de autoría sin atribuir a ambas obras el mismo tipo de conflicto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780244378721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "866dc1a75eff67c1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

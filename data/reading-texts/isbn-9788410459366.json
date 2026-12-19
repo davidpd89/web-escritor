@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere conocer la figura de John Williams desde la música de cine y la edición en castellano. John Williams (Música), de Conrado Xalabarder, está catalogado en arte y diseño y no encaja con quien busca partituras, método de composición o novela.",
+      "texto": "Encaja con lectores interesados en la obra de John Williams y en la música vinculada a los libros de arte y diseño. Resulta menos adecuada para quienes buscan una guía práctica de composición o un repertorio con partituras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda en la edición de Redbook, con 272 páginas. Ese formato permite llevarlo como libro de consulta ligera y subrayar, sin alternativa en tapa dura, Kindle o audio en los formatos disponibles.",
+      "texto": "La edición disponible en tapa blanda reúne 272 páginas en un formato ligero, cómodo para llevar y consultar en casa. Su encuadernación flexible facilita abrirlo sobre una mesa sin el peso de una cubierta rígida.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, comparte el enfoque musical, aunque aquí el centro es John Williams en la firma de Conrado Xalabarder. También se distancia de 100 historias breves sobre diseño, de Cristóbal Páez, por centrarse en un compositor concreto y no en piezas breves de diseño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e21e1069fdf2d780",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

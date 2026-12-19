@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sobarriba demasiado cerca de león encaja con quien lee ensayo e historia y dispone de tiempo para un texto de 418 páginas. Quien busque ficción o una lectura corta puede no encontrar aquí lo que espera.",
+      "texto": "Encaja con lectores adultos de historia y ensayo dispuestos a 418 páginas y a un asunto situado cerca de león, según el título. La extensión pide interés sostenido y lectura por partes. No encaja con quien busque síntesis breve, ficción o divulgación de paso.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,26 +13,22 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sobarriba demasiado cerca de león se presenta en tapa blanda en la edición de Ediciones el Forastero. Sus 418 páginas en castellano piden mesa y marcador para una lectura larga de ensayo e historia, y el formato blando permite guardarla en una mochila entre otras lecturas.",
+      "texto": "La tapa blanda es el único formato para un ensayo histórico de 418 páginas, útil para subrayar y consultar en casa. Su grosor lo hace menos práctico para llevar a diario. No hay versión en pantalla para aligerar la lectura.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
         "categorias",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1927: La revolución de la cultura (Historia), de José-Carlos Mainer, La sobarriba demasiado cerca de león trata de La sobarriba cerca de León. Frente a 1900: 40 años por la cultura en Huelva (1986-2026), de Víctor Pineda, trata de otro lugar y de otro periodo.",
+      "texto": "Se acerca a 1927: La revolución de la cultura (Historia) por el enfoque histórico y ensayístico. Se diferencia porque aquí el título sitúa el asunto cerca de león, con un anclaje local.",
       "evidencias": [
         "titulo",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399259711",
         "isbn-9788430631100"
       ]
     }

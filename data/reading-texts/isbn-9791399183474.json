@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Disuria (LAS AFUERAS) se orienta hacia lectores interesados en la narrativa contemporánea y las posibilidades expresivas del cómic. Sus 112 páginas ofrecen una extensión reducida frente a las novelas largas, por lo que responde a una búsqueda distinta de la ficción extensa exclusivamente textual.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren terminar un libro en pocas sesiones: Disuria, de Daniel Toca, tiene 112 páginas. El título breve y seco no anuncia romance, aventura ni saga, así que conviene a quien busca ficción actual sin una promesa de género muy marcada. No encaja con quien quiera una novela larga para semanas ni con quien busque lectura infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta una obra de 112 páginas en castellano con una encuadernación flexible. La edición física permite apreciar la composición de las páginas y consultar el contenido gráfico directamente sobre el papel, además de facilitar el transporte del ejemplar.",
+      "texto": "La tapa blanda es el único formato y convierte sus 112 páginas en un volumen fino para llevar encima, leer en trayectos cortos y prestar después. En papel se marca y se retoma con facilidad si se lee por partes. Al no haber Kindle, no es la opción para quien solo lee en móvil.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con (A)típicas por moverse en narrativa actual de extensión contenida. Se diferencia de 25 últimos veranos (Memorias), cuyo título anuncia memoria frente a ficción contemporánea.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f5349f5a1bd15ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9a979ba1f1ea6857",
+  "origen": "meta-web"
 }

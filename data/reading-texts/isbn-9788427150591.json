@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesite un calendario de taco para 2027 con la devoción al Corazón de Jesús y una letra más grande para consultarlo. Sus 365 páginas sirven para un uso diario y ordenado, así que no encaja con quien busque una lectura narrativa.",
+      "texto": "Encaja con quien quiere un taco calendario del Corazón de Jesús para 2027, con 365 páginas para consultar a diario. No encaja con quien busque un libro de lectura seguida o un calendario sin contenido religioso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,11 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para arrancar cada día una de sus 365 páginas. La versión grande se lee con más comodidad en un lugar fijo, como la cocina o el despacho.",
+      "texto": "En tapa blanda y en tamaño grande, según anuncia el título, se maneja como taco de consulta diaria de 365 páginas. Es el formato disponible, pensado para tenerlo a mano y pasar página.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Guia laboral 2026 ministerio de trabajo solo como publicación de consulta por año. Se diferencia de Diccionario Collins gem francés-español, pensado para traducir palabras y no para el día a día religioso.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425343148",
+        "isbn-9788421747537"
       ]
     }
   ],

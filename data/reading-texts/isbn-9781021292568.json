@@ -1,28 +1,39 @@
 {
   "id": "isbn-9781021292568",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la práctica jurídica, la organización de los juzgados inferiores y los fundamentos del derecho canónico y real. Su orientación hacia escribanos, abogados y jueces lo aleja de una lectura de historia general o de una introducción divulgativa al derecho.",
+      "texto": "Encaja con lectores interesados en escribanos, abogados y jueces ordinarios de juzgados inferiores, con base en los derechos canonico y real. No encaja con quien busca derecho actual sin ese marco histórico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 292 páginas en castellano y permite consultar el volumen físico durante el estudio de materias jurídicas. Publicada por Legare Street Press, ofrece una extensión intermedia para trabajar por apartados y volver a los pasajes relacionados con cada función judicial.",
+      "texto": "Está en tapa blanda y tiene 292 páginas, dividido en tres libros sobre escribanos, abogados y jueces ordinarios de juzgados inferiores. Es manejable para estudiar cada libro por separado y volver a una consulta sobre derechos canonico y real sin abrir un tomo enorme. Para uso frecuente en mesa de estudio, el papel facilita señalar páginas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Abogacía Internacional: Nuevos horizontes de una profesión global porque ambos hablan de la práctica jurídica. Se diferencia porque este se dirige a escribanos, abogados y jueces ordinarios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ae7ae62a7f8b6e4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e6ccbbd17b256aef",
+  "origen": "meta-web"
 }

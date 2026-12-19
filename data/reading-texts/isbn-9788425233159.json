@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue arte y diseño y el trabajo de Enzo Mari; Proyecto y pasión (SIN COLECCION) está catalogado por la editorial en arte y diseño. No encaja con quien busca novela o thriller, porque su materia es diseño.",
+      "texto": "Encaja con lectores adultos interesados en arte y diseño y en la obra de Enzo Mari, con un título que une proyecto y pasión. Con 192 páginas se lee en varias sesiones y se puede consultar por partes. No encaja con quien busca una novela, un catálogo solo de imágenes o un manual paso a paso.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 192 páginas en castellano de Editorial Gustavo Gili, S.l., en edición de 2021-02-01. Ese formato blando de Proyecto y pasión (SIN COLECCION), de Enzo Mari, aligera el volumen para llevarlo al estudio y subrayar, con apertura cómoda para consulta de textos e imágenes de arte y diseño.",
+      "texto": "Consta en tapa blanda, cómoda para leer en mesa, subrayar y llevar a clase o al estudio. Sus 192 páginas se manejan bien sin el peso de un tomo grande de arte. No hay opción digital indicada para consultarlo en pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 historias breves sobre diseño porque ambos tratan el diseño y permiten acercarse al tema sin un tratado extenso. Se diferencia porque este título une proyecto y pasión y lleva la firma de Enzo Mari en 192 páginas. El afín anuncia historias breves; este se presenta desde un autor concreto.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "formato_edicion"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],

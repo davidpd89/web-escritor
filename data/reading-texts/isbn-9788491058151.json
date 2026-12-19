@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en los clásicos de ciencia ficción y en conocer la obra de Ray Bradbury mediante un volumen de extensión contenida. Sus 192 páginas encajan menos con quienes buscan una novela extensa o prefieren la narrativa estrictamente realista.",
+      "texto": "Está pensado para lectores de ciencia ficción interesados en Ray Bradbury y en una edición de bolsillo de 192 páginas. No encaja igual con quien busque una obra extensa o un género distinto.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 192 páginas se presentan en una edición de bolsillo con tapa blanda, fácil de transportar durante los desplazamientos cotidianos. Su extensión facilita también el manejo del ejemplar durante sesiones de lectura fuera de casa.",
+      "texto": "La opción física es la tapa blanda de Penguin Clásicos, presentada como libro de bolsillo para Fahrenheit 451: ediciones icónicas, de Ray Bradbury. Con 192 páginas, encaja en un bolso o una mochila y se sostiene bien para leer en trayectos, en una pausa o antes de dormir. Quien prefiera leer en pantalla o escuchar debe tener en cuenta que el formato disponible aquí es ese ejemplar impreso en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Otras crónicas marcianas por compartir la autoría de Ray Bradbury. También dialoga con 1984, de George Orwell, aunque en ese caso cambia el autor y se mantiene el interés por la ciencia ficción.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399205572",
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d86468cb060ab311",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fc3bf7ed17aed57f",
+  "origen": "meta-web"
 }

@@ -3,33 +3,45 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 242 páginas de Papelillo Editorial que facilitan llevarla y anotar. No hay en esta ficha edición en tapa dura, Kindle o audiolibro para comparar usos distintos.",
+      "modulo": "para_quien",
+      "texto": "Se ajusta a lectores de misterio y thriller que prefieran una novela de extensión media, con 242 páginas firmadas por Jordi Dausà. Quien busque un ensayo técnico o una historia al margen del suspenso no parte de su terreno principal.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Manual de supervivencia: una novela: 5 solo está disponible en tapa blanda, editado por Papelillo Editorial en castellano. Al tener 242 páginas, el volumen físico resulta manejable para leer en desplazamientos diarios, en casa o para llevar en el bolso sin el peso de una tapa dura. Si buscas leerlo en el móvil, en lector electrónico o escucharlo en audiolibro, esa edición no está disponible aquí.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "idioma",
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (In) esperado (Colección Titania NOVELA), ambos son novelas en castellano, pero Manual de supervivencia: una novela: 5 (Papelillo) está catalogado en misterio y tiene 242 páginas en tapa blanda. Con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, comparte el formato narrativo extenso, aunque uno se sitúa en supervivencia contemporánea y el otro en náufragos históricos.",
+      "texto": "Al compararlo con 25 días hasta Navidad, de Per Jacobsen, Manual de supervivencia: una novela: 5 coincide en el terreno del thriller, pero sin el planteamiento de calendario festivo del título de Jacobsen. Respecto a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, difiere en autoría y en el enfoque de 242 páginas en tapa blanda.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388058615",
-        "isbn-9788467985542"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0cf88916b0272b9",
-  "origen": "meta-web"
+  "fuente_hash": "9ed0b7ab6cc5f515",
+  "origen": "gemini-web"
 }

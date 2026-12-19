@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles interesados en las aventuras, los misterios y la ciencia ficción. Sus 48 páginas responden a una preferencia por las historias breves frente a las narraciones juveniles de mayor extensión.",
+      "texto": "Aventuras de Blef. Un paquete misterioso: 2 responde a lecturas infantiles breves con 48 páginas firmadas por Eva Clemente. No es la opción más indicada para quien busque un desarrollo extenso ni una obra concebida para adultos.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 48 páginas permite manejar un ejemplar ligero durante la lectura infantil. Su extensión se adapta tanto a sesiones breves de lectura individual como a momentos de lectura compartida en familia.",
+      "texto": "El formato en Tapa blanda de Emonautas facilita que los lectores jóvenes sostengan sus 48 páginas sin fatiga. Al no contar con otras variantes en el catálogo, sirve tanto para lectura compartida como para mochila escolar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, comparte con la obra de Eva Clemente su orientación hacia el público infantil. La diferencia está en el tipo de lectura: acontecimientos históricos desde la no ficción frente a una narración de aventuras con elementos de ciencia ficción.",
+      "texto": "Frente a 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa, comparte el enfoque infantil, pero mantiene una extensión de 48 páginas y la firma de Eva Clemente. Difiere de 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta, por su planteamiento narrativo.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788427218062"
+        "isbn-9791370342135",
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bdbd81eb855ac96b",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

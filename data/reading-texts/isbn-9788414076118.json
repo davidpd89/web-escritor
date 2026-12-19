@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a Lorca y disfrutan del álbum ilustrado de arte y diseño que recorre pasajes de su vida y obra. Parte de una casa de Almería donde vivió de niño y de la mirada del ilustrador Antonio Lorente. No encaja con quien busque una biografía extensa en texto corrido o un estudio académico teatral.",
+      "texto": "Encaja con lectores interesados en Lorca y en un acercamiento ilustrado a pasajes de su vida y su obra. Quien busque una biografía extensa encontrará un homenaje personal de 88 páginas, no un estudio completo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la figura del gran poeta y dramaturgo granadino a través de episodios de su vida y de su obra vinculados a Almería. El enfoque es el de un homenaje personal e ilustrado: Antonio Lorente convierte en 2024 la adquisición de una casa donde vivió Lorca en punto de partida para retratarlo con dibujo.",
+      "texto": "Parte de la compra, en 2024, de una vivienda de Almería vinculada a la infancia de Lorca. Antonio Lorente usa ese vínculo para dibujar escenas de su trayectoria y de sus textos en un álbum ilustrado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en edición de Editorial Luis Vives (edelvives), con 88 páginas. El cartoné resguarda mejor la ilustración y soporta la apertura repetida propia de un álbum. Para lectura de mesa y regalo es el formato que sostiene el trabajo visual.",
+      "texto": "Solo consta en tapa dura, un formato que protege mejor las ilustraciones al hojearlo y al guardarlo. Sus 88 páginas lo hacen breve de leer y cómodo para regalar a quien sigue a Lorca.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, por partir de una mirada personal. Federico. Mi corazón, tu casa (Álbumes ilustrados) se centra en Lorca y en la ilustración, no en lecciones de vida.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],

@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia que se reconstruye bajo la tierra. Sus 628 páginas piden una lectura pausada, así que no encaja con quien busque un resumen breve o una novela histórica.",
+      "texto": "Encaja con lectores adultos de historia que acepten una obra de 628 páginas de Miguel Angel Del Arco Blanco. No encaja con quien busque una introducción corta o una novela histórica.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 628 páginas forman un volumen extenso pensado para leer en casa con calma. El formato permite avanzar por capítulos y volver atrás para releer pasajes sin depender de una pantalla.",
+      "texto": "Solo consta en tapa blanda, en la edición de Editorial Comares, algo importante con 628 páginas. El volumen será pesado para la mochila y conviene no forzarlo al abrirlo, para no dañar el lomo. Se presta más a lectura en mesa, con notas al lado, que a llevarlo a diario.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el terreno de la historia con 100 años de Pulgarcito: La revista donde empezó todo, aunque ese título se ocupa de una revista. Bajo la tierra, tras la historia sugiere por su título una búsqueda bajo tierra.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

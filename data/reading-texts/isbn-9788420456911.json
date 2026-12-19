@@ -4,26 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan aventuras en cómic y novela gráfica con 72 páginas de lectura rápida. El título lo identifica como el n.º 2, así que quien no haya leído la primera entrega de Aurélie Neyret, Jean-Marie Omont puede perderse referencias.",
+      "texto": "Encaja con lectores infantiles que disfrutan del cómic de aventuras y de las historias con animales. El título lo identifica como el n.º 2, así que quien prefiera empezar por el principio puede buscar antes el volumen anterior.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura en la edición de Alfaguara en castellano, publicada el 2021-09-23. Son 72 páginas de Lulú y Nelson 2 - El reino de los leones: El reino de los leones/ The Kingdom of Lions (Aventuras de Lulú y Nelson), con ilustración de Aurélie Neyret, Jean-Marie Omont. El cartoné aguanta mejor el uso en mochila y la relectura infantil, y conserva el color de las viñetas más que una rústica.",
+      "texto": "En tapa dura, sus 72 páginas resisten mejor el uso repetido y el préstamo entre niños. Es un formato adecuado para leer en mesa o en el regazo y para guardar en la estantería infantil.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lulú y Nelson 1 - Rumbo a África (Aventuras de Lulú y Nelson) comparte protagonistas y autoría con este volumen. La diferencia está en el escenario que anuncia cada título: África en el primero y el reino de los leones en este.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "formato_edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420441078"
       ]
     }
   ],

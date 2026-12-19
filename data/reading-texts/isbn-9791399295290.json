@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores que quieren una biografía en viñetas sobre Cisneros, de Gol. Jota y Juan Alvarez. No es para quien busque una novela histórica extensa sin imágenes, porque son 64 páginas en cómic.",
+      "texto": "Encaja con lectores adultos interesados en el cómic y la novela gráfica con fondo de biografías y memorias e historia. Cisneros, de Gol. Jota y Juan Alvarez, se resuelve en 64 páginas. Quien busque solo texto corrido o una biografía extensa puede quedarse con ganas de más desarrollo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cisneros solo está en tapa dura. Con 64 páginas en castellano, de Gol. Jota y Juan Alvarez, y edición de Cascaborra, es un volumen breve de cómic y novela gráfica que se guarda fácil y se consulta como biografía visual.",
+      "texto": "La edición disponible es en tapa dura y tiene 64 páginas. Ese formato protege mejor un álbum breve pensado para hojearse y guardarse en estantería. También facilita regalarlo sin que se doble con facilidad.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse junto a Che / Evita, de Héctor Germán Oesterheld, Alberto Breccia, por compartir espacio en el catálogo de lecturas afines. Cisneros lleva las firmas de Gol. Jota y Juan Alvarez, así que cambia la autoría. Frente a Einstein en el país de Kafka, de Ken Krimstein, el nombre propio del título marca otro centro de interés.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "autores",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419940568",
+        "isbn-9788418621178"
       ]
     }
   ],

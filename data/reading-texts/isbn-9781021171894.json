@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en los textos antiguos escandinavos, la poesía y las tradiciones religiosas. Su condición de traducción de una obra antigua lo aleja de la narrativa contemporánea y de quienes buscan una novela con estructura y lenguaje actuales.",
+      "texto": "Es para lectores adultos interesados en poesía y en religión y espiritualidad, con tiempo para 496 páginas. No encaja con quien busque una lectura breve o una novela actual, porque el título lo presenta como traducción del antiguo idioma scandinavo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Legare Street Press está publicada en castellano, en tapa blanda, y consta de 496 páginas. El título identifica la obra como una traducción al español realizada con atención a otras versiones, un aspecto relevante para distinguir su planteamiento textual.",
+      "texto": "Esta edición de Legare Street Press, del 2023-07-18, lleva la firma de Angel de Los Ríos Y Ríos y se presenta en tapa blanda. El título destaca la traducción al español con vista de otras versiones y la medalla de oro del Rey De Suecia.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación disponible es en tapa blanda y reúne 496 páginas de una traducción de textos antiguos. El ejemplar físico permite avanzar por sus composiciones y volver a pasajes anteriores, aunque su extensión hace que resulte más apropiado para una lectura reposada que para transportarlo constantemente.",
+      "texto": "Solo consta la tapa blanda para un volumen de 496 páginas, más manejable en precio y peso que una tapa dura equivalente. Para leer en el móvil o escuchar no consta Kindle ni audiolibro en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Divina comedia liberada. Purgatorio, de Dante Alighieri, por tratarse también de un texto clásico en verso. Cántico espiritual y otras canciones de San Juan de la Cruz: 2 edición: 17 (Poesía), de Amancio Prada, se centra en San Juan de la Cruz, mientras Los Eddas: Traducción Del Antiguo Idioma Scandinavo, Premiada Por El Rey De Suecia Con La Medalla De Oro, Y Al Español, Con Vista De Otras Versiones... remite a otra tradición.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387604578",
+        "isbn-9791388154706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5a9785f79f0bc704",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca historia centrada en la civilización europea como curso de historia moderna, desde la caída del Imperio Romano hasta la Revolución Francesa. Historia General De La Civilización Europea Ó Curso De Historia Moderna Desde La Caída Del Imperio Romano Hasta La Revolución Francesa..., de François Guizot, no encaja con quien quiere una obra de ficción o de otro ámbito distinto a historia.",
+      "texto": "Está dirigido a lectores adultos interesados en la historia de la civilización europea y en su evolución desde la caída del Imperio Romano hasta la Revolución Francesa. No encaja con quien busque una novela histórica centrada en personajes y conflictos ficticios: es una obra de historia general de 408 páginas, con un recorrido que abarca varios periodos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la evolución de la civilización europea desde la caída del Imperio Romano hasta la Revolución Francesa. François Guizot plantea, desde el propio título, un curso de historia moderna que conecta ambos acontecimientos dentro de un recorrido histórico amplio. Su enfoque es general y europeo, no el estudio de un único país o episodio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 408 páginas en la edición de Legare Street Press. Ese número de páginas lo hace manejable como volumen de lectura seguida y de consulta para un curso.",
+      "texto": "La edición disponible es en tapa blanda, con 408 páginas en castellano. Publicada por Legare Street Press, permite consultar el recorrido histórico en papel y volver a distintos periodos durante la lectura. Es una opción física para quien prefiera manejar y conservar un volumen de historia general.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Estudia la civilización europea desde la caída del Imperio Romano hasta la Revolución Francesa, siguiendo una delimitación cronológica amplia. François Guizot presenta la materia como un curso de historia moderna, con un enfoque general sobre el desarrollo histórico de la civilización.",
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga y Óscar Villarroel González. Ambas obras tratan cuestiones históricas, pero François Guizot aborda la civilización europea durante un periodo más amplio, mientras que el otro título delimita su estudio a la actividad diplomática y a unos siglos concretos.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "e9d768ec66e1a1d4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

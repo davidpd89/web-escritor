@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788412822199",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores de terror dispuestos a una lectura extensa, porque El reformatorio: 41 suma 640 páginas. Quien busque un relato breve o evite el género de terror puede dejarlo para otro momento.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda, así que la elección pasa por asumir un volumen grueso de 640 páginas. Conviene para leer en casa con pausas; para llevarlo a diario pesará más que una novela corta.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A ciegas: 51 (Noches Negras) sirve como comparación dentro del terror, con otro autor, Josh Malerman, frente a Tananarive Due. La diferencia práctica está en la extensión de El reformatorio: 41, que llega a 640 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387690458"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "91674e3b1e74a539",
+  "origen": "meta-web"
+}

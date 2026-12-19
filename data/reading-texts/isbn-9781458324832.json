@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves de narrativa contemporánea en castellano firmados por Elvin Negron. No encaja con quien quiera novela larga o cómic, porque Pléilist SHUFFLE está incluido en relatos.",
+      "texto": "Encaja con quien busca relatos de Elvin Negron para leer por piezas, sin seguir una única trama durante 214 páginas. La edición de Lulu.com de 2022 se presta a ratos sueltos y a retomar el libro sin perder el hilo. No encaja con quien quiere una sola historia larga y continuada de principio a fin.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. En tapa blanda, con 214 páginas, sirve para regalo y lectura en papel sin depender de batería; en Kindle, de Lulu.com, se lleva entero en el móvil, permite buscar términos de la lista y ajustar letra.",
+      "texto": "En Tapa blanda se lee como libro físico de 214 páginas y se presta o se regala con facilidad. En Kindle se lleva en el móvil y permite leer un relato suelto en ratos cortos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 13 Elefantes Rosados, de Gaba Agudo Adriani, por tratarse también de una lectura breve en piezas. Se diferencia de 29 minutos y medio, de Ana Francés De Velasco, porque Pléilist SHUFFLE es de Elvin Negron.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial",
-        "formato_edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789801883333",
+        "isbn-9788412445268"
       ]
     }
   ],

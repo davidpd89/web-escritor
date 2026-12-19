@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan historias de aventuras y prefieren dedicar varias sesiones a una misma obra. Sus 624 páginas plantean una lectura extensa, alejada de lo que buscan quienes prefieren relatos breves o textos históricos de carácter documental.",
+      "texto": "Encaja con quien lee novela histórica de aventuras y acepta un compromiso largo: Suseia, de Francisco Narla, suma 624 páginas y se orienta a lectores adultos que disfrutan desarrollar un marco histórico con calma. También puede interesar a quien ya conoce al autor y busca otro volumen extenso, no una lectura de paso. No encaja con quien quiere intriga contemporánea breve, lectura infantil o un libro para terminar en dos tardes.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 624 páginas en un volumen destinado a la lectura física y la conservación. Kindle evita transportar un libro de esa extensión y permite ajustar el tamaño de letra. El audiolibro ofrece la posibilidad de alternar la escucha con desplazamientos y otras actividades.",
+      "texto": "La tapa dura protege una novela de 624 páginas pensada para conservarse. El Kindle aligera el transporte y el audiolibro permite escucharla en desplazamientos sin leer en pantalla.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y orientación histórica con Estuche saga Compostela (Istoría), que reúne novelas independientes centradas en distintos momentos de la historia del Camino de Santiago. Frente a ese conjunto de obras, Suseia (Istoría) se presenta como un volumen individual de 624 páginas.",
+      "texto": "Comparte autor con Ultreia y con Santiago, ambos de Francisco Narla, dentro de la novela histórica. Se diferencia de Ze: Hielo y viento (Novela de intriga) porque Suseia no se presenta en su título como novela de intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387714413",
-        "isbn-9791387714475"
+        "isbn-9791387714239",
+        "isbn-9788425371462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47c77d4bc8b4ded1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2e8d175a2f4ecbe6",
+  "origen": "meta-web"
 }

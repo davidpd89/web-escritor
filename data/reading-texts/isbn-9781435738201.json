@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9781435738201",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "El intruso, de Enrique Antonio Antonio Pedraza, encaja con lectores de poesía en castellano. Sus 44 páginas permiten una lectura breve y una relectura pausada. No encaja con quien busque una novela o un libro extenso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El intruso se ofrece en tapa blanda, con 44 páginas. La tapa blanda resulta ligera para llevar el poemario en el bolso. El formato breve también facilita regalarlo y leerlo en una tarde.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El intruso comparte con 100 poemas para matar el tiempo el formato de poesía en castellano. La primera es de Enrique Antonio Antonio Pedraza y la segunda de Manuel Vivanco. Se diferencian en la autoría y en la extensión: El intruso tiene 44 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "c40ad9094030c940",
+  "origen": "meta-web"
+}

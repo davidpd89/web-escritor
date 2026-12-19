@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ciencia ficción en castellano de R. Curiaqui, con una narración de 168 páginas. No encaja con quien busque poesía o ensayo, porque La muerte huele a violetas se sitúa en la ficción especulativa.",
+      "texto": "Encaja con lectores adultos de ciencia ficción que prefieren una novela breve, de 168 páginas. Quien busque una saga extensa o narrativa realista encontrará aquí otra escala de lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda en castellano, en edición de Grupo Editorial Círculo Rojo, con fecha de publicación 2026-10-19. Sus 168 páginas dan para leer La muerte huele a violetas, de R. Curiaqui, en varias sesiones sin que el libro resulte un volumen de consulta. Al ser ciencia ficción, la tapa blanda sirve para la lectura seguida en casa o en el transporte y para prestarla después de terminarla.",
+      "texto": "La muerte huele a violetas, de R. Curiaqui, está solo en tapa blanda. Sus 168 páginas de ciencia ficción caben en un bolso y se leen en papel sin el peso de una cubierta rígida. Quien prefiera pantalla deberá tener en cuenta que entre los formatos recogidos no aparece edición digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "titulo",
         "autores",
+        "formatos_disponibles",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984 por compartir la ciencia ficción, aunque La muerte huele a violetas anuncia un tono distinto desde el título. Frente a 2037 Paraíso neuronal: 92 (Sueños de tinta), aquí no aparece una fecha futura en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788484655800"
       ]
     }
   ],

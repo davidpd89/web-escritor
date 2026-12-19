@@ -1,43 +1,42 @@
 {
   "id": "isbn-9791387745660",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la poesía actual y buscan un volumen breve para lectura pausada. No encaja con quien busca narrativa, porque Himnos tardíos: 1320 (Visor de Poesía), de Jaime Siles, está incluido por la editorial en poesía y consta de 100 páginas.",
+      "texto": "Encaja con quien lee poesía de Jaime Siles en libros breves y prefiere avanzar poema a poema, con pausas, en lugar de consumirlo como una novela. Himnos tardíos: 1320 tiene 100 páginas, así que permite una primera lectura completa y relecturas parciales sin compromiso largo. No encaja con quien busca personajes, trama continuada o explicaciones en prosa sobre cada texto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 100 páginas se llevan fácil y se prestan a la anotación y a la lectura en trayectos cortos. Es el formato que ofrece Visor Libros para esta entrega de la colección.",
+      "texto": "La edición de Visor Libros es en tapa blanda, práctica para llevar Himnos tardíos: 1320 encima y abrirlo en lecturas cortas. Con 100 páginas, el volumen queda ligero y la cubierta flexible ayuda a marcar páginas o volver a un poema concreto. Si se busca un objeto rígido para regalo o conservación, este acabado es más funcional que ceremonial.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colvmnae: 1319 (Visor de Poesía), de Jaime Siles, comparte autor y colección con Himnos tardíos: 1320 (Visor de Poesía), por lo que la voz y la serie editorial son cercanas, cambiando el título y el número de la colección. 100 poemas para matar el tiempo, de Manuel Vivanco, también es poesía, pero con autor distinto y planteamiento antológico, frente a la unidad de autor de Jaime Siles.",
+      "texto": "La comparación más útil es Colvmnae: 1319, de Jaime Siles, porque comparte autoría y numeración cercana, 1319 frente a 1320. Eso permite leer ambos como piezas próximas dentro de una misma trayectoria poética y decidir si interesa seguir al autor en serie. Se diferencian por el título y por el planteamiento que anuncia cada uno, himnos tardíos en este caso.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387745493",
-        "isbn-9789560116741"
+        "isbn-9791387745493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b0b67afc022aa35",
+  "fuente_hash": "e30064d9be573557",
   "origen": "meta-web"
 }

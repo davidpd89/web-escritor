@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un relato de vida incluido por Editorial Mágica Narrativa en biografías y memorias y en ocio y tiempo libre. No encaja si quiere ficción, porque Del Cuartel Viejo al banquillo, de Paco Tarí, se presenta como memoria personal.",
+      "texto": "Del Cuartel Viejo al banquillo encaja con lectores interesados en las biografías y las memorias vinculadas al ocio. Se dirige a quienes prefieren la literatura biográfica frente a las historias de ficción o los manuales prácticos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 256 páginas según la edición de Editorial Mágica Narrativa. Ese volumen se guarda y se transporta sin añadir peso y funciona para lectura seguida.",
+      "texto": "La edición en tapa blanda permite leer sus 256 páginas en un volumen manejable. Su encuadernación facilita el transporte y resulta funcional para alternar la lectura en casa con los desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del Cuartel Viejo al banquillo comparte el interés por la literatura biográfica con 366 futbolistas de todos los tiempos que han hecho historia, de Alfredo Relaño. Este último reúne numerosas figuras del fútbol, mientras que la obra de Paco Tarí se inscribe en el ámbito de las memorias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "60ba4283e87541d2",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

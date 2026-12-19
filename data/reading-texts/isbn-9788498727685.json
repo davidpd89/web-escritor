@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Steve Alten una historia de misterio y thriller con componente de aventuras y narrativa contemporánea. No encaja con quien quiere poesía o ensayo breve, porque Goliat. El fin de los mares (Best Seller | Ficción) es ficción de 520 páginas.",
+      "texto": "Goliat. El fin de los mares (Best Seller | Ficción) encaja con lectores de misterio y aventuras que buscan una novela extensa. Steve Alten firma una obra de 520 páginas que también se sitúa dentro de la narrativa contemporánea. No está orientada a quien prefiere lecturas breves o libros de carácter documental.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 520 páginas de la edición de Penguin Bolsillo se sostienen como libro de bolsillo para lectura continuada. En Kindle, el mismo texto se lleva completo en el móvil sin añadir volumen.",
+      "texto": "Goliat. El fin de los mares (Best Seller | Ficción) puede leerse en tapa blanda o Kindle. La edición física de Penguin Bolsillo reúne sus 520 páginas en formato de bolsillo, mientras que Kindle permite llevar la novela en un dispositivo compatible sin transportar el volumen impreso. La elección depende de si se prefiere leer en papel o en pantalla.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "formatos_disponibles",
         "edicion",
-        "formatos_disponibles"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Megalodón (Best Seller | Ficción) es una comparación directa para quien busca otra obra de Steve Alten. Ambos títulos comparten autoría y aparecen vinculados a la ficción, aunque Goliat. El fin de los mares (Best Seller | Ficción) se presenta como una novela de misterio y aventuras de 520 páginas. La coincidencia de autor permite compararlos sin presuponer que desarrollan la misma historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413147352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "658f51bd66ec07ba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

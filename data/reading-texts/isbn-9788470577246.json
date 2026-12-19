@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee religión y espiritualidad y busca un texto breve de 105 páginas de Mauro Giuseppe Lepori y Monica Mondo. No encaja con quien busca novela de aventuras o relato de ficción.",
+      "texto": "Raices en el desierto se sitúa en el ámbito de la religión y la espiritualidad, por lo que responde a intereses relacionados con estas materias. Mauro Giuseppe Lepori y Monica Mondo firman un volumen de 105 páginas, apropiado para quien busca una lectura breve sobre esta temática. No responde a la búsqueda de una novela de aventuras o de fantasía.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 105 páginas de Raices en el desierto permiten subrayado y lectura pausada de Ediciones Cristiandad. En Kindle, el mismo contenido se lleva en el móvil para consultas cortas.",
+      "texto": "Raices en el desierto reúne 105 páginas y está disponible en tapa blanda y Kindle. El papel permite conservar una edición física de Ediciones Cristiandad y consultarla directamente, mientras que Kindle facilita llevar el contenido en un dispositivo electrónico. Su extensión también permite transportarlo en formato impreso sin recurrir a un volumen especialmente largo.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Raices en el desierto puede compararse con 2050: Perspectivas para la Iglesia por su vinculación con la religión y la espiritualidad. El segundo título plantea expresamente una perspectiva sobre la Iglesia, mientras que el primero utiliza la imagen de las raíces y el desierto sin concretar ese enfoque en su título. Mauro Giuseppe Lepori y Monica Mondo firman el primero; Cardenal Robert Sarah, el segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "54fa48331220f14a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

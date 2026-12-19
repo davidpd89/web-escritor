@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El loco de Dios en el fin del mundo (Best Seller | Ficción), de Javier Cercas, incluido por la editorial en ensayo y religión y espiritualidad. No encaja con quien quiera solo ficción de misterio o una guía práctica, porque el foco está en el ensayo con trasfondo religioso.",
+      "texto": "Encaja con lectores adultos que buscan ensayo y temas de religión y espiritualidad de la mano de Javier Cercas. Resulta menos indicada para quienes prefieren ficción pura o lecturas breves, ya que su edición en Penguin Bolsillo reúne 488 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 488 páginas. La tapa blanda en formato libro de bolsillo resulta cómoda para transportar un texto extenso; el Kindle aligera esas 488 páginas y facilita búsquedas y subrayado en movilidad.",
+      "texto": "En Tapa blanda, la edición de Penguin Bolsillo reúne 488 páginas en formato de bolsillo, práctica para llevar encima o subrayar en casa. En Kindle permite leer el volumen completo en el móvil o lector digital sin añadir peso al equipaje.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con El periódico de la democracia, de Javier Cercas: El periódico de la democracia, de Javier Cercas. y con El primer posmoderno, de Javier Cercas: En los años sesenta, Gonzalo Suárez era en España un verdadero friki, un aerolito sin control, un raro absoluto que escribía una narrativa que nadie escribía y que con el paso del tiempo todos…. A diferencia del primero, centrado en el ámbito político e histórico, y del segundo, enfocado en una figura literaria de los años sesenta, El loco de Dios en el fin del mundo (Best Seller | Ficción) se orienta hacia la espiritualidad y el ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439747161",
+        "isbn-9788430629473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "269e92433972062c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

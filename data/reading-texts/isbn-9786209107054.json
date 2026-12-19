@@ -1,28 +1,40 @@
 {
   "id": "isbn-9786209107054",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y profesionales interesados en microbiología, composición química y evaluación de sustancias antimicrobianas. Su atención al VITAFERT y a las pruebas in vitro encaja menos con quienes buscan una introducción general a las bacterias o información sobre tratamientos médicos.",
+      "texto": "Encaja con quien busca un texto técnico sobre caracterización química-microbiológica del VITAFERT y su actividad antimicrobiana in vitro, en 76 páginas. No encaja con quien busque divulgación general o ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 76 páginas en castellano centradas en la caracterización del VITAFERT y su evaluación antimicrobiana. Su extensión permite manejarla como una publicación de consulta específica junto con otros textos de química y microbiología.",
+      "texto": "La caracterización química-microbiológica del VITAFERT, de Agustín Beruvides Rodríguez, Jesús Milián Domínguez y Ana Julia Rondón Castillo, consta solo en tapa blanda, en la edición de Editorial Academica Espanola de 76 páginas. Es un estudio breve en papel, pensado para consultar la evaluación antimicrobiana in vitro frente a bacterias patógenas y citar páginas concretas. No consta edición digital para buscar términos dentro del texto.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, solo por ser también un texto de formación especializada. Se diferencia en el tema: aquí se estudia el VITAFERT frente a bacterias patógenas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebf3662f6d82e627",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e9b0df25d9f89219",
+  "origen": "meta-web"
 }

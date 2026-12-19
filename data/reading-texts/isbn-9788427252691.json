@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con romance en clave juvenil, firmado por Alba Zamora. No encaja con quien evita el romanticismo dentro de la fantasía o quiere una novela corta, porque son 432 páginas.",
+      "texto": "Encaja con lectores juveniles de fantasía y romance que buscan una novela de 432 páginas de Alba Zamora. No encaja con quien prefiera narrativa sin elementos fantásticos ni con quien busque una lectura breve.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta ficha corresponde a Oscura es la llama (edición especial con cantos pintados) (Ficción crossover), de Alba Zamora, en Tapa dura · Molino. Es la edición de Molino en castellano con 432 páginas y publicación editorial 2026-05-21, con el acabado de cantos pintados que la distingue de una rústica estándar.",
+      "texto": "Esta edición especial de Molino, publicada el 21 de mayo de 2026, se reconoce por los cantos pintados y la encuadernación en tapa dura. Reúne las 432 páginas en castellano de Oscura es la llama, de Alba Zamora, presentada en el título como ficción crossover. Es la versión a buscar si se quiere el volumen en papel con ese acabado, dentro de la fantasía y el romance juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo",
         "formato_edicion",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para este título consta Tapa dura como formato disponible, en edición de Molino. Con 432 páginas, la tapa dura protege mejor los cantos pintados y resiste la relectura en estantería, frente a lo que ofrecería una rústica si existiera.",
+      "texto": "Está disponible en tapa dura, formato que protege sus 432 páginas y muestra los cantos pintados de la edición especial. Es la única opción entre los formatos disponibles, más adecuada para conservarla en la estantería que para llevarla en un bolsillo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Academia selentia, de Judith Camacho, dentro del terreno de la fantasía juvenil con romance. Se diferencia por presentarse como edición especial con cantos pintados y por la autoría de Alba Zamora frente a la de Judith Camacho.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399059663"
       ]
     }
   ],

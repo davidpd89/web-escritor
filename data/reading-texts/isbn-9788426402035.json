@@ -1,33 +1,47 @@
 {
   "id": "isbn-9788426402035",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica de Agustina Guerrero sobre biografías y memorias y familia y crianza, contado en primera persona. No encaja con quien quiere novela extensa o ensayo sin dibujo.",
+      "texto": "La Volátil Mamma Mia! (edición en español) se dirige a lectores adultos interesados en el cómic, el humor y los temas familiares. Agustina Guerrero firma una obra de 160 páginas vinculada también al ámbito de las biografías y memorias. No corresponde a quien busca un manual de crianza o una novela extensa escrita únicamente en prosa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, en la edición Tapa blanda · Lumen de 160 páginas en castellano. Con 160 páginas y formato tapa blanda ilustrado, se hojea con una mano, ocupa poco en bolso y conserva el dibujo en papel. Al pertenecer a cómic y novela gráfica, biografías y memorias y familia y crianza, la edición en papel permite ver las páginas a doble vista y el préstamo entre dos lectoras.",
+      "texto": "La Volátil Mamma Mia! (edición en español) está editado en tapa blanda por Lumen. Sus 160 páginas se presentan en un volumen físico que permite recorrer y revisar el contenido gráfico sobre papel. Es el formato indicado para quienes desean conservar el libro en su biblioteca o entregarlo como regalo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "formato_edicion",
-        "idioma",
         "editorial",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A calzón quitado (La Volátil) y El viaje (La Volátil) son dos títulos de Agustina Guerrero relacionados con La Volátil Mamma Mia! (edición en español) por autoría y por la referencia compartida a La Volátil. Este último se clasifica dentro del cómic, el humor y las biografías y memorias, con presencia de temas familiares. La comparación permite identificar obras de la misma autora sin asumir que comparten argumento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426403377",
+        "isbn-9788426407559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "059d28b745a982d0",
-  "origen": "meta-web"
+  "fuente_hash": "1fc9b2cbe4717ade",
+  "origen": "copilot-web"
 }

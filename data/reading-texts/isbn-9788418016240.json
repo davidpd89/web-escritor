@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la fotografía y quiere un retrato de 200 páginas de la trayectoria de César Lucas contado por Julio Ferrer y María Nadal. No encaja con quien busca novela histórica con trama inventada, porque la editorial lo incluye en arte y diseño y el contenido se presenta como Biografías y memorias.",
+      "texto": "A quienes siguen la fotografía, el arte y diseño y las biografías les interesará César Lucas: Un todoterreno de la fotografía, de Julio Ferrer y María Nadal. No encaja con quien busca ficción inventada ni literatura infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 200 páginas de César Lucas: Un todoterreno de la fotografía resultan manejables para lectura continuada y transporte. Al estar disponible en Tapa blanda según Editorial Modus Operandi, es la opción para subrayar y llevar en mochila.",
+      "texto": "Los 200 páginas de Editorial Modus Operandi se editan solo en tapa blanda, un formato manejable tanto para lectura pausada en casa como para llevar de viaje o regalar sin excesivo volumen. No dispone de tapa dura, Kindle ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al igual que Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad), de María del Pilar García Herrador, recorre una trayectoria profesional ligada a la imagen, pero centrada en la fotografía en lugar del cine industrial. También se diferencia de Amaia: Plano secuencia, de Luis Álvarez Borrero, en la disciplina del protagonista.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466939782",
+        "isbn-9791388205606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "749a830c46ce0c74",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

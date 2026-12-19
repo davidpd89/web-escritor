@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ian McEwan que buscan una lectura de 384 páginas en castellano dentro de Editorial Anagrama. No encaja con quien busca un libro infantil o un manual práctico, porque Lo que podemos saber (Panorama de narrativas) se edita en tapa blanda y la editorial lo sitúa en ensayo, narrativa contemporánea, relatos.",
+      "texto": "Encaja con quien lee narrativa contemporánea de Ian McEwan en una extensión de 384 páginas. Quien busque solo ciencia ficción encontrará también ensayo y relatos entre las etiquetas editoriales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, que para 384 páginas resulta manejable para lectura seguida. La edición de Editorial Anagrama en tapa blanda facilita llevarlo y anotar, sin alternativa en tapa dura o audiolibro en esta ficha.",
+      "texto": "La opción disponible es tapa blanda para Lo que podemos saber (Panorama de narrativas), de Ian McEwan. Con 384 páginas, el ejemplar físico resulta más ligero que una edición rígida equivalente y se lleva mejor para leer fuera de casa. Encaja con quien subraya en papel, presta el libro después o quiere conservarlo en la estantería sin un volumen pesado.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 1984, de George Orwell, por la presencia de ambos en lecturas de ficción especulativa. Se diferencia de 1984. La novela gráfica: La Novela Gráfica/ Graphic Novel (Best Seller | Ficción), de George Orwell, porque Lo que podemos saber (Panorama de narrativas) es un libro de Ian McEwan en prosa y no una novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788466352062"
       ]
     }
   ],

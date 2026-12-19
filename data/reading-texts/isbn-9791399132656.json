@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien sigue la poesía de Teresa Sánchez Ruiz encaja con El hacha de raskolnikov: 54 (Poesía - los libros del mississippi), un título de 60 páginas incluido en Poesía. No encaja con quien busca ensayo desarrollado o novela con trama, porque su materia es el verso.",
+      "texto": "Encaja con lectores adultos de poesía que prefieren un libro breve, de 60 páginas, de Teresa Sánchez Ruiz. Quien busque una novela extensa encontrará otro género en El hacha de raskolnikov: 54.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, y con 60 páginas se maneja fácil para anotar y transportar. La edición de Libros del Mississippi de 2026-10-18 aguanta bien el uso continuado sin añadir volumen.",
+      "texto": "El hacha de raskolnikov: 54, de Teresa Sánchez Ruiz, está en tapa blanda en la edición de Libros del Mississippi en castellano. Con 60 páginas, es un libro breve para llevar encima, abrir por cualquier poema y releer sin peso. Quien busque una edición de regalo en tapa dura o lectura en pantalla tendrá que aceptar el papel flexible como única vía.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con (B)andadas, de David Rejas Plazas, comparte la condición de poemario breve en castellano, aunque El hacha de raskolnikov: 54 (Poesía - los libros del mississippi) responde a la voz de Teresa Sánchez Ruiz. Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el recuento corto, pero se diferencia en autoría y enfoque.",
+      "texto": "Se puede comparar con 100 poemas para matar el tiempo, de Manuel Vivanco, por tratarse también de poesía. Se diferencia de ese título en la autoría de Teresa Sánchez Ruiz y en su extensión de 60 páginas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24eea8ae0fedf44f",
+  "fuente_hash": "9befff8b4fd2c69e",
   "origen": "meta-web"
 }

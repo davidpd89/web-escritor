@@ -4,31 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía romántica interesados en relaciones entre enemigos, matrimonios concertados y disputas por el poder. Quienes prefieren romances realistas o historias sentimentales ajenas a los conflictos políticos encontrarán aquí una propuesta condicionada por las obligaciones de la protagonista hacia su reino.",
+      "texto": "Responde al interés de lectores que buscan fantasía con romance, conflictos dinásticos y dinámicas de enemistad previa; no encaja con quien prefiera no ficción, misterio realista o relatos breves. Pacto de sangre (ROMÁNTICA) se apoya en el choque entre deber político y deseo.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una fantasía romántica en la que los compromisos sentimentales tienen consecuencias políticas. La dinámica de enemigos que desarrollan una atracción mutua se combina con rivalidades entre territorios feéricos, deseos de venganza y decisiones que enfrentan la libertad individual con las responsabilidades de gobierno.",
+      "texto": "Plantea una fantasía romántica centrada en Kadeesha, una princesa guerrera abocada a un matrimonio concertado que se ve alterada por Malachi. N.E. Davenport combina intrigas, juramentos y tensión entre bandos en un volumen de 448 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 448 páginas y permite conservar la novela como ejemplar físico o destinarla a regalo. La versión Kindle evita transportar ese volumen durante los desplazamientos y permite ajustar el tamaño de letra para sesiones de lectura prolongadas.",
+      "texto": "En tapa dura, sus 448 páginas resisten mejor el uso intensivo y resultan más vistosas para regalar o conservar en biblioteca. En Kindle, en cambio, facilita llevar la novela en lector electrónico o móvil sin sumar peso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adversaria del villano, de Hannah Nicole Maehrer, se acerca en el terreno de las tramas con tensión entre figuras enfrentadas, mientras que Al oeste de la maldad (DARK ROMANCE), de Nikki St. Crowe, marca una frontera hacia un tono más oscuro. Frente a ambas, Pacto de sangre (ROMÁNTICA) sitúa el conflicto en el matrimonio dinástico de Kadeesha y los dominios de las hadas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108327",
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "64d9adc4e7f82ec5",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

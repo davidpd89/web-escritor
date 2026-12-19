@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sé morir, de Elena Mesa, encaja con lectores de narrativa juvenil y contemporánea que buscan una obra de extensión contenida. Tiene 152 páginas y está escrita en castellano; por su clasificación literaria, no responde a la búsqueda de un ensayo o un manual práctico.",
+      "texto": "Encaja con quien busca narrativa contemporánea breve, en 152 páginas de Elena Mesa. Quien prefiera novelas extensas o de género muy marcado encontrará aquí una propuesta más corta y abierta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Sé morir es de tapa blanda y reúne 152 páginas en castellano. Este formato permite llevar el libro en papel sin el volumen de una novela de mayor extensión y resulta adecuado para organizar su lectura en sesiones breves.",
+      "texto": "La tapa blanda de Editorial Tránsito convierte sus 152 páginas en un libro ligero, fácil de llevar y de marcar con lápiz al releer. En Kindle, Sé morir queda en el móvil para leer en trayectos cortos y retomar justo donde se dejó. Quien subraye mucho preferirá el papel; quien lea fuera de casa, la versión digital.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse junto a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, como otra lectura de autoría femenina en el catálogo. Se diferencia de 25 últimos veranos (Memorias), de Stephan Schäfer, cuyo título lo presenta como memorias.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba4245c34e01fa8d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2139a6839a9420a2",
+  "origen": "meta-web"
 }

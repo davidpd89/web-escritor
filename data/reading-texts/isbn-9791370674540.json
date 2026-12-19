@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera dedicar tiempo a un texto extenso sobre psicología, con 592 páginas para leer con calma. No encaja con quien busque una novela corta ni una lectura ligera de ciencia ficción.",
+      "texto": "Encaja con lectores dispuestos a afrontar un volumen extenso vinculado a la ciencia ficción y con tintes de ensayo; no es la opción más cómoda para quien busque una lectura breve. Suma 592 páginas en castellano editadas por Grupo Editorial Círculo Rojo.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de La Psicología Allen, de Pedro Oberto, hace manejable un volumen de 592 páginas para la lectura en casa o en trayectos largos. Al haber un único formato disponible, la decisión es esa edición en tapa blanda.",
+      "texto": "En tapa blanda, La Psicología Allen reúne 592 páginas que piden un asiento cómodo o una mochila con margen de carga, al ser la única opción disponible. Es la elección indicada si prefieres subrayar y consultar un volumen largo de Pedro Oberto en papel. Quienes prioricen leer en el móvil, en Kindle o escuchar en audio no encontrarán aquí esos formatos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 2037 Paraíso neuronal: 92 (Sueños de tinta), La Psicología Allen parte de otra autoría y alcanza 592 páginas con un cruce de ensayo. Con 1984 comparte el terreno de la ciencia ficción, pero se distancia por su extensión y su enfoque.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788484655800"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6092b14f8b0f71ac",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

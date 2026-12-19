@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca ciencia ficción en castellano con una entrega larga de 548 páginas. ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén, de Luis S. Romero Trinidad, es tapa blanda de Editorial Mundo Latino y el título lo identifica como el n.º 1. No encaja con quien quiere relato breve o ensayo puro.",
+      "texto": "Encaja con lectores adultos de ciencia ficción dispuestos a una novela larga, de 548 páginas. El título lo identifica como el n.º 1, así que quien prefiera historias cerradas en un solo volumen debe tenerlo en cuenta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. En tapa blanda, las 548 páginas piden marcador y mesa para lectura continuada; en Kindle se lleva entero en el móvil y facilita la búsqueda dentro del Libro 1. Ambos reflejan la edición en castellano de Editorial Mundo Latino.",
+      "texto": "ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén, de Luis S. Romero Trinidad, tiene tapa blanda y Kindle. En papel son 548 páginas, un volumen grueso para leer apoyado en casa y conservar junto a posibles continuaciones. En Kindle, esa misma extensión se traslada al móvil o a un lector y evita cargar el ejemplar en desplazamientos.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984 por compartir el terreno de la ciencia ficción, aunque los títulos apuntan a planteamientos distintos. Frente a 2.350, ¡El año del contacto!, ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén pone el acento en los ancestros y en Borikén.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9789560809582"
       ]
     }
   ],

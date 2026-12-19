@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Enrique V y en la historia de Inglaterra contada a través de un rey guerrero. Sus 480 páginas piden tiempo y gusto por la no ficción histórica; quien busque una novela o una lectura breve encontrará otro tipo de libro.",
+      "texto": "Encaja con lectores adultos de historia centrados en Enrique V y en su ascenso como rey guerrero. Sus 480 páginas piden tiempo y lo alejan de quien busque una biografía breve o ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un formato que protege bien un volumen de 480 páginas pensado para conservar y releer. También funciona como regalo para quien lee historia en papel y subraya o consulta capítulos sueltos.",
+      "texto": "Enrique V: El extraordinario ascenso del legendario rey guerrero de Inglaterra: 110, de Dan Jones, está en tapa dura con Atico de los Libros. Sus 480 páginas piden lectura en casa o en un atril improvisado, más que llevarlo a diario en la mochila. A cambio, el ejemplar rígido aguanta consultas repetidas y se guarda bien como libro de historia.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a El imperio del león: Auge y caída de los Plantagenet, los grandes reyes guerreros medievales: 122 por compartir autoría de Dan Jones y el tema de los reyes guerreros. Frente a Corazones de León, Enrique V: El extraordinario ascenso del legendario rey guerrero de Inglaterra: 110 se centra en un solo rey.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388324208",
+        "isbn-9788419703439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcb175b6e368f9fd",
+  "fuente_hash": "d011ce4ba95903c5",
   "origen": "meta-web"
 }

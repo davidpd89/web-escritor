@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788466243285",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien sigue la serie de criminología dedicada a grandes robos históricos. Con 217 páginas, es divulgación por episodios. No es para quien busca manual de derecho o novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa dura. Con 217 páginas, resulta manejable para lectura en casa y consistente para biblioteca. No hay edición en tapa blanda ni en Kindle.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se empareja con Asesinos en Serie: 1 (Criminología), también de Alberto Jiménez García y en tapa dura de Libsa. Frente a Crímenes sin Resolver: 2 (Criminología), que trata casos sin cerrar, Grandes Robos de la Historia: 3 (Criminología) se centra en robos según su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466242745",
+        "isbn-9788466243278"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "1563b428f758aaba",
+  "origen": "meta-web"
+}

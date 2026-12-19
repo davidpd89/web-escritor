@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror sobrenatural interesados en las criaturas desconocidas y los misterios de origen remoto. Las ilustraciones de Tomás Hijo refuerzan su componente visual, mientras que la naturaleza inquietante de los relatos lo aleja de la fantasía de tono amable.",
+      "texto": "Encaja con lectores adultos de terror fantástico y horror cósmico que quieren relatos de H. P. Lovecraft con ilustraciones de Tomás Hijo. No encaja con quien evite atmósferas perturbadoras, misterios ancestrales y criaturas innombrables.",
       "evidencias": [
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El estuche combina relatos de horror cósmico con ilustraciones de Tomás Hijo. Contiene tres obras: La sombra sobre Innsmouth, El morador de las tinieblas y Dagón y otros relatos. Las imágenes trasladan al papel las criaturas desconocidas y los misterios que caracterizan estas historias.",
+      "texto": "Incluye Dagón y otros relatos en una edición ilustrada. También trae El morador de las tinieblas, y cierra con La sombra sobre Innsmouth, con dibujos de Tomás Hijo para ambientes inquietantes y enigmas antiguos.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa dura, con una extensión de 192 páginas, permite apreciar las ilustraciones de Tomás Hijo en soporte físico. El formato de estuche y la encuadernación rígida favorecen su conservación como conjunto y su presentación para regalo.",
+      "texto": "Se ofrece en tapa dura, un formato adecuado para conservar las ilustraciones y releer los tres relatos. Sus 192 páginas hacen que el estuche pese menos que una recopilación extensa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Los mitos de Cthulhu (Panorama), de H. P. Lovecraft, por compartir autor y terror, aunque Estuche Abismo Lovecraft se distingue al reunir tres relatos ilustrados por Tomás Hijo en 192 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387752415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db25d7a98bbed145",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bdd37d8d333435b6",
+  "origen": "meta-web"
 }

@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren leer El banquete de Platón en castellano en una edición corta. Quien busque ensayo actual o divulgación general encontrará un diálogo clásico, no un texto contemporáneo.",
+      "texto": "El banquete, de Platón, está pensado para lectores adultos que buscan una obra filosófica en castellano y prefieren una extensión contenida. Sus 100 páginas permiten concentrar la lectura en un solo volumen. Quien busque una novela de aventuras o una narración contemporánea encontrará aquí un tipo de texto diferente.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Editorial Atrament de El banquete tiene 100 páginas en castellano, manejable para subrayar diálogos y llevar a clase. En Kindle el mismo texto de Platón se lleva completo en el móvil y permite buscar pasajes sin cargar el ejemplar. Con 100 páginas, ambos formatos se leen en una tarde sin exigir lectura fragmentada.",
+      "texto": "El banquete tiene 100 páginas y está disponible en tapa blanda y Kindle. La edición física de Editorial Atrament permite leer y consultar el texto en papel; Kindle ofrece la alternativa digital para llevarlo en un dispositivo compatible. La elección depende de si se prefiere conservar un ejemplar impreso o prescindir del volumen físico.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sobre el amor (Los secretos de Diotima) comparte autor con El banquete y ofrece otra referencia vinculada al pensamiento sobre el amor. La República, también de Platón, desplaza el interés hacia la justicia y la organización política. El banquete, en esta edición de 100 páginas, permite elegir una lectura filosófica más acotada por extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491056966",
+        "isbn-9791387789602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b9e9869c06dc4e7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

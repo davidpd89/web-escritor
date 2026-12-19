@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gato negro y la biblioteca de los recuerdos (Grijalbo Narrativa) se dirige a lectores de narrativa contemporánea que también buscan aventuras y ciencia ficción. Sus 224 páginas ofrecen una extensión moderada; por su clasificación editorial, encaja menos con quien busca exclusivamente ensayo o narrativa histórica.",
+      "texto": "Es para lectores adultos de fantasía interesados en recuerdos, un gato negro y una biblioteca, como anuncia Sanaka Hiiragi en el título. Sus 224 páginas dan una lectura breve y cerrada en extensión. No encajan con quien busque ciencia ficción dura o thriller.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El gato negro y la biblioteca de los recuerdos (Grijalbo Narrativa) está disponible en tapa blanda, publicada por Grijalbo. Sus 224 páginas permiten llevarla en el bolso o la mochila sin el volumen habitual de una novela extensa. Es una opción física para leer en desplazamientos o conservar en la estantería.",
+      "texto": "Consta solo en tapa blanda, con 224 páginas de Sanaka Hiiragi para leer en papel. Su tamaño contenido lo hace cómodo para llevarlo en el bolso, prestarlo y terminarlo en pocos días. No hay Kindle para leerlo en el móvil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a El pequeño estudio de los recuerdos perdidos, de Sanaka Hiiragi, por autoría y por los recuerdos como eje en ambos títulos. Aquí aparecen el gato negro y la biblioteca, en 224 páginas de fantasía. La diferencia está en el escenario que anuncia cada título: estudio frente a biblioteca.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425366079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34860a1e651cb80a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "70b52451aebf6ab1",
+  "origen": "meta-web"
 }

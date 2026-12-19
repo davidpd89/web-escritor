@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marina bajo el cielo de ámsterdam, de Kirsy Aebischer, encaja con lectores de ciencia ficción que buscan una novela extensa en castellano. Sus 430 páginas piden una lectura con calma, no una lectura rápida. Quien no disfrute de la ciencia ficción o prefiera relatos breves encontrará aquí un formato distinto.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan una novela larga de Kirsy Aebischer, con Marina y el cielo de ámsterdam en el título. Sus 430 páginas piden varias sesiones y gusto por historias desarrolladas con calma. No encaja con quien busque un texto breve, lectura infantil o una trama cerrada en pocas páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para una novela de 430 páginas. Sirve para leer en casa o llevarla en la bolsa sin el peso de una edición más rígida. La edición es de Grupo Editorial Círculo Rojo, en castellano.",
+      "texto": "La edición disponible es en tapa blanda, de Grupo Editorial Círculo Rojo SL, con 430 páginas en castellano. En papel permite marcar, doblar esquinas y releer, pero el volumen resulta grueso para llevar a diario. No consta formato digital entre los disponibles para aligerar la lectura fuera de casa.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, dentro de la narrativa actual. Difiere por la firma única de Kirsy Aebischer y por sus 430 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "beb14e393d96afb0",
+  "fuente_hash": "bd83388e96a72c11",
   "origen": "meta-web"
 }

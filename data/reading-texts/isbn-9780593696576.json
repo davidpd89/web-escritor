@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9780593696576",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles que buscan un libro corto, de 32 páginas, de Shelly Anand. Su extensión permite una lectura completa en una sesión breve. No encaja con quien busque una novela larga o un texto para adultos.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa dura y en Kindle. La tapa dura de Kokila resiste mejor la manipulación repetida y el regalo. El Kindle permite llevarlo en el móvil o en un lector para leer fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 juegos divertidos - el fútbol, de BALLON, también pensado para público infantil. El mooch de Laxmi, de Shelly Anand, tiene 32 páginas y se presenta como libro, no como juego. Esa diferencia de uso separa ambas lecturas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789403239484"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "fa6e2c259fe150e3",
+  "origen": "meta-web"
+}

@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que ya disfrutan de las historietas de Francisco Ibáñez y buscan reírse con enredos de vecinos en una comunidad. Sus 96 páginas se leen en ratos cortos y sin seguir un argumento largo. No encaja con quien busque una novela con trama continuada.",
+      "texto": "Encaja con público infantil y lectores aficionados al humor gráfico de Francisco Ibáñez; encaja menos con quienes buscan prosa extensa o tramas cerradas de larga duración. Combina el formato de cómic con 96 páginas de historietas breves publicadas por Bruguera.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas resisten el uso repetido y el préstamo entre hermanos. En Kindle se lleva entero en el móvil para leer fuera de casa. Quien lo quiera para regalar tiene en la tapa dura la opción más vistosa.",
+      "texto": "En tapa dura, sus 96 páginas resisten mejor el manejo frecuente y el regalo; en Kindle resulta práctico para llevar el volumen en el móvil o lector digital. La edición de Bruguera corresponde a una publicación en castellano fechada el 2026-06-04.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y humor con 7 Rebolling street (Súper Humor Mortadelo 48), de Francisco Ibáñez: ¡Vuelve 7, Rebolling Street! y con Mi primer Mortadelo y Filemón - ¡Detectives del montón!, de Francisco Ibáñez: ¡Los casos más disparatados de los detectives más divertidos del cómic: Mortadelo y Filemón!. Se diferencian en el reparto y enfoque de cada entrega, con viñetas corales en Mi primer 13, Rue del Percebe: ¡Con más de 60 historietas para partirse de risa! frente a los casos de detectives o el bloque de 7 Rebolling street.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9788402432148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51ce0406ab50c739",
-  "origen": "meta-web"
+  "fuente_hash": "623ee25a31d9912a",
+  "origen": "gemini-web"
 }

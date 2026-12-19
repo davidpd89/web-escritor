@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con el sudor de tu frente (3ra ed) (ZONA DE ENSAYOS), de Osvaldo Baigorria, encaja con quien busca ensayo en castellano sobre el trabajo como idea. Su edición en tapa blanda y sus 216 páginas se lee de forma continuada, no para quien espera ficción o relato breve.",
+      "texto": "Encaja con lectores habituados al ensayo y a la reflexión filosófica que busquen una tercera edición de Osvaldo Baigorria; no es la lectura más indicada para quien priorice divulgación introductoria o narrativa. Su adscripción a ensayo y filosofía marca un tono argumentativo y conceptual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de 216 páginas ofrece un volumen manejable para subrayar y transportar en mochila o bolso. Resulta funcional para estudio y lectura continuada, con un acabado más sobrio que una edición cartoné.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, con 216 páginas en la edición de Interzona. Ese soporte pesa poco para llevar y permite subrayar, sin alternativa en esta ficha en tapa dura, Kindle o audiolibro.",
+      "modulo": "lecturas_afines",
+      "texto": "Con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el terreno del ensayo con cruce filosófico, si bien cada obra responde a la voz y el recorrido de su autor. Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, se sitúa en el mismo catálogo de ensayo, pero sin el perfil de semblanza histórica de aquella.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97061bcfc5a839bb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

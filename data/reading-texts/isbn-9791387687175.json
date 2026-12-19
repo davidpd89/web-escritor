@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo breve y directo de 96 páginas para leer en una tarde. Casandra, de Florence Nightingale, es una obra en castellano incluida en ensayo. No encaja con quien espera una novela larga o una guía práctica con pasos.",
+      "texto": "Encaja con lectores de ensayo que busquen un texto breve de Florence Nightingale, de 96 páginas. Quien prefiera una novela o una obra extensa no encontrará aquí ese tipo de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 96 páginas hacen la lectura ágil y permiten anotar márgenes sin peso. La edición de Barlin Libros en tapa blanda mantiene el formato original del ensayo. Solo consta en tapa blanda.",
+      "texto": "Casandra, de Florence Nightingale, viene en tapa blanda en la edición de Barlin Libros, con 96 páginas. Esa extensión permite leerlo en una o dos sesiones, subrayarlo y volver a pasajes concretos sin cargar con un volumen grueso. Para regalar o guardar junto a otros ensayos breves, el ejemplar impreso en castellano es la opción disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte familia con (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, ambos son ensayo filosófico. Se diferencia de 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, que es revisión histórica divulgativa, no reflexión ensayística breve de autora.",
+      "texto": "Puede compararse con 99 fraudes: Así nos engañan, de Rubén Sánchez, por su orientación ensayística y de actualidad. Se diferencia de A toda máquina: China y la gran carrera por el futuro, de Dan Wang, en autoría y en el asunto anunciado por el título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788431340995",
-        "isbn-9786073848442"
+        "isbn-9788409929818",
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "693661f96aae5726",
+  "fuente_hash": "2ca6cd79f4583592",
   "origen": "meta-web"
 }

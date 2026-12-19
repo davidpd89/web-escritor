@@ -1,32 +1,41 @@
 {
   "id": "isbn-9791387710323",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes y gestores de actividad física que trabajan con ODS y quieren llevar la sostenibilidad al aula, con cuatro autores encabezados por Arturo Díaz Suárez. No encaja con quien busca un manual de entrenamiento o una guía de ocio sin base educativa.",
+      "texto": "Encaja con lectores adultos vinculados a la educación, la actividad física y la sostenibilidad a través de las ODS. Quien busque una lectura general sin aplicación educativa puede encontrarlo demasiado específico.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Coincide con Desafíos para el gestor deportivo: dirección y estructura de la actividad física y el deporte, de Arturo Díaz Suárez, en autor y ámbito deportivo, pero este pone el acento en educación y ODS. Respecto a Turismo y Eventos Deportivos: Gestión, Impacto y Sostenibilidad en los Destinos, comparte la sostenibilidad como tema, con mirada distinta: educativa y de aula frente a gestión de destinos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Educar para un mundo activo y sostenible: las ODS en acción solo está en tapa blanda de Wanceulen Editorial. Con 192 páginas y cuatro autores, Arturo Díaz Suárez, Rodrigo Ibáñez García, Javier Campillo Sánchez y Guillermo Felipe López Sánchez, funciona como volumen de trabajo para preparar sesiones, subrayar propuestas y llevarlo a reuniones. No consta Kindle para buscar ODS en pantalla ni compartirlo en un dispositivo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Desafíos para el gestor deportivo: dirección y estructura de la actividad física y el deporte, de Arturo Díaz Suárez. Educar para un mundo activo y sostenible: las ODS en acción se centra en educación y ODS, mientras que el otro título trata la gestión deportiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387710606",
-        "isbn-9791388210709"
+        "isbn-9791387710606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12c2a78dcae3ce3e",
+  "fuente_hash": "2ce62f5d0f4c8028",
   "origen": "meta-web"
 }

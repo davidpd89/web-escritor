@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura de historia y ensayo sobre una obra de ingeniería en 208 páginas. No encaja con quien espera novela o poesía, porque El puente (Literaturas) de Gay Talese es edición de Alfaguara incluida en economía, ensayo e historia.",
+      "texto": "Encaja con lectores adultos de ensayo e historia que buscan un volumen breve, de 208 páginas, de Gay Talese. La edición de Alfaguara es de 2018 y se sitúa también en economía, así que interesa a quien cruce esos temas. Quien prefiera ficción, un manual práctico o una lectura infantil encontrará aquí otro enfoque.",
       "evidencias": [
-        "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en la edición de Alfaguara, con 208 páginas que se leen en pocos ratos. Al ser tapa blanda, pesa poco para llevar y no está pensada como libro de regalo en tapa dura ni como escucha.",
+      "texto": "El puente (Literaturas), de Gay Talese, consta en tapa blanda y en Kindle, con 208 páginas en la edición de Alfaguara. La tapa blanda conviene para leer en papel, subrayar y prestarlo; el Kindle permite llevarlo en el móvil y leer en trayectos sin cargar el volumen. Con esa extensión, el libro impreso ya es ligero, así que la ventaja del Kindle está sobre todo en llevar varios libros a la vez.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autor y sello con El reino y el poder (Narrativa basada en hechos reales), de Gay Talese, que también es narrativa basada en hechos reales del autor. Se aleja de Cinco Duros: La historia del videojuego en españa para todos vol. 1 (Games), de Diego Vargas, que aborda historia del videojuego y no ensayo periodístico sobre Nueva York.",
+      "texto": "Se parece a El reino y el poder (Narrativa basada en hechos reales) en compartir autor, Gay Talese. Se diferencia porque este título es El puente (Literaturas) y tiene 208 páginas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420461571",
-        "isbn-9788410031463"
+        "isbn-9788420461571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02e729c8994a6b22",
+  "fuente_hash": "5b1a8e05e28b3aaa",
   "origen": "meta-web"
 }

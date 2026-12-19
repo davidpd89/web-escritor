@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Historia y quiere profundizar en 1527. El saqueo de Roma: El acontecimiento que cambió la historia de Europa (Espasa Historia) de Montserrat Rico Góngora. No encaja si busca ficción o una visión general sin foco en un año concreto.",
+      "texto": "Encaja con lectores de historia interesados en el saqueo de Roma y su efecto en Europa, en 320 páginas de Montserrat Rico Góngora. Quien busque ficción histórica encontrará un libro de historia.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 320 páginas se manejan bien para tomar notas y llevar a clase. En Kindle, ese mismo texto de Editorial Espasa se lleva entero en el móvil y permite buscar nombres y fechas.",
+      "texto": "1527. El saqueo de Roma: El acontecimiento que cambió la historia de Europa, de Montserrat Rico Góngora, en tapa blanda de Editorial Espasa, permite subrayar fechas y nombres en sus 320 páginas de historia. El Kindle facilita localizar un pasaje en el móvil y leer a ratos sin cargar el libro. Para estudio con notas al margen, el papel da más juego.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, también aborda el pasado, pero desde una revista. 1527. El saqueo de Roma: El acontecimiento que cambió la historia de Europa se centra en Roma y Europa, con autoría de Montserrat Rico Góngora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "397a7ef37c74eb26",
+  "fuente_hash": "7a1dd08306cdaf1b",
   "origen": "meta-web"
 }

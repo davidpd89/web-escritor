@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un cuento ilustrado de fantasía con protagonista infantil y lectura corta de 34 páginas, escrito por Nadja y Julie Camel. Quien busque una novela juvenil larga o un cómic de acción no encaja con este formato.",
+      "texto": "Fantasía e infantil y juvenil definen Los maravillosos patines de Emma, de Nadja y Julie Camel. Emma y unos patines centran el título, así que no encaja con quien busca una novela juvenil larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda. Con 34 páginas, se maneja fácil con manos pequeñas, cabe en la mochila y permite la lectura compartida antes de dormir.",
+      "texto": "Tapa blanda es el único formato de Los maravillosos patines de Emma, de Nadja y Julie Camel, con 34 páginas de VR Editoras. Tapa blanda y una extensión muy breve encajan para lectura compartida infantil, para llevarlo en una mochila y para leerlo entero en poco tiempo. VR Editoras lo edita en papel, adecuado para pasar páginas con un niño frente a la lectura en pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nadja y Julie Camel no firman A la luz de la oscuridad, de Aitor Saraiba. Los maravillosos patines de Emma nombra a Emma y sus patines, un punto de partida más concreto que la luz y la oscuridad de aquel título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387906023"
       ]
     }
   ],

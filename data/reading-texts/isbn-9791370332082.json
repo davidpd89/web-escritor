@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791370332082",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "A la noche se dirige a lectores de poesía que buscan una obra de extensión reducida. Sus 76 páginas permiten dedicarle sesiones breves de lectura, aunque su género se aleja de las preferencias de quienes buscan una trama novelesca.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 76 páginas, la edición en tapa blanda resulta manejable para llevar fuera de casa. Su extensión permite alternar la lectura de poesía con otras obras sin necesidad de transportar un volumen grueso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la noche y 100 poemas para matar el tiempo comparten el género poético, pero ofrecen aproximaciones distintas a través de sus respectivas autorías. El primero permite acercarse a la poesía de Ugo Foscolo en 76 páginas, mientras que el segundo reúne poemas de Manuel Vivanco.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3f663cde30042920",
+  "origen": "chatgpt-web"
+}

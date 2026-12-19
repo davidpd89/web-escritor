@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo sobre bienestar, autoayuda y economía y quiere una lectura corta de 208 páginas. No encaja con quien busca ficción o guía práctica paso a paso, porque la obra de Carl Cederström, André Spicer se mueve en ensayo.",
+      "texto": "El síndrome del bienestar, de Carl Cederström y André Spicer, se orienta a lectores adultos interesados en el ensayo y en cuestiones relacionadas con la economía y la autoayuda. Con 208 páginas, ofrece una extensión contenida dentro de la no ficción; no es una novela ni una obra de narrativa de entretenimiento.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda ofrece 208 páginas cómodas para subrayar; en Kindle, permite llevar esas 208 páginas en el móvil y buscar términos. La edición de Gatopardo Ediciones mantiene el mismo texto en ambos soportes.",
+      "texto": "El síndrome del bienestar puede leerse en tapa blanda o en Kindle. La edición física de Gatopardo Ediciones reúne 208 páginas en castellano y permite consultar el contenido en papel; Kindle ofrece la alternativa digital para llevar la lectura en un dispositivo compatible sin transportar el volumen.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido comparte el enfoque de ensayo sobre el presente, pero desde conversaciones. 99 fraudes: Así nos engañan, de Rubén Sánchez coincide en mirada crítica sobre economía y sociedad, con distinto autor y objeto.",
+      "texto": "99 fraudes: Así nos engañan permite comparar El síndrome del bienestar con otro libro de no ficción centrado en cuestiones que afectan a la vida cotidiana. El primero, de Rubén Sánchez, plantea el problema del engaño; el segundo, de Carl Cederström y André Spicer, se sitúa en el terreno del bienestar, la autoayuda y el ensayo.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419132697",
         "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "768035956b8450ba",
-  "origen": "meta-web"
+  "fuente_hash": "5f8309788b50ab38",
+  "origen": "copilot-web"
 }

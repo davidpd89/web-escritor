@@ -1,32 +1,39 @@
 {
   "id": "isbn-9788418915772",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El vacío no se llena (Sin límites) se orienta a lectores de narrativa juvenil y contemporánea, con una vinculación temática a la autoayuda. La obra de Dani Marrero tiene 216 páginas y se aleja de las propuestas centradas en mundos fantásticos o aventuras de género.",
+      "texto": "Encaja con lectores juveniles que buscan desarrollo personal a partir de una experiencia contada por Dani Marrero. Sus 216 páginas dan una lectura media; no encaja con quien busque ficción o un manual con ejercicios cerrados.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El vacío no se llena (Sin límites) está editado en tapa blanda y tiene 216 páginas. La publicación de Alfaguara en castellano permite leerlo en un volumen físico de cubierta flexible, tanto en casa como fuera de ella, y conservarlo después de terminar la lectura.",
+      "texto": "La tapa blanda y sus 216 páginas hacen un volumen cómodo para llevar en mochila o leer en casa. Para subrayar ideas y volver a ellas, el papel resulta práctico sin depender de un dispositivo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1 de 700. Mi historia, de Rocío Ortega López, porque ambos títulos anuncian una historia personal. Se diferencia de Alzar el duelo: Cómo seguir viviendo para superar la ausencia y recuperar la calma, de Paz Padilla, porque aquí el título habla del vacío que no se llena.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9788410645813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4badb92aa1f93aee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "95b710744851e825",
+  "origen": "meta-web"
 }

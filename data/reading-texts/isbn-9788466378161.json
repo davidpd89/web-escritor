@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en James Joyce y en el teatro como lectura, más que como espectáculo. Quien espere una novela como sus obras narrativas se encontrará con diálogos y acotaciones en lugar de narración.",
+      "texto": "Encaja con lectores adultos interesados en teatro y en James Joyce, en una edición de 208 páginas. Quien busque relatos o una novela debe saber que la clasificación principal aquí es teatro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas hacen una lectura manejable para una tarde y un volumen fácil de anotar. Es la única presentación disponible entre los formatos recogidos para este título.",
+      "texto": "Exiliados (Contemporánea | Narrativa), de James Joyce, consta en tapa blanda como libro de bolsillo de Penguin Bolsillo, con 208 páginas en castellano. Ese formato está pensado para llevarlo fuera de casa, leerlo en trayectos y guardarlo sin ocupar el espacio de una edición rígida. Para una lectura teatral que se consulte por escenas, el papel permite volver atrás y marcar páginas con facilidad.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Dublineses, de James Joyce, porque ambos comparten autor. La diferencia para quien lee está en la forma: Exiliados (Contemporánea | Narrativa) está clasificado como teatro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408309475"
       ]
     }
   ],

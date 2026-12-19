@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen a Antonio Altarriba, KEKO y buscan una historia corta en formato comic europeo. No encaja con quien quiere una novela de texto largo, porque son 64 páginas en tapa blanda.",
+      "texto": "Encaja con quien busca cómic europeo breve, de misterio y de solo 64 páginas, firmado por Antonio Altarriba y KEKO y publicado por Norma Editorial el 2021-12-10. El título, El perdón y la furia, anuncia un conflicto entre perdonar y enfadarse, así que encaja con quien busca tensión moral concentrada en una lectura corta. No encaja con quien prefiere una novela larga, una historia infantil o un relato en prosa sin dibujos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 64 páginas de Norma Editorial. En tapa blanda se hojea rápido y se guarda sin ocupar mucho, útil para una lectura breve.",
+      "texto": "Solo consta en tapa blanda, en la edición de Norma Editorial de 2021-12-10, con 64 páginas en castellano. Es un álbum en papel ligero, pensado para una lectura corta y para llevar sin que pese, frente a volúmenes de cómic mucho más gruesos. No constan Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Yo, loco (Comic europeo), también de Antonio Altarriba y KEKO, por compartir la misma pareja de autores. Se diferencia en el título y el tema anunciado: el perdón y la furia frente a la locura que sugiere aquel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467936377"
       ]
     }
   ],

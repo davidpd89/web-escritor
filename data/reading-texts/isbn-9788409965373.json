@@ -1,40 +1,47 @@
 {
   "id": "isbn-9788409965373",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el origen de los textos religiosos y su consideración como palabra divina. Su planteamiento temático se aleja de los libros devocionales destinados a acompañar la práctica religiosa cotidiana.",
+      "texto": "Encaja con lectores adultos que se preguntan cómo unos relatos humanos llegaron a considerarse palabra divina. No encaja con quien busque devoción o doctrina, porque el planteamiento anunciado es histórico y reflexivo.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 126 páginas en castellano. Su extensión permite transportarla con facilidad y utilizar el ejemplar físico para subrayar pasajes o incorporar anotaciones durante la lectura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley el interés por los textos religiosos. Mientras este último se presenta como una guía dedicada a una obra doctrinal concreta, Lupercio García de Morlanes plantea una cuestión más general sobre la atribución de carácter divino a los relatos humanos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el paso de los relatos de los hombres a palabra divina, como indica el subtítulo de Lupercio García de Morlanes. El enfoque se sitúa entre el ensayo y la religión y espiritualidad, con una extensión breve de 126 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, un formato ligero para sus 126 páginas y fácil de llevar para leer en trayectos cortos. También resulta cómodo para anotar al margen durante una relectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Asalto evangélico. Una religión al servicio del poder por tratar la religión desde una mirada crítica. Se diferencia en la pregunta de partida: este libro se centra en cómo los relatos se convirtieron en palabra divina.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781955761604"
+        "isbn-9788446059202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb471e998f4339d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "06a2137a86e8a2f9",
+  "origen": "meta-web"
 }

@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9781021175953",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca tres textos de José María Vargas Vila en un solo volumen de 312 páginas. Quien prefiera una novela inédita breve de una sentada puede encontrarlo más extenso de lo que busca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, en edición de Legare Street Press. Con 312 páginas, reúne Aura, ó, las violetas; Emma; Lo irreparable en un volumen físico cómodo para leer en casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y editorial con Némesis, de José María Vargas Vila. Aura, ó, las violetas; Emma; Lo irreparable se diferencia por reunir tres títulos en un solo volumen, mientras Némesis presenta una sola novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021217745"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3c04049860c8d248",
+  "origen": "meta-web"
+}

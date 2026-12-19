@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en historia y en arte y diseño que siguen la obra de Gonzalo Morales y Xavier Velasco. Cuando éramos estrellas, con 144 páginas en tapa dura, no es para quien busque una novela extensa o un ensayo académico largo.",
+      "texto": "Cuando éramos estrellas se dirige a lectores interesados en el arte, el diseño y la historia. La obra de Gonzalo Morales y Xavier Velasco reúne estas áreas en una edición de 144 páginas, por lo que su enfoque editorial se aleja de los géneros narrativos como el romance o el terror.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, de 144 páginas, con edición de RM que favorece la reproducción visual y el regalo. El formato rígido protege mejor las páginas y se sostiene abierto sobre mesa.",
+      "texto": "Cuando éramos estrellas se publica en tapa dura, con 144 páginas y edición de RM en castellano. Es una opción física para conservar en la biblioteca o entregar como regalo, con una encuadernación rígida y una extensión relativamente breve. Su publicación editorial está fechada el 20 de enero de 2027.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La edad de la punzada / The Age of the Sting, de Xavier Velasco, comparte autoría de Xavier Velasco pero cambia de enfoque. La edad de la punzada se presenta como obra personal de Velasco, mientras Cuando éramos estrellas suma a Gonzalo Morales y se sitúa en historia y arte y diseño.",
+      "texto": "Cuando éramos estrellas comparte autoría con La edad de la punzada / The Age of the Sting, de Xavier Velasco, aunque aquí también firma Gonzalo Morales. Frente a 100 fotografías que remueven la conciencia, centrado en fotografías de la historia contemporánea, Cuando éramos estrellas se presenta editorialmente dentro de la historia, el arte y el diseño.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +34,13 @@
         "categorias"
       ],
       "enlaces": [
-        "isbn-9798890986641"
+        "isbn-9798890986641",
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06b26b24e4671d39",
-  "origen": "meta-web"
+  "fuente_hash": "ac2a9906f716eeeb",
+  "origen": "copilot-web"
 }

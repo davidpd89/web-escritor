@@ -3,31 +3,40 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, la edición de Alamut con 256 páginas. Ese acabado protege mejor el ejemplar para guardarlo y prestarlo.",
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca La invasión de los ladrones de cuerpos: 132, de Jack Finney, entre terror y ciencia ficción. Son 256 páginas, extensión media para varias sesiones sin llegar a novela larga. Quien evite invasiones, amenaza corporal o clima inquietante encontrará aquí ese tipo de conflicto.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Alamut es en tapa dura, con 256 páginas. La cubierta rígida protege el ejemplar si se presta, se relee o se guarda en estantería junto a otros títulos de terror. Por extensión se maneja en casa y en mochila, con más peso que una tapa blanda similar.",
+      "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede poner al lado de Aniquilación III: La Isla de los Elegidos - Volumen II, que también mueve su trama en Ciencia ficción con amenaza colectiva, pero desde autoría española contemporánea frente a Jack Finney. Con Black Paradox (Novela gráfica) comparte el Terror, aunque este último lo cuenta en cómic y novela gráfica y no en novela.",
+      "texto": "Se acerca a Apocalipsis Z. Los días oscuros: 2 (Literatura fantástica), de Manel Loureiro, por el clima de amenaza colectiva. Se diferencia en autoría, ya que La invasión de los ladrones de cuerpos: 132 es de Jack Finney.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788409947324",
-        "isbn-9791388100161"
+        "isbn-9788408176596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95bc21d8ae4fdc38",
+  "fuente_hash": "2509fee6a18ea94e",
   "origen": "meta-web"
 }

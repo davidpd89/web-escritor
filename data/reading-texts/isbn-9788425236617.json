@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la fotografía desde la autoría femenina y quiere recorrer nombres que cambiaron el medio, en clave de arte y diseño. No encaja con quien espere un manual técnico de cámara o una novela, porque Las mujeres que cambiaron la fotografía de Gemma Padley es una edición en tapa blanda de 216 páginas incluida en arte y diseño.",
+      "texto": "Las mujeres que cambiaron la fotografía, de Gemma Padley, se centra en la aportación femenina a la historia de la fotografía. Sus 216 páginas pertenecen al ámbito del arte y el diseño, con una dimensión biográfica indicada en su clasificación. Por su enfoque, se distingue de los manuales dedicados exclusivamente a enseñar técnicas fotográficas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Editorial GG en castellano, con 216 páginas según la edición Tapa blanda · Editorial GG. Ese formato de Las mujeres que cambiaron la fotografía de Gemma Padley permite abrirlo plano para ver imágenes y llevarlo como consulta de arte y diseño sin peso extra.",
+      "texto": "Las mujeres que cambiaron la fotografía cuenta con una edición de 216 páginas en tapa blanda. Editorial GG la publica en castellano, en un volumen físico que permite consultar el contenido y volver a pasajes concretos. La encuadernación flexible resulta práctica para una lectura de consulta sobre fotografía.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad), de María del Pilar García Herrador, comparte con Las mujeres que cambiaron la fotografía el interés por las mujeres y su relación con ámbitos culturales. El primero se centra en una trayectoria vinculada al cine y la academia; el segundo aborda la fotografía desde una perspectiva plural. Sus autoras también son distintas.",
+      "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c912d6245e362cf1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

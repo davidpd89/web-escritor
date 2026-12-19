@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren una historia de 448 páginas con trasfondo de religión y espiritualidad. No encaja con quien busca poesía o un libro de arte y diseño breve.",
+      "texto": "Encaja con lectores juveniles de narrativa extensa, porque Jennifer Zeynab Joukhadar firma un volumen de 448 páginas. Quien busque una novela corta o infantil encontrará aquí una lectura juvenil más larga.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
         "categorias",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa dura según los formatos disponibles, las 448 páginas quedan recogidas en un bloque sólido de Lumen. Ese cartoné facilita marcar y volver a episodios sin que se doble el lomo.",
+      "texto": "Se ofrece solo en tapa dura, con 448 páginas de narrativa juvenil de Jennifer Zeynab Joukhadar. La cubierta rígida ayuda a conservar un volumen largo y a prestarlo sin que se doblen las esquinas. Para llevarlo a diario en la mochila pesa más que una edición flexible o digital.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, este título anuncia un mapa de sal y estrellas y otra autoría. Las deudas del chamán, de Boris Gorjón, se diferencia también por autor y por el asunto que sugiere su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789709614619",
+        "isbn-9788408234401"
       ]
     }
   ],

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Humor y Cómic y novela gráfica sobre entrevistas de trabajo y quiere una lectura corta de 112 páginas firmada por Mathilde Ramadier. No encaja con quien busca una novela larga o un manual extenso de empleo, porque ¡Te llamaremos...!: O cómo sobrevivir a una entrevista de trabajo es un cómic de bolsillo.",
+      "texto": "Humor y cómic y novela gráfica se combinan en ¡Te llamaremos...!: O cómo sobrevivir a una entrevista de trabajo (Best Seller | Cómic), de Mathilde Ramadier. Humor aplicado a una entrevista de trabajo lo aleja de quien busca una novela en prosa o un manual laboral serio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en formato libro de bolsillo de Debolsillo con 112 páginas. Esa extensión breve y el bolsillo lo hacen manejable para leer en trayectos y para regalo rápido, sin necesidad de versión digital.",
+      "texto": "Tapa blanda en libro de bolsillo es el formato de ¡Te llamaremos...!: O cómo sobrevivir a una entrevista de trabajo (Best Seller | Cómic), de Mathilde Ramadier, con 112 páginas de Debolsillo. Tapa blanda y bolsillo hacen manejable un cómic de humor sobre entrevistas de trabajo para leer de una sentada, llevar en el bolso o regalar antes de una entrevista. Debolsillo lo presenta en papel, así que quien prefiere ampliar viñetas en pantalla no tiene esa opción aquí.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mathilde Ramadier no firma A calzón quitado (La Volátil), de Agustina Guerrero, aunque ambos títulos se sitúan en el terreno del cómic de humor del catálogo. ¡Te llamaremos...!: O cómo sobrevivir a una entrevista de trabajo (Best Seller | Cómic) se centra en la entrevista, según su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426403377"
       ]
     }
   ],

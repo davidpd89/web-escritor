@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788417141646",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue a Bob Pop y busca un texto breve de ensayo sobre política y actualidad en castellano. No encaja con quien espera una novela larga o un manual técnico, porque son 96 páginas en formato Minor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, con 96 páginas en la edición de Turner. Ese formato ligero se guarda y transporta sin peso extra y sirve para lectura rápida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Como las grecas (Serie ENDEBATE), del mismo autor Bob Pop, comparte autoría y enfoque ensayístico breve. Se diferencia en que Un miércoles de enero (Minor) es una entrega de 96 páginas en tapa blanda de Turner, mientras el otro pertenece a la Serie ENDEBATE.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419951380"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "54ccc881cc329a2c",
+  "origen": "meta-web"
+}

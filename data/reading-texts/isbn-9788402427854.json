@@ -4,27 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del humor en viñetas y con adultos que ya conocen a Zipi y Zape del tebeo. No encaja con quien busque una novela con texto corrido o una historia larga sin viñetas.",
+      "texto": "Encaja con lectores infantiles y juveniles que quieren humor en cómic y ya conocen a Zipi y Zape, aquí en la edición conmemorativa 75º aniversario firmada por Josep Escobar y Antoni Guiral. Sus 128 páginas permiten una lectura por historietas, sin seguir una trama larga de novela. No encaja con quien busque solo texto, una aventura sin humor o una obra pensada únicamente para adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Es la edición conmemorativa 75º aniversario de Zipi y Zape. Los gemelos más famosos del tebeo, publicada por Bruguera el 2023-03-23. Tiene 128 páginas y firman Josep Escobar y Antoni Guiral.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en la edición de Bruguera de esta edición conmemorativa del 75º aniversario. Sus 128 páginas de viñetas de Josep Escobar y Antoni Guiral se leen en sesiones cortas y se guardan sin que las páginas se doblen. La tapa dura protege el volumen cuando lo hojean varias manos, en casa o en el aula.",
+      "texto": "Está disponible en tapa dura, adecuada para conservar un volumen conmemorativo y para releerlo. Sus 128 páginas forman un tomo físico único, sin otro formato entre los disponibles.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Zipi y Zape. Futbolerías: ¡Las aventuras más futboleras de Zipi y Zape!, de Josep Escobar, por compartir protagonistas y autoría. Se diferencia de 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, centrado en una revista y no en los gemelos.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431592",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93f247e5810b5c14",
+  "fuente_hash": "8dd7060b87e7c79b",
   "origen": "meta-web"
 }

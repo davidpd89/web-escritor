@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blanca de Davalillo, de Jesús María López-Davalillo, López de Torre, encaja con lectores de Novela histórica en castellano que prefieren novelas de extensión media. No encaja con quien busca narrativa contemporánea actual o un manual breve de consulta rápida.",
+      "texto": "Blanca de Davalillo encaja con lectores interesados en la ficción ambientada en el pasado que prefieren acercarse a la historia mediante una novela. Responde menos a las preferencias de quienes buscan un ensayo histórico o una lectura exclusivamente documental.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 286 páginas que permiten una lectura seguida sin el peso de la tapa dura. Al ser el único formato disponible, concentra la compra y la conservación en ese soporte.",
+      "texto": "La edición en tapa blanda de Blanca de Davalillo contiene 286 páginas. Su extensión permite repartir la lectura en varias sesiones y el formato resulta práctico para llevar el ejemplar durante los desplazamientos cotidianos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blanca de Davalillo comparte con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) el interés por las historias vinculadas al pasado. La diferencia está en el medio narrativo: Blanca de Davalillo se presenta como novela, mientras que la otra obra pertenece al cómic europeo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f7475add8ecf792",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

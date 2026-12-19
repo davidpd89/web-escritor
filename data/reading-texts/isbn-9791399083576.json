@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores aficionados al fútbol que también se interesan por las relaciones entre deporte, identidad colectiva y poder. Su estructura epistolar y sus reflexiones sociales lo diferencian de los libros destinados a consultar estadísticas deportivas o resultados de partidos.",
+      "texto": "Encaja con lectores interesados en el ensayo y en la correspondencia sobre fútbol de Juan Villoro y Martín Caparrós; no encaja con quien busque ficción narrativa tradicional. Las cartas giran en torno al Mundial de 2026 y abordan conceptos como patria, pasión o poder. Quienes esperen un manual técnico o una crónica deportiva sin digresiones quedarán fuera.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro examina el sentimiento de pertenencia nacional, la pasión deportiva, el ejercicio del poder y las consecuencias del progreso tecnológico. Juan Villoro y Martín Caparrós desarrollan estas cuestiones mediante las cartas que intercambiaron durante el Mundial de 2026, utilizando el fútbol como punto de partida para interpretar la sociedad.",
+      "texto": "El libro reúne cartas intercambiadas durante el Mundial de 2026 a partir del fútbol como punto de partida. Desde el ensayo, Juan Villoro y Martín Caparrós examinan ideas como patria, pasión, poder y avances tecnológicos. El enfoque vincula el juego con la vida cotidiana y la observación cultural.",
       "evidencias": [
         "autores",
+        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte firma con La revolución ya no es lo que era y con Ojos que no ven (Narrativa), ambos vinculados a Martín Caparrós en el catálogo. Se parecen en el peso de la escritura de este autor, pero se separan en el planteamiento: aquí predomina el intercambio epistolar en torno al fútbol, frente a otros enfoques de su obra.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439747512",
+        "isbn-9791388019920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d27e877c2e0d17e5",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

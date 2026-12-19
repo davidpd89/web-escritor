@@ -1,29 +1,39 @@
 {
   "id": "isbn-9781021240460",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que quieran estudiar la estructura, el funcionamiento y la clasificación de las plantas desde una perspectiva botánica. Sus 574 páginas y la variedad de materias tratadas lo alejan de una guía breve de jardinería o de identificación visual de flores.",
+      "texto": "Encaja con quien estudia botánica y busca organografía, fisiología, metodología y geografía de las plantas. No encaja con quien busca una guía breve para identificar plantas en una salida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 574 páginas en castellano y reúne distintas áreas de estudio botánico en un volumen físico. Este soporte permite alternar entre las explicaciones sobre fisiología, los cuadros de familias vegetales y los apartados de geografía botánica durante una consulta prolongada.",
+      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, con 574 páginas. Es un curso de botánica para trabajar sobre la mesa: consultar el cuadro de las familias, las propiedades y usos, y la geografía botánica. No consta en Kindle, así que la búsqueda en pantalla no sustituye a este tomo en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, este curso de Miguel Colmeiro trata de plantas y no de fiscalidad. Ambos se plantean como material de estudio, pero con autoría y asunto distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4a90b7b46b0c73b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3373e209e010a913",
+  "origen": "meta-web"
 }

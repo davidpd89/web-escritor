@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Shock 3: 38 (Gigamesh Omnium) se dirige a lectores interesados en el terror dentro del cómic y la novela gráfica. Sus 304 páginas en castellano permiten identificarlo como una lectura de extensión media; queda fuera de las preferencias de quienes buscan exclusivamente narrativa realista o ensayos.",
+      "texto": "Encaja con quien busca relatos de terror en 304 páginas, con Richard Matheson y Alejo Cuervo Rieger en la firma. No encaja con quien prefiere una novela única frente a una colección de relatos.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Shock 3: 38 (Gigamesh Omnium) está disponible en tapa blanda, en una edición de bolsillo publicada por Ediciones Gigamesh. Sus 304 páginas ofrecen una extensión concreta para organizar la lectura, mientras que la encuadernación flexible facilita llevar el ejemplar en una bolsa o mochila.",
+      "texto": "La edición de Ediciones Gigamesh, de 2022-01-19, es un libro de bolsillo en tapa blanda con 304 páginas en castellano. Ese formato facilita llevar los relatos de terror firmados por Richard Matheson y Alejo Cuervo Rieger, leer en trayectos y parar entre relato y relato sin cargar con una edición rígida. La contrapartida es la conservación, porque un bolsillo de ese grosor se marca antes en lomo y esquinas si se presta o se relee mucho.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ondas de shock: 40, de Richard Matheson, por compartir autor principal. Se diferencia en la firma, porque aquí figura también Alejo Cuervo Rieger junto a Richard Matheson.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418701030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fcf77e2c96d0b38",
-  "origen": "chatgpt-web"
+  "fuente_hash": "48d21d4ad208ec3e",
+  "origen": "meta-web"
 }

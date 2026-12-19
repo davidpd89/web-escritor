@@ -4,23 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario de una ansiosa: Historias de mi supuesta vida adulta (Random Cómics), de Beth Evans, encaja con quien busca humor en formato cómic y novela gráfica sobre la vida adulta. Con 192 páginas en tapa dura, no es para quien espera poesía o narrativa juvenil breve.",
+      "texto": "Encaja con quien busca cómic y humor sobre la vida adulta, como anuncia el subtítulo de Beth Evans. No encaja con quien prefiera solo texto sin dibujos o una historia infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 192 páginas se hojean con comodidad y resisten el uso continuo. En Kindle, Diario de una ansiosa: Historias de mi supuesta vida adulta (Random Cómics) se lleva completo en el móvil para lecturas cortas.",
+      "texto": "En tapa dura, sus 192 páginas se conservan mejor y se hojean con firmeza. En Kindle se lleva en el móvil, aunque el dibujo se aprecia según el tamaño de pantalla.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a A calzón quitado (La Volátil) por el formato gráfico y el tono personal que sugieren ambos títulos. Se diferencia en la autoría, Beth Evans aquí frente a Agustina Guerrero en el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426403377"
       ]
     }
   ],

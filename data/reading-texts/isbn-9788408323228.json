@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en las relaciones sentimentales y familiares. Su orientación romántica responde menos a quienes buscan aventuras, conflictos fantásticos o una lectura de carácter informativo.",
+      "texto": "Es para lectores adultos de romance que ya siguen a Tabea Bach y aceptan entrar en una serie empezada. El título lo identifica como el n.º 2; quien busque una novela independiente o de otro género encontrará aquí un encaje menor.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 408 páginas, una extensión que permite distribuir la lectura en varias sesiones. Su cubierta flexible facilita el manejo del volumen y resulta práctica para llevarlo fuera de casa.",
+      "texto": "Se ofrece en tapa blanda y suma 408 páginas. Resulta práctico para leer a diario y transportarlo, mientras que para una estantería de serie conviene protegerlo del desgaste en los bordes.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La flor de la sal. El sabor de un nuevo comienzo: 1, de Tabea Bach, por autoría y por la numeración consecutiva de ambos títulos. También dialoga con 25 citas y un café (ACTUAL), de Laura Alonso, aunque ese otro libro no comparte autora ni serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408306207",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ea50ae280393d09",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b24ca61bb8a76823",
+  "origen": "meta-web"
 }

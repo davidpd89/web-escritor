@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien siga temas de poder y política y quiera un ensayo extenso de Mario Marcel sobre economía y actualidad. No encaja con quien busque ficción o un manual breve, porque La montaña rusa tiene 560 páginas y está encuadrada en ensayo por Debate.",
+      "texto": "La montaña rusa se ajusta a lectores interesados en el análisis político, el poder y la economía. Sus 560 páginas corresponden a una lectura extensa de no ficción, alejada de quienes buscan una introducción breve o una historia novelada.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 560 páginas piden lectura en mesa y aguantan mejor el subrayado; la edición de Debate lo presenta como ensayo de fondo. En Kindle, de los formatos disponibles, se lleva entero en el móvil y facilita la búsqueda dentro de un texto largo.",
+      "texto": "Kindle permite llevar las 560 páginas de La montaña rusa en un dispositivo electrónico sin transportar el volumen físico. La tapa blanda ofrece una alternativa para quienes prefieren estudiar cuestiones políticas y económicas sobre papel, con anotaciones y marcadores.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La montaña rusa comparte el ámbito económico y político con Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global. El libro de Laleh Khalili delimita su interés a los recursos naturales y las relaciones de poder económico, mientras que Mario Marcel presenta una obra de ensayo vinculada a la política y la economía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fd438b0058845474",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

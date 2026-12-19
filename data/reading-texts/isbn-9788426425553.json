@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del humor gráfico y busca una lectura corta de 144 páginas sobre la convivencia con humanos. No encaja con quien quiere novela larga o relato tradicional, porque Cómo domesticar a un humano (Lumen Gráfica) pertenece a Lumen Gráfica y a cómic y novela gráfica.",
+      "texto": "Encaja con quien busca humor en cómic y novela gráfica firmado por BABAS, en un volumen breve de 144 páginas para hojear y releer por partes. No encaja igual con quien prefiera una novela larga solo en texto o una historia sin el componente gráfico que marca esta edición de Lumen.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "categorias",
         "sinopsis_editorial"
@@ -14,16 +15,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, con 144 páginas que realzan la ilustración y resisten el paso por varias manos. Es un formato pensado para regalo y para tener a la vista, no para lectura en Kindle o audiolibro.",
+      "texto": "La edición de Lumen es en tapa dura, con 144 páginas, así que resiste mejor el hojeo repetido y queda bien como libro de regalo en papel. Al ser la presentación disponible, quien lo quiera para dejarlo a mano y volver a sus páginas tiene en esta tapa dura la referencia.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con A calzón quitado (La Volátil), de Agustina Guerrero, por el tono de humor gráfico que sugiere el conjunto. Se diferencia de 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), centrado en chistes de fútbol para niños y niñas.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419085665",
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f2917924730bb85",
+  "fuente_hash": "e639ac80d76e421a",
   "origen": "meta-web"
 }

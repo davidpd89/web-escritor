@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien tiene curiosidad por las matemáticas contadas desde trucos y explicaciones accesibles, en un volumen corto de 199 páginas. Quien busque una novela, un manual académico denso o ficción no encontrará aquí ese tipo de lectura.",
+      "texto": "Encaja con lectores interesados en divulgación científica y ocio a partir de las matemáticas, en la línea que anuncia Matemagia, descubre la magia de las matemáticas. No encaja con quien busque narrativa, porque Francisco Gonzalez Martinez plantea un libro de ese tema en 199 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en edición de Independently Published, con 199 páginas que se leen y subrayan con comodidad en papel. Ese formato permite tenerlo a mano para hacer anotaciones y volver a los ejemplos sin depender de pantalla.",
+      "texto": "En tapa blanda, sus 199 páginas permiten consultarlo y volver a los juegos o ejemplos con el ejemplar a mano. Queda como opción física para llevarlo a clase o a una reunión sin depender de pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 99 JUEGOS DE MAGIA MATEMÁTICA con la explicación matemática correspondiente: 40 juegos sin cartas y 59 juegos con cartas, por unir magia y matemáticas. Se diferencia en autoría, ya que Matemagia, descubre la magia de las matemáticas lo firma Francisco Gonzalez Martinez frente a una obra firmada por tres autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798180947437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa443f45ea25b30f",
+  "fuente_hash": "72be996064cf8597",
   "origen": "meta-web"
 }

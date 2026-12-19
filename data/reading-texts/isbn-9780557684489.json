@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esmeralda de Sebastian Fabro encaja con quien busca Terror y Fantasía en una novela de 306 páginas. No encaja con quien quiere otro género o prefiere una extensión mucho más corta.",
+      "texto": "Encaja con lectores adultos de terror y fantasía que quieren una novela de 306 páginas de Sebastian Fabro. No encaja con quien busca lectura infantil o realista, porque Esmeralda se sitúa en esos géneros.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro circula en Tapa blanda, con 306 páginas que se sostienen bien para lectura seguida en casa. Al ser el único formato, esa edición concentra la experiencia en papel de Lulu.com.",
+      "texto": "La tapa blanda mantiene manejables las 306 páginas de Sebastian Fabro para leer por sesiones, marcar el punto y llevar el libro en una bolsa sin el peso de la tapa dura. Encaja en lectura nocturna en papel, con el ejemplar siempre a mano. Para leer en pantalla en trayectos haría falta otra edición.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Caníbales de caramelandia porque ambos títulos afines se mueven en lo fantástico y lo inquietante. Se diferencia de After God 7 (Shônen) porque ese se anuncia como tomo de una serie y Esmeralda se presenta como novela de 306 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387962388",
+        "isbn-9788412837278"
       ]
     }
   ],

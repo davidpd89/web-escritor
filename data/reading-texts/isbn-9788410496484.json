@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica dentro de Literaturas y sigue a Mia Couto. No encaja con quien evita la narrativa contemporánea extensa o espera otro género distinto a Novela histórica.",
+      "texto": "Encaja con lectores de novela histórica de Mia Couto que busquen un volumen de 304 páginas, de extensión media. También encaja con quien además valore la narrativa contemporánea que recoge su edición. No encaja con quien busque un cómic, una lectura infantil o una historia de género fantástico.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 304 páginas se leen como libro de Alfaguara en papel y sirven para subrayar y prestar. En Kindle, el mismo texto de El río de la ceguera (Literaturas) se lleva completo en el móvil sin cargar peso.",
+      "texto": "En tapa blanda, El río de la ceguera (Literaturas) se lee en papel y se transporta con un tomo flexible de 304 páginas. En Kindle se lee en pantalla, se lleva en el móvil y no ocupa sitio en la estantería. El papel conviene para anotar y guardar; la pantalla, para leer fuera de casa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1898-El padre ausente, de Alfonso De Sas, por la referencia a un año pasado en su título. Se diferencia en autoría, con Mia Couto, y en presentarse como novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],

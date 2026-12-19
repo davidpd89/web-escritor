@@ -1,50 +1,42 @@
 {
   "id": "isbn-9788420609645",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro de Bertolt Brecht reunido y quiere Vida de Galileo y Madre Coraje y sus hijos en un solo tomo de 272 páginas en tapa dura de Alianza Editorial. Interesa si necesita Teatro completo, 7 para clase, montaje o lectura por escenas en castellano. No encaja con quien espera novela juvenil, narrativa contemporánea o historia como relato, aunque la editorial lo incluya en juvenil, historia y arte y diseño.",
+      "texto": "Encaja con lectores adultos interesados en el teatro de Bertolt Brecht y en un volumen con dos títulos destacados. No encaja con quien busca una novela, porque el título lo identifica como Teatro completo, 7.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 272 páginas en castellano, edición de Alianza Editorial de 20 de noviembre de 2012. La tapa dura de Vida de Galileo. Madre Coraje y sus hijos aguanta el uso en aula, ensayo y consulta por escenas. El volumen único mantiene juntas las dos piezas de Bertolt Brecht sin separatas.",
+      "texto": "Solo consta en tapa dura de Alianza Editorial, sin alternativa en papel ligero ni en pantalla. Sus 272 páginas reúnen dos títulos de Bertolt Brecht, y la encuadernación rígida facilita volver a una de las piezas, marcar pasajes y guardarlo como volumen de consulta. Para leer en transporte resulta menos cómodo que un tomo flexible, pero gana en conservación y relectura en casa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los horacios y los curiacios. Terror y miseria del Tercer Reich. Los fusiles de la señora Carrar: Teatro completo, 6, del mismo Bertolt Brecht, este tomo continúa la serie con otros dos títulos centrales. Frente a Escritos sobre teatro (Artes escénicas), que es reflexión teórica, aquí se leen las obras mismas.",
+      "texto": "Se compara con La ópera de los tres centavos porque ambos libros son de Bertolt Brecht. Se diferencian en la presentación: este agrupa dos títulos en un volumen y el otro aparece con un único título.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420669847",
-        "isbn-9788484282129",
-        "isbn-9788437630434"
+        "isbn-9791399130072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d3150c38ffd5567",
+  "fuente_hash": "5e4fce6e801b65f3",
   "origen": "meta-web"
 }

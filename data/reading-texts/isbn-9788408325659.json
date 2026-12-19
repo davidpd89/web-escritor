@@ -3,18 +3,26 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda son 112 páginas que se regalan y se releen con facilidad por su brevedad. En Kindle, el mismo texto de Séneca ocupa poco espacio y permite llevarlo entero en el móvil.",
+      "modulo": "para_quien",
+      "texto": "Ideario: Guía elemental para vivir estoicamente, de Séneca, encaja con lectores adultos de filosofía que buscan una guía breve sobre vivir estoicamente. No es una novela ni un manual extenso: son 112 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 112 páginas forman un volumen ligero para llevar y releer en papel. En Kindle se lee en pantalla y se transporta sin añadir un libro físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y propósito introductorio con Cartas a Lucilio: 89 (Los pequeños libros de la sabiduría) y De la brevedad de la vida: 233 (Los pequeños libros de la sabiduria), ambos de Séneca. Ideario: Guía elemental para vivir estoicamente (Austral Sabiduría) condensa ideas en formato más corto que las cartas completas.",
+      "texto": "Cartas a Lucilio: Edición íntegra, de Séneca, comparte autoría, pero su título anuncia cartas y edición íntegra frente a una guía elemental. Sobre la ira (Ars Brevis), de Séneca, centra el título en la ira.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,12 +31,12 @@
       "enlaces": [
         "isbn-9791399285024",
         "isbn-9791388182495",
-        "isbn-9791399285062"
+        "isbn-9788410989818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52b7c35009557756",
+  "fuente_hash": "7bb2bf2de696e4f5",
   "origen": "meta-web"
 }

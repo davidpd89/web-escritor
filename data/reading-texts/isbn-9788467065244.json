@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano La ratonera (Austral Educación), de Agatha Christie, en su forma teatral breve de 192 páginas. Su encuadre en misterio y thriller y en teatro atrae a quien sigue crímenes de habitación cerrada; no encaja con quien busca novela extensa o evita el diálogo teatral.",
+      "texto": "Encaja con quien quiere misterio de Agatha Christie en 192 páginas y en formato de bolsillo. No encaja con quien busca una novela larga, porque su extensión es corta.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La ratonera (Austral Educación) se presenta en libro de bolsillo de Austral Editorial con 192 páginas, fácil de anotar, prestar y guardar. En Kindle se lleva entero en el móvil y permite buscar parlamentos sin cargar peso.",
+      "texto": "En Tapa blanda, sus 192 páginas caben bien en un bolso para leer fuera de casa. En Kindle se lleva en el móvil sin cargar con el ejemplar en papel.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La ratonera (Biblioteca Agatha Christie), de Agatha Christie, esta edición Austral Educación mantiene la misma obra de Agatha Christie pero en colección educativa de bolsillo. Frente a El enigmático míster Quin, de Agatha Christie, comparte autora y misterio, aunque uno es obra teatral cerrada y el otro son doce relatos con un personaje singular.",
+      "texto": "Se acerca a Asesinato en el campo de golf (Biblioteca Agatha Christie), también de Agatha Christie, por el misterio. Se diferencia de El enigmático míster Quin porque La ratonera no se presenta como relatos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467085129",
+        "isbn-9788467083507",
         "isbn-9788408331520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b500ac61e63d8775",
+  "fuente_hash": "9bf4bfee70f3aff7",
   "origen": "meta-web"
 }

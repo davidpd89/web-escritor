@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina repostería y busca recetas orientadas a una versión más sana, con firma de Alma Obregón. No encaja con quien quiere novela o ensayo, porque Repostería sana para ser feliz (Planeta Cocina) está incluido en cocina y tiempo libre.",
+      "texto": "Encaja con quien busca repostería con el enfoque sana que anuncia el título de Alma Obregón. No encaja con quien quiere recetas saladas o un libro de cocina general sin dulces.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en tapa dura, útil para apoyar sus 168 páginas y consultarlas repetidamente al cocinar. Es una extensión contenida para tenerlo a mano sin el peso de un recetario voluminoso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Galletas con Alma (Obregón) (Prácticos), de Alma Obregón, comparte autora y foco en repostería, pero el título aquí amplía a repostería sana. Con Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción), de Alma Obregón, coincide en recetario dulce de la misma autora, con distinta selección de elaboraciones.",
+      "texto": "Se parece a Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción) en la autoría de Alma Obregón y en el tema dulce. Se diferencia en el acento sana de este título frente al planteamiento general de recetas dulces del otro.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788408284635",
-        "isbn-9788408318781"
+        "isbn-9788408284635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "093ca10d6e30acb4",
+  "fuente_hash": "020ce05837aff28d",
   "origen": "meta-web"
 }

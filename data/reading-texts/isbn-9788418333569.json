@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de teatro que siguen reescrituras de clásicos, como OFELIA: Lear/Cordelia o las cosas persas: 25 (Pigmalión Candilejas) de Pedro Víllora. Quien no busca texto dramático para lectura o montaje encontrará otras propuestas más ajustadas.",
+      "texto": "Encaja con quien lee teatro de Pedro Víllora y se interesa por Ofelia, Lear y Cordelia, nombres que el título pone en primer plano en 210 páginas. Es un texto dramático para leer como obra, no una novela que reescriba esos personajes en prosa narrativa. No encaja con quien busca una historia contada por un narrador o una lectura ligera sin diálogo teatral.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "OFELIA: Lear/Cordelia o las cosas persas: 25 (Pigmalión Candilejas) se presenta en tapa blanda con 210 páginas, cómoda para anotar acotaciones y llevar al ensayo. Al figurar solo tapa blanda, es la edición del Grupo Editorial Sial Pigmalión disponible.",
+      "texto": "La edición de Grupo Editorial Sial Pigmalión es en tapa blanda y es el único formato disponible para sus 210 páginas. Encaja para leer, anotar y trabajar el texto en papel en clase, en un grupo de lectura o en ensayos. No consta versión digital para llevarlo en una tableta o en el móvil.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Las siete vidas de Pasolini, donde también figura Pedro Víllora entre los autores. Se diferencia en que aquí la autoría es solo de Pedro Víllora y el título gira en torno a Ofelia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399057966"
       ]
     }
   ],

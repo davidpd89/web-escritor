@@ -1,31 +1,42 @@
 {
   "id": "isbn-9781021178947",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la espiritualidad cristiana y en las meditaciones religiosas de Luis de la Puente ((S I )). Por su carácter reflexivo y su extensión de 468 páginas, se aleja de los manuales breves de iniciación y de los estudios históricos generales.",
+      "texto": "Encaja con lectores adultos que buscan meditaciones espirituales clásicas en un volumen amplio de 468 páginas de Luis de la Puente ((S I )). El título indica que procede de obras espirituales divididas en tomos y partes, así que es lectura de estudio y consulta. No encaja con quien prefiera un devocionario breve o lenguaje contemporáneo.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está editado en tapa blanda por Legare Street Press, con 468 páginas en castellano. Esta presentación permite consultar físicamente las meditaciones, marcar pasajes y distribuir la lectura en distintas sesiones, algo relacionado con la división en partes que anuncia el título.",
+      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, para consultar por partes sus 468 páginas con separadores. El grosor hace más cómoda la lectura en casa, con apoyo, que el transporte diario. Al no constar en Kindle, no se puede buscar un pasaje en pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona con Obras Espirituales Del Venerable Padre Luis De La Puente, De La Compañia De Jesus...: Parte Segunda, Continua La Tercera Parte De Las Meditaciones ... Christo ... Hasta El Fin De Su Predicación... por compartir autor y materia. Se diferencia de 2050: Perspectivas para la Iglesia, de asunto eclesial contemporáneo según su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021214935",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53d609dc43ca44b7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "393485477fbcca2e",
+  "origen": "meta-web"
 }

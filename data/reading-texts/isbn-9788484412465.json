@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para público juvenil que sigue historias de Romance y Narrativa juvenil en formato corto. Vaya semana para ser pasota! (Sin coleccion) de Varios autores no encaja con quien busque una novela larga de un solo autor.",
+      "texto": "Encaja con lectores juveniles que buscan romance en una lectura breve y directa, firmada por Varios autores. Sus 160 páginas permiten terminarlo en pocos ratos y no exigen seguir una saga extensa. No encaja con quien busca narrativa adulta, una trama larga o un único autor reconocible al frente.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda dentro de la edición Tapa blanda · Montena. Sus 160 páginas lo hacen manejable para llevar a clase y terminar en pocos ratos.",
+      "texto": "Solo consta en tapa blanda de Montena, adecuada para mochila, bolso y lectura en transporte. Con 160 páginas se dobla y se guarda con facilidad, y no pesa como un volumen en cubierta rígida. Quien prefiera leer en pantalla no tiene esa opción en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Pack la manga roja porque ambos figuran como obras de Varios autores. Se diferencian en el título y en la presentación: este anuncia una semana en su título y el otro se presenta como pack.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136337"
       ]
     }
   ],

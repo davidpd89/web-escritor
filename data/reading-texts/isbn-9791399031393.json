@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía en castellano que buscan un volumen breve para alternar con otras lecturas. Sus 84 páginas permiten distribuir la lectura en sesiones cortas, mientras que quienes buscan una historia desarrollada mediante capítulos narrativos encontrarán una propuesta literaria diferente.",
+      "texto": "Encaja con quien lee poesía en libros breves, ya que Las fuerzas del Mall: 10, de Carlos Mazarío Torrijos, reúne 84 páginas. Quien busque una novela con trama continuada o un ensayo extenso quedará fuera de esta propuesta.",
       "evidencias": [
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 84 páginas de poesía en castellano. Su extensión reducida y la encuadernación flexible favorecen el transporte y la lectura intermitente, especialmente cuando se alternan los poemas con otros libros.",
+      "texto": "Para Las fuerzas del Mall: 10, de Carlos Mazarío Torrijos, la única opción es la tapa blanda en castellano, así que la elección pasa por si ese soporte encaja con leer poesía a ratos. Con 84 páginas, cabe en un bolso o una mochila, se abre bien para volver sobre un poema concreto y no obliga a cargar con un volumen grueso. Si se va a prestar o releer con frecuencia, conviene cuidar las esquinas y el lomo, porque la cubierta flexible protege menos ante roces y dobleces.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, y (B)andadas, de David Rejas Plazas, ofrecen alternativas dentro de la lectura poética. Las fuerzas del Mall: 10 (Poesía El Garaje) se distingue por la autoría de Carlos Mazarío Torrijos y por presentar su propuesta en un volumen de 84 páginas.",
+      "texto": "Puede compararse con 100 poemas para matar el tiempo, de Manuel Vivanco, porque ambos títulos se presentan desde la poesía. Se diferencia de (B)andadas, de David Rejas Plazas, en la autoría y en que Las fuerzas del Mall: 10 incorpora un número en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388532122",
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a72300ab7930adff",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6b5e7e4c6a4f6d52",
+  "origen": "meta-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en arte y diseño una lectura sobre el Herbario Histórico de Ruiz & Pavón (1777-1789) a partir de Political Herbarium: Propuestas artísticas desde el Herbario Histórico de Ruiz & Pavón (1777-1789), de Pamela Martínez Rodríguez. Quien espere una guía botánica general o un manual técnico encontrará un enfoque artístico centrado en ese fondo concreto, en 47 páginas y tapa blanda.",
+      "texto": "Encaja con lectores atraídos por las propuestas artísticas vinculadas al patrimonio botánico y al Herbario Histórico de Ruiz & Pavón (1777-1789). No encaja con quien busca un tratado enciclopédico extenso, dado que reúne 47 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 47 páginas en edición de Associacio Hipatia Press. Ese formato mantiene el material visual a mano para consulta breve y para llevarlo a archivo o exposición.",
+      "texto": "La tapa blanda de Political Herbarium: Propuestas artísticas desde el Herbario Histórico de Ruiz & Pavón (1777-1789) permite abrir y hojear con comodidad sus 47 páginas en una mesa o en un estudio. Editado por Associacio Hipatia Press en castellano, funciona como cuaderno de consulta o regalo breve sin el peso de una encuadernación rígida. Al ser el único formato disponible en esta ficha, no ofrece alternativa digital ni en audio para escuchar en movimiento.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "idioma",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la creación visual con 100 historias breves sobre diseño, de Cristóbal Páez, aunque aborda una propuesta artística ligada a un herbario histórico. Frente a 100 oficios para el recuerdo (volumen 2): Un viaje por la España rural en busca de las labores del pasado (Vintage y nostalgia), de Eugenio Monesma, se centra en el archivo botánico y no en los oficios rurales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419555601",
+        "isbn-9791388220289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "93efb582fa29433c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

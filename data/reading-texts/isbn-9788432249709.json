@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen la narrativa contemporánea de Julio Llamazares y buscan una novela de 208 páginas en una sola edición. No encaja con quien prefiera tramas de misterio o lecturas breves de bolsillo.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea y con quienes siguen la obra de Julio Llamazares. No es la opción de quien busque un libro de viajes del autor, porque aquí la clasificación es narrativa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, así que la elección es entre esa edición y no comprarlo en otro formato. Sus 208 páginas hacen que la tapa dura resulte manejable para la relectura y para conservarlo en la estantería.",
+      "texto": "La edición de Austral Editorial viene en tapa dura y suma 208 páginas. La cubierta rígida protege una novela breve de Julio Llamazares y la hace más presentable para regalar o guardar. Para leer en transporte sigue siendo manejable, aunque menos flexible que una edición en tapa blanda.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Distintas formas de mirar el agua (Best Seller | Ficción) comparte autor con el libro de Julio Llamazares, así que quien ya conoce a ese autor encontrará la misma firma en otro título. El viaje de mi padre (Hispánica) también es de Julio Llamazares, lo que permite comparar dos libros del mismo autor antes de elegir uno.",
+      "texto": "Distintas formas de mirar el agua (Best Seller | Ficción) comparte autor y terreno narrativo, con el agua en el título frente a la lluvia de este. Trás-os-Montes: Un viaje portugués (Hispánica) se diferencia porque anuncia expresamente un viaje.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466330015",
-        "isbn-9788420479279"
+        "isbn-9788420419794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0aea375bd57d3995",
+  "fuente_hash": "b509bd7a487af963",
   "origen": "meta-web"
 }

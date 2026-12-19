@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las políticas sociales, la inclusión y la intervención pública frente a los problemas colectivos. Por su temática y sus 592 páginas, encaja menos con quienes buscan una introducción breve a la política.",
+      "texto": "Pensado para lectores, investigadores o profesionales interesados en las políticas sociales, la cohesión y el debate público contemporáneo. Queda fuera del interés de quien busque una lectura ligera o un repaso periodístico breve.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen aborda las políticas sociales contemporáneas desde la perspectiva de la inclusión. Forma parte de una colección universitaria de economía y empresa y se plantea como homenaje a Gregorio Rodríguez Cabrero, vinculando la reflexión sobre la sociedad con el estudio de las políticas públicas.",
+      "texto": "Reúne aportaciones en torno a las políticas sociales del siglo XXI y los retos de sociedades más inclusivas, como homenaje a Gregorio Rodríguez Cabrero. La edición coordinada por Vicente Marbán Gallego adopta un enfoque de ensayo y análisis político en castellano.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 592 páginas en castellano. Su extensión permite utilizar el volumen tanto para una lectura continuada como para consultas puntuales, con la posibilidad de incorporar anotaciones y marcar pasajes durante el estudio.",
+      "texto": "En tapa blanda, sus 592 páginas publicadas por Editorial Universidad de Alcalá conforman un volumen extenso pensado para consulta de mesa, biblioteca o trabajo académico. Pesa más en el equipaje diario, por lo que encaja mejor como obra de referencia que como lectura de viaje.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga con Algoritmos de resistencia (Ensayo) en su atención a las tensiones sociales contemporáneas, aunque este libro se concentra en la arquitectura de las políticas sociales. Frente a Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción), se separa por su carácter colectivo y de estudio institucional frente al relato de investigación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408319054",
+        "isbn-9788483813218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5bf71281c1178ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8a342bb0e9069e02",
+  "origen": "gemini-web"
 }

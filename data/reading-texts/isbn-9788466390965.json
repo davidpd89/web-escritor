@@ -4,49 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos) se dirige a lectores adultos interesados en la historia española y en los libros de Arturo Pérez-Reverte. Por su orientación histórica, no responde a la búsqueda de una novela de aventuras o de ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta publicación pertenece a la edición especial limitada Verano de la campaña Ahora por menos. Penguin Bolsillo la publicó en junio de 2026 con el ISBN 9788466390965, que identifica esta presentación concreta frente a otras ediciones de la obra.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos). Sus 256 páginas en tamaño de bolsillo permiten llevar el libro en una bolsa y consultar distintos pasajes sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos) puede compararse con Enviado especial: Una biografía de guerra (Hispánica) por su relación con Arturo Pérez-Reverte y la escritura sobre hechos reales. El primero se centra en la historia de España, mientras que el segundo se presenta como una biografía de guerra. La diferencia principal está entre el enfoque histórico general y el biográfico.",
+      "texto": "Encaja con lectores adultos que quieren un recorrido por la historia de España firmado por Arturo Pérez-Reverte en 256 páginas. No encaja igual si se busca una novela del autor o un estudio extenso, porque esta obra se presenta directamente como una historia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos) se distingue por ser la edición especial limitada Verano de Penguin Bolsillo, dentro de la campaña Ahora por menos. Es un libro de bolsillo en tapa blanda y en castellano, de Arturo Pérez-Reverte, publicado el 2026-06-04 con 256 páginas e ISBN 9788466390965. Como solo consta en tapa blanda, esa combinación de bolsillo, campaña e ISBN es la que identifica este ejemplar frente a otra presentación del mismo título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, en formato de bolsillo. Sus 256 páginas hacen que esta edición sea la práctica para leer fuera de casa o llevarla en una mochila, frente a una tapa dura pensada para estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte, pero Una historia de España (edición especial limitada Verano) (Campaña | Ahora por menos) anuncia un recorrido histórico general. Frente a El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción), de Arturo Pérez-Reverte y Carlota Pérez-Reverte, aquí no hay un personaje que dé título a la obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420470078"
+        "isbn-9788490626603",
+        "isbn-9788466329149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9055cf96e381e52f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

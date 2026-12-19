@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack - mutts se dirige a quienes buscan humor contado mediante el lenguaje del cómic. Sus 320 páginas ofrecen una lectura gráfica de extensión considerable, alejada de las preferencias de quienes buscan humor escrito exclusivamente en prosa.",
+      "texto": "Pack - mutts pertenece al ámbito del cómic y el humor, por lo que encaja con lectores que prefieren la narración gráfica frente a la novela convencional. Patrick McDonnell firma este volumen de 320 páginas. Quien busque una narración exclusivamente en prosa o una obra centrada en el realismo dramático encontrará un planteamiento editorial diferente.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite manejar un pack de cómic de 320 páginas con una cubierta flexible. Frente a una encuadernación rígida, esta presentación facilita el transporte y ocupa menos espacio por el grosor de las cubiertas.",
+      "texto": "Pack - mutts se presenta en tapa blanda, con 320 páginas y edición de Plan B Publicaciones. El formato físico permite recorrer el contenido gráfico directamente sobre papel y conservar el volumen como parte de una colección de cómics. Su extensión conviene tenerla en cuenta si se busca un libro para transportar habitualmente.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack - mutts comparte el terreno del humor gráfico con 7 Rebolling street (Súper Humor Mortadelo 48), de Francisco Ibáñez. La diferencia está en la autoría y la identificación editorial: Patrick McDonnell firma Pack - mutts, mientras que el título de Francisco Ibáñez lo vincula expresamente a Súper Humor Mortadelo. El primero reúne 320 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788402431790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a8c874972cfc0ad",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

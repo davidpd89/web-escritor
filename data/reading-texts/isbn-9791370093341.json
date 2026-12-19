@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando se encuentran las especies (Sendas), de Donna Haraway, encaja con quien busca ensayo y filosofía sobre relación entre especies. No encaja con quien espera manual técnico o ficción narrativa.",
+      "texto": "Está dirigido a lectores interesados en las relaciones entre las especies desde una perspectiva que combina ciencia y filosofía. Su extensión de 480 páginas responde menos a las preferencias de quienes buscan una introducción breve o una lectura exclusivamente narrativa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda mantiene las 480 páginas de Alianza Editorial, útil para consultar y anotar en lectura pausada. En Kindle lleva las 480 páginas en el móvil y permite búsquedas internas.",
+      "texto": "La tapa blanda contiene 480 páginas y permite realizar anotaciones directamente sobre el papel durante la lectura. Kindle facilita la consulta de una obra de esta extensión mediante búsquedas internas, marcadores digitales y ajustes del tamaño de letra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) comparte con Cuando se encuentran las especies (Sendas) el interés por la reflexión filosófica. Mientras Donna Haraway aborda el encuentro entre especies desde la ciencia y la filosofía, (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano) centra su atención en el pensamiento trascendental.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "83ac41db2a3dd5e2",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

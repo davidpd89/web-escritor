@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021274496",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la descripción de sociedades y sus formas de organización. Su atención a la lengua, la religión y las leyes de los lunícolas lo distancia de las obras centradas exclusivamente en acontecimientos históricos.",
+      "texto": "Lunigrafía: Ó Sea, Noticias Curiosas Sobre Las Producciones, Lengua, Religion, Leyes, Usos Y Costumbres De Los Lunícolas... encaja con lectores interesados en imaginar sociedades y culturas extraterrestres. El título anuncia una aproximación a la lengua, las leyes y las costumbres de los habitantes lunares. Resulta menos afín a quienes buscan ciencia ficción centrada exclusivamente en tecnología o combates espaciales.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 258 páginas en castellano. Este formato permite recorrer los distintos asuntos que anuncia el título y volver a sus apartados sobre lengua, leyes o costumbres durante una consulta.",
+      "texto": "La edición disponible de Lunigrafía: Ó Sea, Noticias Curiosas Sobre Las Producciones, Lengua, Religion, Leyes, Usos Y Costumbres De Los Lunícolas... es en tapa blanda y tiene 258 páginas. El volumen está publicado en castellano por Legare Street Press. Su extensión permite leerlo por partes y consultar después los distintos asuntos anunciados en el título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lunigrafía: Ó Sea, Noticias Curiosas Sobre Las Producciones, Lengua, Religion, Leyes, Usos Y Costumbres De Los Lunícolas... comparte el interés por mundos ajenos al cotidiano con 2.350, ¡El año del contacto!, de Carlos García Barbé. La diferencia está en el enfoque anunciado: Miguel Estorch presenta una descripción de la sociedad lunar, mientras que el otro título sitúa el contacto en primer plano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5b132bf04da667a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ad86af8fab126aae",
+  "origen": "copilot-web"
 }

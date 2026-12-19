@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles y juveniles interesados en acercarse a la poesía mediante libros breves. Sus 40 páginas ofrecen una extensión reducida frente a las obras destinadas a quienes prefieren lecturas largas.",
+      "texto": "Encaja con lectores infantiles que se acercan a la poesía en un libro breve, de 40 páginas, dentro de CUENTOS PARA ALARGAR-LA-VIDA. El título, A bordo de un diario sin fin, mezcla diario y viaje como puerta de entrada. No encaja con quien busque novela juvenil larga o prosa de aventuras continuada.",
       "evidencias": [
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 40 páginas de esta edición durante su manipulación habitual. Su extensión permite realizar lecturas breves y recuperar fragmentos sin necesidad de recorrer un volumen largo.",
+      "texto": "La tapa dura es el único formato y protege un libro infantil de 40 páginas pensado para lectura compartida y relectura. También se presta mejor a regalo que una edición blanda. No consta versión en pantalla.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Al norte de los versos por el verso como centro de lectura. Se diferencia de Antonio Machado. Poemas porque aquí firma Marcos Corzo Fernández y el título habla de un diario sin fin.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781471672040",
+        "isbn-9788467760149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c2acaef24a8f57c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

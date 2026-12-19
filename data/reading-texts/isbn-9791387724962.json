@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras y el humor en formato de cómic. Quien busque una novela con texto corrido o una historia sin dibujos no encontrará aquí lo que busca.",
+      "texto": "Pau Clua orienta Chorigato 2 - Persecución en San Poncho y algo más hacia un público infantil que disfrute del humor y la aventura en formato de cómic. No encaja con quien busque narrativa adulta, investigación histórica o lecturas sin apoyo visual.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 160 páginas resisten bien la lectura repetida y el préstamo entre hermanos. En Kindle se lleva entero en el móvil para leer en trayectos cortos.",
+      "texto": "Sus 160 páginas funcionan en tapa dura como ejemplar duradero para bibliotecas infantiles o regalos, y en Kindle como alternativa ligera para viajar. La edición impresa facilita repasar páginas sueltas; el formato digital ahorra espacio.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Chorigato 3 - Secuestro de Kaka en las Siete Gataratas (Montena), de Pau Clua, continúa la misma serie del mismo autor, así que mantiene personajes y tono. Chorigato 4 - Robo del poncho en el circo de San Poncho (Montena), de Pau Clua, ofrece otra entrega posterior para seguir con la colección.",
+      "texto": "Respecto a Chorigato 3 - Secuestro de Kaka en las Siete Gataratas, de Pau Clua, conserva el universo de viñetas y el mismo creador, pero el título lo identifica como el n.º 2 y sitúa otro episodio. Con Mini Súper Chistes 1 - Para reírte a carcajadas: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López coincide en el humor infantil, aunque aquel se centra en chistes breves.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387724993",
-        "isbn-9791388222375"
+        "isbn-9788419975614",
+        "isbn-9788410396890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6fe6b4bac737cab",
-  "origen": "meta-web"
+  "fuente_hash": "02f6a39446b19484",
+  "origen": "gemini-web"
 }

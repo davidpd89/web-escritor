@@ -3,31 +3,39 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 240 páginas. La tapa blanda de Larousse funciona para consulta y marcado en casa; el Kindle permite llevar las 240 páginas en el móvil y consultar rápido. La edición es del 2026-10-22.",
+      "modulo": "para_quien",
+      "texto": "Educa chicos buenos: Ayúdalos a ser emocionalmente inteligentes y protégelos de la machosfera encaja con personas adultas que crían o acompañan a chicos. Quien busque un cuento infantil encontrará una obra de crianza, con 240 páginas.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Educa chicos buenos: Ayúdalos a ser emocionalmente inteligentes y protégelos de la machosfera, de Sarah Ockwell-Smith, se ofrece en tapa blanda y en Kindle. El papel de Larousse encaja para subrayar, poner pestañas y dejarlo a mano en casa cuando se quiere volver a un capítulo concreto sobre inteligencia emocional o machosfera. Kindle conviene si la consulta va a hacerse fuera de casa desde el móvil, o si se prefiere leer sus 240 páginas en ratos breves sin llevar el ejemplar encima.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 100 actividades Montessori (Educación), de Sylvie D´Esclaibes, Noémie D´Esclaibes, ambos son de familia y crianza, pero este se centra en chicos y machosfera y no en actividades Montessori. Con 40 Hábitos para peques áltamente sensibles (EDUCACION): Cómo identificar a un NAS y poner en marcha una crianza consciente, de Débora Rodrigo Ruiz, Rosario Jiménez Echenique, comparte el enfoque en crianza consciente, aunque aquel aborda alta sensibilidad y este la educación emocional masculina.",
+      "texto": "Se relaciona con 100 actividades Montessori (Educación) por el terreno de la educación y la crianza. Se diferencia porque Educa chicos buenos: Ayúdalos a ser emocionalmente inteligentes y protégelos de la machosfera se centra en chicos e inteligencia emocional, según su título.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418956225",
-        "isbn-9788418956263"
+        "isbn-9788418956225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f0826ab6265488a",
+  "fuente_hash": "5f50fccdd09d3287",
   "origen": "meta-web"
 }

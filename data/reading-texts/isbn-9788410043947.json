@@ -4,24 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el arte y en acercarse específicamente a Banksy mediante una guía. Su enfoque centrado en una figura artística resulta menos afín a quienes buscan una panorámica general del diseño o una lectura de ficción.",
+      "texto": "Banksy. Una guía poco convencional se dirige a lectores interesados en el arte y su dimensión histórica, especialmente a quienes desean centrar la lectura en un artista concreto. Su planteamiento monográfico encaja menos con quienes buscan una panorámica general de diferentes disciplinas artísticas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar y consultar este volumen de 306 páginas. Es un formato orientado al uso en casa, a la incorporación a una biblioteca de arte o al regalo.",
+      "texto": "La encuadernación en tapa dura protege las 306 páginas de esta guía artística en castellano durante las consultas repetidas. La rigidez de las cubiertas favorece su conservación como ejemplar de biblioteca personal o de regalo, frente a la flexibilidad que se busca en un libro de transporte habitual.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la cultura visual con 100 fotografías que remueven la conciencia, centrado en imágenes de relevancia histórica. También se relaciona con 100 historias breves sobre diseño, aunque la guía de Luca Greco concentra su atención en Banksy en lugar de abordar el diseño desde una perspectiva más amplia.",
+      "texto": "Banksy. Una guía poco convencional y 100 historias breves sobre diseño comparten el interés por la cultura visual. Luca Greco concentra su guía en un artista concreto, mientras que Cristóbal Páez plantea un recorrido por distintas historias relacionadas con el diseño.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,13 +31,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
         "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f978fdff8e854ae",
+  "fuente_hash": "dfc1f9f53fed853e",
   "origen": "chatgpt-web"
 }

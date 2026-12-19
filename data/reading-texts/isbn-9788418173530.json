@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan Aventuras con humor al estilo de Jonas Jonasson, en una novela de 448 páginas con enredos y viajes. Quien prefiera un relato ceñido a hechos históricos o un humor contenido no encaja con lo que propone El abuelo que volvió para salvar el mundo (Best Seller | Ficción).",
+      "texto": "Encaja con lectores adultos que buscan aventuras con humor de Jonas Jonasson y un protagonista mayor que vuelve, como anuncia El abuelo que volvió para salvar el mundo (Best Seller | Ficción). La edición de Penguin Bolsillo suma 448 páginas, así que pide tiempo de novela larga. Queda fuera de quien prefiera historias breves o un tono sin humor.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
+        "titulo",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda es un libro de bolsillo de Penguin Bolsillo, de 448 páginas, fácil de transportar y de guardar. En Kindle permite llevar el texto completo en el móvil y retomar la lectura en trayectos cortos sin peso añadido.",
+      "texto": "En tapa blanda, sus 448 páginas se prestan a llevar el ejemplar en papel de un sitio a otro. En Kindle, la misma extensión cabe en el móvil sin cargar el volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El abuelo que saltó por la ventana y se largó (Best Seller | Ficción), también de Jonas Jonasson, por autoría y tono de aventuras con humor. Se diferencia de El aguardiente bendito de Algot y Anna Stina, del mismo autor, por el protagonista que anuncia el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466377775",
+        "isbn-9791387640958"
       ]
     }
   ],

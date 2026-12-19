@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías musicales y en la actividad de los grupos durante sus giras. Su enfoque memorialístico lo distingue de los manuales para aprender música o de las novelas de ficción ambientadas en ese entorno.",
+      "texto": "Encaja con seguidores de la historia de los Ramones que buscan un testimonio de carretera firmado por Monte A. Melnick y Frank Meyer. Quienes prefieran una obra de ficción o un análisis teórico ajeno a las giras quedarán fuera.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 384 páginas en castellano, una extensión que permite distribuir la lectura en varias sesiones. Su encuadernación flexible facilita alternar la lectura en casa con los desplazamientos y señalar pasajes de interés para futuras consultas.",
+      "texto": "Su edición en tapa blanda de 384 páginas equilibra resistencia y portabilidad para lecturas prolongadas. Resulta adecuada para tener en estantería o consultar por capítulos sin el formato rígido de un volumen de colección.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción), de Fernando Navarro, en el interés por grupos musicales, pero De gira con los ramones parte de la experiencia en gira de Monte A. Melnick y Frank Meyer. Frente a Amaia: Plano secuencia, de Luis Álvarez Borrero, cambia el foco hacia el recorrido de los Ramones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466388597",
+        "isbn-9791388205606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "595677ab00ec8325",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

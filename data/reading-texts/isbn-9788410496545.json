@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casos reales (Literaturas), de Yasmina Reza, se dirige a lectores de biografías y memorias que buscan un libro de 216 páginas en castellano. Por su clasificación editorial, se diferencia de las obras presentadas como ficción, teatro o poesía, por lo que no responde a la búsqueda de una novela de género.",
+      "texto": "Casos reales (Literaturas), de Yasmina Reza, se mueve entre ensayo y biografías y memorias según la clasificación editorial. Quien busca a Yasmina Reza fuera de la ficción encaja; quien espera una cena entre vecinos o teatro inédito tiene otros títulos suyos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Casos reales (Literaturas) tiene una edición en tapa blanda de 216 páginas publicada por Alfaguara. Su formato físico permite leerlo y consultarlo en papel, con una extensión intermedia que no requiere manejar un volumen especialmente largo.",
+      "texto": "Yasmina Reza está disponible en tapa blanda de Alfaguara y en Kindle, con 216 páginas en castellano. Al ser una extensión breve, el papel se lleva sin esfuerzo y facilita anotar casos o volver a escenas concretas; Kindle reduce aún más el volumen para quien alterna varios libros en desplazamientos. Para regalar o dejar en estantería pesa más el ejemplar físico; para leer en cualquier sitio, la versión digital.",
       "evidencias": [
-        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El alba, la tarde, o la noche (Crónica y Periodismo) es una lectura afín a Casos reales (Literaturas) por su autoría común, Yasmina Reza, y su relación con la escritura sobre hechos y personas. Teatro inédito (Literaturas), también de Yasmina Reza, se diferencia por su vinculación con el teatro, mientras que Casos reales (Literaturas) se clasifica entre las biografías y memorias.",
+      "texto": "Babilonia (Best Seller | Ficción), de Yasmina Reza, comparte autora pero se anuncia como ficción y parte de una cena entre vecinos. Teatro inédito (Literaturas) también es de Yasmina Reza, aunque reúne teatro y no casos reales.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387600679",
+        "isbn-9788466382328",
         "isbn-9788410496569"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4926adabdecd74af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "afae37b0d80649d3",
+  "origen": "meta-web"
 }

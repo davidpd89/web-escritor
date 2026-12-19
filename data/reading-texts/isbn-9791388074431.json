@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y humor que buscan la versión de las galaxias dentro de esta serie de cabezones. Son 152 páginas en tapa dura para leer como álbum completo. No encaja con quien busca ciencia ficción narrada solo en prosa.",
+      "texto": "Encaja con quien busca cómic y novela gráfica con humor y ciencia ficción, y con quien sigue a Enrique V. Vegas en Los cabezones de la galaxias. Sus 152 páginas permiten leerlo en una sentada o por entregas cortas. No encaja con quien prefiera una novela en texto, un tono serio o historias sin parodia.",
       "evidencias": [
+        "categorias",
+        "autores",
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un formato que protege las 152 páginas de cómic al releerlo o prestarlo. Para coleccionarlo junto a otros títulos de Los cabezones de Enrique V. Vegas, esa edición mantiene el mismo tipo de cubierta.",
+      "texto": "La edición es en tapa dura, con 152 páginas, por lo que el álbum queda mejor protegido para relectura, estantería y préstamo. Ese acabado también lo hace adecuado si se compra para regalar a quien colecciona cómic. Para llevarlo a diario en mochila, en cambio, pesa más que una edición blanda.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Espiderman (Los cabezones de Enrique V. Vegas), de Enrique V. Vegas, porque comparte autor, serie y planteamiento de cabezones. Se diferencia en el personaje parodiado: aquí el título apunta a las galaxias y en el otro a Espiderman.",
+      "texto": "Se puede comparar con El bárbaro, porque ambas son de Enrique V. Vegas y comparten el humor gráfico como terreno común. La diferencia está en el marco anunciado: Los cabezones de la galaxias se orienta a la ciencia ficción y suma 152 páginas en tapa dura. Quien dude puede decidir por ese escenario y por el personaje de cada título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788410390584"
+        "isbn-9791388074424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0511f9e5ae0aaa5b",
+  "fuente_hash": "cf7e5626c58fc93d",
   "origen": "meta-web"
 }

@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue biografías de montaña y ocio al aire libre contadas por Ed Viesturs en un volumen de 416 páginas. No encaja con quien busca ficción o manual técnico, porque Sin atajos hacia la cima (Extreme) se encuadra en Biografías y memorias y Ocio y aficiones.",
+      "texto": "Sin atajos hacia la cima encaja con lectores interesados en las experiencias personales vinculadas a la montaña y las actividades deportivas. Su enfoque biográfico responde a intereses distintos de los de quien busca ficción de aventuras o un manual de entrenamiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Sin atajos hacia la cima (Extreme) reúne 416 páginas de Quaterni Extreme en un bloque resistente para consulta y transporte en mochila. Al aparecer solo Tapa blanda, el lector valora ese único soporte por su equilibrio entre peso y durabilidad.",
+      "texto": "La edición en tapa blanda permite leer las 416 páginas en papel sin el peso adicional de una cubierta rígida. Su extensión favorece una lectura repartida en varias sesiones, tanto en casa como durante los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin atajos hacia la cima comparte el interés por la montaña con Alpinismo de secano: La esencia de la escalada natural, de Eduard Sallent Vilanova. La diferencia está en la orientación biográfica de Ed Viesturs frente al interés explícito por la práctica de la escalada del segundo título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498297461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e906e038644c37a",
-  "origen": "meta-web"
+  "fuente_hash": "4af48b11fb62c861",
+  "origen": "chatgpt-web"
 }

@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de filosofía y ensayo que siguen a Georges Didi-Huberman. Sus 336 páginas exigen una lectura atenta, así que no encaja con quien busque una introducción breve al tema.",
+      "texto": "Encaja con quien lee filosofía y arte y diseño y se interesa por las imágenes de los tiempos inquietos. No es para quien busca ficción, porque Georges Didi-Huberman firma un ensayo de 336 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas se prestan a la lectura con notas y a volver sobre los pasajes. Es el único formato disponible para Los ángeles de la historia: Imágenes de los tiempos inquietos (LECTURAS DE FILOSOFÍA).",
+      "texto": "La tapa blanda de Abada Editores reúne las 336 páginas de Georges Didi-Huberman en un solo volumen. Su extensión encaja mejor con lectura de estudio en casa, marcadores y consultas repetidas que con llevarlo a diario. No consta Kindle, así que no hay alternativa en pantalla para esta edición de filosofía.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "categorias",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El humanismo alterado: La semejanza inquieta I (CONTRACAMPO), de Georges Didi-Huberman, comparte autor y el trabajo sobre las imágenes. Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, también se mueve en el ensayo filosófico, pero con otro autor y otro recorrido.",
+      "texto": "El humanismo alterado: La semejanza inquieta I (CONTRACAMPO) comparte autor, Georges Didi-Huberman. Los ángeles de la historia: Imágenes de los tiempos inquietos (LECTURAS DE FILOSOFÍA) cambia el foco hacia la historia y sus imágenes.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412893595",
-        "isbn-9791399263213"
+        "isbn-9788412893595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f296fb5451d6819b",
+  "fuente_hash": "d9bd0f7785bed075",
   "origen": "meta-web"
 }

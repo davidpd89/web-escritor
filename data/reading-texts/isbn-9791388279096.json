@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias y ensayo que siguen la voz de Maruja Torres en primera persona. No es para quien busque un ensayo académico o una biografía de terceros contada en tercera persona.",
+      "texto": "Encaja con lectores adultos que siguen a Maruja Torres y buscan memorias o ensayo con voz personal. El tono directo del título puede encajar menos con quien prefiera una biografía distante o académica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 256 páginas quedan firmes para guardar y regalar; el volumen lo publica Temas de Hoy. En Kindle se lleva completo en el móvil para leer y subrayar sin peso añadido.",
+      "texto": "La tapa dura da presencia de regalo a Cuanta más gente me jode, más buenos momentos tengo (Voces de hoy), de Maruja Torres, y protege un volumen de 256 páginas pensado también para releer. En Kindle se lee con más comodidad en el móvil, ocupa menos en un viaje y permite retomarlo a ratos. Para quien coleccione a Maruja Torres en papel encaja la tapa dura; para lectura intermitente, el Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación natural es con Cuanta más gente se muere, más ganas de vivir tengo (Biografías y Memorias), también de Maruja Torres y con una fórmula parecida en el título. Este otro título cambia el acento hacia los buenos momentos, según su propio enunciado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388279140"
       ]
     }
   ],

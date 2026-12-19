@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sendas y veredas: Proyectos fotográficos (1992-2021) está dirigido a quienes buscan una publicación sobre proyectos fotográficos y creación visual. Su extensión de 60 páginas favorece una consulta breve; en cambio, no responde a la búsqueda de una novela extensa ni de una narración de ficción.",
+      "texto": "Encaja con lectores adultos interesados en proyectos fotográficos desarrollados entre 1992 y 2021. Quien busque una novela o un texto teórico extenso encontrará aquí un volumen de 60 páginas.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sendas y veredas: Proyectos fotográficos (1992-2021), de Iñaki Arzoz, solo está en tapa blanda de Menoslobos. Sus 60 páginas se hojean en papel como un volumen breve de arte y diseño, útil para ver los proyectos fotográficos sin pasar por la pantalla del móvil. Quien busque tapa dura de mesa o una edición digital para ampliar imágenes no tiene esas opciones aquí.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sendas y veredas: Proyectos fotográficos (1992-2021) cuenta con una edición en tapa blanda de 60 páginas. Su extensión permite manejar el volumen sin la cantidad de páginas propia de una obra extensa, mientras el soporte impreso facilita recorrer sus proyectos fotográficos directamente sobre papel.",
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 100 fotografías que remueven la conciencia, de Varios autores, por el interés común en la fotografía. Sendas y veredas: Proyectos fotográficos (1992-2021) reúne proyectos de Iñaki Arzoz, frente a la autoría colectiva del otro título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5246273320a6804",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b9d4fef60d9e10c0",
+  "origen": "meta-web"
 }

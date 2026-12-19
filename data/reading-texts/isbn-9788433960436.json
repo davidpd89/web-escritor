@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tor. La montaña maldita: 734 (Compactos) de Carles Porta encaja con quien quiere misterio con base en biografías y memorias y ensayo, en 368 páginas. No encaja con quien busca narrativa juvenil ligera, porque el libro se presenta como libro de bolsillo de Editorial Anagrama centrado en misterio.",
+      "texto": "Encaja con lectores adultos interesados en crímenes reales y en la historia de una montaña del Pirineo. Sus 368 páginas piden una lectura seguida; quien busque una novela inventada encontrará aquí un caso presentado como real.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
-        "editorial",
-        "formato_edicion",
+        "afines_catalogo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda como libro de bolsillo de Editorial Anagrama, con 368 páginas que ocupan poco en mochila. Ese formato permite subrayar y volver atrás durante la lectura sin depender de batería.",
+      "texto": "Solo consta en tapa blanda, en edición de bolsillo de Editorial Anagrama. Con 368 páginas, ese formato resulta manejable para llevarlo fuera de casa y para leerlo en trayectos largos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Tor, del mismo Carles Porta, porque ambos giran en torno a esa montaña y a tres muertes. Frente a Tor: El fuego que no se apaga, también de Carles Porta, este volumen se presenta como edición de bolsillo de 368 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "edicion",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388137006",
+        "isbn-9788418897757"
       ]
     }
   ],

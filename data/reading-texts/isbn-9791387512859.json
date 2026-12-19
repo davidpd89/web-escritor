@@ -1,40 +1,43 @@
 {
   "id": "isbn-9791387512859",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el romance de Elísabet Benavent y quiere leer las dos partes de la bilogía en un solo volumen. Quien busque una novela corta o un libro independiente encontrará aquí una lectura larga y en serie.",
+      "texto": "Encaja con lectores de romance de Elísabet Benavent que quieran tener reunida una bilogía en un solo tomo de tapa dura. Sus 1048 páginas piden tiempo y gusto por las historias largas leídas sin cambiar de volumen. No encaja con quien prefiera libros cortos, tomos ligeros para llevar encima o lecturas que se terminen en pocos días.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 1048 páginas que reúnen la bilogía completa. Ese formato aguanta la relectura y el regalo, aunque pesa más que un volumen suelto para llevar cada día.",
+      "texto": "Solo consta en tapa dura, formato que ayuda a sostener y proteger un conjunto de 1048 páginas pensado para leerse en casa. La cubierta rígida resiste mejor el uso continuado y el guardado en la estantería que una flexible. No es la opción más cómoda para transportar a diario por su grosor.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos), también de Elísabet Benavent, este ómnibus reúne dos libros en uno. Comparten autora y romance, pero aquí la lectura es más larga y abarca la bilogía completa.",
+      "texto": "Se compara con Una niña buena, también de Elísabet Benavent y clasificada como romance, para quien siga a la autora en ese terreno. La diferencia está en el planteamiento editorial: Omnibus bilogia sofia reúne una bilogía en 1048 páginas, mientras que el otro título se presenta como un volumen único. Quien quiera continuidad larga encontrará aquí el conjunto reunido.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788466394758"
+        "isbn-9788491296898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77c21ee7d469a104",
+  "fuente_hash": "4f665561ba47bd55",
   "origen": "meta-web"
 }

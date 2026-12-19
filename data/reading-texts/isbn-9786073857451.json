@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9786073857451",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de Andrea Chapela que aceptan una novela de 320 páginas. Quien busque una lectura muy breve o infantil queda fuera de este título.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, en la edición de Penguin Random House Grupo Editorial. Las 320 páginas piden lectura en papel, sin opción de llevarlo en el móvil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andrea Chapela también aparece en Rocambolesca 04 (Revista Rocambolesca), junto a muchos otros nombres. Frente a 1984, de George Orwell, este libro lleva la firma de una autora actual del catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798314518724",
+        "isbn-9788445021248"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "0ff04368157bd8d1",
+  "origen": "meta-web"
+}

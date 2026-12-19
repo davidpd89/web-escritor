@@ -4,23 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en recuperar la concentración, comprender sus hábitos de lectura o mejorar la retención de lo leído. Su planteamiento divulgativo y práctico se aleja del estudio académico especializado sobre el funcionamiento cerebral.",
+      "texto": "Está orientado a personas interesadas en recuperar el hábito lector, mejorar su concentración o comprender la relación entre lectura y bienestar. Su combinación de reflexión y consejos prácticos se distancia de las preferencias de quienes buscan ficción o un manual académico especializado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la relación entre la lectura, la atención y el bienestar cognitivo en una sociedad marcada por las distracciones digitales. Susana Vallejo combina explicaciones divulgativas con orientaciones para recuperar la costumbre de leer y aborda cuestiones relacionadas con el descanso, la memoria y los soportes de lectura.",
+      "texto": "La revolución de la lectura examina los efectos del hábito lector sobre la atención, la memoria, el descanso y el pensamiento crítico. Desde una perspectiva divulgativa, también aborda las dificultades para retener lo leído, las diferencias entre papel y pantalla y la recuperación de la concentración frente a los estímulos digitales.",
       "evidencias": [
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 192 páginas y facilita el subrayado de conceptos y consejos. Kindle permite consultar el contenido desde un dispositivo electrónico, mientras que el audiolibro ofrece la posibilidad de escuchar las explicaciones durante desplazamientos o actividades cotidianas.",
+      "texto": "La tapa blanda de 192 páginas facilita la lectura con anotaciones y el repaso de los consejos prácticos. Kindle permite adaptar la presentación del texto a las preferencias del lector. El audiolibro ofrece una alternativa para conocer sus reflexiones sobre los hábitos lectores mientras se realizan otras actividades.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -29,11 +29,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Madre de dragones (Biblioteca No Ficción), también de Susana Vallejo. Ambos títulos pertenecen al ámbito de la no ficción, aunque La revolución de la lectura (Tendencias) presenta un enfoque expresamente centrado en los hábitos lectores y sus efectos cognitivos.",
+      "texto": "Madre de dragones (Biblioteca No Ficción) comparte con La revolución de la lectura la autoría de Susana Vallejo y su pertenencia al ámbito de la no ficción. La revolución de la lectura presenta un enfoque específicamente divulgativo sobre los hábitos lectores, la concentración y las capacidades cognitivas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
+        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -43,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f034acffe32ef496",
+  "fuente_hash": "569488ca729acd31",
   "origen": "chatgpt-web"
 }

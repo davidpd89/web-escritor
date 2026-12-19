@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una libreta anotador de 108 páginas para uso diario. Tehuelche. aónikenk: Libreta. Anotador (MISCELANEAS), de Varios autores, es papelería, no lectura de Arte y diseño; quien busque novela no encaja.",
+      "texto": "Encaja con quien busca una libreta anotador con motivo tehuelche, en 108 páginas para escribir a mano. No encaja con quien quiera leer un texto sobre arte y diseño en vez de usarla.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 108 páginas, formato resistente para bolso, escritorio y regalo. La tapa dura protege mejor las hojas en uso continuado que una tapa blanda. No figura en otros formatos según formatos disponibles.",
+      "texto": "En tapa dura, de La Marca Editora, la libreta anotador de 108 páginas se apoya mejor para escribir fuera de una mesa, en el regazo o de pie. La cubierta rígida también protege las hojas en la mochila y mantiene la forma si se usa a diario para notas sueltas. Es el formato disponible, sin tapa blanda más flexible ni versión digital para anotar en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con All Black Cuaderno (LIBRETAS ARTÖSTICAS) por ser también un cuaderno para usar. Se diferencia de Mi diario de lecturas: Un rincón para rememorar tus historias favoritas, orientado a registrar lecturas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789879871119",
+        "isbn-9788402431530"
       ]
     }
   ],

@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de misterio en castellano que siguen a Mario Valdivia y quieren una novela de extensión media. El canal del ministro tiene 256 páginas y entra en Misterio y thriller, por lo que no encaja con quien busca poesía o manual técnico.",
+      "texto": "Encaja con lectores adultos de misterio que buscan una novela de Mario Valdivia de extensión media. No encaja con quien busca lectura infantil o juvenil, porque tiene 256 páginas y se clasifica en misterio.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. En tapa blanda sus 256 páginas se prestan a lectura seguida y préstamo; en Kindle se lleva completo en el móvil y permite buscar nombres y pistas.",
+      "texto": "El canal del ministro, de Mario Valdivia, consta en tapa blanda y Kindle, con 256 páginas de misterio en Editorial Kairós. La tapa blanda conviene para leer en casa, marcar páginas y prestar el ejemplar. El Kindle conviene para llevarlo en el móvil o en un lector digital, leer en transporte y evitar el peso del volumen en desplazamientos.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Muerte de un peluquero, de Mario Valdivia, ambos encuadrados en misterio, aunque son títulos distintos. Frente a Nada más que mercados y leyes: La pobreza de un liberalismo extremo, de Mario Valdivia, coincide la autoría de Mario Valdivia, pero aquel se sitúa fuera del misterio y este es El canal del ministro con 256 páginas.",
+      "texto": "Se compara con Muerte de un peluquero, también de Mario Valdivia, por compartir autoría. Se diferencia de Nada más que mercados y leyes: La pobreza de un liberalismo extremo, del mismo autor, porque aquel título anuncia mercados y leyes.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9789568992743",
@@ -38,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ee55ab8523b702f",
+  "fuente_hash": "59fe30729edbf09c",
   "origen": "meta-web"
 }

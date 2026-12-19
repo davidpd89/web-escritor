@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de infantil que siguen La Biblioteca Rosa y la serie Stitch, con aventuras y ciencia ficción. Con 128 páginas, no encaja con quien busca novela juvenil larga o sin personajes de franquicia.",
+      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras protagonizadas por Stitch y las situaciones relacionadas con la clonación. Su combinación de aventuras y ciencia ficción responde a gustos distintos de los de quienes buscan historias infantiles centradas en situaciones cotidianas y realistas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como lectura de aventuras por capítulos cortos, el octavo de Stitch con el subtítulo Entre clones anda el juego. La tapa dura de Hachette resiste el uso repetido y permite abrirlo plano para leer acompañado.",
+      "texto": "El libro está planteado como una lectura de aventuras infantiles que puede realizarse de forma autónoma o compartida con un adulto. Sus 128 páginas permiten repartir la historia en varias sesiones, y la presencia de clones anunciada en el título ofrece un punto de partida para comentar la aventura durante la lectura.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura protege las 128 páginas durante las lecturas repetidas y facilita conservar el volumen en una biblioteca infantil. Esta encuadernación también resulta práctica cuando el ejemplar pasa por las manos de distintos miembros de la familia.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Morder el polvo (Books4pocket narrativa), aunque aquel es narrativa para otro público y este es infantil de aventuras. Con 4 cobayas mutantes. La bestia de las profundidades: (4 guinea pigs. The beast of the deep - Spanish Edition) (HARPERKIDS) coincide en ciencia ficción y formato infantil, con protagonistas y universo distintos.",
+      "texto": "Puede compararse con Antoine y su aventura en el tiempo: Libro 1 por la combinación de aventuras y elementos de ciencia ficción. La diferencia temática está en el recurso fantástico anunciado por cada título: los clones en la historia de Stitch y las aventuras temporales en la obra de David Rubio de Mingo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388001437",
-        "isbn-9788418279614"
+        "isbn-9788409806065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cd758ee4e8ba199",
-  "origen": "meta-web"
+  "fuente_hash": "6df815834f578649",
+  "origen": "chatgpt-web"
 }

@@ -3,23 +3,31 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores juveniles interesados en aventuras fantásticas que incorporan la magia y la figura del aprendiz. Sus 416 páginas ofrecen una lectura extensa, alejada de las preferencias de quienes buscan relatos breves o historias estrictamente realistas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda y en Kindle. La tapa blanda de Roca Infantil de 416 páginas aguanta mejor el uso intensivo y queda bien como regalo de inicio de saga. El Kindle permite llevar las 416 páginas en el móvil y retomar la lectura entre clases.",
+      "texto": "La tapa blanda contiene 416 páginas en castellano y ofrece un ejemplar físico para conservar en la biblioteca personal. En Kindle, la extensión del libro no supone peso adicional durante los desplazamientos y el lector puede adaptar el tamaño de letra a sus preferencias.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los hijos de Titán: TETRALOGÍA DE TITÁN II, de Carlos Rubio Palao, comparte autor y universo fantástico, pero es segunda entrega de otra tetralogía y no inicio como Acero y magia 1. Los niños elegidos: TETRALOGÍA DE TITÁN I, de Carlos Rubio Palao, también del mismo autor, arranca otra serie con protagonistas elegidos, lo que cambia el punto de entrada respecto a El aprendiz de Argéntea.",
+      "texto": "Los niños elegidos: TETRALOGÍA DE TITÁN I y Los hijos de Titán: TETRALOGÍA DE TITÁN II permiten explorar otras obras de Carlos Rubio Palao. Ambos títulos identifican entregas de una misma tetralogía, mientras que Acero y magia 1 - El aprendiz de Argéntea presenta una denominación diferente y anuncia un planteamiento fantástico centrado en un aprendiz.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788412639063",
@@ -29,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24c1f43e5dca6ac1",
-  "origen": "meta-web"
+  "fuente_hash": "aaa4520db704cdcc",
+  "origen": "chatgpt-web"
 }

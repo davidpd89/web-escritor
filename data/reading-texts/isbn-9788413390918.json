@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto breve de religión y espiritualidad de Adrien Candiard, con 112 páginas editado por Encuentro. No encaja con quien busca novela larga, porque la obra se incluye en religión y espiritualidad y se centra en Pablo a Filemón.",
+      "texto": "Encaja con quien busca religión y espiritualidad en un texto breve de 112 páginas de Adrien Candiard. El título anuncia un recorrido de Pablo a Filemón, así que no encaja con quien busca una introducción sin referencias bíblicas.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda ofrece 112 páginas que se subrayan y se llevan en mano, en edición de Encuentro. Solo figura Tapa blanda, sin edición en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Solo consta en tapa blanda, en la edición de Ediciones Encuentro de 2022-01-14, con 112 páginas en castellano. Es un volumen breve de religión y espiritualidad de Adrien Candiard, fácil de llevar en papel y leer en ratos cortos. Quien prefiera Kindle o audiolibro no los tiene entre los formatos disponibles de esta ficha.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esperanza para náufragos: Manual de usuarios para el siglo XXI (Bolsillo) también es de Adrien Candiard y aborda la vida cristiana desde la esperanza, mientras el libro base se centra en Pablo a Filemón. Fanatismo: Cuando la religión enferma (Bolsillo) comparte autor y ámbito religioso, pero trata el fanatismo frente al enfoque sobre libertad cristiana del título de Encuentro.",
+      "texto": "Se compara con Fanatismo: Cuando la religión enferma (Bolsillo), también de Adrien Candiard, por compartir autor y materia religiosa. Se diferencia en el enfoque que anuncian los títulos: la libertad cristiana frente al fanatismo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788432169373",
         "isbn-9788432165306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f8f78bb7708cbbe",
+  "fuente_hash": "d85c29827a8eb701",
   "origen": "meta-web"
 }

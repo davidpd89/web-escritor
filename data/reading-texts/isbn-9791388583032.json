@@ -3,34 +3,38 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Seré tu espejo encaja con lectores interesados en la escritura biográfica y la literatura de memorias. Pertenece a un ámbito de lectura diferente del de quienes buscan aventuras ficticias o novelas centradas en resolver un misterio.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Seré tu espejo (LAS AFUERAS) solo consta en tapa blanda en los formatos disponibles, con 160 páginas editadas por Las afueras. Ese formato facilita lectura de una sentada y conservarlo en estantería, sin versión Kindle ni audiolibro aquí.",
+      "texto": "Seré tu espejo se presenta en tapa blanda y tiene 160 páginas. Su extensión permite distribuir la lectura en varias sesiones breves y llevar el ejemplar físico durante los desplazamientos.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede poner junto a \"Saben que lo sé todo\": Mi vida en \"Françafrique\" y a \" Las victimas del ángel exterminador. Los tres pertenecen a relatos de vida, pero Seré tu espejo (LAS AFUERAS), de Mercedes Halfon, con 160 páginas, se presenta como memoria breve editada por Las afueras, frente a testimonios vinculados a trayectoria política o a otro contexto.",
+      "texto": "Seré tu espejo comparte el ámbito de la literatura biográfica con 1 de 700. Mi historia. Mientras Rocío Ortega López presenta su obra desde una perspectiva expresamente autobiográfica en el título, Mercedes Halfon firma otro libro perteneciente al género de las biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780557238149",
-        "isbn-9782315023707"
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "789d32d80b5e8aa7",
-  "origen": "meta-web"
+  "fuente_hash": "5ef1ed73aeb31584",
+  "origen": "chatgpt-web"
 }

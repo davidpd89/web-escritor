@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "V de Vendetta (Edición deluxe) (Segunda Edición) de Alan Moore encaja con quien busca cómic y novela gráfica en formato de obra completa. Su edición en tapa dura con 288 páginas pide lectura atenta. Quien busque prosa sin imagen o una entrega breve no encontrará aquí ese formato.",
+      "texto": "Encaja con quien busca cómic y novela gráfica de Alan Moore en V de Vendetta (Edición deluxe) (Segunda Edición), un volumen de 288 páginas de ECC Ediciones. Es lectura gráfica adulta y extensa, para avanzar por sesiones. No encaja con quien busca una novela solo en texto, un álbum infantil breve o lectura ligera de bolsillo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura como tapa dura, en edición de ECC Ediciones con 288 páginas. Ese soporte sostiene mejor la relectura y el regalo y protege las páginas de gran tamaño. No hay en esta ficha alternativa en tapa blanda, Kindle o audiolibro.",
+      "texto": "Solo consta en tapa dura, en V de Vendetta (Edición deluxe) (Segunda Edición), de Alan Moore, con 288 páginas en edición de ECC Ediciones. Al ser cómic y novela gráfica, la tapa dura protege mejor un volumen grueso que se abre muchas veces, se presta o se guarda en estantería. No consta en Kindle, así que no es formato para leerlo en una pantalla pequeña ni para llevarlo sin peso. Conviene pensarlo como libro de casa y relectura, más que como lectura ligera de mochila diaria.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Archivos dc watchmen, de Alan Moore y Dave Gibbons, por compartir a Alan Moore. Se diferencia porque este es V de Vendetta (Edición deluxe) (Segunda Edición) y consta solo con Alan Moore como autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370132880",
+        "isbn-9791370582005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "265679353932bc6a",
+  "fuente_hash": "276d8c0680f15ff1",
   "origen": "meta-web"
 }

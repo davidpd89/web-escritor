@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788499502687",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el karma y la reencarnación desde la mirada de Swami Sivananda y Swami Vishnudevananda. No encaja con quien busque una novela ni un texto ajeno a la religión y la espiritualidad.",
+      "texto": "Encaja con lectores adultos que quieren entender el karma y la reencarnación desde el yoga. Quien busque una novela o una explicación científica de esos conceptos encontrará un enfoque espiritual y filosófico.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Explica el karma y la reencarnación, según el propio título, de la mano de Swami Sivananda y Swami Vishnudevananda. El planteamiento se sitúa entre la filosofía y la religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +21,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 142 páginas y el sello de Ediciones Librería Argentina. Esa extensión corta permite leerlo en pocas sesiones y volver a los pasajes sobre el karma y la reencarnación explicados por Swami Sivananda y Swami Vishnudevananda. Al ser un volumen de la serie 74 (YOGA), resulta manejable para tenerlo a mano durante la práctica o el estudio.",
+      "texto": "Con 142 páginas, la tapa blanda de Ediciones Librería Argentina se lee en pocas sesiones y se transporta sin que abulte, algo útil si se quiere repasar el karma y la reencarnación por partes. También permite subrayar las explicaciones de Swami Sivananda y Swami Vishnudevananda y volver a ellas como consulta, sin cargar con un volumen extenso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "\"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, comparte el interés por una tradición religiosa y su estudio guiado. Se diferencia porque se centra en Wesley, mientras este libro aborda el karma y la reencarnación desde Swami Sivananda y Swami Vishnudevananda.",
+      "texto": "Se acerca a Advaita-Vedanta: Blanco y en botella., de Antonio Plana, por compartir un interés espiritual de raíz oriental. También puede leerse junto a Aforismos para reflexionar y meditar: 109 (Fragmentos), de Raimon Panikkar, aunque este último se presenta como antología de anotaciones.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781955761604"
+        "isbn-9791399101379",
+        "isbn-9791387548278",
+        "isbn-9791388381522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53a3d4209d249aa4",
+  "fuente_hash": "75b45ef3e18bfbcc",
   "origen": "meta-web"
 }

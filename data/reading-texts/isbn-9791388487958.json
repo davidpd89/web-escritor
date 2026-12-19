@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics que buscan aventuras de ambientación histórica. El título lo identifica como el n.º 42, por lo que resulta menos apropiado para quienes prefieren comenzar una colección desde su primera entrega.",
+      "texto": "Kingdom 42 encaja con lectores de cómic interesados en las aventuras y la ficción histórica. La obra de Yashuisa Hara tiene 200 páginas y su título la identifica como el n.º 42. Resulta menos adecuada para quien busca una novela histórica escrita exclusivamente en prosa o una lectura independiente sin referencias a una numeración anterior.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 200 páginas de cómic en castellano. Su encuadernación flexible facilita la lectura fuera de casa y permite incorporar el ejemplar a una colección física de varios volúmenes.",
+      "texto": "Kingdom 42 se publica en tapa blanda, con 200 páginas en castellano. La edición de Editorial Ivrea ofrece un volumen físico que puede guardarse junto a otros títulos de la colección. La encuadernación flexible facilita transportarlo y consultar sus páginas sin el peso añadido de una cubierta rígida.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias",
-        "titulo"
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Kingdom 41, del mismo Yashuisa Hara, cuya numeración precede a la de Kingdom 42. También comparte el interés por las aventuras históricas con Héroe Fugitivo nº 17, de Yusei Matsui, aunque pertenece a una colección diferente.",
+      "texto": "Kingdom 42 tiene su comparación más directa en Kingdom 41, también de Yashuisa Hara. Ambos comparten autoría y numeración, aunque sus títulos identifican entregas diferentes de la misma serie. Otra referencia es El guerrero del antifaz: Edición 80º aniversario vol. 03, que comparte su vinculación con el cómic de aventuras, pero pertenece a una obra de Manuel Gago.",
       "evidencias": [
         "titulo",
         "autores",
@@ -33,12 +35,12 @@
       ],
       "enlaces": [
         "isbn-9791388450457",
-        "isbn-9791388103599"
+        "isbn-9791388074141"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dcf42c27796752d9",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

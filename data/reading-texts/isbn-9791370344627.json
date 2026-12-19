@@ -4,54 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores atraídos por máquinas y vehículos, que prefieren libros breves para manipular. Máquinas ¡a toda marcha! (Mi estuche de libros) tiene 12 páginas en libro de cartón y está incluido en infantil y relatos, por lo que no encaja con quien busque capítulos largos.",
+      "texto": "Encaja con público infantil interesado en las máquinas y en formatos compactos presentados en estuche. No es la opción indicada para lectores que busquen novelas largas o desarrollos complejos, dado su planteamiento de 12 páginas de Equipo Susaeta.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como estuche de libros para abrir, nombrar y guardar. El formato de libro de cartón de 12 páginas permite llevarlo como conjunto y repasarlo en ratos cortos con acompañamiento adulto.",
+      "texto": "Se concibe como un libro de cartón integrado en un estuche para manejarlo y guardarlo con facilidad en sesiones breves. Editado por Susaeta Ediciones en castellano, reúne 12 páginas orientadas al juego y al relato breve.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Máquinas ¡a toda marcha! (Mi estuche de libros), de Equipo Susaeta, solo está en tapa dura como libro de cartón de Susaeta Ediciones. Las 12 páginas en castellano del estuche están pensadas para abrir, nombrar máquinas y volver a guardar. La tapa dura mantiene la forma del conjunto en casa y en desplazamientos cortos.",
+      "texto": "La tapa dura en libro de cartón ofrece resistencia ante el manejo diario y resulta práctica para regalar o llevar en estuche. Solo figura disponible en ese formato físico, sin alternativas en lectura digital ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
         "edicion",
-        "idioma"
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Tesoros de princesas (Mi estuche de libros), de Equipo Susaeta, comparte colección Mi estuche de libros y autoría de Equipo Susaeta, cambia máquinas por princesas. Frente a Construye un robot (Construye en 3D), de Equipo Susaeta, ambos son de Equipo Susaeta en libro de cartón, pero uno es estuche y otro construcción en 3D.",
+      "texto": "Comparte autoría de Equipo Susaeta con Animales de la granja, aunque desplaza el foco desde el entorno rural hacia las máquinas. Respecto a Construye una excavadora (Construye en 3D), mantiene el interés mecánico pero cambia la propuesta de estuche por el montaje en 3D.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370344610",
-        "isbn-9791370344641"
+        "isbn-9791370342357",
+        "isbn-9791370344658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d013641c1f9d4619",
-  "origen": "meta-web"
+  "fuente_hash": "97c7aaad6a4d6e05",
+  "origen": "gemini-web"
 }

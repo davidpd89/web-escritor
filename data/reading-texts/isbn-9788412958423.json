@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ojo inscrito se dirige a lectores que buscan ficción donde coinciden el terror, el misterio y la fantasía. Sus 364 páginas corresponden a una novela de extensión media; por su combinación de géneros, se aleja de las lecturas centradas exclusivamente en el realismo cotidiano.",
+      "texto": "Encaja con lectores juveniles de terror y misterio que aceptan una novela de 364 páginas de Lola Llatas. La presentación editorial lo relaciona también con fantasía y misterio, además de terror. Quien evite pasar miedo o busque una lectura breve para empezar encontrará una extensión considerable.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ojo inscrito está editado en tapa blanda por Numak Ediciones, con 364 páginas en castellano. Es una opción física para leer, guardar o prestar, con una encuadernación flexible que facilita llevar el ejemplar en una bolsa durante los desplazamientos.",
+      "texto": "Solo consta en tapa blanda, en la edición de Numak Ediciones. Con 364 páginas, ese formato facilita llevar El ojo inscrito en la mochila y leerlo en trayectos sin el peso de una tapa dura. Si se va a prestar mucho, conviene cuidar la cubierta.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El jardín de los balones perdidos: 122 (Ala Delta - Serie azul), también de Lola Llatas. Se diferencia en el enfoque de terror y misterio de El ojo inscrito frente al título afín.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414072738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ced740926a07284",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f66ee766c01bb301",
+  "origen": "meta-web"
 }

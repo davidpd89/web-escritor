@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan Cómo ríen las sirenas: 113 (Ala Delta - Serie azul) de David Fernández Sifres, con faro misterioso, pescadero y una chica pálida que contempla el mar, y que tratan el duelo. No encaja con quien evite historias con secuestro y cuchillo afilado o prefiera fantasía sin trasfondo emocional, porque aquí el misterio gira en torno al duelo.",
+      "texto": "Encaja con lectores infantiles que busquen una historia de misterio con un faro, un secuestro y el duelo como eje temático. Quienes prefieran relatos realistas sin elementos fantásticos vinculados al mar o lecturas dirigidas a adultos encontrarán otro planteamiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, edición Tapa blanda · Editorial Luis Vives (edelvives) con 172 páginas. Cómo ríen las sirenas: 113 (Ala Delta - Serie azul) de David Fernández Sifres es manejable para mochila escolar, lectura en clase y préstamo entre compañeros. Al ser de la serie Ala Delta, la tapa blanda resiste el uso diario y deja espacio para marcar el tramo del faro y la investigación de Miguel y Mercedes.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion",
-        "editorial",
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 172 páginas de Editorial Luis Vives resultan ligeras para que un lector joven las sostenga y termine sin fatiga. La edición en castellano en formato impreso encaja bien como entrega de biblioteca escolar o regalo sencillo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y trama con Cómo ríen las sirenas [Mundo Abierto]: 3 (Plan Lector Mundo Abierto - Ala Delta), de David Fernández Sifres, que es la misma historia adaptada al plan lector. La diferencia está en la colección: la edición 113 de Ala Delta - Serie azul corresponde a la edición estándar de 172 páginas.",
+      "texto": "Con Cómo ríen las sirenas [Mundo Abierto]: 3 (Plan Lector Mundo Abierto - Ala Delta), de David Fernández Sifres, comparte la misma historia y autoría, pero cambia de colección y planteamiento editorial. Frente a Abre el misterio 1 - El robo de las croquetas, de Carlos G. Gurpegui, mantiene el gancho del enigma infantil aunque apuesta por un tono menos centrado en el duelo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788414074046"
+        "isbn-9788414074046",
+        "isbn-9788427256644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "865e048a68bf7d6d",
-  "origen": "meta-web"
+  "fuente_hash": "f67079af77898ce5",
+  "origen": "gemini-web"
 }

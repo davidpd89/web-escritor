@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cáliz del 39, de Leo García, encaja con quien busca una historia breve de intriga y búsqueda en castellano, con 124 páginas. No encaja con quien busca ensayo o espiritualidad, porque su planteamiento es narrativo de tensión.",
+      "texto": "Encaja con quien busque misterio en una extensión contenida de 124 páginas, para leer en pocas sesiones. El cáliz del 39, de Leo García, es una edición de 2013. No encaja con quien prefiera una novela larga, un thriller extenso o un género sin suspense.",
       "evidencias": [
+        "categorias",
+        "numero_paginas",
         "titulo",
         "autores",
-        "idioma",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y consta de 124 páginas, por lo que se lee en pocas sentadas y se guarda fácil. Ese formato de El cáliz del 39 sirve para lectura lineal sin necesidad de dispositivos.",
+      "texto": "La única opción es la tapa blanda, ligera para un libro de 124 páginas que se lleva encima sin dificultad. El papel facilita leerlo en trayectos cortos y prestarlo al terminar. No hay formato digital entre los disponibles para quien lea en el móvil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, como otra novela del catálogo. El cáliz del 39 se diferencia por su título centrado en un cáliz y por sus 124 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388058615"
       ]
     }
   ],

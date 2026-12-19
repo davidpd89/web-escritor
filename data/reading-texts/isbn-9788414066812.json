@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con bebés y primeros lectores que necesitan libros de 16 páginas para tocar, nombrar y repetir rutinas de higiene. No encaja con quien busca trama con diálogos o capítulos, porque ¡Qué limpito, mi bebé! de Lucie Brunellière es un cartón de Editorial Luis Vives para manos muy pequeñas.",
+      "texto": "Encaja con público infantil al que se le lee o que manipula un libro de cartón de solo 16 páginas, como ¡Qué limpito, mi bebé!, de Lucie Brunellière. La edición de Editorial Luis Vives se abre y se cierra en poco tiempo, sin capítulos que seguir. Quien busque un cuento largo, una historia con desarrollo o un libro para leer en solitario durante un rato encontrará aquí un formato mucho más breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
+        "edicion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón de tapa dura que se abre a dos manos, señalando partes del cuerpo y acciones de limpieza. Sus 16 páginas invitan a imitar gestos y a pasar página con autonomía, sin necesidad de leer texto seguido.",
+      "texto": "Se usa como libro de cartón de 16 páginas, pensado para pasar páginas y mirarlas en sesiones cortas. El formato permite sostenerlo y volver a abrirlo sin seguir un orden de capítulos.",
       "evidencias": [
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, en libro de cartón de Editorial Luis Vives. El cartón grueso resiste mordiscos y caídas y se limpia fácil, lo que ayuda en la rutina del baño y en el bolso del parque.",
+      "texto": "Está en tapa dura y como libro de cartón, una combinación adecuada para manipular sus 16 páginas con frecuencia. No consta otra opción entre los formatos disponibles para leerlo en pantalla o escucharlo.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, este es cartón de Lucie Brunellière sobre rutina cotidiana y aquel compendio de hechos con más texto. Con 1.100 preguntas, respuestas y curiosidades coincide en intención informativa, pero aquel es repertorio de preguntas y este es álbum narrativo en libro de cartón.",
+      "texto": "Frente a 100 cuentos cortos, que reúne muchos relatos, ¡Qué limpito, mi bebé! se queda en 16 páginas de cartón. También se diferencia de 100 juegos divertidos - el fútbol, centrado en juegos, porque aquí el soporte breve marca el uso.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "edicion",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370342135",
-        "isbn-9788427218062"
+        "isbn-9791370343132",
+        "isbn-9789403239484"
       ]
     }
   ],

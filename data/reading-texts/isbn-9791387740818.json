@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen el cómic autobiográfico y la memoria familiar, y que quieren la obra de Alison Bechdel en una edición cuidada. Quien busque una novela en prosa o una lectura infantil encontrará aquí un relato gráfico de 248 páginas centrado en la historia de una familia.",
+      "texto": "Encaja con lectores adultos de memorias en cómic centradas en la familia, en la línea autobiográfica de Alison Bechdel. Sus 248 páginas y su presentación como edición coleccionista apuntan a quien quiere conservar el tomo o regalarlo, más que a quien busca una lectura rápida para prestar sin cuidado. No encaja con quien prefiere una novela solo en texto ni con un lector infantil que espere una historia de aventuras.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición coleccionista en tapa dura protege las 248 páginas y se presta a la relectura y al regalo. El formato grande de Reservoir Books permite apreciar el dibujo y el texto sin forzar la vista.",
+      "texto": "Es una edición coleccionista en tapa dura de Reservoir Books, con 248 páginas. La cubierta rígida protege mejor el volumen en la estantería y durante relecturas o préstamos, y refuerza su uso como regalo para quien ya conoce a Alison Bechdel. Frente a una tapa blanda, ocupa y pesa más en la bolsa, así que su ventaja está en conservarlo, no en transportarlo a diario.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Eres mi madre?: Un drama comico / A Comic Drama (Reservoir Gráfica) comparte autora y forma gráfica con Fun home (edición coleccionista): Una familia tragicómica (Reservoir Gráfica), aunque centra el relato en la relación madre-hija. El secreto de la fuerza sobrehumana (Reservoir Gráfica) también es de Alison Bechdel, pero gira en torno a su propia búsqueda personal más que a la historia de su familia.",
+      "texto": "¿Eres mi madre?: Un drama comico / A Comic Drama comparte autoría y mirada autobiográfica sobre la familia. Fun home (edición coleccionista): Una familia tragicómica se distingue por presentarse en edición coleccionista y en tapa dura.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788418052125",
         "isbn-9788418897481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fc3b253680e7345",
+  "fuente_hash": "06e483fdae765e51",
   "origen": "meta-web"
 }

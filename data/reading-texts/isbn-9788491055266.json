@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan de la literatura clásica de temática romántica y disponen de tiempo para abordar una novela extensa. Sus 600 páginas encajan menos con quienes buscan una lectura breve o prefieren el romance de publicación contemporánea.",
+      "texto": "encaja con quien busca romance y clásicos de Charlotte Brontë en una edición especial conmemorativa de 600 páginas. tiene sentido para quien ya quiere Jane Eyre y valora tenerlo en una edición señalada como conmemorativa. no encaja con quien quiere una lectura breve, una edición sencilla de bolsillo o leerlo en pantalla.",
       "evidencias": [
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial conmemorativa de Penguin Clásicos apareció el 18 de noviembre de 2021. Reúne la novela de Charlotte Brontë en castellano, con 600 páginas y encuadernación en tapa dura, características relevantes para distinguirla de otras presentaciones de la misma obra.",
+      "texto": "se distingue porque el título la presenta como edición especial conmemorativa dentro de Ediciones Conmemorativas. consta en tapa dura y con 600 páginas, datos que la separan de una edición corriente.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "sinopsis_editorial",
-        "autores",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un volumen de 600 páginas frente al desgaste de las sucesivas lecturas y facilita su conservación en una biblioteca personal. Por su extensión y encuadernación, resulta más manejable para leer en casa que para llevarlo habitualmente durante los desplazamientos.",
+      "texto": "consta solo en tapa dura, con 600 páginas y presentación de edición especial conmemorativa. ese formato encaja con conservarla, exponerla en la estantería o regalarla, y protege mejor un lomo grueso. no es la opción más cómoda para llevarla a diario en el bolsillo o leer de pie en trayectos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "se relaciona con El profesor (Clásicos románticos), de Charlotte Brontë, por la misma autora. frente a Jane Eyre: 13 (Club Victoria), esta se anuncia como edición especial conmemorativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370310493",
+        "isbn-9791399083491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "23c390791c61d171",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

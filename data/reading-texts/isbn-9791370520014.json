@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siete Shakespeares núm. 01: 1 de Harold Sakuishi encaja con lectores de cómic y novela gráfica interesados en novela histórica y en el inicio de una serie. No encaja con quien quiere una entrega suelta, porque el título lo identifica como el n.º 01.",
+      "texto": "Encaja con público juvenil que lee cómic extenso, porque este tomo tiene 520 páginas. El título lo identifica como núm. 01, así que sirve para empezar, pero no para una lectura corta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 520 páginas hacen un tomo grueso que pesa en mano y ocupa sitio en estantería. Solo aparece como tapa blanda para la edición de Devir.",
+      "texto": "La tapa blanda aligera Siete Shakespeares núm. 01: 1, un volumen de cómic de 520 páginas que se lee por sesiones y se apoya mejor sobre la mesa que en la mano durante mucho rato. Es el único formato disponible, pensado para el papel y para seguir la serie tomo a tomo. Su extensión pide pausas, aunque el formato blando reduce el peso frente a una edición rígida.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación clara es con Siete Shakespeares Núm. 02: 2, de Harold Sakuishi, porque continúa la serie. También se acerca a BECK (edición kanzenban) 17 (Shônen) por compartir autor, aunque ese título anuncia otro tomo y otra serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370520410",
+        "isbn-9788410305922"
       ]
     }
   ],

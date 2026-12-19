@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788410212008",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores adultos de poesía que busquen un libro breve, de 102 páginas, de Emma Cadenas. Quien prefiera una novela con trama seguida encontrará poemas, no capítulos narrativos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Muñeca Rota, de Emma Cadenas, consta en tapa blanda, con 102 páginas fáciles de llevar y de abrir por cualquier poema para releerlo sin seguir un orden cerrado. Su brevedad lo hace manejable en una bolsa pequeña y permite subrayar versos o marcar páginas para volver a ellos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, anuncia una cifra cerrada de poemas en el título. (B)andadas, de David Rejas Plazas, comparte el terreno poético con otra autoría y otro título.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "48f72ce1e1d657c2",
+  "origen": "meta-web"
+}

@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el pensamiento comunista, la economía y los fundamentos filosóficos de las posiciones políticas. Su planteamiento se aleja de quienes buscan un manual práctico de economía doméstica o gestión empresarial.",
+      "texto": "Interesa a lectores de ensayo centrados en economía y política que busquen un texto de 384 páginas en español. Quien prefiera ficción o un acercamiento ajeno al debate ideológico encontrará poco terreno común. La publicación de Booket llegó el 2025-03-19.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición actualizada incorpora un nuevo prólogo y se presenta en formato de bolsillo. Booket la publicó el 19 de marzo de 2025, en castellano, con 384 páginas y el ISBN 9788411003469.",
+      "texto": "Corresponde a Por qué soy comunista: Edición actualizada con nuevo prólogo (Ciencias Humanas y Sociales), de Alberto Garzón, en libro de bolsillo de Booket. Reúne 384 páginas e incorpora un prólogo nuevo respecto a planteamientos previos. La fecha editorial registrada es 2025-03-19.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "edicion",
-        "fecha_publicacion",
-        "idioma",
+        "editorial",
         "numero_paginas",
-        "isbn13"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo permite transportar las 384 páginas en un volumen pensado para la lectura fuera de casa. Su encuadernación también facilita una lectura de estudio con subrayados y anotaciones personales.",
+      "texto": "Solo consta en tapa blanda, en edición de bolsillo de 384 páginas a cargo de Booket. Facilita el subrayado, el transporte diario y la consulta de notas sin el peso de una tapa dura. No se listan versiones en Kindle ni en audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga con Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global, de Laleh Khalili y con Comunismo de la salud (GENERAL), de Beatrice Adler-Bolton, Artie Vierkant en el terreno económico y político. Mientras esos títulos abordan procesos globales o sanitarios específicos, Por qué soy comunista: Edición actualizada con nuevo prólogo (Ciencias Humanas y Sociales) centra el eje en la defensa explícita de su autor, Alberto Garzón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424647",
+        "isbn-9791387872762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aba73f72b1170540",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

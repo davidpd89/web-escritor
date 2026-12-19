@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia local a partir de El Palo y San Antón: Historia y entorno, de José Antonio Barberá Fernández. No encaja con quien espera ficción o relato breve; es un título incluido en historia.",
+      "texto": "José Antonio Barberá Fernández escribe historia y entorno en El Palo y San Antón: Historia y entorno, con 406 páginas. Encaja con quien busque historia local extensa; no encaja con quien prefiera una síntesis breve o ficción.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con 406 páginas, resulta manejable para consulta en mesa y para lectura continuada sin el peso de la tapa dura.",
+      "texto": "Tapa blanda es el único formato disponible para El Palo y San Antón: Historia y entorno, de José Antonio Barberá Fernández. Sus 406 páginas de historia se consultan mejor con el ejemplar apoyado, marcadores y tiempo para volver a pasajes concretos. No hay versión en pantalla para llevarlo con menos peso.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo también mira al pasado, pero desde una revista y con Antoni Guiral como autor. Frente a ese enfoque, El Palo y San Antón: Historia y entorno se centra en historia y entorno según su título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

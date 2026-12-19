@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro azul con mosca (Reservoir Narrativa) encaja con lectores que prefieren la narrativa contemporánea en forma de relatos. Sus 192 páginas ofrecen una alternativa a quienes desean leer ficción breve en lugar de dedicar varias jornadas a una novela extensa.",
+      "texto": "Pensado para quien disfruta de piezas breves y de la firma de Luis Mario en Reservoir Books, menos indicado para quienes exigen una trama continua de largo aliento. Sus 192 páginas en castellano permiten alternar lecturas en ratos sueltos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 192 páginas en un volumen manejable para alternar la lectura en casa con los desplazamientos. El soporte físico permite señalar los relatos que se quieran recuperar en futuras lecturas.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo se registra en Tapa blanda, formato ligero para sus 192 páginas y cómodo para llevar encima. No ofrece alternativas en tapa dura, Kindle ni audiolibro dentro de los datos catalogados.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte con Libro azul con mosca (Reservoir Narrativa) el formato de ficción breve. La obra de Patricia Bonet delimita su temática mediante el romance y la Navidad, mientras que la de Luis Mario se sitúa en el ámbito general de la narrativa contemporánea.",
+      "texto": "Comparte la forma breve con 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, aunque Libro azul con mosca procede de Reservoir Books y de Luis Mario. Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, se orienta a un público ajeno al planteamiento infantil.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9788427256774",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09b510ce901d0098",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d212a2c9a0fdc76e",
+  "origen": "gemini-web"
 }

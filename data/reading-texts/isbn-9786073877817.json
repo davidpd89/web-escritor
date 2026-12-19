@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El árbitro / The Referee, de Augusto Cruz, encaja con lectores de ensayo y de ocio y aficiones que siguen el fútbol desde el arbitraje. Son 232 páginas en tapa blanda, extensión contenida para una lectura entre partidos. Quien busque una novela histórica o un manual de entrenamiento no encuentra ese tema aquí.",
+      "texto": "Apunta a lectores adultos que buscan un ensayo breve sobre El árbitro / The Referee, firmado por Augusto Cruz. No es la opción indicada para quienes prefieren ficción larga o guías ilustradas de reglas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es tapa blanda de Penguin Random House Grupo Editorial, con 232 páginas. Ese formato facilita llevar El árbitro / The Referee al campo o en transporte. Entre los formatos disponibles solo figura la tapa blanda, por lo que no hay opción en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Solo se presenta en tapa blanda, editado por Penguin Random House Grupo Editorial en castellano, con 232 páginas. Es un formato ligero para lectura cotidiana, sin edición en pantalla ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Antimadridismo, de Carlos Agrasar Celemín: Antimadridismo, de Carlos Agrasar Celemín en su interés por el entorno futbolístico y la perspectiva de autor. Frente a Cuando nunca perdíamos (castellano), de Antoni Munné Caro: Cuando nunca perdíamos (castellano), de Antoni Munné Caro, cambia el enfoque hacia la figura del arbitraje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409916955",
+        "isbn-9788420407142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c5b80364f563f15",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

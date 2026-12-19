@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la práctica devocional y la espiritualidad. Por su naturaleza religiosa, responde a una finalidad distinta de la lectura de novelas de ficción o de manuales de formación técnica.",
+      "texto": "Resulta adecuada para lectores interesados en textos de espiritualidad y devoción con Devocionario (MISTICA), de Joanna Gray. No encaja con quienes buscan ficción narrativa o un enfoque ajeno a la práctica devocional, en un volumen de 384 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 384 páginas en castellano. La rigidez de las cubiertas protege el volumen durante el uso continuado y permite conservarlo como libro de consulta personal o entregarlo como regalo.",
+      "texto": "La tapa dura de Cinco Tintas ofrece una encuadernación firme para sus 384 páginas, útil para tener sobre una mesa o regalar. No ofrece alternativa en Kindle ni audiolibro para escuchar en desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el terreno devocional con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, aunque cambia la autoría y el planteamiento de tarjetas. Frente a 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, se separa del enfoque institucional para quedarse en lo devocional.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413686349",
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c60e8495af8d1952",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

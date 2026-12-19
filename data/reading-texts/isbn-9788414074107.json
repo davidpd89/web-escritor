@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ratón va a la montaña (Álbumes ilustrados), de Alice Melvin, William Snow y Elena Gallo Krahe, encaja con lectores infantiles que disfrutan de los álbumes ilustrados y de las aventuras. Con 34 páginas, se lee en poco tiempo y admite la lectura acompañada. No encaja con quien busca una novela larga de aventuras para leer en solitario.",
+      "texto": "Encaja con público infantil que lee álbumes ilustrados, como indica el título de Alice Melvin, William Snow, Elena Gallo Krahe. Sus 34 páginas no encajan con quien busque una novela infantil larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien un álbum ilustrado de 34 páginas y que aguanta la manipulación frecuente. La encuadernación rígida también lo hace cómodo para regalar. Quien busca llevarlo en el móvil o escucharlo no tiene aquí esa opción.",
+      "texto": "La tapa dura cuida un álbum ilustrado de 34 páginas de Alice Melvin, William Snow, Elena Gallo Krahe, pensado para mirar y releer. La cubierta rígida sostiene mejor el ejemplar cuando se lee en compañía y protege las esquinas en la estantería infantil. Al ser breve, el peso no estorba para llevarlo de una habitación a otra.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, Ratón va a la montaña (Álbumes ilustrados) comparte la aventura para lectores jóvenes, pero este es un álbum ilustrado de 34 páginas y aquel se presenta como el inicio de una serie. Frente a 4 cobayas mutantes. La bestia de las profundidades: (4 guinea pigs. The beast of the deep - Spanish Edition) (HARPERKIDS), de Artur Laperla, la diferencia está en el protagonista y en el formato, porque aquí el viaje lo hace un ratón.",
+      "texto": "Se puede comparar con 100 cuentos cortos, dirigido a público infantil y firmado por Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa. Frente a una recopilación para elegir cuento cada noche, Ratón va a la montaña (Álbumes ilustrados) es un álbum ilustrado de 34 páginas centrado en la montaña según su título. La elección cambia según se busque variedad o una sola historia breve.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788418279614",
-        "isbn-9791387972936"
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2ff1657bb44cddf",
+  "fuente_hash": "22deea20db528e1d",
   "origen": "meta-web"
 }

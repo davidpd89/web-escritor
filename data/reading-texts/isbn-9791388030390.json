@@ -4,35 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Hay una gotera en la madriguera (Miau) de Cristina Oleby una historia breve para lectores de infantil. No encaja con quien necesita una novela larga, porque consta de 32 páginas.",
+      "texto": "Es para público infantil que lee cuentos breves, con una gotera en una madriguera como punto de partida del título. Sus 32 páginas quedan cortas para quien ya lee novelas infantiles por capítulos.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Hay una gotera en la madriguera (Miau) consta en tapa dura y en Kindle, con 32 páginas de cuento infantil. En tapa dura aguanta mejor el uso repetido en casa, las manos pequeñas y el paso de un lector a otro; en Kindle se lleva en una pantalla fuera de casa si ya se lee en digital. Para regalar o para biblioteca infantil, la cubierta rígida protege más el álbum breve.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 32 páginas de Hay una gotera en la madriguera (Miau) quedan protegidas para manos pequeñas y lectura repetida. En Kindle, el mismo texto se lleva entero en el móvil para leer fuera de casa.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años plantea preguntas y respuestas para preescolares, mientras Hay una gotera en la madriguera (Miau) es un relato incluido en infantil. 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) es divulgación histórica, distinto en tema y enfoque respecto a este título de 32 páginas.",
+      "texto": "Se compara con ¡Socorro!, de Cristina Oleby, Lucía Serrano, por compartir a Cristina Oleby en la autoría. Hay una gotera en la madriguera (Miau) se diferencia por el problema doméstico que anuncia su título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788353755235",
-        "isbn-9788427218062"
+        "isbn-9791387614485"
       ]
     }
   ],

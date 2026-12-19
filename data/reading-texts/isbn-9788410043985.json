@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las historias de monstruos, experimentos científicos y aventuras narradas mediante imágenes. La apariencia inquietante de la criatura puede resultar incómoda para quienes prefieren relatos alejados del terror, aunque la historia también explora la sensibilidad que esconde su aspecto.",
+      "texto": "Encaja con lectores de público infantil y juvenil que busquen una novela gráfica de Mary Shelley con terror y ciencia ficción. Quien prefiera prosa extensa o evite criaturas de aspecto aterrador encontrará menos afinidad con Frankenstein (Novela gráfica): 1 (Obras maestras en novela gráfica).",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas en castellano y presenta la historia en forma de novela gráfica. Las cubiertas rígidas ofrecen protección durante las relecturas y facilitan su conservación en una biblioteca infantil.",
+      "texto": "Solo está disponible en tapa dura, con 160 páginas publicadas en castellano por Editorial Base. Ese formato resiste bien el paso por estantería y el regalo, aunque no ofrece edición digital para leer en el móvil ni audio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Frankenstein, de Mary Shelley, esta entrega comparte el universo del mito y se presenta en novela gráfica con 160 páginas. Con Black Paradox (Novela gráfica), de Junji Ito, coincide en el formato gráfico y en el terror, aunque parte de otra propuesta de Mary Shelley.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370310486",
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e2d6e275e027584",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

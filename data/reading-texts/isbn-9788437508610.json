@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca relatos breves en castellano y disfruta de la narrativa contemporánea concentrada. No es novela larga ni libro infantil. Gente minúscula de pie, de Noni Benegas, funciona para lectores que prefieren textos cortos.",
+      "texto": "Quien prefiera piezas breves de ficción encaja en Gente minúscula de pie (Tierra Firme), firmado por Noni Benegas. No resulta la elección más adecuada para quienes busquen una novela extensa o un tratado técnico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, edición de FCE de España, con 121 páginas. Ese tamaño cabe en un bolsillo y permite leer un cuento entre trayectos. La encuadernación en tapa blanda facilita abrirlo por cualquier relato.",
+      "texto": "Con 121 páginas en tapa blanda de FCE de España, es un volumen manejable para leer en trayectos o de una sentada. Al no contar con edición digital ni sonora, queda fuera de las preferencias de lectura en Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a 30 relatos de amor y 1 poema desesperado por el formato breve de piezas reunidas. Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), se aleja del enfoque humorístico infantil para situarse en la narrativa breve de Noni Benegas.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256774",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6443d20b277a5570",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

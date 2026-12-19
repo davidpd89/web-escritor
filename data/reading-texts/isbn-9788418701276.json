@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Furias desatadas: 75 (Ficción), de Richard Morgan, encaja con lectores interesados en la fantasía y la ciencia ficción de larga extensión. Sus 816 páginas lo alejan de quienes buscan una lectura breve o prefieren obras que puedan terminarse en pocas sesiones.",
+      "texto": "Encaja con quien busca ciencia ficción extensa de Richard Morgan y acepta dedicar tiempo a un libro de 816 páginas. La edición de Ediciones Gigamesh de 2022 pide lectura continuada, no ratos muy sueltos. No encaja con quien quiere terminar una novela en pocos días.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Furias desatadas: 75 (Ficción) está disponible en tapa dura, con 816 páginas en castellano publicadas por Ediciones Gigamesh. Es una edición física de considerable extensión, pensada para conservar en una estantería y consultar o releer sin depender de un dispositivo electrónico.",
+      "texto": "Solo está en Tapa dura, en la edición de Ediciones Gigamesh, una encuadernación resistente para 816 páginas y para releerlo. A cambio, es un volumen para leer en casa o llevar con mochila, no para el bolsillo. Quien lea en desplazamientos notará el peso frente a opciones más ligeras.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 1984, de George Orwell, dentro de la ciencia ficción. Se diferencia porque Furias desatadas: 75 (Ficción) es de Richard Morgan, salió en Ediciones Gigamesh en 2022 y tiene 816 páginas. Quien busque una lectura mucho más breve tendrá que contar con esa extensión antes de elegirlo.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0eb66bcccfc05d5d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a94f3b7cab56af0a",
+  "origen": "meta-web"
 }

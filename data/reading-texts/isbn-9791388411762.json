@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien busca novela histórica breve en castellano de Leonardo Amezcua Ornelas, con 122 páginas. No encaja con quien quiere una novela extensa o evita el marco histórico como contexto central.",
+      "texto": "El reino de Dios en la tierra encaja con lectores que buscan ficción histórica de extensión reducida. Sus 122 páginas se ajustan menos a quienes prefieren grandes sagas históricas o estudios documentales sobre acontecimientos del pasado.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 122 páginas pesan poco y se terminan en pocas sentadas; es la edición de Editorial Adarve. En Kindle se lleva entero en el móvil para consultas rápidas y ocupa menos sitio.",
+      "texto": "La tapa blanda permite disponer de las 122 páginas en un volumen físico breve, tanto para lectura personal como para regalo. La edición Kindle facilita la lectura durante los desplazamientos desde un dispositivo compatible y permite ajustar el tamaño de la letra.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El reino de Dios en la tierra comparte el interés por la ficción histórica con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo). La diferencia reside en el medio narrativo: Leonardo Amezcua Ornelas firma una novela, mientras que Xavier Dorison y Thimothee Montaigne presentan su historia en forma de cómic.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "843728dcc2384e00",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

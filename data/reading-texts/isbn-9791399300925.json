@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer el relato en primera persona de San Agustin sobre su vida y su búsqueda espiritual, en una edición de 576 páginas. Quien busque una novela breve o una introducción ligera a la filosofía encontrará aquí un texto extenso y exigente.",
+      "texto": "Encaja con lectores adultos interesados en filosofía, religión y espiritualidad en una obra de San Agustin de 576 páginas. No encaja con quien busque una lectura breve o una novela.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 576 páginas aguantan mejor la relectura y el regalo, y se mantienen firmes en la estantería. En Kindle se lleva entero en el móvil para avanzar poco a poco sin cargar con el volumen.",
+      "texto": "Hay tapa dura y Kindle para una obra de 576 páginas de San Agustin. La edición rígida de Ediciones Mi-lla protege mejor el ejemplar si se va a consultar, subrayar y releer durante años. En Kindle se evita cargar un tomo grueso y se puede avanzar en el móvil en ratos cortos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Confesiones de un pecador: Ediciones icónicas, también atribuido a San Agustin, por compartir autoría y título afín. Frente a Aristóteles, centrado en otra figura, Confesiones mantiene el foco en su autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058687",
+        "isbn-9791388003332"
       ]
     }
   ],

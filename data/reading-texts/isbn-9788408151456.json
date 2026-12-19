@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788408151456",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien busca Palabras: levanta la solapa, de Varios autores, en infantil y juvenil. Con formato levanta la solapa y edición en tapa dura, encaja con primeros lectores; no con quien busque un ensayo extenso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa dura, con 20 páginas. En tapa dura de Yoyo resiste manipulación y levantar solapas repetidas veces.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Busca y encuentra: Monstruos, de Varios autores, White Star, ambos son libros interactivos infantiles de Varios autores. Palabras: levanta la solapa trabaja vocabulario con solapas y 20 páginas, el otro propone búsqueda visual en escenas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410333963"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "90403aff1fc68ea3",
+  "origen": "meta-web"
+}

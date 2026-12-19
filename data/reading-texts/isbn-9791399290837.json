@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer la fábula política de George Orwell en una edición para conservar. El texto se presta a la relectura y a la conversación sobre el poder y sus abusos. Quien busque una novela de granja para niños pequeños se equivoca de lectura.",
+      "texto": "Es para lectores adultos de George Orwell que acepten una edición de 400 páginas de Ediciones Mi-lla, mucho más extensa que un volumen breve de la misma obra. Conviene fijarse en ese grosor antes de comprarlo para llevar encima. Quien busque una lectura corta debe comparar con ediciones de menos páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 400 páginas quedan bien en la estantería y aguantan la relectura. En Kindle se lleva entero en el móvil y permite leerlo en cualquier parte. La elección depende de si se prefiere conservarlo en papel o leerlo en digital.",
+      "texto": "En tapa dura, sus 400 páginas quedan protegidas para conservar el ejemplar en casa. En Kindle se evita cargar ese grosor y se lee en móvil o lector, con más comodidad en viajes. La decisión es entre presencia en estantería y movilidad.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se diferencia de Rebelión en la granja - Animal Farm: Texto paralelo bilingüe - Bilingual edition: Inglés - Español / English - Spanish: 16 (Ediciones Bilingües) porque esa otra anuncia texto bilingüe. Frente a 1984, también de George Orwell, es otra obra del mismo autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781836471745",
+        "isbn-9788466362344",
+        "isbn-9788423367771",
+        "isbn-9788445021248"
       ]
     }
   ],

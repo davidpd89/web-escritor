@@ -1,27 +1,41 @@
 {
   "id": "isbn-9781021289414",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de la metalurgia, el análisis de metales preciosos y los procedimientos de laboratorio. Su tratamiento de la copelación con plomo o bismuto responde a una curiosidad técnica concreta, por lo que encaja menos con quienes buscan una historia económica del oro y la plata.",
+      "texto": "Encaja con quien busca el arte de ensayar oro y plata de Balthasar-Georges Sage, con la copelación de substancias metálicas por medio del plomo o del bismuto. Sus 124 páginas y las láminas anunciadas lo sitúan como tratado técnico antiguo. No encaja con quien busca un procedimiento actual de laboratorio, con materiales y pasos de hoy.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 124 páginas del tratado en un volumen relativamente breve, útil para consultar los procedimientos de copelación y las láminas que anuncia el título. Su extensión facilita revisar en papel las comparaciones entre el empleo de plomo y bismuto sin manejar una obra de gran tamaño.",
+      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, con 124 páginas. El papel ayuda a mirar las láminas mientras se sigue la descripción comparativa de la copelación y la separación o apartado. No consta en Kindle para ampliar esas láminas en pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, este tratado de Balthasar-Georges Sage se centra en metales. Se parecen como obras de consulta técnica y se diferencian en la materia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "986324c22abbf97d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f542b7dc3d58288",
+  "origen": "meta-web"
 }

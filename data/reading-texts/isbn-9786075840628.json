@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños pequeños que empiezan a reconocer colores y vehículos mediante sus primeras lecturas. Sus 10 páginas de cartón responden a una etapa anterior a la lectura autónoma de cuentos extensos.",
+      "texto": "Encaja con público infantil que empieza a mirar libros de cartón y a señalar coches por el color. No encaja con quien busca una historia larga, porque tiene 10 páginas y se centra en el coche rojo y el coche verde del título.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -14,37 +14,38 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse en sesiones de lectura compartida para practicar el reconocimiento de coches y colores. El adulto puede nombrar el rojo y el verde, pedir al niño que los identifique y dejar que manipule las páginas de cartón.",
+      "texto": "Se usa pasando las páginas de cartón y nombrando en voz alta el color que aparece junto a cada coche. Con 10 páginas, la actividad se repite en poco tiempo y permite volver al principio para buscar otra vez el rojo o el verde.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura está fabricada en cartón y tiene 10 páginas. Este soporte facilita que los niños pasen las hojas con sus propias manos y ofrece mayor resistencia durante las lecturas repetidas.",
+      "texto": "Solo consta en tapa dura, en edición de libro de cartón de Océano Travesía. Ese formato conviene para manipular sus 10 páginas con las manos y para llevarlo de un sitio a otro sin que se doble como una hoja suelta.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la temática de entretenimiento infantil con 100 juegos divertidos - el fútbol. Mientras Roger Priddy parte de los coches y los colores para las primeras lecturas, el libro de BALLON centra sus actividades en el fútbol.",
+      "texto": "Se compara con Dinosaurios sin fin (Primeras Travesías), también de Roger Priddy y dentro de la misma serie que indica el título. La diferencia está en el motivo de las páginas: aquí son coches de colores y allí, dinosaurios.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789403239484"
+        "isbn-9786075840635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9d23090d42a99b9f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788498891713",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luz: 130 (Alamut Serie Fantástica) está dirigido a lectores de ciencia ficción que buscan una novela de extensión intermedia. Con 320 páginas y una edición en tapa dura, responde a una preferencia por el género especulativo frente a la narrativa realista o los libros de divulgación.",
+      "texto": "Encaja con lectores de ciencia ficción que busquen una novela de M. John Harrison de 320 páginas, sin la extensión de una saga larga. También encaja con quien quiera un volumen único en tapa dura para leer y conservar. No encaja con quien prefiera romance, narrativa realista o una lectura infantil.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "autores",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Luz: 130 (Alamut Serie Fantástica) se publica en tapa dura bajo el sello Alamut. Sus 320 páginas forman un volumen de extensión intermedia, con una encuadernación rígida apropiada para conservarlo y prestarlo. También puede considerarse para regalo cuando se prefiere una edición física de ciencia ficción.",
+      "texto": "Solo consta en tapa dura, formato que protege sus 320 páginas si se va a conservar, releer o regalar. La cubierta rígida da más presencia en la estantería que una flexible. A cambio, resulta menos ligera para llevar a diario que un tomo blando o una pantalla.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984, de George Orwell, para quien busque referencias conocidas dentro de la ciencia ficción. La diferencia inmediata es la autoría, aquí M. John Harrison, y una extensión concreta de 320 páginas en tapa dura. Quien ya conozca el título de George Orwell encontrará en este otro autor y otro planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4867b4cb5878153c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eb2eaf77e59f20b2",
+  "origen": "meta-web"
 }

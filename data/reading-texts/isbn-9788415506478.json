@@ -4,24 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio en formato cómic y que ya siguen una serie con partidas y desafíos. El título lo identifica como el n.º 3, así que quien empiece aquí se encontrará con una historia en curso. No encaja con quien prefiera una lectura autoconclusiva o sin continuidad entre entregas.",
+      "texto": "Los lectores juveniles interesados en el cómic y la novela gráfica encuentran aquí la tercera entrega, pues el título lo identifica como el n.º 3. Robert Alexander firma una obra pensada para quienes buscan misterio en formato ilustrado; no responde a lo que busca quien prefiere prosa extensa sin viñetas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 180 páginas. Ese formato resulta manejable para leer en casa o llevarlo en la mochila. Al ser la única opción, la elección es entre leerlo ahora o esperar a otra edición.",
+      "texto": "Sus 180 páginas en tapa blanda se manejan con soltura para una lectura continuada en papel. Este volumen de Lateo Media resulta práctico para transportar en la mochila y completar la colección en estantería.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y serie con Bossier 01, que empiecen los juegos: 1 y con Bossier 02, jugar para ganar: 2, de Robert Alexander. Los tres pertenecen a la misma continuidad, así que el orden importa para seguir los juegos. Este tercer volumen continúa donde lo dejaron los anteriores en lugar de empezar de cero.",
+      "texto": "Bossier 01, que empiecen los juegos: 1 y Bossier 02, jugar para ganar: 2 comparten autoría con Robert Alexander y forman la misma serie de novelas gráficas. A diferencia de los dos primeros volúmenes, Bossier 03, basta de juegos: 3 avanza la continuidad como tercera entrega.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccc27e610e065630",
-  "origen": "meta-web"
+  "fuente_hash": "7eb46d470fe43c3e",
+  "origen": "gemini-web"
 }

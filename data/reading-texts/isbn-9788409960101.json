@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ojo de Neptuno (Equipo Bravante) encaja con lectores jóvenes que disfrutan de las novelas de aventuras. Sus 204 páginas ofrecen una extensión intermedia para quienes buscan una narración más desarrollada que un relato breve, frente a quienes prefieren lecturas informativas o de carácter documental.",
+      "texto": "El ojo de Neptuno (Equipo Bravante) encaja con lectores juveniles inclinados por las aventuras y la narrativa contemporánea de extensión media; quien busque ensayo, no ficción o historias adultas encontrará un enfoque distinto. P. Sanmartín firma esta edición de 204 páginas publicada por Vegapi Books.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 204 páginas y permite conservar la novela en una biblioteca juvenil sin ocupar demasiado espacio. La versión Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra a las preferencias del lector.",
+      "texto": "En tapa blanda, El ojo de Neptuno (Equipo Bravante) mantiene un volumen manejable de 204 páginas para lectura en papel o regalo. La edición en Kindle permite llevarlo en el móvil o lector electrónico; no consta en tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, El ojo de Neptuno (Equipo Bravante) comparte el atractivo de la aventura seriada, pero se aleja de la fantasía mágica explícita. Frente a Alis, protones y secretos, de Guillermo J. Caamaño, ambos apuestan por tramas juveniles, con distinta autoría y foco narrativo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175",
+        "isbn-9791388079931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "688e1617221c8d38",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

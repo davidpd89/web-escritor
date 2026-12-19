@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en biografías que quieren seguir la trayectoria de José María Romero Martínez entre 1893 y 1914. No encaja con quien busca ficción actual o manuales prácticos, porque el volumen reconstruye una vida a partir de fuentes biográficas.",
+      "texto": "Para lectores adultos de biografías y memorias interesados en José María Romero Martínez entre 1893 y 1914. El título lo identifica como Vol. I, así que no cubre toda una vida en un solo tomo; Enrique Sánchez Romero lo desarrolla en 302 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 302 páginas, formato que facilita la lectura seguida y la anotación de referencias biográficas. Al ser la única edición disponible, no hay alternativa digital o sonora para este volumen.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede poner al lado de 1 de 700. Mi historia, de Rocío Ortega López por compartir el género de relato de vida en primera persona, aunque este libro de Enrique Sánchez Romero es una biografía de un tercero y cubre 1893-1914. Frente a Saben que lo sé todo: Mi vida en Françafrique, de Robert Bourgi, Frédéric Lejeal, coincide en el enfoque memorialístico, pero aquel se centra en la política contemporánea y este en un poeta de principios de siglo.",
+      "modulo": "que_formato_elegir",
+      "texto": "José María Romero Martínez: De rimar la vida a tomarle el pulso. Vol. I (1893-1914) viene en tapa blanda de Sílex Ediciones, en castellano y con 302 páginas. Al ser el Vol. I, en papel resulta cómodo para consultar fechas y anotar nombres mientras se lee. Su fecha de publicación es 2026-12-09.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 1 de 700. Mi historia, de Rocío Ortega López, también planteada como historia personal. La diferencia es el enfoque: aquí Enrique Sánchez Romero reconstruye a José María Romero Martínez en 1893-1914, frente a un relato en primera persona sugerido por Mi historia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388202933"
@@ -34,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ea39d2d5f3154e1",
+  "fuente_hash": "901080069566765c",
   "origen": "meta-web"
 }

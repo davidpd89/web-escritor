@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en La hormiga y el socorrista una lectura en cómic vinculada a historia y clásicos, obra de Santiago SASTRE ARIZA con 232 páginas. No encaja con quien espera una novela solo en texto o una monografía extensa de historia sin viñetas.",
+      "texto": "Resulta apropiado para lectores que buscan historia y clásicos narrados en formato gráfico. No encaja con quien prefiera prosa tradicional o manuales técnicos, ya que su extensión es de 232 páginas en edición de Editorial Ledoria.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La hormiga y el socorrista está disponible en Tapa blanda, con 232 páginas manejables para llevar y anotar. Ese acabado de Editorial Ledoria resulta práctico para préstamo, lectura en mesa y conservación sin bulto.",
+      "texto": "La tapa blanda es la única edición disponible para La hormiga y el socorrista, firmada por Santiago SASTRE ARIZA y editada por Editorial Ledoria. Sus 232 páginas en castellano permiten revisar viñetas con soltura en mano o llevarlas en mochila sin el volumen de una cubierta rígida. Al no contar con versión digital ni audiolibro en el catálogo, conviene para quien prefiere el papel en desplazamientos diarios.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a La vista gorda, de Santiago SASTRE ARIZA, por compartir autoría y enfoque gráfico. También puede contrastarse con Danubio rojo, de Óscar Ezquerra, aunque cada obra plantea su propio recorrido histórico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419887986",
+        "isbn-9791399175837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "81310da5693ce9a9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ciencia ficción que siguen a Jose Maria de Teresa Nogueras y buscan una novela corta en castellano de 188 páginas. No encaja con quien busca manuales o biografías, porque su encuadre editorial es narrativa contemporánea y ciencia ficción.",
+      "texto": "Encaja con quien busca ciencia ficción breve, de 188 páginas, firmada por Jose Maria de Teresa Nogueras. El título sitúa la acción en 2037, así que no encaja con quien busca una historia ambientada en el presente.",
       "evidencias": [
         "categorias",
-        "autores",
         "numero_paginas",
-        "idioma",
+        "autores",
         "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en Tapa blanda, con 188 páginas editadas por Mira Editores, S.a. en castellano dentro de Sueños de tinta. Con ese paginado ligero entra en cualquier bolsa y deja margen para anotar, y al ser tapa blanda resulta más manejable que una tapa dura para lectura seguida.",
+      "texto": "La edición de Mira Editores, de 2021-11-02, es en tapa blanda y suma 188 páginas en castellano. Al tratarse de una novela de ciencia ficción breve de Jose Maria de Teresa Nogueras, el ejemplar en papel resulta ligero para leer en desplazamientos, llevar en una mochila pequeña o terminar en pocas sesiones. La contrapartida es la conservación: si va a circular entre varios lectores o guardarse como regalo, la tapa blanda exige más cuidado que unas cubiertas rígidas.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "idioma",
-        "titulo"
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984, de George Orwell, porque ambos títulos remiten a un futuro fechado. Se diferencia en la autoría y en la fecha anunciada: Jose Maria de Teresa Nogueras sitúa su libro en 2037, frente al año que da título a la obra de George Orwell.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10c3e71c146a1e3c",
+  "fuente_hash": "2e74064f880d3cf0",
   "origen": "meta-web"
 }

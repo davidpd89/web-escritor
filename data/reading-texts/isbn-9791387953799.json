@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan del terror en viñetas y de los orígenes de un personaje. No encaja con quien busca novela tradicional o prefiere evitar el terror, porque su propuesta es cómic y novela gráfica.",
+      "texto": "Valiant Orígenes: Shadowman se dirige a lectores adultos que buscan cómics relacionados con el terror y la fantasía. Sus 424 páginas lo sitúan entre las lecturas de cierta extensión dentro del formato gráfico. No encaja con quien prefiera una novela de terror narrada únicamente en prosa o busque una lectura breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer las 424 páginas en casa o llevarlo en la mochila. Su extensión pide reservar tiempo para una lectura seguida, sin opción de audiolibro en esta ficha.",
+      "texto": "Valiant Orígenes: Shadowman se edita en tapa blanda y contiene 424 páginas en castellano. La encuadernación flexible permite manejar un volumen extenso sin la rigidez de unas cubiertas duras. Para conservarlo, conviene tener en cuenta tanto su grosor como la mayor exposición de las cubiertas al desgaste.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría coral y ambiente de terror con Creepy nº 09/29: 9 (Terror), aunque Valiant Orígenes: Shadowman se centra en el origen de un personaje concreto. Frente a Creepy nº 11/29, que presenta una recopilación, este volumen ofrece un relato más unitario dentro del mismo género.",
+      "texto": "Valiant Orígenes: Shadowman comparte el terreno del cómic de terror con Creepy nº 09/29: 9 (Terror) y Creepy nº 11/29. Los títulos de Creepy pertenecen a una colección numerada, y Creepy nº 11/29 se presenta como otra recopilación de terror. Valiant Orígenes: Shadowman incorpora además la fantasía a su clasificación temática y reúne 424 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "307aef33d41c7eba",
-  "origen": "meta-web"
+  "fuente_hash": "f6ac53cd628480ee",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ventisca encaja con lectores juveniles aficionados a la fantasía y las aventuras que buscan una lectura de extensión reducida. Sus 114 páginas responden menos a las preferencias de quienes buscan novelas fantásticas extensas o historias de carácter estrictamente realista.",
+      "texto": "Ventisca, de Mariluz Santalla Soto, se orienta a lectores juveniles que buscan ficción fantástica con elementos de aventura. Sus 114 páginas ofrecen una extensión relativamente breve dentro de este tipo de narrativa. Encaja menos con quienes prefieren novelas extensas o lecturas centradas en situaciones realistas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ventisca tiene 114 páginas, una extensión que facilita llevar el libro durante los desplazamientos. Su formato físico permite alternar sesiones breves de lectura fuera de casa con periodos de lectura más prolongados.",
+      "texto": "Ventisca se presenta en tapa blanda y tiene 114 páginas en castellano. Por su extensión, resulta manejable para transportarlo y leerlo fuera de casa sin cargar con un volumen grueso. La edición física permite conservarlo en una biblioteca personal o entregarlo como regalo a un lector de fantasía juvenil.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ventisca puede ponerse junto a Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, por su relación con la fantasía y la aventura. La diferencia comprobable está en la presentación: Ventisca es una obra de Mariluz Santalla Soto de 114 páginas, mientras que el título de Carlos Rubio Palao incorpora una numeración y la figura de un aprendiz. Esa referencia permite distinguir sus propuestas sin atribuirles conflictos narrativos concretos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3da9a615f592fee",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

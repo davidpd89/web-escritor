@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las lindes del tiempo encaja con lectores de poesía que buscan un volumen de extensión reducida, con 72 páginas. Su naturaleza poética lo distingue de las novelas y los cuentos destinados a quienes prefieren una lectura centrada en el desarrollo de una trama.",
+      "texto": "Ana María Romero Yebra reúne poesía en Las lindes del tiempo, para lectores adultos que buscan poemas y no cuentos infantiles de la misma autora; no encaja con quien espera narrativa seguida. Sus 72 páginas permiten leer por poemas sueltos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 72 páginas en tapa blanda conforman un volumen de poco grosor, adecuado para transportar entre otras lecturas. El soporte impreso permite marcar versos, realizar anotaciones y regresar a pasajes concretos durante la relectura.",
+      "texto": "Tapa blanda es el formato disponible para sus 72 páginas y resulta ligera para llevar y releer; no consta edición digital entre los formatos disponibles. Ana María Romero Yebra queda en un poemario físico breve.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Caracol Felipe y otros cuentos (Esquimal), de Ana María Romero Yebra, comparte autora, pero son cuentos frente a la poesía de Las lindes del tiempo; Vientos verdes Genias de la poesía Antología ilustrada reúne a muchas autoras, entre ellas Ana María Romero Yebra. Ana María Romero Yebra aparece en solitario en el poemario comparado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418488573",
+        "isbn-9791399026931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a7b3ba8e0d01878f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

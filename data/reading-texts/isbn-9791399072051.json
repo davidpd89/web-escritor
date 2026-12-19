@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Arte y diseño con reflexión ensayística en formato corto; Grandeza y debilidad de lo espontaneo de Bandia Ribeira tiene 152 páginas en tapa blanda. Quien no quiera un texto centrado en lo espontáneo como concepto artístico puede no encontrar lo que busca.",
+      "texto": "Interesa a lectores de Bandia Ribeira que buscan reflexiones sobre arte, diseño o ensayo breve en castellano. No encaja con quienes esperan una ficción argumental ni un recetario paso a paso. Sus 152 páginas permiten abordarlo en varias sesiones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 152 páginas en edición de Ensiola Editorial del 2026-12-02. La tapa blanda de pocas páginas facilita la lectura de una sentada y el transporte en bolso o mochila.",
+      "texto": "La edición en tapa blanda reúne 152 páginas en un formato flexible, cómodo para subrayar o llevar en el día a día. Funciona bien para consulta y lectura personal; no figura en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, comparte el interés por el diseño pero se apoya en la firma de Bandia Ribeira y en un planteamiento unitario. Con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, se aleja del recorrido histórico de revista para centrarse en lo espontáneo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d90312cbb59f9fe8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

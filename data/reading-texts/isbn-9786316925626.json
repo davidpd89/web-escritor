@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue novela histórica larga y ya conoce a Cristina, hija de Lavrans; el título lo identifica como el n.º 2 y continúa la historia de Sigrid Undset en 542 páginas. No encaja con quien busca una entrada independiente sin saber del linaje de Lavrans.",
+      "texto": "Cristina, hija de Lavrans: II. La esposa: 2 encaja con lectores de novela histórica que buscan continuar una lectura iniciada en otro volumen. El título lo identifica como el n.º 2 y sus 542 páginas se alejan de las preferencias de quienes buscan una narración breve e independiente.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 542 páginas de Editorial Stauros aguantan la lectura continuada de este segundo volumen en castellano. En Kindle, el mismo texto se lleva entero en el móvil y facilita volver atrás a nombres y fechas.",
+      "texto": "En tapa blanda, las 542 páginas permiten incorporar este volumen a una colección física y conservarlo junto a la entrega anterior. Kindle resulta más práctico para transportar una novela de esta extensión, ajustar la tipografía y recuperar el punto de lectura entre sesiones.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cristina, hija de Lavrans: I. La corona (Colección de Literatura Clásica), comparte autora Sigrid Undset y la misma saga familiar, pero este volumen es el segundo, La esposa: 2. Frente a Amargo, amargo (Literaturas), ambos figuran como narrativa contemporánea, con distinto marco histórico y distinta protagonista, uno centrado en Cristina.",
+      "texto": "La comparación más directa es con Cristina, hija de Lavrans: I. La corona (Colección de Literatura Clásica), también de Sigrid Undset. Ambos títulos comparten protagonista nominal y autoría, pero su numeración distingue el orden de lectura: el primero precede al volumen identificado como el n.º 2.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786316925572",
-        "isbn-9791387846558"
+        "isbn-9786316925572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4eb13bdb496e1d2",
-  "origen": "meta-web"
+  "fuente_hash": "905f4366095acb5a",
+  "origen": "chatgpt-web"
 }

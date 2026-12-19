@@ -1,34 +1,42 @@
 {
   "id": "isbn-9788414212257",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con opositores al Cuerpo de Profesores de Enseñanza Secundaria en la especialidad de Lengua Castellana y Literatura que necesitan el Volumen 3. No encaja con quien busca una lectura divulgativa de ensayo o una novela sobre docencia.",
-      "evidencias": [
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata el temario oficial de Lengua Castellana y Literatura para secundaria, en su Volumen 3. Está planteado como material de estudio estructurado para esa convocatoria, obra de Francisco Alejo Fernández y otros autores.",
+      "texto": "Encaja con lectores adultos que preparan el temario de Lengua Castellana y Literatura para enseñanza secundaria. Quien busque divulgación general o ficción encontrará aquí un manual de 804 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, que para 804 páginas de Editorial MAD facilita el estudio con marcas y separadores. Su extensión pide mesa y tiempo, no es un formato de bolsillo.",
+      "texto": "Solo consta en tapa blanda, en la edición de Editorial MAD del temario de Lengua Castellana y Literatura identificado en el título como Volumen 3. Con 804 páginas es un tomo para estudiar sobre la mesa, subrayar y consultar apartados concretos durante la preparación. Su grosor lo hace poco práctico para transportarlo a diario, y no consta opción en Kindle para buscar en el móvil.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario Volumen 4 en compartir materia y parte de la autoría. Se diferencia porque el título lo identifica como Volumen 3 frente a Volumen 4.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414212264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eef6ac8acb152e61",
+  "fuente_hash": "279b214f5c232e23",
   "origen": "meta-web"
 }

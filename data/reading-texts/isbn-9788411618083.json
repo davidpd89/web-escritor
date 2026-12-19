@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788411618083",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee novela gráfica y quiere 160 páginas de Ivart. No encaja con quien busca solo texto sin dibujo o una novela larga en prosa.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, las 160 páginas quedan protegidas para releer y guardar. En Kindle se consulta en pantalla, útil si se prefiere no cargar el ejemplar físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Alice desde el espacio núm. 01: 1 por estar también en el terreno del cómic del catálogo. Se diferencia de Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1 porque este título se anuncia como novela gráfica y no como clásico manga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387885755",
+        "isbn-9788467983074"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "5c96288bfb50e51f",
+  "origen": "meta-web"
+}

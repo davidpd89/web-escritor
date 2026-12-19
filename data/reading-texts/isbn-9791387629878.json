@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de misterio y prefieren la ficción centrada en enigmas. Queda fuera de los intereses de quienes buscan una lectura principalmente romántica o un libro de divulgación.",
+      "texto": "Misterio y thriller define La abadía de hielo (Novela), de Antonio Puente Mayor. Novela de misterio es su propuesta, así que no encaja con quien busca literatura infantil del mismo autor ni un ensayo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 352 páginas en papel y conservar el ejemplar en la biblioteca personal. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra.",
+      "texto": "Tapa blanda y Kindle son las opciones para La abadía de hielo (Novela), de Antonio Puente Mayor, con 352 páginas de Roca Editorial. Tapa blanda conviene a quien lee misterio en papel, quiere prestar la novela y guardarla tras terminarla. Kindle conviene a quien prefiere llevar 352 páginas en el móvil y avanzar en trayectos o de viaje sin cargar el ejemplar.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antonio Puente Mayor firma también El pintor de los muertos, otro título de resonancia oscura en su enunciado. La abadía de hielo (Novela) sitúa su imagen central en una abadía, frente al pintor de aquel título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491897026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f96de1d23635a8c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

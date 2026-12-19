@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un clásico de Charlotte Brontë en castellano, con romance y narrativa contemporánea. No encaja con quien busque una novela juvenil breve, porque esta edición tiene 624 páginas.",
+      "texto": "encaja con quien busca romance y clásicos de Charlotte Brontë y acepta una lectura larga de 624 páginas, con Jane Eyre como centro. también encaja con quien quiere esta edición identificada como 13 (Club Victoria) frente a otras del mismo título. no encaja con quien quiere una primera novela corta o una historia de ambientación actual.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, el formato de su edición de Ediciones Invisibles. Sus 624 páginas hacen de la tapa dura una opción resistente para la relectura y para guardar el clásico en la estantería.",
+      "texto": "consta en tapa dura, con 624 páginas. la cubierta rígida ayuda a que un tomo tan grueso aguante semanas de lectura, préstamos y relecturas sin deformarse tanto. es más cómodo para leer en casa con apoyo que para llevarlo a diario en un bolso pequeño.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "se relaciona con El profesor (Clásicos románticos), de Charlotte Brontë, por autoría compartida. también puede compararse con Jane Eyre, de Charlotte Brontë, como otra edición del mismo título central sin el añadido 13 (Club Victoria).",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370310493",
+        "isbn-9788419688132"
       ]
     }
   ],

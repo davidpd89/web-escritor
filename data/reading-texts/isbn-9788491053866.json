@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere relatos clásicos en castellano; El brazo marchito y otros relatos (Penguin Clásicos) de Thomas Hardy reúne piezas incluidas en Clásicos y Relatos. No encaja si se busca una novela larga de trama única.",
+      "texto": "Encaja con quien busca relatos de Thomas Hardy en una edición clásica de 360 páginas. No encaja con quien prefiera una novela única y continuada, porque el título reúne varios relatos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 360 páginas en libro de bolsillo de Penguin Clásicos facilitan la lectura por relatos y el transporte. En Kindle, ese mismo texto de 360 páginas se lleva completo en el móvil y permite búsquedas rápidas.",
+      "texto": "En tapa blanda se lee como libro de bolsillo y se transporta sin mucho peso. En Kindle, las 360 páginas quedan en el móvil o en el lector para retomar un relato en cualquier momento.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 30 relatos de amor y 1 poema desesperado, también formado por piezas breves. La diferencia está en la autoría y el enfoque: aquí firma Thomas Hardy y el otro título centra su propuesta en el amor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15f6a67d9398a201",
+  "fuente_hash": "d99698c8e772be2b",
   "origen": "meta-web"
 }

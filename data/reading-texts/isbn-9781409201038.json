@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las memorias de Toni Palazzo, de Paco Hernández, encaja con quien busca Fantasía y Humor en lectura breve. Con 124 páginas en tapa blanda de Lulu Press, se lee en pocas sentadas. No encaja con quien quiere novela extensa o fantasía épica de largo recorrido.",
+      "texto": "Encaja con quien busca una lectura breve, de 124 páginas, con fantasía y humor en torno a Toni Palazzo, de Paco Hernández. No encaja con quien espera unas memorias reales o una novela larga y seria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figuran Tapa blanda y Kindle para este título de 124 páginas. La tapa blanda sirve para préstamo y biblioteca personal. El Kindle permite llevar las 124 páginas en el móvil y leer sin peso.",
+      "texto": "En tapa blanda se lleva bien por sus 124 páginas y se presta o regala como objeto. En Kindle se lee en el móvil o en un lector sin ocupar espacio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Adversaria del villano, de Hannah Nicole Maehrer, por el aire fantástico que sugiere ese título. Se diferencia en autoría y planteamiento: este libro es de Paco Hernández y se titula Las memorias de Toni Palazzo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],

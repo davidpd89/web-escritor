@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía vinculada a religión y espiritualidad que siguen a Jesús Morán Cepedano; no encaja con quien busca narrativa o ensayo extenso. Poemario del amor mendigo reúne 128 páginas en castellano y propone una lectura pausada.",
+      "texto": "Encaja con lectores adultos que buscan poesía vinculada a la religión y la espiritualidad en un volumen breve de 128 páginas. No responde a quien prefiera narrativa extensa o textos de ficción sin componente poético ni espiritual.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo solo figura en Tapa blanda, con 128 páginas cómodas para subrayar y llevar. La edición de Editorial Ciudad Nueva de Poemario del amor mendigo de Jesús Morán Cepedano se maneja bien como libro de mano.",
+      "texto": "Poemario del amor mendigo solo está disponible en tapa blanda, con 128 páginas publicadas por Editorial Ciudad Nueva. Este formato resulta ligero y manejable para llevar en el bolso o leer en pausas breves.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse junto a El profeta, de Kahlil Gibran, y a Gitánjali (ofrenda de poemas): 45 (Litteraria), de Rabindranath Tagore, porque los tres comparten el enfoque poético y espiritual. Frente a esos dos clásicos de otros autores, Poemario del amor mendigo ofrece la voz contemporánea de Jesús Morán Cepedano en una edición en castellano de 128 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411191296",
+        "isbn-9791388147357",
+        "isbn-9788427152090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "894a3955a7f815dc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

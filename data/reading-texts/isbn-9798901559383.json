@@ -1,39 +1,42 @@
 {
   "id": "isbn-9798901559383",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quien estudia la controversia entre Venezuela y Guyana sobre la Guayana Esequiba desde el derecho. Con 642 páginas, no encaja con quien busque una introducción breve o una lectura narrativa.",
+      "texto": "Encaja con lectores interesados en el territorio de Venezuela y la controversia con Guyana sobre la Guayana Esequiba. Quien busque ficción histórica no encontrará una novela, sino un libro de 642 páginas clasificado también en derecho.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, pensada para consulta y subrayado pese a sus 642 páginas. Al no constar Kindle ni audiolibro, la lectura en el móvil o la escucha quedan fuera de esta ficha.",
+      "texto": "Solo se ofrece en tapa blanda, en la edición de Editorial Juridica Venezolana International fechada el 2026-03-25. Con 642 páginas sobre el territorio de Venezuela y la controversia con Guyana sobre la Guayana Esequiba, es un ejemplar para leer y consultar en un lugar fijo, no para transportarlo cada día. El papel facilita subrayar, poner marcas y regresar a los pasajes que se quieran contrastar. Quien necesite leer en el móvil o escuchar el contenido no tiene alternativa en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Allan R Brewer-Carías, con La constitución de 1999. Derecho constitucional venezolano. 5a Edición, centrado en el texto constitucional. Este libro, en cambio, se ocupa del territorio y de la Guayana Esequiba, un asunto internacional y territorial.",
+      "texto": "Se parece a Derecho constitucional comparado. Tomo XVII. Colección Tratado de Derecho Constitucional en la autoría de Allan R Brewer-Carías y el fondo jurídico. Se diferencia en el objeto: aquí el centro es Venezuela, Guyana y la Guayana Esequiba.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781685647100"
+        "isbn-9798896925132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a86c7f3ae6d70c9f",
+  "fuente_hash": "2abb3df123514416",
   "origen": "meta-web"
 }

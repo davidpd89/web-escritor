@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia y en la memoria de los maquis. No encaja con quien busque una novela larga, porque Maquis: La piedra blanca de la memoria: 12 (Texto e Imagen), de Bernardo Feuerrugel Fuster y Luis Mendo Muñoz, tiene 60 páginas.",
+      "texto": "Encaja con quien quiera una aproximación histórica breve a los maquis, firmada por Bernardo Feuerrugel Fuster y Luis Mendo Muñoz. Sus 60 páginas lo sitúan como lectura corta, útil antes de pasar a obras más extensas sobre memoria histórica. No encaja con quien busque una novela, un estudio voluminoso o un recorrido detallado de muchos años.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,11 +14,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción recogida para Maquis: La piedra blanca de la memoria: 12 (Texto e Imagen). Sus 60 páginas la hacen adecuada para una lectura concentrada y para llevarla a una visita, una exposición o una sesión de estudio.",
+      "texto": "Solo consta en tapa blanda, en la edición de El Garaje Ediciones. Con 60 páginas es un ejemplar ligero, pensado para leerlo de una sentada y llevarlo sin ocupar apenas espacio. Si se va a consultar o prestar a menudo, la cubierta flexible necesitará más cuidado que una rígida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte terreno histórico con 100 años de Pulgarcito: La revista donde empezó todo, aunque ese título trata de una revista. Maquis: La piedra blanca de la memoria: 12 (Texto e Imagen) se centra, según su título, en la memoria de los maquis.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en las consecuencias del fascismo italiano sobre la población femenina y en las distintas formas de resistencia individual. Se aleja de las lecturas históricas centradas exclusivamente en acontecimientos militares y puede resultar incómoda para quienes prefieren evitar la violencia conyugal.",
+      "texto": "Encaja con lectores adultos de novela histórica interesados en el fascismo en Italia y en la resistencia de Redenta e Iris. La violencia, la guerra y la brutalidad de Vidrio hacen que no encaje con quien busque una lectura ligera o evite escenas de crueldad.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,25 +12,37 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela aborda el fascismo italiano desde una perspectiva íntima, con especial atención a la violencia ejercida contra las mujeres. Las experiencias de Redenta e Iris permiten contrastar la resistencia cotidiana frente a los abusos con la participación activa en la lucha partisana.",
+      "texto": "Propone una novela histórica de 432 páginas centrada en Redenta, marcada por la polio, y en su cruce con Iris, partisana en la banda del comandante Díaz. El conflicto combina la violencia masculina y el miedo del fascismo con la confianza de Redenta en las personas.",
       "evidencias": [
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Duomo Ediciones reúne 432 páginas y permite alternar sesiones de lectura prolongadas con pausas entre los acontecimientos históricos y personales. La versión Kindle facilita el transporte de una novela de esta extensión y permite ajustar el tamaño de letra durante la lectura.",
+      "texto": "En tapa blanda, sus 432 páginas resultan más ligeras para leer en papel y llevar en el bolso. En Kindle se lleva entero en el móvil o en el lector electrónico, útil si se prefiere ajustar la letra y no cargar con el volumen.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 1898-El padre ausente, de Alfonso De Sas, por mirar a un pasado marcado por una fecha histórica en el título. Se diferencia en el escenario y el foco: Los días de Vidrio, de Nicoletta Verna, se sitúa en la Italia del fascismo y sigue a Redenta e Iris.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e365654c3743e4e6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

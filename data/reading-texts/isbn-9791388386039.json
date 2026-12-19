@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga archivos personales y biografías vinculadas a la historia, a partir del fondo que da título a Llegan cartas: Archivo Antonio Fernández Molina de Chus Tudelilla. No encaja con quien busca novela histórica con trama inventada, porque la obra se encuadra en biografías y memorias e historia y trabaja sobre cartas.",
+      "texto": "Chus Tudelilla reúne en Llegan cartas: Archivo Antonio Fernández Molina un conjunto documental orientado a quienes buscan biografías, memorias e historia. Sus 718 páginas responden a una consulta extensa y no encajan con quien prefiera una ficha breve, un manual técnico o una obra de ficción.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 718 páginas que piden lectura por bloques y consulta. Ese volumen en tapa blanda permite tenerlo abierto en mesa y llevarlo sin funda rígida, frente a una edición más pesada.",
+      "texto": "La única opción catalogada es Tapa blanda, un formato habitual para volúmenes de consulta extensa como estas 718 páginas de Pregunta Ediciones. No contempla tapa dura para mayor rigidez en mesa ni versiones en Kindle o audiolibro para leer o escuchar en movilidad.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte enfoque biográfico con Adolfo Suárez: La opción más difícil (Biografías), aunque Llegan cartas: Archivo Antonio Fernández Molina se centra en un archivo de cartas y no en una trayectoria política. Frente a Agustín penón y Federico García Lorca coincide en recuperar una figura vinculada a Lorca desde la investigación documental, pero aquí la autoría es de Chus Tudelilla y el material es epistolar.",
+      "texto": "Frente a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, coincide en el trabajo biográfico e histórico, pero se apoya en un archivo epistolar concreto en lugar de centrarse en la trayectoria política de un presidente. Con 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro comparte el pulso documental, aunque allí el recorte es un año concreto de otro autor.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430628537",
-        "isbn-9788418567933"
+        "isbn-9791388032813",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e96f8de8b8f57eaa",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

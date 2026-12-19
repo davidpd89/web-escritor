@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil interesados en ocio y en la historia de los Juegos Olímpicos contada en formato breve. No encaja con quien busca una biografía concreta o un manual técnico de deporte.",
+      "texto": "Pequeña historia de los Juegos Olímpicos está orientado a lectores infantiles interesados en la historia de las competiciones olímpicas. Alfredo Relaño aborda una temática histórica vinculada al deporte en un volumen de 272 páginas. Encaja menos con quienes buscan ficción infantil o actividades prácticas, ya que su clasificación y su título apuntan a una lectura histórica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como pequeña historia de los Juegos Olímpicos en 272 páginas en tapa dura, para avanzar por episodios cronológicos. Su edición de Editorial Espasa permite la lectura por capítulos sueltos.",
+      "texto": "Pequeña historia de los Juegos Olímpicos se plantea como una lectura sobre historia olímpica, no como un juego de reglas o un cuaderno de actividades. Sus 272 páginas permiten utilizarlo para leer sobre esta temática y consultar cuestiones relacionadas con los Juegos Olímpicos. La edición en tapa dura facilita conservarlo como libro de consulta en una biblioteca infantil.",
       "evidencias": [
         "titulo",
+        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, con 272 páginas que resisten mejor el uso continuado y el préstamo entre hermanos. Ese formato de Editorial Espasa funciona bien como regalo y para conservar en estantería.",
+      "texto": "Pequeña historia de los Juegos Olímpicos está disponible en tapa dura, con 272 páginas en castellano. La encuadernación rígida protege el volumen durante las consultas y permite conservarlo en una biblioteca infantil. Por su extensión, resulta más apropiado para leerlo en varias sesiones que para terminarlo de una sentada.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeña historia de los Juegos Olímpicos comparte autor y temática olímpica con 366 (y más) historias de los Juegos Olímpicos que deberías conocer (NO FICCIÓN), de Alfredo Relaño. La diferencia está en el planteamiento anunciado por los títulos: el primero presenta una historia de los Juegos Olímpicos, mientras que el segundo reúne historias individuales. También puede compararse con 366 historias del fútbol mundial que deberías conocer (Divulgación), del mismo autor, que cambia el foco olímpico por el fútbol.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467072419",
+        "isbn-9788467076899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a2f01806e5524580",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

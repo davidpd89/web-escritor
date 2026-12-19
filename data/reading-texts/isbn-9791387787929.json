@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Arde Malta (Histórica) de José Manuel Sala Martí y disfruta de la novela histórica en formato extenso. No encaja con quien quiere ensayo breve, porque consta de 416 páginas en tapa blanda de Ediciones Pàmies.",
+      "texto": "Arde Malta (Histórica), de José Manuel Sala Martí, pertenece a la novela histórica y cuenta con 416 páginas. Se orienta a lectores adultos interesados en ficción ambientada en el pasado y en relatos de cierta extensión. No corresponde a quien busque una investigación histórica de carácter académico o una obra de no ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda sostiene las 416 páginas de Arde Malta (Histórica) de José Manuel Sala Martí para lectura continuada en casa. Kindle lleva esas mismas 416 páginas de Ediciones Pàmies en el móvil y facilita la lectura en viaje.",
+      "texto": "Arde Malta (Histórica) está disponible en tapa blanda y Kindle, con una extensión de 416 páginas. El papel permite conservar la novela en una biblioteca física, mientras que Kindle facilita continuar la lectura desde un dispositivo compatible durante los desplazamientos. La edición en castellano corresponde a Ediciones Pàmies.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1898-El padre ausente, de Alfonso De Sas, comparte con Arde Malta (Histórica), de José Manuel Sala Martí, una referencia histórica explícita en el título. La diferencia está en el marco anunciado: el primero señala 1898, mientras que el segundo identifica Malta y está clasificado como novela histórica. También cambia la autoría, y Arde Malta (Histórica) ofrece una extensión de 416 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "566b7ddff162a248",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

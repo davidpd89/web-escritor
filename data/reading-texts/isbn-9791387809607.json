@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los peores padres del mundo (Montena), de David Walliams, encaja con quien busca relatos de humor infantil y juvenil con toques de aventuras y terror. No encaja con quien prefiere una novela de protagonista único y evita las historias corales de familias disparatadas.",
+      "texto": "Está dirigido a lectores infantiles que disfrutan de las historias humorísticas sobre personajes adultos y situaciones familiares. Su combinación de humor, aventuras y terror se aleja de las lecturas infantiles centradas exclusivamente en situaciones tranquilas y cotidianas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 312 páginas aguantan mejor el uso repetido y el regalo y conservan la edición de Montena en castellano; en Kindle se lleva entero en el móvil para lecturas cortas. Si es para manos pequeñas que releen, la tapa dura protege más.",
+      "texto": "La tapa dura ofrece una edición de 312 páginas con una cubierta rígida que protege el volumen durante las relecturas y el uso compartido. La versión Kindle permite llevar el libro en un dispositivo electrónico sin añadir peso a la mochila.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con La terrible señorita Trunchbull y otros relatos de maldades y villanos el interés por personajes que representan comportamientos negativos dentro de la literatura infantil. David Walliams centra el título en las figuras paternas, mientras que el otro volumen reúne historias sobre los villanos de Roald Dahl escritas por distintos autores.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388277771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fee3fea4413335cf",
-  "origen": "meta-web"
+  "fuente_hash": "33e8cd939fbeff16",
+  "origen": "chatgpt-web"
 }

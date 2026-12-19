@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los primeros cursos que conocen el videojuego y quieren cómic y novela gráfica de 72 páginas con Zack Keller, Shawn Dickinson. No encaja si buscas texto largo sin imágenes o historias de Cuphead fuera del tono de lances cómicos.",
+      "texto": "Encaja con público infantil y juvenil que lee cómic de humor en tomos cortos. El título lo identifica como el n.º 1 y tiene 72 páginas, así que no encaja con quien busca una historia larga y cerrada.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda y tiene 72 páginas según Norma Editorial. El rústico ligero cabe en la mochila y permite leer un episodio corto entre clases, sin el peso del cartoné.",
+      "texto": "Consta en tapa blanda, ligera para llevar en la mochila y para que el público infantil y juvenil lo maneje sin ayuda. Con 72 páginas se lee como tomo breve en papel y se guarda junto a otros cómics de la serie. No hay tapa dura ni opción digital indicadas para conservarlo como álbum.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición) por ser también cómic por tomos. Frente a Anatol Lapifia Vol.1 ¡Allá Vamos!, este título lo identifica como el n.º 1 de su serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388154355",
+        "isbn-9788412257168"
       ]
     }
   ],

@@ -1,30 +1,45 @@
 {
   "id": "isbn-9781021220387",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la práctica de la confesión, la penitencia y la formación religiosa del clero. Por su atención a las obligaciones del confesor y a las enseñanzas doctrinales, no responde a la búsqueda de una introducción general a la espiritualidad cristiana.",
+      "texto": "La práctica de la confesión y las instrucciones religiosas son el centro de Conducta De Confesores En El Tribunal De La Penitencia: Según Las Instrucciones De San Cárlos Borromeo Y La Doctrina De San Francisco De Sales ..., de Anselmo Petite ((O S B )). Sus 572 páginas se orientan a lectores interesados en la formación religiosa y la doctrina penitencial, no a quienes busquen narrativa de ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 572 páginas en tapa blanda forman un volumen extenso para estudiar y consultar cuestiones relacionadas con la confesión. La edición de Legare Street Press está publicada en castellano y permite mantener en papel las referencias doctrinales durante la lectura.",
+      "texto": "Con 572 páginas, Conducta De Confesores En El Tribunal De La Penitencia: Según Las Instrucciones De San Cárlos Borromeo Y La Doctrina De San Francisco De Sales ... se presenta en tapa blanda. Legare Street Press publica esta edición en castellano, cuyo formato físico permite consultar distintos pasajes durante el estudio de las instrucciones y la doctrina religiosa.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Catecismo Histórico O Compendio De La Historia Sagrada Y De La Doctrina Cristiana ......, de Claude Fleury, comparte el ámbito de la enseñanza religiosa con la obra de Anselmo Petite ((O S B )). El primero se presenta como un compendio de historia sagrada y doctrina cristiana; Conducta De Confesores En El Tribunal De La Penitencia: Según Las Instrucciones De San Cárlos Borromeo Y La Doctrina De San Francisco De Sales ... se centra en las instrucciones para confesores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021294067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0456e40d2d165102",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cdf9fe4577ab7754",
+  "origen": "copilot-web"
 }

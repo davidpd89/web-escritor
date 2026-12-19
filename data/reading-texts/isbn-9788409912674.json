@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Corona de Obsidiana (Trilogía Elemental) encaja con lectores que buscan combinar fantasía y romance en una novela extensa. Sus 564 páginas y su pertenencia a una trilogía se ajustan menos a quienes prefieren lecturas breves o historias románticas sin componentes fantásticos.",
+      "texto": "Encaja con quien busca fantasía con romance dentro de una trilogía. Claudia Pérez Asenjo firma un volumen de 564 páginas, por lo que no encaja con quien prefiera una historia breve y cerrada en pocas páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite incorporar sus 564 páginas a una colección física de la Trilogía Elemental. Kindle evita transportar un volumen de esa extensión y facilita continuar la lectura en dispositivos compatibles durante los desplazamientos.",
+      "texto": "En tapa blanda, sus 564 páginas forman un volumen grueso para leer en casa y conservar junto al resto de la trilogía. En Kindle se lleva entero en el móvil y evita cargar con ese grosor fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Academia selentia, de Judith Camacho, porque ambos títulos se presentan como lecturas de fantasía para quien sigue ese género. La diferencia que marca el título es que La Corona de Obsidiana (Trilogía Elemental) se identifica como parte de una trilogía y suma romance, mientras que Academia selentia pone el acento en una academia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f075557c3fa15be",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

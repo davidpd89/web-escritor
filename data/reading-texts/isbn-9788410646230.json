@@ -4,33 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Los juegos más peligrosos (HARPERCOLLINS) de MrBeast y James Patterson en castellano y quiere una historia incluida en misterio y aventuras; no encaja con quien espera un ensayo sobre creación de contenido o una novela firmada solo por uno de ellos.",
+      "texto": "Los 464 páginas de misterio y aventuras firmadas por MrBeast y James Patterson corresponden a una obra de ficción extensa en formato impreso. Quien busque no ficción, poesía o un relato breve se aleja de este registro.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 464 páginas resultan manejables para llevar y prestar; en Kindle ocupa poco en el móvil y en audiolibro deja avanzar la trama sin pasar páginas.",
+      "texto": "En tapa blanda, el volumen de Harpercollins ofrece una lectura física convencional de 464 páginas; en Kindle cabe en el móvil para avanzar a ratos. El audiolibro permite seguir la trama sin pantalla durante trayectos o tareas.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autores con La hora de la araña (Duomo bolsillo), de James Patterson, donde Maggie Rose, la hija de una famosa actriz de Hollywood, ha sido secuestrada, mientras Los juegos más peligrosos (HARPERCOLLINS) consta de 464 páginas y figura en misterio y aventuras. Frente a Los juegos más peligrosos: la novela gráfica, de MrBeast, James Patterson, que consigna 1000 000 000 $, cambia el soporte de tapa blanda a novela gráfica.",
+      "texto": "Comparte autoría con La hora de la araña, de James Patterson, y con Los juegos más peligrosos: la novela gráfica, de MrBeast, James Patterson. Frente a ese título de novela gráfica, Los juegos más peligrosos consta de 464 páginas, y no coincide en el secuestro de Maggie Rose que figura en La hora de la araña.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "afines_catalogo",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388273001",
@@ -40,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7172cca59f7a116e",
-  "origen": "meta-web"
+  "fuente_hash": "4a10b5ae53ad6704",
+  "origen": "gemini-web"
 }

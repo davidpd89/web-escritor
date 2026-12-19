@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca misterio y thriller en castellano con Diamantes de oro, de José Manuel Gutierrez, de 296 páginas. La editorial lo incluye en narrativa contemporánea y la ficha en misterio y thriller. No encaja si busca ensayo, libro de no ficción sobre golf o teatro clásico.",
+      "texto": "Encaja con lectores adultos de misterio y thriller que buscan una novela de extensión media, 296 páginas, firmada por José Manuel Gutierrez. La edición de Lulu.com es de 2018, un dato a tener en cuenta si se busca una novedad reciente del género. Quien prefiera romance, fantasía o una lectura infantil encontrará aquí un planteamiento distinto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
+        "editorial",
+        "fecha_publicacion",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Lulu.com, con 296 páginas, edición en castellano. Ese formato aligera el traslado y permite subrayar durante la lectura continuada. La fecha que figura es 2018-01-01.",
+      "texto": "Solo consta en tapa blanda, en la edición de Lulu.com, sin opción en Kindle ni en audiolibro entre los formatos disponibles. Con 296 páginas es un volumen impreso que se lleva en el bolso y se lee sin el peso de una tapa dura. Encaja peor para quien lee misterio sobre todo en el móvil o escucha novelas en trayectos.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 25 días hasta Navidad, de Per Jacobsen, porque ambos títulos se sitúan en el terreno del thriller. Se diferencia en el gancho que anuncia cada título: el otro se presenta como thriller de adviento, mientras que Diamantes de oro, de José Manuel Gutierrez, pone el acento en los diamantes. También se diferencia en la extensión conocida, ya que este volumen tiene 296 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],

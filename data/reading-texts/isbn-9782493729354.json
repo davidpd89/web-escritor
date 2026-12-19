@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9782493729354",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien se acerca a Alberto López Sanjurjo por un texto breve de 72 páginas ligado en el título a Théophile Gautier. Quien busque una obra extensa o un tomo de serie encontrará aquí una pieza corta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Consta en tapa blanda, suficiente para manejar y guardar un volumen de 72 páginas. El papel facilita prestarlo o dejarlo junto a otros títulos del mismo autor.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un alma sencilla: Gustave Flaubert se le parece en la referencia a otro nombre propio en el título y en compartir a Alberto López Sanjurjo. La cafetera: Cuento fantástico se diferencia porque se presenta como cuento fantástico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9782493729361",
+        "isbn-9782493729347"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d6435717a391f553",
+  "origen": "meta-web"
+}

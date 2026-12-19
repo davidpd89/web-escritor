@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una síntesis en un solo volumen desde 1776 hasta hoy, firmada por Juan Pablo Fusi Aizpurúa. No encaja con quien busca una monografía especializada en un periodo concreto, porque son 312 páginas de recorrido general.",
+      "texto": "Quien busca un recorrido panorámico por el periodo desde 1776 hasta la actualidad encuentra en Breve historia del mundo contemporáneo- 2026: Desde 1776 hasta hoy (Ensayo) una síntesis de 312 páginas. Juan Pablo Fusi Aizpurúa plantea un ensayo histórico que encaja con lectores interesados en procesos de largo alcance. No responde a quienes prefieren ficción, microhistorias locales ni tratados especializados sobre un único conflicto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 312 páginas en edición de Galaxia Gutenberg. Ese formato ligero facilita subrayar y transportar un ensayo histórico de consulta frecuente.",
+      "texto": "Disponible solo en tapa blanda, este volumen de Galaxia Gutenberg reúne 312 páginas en un formato manejable para consulta y estudio continuado. La encuadernación flexible facilita llevarlo en mochila o subrayar pasajes durante el repaso. Quien busque edición en tapa dura o lectura digital no lo hallará en este catálogo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, comparte el terreno de la historia pero amplía el marco cronológico hasta el presente. Con 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos), de Pablo Javier Davoli, coincide en mirar el escenario internacional, aunque Breve historia del mundo contemporáneo- 2026: Desde 1776 hasta hoy (Ensayo) abarca más de dos siglos y medio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9791388375002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c8039a227a9c977",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

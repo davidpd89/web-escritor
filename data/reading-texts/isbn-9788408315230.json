@@ -4,48 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores que buscan una novela romántica perteneciente a la tradición literaria clásica. Por su extensión de 416 páginas, encaja menos con quienes prefieren historias amorosas breves.",
+      "texto": "Encaja con lectores adultos interesados en los clásicos de temática romántica y en las ediciones especiales para conservar. Se aleja de lo que busca quien prefiere una novela romántica de publicación reciente o una edición de bolsillo.",
       "evidencias": [
         "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen visualmente esta edición limitada de la novela de Emily Brontë. Austral Editorial la publica en castellano, con 416 páginas y encuadernación en tapa dura.",
-      "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura aporta rigidez a un volumen de 416 páginas pensado para la lectura en papel. Su acabado con cantos decorados añade un componente estético para el regalo y la conservación en una colección de clásicos.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición limitada de Austral Editorial distingue el volumen por sus cantos decorados y su encuadernación en tapa dura. Tiene 416 páginas en castellano y está concebida como una presentación especial del clásico de Emily Brontë.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece una presentación orientada a la conservación y al regalo, con el atractivo visual de los cantos decorados. Sus 416 páginas forman un volumen físico más apropiado para la biblioteca personal que para quien prioriza la ligereza.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres borrascosas (Clásicos románticos) y Cumbres borrascosas (edición especial conmemorativa) (Ediciones Conmemorativas) contienen la misma novela de Emily Brontë. La diferencia entre estas opciones reside en su presentación editorial, con una edición limitada de cantos decorados en este caso.",
+      "texto": "Cumbres Borrascosas: 5 (Clásicos Universales) ofrece otra edición de la misma obra de Emily Brontë, frente a la presentación limitada con cantos decorados de este volumen. Estuche Hermanas Brontë (Contiene: Cumbres borrascosas y Jane Eyre) (Campaña edición con cantos tintados) amplía la lectura con una obra adicional de Charlotte Brontë.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399060812",
-        "isbn-9791370311360",
         "isbn-9788491057819",
-        "isbn-9788491056645",
-        "isbn-9788466391139"
+        "isbn-9788466246217",
+        "isbn-9788491058403"
       ]
     }
   ],

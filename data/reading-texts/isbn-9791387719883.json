@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la literatura biográfica vinculada al deporte, especialmente con quienes sienten curiosidad por el baloncesto. Su orientación hacia las memorias y el ocio lo aleja de las lecturas destinadas al aprendizaje técnico de una disciplina deportiva.",
+      "texto": "12 canastas: 1 (Autor), de Carlos Álvarez, se sitúa entre las biografías, las memorias y las lecturas relacionadas con las aficiones. Sus 206 páginas encajan con un público adulto interesado en este ámbito de la no ficción; no responde a la búsqueda de una novela de aventuras o de fantasía.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 206 páginas se presentan en tapa blanda, una encuadernación práctica para llevar el libro durante los desplazamientos. La extensión permite distribuir la lectura en varias sesiones de tiempo libre sin manejar un volumen especialmente extenso.",
+      "texto": "Las 206 páginas de 12 canastas: 1 (Autor) están disponibles en tapa blanda. La edición de Bohodón Ediciones S.l. se publica en castellano y reúne el contenido en un volumen físico de extensión moderada, tanto para leerlo como para conservarlo o regalarlo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antihéroes Olímpicos (DIVULGACION) y 366 futbolistas de todos los tiempos que han hecho historia ofrecen dos referencias deportivas para comparar con 12 canastas: 1 (Autor). El título de Carlos Álvarez remite a las canastas y está clasificado entre las biografías y memorias; los otros dos títulos se identifican, respectivamente, con el olimpismo y el fútbol.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081947",
+        "isbn-9788467941517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f8cb184c14c217bb",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

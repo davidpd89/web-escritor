@@ -3,25 +3,31 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Le pont des arts: El puente de las artes: 40, de Catherine Meurisse, encaja con lectores de cómic y novela gráfica interesados en arte y diseño que quieren una obra breve de 112 páginas. No encaja con quien busca solo texto o una historia larga para varios días. Su extensión permite leerlo de una sentada o volver a hojearlo por partes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de El Chico Amarillo. Con 112 páginas, es un tomo fino, fácil de leer de una sentada y de llevar. El formato blando acompaña bien la lectura visual sin añadir peso.",
+      "texto": "Está en tapa blanda y suma 112 páginas, así que se hojea con facilidad en casa y se transporta sin apenas peso. Al ser cómic y novela gráfica, conviene leerlo sobre una superficie plana para ver cada página completa. No es el formato más resistente si va a circular mucho entre manos.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La joven y el mar (El Chico Amarillo), de Catherine Meurisse, Le pont des arts: El puente de las artes: 40 (El Chico Amarillo) comparte autora, editorial El Chico Amarillo y formato de cómic breve. Con Humana, demasiado humana (El Chico Amarillo), también de Catherine Meurisse, mantiene el mismo sello y el enfoque gráfico, cambiando tema dentro de las 112 páginas.",
+      "texto": "Se acerca a La joven y el mar, de Catherine Meurisse, por compartir autoría. Se diferencia de Humana, demasiado humana, también de Catherine Meurisse, en el tema que anuncia el título, centrado aquí en las artes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788418668715",
@@ -31,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10ece40cb3057f3c",
+  "fuente_hash": "02740c8128c874cd",
   "origen": "meta-web"
 }

@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina en casa y quiere usar el microondas para preparar platos de verdad, más allá de calentar o descongelar. No encaja con quien busque recetas de horno o fogones, porque aquí el microondas es el aparato central.",
+      "texto": "Encaja con personas que desean aprovechar el microondas para preparar comidas completas, más allá de calentar o descongelar alimentos. Su planteamiento se aleja de lo que busca quien prefiere cocinar exclusivamente mediante técnicas convencionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 224 páginas resisten el uso en la cocina y se prestan al regalo; en Kindle se consulta con las manos ocupadas y se lleva entero en el móvil. La elección depende de si se prefiere un libro de cocina en papel o una versión para leer junto al microondas.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para consultar sus 224 páginas con frecuencia en la cocina. La edición Kindle permite acceder al contenido desde dispositivos compatibles sin ocupar espacio en la encimera con un volumen físico.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina en casa como Dani comparte autor y orientación hacia la cocina doméstica con Al micro y listo. La diferencia está en que este último dedica su atención al microondas como instrumento para preparar alimentos, frente al planteamiento más general de la otra obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467079609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "65a913862ac35652",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

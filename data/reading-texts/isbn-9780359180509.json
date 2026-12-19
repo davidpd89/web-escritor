@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca relatos cortos de fantasía y aventuras con la firma de Rosa Fuentes. Cuentos...Realidad o Fantasía tiene 118 páginas y alterna realidad y fantasía, así que encaja menos con quien quiere una novela larga de un solo hilo.",
+      "texto": "Cuentos...Realidad o Fantasía, de Rosa Fuentes, se dirige a quienes prefieren los relatos y la fantasía frente a las novelas extensas. Su planteamiento contrapone realidad y fantasía, por lo que encaja menos con lectores que buscan exclusivamente historias realistas. Sus 118 páginas permiten abordar el conjunto en una lectura relativamente breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en edición de Lulu.com. Con 118 páginas y fecha de publicación 2018-10-23, es un volumen ligero de llevar, prestar y anotar.",
+      "texto": "Cuentos...Realidad o Fantasía está disponible en tapa blanda, en una edición de Lulu.com. Con 118 páginas, es un volumen relativamente corto y manejable para llevar en el bolso o la mochila. El formato en papel también permite consultar y releer los cuentos sin utilizar una pantalla.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos...Realidad o Fantasía puede compararse con Antología de la literatura fantástica: 45 (Pocket), de Adolfo Bioy Casares, J.L. Borges y Silvia Ocampo, porque ambas obras se relacionan con la fantasía y las formas narrativas breves. La diferencia está en la autoría: Rosa Fuentes firma el primer libro, mientras que la antología reúne varios nombres. También puede servir como referencia Adviento Fantástico, de Ana Saiz y David Fernández Vaamonde, por su vinculación explícita con lo fantástico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798298825436",
+        "isbn-9788435017947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e14e5ee32f55de2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

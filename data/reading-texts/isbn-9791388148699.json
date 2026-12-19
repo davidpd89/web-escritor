@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Supernova encaja con lectores que buscan Fantasía y Narrativa contemporánea en castellano de 222 páginas firmada por Alejandro Sánchez Granados. No encaja con quien quiere no ficción o un infantil breve. Su extensión media y su sello en Uno Editorial lo sitúan en lectura de fin de semana para público adulto.",
+      "texto": "Supernova encaja con lectores de narrativa contemporánea abiertos a la incorporación de elementos fantásticos. Su combinación de géneros se distancia de las preferencias de quienes buscan una ficción estrictamente realista.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Supernova, de Alejandro Sánchez Granados, está en Tapa blanda y en Kindle. En tapa blanda, sus 222 páginas de Uno Editorial pesan poco y se llevan en mochila; en Kindle se lleva entero en el móvil y permite buscar nombres y subrayar sin añadir volumen. La edición en castellano del 23 de septiembre de 2026 mantiene el mismo texto en ambos soportes.",
+      "texto": "La tapa blanda ofrece una edición física de 222 páginas, adecuada para quienes prefieren leer en papel y conservar sus ejemplares. La versión Kindle permite ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Supernova y 25 últimos veranos (Memorias), de Stephan Schäfer, son alternativas para lectores interesados en la narrativa contemporánea. La obra de Alejandro Sánchez Granados incorpora una dimensión fantástica, mientras que el título de Stephan Schäfer introduce una perspectiva vinculada a los recuerdos.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "fecha_publicacion",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b14242d28dcf240a",
-  "origen": "meta-web"
+  "fuente_hash": "3d0cd771b7ccc5b1",
+  "origen": "chatgpt-web"
 }

@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca ciencia ficción en castellano y le interesa una historia sobre la búsqueda de un creador. En busca del Creador, de Rene Barrios Avelar, con 136 páginas, no encaja con quien espere narrativa contemporánea o una guía práctica.",
+      "texto": "Encaja con lectores adultos de ciencia ficción que buscan una novela breve de 136 páginas de Rene Barrios Avelar. No encaja con quien quiere una saga extensa, porque En busca del Creador es un volumen corto.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda con 136 páginas, formato ligero para una lectura de una o dos sentadas. La edición de Lulu.com en castellano y tapa blanda es la disponible en este listado.",
+      "texto": "En tapa blanda, las 136 páginas de Rene Barrios Avelar forman un volumen breve para llevar en mochila y leer en pocas sesiones sin cargar una novela larga. El papel permite marcar pasajes y prestarlo al terminar. Quien lea ciencia ficción solo en móvil necesitará otra edición, porque esta es impresa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 2037 Paraíso neuronal: 92 (Sueños de tinta) porque ambos títulos afines apuntan a futuros propios de la ciencia ficción. Se diferencia de 1984 porque En busca del Creador anuncia una búsqueda y tiene 136 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788484655800"
       ]
     }
   ],

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan una novela en castellano de Alejandro Gutiérrez Bolívar. El título plantea un mundo sin eureka y un concilio del futuro. Quien no disfrute de la especulación sobre el futuro puede dejarla pasar.",
+      "texto": "Se orienta a lectores de ciencia ficción interesados en la exploración de escenarios futuros y mundos hipotéticos. Sus 192 páginas permiten abordar una lectura de extensión moderada, distinta de las novelas de gran recorrido o de las obras de divulgación científica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la decisión es llevarse esa edición. Sus 192 páginas la hacen manejable para una lectura seguida. La tapa blanda también facilita llevarla de viaje o prestarla.",
+      "texto": "La edición en tapa blanda consta de 192 páginas y ofrece un volumen de extensión moderada para transportar durante desplazamientos. El soporte físico permite leer sin dispositivos electrónicos y conservar el ejemplar junto a otras obras de ciencia ficción.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2.350, ¡El año del contacto! y 2037 Paraíso neuronal: 92 (Sueños de tinta) comparten con El Concilio del futuro: un mundo sin eureka el interés por escenarios asociados al futuro. Los dos primeros identifican una fecha concreta en sus títulos, mientras que Alejandro Gutiérrez Bolívar presenta su planteamiento mediante la idea de un mundo sin eureka.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560809582",
+        "isbn-9788484655800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ca5dc78807204f43",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

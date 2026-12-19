@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan relatos breves ilustrados, como Cuando te vas (SIN COLECCION) de Gastón Hauviller. Su extensión de 36 páginas y su inclusión en infantil lo alejan del lector adulto que quiere novela larga.",
+      "texto": "Encaja con lectores infantiles y con lectura compartida en voz alta, en solo 36 páginas de Gastón Hauviller. Su brevedad lo hace adecuado para una sesión corta y para releerlo entero sin que se haga largo. No encaja con quien busca un libro de capítulos, una novela infantil extensa o muchas historias en un solo volumen.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
         "categorias"
@@ -14,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuando te vas (SIN COLECCION) está en tapa dura con 36 páginas, resistente al uso infantil y pensado para lectura en voz alta y regalo. Al ser la única opción, es la edición de Tres Tigres Tristes que llega a casa.",
+      "texto": "La edición de Tres Tigres Tristes es en tapa dura y es el único formato disponible para sus 36 páginas. La tapa dura protege un álbum breve que se hojea muchas veces y se comparte con niños pequeños. No consta versión digital, así que la lectura se hace con el ejemplar físico entre manos.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Pequeño emocionario instantáneo (ALBUMES ILUSTRADOS), también de Gastón Hauviller, por compartir autoría y terreno infantil ilustrado. Aquel se presenta como un emocionario, centrado en nombrar emociones; este se titula Cuando te vas (SIN COLECCION), con el acento en una despedida. Sirven para comparar dos usos distintos del álbum breve del mismo autor.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412347036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bf7acd349e040f6",
+  "fuente_hash": "9e0248efef8a292d",
   "origen": "meta-web"
 }

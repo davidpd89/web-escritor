@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la colección Kaierak Bilduma y busca una obra de arte y diseño sobre compositoras. Zuriñe F. Gerenabarrena: 5 (Kaierak Bilduma. Basque Composers of the 21st Century) tiene 152 páginas y se lee como monografía breve; no encaja con quien espera una novela larga o un manual general.",
+      "texto": "Daniel Moro Vallina y Miren Iñarga firman un volumen de 152 páginas pensado para quienes siguen la creación musical vinculada a Musikene. No encajará con quien busque ficción narrativa ni con lectores ajenos a los compositores contemporáneos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, en la edición de Musikene de 2026-10-02. Con 152 páginas, la tapa blanda de Zuriñe F. Gerenabarrena: 5 (Kaierak Bilduma. Basque Composers of the 21st Century) permite subrayar y llevarlo a clase sin añadir peso; no hay versión en tapa dura ni en Kindle para este título.",
+      "texto": "La edición en Tapa blanda de Musikene reúne 152 páginas con un peso contenido para estudio o consulta en escritorio. Es la única opción indicada en el catálogo para este título, por lo que no ofrece alternativa digital ni cartoné.",
       "evidencias": [
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a 100 historias breves sobre diseño, de Cristóbal Páez, comparte el marco general de creación y catálogo, aunque aquí el eje recae en la autoría de Daniel Moro Vallina y Miren Iñarga. A diferencia de 100 fotografías que remueven la conciencia, de Varios autores, no se articula en torno a la fotografía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e1264d1710789b2a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,24 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de las persecuciones religiosas y sus consecuencias sociales. Sus 456 páginas y su atención a los procesos inquisitoriales encajan menos con quien busca una introducción breve a las creencias protestantes.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la inquisición protestante desde la perspectiva de la intolerancia religiosa y los mecanismos de persecución. El tratamiento reúne cuestiones como los procesos por brujería, la represión de los católicos, la hostilidad hacia la ciencia y la participación popular en los juicios.",
+      "texto": "Encaja con lectores adultos interesados en la inquisición protestante y en la persecución a los católicos. No encaja con quien busca historia religiosa sin conflicto, porque el título anuncia también caza de brujas, ataque a lo científico y juicios populares.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "José Luis Pozo Fajarnés aborda la persecución a los católicos, la caza de brujas, el ataque a lo científico y los juicios populares. El planteamiento se anuncia como una historia desconocida de la inquisicion protestante, dentro de Biblioteca de Historia.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y marcar pasajes de una obra de 456 páginas en soporte físico. La edición Kindle facilita llevar el contenido completo en un dispositivo electrónico, ajustar el tamaño de letra y realizar búsquedas durante la lectura.",
+      "texto": "En tapa blanda, sus 456 páginas se consultan y subrayan con comodidad en papel. En Kindle, ese mismo volumen se lleva en el móvil o en un lector electrónico y ocupa menos espacio en desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -29,19 +28,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la historia religiosa con Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas. Mientras este último aborda las celebraciones y tradiciones colectivas, la obra de José Luis Pozo Fajarnés examina los conflictos religiosos y las prácticas de persecución.",
+      "texto": "Frente a Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, este libro se centra en la inquisicion protestante y no en una ciencia secreta. Asia Menor en tiempos de Pablo, Lucas y Juan: Aspectos sociales y económicos para la comprensión del Nuevo Testamento (Colección el Almendro), de Eduardo Arens, también trata religión, pero desde el contexto social y económico del Nuevo Testamento.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788484654650"
+        "isbn-9791388032585",
+        "isbn-9788425455346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16df11d7c56b7299",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5633580e4a0bd9f",
+  "origen": "meta-web"
 }

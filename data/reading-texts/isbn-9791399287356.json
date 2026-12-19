@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una novela de 454 páginas encuadrada en Novela histórica y Aventuras. No encaja si quiere manual o desarrollo personal, porque El niño que pudo reinar de Manuel Fuentes Arbués se incluye en aventuras, novela histórica.",
+      "texto": "Encaja con quienes buscan relatos de aventuras y ambientación histórica en castellano. Puede quedarse corta para lectores que exijan una ficha de edad concreta o que prefieran ensayos sin trama de ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda · Angels Fortune Editions, con 454 páginas, que sostiene bien una lectura larga y permite marcas en margen. Al ser tapa blanda, pesa menos que la dura y resulta más manejable para leer seguido.",
+      "texto": "La tapa blanda de El niño que pudo reinar reúne 454 páginas en castellano editadas por Angels Fortune Editions, con fecha de publicación prevista para 2026-11-13. Es la única opción disponible en la ficha, pensada para quienes prefieren un volumen físico manejable frente a una edición digital o de bolsillo. Conviene tener en cuenta su extensión de 454 páginas si se busca una lectura rápida de viaje o un regalo de colección con cubierta rígida.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, comparte Novela histórica y figura protagonista con posible destino de poder, pero cambia autor y época. Con Amazonas: Las reinas guereras (Narrativas Históricas), de Javier Pellicer, coincide en históricas y se diferencia en escenario y planteamiento.",
+      "texto": "Comparte el terreno de la ficción histórica con Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, y con Andanzas en Las Indias del mar Océano, de Jesús González Cieza. A diferencia de El niño que pudo reinar, de Manuel Fuentes Arbués, esos títulos se sitúan en la prehistoria o en las travesías por el mar Océano.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786287897090",
-        "isbn-9788435065429"
+        "isbn-9788423370849",
+        "isbn-9791388195709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ab3868ab9436143",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

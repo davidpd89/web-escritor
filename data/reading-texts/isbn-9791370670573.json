@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Por qué no escribe usted un libro?, de Enrique \"Terry\", encaja con quien busca una novela en castellano de ciencia ficción y de lectura no muy larga. Con 230 páginas se lee en pocas sesiones, y no encaja con quien busque un manual sobre escritura o un libro de consulta.",
+      "texto": "Encaja con lectores adultos de ciencia ficción interesados en una obra de 230 páginas firmada por Enrique \"Terry\". No encaja con quien busca narrativa infantil ni un texto breve de consulta.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en castellano y en la edición de Grupo Editorial Círculo Rojo SL. Con 230 páginas cabe en un bolso o una mochila y se lee en pocas sesiones, tanto en casa como fuera. Al no haber Kindle ni audiolibro en los formatos disponibles, quien prefiera leer en el móvil o escuchar tendrá que optar por este ejemplar en papel.",
+      "texto": "¿Por qué no escribe usted un libro?, de Enrique \"Terry\", consta solo en tapa blanda, sin alternativa digital registrada para leer en pantalla. Con 230 páginas, el volumen en papel resulta ligero para trayectos y para leer fuera de casa sin cargar una edición gruesa. Quien prefiera subrayar o prestar el ejemplar tendrá que hacerlo sobre ese único formato.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, que se presenta como un thriller de adviento, ¿Por qué no escribe usted un libro? se sitúa en la ciencia ficción. Ambos son novelas en castellano de extensión contenida, pero uno se apoya en el suspense ligado a la Navidad y el otro en un marco de ciencia ficción.",
+      "texto": "Se puede comparar con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, como otra propuesta contemporánea del catálogo con autoría distinta. ¿Por qué no escribe usted un libro? se diferencia por su título en forma de pregunta y por la firma única de Enrique \"Terry\".",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788427055063"
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "319f307bb99816c6",
+  "fuente_hash": "e836961307bb6c29",
   "origen": "meta-web"
 }

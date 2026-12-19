@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren leer un clásico de ciencia ficción de H.G. Wells sin empezar por sus novelas más extensas. No encaja con quien busque un ensayo o un relato actual, porque este título pertenece a la ciencia ficción clásica y tiene 224 páginas.",
+      "texto": "La guerra de los mundos (Pocket), de H.G. Wells, encaja con lectores de ciencia ficción que quieren una novela de 224 páginas en formato manejable. No encaja con quien prefiere narrativa realista, una extensión mucho mayor o relatos sueltos. Se lee en pocas sesiones y sirve como primera toma de contacto con el autor citado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda en esta edición Pocket, un formato cómodo para llevar sus 224 páginas en el bolso o la mochila. Esa presentación lo hace práctico para leerlo en trayectos y retomarlo en cualquier momento.",
+      "texto": "Está en tapa blanda y suma 224 páginas, un grosor cómodo para mochila, transporte y lectura en ratos cortos. La cubierta flexible se marca si va suelta entre otros objetos, así que conviene llevarla protegida. No hay opción en pantalla en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El hombre invisible, de H.G. Wells, por autoría y ciencia ficción. Se diferencia de La isla del doctor Moreau en el escenario de conflicto que anuncia el título, aquí entre mundos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491055419",
+        "isbn-9788408289197"
       ]
     }
   ],

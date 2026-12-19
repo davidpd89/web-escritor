@@ -3,31 +3,39 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 200 páginas se llevan con facilidad en bolso y permiten lectura en trayectos. Es el único formato y corresponde a la edición de Narrativa en tapa blanda.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de narrativa contemporánea que se sienten atraídos por un título como El enunciado y la constelación. No encaja con quien busca un manual práctico o una novela de género muy marcado.",
       "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de El enunciado y la constelación, de Franco Félix, resulta práctica para leer sus 200 páginas en sesiones seguidas en casa o en transporte. El volumen flexible se guarda junto a otras novelas contemporáneas sin ocupar como un tomo duro. Para llevarlo a un club de lectura, se transporta y se marca con facilidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte estante con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que también es narrativa contemporánea de autoría actual pero con dos autoras. Se diferencia de 25 últimos veranos (Memorias), de Stephan Schäfer, que es memoria y no novela de Franco Félix.",
+      "texto": "Se puede comparar con 4 Pecados capitales, de Manuel Amores Torrijos, como otra opción de narrativa actual del catálogo. Se diferencia porque El enunciado y la constelación, de Franco Félix, no anuncia pecados en su título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9791388477720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bec1ffde484a90db",
+  "fuente_hash": "f57ca89a846fab34",
   "origen": "meta-web"
 }

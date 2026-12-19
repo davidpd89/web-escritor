@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer Memorias de un sueño de Emelina López como relato en primera persona sobre un proyecto personal. No encaja con quien busca manual o novela inventada, porque se encuadra en Biografías y memorias y Arte y diseño.",
+      "texto": "Conecta con lectores interesados en memorias breves con sensibilidad artística, y encaja peor con quien busque manuales prácticos o ficción de género. Memorias de un sueño, de Emelina López, suma 158 páginas editadas por Peripeciaslibros. Quienes esperen un tratado académico o un relato de aventuras hallarán otra propuesta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Memorias de un sueño de Emelina López se edita en tapa blanda de Peripeciaslibros con 158 páginas en castellano. El formato blando facilita la lectura seguida, el subrayado y las anotaciones al margen. Con ese peso contenido, resulta cómodo para llevar, prestar y conservar como memoria personal.",
+      "texto": "La edición en tapa blanda de Peripeciaslibros ofrece un formato ligero para leer Memorias de un sueño de principio a fin en pocas tardes. Con 158 páginas, resulta cómoda de transportar en bolso o mochila sin requerir dispositivos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles",
-        "idioma",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, Memorias de un sueño propone una extensión más contenida de 158 páginas. Se distingue de 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, al no centrarse en la reconstrucción histórica de un dramaturgo concreto.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "31396b81817bfab8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

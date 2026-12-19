@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca clásicos de Lev Tolstói y disfruta de la novela histórica en formato breve. No encaja con quien busca una saga extensa de narrativa contemporánea o espera una historia ambientada en el presente.",
+      "texto": "Encaja con lectores adultos de Lev Tolstói que prefieren una novela de 206 páginas frente a sus obras más extensas. No encaja con quien busca una historia infantil o un romance contemporáneo.",
       "evidencias": [
         "autores",
-        "categorias",
-        "titulo"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, Jadzhi Murat se lleva bien fuera de casa y se sostiene sin la rigidez de una cubierta dura durante sus 206 páginas. En Kindle se tiene entero en el móvil para leer en trayectos, alternarlo con otra novela de Lev Tolstói o retomarlo sin cargar el papel. Para anotar a mano, el ejemplar impreso resulta más directo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas), del mismo Lev Tolstói, este título presenta un episodio concentrado en lugar de una trama familiar amplia. Comparado con Anna Karénina (VINTAGE), comparte autoría pero cambia el escenario y el foco narrativo dentro de los clásicos.",
+      "texto": "Se compara con La felicidad conyugal (Clásica), de Lev Tolstói, por compartir autoría. Se diferencia porque Jadzhi Murat se presenta como novela histórica, mientras que aquel título apunta a la vida conyugal.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058397",
-        "isbn-9791388015878"
+        "isbn-9788408325802",
+        "isbn-9788410907904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c43b41210a1717e",
+  "fuente_hash": "55ddcf6b33245d50",
   "origen": "meta-web"
 }

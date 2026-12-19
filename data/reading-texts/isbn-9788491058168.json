@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Franz Kafka en relatos breves y acercarse a los clásicos sin afrontar una novela larga. No encaja con quien busque una historia contemporánea ligera o un solo relato extenso.",
+      "texto": "Encaja con quien quiere La metamorfosis y otros cuentos: Ediciones icónicas, de Franz Kafka, en solo 144 páginas. Al reunir cuentos, permite terminar una pieza en una sesión y dejar otra para otro día. Quien busque una novela extensa de un solo argumento encontrará aquí relatos breves.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Clásicos en castellano ofrece libro de bolsillo y Kindle, con 144 páginas. El bolsillo cabe en un bolso y permite leer un cuento completo en una sesión corta. El Kindle guarda la misma selección en el móvil y facilita releer un cuento concreto sin cargar el libro.",
+      "texto": "La metamorfosis y otros cuentos: Ediciones icónicas, de Franz Kafka, se ofrece en tapa blanda y en Kindle. La tapa blanda de Penguin Clásicos es libro de bolsillo, con 144 páginas para llevar en bolso, subrayar un cuento y prestarlo. El Kindle permite leer en móvil o lector, cambiar el tamaño de letra y retomar un relato en trayectos sin cargar el ejemplar.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La Metamorfosis. Y otros relatos, de Franz Kafka, porque ambos reúnen esa pieza con otros textos breves. Se diferencia en la edición y en la extensión concreta de esta propuesta de 144 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788441444928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "707032c5feeced59",
+  "fuente_hash": "a31e731aaef7f79d",
   "origen": "meta-web"
 }

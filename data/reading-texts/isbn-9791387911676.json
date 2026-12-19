@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en viajes que disfrutan de estampas breves y de la escritura de Josefina Martos Peregrín. Quien busque una guía práctica con direcciones y horarios encontrará aquí una lectura de viaje, no un manual de ruta.",
+      "texto": "Encaja con quien busca un libro de viajes en castellano de Josefina Martos Peregrín, Estampas japonesas: 37 (Arrayanes), con 189 páginas. El título lo identifica como el n.º 37 de Arrayanes, útil para ubicarlo en esa serie. No encaja con quien busca una novela o una guía infantil.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 189 páginas en el bolso durante un viaje. Su extensión permite leerlo por estampas sin necesidad de seguir un orden estricto.",
+      "texto": "Solo consta en tapa blanda, en edición de Editorial Nazarí de 189 páginas. En papel se lee en casa o de viaje sin batería y se puede prestar. No consta en Kindle, así que no sirve para llevarlo solo en el móvil.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Ejemplares vivos a la luz de la luna, de Josefina Martos Peregrín, por compartir autora. Se diferencia porque este lleva estampas japonesas en el título y se incluye en viajes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412408065"
       ]
     }
   ],

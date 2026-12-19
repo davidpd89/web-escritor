@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mons. Constantino Maradei D., de Daniel Albarran, encaja con quien busca biografías y memorias de perfil religioso. No encaja con quien espera ficción o un estudio general de historia.",
+      "texto": "Encaja con quien busca biografías y memorias breves, centradas en Mons. Constantino Maradei D. según el título. No encaja con quien busca ficción o una biografía extensa, porque tiene 100 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mons. Constantino Maradei D., de Daniel Albarran, solo está en Tapa blanda, con 100 páginas que se leen en una tarde y pesan poco en estantería y mochila. Lulu Press lo edita en ese único soporte, manejable para subrayar y para consulta breve, con encuadernación flexible que facilita la lectura seguida.",
+      "texto": "Solo consta en tapa blanda, en la edición de Lulu Press de 2013-12-05, así que quien lo quiera en Kindle o en audiolibro tendrá que buscar otra edición. Son 100 páginas en castellano sobre Mons. Constantino Maradei D., un grosor que se lleva en un bolso, se lee en dos sesiones y se presta sin el peso de una biografía extensa. En papel, además, se pueden subrayar nombres, marcar fechas y volver a un pasaje de Daniel Albarran con un simple papelito entre las hojas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1 de 700. Mi historia, de Rocío Ortega López, por presentarse también como historia personal. Mons. Constantino Maradei D., de Daniel Albarran, se diferencia porque el título nombra a la persona biografiada y no usa la primera persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388202933"
       ]
     }
   ],

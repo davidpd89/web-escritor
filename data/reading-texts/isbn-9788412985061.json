@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412985061",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales de la enseñanza y lectores interesados en la atención educativa al alumnado con altas capacidades intelectuales. Su enfoque sobre el aula y el centro escolar lo diferencia de los libros destinados directamente a niños o centrados exclusivamente en la crianza familiar.",
+      "texto": "La atención educativa al alumnado con altas capacidades intelectuales es el centro de Educación inclusiva y altas capacidades intelectuales: La respuesta en el aula y en el centro: 104 (Colección Manuales). Su enfoque sobre el aula y el centro escolar encaja con docentes y profesionales educativos, pero no con quien busca una obra de divulgación general sobre la inteligencia.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta 114 páginas en castellano y pertenece a Colección Manuales. Su extensión permite combinar una lectura completa con consultas posteriores durante la preparación de actuaciones educativas relacionadas con las altas capacidades intelectuales.",
+      "texto": "Con 114 páginas, el manual de Ceferino Artiles Hernández se publica en tapa blanda. Este formato permite consultar en papel los contenidos relacionados con la educación inclusiva y las altas capacidades intelectuales, tanto para una lectura seguida como para volver a los apartados de interés profesional.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "autores",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte con este manual el interés por la formación y el desarrollo de capacidades. Sin embargo, María José Rivas aborda la gestión del talento y la transformación digital, mientras Ceferino Artiles Hernández centra su obra en la inclusión educativa y las altas capacidades dentro del aula y del centro escolar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebd6cfd9e63b1c5f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5e1230c522f2f36a",
+  "origen": "copilot-web"
 }

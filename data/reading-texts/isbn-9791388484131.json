@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de las aventuras dibujadas y de un héroe enmascarado. Quien busque una novela solo con texto o una historia larga y densa no encontrará aquí ese formato.",
+      "texto": "El zorro: La era oscura encaja con lectores que disfrutan de las aventuras contadas mediante el lenguaje del cómic. Sus 96 páginas ofrecen una lectura gráfica de extensión contenida, distinta de la experiencia de una novela convencional en prosa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 96 páginas que se leen en una o dos sesiones y se llevan con facilidad. Esa brevedad lo hace cómodo para empezar la serie, para regalar y para releer las viñetas.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne las 96 páginas del cómic en un volumen fácil de manejar. El formato físico permite apreciar la composición de las páginas y conservar el ejemplar junto a otras obras de narrativa gráfica.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 6. Corto Maltés En Siberia (B/N), de Hugo Pratt, Álvaro Pons, que también propone aventura dibujada, aunque con otro héroe, otro dibujo y otro periodo. Frente a Ace of Spades, de David Rubín, Benja Amorín, El zorro: La era oscura, de Howard Chaykin y Jorge Fornés, se apoya en un personaje clásico de capa y espada.",
+      "texto": "El zorro: La era oscura y 6. Corto Maltés En Siberia (B/N) permiten comparar dos propuestas de narrativa gráfica. La primera pertenece a Howard Chaykin y Jorge Fornés, mientras que la segunda figura bajo la autoría de Hugo Pratt y Álvaro Pons y se presenta en blanco y negro.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467944372",
-        "isbn-9791370520021"
+        "isbn-9788467944372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "718ebb29fcc3c6b7",
-  "origen": "meta-web"
+  "fuente_hash": "86acee9c5e5556cb",
+  "origen": "chatgpt-web"
 }

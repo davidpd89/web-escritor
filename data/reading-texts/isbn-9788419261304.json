@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Thom Yorke y Stanley Donwood y quiere un libro visual vinculado a arte y diseño y cómic. No encaja con quien busca una guía práctica o una novela al uso, porque El miedo acecha al territorio (REALIDADES) es una obra de 312 páginas en tapa blanda editada por Realidades.",
+      "texto": "Encaja con lectores adultos interesados en arte y diseño y en la autoría de Thom Yorke y Stanley Donwood. Sus 312 páginas lo alejan de quien busque una novela breve o un libro infantil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 312 páginas de El miedo acecha al territorio (REALIDADES) muestran mejor el trabajo gráfico de Thom Yorke y Stanley Donwood y aguantan la relectura. Es el único registro, pensado para ver imágenes a buen tamaño y conservarlo en estantería.",
+      "texto": "La edición de Realidades en tapa blanda presenta El miedo acecha al territorio en 312 páginas de arte y diseño que se hojean con más facilidad que en una edición rígida del mismo grosor. El papel conviene para detenerse en cada página y volver atrás sin depender de una pantalla, aunque la cubierta flexible se marca antes al transportarlo. No hay formato digital, por lo que no se puede consultar en el móvil ni ampliar detalles en pantalla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte terreno visual con 100 fotografías que remueven la conciencia, pero este título se firma por Thom Yorke y Stanley Donwood y se sitúa en arte y diseño. Frente a 100 historias breves sobre diseño, no se anuncia como recorrido por historias breves, sino como un volumen de 312 páginas con ese título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3143e82c7e1f947d",
+  "fuente_hash": "b97ada6aae28ad38",
   "origen": "meta-web"
 }

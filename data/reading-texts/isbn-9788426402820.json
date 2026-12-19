@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a seguidores del humor gráfico que disfrutan de las viñetas de Flavita Banana y Covadonga D'Lom. No encaja con lectores de narrativa tradicional o de aventuras clásicas, ya que la obra se centra en el cómic y el diseño artístico.",
+      "texto": "Encaja con lectores de cómic y humor de Covadonga D'Lom y Flavita Banana. No encaja con quien busca una novela solo en texto, porque se clasifica como cómic y novela gráfica y tiene 128 páginas.",
       "evidencias": [
         "autores",
         "categorias",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con 128 páginas, es un formato compacto apto para llevar en el bolso o leer en el transporte público. La portada flexible facilita la manipulación frecuente sin el peso de la cuida dura.",
+      "texto": "Consta solo en tapa blanda, manejable para leer las 128 páginas en papel. No consta edición digital entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con «Crecer es bonito (Sarah's Scribbles 5) (Biblioteca Sarah Andersen)», de Sarah Andersen, aunque esta última explora el proceso creativo de la autora sobre la serie. También dialoga con «Esa canción de mierda que crees que habla de ti», de JUARMA, ya que ambos textos combinan humor y estructura gráfica, diferenciándose Curvy por su enfoque en la identidad y los estereotipos corporales.",
+      "texto": "Se compara con COLS - La cara B, de Clara Cábez y Olivia Cábez, por situarse también entre títulos gráficos del catálogo. Frente a Esa canción de mierda que crees que habla de ti, de JUARMA, cambia la autoría, que aquí es de Covadonga D'Lom y Flavita Banana.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388220555",
+        "isbn-9791399121605",
         "isbn-9791399121674"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d56d0ee03093129",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "c015a0b562b269c1",
+  "origen": "meta-web"
 }

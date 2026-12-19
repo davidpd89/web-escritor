@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de Historia y quiere revisar mitos alrededor de dos figuras históricas. La alfombra de Cleopatra: Mitos, errores y falacias en torno a dos personajes históricos (Historia. Serie menor), de Antonio C. Ledo Caballero, propone esa revisión desde el ensayo histórico y no como novela.",
+      "texto": "Se dirige a lectores adultos interesados en Cleopatra y en revisar las creencias que rodean a los personajes históricos. Su planteamiento gira en torno a los mitos, errores y falacias, por lo que encaja con quien busca contrastar relatos sobre el pasado. No está orientado a quien prefiere una novela histórica o una narración de ficción sobre Cleopatra.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda mitos, errores y falacias en torno a dos personajes históricos, como indica el propio título. Se presenta dentro de Historia. Serie menor y cuenta con 376 páginas en la edición de Ediciones Cátedra.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda los mitos, errores y falacias relacionados con dos personajes históricos, con Cleopatra como referencia explícita del título. El enfoque consiste en cuestionar las interpretaciones y creencias asociadas a esas figuras, en lugar de presentar una narración histórica de ficción. Sus 376 páginas pertenecen a la colección Historia. Serie menor, de Ediciones Cátedra.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, La alfombra de Cleopatra: Mitos, errores y falacias en torno a dos personajes históricos (Historia. Serie menor) ofrece 376 páginas de Ediciones Cátedra para subrayar y consultar como volumen de Historia. En Kindle se lleva entero en el móvil y permite buscar nombres y mitos y llevar las notas a mano.",
+      "texto": "Puede leerse en tapa blanda o en Kindle, según se prefiera un volumen físico o una edición digital. La tapa blanda reúne 376 páginas y permite consultar el libro en papel, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen. Para quien quiera conservarlo en una biblioteca física o regalar un ejemplar impreso, la tapa blanda responde a ese uso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), ya que ambos títulos estudian figuras del pasado, aunque uno cuestiona mitos sobre personajes históricos y el otro se centra en la actividad diplomática medieval. También comparte con 100 años de Pulgarcito: La revista donde empezó todo el interés por revisar un referente histórico, pero cambia la historia de una publicación por el examen de creencias sobre Cleopatra y otra figura histórica.",
+      "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "265475374623a0da",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

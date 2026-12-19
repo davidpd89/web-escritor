@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la ciencia ficción y de las historias por entregas. No encaja con quien busque una novela autoconclusiva, porque 86 -eighty six- Vol. 1, de Asato Asato, abre una serie y el título lo identifica como el n.º 1.",
+      "texto": "Encaja con lectores juveniles de ciencia ficción que empiezan 86 -eighty six-, y el título lo identifica como el n.º 1. No encaja con quien busca una historia autoconclusiva sin continuación.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción entre los formatos disponibles es la tapa blanda, en castellano y en la edición de Sekai Editorial, con fecha de publicación del 2026-08-28. Sus 200 páginas permiten leerlo en sesiones cortas y llevarlo en mochila o bolso sin cargar con un tomo grueso. Como el título lo identifica como el Vol. 1, conviene empezar por este ejemplar de Asato Asato antes de seguir la serie.",
+      "texto": "La opción disponible es Tapa blanda, con 200 páginas en papel. Es el formato para leerlo en mano y guardarlo junto al siguiente volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 86 -eighty six- Vol. 2: -, de Asato Asato, por serie, autoría y ciencia ficción juvenil. Este título lo identifica como el n.º 1, así que funciona como puerta de entrada y el otro como continuación. Frente a 1984, de George Orwell, aquí manda la lectura por volúmenes frente a un título independiente.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399264593",
+        "isbn-9788445021248"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías contadas mediante el lenguaje del cómic. Sus 60 páginas responden a quienes buscan una aproximación breve, más que a quienes prefieren una biografía extensa en prosa.",
+      "texto": "Encaja con lectores interesados en las biografías contadas mediante el cómic y la novela gráfica. Sus 60 páginas ofrecen una lectura de extensión reducida, frente a quienes buscan una biografía extensa desarrollada exclusivamente en prosa.",
       "evidencias": [
         "categorias",
         "numero_paginas"
@@ -12,18 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 60 páginas en castellano. Su extensión reducida permite manejar el ejemplar durante sesiones breves de lectura y conservarlo junto a otros cómics del autor.",
+      "texto": "La edición en tapa blanda reúne 60 páginas en castellano. Su extensión reducida facilita el transporte y permite abordar la lectura gráfica en pocas sesiones, sin necesidad de manejar un volumen de gran grosor.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con La balada del norte. Tomo 1 (Sillón Orejero) y La balada del norte. Tomo 2 (Sillón Orejero), ambos de Alfonso Zapico. Mientras Ramón Rubial pertenece al ámbito biográfico, los otros títulos sitúan sus historias en Madrid, 1933, y Oviedo, 1934, respectivamente.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410332195",
+        "isbn-9788410332201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "427a7d964c8217a2",
+  "fuente_hash": "c5bc13e48dadb0d2",
   "origen": "chatgpt-web"
 }

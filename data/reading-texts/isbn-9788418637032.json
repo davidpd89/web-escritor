@@ -3,42 +3,56 @@
   "familia": "infantil",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Coraline (edición ilustrada) encaja con lectores infantiles que buscan fantasía con elementos de terror y aventuras. La combinación de estos géneros permite distinguirla de las lecturas infantiles centradas únicamente en el humor o las situaciones cotidianas. Sus 176 páginas ofrecen una extensión contenida, aunque la presencia del terror puede resultar incómoda para lectores sensibles a ese género.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "La participación de Aurélie Neyret distingue esta edición ilustrada de la obra de Neil Gaiman. Salamandra presenta el volumen en tapa dura, con 176 páginas en castellano, dentro de su colección de narrativa infantil.",
+      "texto": "Coraline (edición ilustrada) es una edición en tapa dura publicada por Salamandra el 14 de octubre de 2021. Cuenta con 176 páginas en castellano y acredita a Neil Gaiman y Aurélie Neyret. Su principal rasgo distintivo es la presentación ilustrada indicada en el título, combinada con una encuadernación de tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formato_edicion",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite disfrutar del componente gráfico de esta edición ilustrada y conservar el ejemplar físico. Kindle facilita la lectura portátil, mientras que el audiolibro ofrece acceso a la narración mediante la escucha, sin la experiencia visual del volumen impreso.",
+      "texto": "Coraline (edición ilustrada) puede elegirse en tapa dura, Kindle o audiolibro según la forma de lectura. La tapa dura corresponde a la edición ilustrada de Salamandra, con 176 páginas, y permite conservar el volumen físico. Kindle facilita la lectura en dispositivos compatibles, mientras que el audiolibro permite escuchar la obra sin depender de la lectura en pantalla o papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coraline, de Neil Gaiman, recoge la misma historia, mientras que esta edición incorpora la participación gráfica de Aurélie Neyret. Los diarios de Cereza 1 - El zoo petrificado comparte la autoría de Aurélie Neyret, pero corresponde a otra historia desarrollada junto a Joris Chamblain.",
+      "texto": "Coraline (edición ilustrada) puede compararse con Biblioteca vertigo the sandman 02. casa de muñecas por la autoría compartida de Neil Gaiman. También tiene un vínculo con Los diarios de Cereza 1 - El zoo petrificado, en el que participa Aurélie Neyret. La diferencia está en el enfoque identificado para Coraline (edición ilustrada): combina fantasía, terror y aventuras dentro de una obra dirigida al público infantil.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "lib-0001",
+        "isbn-9791370582050",
         "isbn-9788420486291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86ecd5f290ca92a2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b687b1f51ac8f044",
+  "origen": "copilot-web"
 }

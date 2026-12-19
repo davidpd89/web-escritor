@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos los cuentos (Random House) se dirige a lectores adultos interesados en los relatos de Gabriel García Márquez y en la narrativa con elementos fantásticos. Sus 512 páginas reúnen una propuesta de lectura distinta de una novela con una única trama continuada.",
+      "texto": "Es para lectores adultos que quieren los cuentos de Gabriel García Márquez reunidos en un solo volumen de 512 páginas. Permite leer por piezas sueltas; no encaja con quien busque una única novela con una sola trama continuada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Random House en tapa blanda reúne 512 páginas y permite consultar el volumen en papel. La tapa dura ofrece una encuadernación más rígida, Kindle facilita llevar la lectura en un dispositivo electrónico y el audiolibro permite escuchar los textos.",
+      "texto": "En tapa dura aguanta mejor la relectura y el regalo, y en tapa blanda resulta más ligero para llevarlo fuera de casa. En Kindle se transportan las 512 páginas en el móvil, mientras que el audiolibro permite escucharlo sin leer en pantalla ni en papel.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con En agosto nos vemos, también de Gabriel García Márquez, Todos los cuentos ofrece relatos reunidos en lugar de una obra narrativa única. Y frente a Crónica de una muerte anunciada (Best Seller | Ediciones Conmemorativas), la diferencia está en leer muchas historias breves frente a seguir un solo caso, el de Santiago Nasar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466395137",
+        "isbn-9788466395076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28c8639bcfbec248",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f1c6a68d65de5efa",
+  "origen": "meta-web"
 }

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía y quiere acercarse a Alejandra Pizarnik a través de La extracción de la piedra de locura. Otros poemas: 292 (Visor de Poesía). Quien no busque un poemario de 120 páginas en esa línea no encuentra aquí su lectura.",
+      "texto": "Encaja con lectores adultos de poesía que ya leen a Alejandra Pizarnik o quieren entrar en su obra por un volumen de 120 páginas. El título anuncia otros poemas junto a La extracción de la piedra de locura, así que sirve para leer piezas sueltas y volver a ellas. Quien busque una novela o una biografía seguida encontrará poemas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 120 páginas de Visor Libros, formato habitual para llevar el poemario y releer. Al contar solo con esa edición, la lectura se hace en papel, con el libro de 292 como referencia de colección.",
+      "texto": "Se vende solo en tapa blanda, con 120 páginas de poesía de Alejandra Pizarnik. Es ligero para llevarlo encima, abrirlo por un poema concreto y subrayar versos sin cargar con un tomo grueso. Quien lo quiera para regalar o conservar debe contar con una cubierta flexible.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poesía completa, de Alejandra Pizarnik, anuncia un alcance más amplio que este libro de poemas concreto. En esta noche, en este mundo (Poesía portátil) comparte autora y se presenta como poesía portátil.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788439733423",
+        "isbn-9788426424693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4b0b9d4ddc2754d",
+  "fuente_hash": "807a277bcce4a9a5",
   "origen": "meta-web"
 }

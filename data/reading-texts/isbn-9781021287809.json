@@ -1,41 +1,39 @@
 {
   "id": "isbn-9781021287809",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que investigan la historia de la farmacia, las fórmulas medicinales y los antiguos repertorios farmacéuticos en castellano. Por su organización como colección de fórmulas y catálogo, resulta menos adecuado para quien busca una historia narrativa de la medicina o explicaciones introductorias sobre medicamentos actuales.",
+      "texto": "Encaja con quien busca una farmacopea en castellano con fórmulas de la Matritense y la Española. No encaja con quien busca indicaciones farmacéuticas actuales para preparar o tomar un medicamento.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 416 páginas en castellano, una presentación física apropiada para localizar y revisar fórmulas durante una consulta documental. El volumen permite mantener juntas las preparaciones farmacéuticas y el catálogo complementario, con la posibilidad de marcar referencias directamente en papel.",
+      "texto": "La edición de Legare Street Press es en tapa blanda y tiene 416 páginas. Con ese grosor, lo práctico es consultarla en mesa al buscar fórmulas de la Matritense y la Española, no llevarla encima a diario. No consta otro formato para leerla en pantalla o escucharla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Breve Reseña De Los Fenómenos Que Presentan Los Cuerpos En El Estado Esferoidal: Según Las Lecciones Que De Esta Nueva Parte De La Física Ha Dado En ... En El Curso Académico De 1855 Á 1856 comparte la autoría atribuida a Anónimo y el carácter de texto científico, pero aborda fenómenos físicos en lugar de fórmulas farmacéuticas. La comparación permite distinguir entre una recopilación práctica de preparaciones y una exposición de conocimientos de física.",
+      "texto": "Se parece a Curso Superior De Religion en que ambos aparecen firmados por Anónimo y son reediciones de textos antiguos. Se diferencia en el asunto: aquí mandan las fórmulas farmacéuticas y allí la religión.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9781021273420"
+        "isbn-9781021250063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de847368b099ca17",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9d6c9a835ee39c24",
+  "origen": "meta-web"
 }

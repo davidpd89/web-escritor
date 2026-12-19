@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren iniciarse en los clásicos de aventuras mediante la adaptación de Consuelo Delgado. No encaja con quien busca el texto íntegro original, porque esta edición consta de 96 páginas y está incluida en infantil.",
+      "texto": "Las aventuras de viajes son el eje de Susaeta - La vuelta al mundo en 80 días (Nuevos clásicos juveniles), una adaptación de Consuelo Delgado destinada al público infantil. Sus 96 páginas ofrecen una extensión contenida para acercarse a un clásico juvenil. Por su orientación aventurera, encaja menos con quien busca relatos centrados en el romance o el terror.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta - La vuelta al mundo en 80 días (Nuevos clásicos juveniles) solo está en tapa dura, de Susaeta Ediciones. Sus 96 páginas en esa encuadernación aguantan bien el uso escolar y el préstamo entre lectores. Al ser tapa dura, sirve para regalo y para tener en estantería sin que se doble.",
+      "texto": "Susaeta - La vuelta al mundo en 80 días (Nuevos clásicos juveniles) se presenta en tapa dura, con 96 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca infantil y utilizarlo para lecturas repetidas. Su extensión también facilita repartir la lectura en sesiones breves.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - La isla misteriosa (Nuevos clásicos juveniles) comparte con este libro la orientación aventurera y la adaptación de Consuelo Delgado. La diferencia está en el tipo de aventura anunciado: una isla misteriosa frente a una vuelta al mundo. Ambos pertenecen a la colección Nuevos clásicos juveniles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3afe3d6b7ec6743e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

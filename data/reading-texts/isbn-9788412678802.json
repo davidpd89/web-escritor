@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Arte y diseño que quieren un volumen de 1522 páginas de Xavier Mollà i Revert en castellano. No encaja con quien busca novela histórica, infantil o ficción narrativa, porque 720 retrats se incluye en arte y diseño.",
+      "texto": "Encaja con quien busca arte y diseño en torno a retratos y acepta un volumen de consulta de Xavier Mollà i Revert. Sus 1522 páginas lo convierten en obra para hojear por partes en mesa, no para leer seguida. No encaja con quien quiera un libro ligero, de viaje o de consulta rápida en pocos minutos.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, 720 retrats ofrece sus 1522 páginas de Ed. Xavier Mollà I Revert con una encuadernación que soporta peso y consulta frecuente. Al ser el único formato disponible, es la opción para regalo, archivo y lectura en mesa.",
+      "texto": "Solo consta en tapa dura, una cubierta necesaria para sostener 1522 páginas sin que el lomo sufra tanto al abrirlo. Está pensado para consultar apoyado en mesa y guardar en estantería con espacio. Llevarlo encima resulta poco práctico por volumen y peso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Al bell mig de l'avenc, de Xavier Mollà i Revert, comparte autoría completa de Xavier Mollà i Revert y edición del mismo autor-editor. Frente a La sort de trobar un trèvol, de Xavier Mollà i Revert, mantiene el mismo creador y sello, cambiando el contenido dentro del ámbito de Xavier Mollà i Revert.",
+      "texto": "Comparte autor con La sort de trobar un trèvol, de Xavier Mollà i Revert. Frente a Unánime: Cocina y fotografía, de Bernd H. Knöller y Xavier Mollà i Revert, aquí el foco del título son los retratos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412678888",
-        "isbn-9788412115994"
+        "isbn-9788412115994",
+        "isbn-9788494520242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebb5b85451591d78",
+  "fuente_hash": "693748d09498cb06",
   "origen": "meta-web"
 }

@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea con ciencia ficción y le interesa imaginar varios fines del mundo. No encaja con quien busca ciencia ficción técnica de naves y sistemas ni una novela realista sin especulación.",
+      "texto": "Está pensado para lectores adultos que siguen a Andrea Chapela y buscan una novela de 320 páginas. No encaja con quien quiera un texto corto para una tarde.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 320 páginas se leen con calma en casa o en un viaje largo. En Kindle se lleva entero en el móvil, y en audiolibro se sigue la historia sin depender de la página.",
+      "texto": "La tapa blanda da el ejemplar en papel de 320 páginas. El Kindle lo reduce al móvil y el audiolibro permite escucharlo sin leer en pantalla.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Todos los fines del mundo / All the Ends of the World, de Andrea Chapela, con el título ampliado en inglés. También aparece junto a 1984, de George Orwell, un clásico de otro tiempo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073857451",
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8498cf0d45019dd1",
+  "fuente_hash": "a9618575f88b19ad",
   "origen": "meta-web"
 }

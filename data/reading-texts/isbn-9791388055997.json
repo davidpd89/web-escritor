@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen academias de magia y romance fantástico; el título lo identifica como el n.º 6 y pide haber leído los anteriores. No encaja con quien busque una novela en prosa sin ilustraciones o una entrada independiente, porque es parte de una colección en curso.",
+      "texto": "Encaja con público juvenil que lee cómic de fantasía y romance en una academia de magia. El título lo identifica como vol6, así que encaja menos con quien no haya leído los volúmenes anteriores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 164 páginas en la edición de Milky Way Ediciones. Ese formato ligero facilita llevar el tomo y pasar páginas con viñetas, sin necesidad de dispositivo.",
+      "texto": "La tapa blanda hace manejable Reviviendo mis días en la academia de magia vol6, un tomo de cómic de 164 páginas para leer seguido, llevar encima o guardar junto a los demás volúmenes. Es el único formato disponible, pensado para el papel y para pasar páginas con rapidez. Quien siga la serie en estantería mantendrá así la continuidad de formato.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación inmediata es con Reviviendo mis días en la Academia de magia vol7, del mismo entorno y con numeración siguiente. Frente a ese tomo, este es el paso previo en la serie que marca el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495243"
       ]
     }
   ],

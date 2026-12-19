@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Mil otoños. ED. Regular: 3 de Meng Xi Shi y busca Fantasía, Romantasy y Romance en clave de cómic y novela gráfica; el título lo identifica como el n.º 3. No encaja con quien evita continuaciones o quiere una historia autoconclusiva, porque arrastra trama previa en 508 páginas.",
+      "texto": "Encaja con lectores que buscan combinar fantasía y romance en una obra de larga extensión. Sus 508 páginas y su pertenencia a una colección numerada pueden resultar menos adecuadas para quienes prefieren lecturas breves e independientes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 508 páginas editadas por Norma Editorial en castellano. Ese formato aligera el tomo para lectura seguida y transporte, aunque soporta peor que la tapa dura el uso intensivo en estantería.",
+      "texto": "La edición en tapa blanda de Norma Editorial contiene 508 páginas en castellano, una extensión que conviene tener en cuenta si se pretende llevar el libro a diario. La cubierta flexible permite prescindir de la rigidez y el peso adicional de una encuadernación en tapa dura. Para quienes coleccionan las entregas de Meng Xi Shi, este volumen mantiene la denominación ED. Regular de Mil otoños 02. ED. Regular: 2 y Mil otoños 04. ED. Regular: 4.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mil otoños 02. ED. Regular: 2 y Mil otoños 04. ED. Regular: 4 comparten autoría con este volumen de Meng Xi Shi. La diferencia entre los tres títulos está en su numeración, que permite distinguir las entregas y organizar la lectura de la colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467983555",
+        "isbn-9788467986372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b37d0b3c07c66d9",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

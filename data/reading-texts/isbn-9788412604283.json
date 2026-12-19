@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788412604283",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord), de Damien Echols, se dirige a lectores interesados en prácticas espirituales, filosofía y desarrollo personal. Su enfoque vincula la espiritualidad con una experiencia de supervivencia personal, por lo que se aparta de los tratados exclusivamente teóricos.",
+      "texto": "Las prácticas espirituales vinculadas a una experiencia en el corredor de la muerte son el eje de ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord). Damien Echols sitúa el libro en el ámbito de la espiritualidad y la experiencia personal. Encaja con adultos interesados en estas prácticas, pero no con quien busque una novela de fantasía sobre magia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord) cuenta con una edición en tapa blanda de 236 páginas. El volumen de Orciny Press permite leer y volver a consultar en papel los contenidos relacionados con las prácticas espirituales.",
+      "texto": "ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord) se presenta en tapa blanda, con 236 páginas en castellano. La edición de Orciny Press permite una lectura física y la consulta posterior de los contenidos espirituales. Su extensión ofrece una referencia concreta para valorar el tiempo que puede dedicarse al libro.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas comparte con ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord) el interés por la espiritualidad como recurso personal. El título de Clara Duarte propone una orientación devocional cristiana, mientras que Damien Echols centra el suyo en prácticas espirituales relacionadas con su experiencia en el corredor de la muerte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7944458985c7622",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4fe51ef2f78a61f8",
+  "origen": "copilot-web"
 }

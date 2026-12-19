@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788416817740",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para lectores que buscan álbum ilustrado de Beatriz Martín Vidal publicado por Thule en tapa dura y con 60 páginas. Encaja con quien disfruta de infantil y juvenil en formato cómic y novela gráfica; no encaja con quien busque novela larga sin imagen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en Tapa dura, edición de Thule en castellano. Sus 60 páginas en tapa dura aguantan bien el uso compartido y la biblioteca; el cartón protege la ilustración.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo figura El jardín (Baobab), también de Beatriz Martín Vidal, que comparte autora con Caperuza (Trampantojo) y propuesta de álbum ilustrado breve. Ambos se dirigen a público infantil que sigue a la misma creadora, pero pertenecen a colecciones distintas dentro del mismo listado de afines.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408260127"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "682bc1af63187a2d",
+  "origen": "meta-web"
+}

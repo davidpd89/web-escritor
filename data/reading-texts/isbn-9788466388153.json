@@ -4,53 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El extranjero (edición especial) (Best Seller | Ediciones Conmemorativas) se dirige a lectores adultos interesados en los clásicos literarios y la narrativa vinculada a la filosofía. Por su clasificación temática, se aleja de quienes buscan principalmente fantasía, aventuras o literatura infantil.",
+      "texto": "Encaja con quien busca narrativa contemporánea breve de Albert Camus en castellano, con 128 páginas y vínculo con clásicos y filosofía. Es lectura adulta corta, para leer seguida o releer por partes. No encaja con quien busca lectura infantil o una novela larga de muchas sesiones.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de El extranjero (edición especial) (Best Seller | Ediciones Conmemorativas) está publicada por Penguin Bolsillo en tapa dura y castellano. Reúne 128 páginas y lleva fecha editorial de 2025-11-27; su denominación la distingue de las versiones identificadas como Contemporánea y Verano.",
+      "texto": "Esta edición se distingue por presentarse como edición especial dentro de Best Seller | Ediciones Conmemorativas, en tapa dura de Penguin Bolsillo. Consta con 128 páginas y publicación editorial de 2025-11-27. Frente a un bolsillo, es la opción pensada para conservar o regalar.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de El extranjero (edición especial) (Best Seller | Ediciones Conmemorativas). Sus 128 páginas permiten conservar una edición encuadernada en rígido sin la extensión de una novela larga; también puede utilizarse como ejemplar para regalar o guardar en una biblioteca personal.",
+      "texto": "Solo consta en tapa dura, con 128 páginas en edición de Penguin Bolsillo. La tapa dura protege un texto breve si se va a releer, prestar o regalar. No consta en Kindle, así que no es la opción para leerlo en el móvil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El extranjero (Contemporánea | Narrativa) comparte obra y autoría con esta edición especial de Albert Camus, pero se presenta bajo otra denominación editorial. La caída (Contemporánea | Narrativa), también de Albert Camus, permite cambiar de título sin abandonar al mismo autor; la comparación pasa de elegir una edición a elegir otra obra.",
+      "texto": "Se puede comparar con La muerte feliz (Contemporánea | Narrativa), de Albert Camus, por compartir autor. Se diferencia porque este es El extranjero (edición especial) (Best Seller | Ediciones Conmemorativas).",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466356138",
-        "isbn-9788466380331",
-        "isbn-9788466354769"
+        "isbn-9788466354967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "efb684a963cdf09d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

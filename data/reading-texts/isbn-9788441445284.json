@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca EstilosaMente: 20 principios de estilo para la mujer del siglo XXI (Psicología y autoayuda), de Maialen Fernandez de Arroiabe, y quiere unir estilo y psicología y autoayuda. No encaja con quien busque novela o ensayo académico desligado de arte y diseño y tiempo libre.",
+      "texto": "Resulta pertinente para quien lee desarrollo personal y arte y diseño en un volumen de 224 páginas. Pierde interés para lectores que busquen narrativa de ficción o tratados técnicos ajenos al estilo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 224 páginas, EstilosaMente: 20 principios de estilo para la mujer del siglo XXI (Psicología y autoayuda) funciona como libro para consultar con calma y marcar principios. Es la única opción entre los formatos disponibles para esta edición de Editorial Edaf.",
+      "texto": "Con 224 páginas en castellano bajo el sello de Editorial Edaf, la tapa blanda de EstilosaMente: 20 principios de estilo para la mujer del siglo XXI (Psicología y autoayuda) resulta práctica para anotar ideas o llevarla a diario. Si buscas regalo con lomo rígido, lectura en pantalla o escucha, este catálogo no ofrece tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El arte de crear / The Art of Creating, de Joseph Nguyen, el libro de Maialen Fernandez de Arroiabe centra su enunciado en principios de estilo con 224 páginas. Con El camino del artista para cada día: Inspiración diaria para una vida creativa, de Julia Cameron, cambia la firma y el recorrido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073856898",
+        "isbn-9788403525184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac391e3d02e4570d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del cómic de ciencia ficción y busca una obra de Ana Galvañ de 144 páginas. No encaja con quien espere una novela larga en prosa, porque aquí la historia se cuenta en viñetas y en un volumen breve.",
+      "texto": "Encaja con lectores adultos de cómic y novela gráfica que también buscan ciencia ficción, en Realidad Cer0, de Ana Galvañ, con 144 páginas. Es más extenso que un cómic breve, así que pide más tiempo de lectura seguida. No encaja con quien prefiera solo texto, una lectura muy corta o un título infantil.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece solo en tapa dura, un formato que protege las 144 páginas y facilita guardarlo en estantería junto a otros cómics. Pesa más que una edición blanda, así que encaja mejor para leer en casa que para llevarlo a diario. Al no haber Kindle, no cabe la lectura en el móvil con esta edición.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege el dibujo y aguanta bien la relectura de sus 144 páginas. Esa encuadernación también lo hace adecuado para conservarlo en la estantería y para el regalo.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Tarde en Mcburger's, también de Ana Galvañ, por lo que ambos permiten comparar dos cómics de la misma autora. Realidad Cer0 reúne 144 páginas en tapa dura, una extensión mayor para quien quiera quedarse más tiempo con su dibujo. Tarde en Mcburger's queda como alternativa más breve si se busca empezar por un volumen corto.",
       "evidencias": [
-        "formatos_disponibles",
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788492615292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffb2c1be6f74a34a",
+  "fuente_hash": "b55bba2dc7d1afbe",
   "origen": "meta-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaje o estudie arquitectura industrial y quiera una monografía breve sobre System. Arquitecturas para la industria de Rafael Urquiza Sanchez. No encaja con quien busque narrativa o ensayo general, porque es un título de arte y diseño de 128 páginas centrado en industria.",
+      "texto": "System. Arquitecturas para la industria encaja con lectores interesados en el diseño arquitectónico y su relación con la actividad industrial. Su enfoque temático se aleja de las preferencias de quienes buscan narrativa de ficción o publicaciones dedicadas exclusivamente a otras disciplinas artísticas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, lo que favorece ver planos y fotos de System. Arquitecturas para la industria con mejor definición que en pantalla. Con 128 páginas, es un volumen ligero de Arquitectura Viva Ediciones fácil de llevar a obra o estudio.",
+      "texto": "La edición en tapa blanda de 128 páginas facilita la consulta del libro en espacios de estudio o trabajo. Su extensión permite transportarlo junto con otros materiales relacionados con la arquitectura y el diseño sin añadir un volumen demasiado extenso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "System. Arquitecturas para la industria comparte el interés por el diseño con 100 historias breves sobre diseño. El libro de Cristóbal Páez adopta un planteamiento basado en historias breves, mientras que Rafael Urquiza Sanchez delimita su temática a la arquitectura destinada a la industria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41b24771cd9c8b2b",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

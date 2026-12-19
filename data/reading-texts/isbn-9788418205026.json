@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Historia sobre la revolución francesa y quiere un volumen de 416 páginas para lectura pausada. No encaja con quien busca ficción o manual de viaje, porque el tema central es la revolución francesa dentro de Historia.",
+      "texto": "Con 416 páginas, Eso no estaba en mi libro de la revolucion francesa (Historia) resulta adecuado para lectores de historia interesados en el trabajo de Ernest Bendriss bajo el sello de Almuzara. Quien busque ficción o un acercamiento muy breve quedará mejor cubierto con obras más cortas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 416 páginas, la edición en tapa blanda de Almuzara resulta manejable para lectura continuada y consulta.",
+      "texto": "Almuzara publica este volumen de 416 páginas en tapa blanda, un formato manejable para subrayar y consultar en casa pese a su extensión considerable. No hay edición en tapa dura ni digital en este momento, por lo que toda la lectura se hace en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del ámbito de Historia, Eso no estaba en mi libro de la revolucion francesa (Historia) se sitúa junto a 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos), de Pablo Javier Davoli, y 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral. Mientras aquellos atienden a otros frentes de su catálogo, la obra de Ernest Bendriss reúne 416 páginas en torno a la revolución francesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388375002",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d78dbed593838493",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

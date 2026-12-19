@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gloria Fuertes. Tanto amas, tanto vales, de Gloria Fuertes, encaja con quien disfruta de cuentos, poemas y adivinanzas organizados por temas y del humor ligado al amor. No encaja con quien busca novela seguida, porque el volumen reúne piezas breves y versos diversos.",
+      "texto": "Los cuentos, poemas y adivinanzas de Gloria Fuertes. Tanto amas, tanto vales están vinculados a los temas de la obra infantil de Gloria Fuertes. El volumen permite alternar distintos tipos de textos breves y explorar el humor de la autora. No responde a quien busca una narración única y continuada, porque reúne composiciones de diferentes clases organizadas por temas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y su edición es en tapa dura, con 304 páginas que permiten volver a secciones concretas sin que el lomo sufra. Ese formato sostiene la relectura en casa y el uso en aula o biblioteca.",
+      "texto": "Las 304 páginas de Gloria Fuertes. Tanto amas, tanto vales se presentan en tapa dura, en una edición de Susaeta Ediciones. El volumen reúne cuentos, poemas, adivinanzas y versos, por lo que su encuadernación física permite conservar juntos textos de distinta naturaleza. La tapa dura también resulta práctica para mantener el libro en una biblioteca infantil de consulta frecuente.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gloria Fuertes. Tanto amas, tanto vales comparte autora con Vientos verdes Genias de la poesía Antología ilustrada, donde Gloria Fuertes figura junto a otras poetas. La diferencia está en el alcance: el primer volumen reúne cuentos, poemas y adivinanzas de Gloria Fuertes, mientras que el segundo presenta una antología de autoría colectiva. Son dos formas distintas de acercarse a su poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399026931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "251745b2b9824d5b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

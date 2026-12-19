@@ -1,44 +1,41 @@
 {
   "id": "isbn-9789874830272",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía centrada en reparación y quiere un libro breve de Claudia Masin. No encaja con quien busca narrativa larga, pues consta de 102 páginas y la editorial lo incluye en poesía.",
+      "texto": "Encaja con lectores adultos que se acercan a la poesía desde la reparación y la reflexión, en solo 102 páginas. No encaja con quien busque un poemario al uso ni una novela, porque su planteamiento es ensayístico.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 102 páginas de Curar y ser curados: Poesía y reparación se subrayan y se llevan a un taller. En Kindle se consulta rápido y se lleva entero en el móvil, ambos dentro de los formatos disponibles.",
+      "texto": "La tapa blanda hace manejable un volumen de 102 páginas para leer y subrayar en papel. Kindle permite llevarlo en el móvil y retomarlo en trayectos cortos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con La materia sensible (POESIA) y con La mujer maravilla y yo, ambos de Claudia Masin. Los tres se mueven en poesía, pero Curar y ser curados: Poesía y reparación pone el foco en poesía y reparación; mantiene 102 páginas y la edición en tapa blanda de Las Furias Editora.",
+      "texto": "Comparte autora, Claudia Masin, con La materia sensible (POESIA), pero este título se presenta como ensayo sobre poesía y reparación. Frente a La poesía es el nuevo punk, también de Claudia Masin, el acento aquí está en curar y ser curados.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788412145809",
-        "isbn-9788412976199"
+        "isbn-9791387745462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7da66a59d40b5516",
+  "fuente_hash": "0a8100a863d1298b",
   "origen": "meta-web"
 }

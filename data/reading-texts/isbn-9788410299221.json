@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Hombre (Hispánica), de Guillermo Arriaga, se dirige a lectores de novela histórica que también buscan aventuras y narrativa contemporánea. Sus 688 páginas plantean una lectura extensa, menos ajustada a quien prefiere libros breves o relatos de pocas páginas.",
+      "texto": "Está pensado para lectores de novela histórica dispuestos a afrontar 688 páginas de Guillermo Arriaga. No encaja con quien prefiera libros cortos o busque una historia contemporánea sin componente histórico.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -14,18 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Hombre (Hispánica) está disponible en tapa blanda, con 688 páginas en castellano. Esta edición de Alfaguara permite conservar la obra en papel y consultar pasajes anteriores durante la lectura; por su extensión, requiere más espacio para transportarla que un volumen breve.",
+      "texto": "El Hombre (Hispánica), de Guillermo Arriaga, solo consta en tapa blanda en la edición de Alfaguara. Con 688 páginas, el papel exige leerlo sobre una mesa o en un sillón y reservarle un hueco amplio en la estantería. Para desplazarlo a diario resulta voluminoso frente a un libro de bolsillo, así que su uso natural es la lectura continuada en casa y la consulta de pasajes ya leídos marcando páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una comparación posible es 1898-El padre ausente, de Alfonso De Sas, también orientado al pasado desde su propio título. Frente a ese libro, El Hombre (Hispánica) es obra de Guillermo Arriaga y alcanza las 688 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4291cdc924159bc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4a1a618748cb5a5a",
+  "origen": "meta-web"
 }

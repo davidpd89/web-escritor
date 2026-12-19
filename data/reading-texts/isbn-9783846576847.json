@@ -1,45 +1,40 @@
 {
   "id": "isbn-9783846576847",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teoría de Probabilidades: Funciones Generadoras de Momento, de Antonio Parajón, Álvaro Pavón, encaja con quien estudia probabilidad y necesita el tema específico de funciones generadoras de momento. La editorial la incluye en ciencia y con 148 páginas, no cubre narrativa ni otros campos.",
+      "texto": "Encaja con quien estudia teoría de probabilidades y necesita trabajar las funciones generadoras de momento. No encaja con quien busca divulgación general sin base matemática previa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Teoría de Probabilidades: Funciones Generadoras de Momento, de Antonio Parajón, Álvaro Pavón, solo figura en Tapa blanda, edición de Editorial Académica Española. Con 148 páginas, es un manual manejable para tener en mesa de estudio y subrayar fórmulas. La tapa blanda permite llevarlo a clase y abrirlo plano para consulta.",
+      "texto": "La tapa blanda de Editorial Académica Española reúne 148 páginas sobre funciones generadoras de momento. Conviene tenerla abierta junto a apuntes y ejercicios, con marcadores en las páginas de consulta frecuente durante el estudio. Al ser un texto técnico de trabajo, el papel facilita anotar al margen y comparar pasos sin cambiar de pantalla.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Sila, el origen del dictador (Best Seller | Ficción), de Álvaro Pavón, coincide en uno de los autores, Álvaro Pavón, pero cambia totalmente de materia: uno es teoría de probabilidades y el otro narrativa histórica sobre Roma. Con Sila. Soldado de Roma (Éxitos), de Álvaro Pavón, ocurre lo mismo: misma firma de Álvaro Pavón, enfoque distinto entre divulgación científica y ficción histórica.",
+      "texto": "Comparte autoría parcial con Sila, el origen del dictador (Best Seller | Ficción), de Álvaro Pavón. La diferencia es clara: Teoría de Probabilidades: Funciones Generadoras de Momento es un texto de estudio, mientras que ese otro título se presenta como ficción histórica.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466394055",
-        "isbn-9788401035548",
-        "isbn-9788401039485"
+        "isbn-9788466394055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93fcfcb53c7936ee",
+  "fuente_hash": "667068c42521afe9",
   "origen": "meta-web"
 }

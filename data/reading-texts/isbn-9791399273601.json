@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ofelia ya duerme (DOS BIGOTES), de Lucía Lara Gavilán, encaja con quien busca Narrativa contemporánea en castellano en una novela corta de 160 páginas. No encaja con quien busca un manual extenso o un álbum infantil, porque su extensión y su sello editorial apuntan a ficción para adulto.",
+      "texto": "Quienes buscan narrativa contemporánea de extensión contenida encontrarán en Ofelia ya duerme una obra de 160 páginas. Su perfil literario se aleja de las preferencias de quienes buscan específicamente fantasía, terror o ficción histórica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Editorial Dos Bigotes conserva bien las 160 páginas para prestar; el Kindle lleva Ofelia ya duerme (DOS BIGOTES) en el móvil y permite cambiar tipografía.",
+      "texto": "Con 160 páginas, Ofelia ya duerme tiene una extensión manejable en su edición de tapa blanda. También está disponible en Kindle, que permite adaptar el tamaño de letra y leer desde el móvil sin llevar el ejemplar físico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ofelia ya duerme comparte el ámbito de la narrativa contemporánea con (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez. Frente a la autoría compartida de este último título, Ofelia ya duerme es una obra individual de Lucía Lara Gavilán con una extensión de 160 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "324896d29e632631",
-  "origen": "meta-web"
+  "fuente_hash": "6fac00599b860703",
+  "origen": "chatgpt-web"
 }

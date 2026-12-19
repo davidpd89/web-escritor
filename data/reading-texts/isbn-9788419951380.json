@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788419951380",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores de Bob Pop que buscan un ensayo breve, de 96 páginas, en la Serie ENDEBATE. Quien espere una novela extensa o un texto sin firma reconocible encontrará otro tipo de libro.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Como las grecas (Serie ENDEBATE), de Bob Pop, está en tapa blanda, Kindle y audiolibro; la edición de Debate tiene 96 páginas. La tapa blanda sirve para leerlo en papel, subrayarlo y prestarlo; el Kindle lo deja en el móvil para ratos sueltos sin llevar el ejemplar encima. El audiolibro encaja si se prefiere escuchar este ensayo breve mientras se camina, se cocina o se hacen tareas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Días Ajenos: Otoño · Invierno y con Un miércoles de enero (Minor), ambos de Bob Pop. Frente a ellos, este se identifica por la Serie ENDEBATE y por su brevedad de 96 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412011548",
+        "isbn-9788417141646"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f718b30ff4f40f5b",
+  "origen": "meta-web"
+}

@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en la amistad y en las decisiones sobre el futuro, porque Elena, un futuro en borrador. Amistad en curso, de Raquel Arbeteta, tiene 184 páginas. No encaja con quien busque una novela para adultos o una historia centrada en otro tema.",
+      "texto": "Encaja con lectores jóvenes que buscan una historia centrada en la amistad, como anuncia Elena, un futuro en borrador. Amistad en curso. Quien prefiera relatos de aventuras o misterio encontrará aquí un planteamiento más cotidiano, con 184 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para una novela juvenil de 184 páginas que se puede leer en casa o llevar en la mochila. Su tamaño manejable facilita retomarla en ratos cortos.",
+      "texto": "Elena, un futuro en borrador. Amistad en curso, de Raquel Arbeteta, consta solo en tapa blanda, así que la elección es entre leerlo en papel o no leerlo en otro soporte. Con 184 páginas, el ejemplar de Santillana Educación cabe bien en la mochila y se presta a lectura en clase, en el autobús o por capítulos cortos en casa. Quien prefiera leer en el móvil tendrá que contar con que no figura edición en Kindle entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Un deseo por Navidad: 24 días para enamorarte (Lit - New Adult), donde Raquel Arbeteta firma junto a otros nombres. Frente a esa obra colectiva, Elena, un futuro en borrador. Amistad en curso aparece firmada solo por Raquel Arbeteta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370310226"
       ]
     }
   ],

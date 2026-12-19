@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano Volver a casa (Best Seller | Ficción), de Yaa Gyasi, dentro de Novela histórica. Con 384 páginas pide lector de narrativa larga; no encaja con quien busca humor, ciencia o lecturas infantiles.",
+      "texto": "Encaja con lectores adultos de novela histórica dispuestos a seguir una historia de 384 páginas. Quien busque una lectura breve o un relato corto encontrará un volumen mucho más extenso.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son los formatos disponibles para Volver a casa (Best Seller | Ficción). La tapa blanda de 384 páginas funciona para tenerlo en estantería y prestarlo; el Kindle lo lleva completo en el móvil y deja buscar nombres y subrayar.",
+      "texto": "En tapa blanda, como libro de bolsillo de Penguin Bolsillo, se lleva mejor pese a sus 384 páginas. En Kindle se lee en el móvil sin cargar el volumen en papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1898-El padre ausente por remitir también a un pasado histórico desde el título. Frente a 36-39: Malos tiempos: Edición total, este es una novela de Yaa Gyasi en edición de bolsillo de 384 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "edicion",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],

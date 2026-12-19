@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller firmado por Luke Jennings y con lectura de 200 páginas. Quien prefiera una historia sin intriga o centrada en romance sin misterio no encaja con Killing Eve (Ficción).",
+      "texto": "Encaja con lectores adultos de misterio y thriller que buscan una novela de Luke Jennings de 200 páginas. Quien prefiera historias largas o sin tensión criminal encontrará aquí una extensión contenida y ese género anunciado.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -14,11 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Killing Eve (Ficción) circula en tapa blanda, con 200 páginas que facilitan llevarlo y terminarlo en pocos ratos. Al figurar solo tapa blanda, no hay edición en tapa dura ni Kindle consignada aquí.",
+      "texto": "Solo está en tapa blanda, con 200 páginas de misterio y thriller de Luke Jennings. La cubierta flexible entra bien en el bolso y permite leer fuera de casa sin cargar con un tomo rígido. Quien lo quiera para conservar en la estantería tendrá un acabado más sencillo.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, este libro se clasifica como misterio y thriller y cambia de autor. 25 días hasta Navidad, de Per Jacobsen, también anuncia un thriller en su descripción, pero lo vincula a la Navidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],

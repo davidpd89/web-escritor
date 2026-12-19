@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños desde los 3 años que disfrutan buscando detalles ocultos entre monstruos, criaturas y seres mágicos. No encaja con quien busca un cuento con argumento seguido ni con lectores que ya leen solos textos largos.",
+      "texto": "Encaja con niños a partir de 3 años que disfrutan buscando detalles entre monstruos, fantasmas, brujas y duendes. No encaja con quien busca un cuento para leer seguido, porque propone escenas para explorar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega buscando detalles ocultos en diez escenas llenas de color y sorpresas, con fantasmas, brujas y duendes. Cada página propone una escena nueva y el juego consiste en explorar las ilustraciones hasta descubrir lo oculto.",
+      "texto": "Se abre por una de sus diez escenas y se pide al niño que localice fantasmas, brujas, duendes u otros seres entre muchos detalles de color. Al estar pensado a partir de 3 años, funciona señalando con el dedo lo encontrado y pasando luego a otra escena sin necesidad de seguir un texto largo. Con 12 páginas, cada sesión puede limitarse a dos o tres búsquedas y repetirse otro día cambiando el detalle buscado.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 12 páginas aguantan el uso repetido y la exploración de las escenas con manos pequeñas. Al ser el único formato disponible, no hay versión para llevar en el móvil ni para escuchar.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Atrápame si puedes (Libro interactivo), de Varios autores, que propone seguir pistas, descartar sospechosos y atrapar al culpable, Busca y encuentra: Monstruos propone buscar detalles en escenas sin un culpable. Frente a Cuéntame un cuento espeluznante (que me dé un poquito de miedo), de Varios autores, que cuenta cuentos, el de White Star se juega con las ilustraciones.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa dura, útil para niños a partir de 3 años que abren, cierran y transportan el libro sin cuidado. Sus 12 páginas se recorren rápido, pero la cubierta rígida ayuda a que Busca y encuentra: Monstruos aguante uso repetido en casa o en clase. No hay opción en pantalla, así que la búsqueda se hace siempre sobre las ilustraciones impresas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Atrápame si puedes (Libro interactivo) porque ambos piden participar buscando y siguiendo pistas. Se diferencia porque este se centra en monstruos y escenas para encontrar detalles, mientras que aquel plantea atrapar al culpable.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388220500",
-        "isbn-9786313075041"
+        "isbn-9791388220500"
       ]
     }
   ],

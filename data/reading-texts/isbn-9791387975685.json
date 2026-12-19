@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en formato relato y quiere una lectura breve de Mario Vargas Llosa. Los cachorros (Láurea) consta de 128 páginas en tapa dura y no encaja con quien espera una novela larga de desarrollo extenso.",
+      "texto": "Encaja con quien quiere leer a Mario Vargas Llosa en narrativa contemporánea sin enfrentarse a un volumen largo: Los cachorros (Láurea) tiene 128 páginas y la editorial también lo incluye en relatos. Sirve para una lectura concentrada en pocas sesiones o para conocer su narrativa antes de pasar a obras más extensas. No encaja con quien busque un ensayo, una novela de gran desarrollo o una historia para acompañar durante semanas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 128 páginas se conservan mejor para la relectura y para tener el libro de Mario Vargas Llosa a mano en la estantería. En Kindle, ese mismo texto de Alfaguara se lleva entero en el móvil y ocupa poco por su extensión corta.",
+      "texto": "Los cachorros (Láurea), de Mario Vargas Llosa, se ofrece en tapa dura de Alfaguara y en Kindle, con publicación editorial el 2026-10-01. Al tener solo 128 páginas de narrativa contemporánea, la tapa dura aporta sobre todo presencia y protección para regalarlo o conservarlo junto a otros libros del autor. El Kindle tiene sentido si se quiere leerlo de viaje o en el móvil sin sumar un ejemplar más al equipaje, aunque se pierde el objeto breve y manejable en papel.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del mismo Mario Vargas Llosa, La ciudad y los perros cambia el foco que anuncia Los cachorros (Láurea) por una ciudad y unos perros. Cinco Esquinas (Contemporánea | Narrativa) también comparte autoría, con un título centrado en un lugar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418052095",
+        "isbn-9788466343121"
       ]
     }
   ],

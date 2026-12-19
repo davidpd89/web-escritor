@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Carlos Jesus Perez Simancas en historia y quiere una lectura centrada en Los pueblos del mar. Con 176 páginas, sirve a quien busca un volumen manejable de divulgación histórica, no a quien espera thriller contemporáneo o manual práctico.",
+      "texto": "Encaja con quien busca historia centrada en los pueblos del mar, en 176 páginas de Carlos Jesus Perez Simancas. Los pueblos del mar plantea un tema histórico concreto y una extensión contenida, más de lectura seguida que de obra de consulta gruesa. No encaja con quien prefiera novela histórica con personajes inventados o historia contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda de 176 páginas de Almuzara funciona para lectura seguida y préstamo; el Kindle permite llevarlo entero y buscar términos dentro del texto.",
+      "texto": "La tapa blanda de Almuzara da un ejemplar ligero de 176 páginas de Los pueblos del mar, cómodo para leer en casa, subrayar y llevar en una bolsa sin cargar un volumen grueso. El Kindle facilita llevarlo en el móvil, ampliar la letra y consultar pasajes con buscador cuando se quiere localizar un nombre o volver a un apartado. Para anotar a mano y prestar el libro manda el papel; para leer en trayectos y consultar rápido manda el Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Troya y la ira de aquiles, de Carlos Jesus Perez Simancas, comparte autor con Los pueblos del mar. Se diferencia porque su título nombra Troya y a aquiles, frente al foco colectivo de los pueblos del mar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370205584"
       ]
     }
   ],

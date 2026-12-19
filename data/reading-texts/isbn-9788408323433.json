@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que quieren continuar Los crímenes de Fjällbacka con Camilla Läckberg. No encaja con quien busca romance juvenil o guía de viaje, porque Las hijas del frío (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) se mueve en misterio adulto.",
+      "texto": "Las hijas del frío (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) encaja con lectores adultos de misterio que prefieren novelas extensas en formato de bolsillo. La obra de Camilla Läckberg tiene 544 páginas y forma parte del conjunto de títulos identificados como Los crímenes de Fjällbacka. No responde a quien busca una lectura breve o una novela ajena a los conflictos criminales.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda en edición de bolsillo de Booket, sus 544 páginas piden un formato ligero para sostener lecturas largas. Esa edición en libro de bolsillo cabe en bolsa y deja marcar páginas con facilidad.",
+      "texto": "Booket publica esta edición de 544 páginas como libro de bolsillo en tapa blanda. El formato facilita llevar una novela extensa en el bolso o la mochila y manejarla sin la rigidez de una cubierta dura. La encuadernación flexible resulta práctica para leer durante desplazamientos, aunque el número de páginas mantiene un grosor considerable.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen en directo (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) comparte con este libro la autora y la identificación editorial de Los crímenes de Fjällbacka. Otra comparación es El mentalista: 1 (Crimen y misterio), también vinculado a Camilla Läckberg, pero escrito junto a Henrik Fexeus. La diferencia principal está en la autoría compartida de este último y en que Las hijas del frío (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) pertenece a la edición de bolsillo de Booket.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408323624",
+        "isbn-9788408268284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d2dea652689c9715",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andrés Manuel. Una biografía en 50 episodios / Andrés Manuel: A Biography in 50 Episodes se dirige a adultos interesados en las biografías políticas y en conocer una trayectoria personal mediante episodios. Su estructura biográfica se aparta de los tratados generales de teoría política y de las narraciones de ficción.",
+      "texto": "Encaja con lectores adultos que buscan una biografía organizada en 50 episodios, como indica el título de Andrew Paxman. No encaja con quien prefiera una lectura breve, porque esta edición suma 504 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Andrew Paxman organiza el relato de Andrés Manuel en 50 episodios, con un enfoque biográfico vinculado a la política. Esta división propone recorrer una vida mediante unidades narrativas diferenciadas, en lugar de presentar exclusivamente un análisis abstracto de las instituciones.",
+      "texto": "El enfoque es biográfico y episódico: el título presenta la vida de Andrés Manuel repartida en 50 episodios. Esa estructura permite avanzar por partes sin leer las 504 páginas de una sola vez.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 504 páginas de esta biografía en un volumen físico; Kindle permite llevar la lectura en un dispositivo compatible o en el móvil. El audiolibro proporciona una alternativa de escucha para seguir sus 50 episodios sin mantener el libro abierto.",
+      "texto": "En tapa blanda se maneja mejor un volumen de 504 páginas para consultar y subrayar en papel. En Kindle se transporta entero en el móvil, y en audiolibro se escucha mientras se hace otra actividad.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, porque ambos títulos se presentan como biografías. Se diferencia de Antes de irme, de Miguel Ángel Revilla, en que Andrew Paxman firma esta obra sobre Andrés Manuel y la ordena en 50 episodios.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430628537",
+        "isbn-9788467085044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9fe23c4c21ea2dd5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

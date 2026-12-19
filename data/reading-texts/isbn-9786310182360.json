@@ -1,43 +1,41 @@
 {
   "id": "isbn-9786310182360",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere un thriller corto en castellano para una lectura de una sentada. No mires atras: Hasta que sólo quedó romper la pared, de Teresa Isabel Molinas, tiene 62 páginas y está en Misterio y thriller. No encaja si buscas novela larga o investigación juvenil extensa.",
+      "texto": "Se dirige a lectores que buscan un ensayo breve en castellano. Sus 62 páginas encajan con quienes prefieren lecturas de extensión reducida frente a quienes buscan desarrollar una materia mediante un tratado extenso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda. Con 62 páginas pesa poco y se guarda en cualquier bolso para leer fuera de casa. Al ser tan breve no requiere otro soporte para terminarlo del tirón.",
+      "texto": "La edición en tapa blanda reúne las 62 páginas de este ensayo en castellano en un volumen de extensión reducida. Su cubierta flexible y su escaso grosor facilitan llevarlo en el bolso o la mochila durante los desplazamientos cotidianos. El soporte impreso también permite subrayar pasajes, incorporar anotaciones al margen y recuperar fragmentos durante una segunda lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último lugar real: Cuando tus ojos pueden mentirte, ¿En quién confiás?, de Teresa Isabel Molinas, comparte autora y el planteamiento sobre ojos que pueden mentir. Historias que el miedo ocultó: Relatos reales, oscuros y emocionales que nunca debieron ser contados, de Teresa Isabel Molinas, de la misma autora, cambia el formato breve de No mires atras por relatos reales, oscuros y emocionales.",
+      "texto": "Historias que el miedo ocultó: Relatos reales, oscuros y emocionales que nunca debieron ser contados comparte autoría con este ensayo de Teresa Isabel Molinas. La diferencia está en el planteamiento editorial: aquel título anuncia una colección de relatos reales de carácter emocional, mientras que este volumen se presenta como ensayo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786310182377",
         "isbn-9786310182353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "020b40c2908f51f7",
-  "origen": "meta-web"
+  "fuente_hash": "c2aa8494a0414499",
+  "origen": "chatgpt-web"
 }

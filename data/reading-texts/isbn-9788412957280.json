@@ -1,0 +1,38 @@
+{
+  "id": "isbn-9788412957280",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de terror que prefieren una obra breve, de 100 páginas, para leer en pocas sesiones. No encaja con quien busca una novela extensa o una historia alejada del género de terror.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda resulta ligera para un libro de 100 páginas y fácil de transportar. Es una opción práctica si se quiere leer fuera de casa o regalar sin un volumen voluminoso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con A ciegas: 51 (Noches Negras), de Josh Malerman, por compartir espacio de lectura de terror. Se diferencia por la autoría de Tamara López Ruiz y por su extensión breve de 100 páginas.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690458"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "be8d72d6b770d4be",
+  "origen": "meta-web"
+}

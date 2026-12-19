@@ -4,57 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que buscan textos de espiritualidad con interés filosófico y desean detenerse en su interpretación. Su presentación bilingüe se ajusta menos a quienes prefieren manuales de aplicación inmediata o lecturas recreativas.",
+      "texto": "Encaja con lectores adultos interesados en filosofía y religión y espiritualidad que quieran Dhammapada en edición bilingüe. Quien busque una novela encontrará un texto anónimo acompañado de introducción académica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Penguin Clásicos, en libro de bolsillo y con 256 páginas, presenta Dhammapada en edición bilingüe. Incluye introducción de un profesor de la Universidad de Cambridge, un elemento que la orienta al estudio de un texto de filosofía y religión y espiritualidad.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata cuestiones de filosofía y religión y espiritualidad desde Dhammapada. La presentación bilingüe, con introducción universitaria, favorece una lectura de estudio y comparación.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos presenta esta obra anónima en una edición bilingüe de 256 páginas. Incluye una introducción elaborada por un docente de la Universidad de Cambridge y adopta el formato de libro de bolsillo.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, ligera para llevar y consultar las 256 páginas de Dhammapada fuera de casa. En papel resulta práctica para subrayar, comparar la edición bilingüe y volver a la introducción sin cambiar de dispositivo.",
       "evidencias": [
-        "editorial",
-        "autores",
         "titulo",
         "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La lectura se sitúa en el ámbito de la reflexión filosófica y religiosa. La combinación de una presentación bilingüe con una introducción académica favorece una aproximación centrada en la interpretación y el examen del texto.",
-      "evidencias": [
-        "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 256 páginas en tapa blanda de bolsillo permiten llevar el volumen a distintos lugares de lectura o estudio. El formato impreso facilita marcar fragmentos y regresar a ellos durante la consulta de la edición bilingüe.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los arcanos mayores del Tarot: Meditaciones (fuera de colección) comparte la autoría anónima y el interés por la reflexión espiritual. Mientras ese título centra su atención en el tarot, este volumen se presenta como una obra bilingüe con introducción académica.",
+      "texto": "Se acerca a Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge por autoría anónima y aparato introductorio similar. Dhammapada se diferencia por no indicar sánscrito-español en su título.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425451317"
+        "isbn-9788491050704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c2a814db22d9ae4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c3f1672460dd3752",
+  "origen": "meta-web"
 }

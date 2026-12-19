@@ -1,28 +1,40 @@
 {
   "id": "isbn-9781835123669",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para hombres y mujeres adultos con TDAH interesados en trabajar la gestión emocional, la productividad y las relaciones personales. Por su orientación práctica hacia la vida adulta, no está dirigido específicamente a lectores que buscan materiales sobre TDAH infantil o una obra académica de investigación.",
+      "texto": "encaja con hombres y mujeres adultos con TDAH que buscan una guía sobre control emocional, productividad y relaciones. no encaja con quien busca un texto clínico extenso, porque tiene 90 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, en castellano y con 90 páginas. Su extensión permite transportar el libro y volver a consultar en papel los temas relacionados con la organización personal y la gestión emocional.",
+      "texto": "consta solo en tapa blanda, con 90 páginas dirigidas a hombres y mujeres adultos con TDAH. es un ejemplar ligero para consultar por partes, subrayar ideas sobre control emocional o productividad y llevarlo encima. no consta una opción en pantalla ni en audio para quien prefiera no leer en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "idioma",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "comparte autor, Eric Holt, con Psicología Oscura, pero este título se centra en vivir con TDAH en la edad adulta. frente a Abraza a tu niño interior: Nunca es tarde para sanar tu infancia, el foco aquí no es la infancia sino el control emocional y la productividad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781835123843",
+        "isbn-9788410944206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9079f682d01a996e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6581ce00472389be",
+  "origen": "meta-web"
 }

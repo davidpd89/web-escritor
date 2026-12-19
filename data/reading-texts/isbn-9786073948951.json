@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en la figura de María Kodama y en la custodia del legado de Borges. Madame Borges (Novela Autobiográfica / An Autobiographical Novel), de Florencia Etcheves, es una novela de 248 páginas sobre libros, amor y una promesa de lealtad mantenida durante décadas. No encaja con quien espere un estudio documental o un análisis filológico.",
+      "texto": "Se dirige a lectores adultos interesados en la ficción basada en figuras reales, las relaciones afectivas y la preservación del patrimonio literario. Encaja menos con quienes buscan una biografía estrictamente documental, porque incorpora situaciones imaginarias a la reconstrucción de los recuerdos de su protagonista.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de novela autobiográfica imaginada, con estructura de último viaje y memoria. La protagonista repasa una vida marcada por los libros y por el compromiso de proteger la obra de Borges, acompañada por alguien inesperado mientras su cuerpo se apaga. Son 248 páginas que reconstruyen amor, literatura y perseverancia a partir de recuerdos.",
+      "texto": "Es una novela de inspiración biográfica que utiliza los recuerdos de María Kodama para abordar su relación con Jorge Luis Borges y la defensa de su legado. La ficción permite explorar la dimensión personal de esa responsabilidad, las controversias que la acompañaron y la dificultad de desprenderse de una misión asumida durante gran parte de su vida.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 248 páginas resultan manejables para lectura seguida y para anotar. En Kindle se lleva completo en el móvil y permite ajustar letra para lectura nocturna. En audiolibro sirve para escucharlo en trayectos, con la historia dividida en capítulos de memoria.",
+      "texto": "La edición en tapa blanda tiene 248 páginas y ofrece un volumen físico para la lectura y la relectura de pasajes relacionados con el legado literario. Kindle permite localizar fragmentos y realizar anotaciones digitales. El audiolibro facilita seguir la evocación de los recuerdos de la protagonista sin necesidad de leer en pantalla o papel.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Madame Borges (Autores Españoles e Iberoamericanos), de Florencia Etcheves, en que narra el mismo viaje imaginario de María Kodama como viuda y heredera de Borges. La diferencia está en la edición: Madame Borges (Novela Autobiográfica / An Autobiographical Novel) pertenece a Editorial Planeta Mexicana y se presenta en esa colección. Frente a títulos de memorias como 25 últimos veranos (Memorias), este es ficción basada en una figura real.",
+      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, ofrece un punto de comparación por su vinculación explícita con las memorias. Frente a esa presentación, la obra de Florencia Etcheves adopta la forma de una novela que recrea situaciones imaginarias alrededor de una figura real y de su responsabilidad sobre un legado literario.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo",
-        "editorial",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408328636",
         "isbn-9791388136023"
       ]
     }
@@ -49,5 +45,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "f93b553af257d2b7",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

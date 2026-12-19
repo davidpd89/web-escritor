@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El retrato de Dorian Gray (Biblioteca Austral de Terror), de Oscar Wilde, encaja con quien quiere leer el clásico en castellano incluido en Clásicos y narrativa contemporánea. No encaja con quien busca un manual o un thriller actual, porque es una novela de 288 páginas de Austral Editorial.",
+      "texto": "Encaja con lectores adultos que quieren entrar en Oscar Wilde por una novela completa, El retrato de Dorian Gray, y no por piezas sueltas. Sus 288 páginas piden varias sesiones de narrativa seguida, así que no conviene a quien busque cuentos breves para leer en ratos cortos. Tampoco es la opción para quien prefiera teatro, porque aquí el peso está en seguir un solo título de principio a fin.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 288 páginas cómodas para lectura continua y anotaciones al margen. El formato ligero facilita llevarlo en mochila y releer capítulos sin el peso de la tapa dura.",
+      "texto": "Solo consta en tapa blanda, en Austral Editorial, con 288 páginas que se transportan bien en una bolsa y se leen fuera de casa sin rigidez. Ese formato facilita subrayar, doblar una esquina para marcar y llevar El retrato de Dorian Gray a diario. Si se busca un ejemplar para guardar durante años, habrá que cuidarlo más que una tapa dura, porque la cubierta se marca con el uso.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara directo con El retrato de Dorian Gray (VINTAGE), de Oscar Wilde, misma obra de Oscar Wilde en otra edición de bolsillo, con idéntico texto y distinto diseño. Frente a Cuentos completos y novelas: 13 (Clásicos), de Oscar Wilde, aquí no hay antología, sino solo la novela incluida en la Biblioteca Austral de Terror.",
+      "texto": "Comparte autor, Oscar Wilde, con Cuentos completos, pero aquel reúne cuentos y este es una novela. De profundis (Clásica) también es de Oscar Wilde, con un planteamiento distinto del retrato que anuncia el título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387624019",
-        "isbn-9791387788414",
-        "isbn-9788408309543"
+        "isbn-9788408309543",
+        "isbn-9788408310501"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a834ae381b999e5b",
+  "fuente_hash": "9a7dd1c898d89a55",
   "origen": "meta-web"
 }

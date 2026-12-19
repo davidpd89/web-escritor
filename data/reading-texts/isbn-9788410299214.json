@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mujer incierta (Hispánica) se dirige a lectores interesados en las memorias, la poesía y el ensayo, ámbitos en los que se clasifica la obra de Piedad Bonnett. Con 256 páginas, encaja menos con quien busca una novela de aventuras o una narración centrada en el suspense.",
+      "texto": "Encaja con quien busca biografías y memorias con componente de ensayo, firmadas por Piedad Bonnett. No encaja con quien prefiera una novela de intriga o una lectura puramente práctica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mujer incierta (Hispánica) cuenta con una edición en tapa blanda de 256 páginas, publicada por Alfaguara. El formato permite llevar el volumen en un bolso o mochila y consultarlo durante distintos momentos de lectura. Su extensión es manejable para quien prefiere un libro físico de tamaño intermedio.",
+      "texto": "La edición de Alfaguara es en tapa blanda, con 256 páginas, un formato manejable para leer, subrayar y llevar en el bolso sin el peso de una rígida. La cubierta flexible facilita abrirla en sesiones largas y transportarla a diario, aunque las esquinas se marcan antes. Si se compra para conservar o regalar, conviene protegerla durante el envío o el viaje.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con La voz de las cosas (Poesía), porque ambas llevan la firma de Piedad Bonnett y permiten ver a la misma autora en registros distintos. La diferencia es de género y de lectura: La mujer incierta (Hispánica) se sitúa en biografías y memorias y ensayo, con 256 páginas en tapa blanda, frente al terreno poético que anuncia el otro título. Quien busque prosa memorialística tiene aquí la opción clara.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788426437976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3601a192b559733",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3b52f8d655051fc2",
+  "origen": "meta-web"
 }

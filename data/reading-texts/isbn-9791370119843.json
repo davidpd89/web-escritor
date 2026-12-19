@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el derecho internacional y su relación con la protección medioambiental, la seguridad y la salud. Su carácter monográfico lo aleja de quienes buscan una introducción general a la actualidad política.",
+      "texto": "Encaja con lectores adultos interesados en derecho internacional y en cómo se cruzan medio ambiente, seguridad y salud. Quien busque una novela o una lectura general de actualidad encontrará un monográfico colectivo de 240 páginas, con un enfoque jurídico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura especializada de carácter jurídico sobre problemas internacionales contemporáneos. La autoría colectiva reúne aportaciones en torno a la protección del medio ambiente, la seguridad y la salud en situaciones de inestabilidad internacional.",
+      "texto": "Propone una lectura de estudio, organizada como monográfico con varios autores. El eje está en formular propuestas ante un orden internacional descrito como caótico, desde el derecho.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,16 +22,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas en un volumen manejable para el estudio y la consulta. La encuadernación flexible facilita su transporte entre espacios de trabajo y estudio.",
+      "texto": "Está disponible en tapa blanda, un formato manejable para sus 240 páginas y para consultar por capítulos. Es la opción registrada para llevarlo a clase, al despacho o de viaje sin cargar un volumen rígido.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Lecciones de Derecho Internacional Público por compartir materia y autoras como María Isabel Torres Cazorla y Elena del Mar García Rico. Se diferencia porque aquel se presenta como lecciones y este como monográfico centrado en medio ambiente, seguridad y salud.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430976508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "90843bd7df26bd69",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

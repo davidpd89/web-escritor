@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El multiverso y los portales mágicos, de Héctor Belmar Garrido, encaja con quien busca fantasía y aventuras articuladas en relatos sobre portales y multiverso. Quien no disfrute de la fantasía con estructura de relatos puede preferir otro tipo de narrativa.",
+      "texto": "Encaja con quienes buscan fantasía de Héctor Belmar Garrido en una edición breve de 280 páginas; queda más lejos de quien prefiera obras extensas o fuera de este género. La propia editorial también vincula el título con aventuras y relatos, por lo que su encaje es más amplio si interesa la ficción especulativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El multiverso y los portales mágicos está disponible en tapa blanda, con 280 páginas que lo hacen manejable para llevar y anotar. Es el único formato recogido, útil para lectura continuada y préstamo.",
+      "texto": "Solo figura disponible en tapa blanda, con 280 páginas editadas por Avant Editorial. Es una opción manejable para llevar encima y leer en sesiones cortas, aunque no ofrece alternativa en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Presagio: El nuevo comienzo de la humanidad y el nuevo nivel de conciencia, de Héctor Belmar Garrido, y con Crónicas de un viaje por la Atlántida, de Héctor Belmar Garrido. Frente al primero, catalogado en ciencia ficción, este título figura en fantasía dentro del catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388449482",
+        "isbn-9791388206573"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: muletilla: un viaje por",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "de5b2b35c982b66d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

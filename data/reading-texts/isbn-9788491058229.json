@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La recopilación encaja con lectores de romance clásico que desean reunir Orgullo y prejuicio, Emma y Sentido y sensibilidad en una misma adquisición. Sus 1344 páginas responden a un proyecto de lectura prolongado, menos adecuado para quien únicamente busca una novela independiente.",
+      "texto": "Es para lectores adultos que quieren Orgullo y prejuicio, Emma y Sentido y sensibilidad reunidos en una lata de Jane Austen. No es la opción más ligera para quien solo busca una novela, porque suma 1344 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en lata reúne Orgullo y prejuicio, Emma y Sentido y sensibilidad en formato de bolsillo y tapa blanda. Las 1344 páginas corresponden al conjunto de obras, una presentación pensada tanto para conservar la colección reunida como para regalarla.",
+      "texto": "La tapa blanda es el formato disponible para este conjunto de 1344 páginas. Funciona mejor como ejemplar para guardar en casa y leer por partes que como libro para llevar encima cada día.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emma, de Jane Austen, es el título afín más claro por autoría y por formar parte del contenido anunciado. Aquí, en cambio, Emma aparece junto a Orgullo y prejuicio y Sentido y sensibilidad dentro de Lata Jane Austen (contiene: Orgullo y prejuicio | Emma | Sentido y sensibilidad).",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399290813",
+        "isbn-9788491057345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "403e92004134075e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3cb791a6c48d7f5",
+  "origen": "meta-web"
 }

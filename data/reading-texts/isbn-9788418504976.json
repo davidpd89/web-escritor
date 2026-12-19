@@ -1,40 +1,44 @@
 {
   "id": "isbn-9788418504976",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores interesados en la poesía y en la escritura de Ana Gorría. Su propuesta pertenece a la lectura poética, por lo que responde a expectativas distintas de las de quien busca una novela con una trama continuada.",
-      "evidencias": [
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen de poesía se publica en tapa blanda y alcanza las 270 páginas. El ejemplar físico permite marcar composiciones, anotar versos y recuperar fragmentos durante sucesivas lecturas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo comparte con este volumen la pertenencia al género poético. La obra de Manuel Vivanco anuncia desde su título una cantidad concreta de poemas, mientras que Ana Gorría presenta su libro bajo un título relacionado con la esperanza de vida.",
+      "texto": "Responde al interés de lectores de poesía en castellano que prefieren una obra breve en volumen único frente a la narrativa extensa. Editado por Candaya con 270 páginas, se dirige a quienes buscan el sello de Ana Gorría en formato físico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Esperanza de vida: 35 se edita exclusivamente en tapa blanda dentro de los formatos disponibles. Sus 270 páginas mantienen un volumen contenido para lectura pausada en casa o para regalar en edición impresa de Candaya.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el terreno lírico en español, pero se apoya en una única voz autoral en lugar de una selección numérica de piezas. También se distancia de 12 sones para 12 poetas, de Anthony Geist, Paco Díez, por tratarse de la propuesta individual de Ana Gorría.",
+      "evidencias": [
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d70157b2c15f6290",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5edf2e7313aaed7d",
+  "origen": "gemini-web"
 }

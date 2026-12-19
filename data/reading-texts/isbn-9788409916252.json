@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en relatos ambientados en el pasado con foco en memoria. No encaja con quien busque cómic europeo de náufragos o manual práctico. Las voces de los que nunca han existido, de Limurá Prado, se inscribe en historia y novela histórica.",
+      "texto": "Las voces de los que nunca han existido se dirige a lectores adultos interesados en la novela histórica. Limurá Prado firma una obra de 328 páginas en castellano, dirigida a quienes buscan ficción vinculada al ámbito histórico. No responde al mismo tipo de lectura que un manual académico de historia o una novela centrada exclusivamente en escenarios fantásticos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 328 páginas se manejan bien para lectura continuada; en Kindle, las mismas 328 páginas se llevan completas en el móvil y permiten buscar nombres. La elección depende de si se prefiere papel o lectura portátil.",
+      "texto": "Las voces de los que nunca han existido puede leerse en tapa blanda o Kindle. Sus 328 páginas forman un volumen físico que se puede conservar y prestar, mientras que la edición Kindle permite continuar la lectura desde un dispositivo compatible. Ambas opciones corresponden a la obra de Limurá Prado publicada en castellano.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las voces de los que nunca han existido puede compararse con 1898-El padre ausente, de Alfonso De Sas, dentro de las lecturas vinculadas a la historia. El título de Alfonso De Sas incorpora una referencia temporal explícita; el de Limurá Prado se presenta editorialmente como novela histórica de 328 páginas. La diferencia verificable está en esa referencia del título y en la autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2eaafc52acf6bedd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

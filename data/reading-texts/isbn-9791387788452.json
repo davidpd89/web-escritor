@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un clásico distópico de George Orwell en castellano y disfruta de la narrativa contemporánea con fondo político. No encaja con quien busque una novedad ligera o una lectura juvenil, porque la editorial lo sitúa entre los clásicos y la ciencia ficción.",
+      "texto": "Es para lectores adultos de ciencia ficción que quieran 320 páginas de George Orwell en una edición en tapa dura. Quien busque imágenes o una lectura muy breve no encaja con esta propuesta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, una edición de Newton Compton Editores con 320 páginas. Esa encuadernación aguanta bien la relectura y el regalo, y el volumen sigue siendo manejable para leer en casa.",
+      "texto": "Newton Compton Editores lo ofrece en tapa dura, con 320 páginas protegidas para conservar el ejemplar y releerlo. La cubierta rígida también ayuda si se quiere regalar una edición con presencia. Solo consta este formato en papel, sin lectura en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984. La novela gráfica: La Novela Gráfica/ Graphic Novel (Best Seller | Ficción) porque comparten base y autor, con diferencia de formato anunciada en el título. Frente a Lo mejor de George Orwell: 10 (UNIVERSO), aquí el título corresponde a una obra concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466352062",
+        "isbn-9788416827381"
       ]
     }
   ],

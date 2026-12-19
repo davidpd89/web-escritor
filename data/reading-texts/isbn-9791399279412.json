@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia naval y en la revisión de relatos difundidos sobre el verano de 1588. No encaja con quien busque una narración novelada de la Armada, porque el libro de Antonio Luis Gómez Beltrán replica con análisis técnico y doctrinal los supuestos de Parker y Martin.",
+      "texto": "Encaja con lectores adultos de historia que quieren revisar el verano de 1588 y la tesis sobre la superioridad inglesa. Quien busque una narración breve o general encontrará 516 páginas de análisis técnico y doctrinal sobre barcos y cañones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cuestiona el relato tradicional sobre lo ocurrido en el verano de 1588 y revisa lo que se ha atribuido a la flota de Isabel I. El análisis examina barcos, artillería, doctrina y decisiones tácticas, y rebate la idea de una ventaja clara del bando inglés.",
+      "texto": "Aborda la Armada de Felipe II frente a la flota de Isabel I y cuestiona la ventaja balística y táctica atribuida al bando isabelino. Lo hace como réplica a La Gran Armada, de Colin Martin y Geoffrey Parker, apoyándose en fuentes y datos.",
       "evidencias": [
         "sinopsis_editorial",
         "titulo"
@@ -21,15 +21,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato adecuado para consultar sus 516 páginas y seguir el análisis técnico y doctrinal. Su extensión invita a la lectura pausada en casa, con posibilidad de volver sobre los datos.",
+      "texto": "Está en tapa blanda, más ligera para manejar un volumen de 516 páginas en lectura continuada y con anotaciones. Para consultar pasajes concretos conviene tenerlo a mano en papel, porque el argumento se apoya en comparaciones técnicas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga y Óscar Villarroel González, trata diplomacia medieval, no el enfrentamiento de 1588. El mito de la superioridad inglesa: Una réplica la Gran Armada de Colin Martin y Geoffrey Parker: 5, de Antonio Luis Gómez Beltrán, se concentra en rebatir una tesis historiográfica concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b32c782b053017c",
+  "fuente_hash": "8c7d7a15486633e3",
   "origen": "meta-web"
 }

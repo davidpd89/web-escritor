@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee biografías y memorias y ensayo en castellano y busca la voz de Sergio Royo Bueno. Fugitivo de mí, con 244 páginas, pide interés por relato personal; no encaja si se busca solo ficción de género.",
+      "texto": "Fugitivo de mí se dirige a lectores adultos interesados en el ensayo y la narrativa contemporánea en castellano. Sergio Royo Bueno firma una obra de 244 páginas que encaja con quienes buscan una lectura de esta extensión, pero no con quienes prefieren una novela de fantasía, un manual práctico o una obra infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda. Con 244 páginas, la edición en tapa blanda de Pregunta Ediciones se maneja bien para lectura en casa y anotaciones al margen.",
+      "texto": "Fugitivo de mí puede elegirse en tapa blanda, con 244 páginas en castellano. Esta edición de Pregunta Ediciones permite leerlo en papel y transportarlo sin las dimensiones habituales de una obra mucho más extensa. Es una opción física para quienes prefieren conservar el libro o prestarlo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fugitivo de mí puede compararse con Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, por su proximidad al ámbito del ensayo. La diferencia comprobable está en la autoría y la edición: Sergio Royo Bueno publica una obra de 244 páginas con Pregunta Ediciones, mientras que el otro título pertenece a la Biblioteca Clarice Lispector.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410415836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "45c937c43d8db205",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

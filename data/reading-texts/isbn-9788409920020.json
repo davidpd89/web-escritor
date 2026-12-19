@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la reflexión sobre la economía, la política y las relaciones de poder. Sus 447 páginas corresponden a una lectura de extensión considerable, alejada de lo que busca quien prefiere una introducción breve a estas materias o una historia de ficción.",
+      "texto": "¡Abre tus alas!, de Carlos Serrano Ramos, encaja con lectores adultos de ensayo interesados en economía, empresa, poder y política, dispuestos a sostener una lectura de 447 páginas. No encaja con quien busca ficción, una guía práctica breve o una primera aproximación corta a esos temas. La extensión pide interés previo por el debate económico y político, no una lectura ocasional de fin de semana.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta un volumen de 447 páginas en castellano, con una encuadernación flexible para una lectura prolongada. El soporte físico permite señalar argumentos, tomar notas en los márgenes y recuperar pasajes durante consultas posteriores.",
+      "texto": "Solo consta en tapa blanda, así que las 447 páginas de ensayo se leen en papel y no en móvil ni en lector. Es un volumen para dejar en un sitio fijo, marcar pasajes y volver a los argumentos de economía y política con el ejemplar a mano. Para llevarlo a diario en un bolso pequeño, su extensión lo hace menos práctico que una edición digital.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 99 fraudes: Así nos engañan, de Rubén Sánchez, por el interés compartido en economía y poder. ¡Abre tus alas! se diferencia en autoría, de Carlos Serrano Ramos, y en un título imperativo frente al recuento numerado de la otra obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c63c17f608600f1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

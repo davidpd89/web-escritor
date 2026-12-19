@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores y familias interesadas en introducir hábitos de higiene dental mediante cuentos de animales. El dolor de muelas de un tigre permite abordar las consecuencias del consumo de dulces desde una situación cotidiana. Su planteamiento educativo se aleja de las historias destinadas a lectores que buscan conflictos narrativos complejos.",
+      "texto": "Resulta apropiado para primeros lectores y familias interesadas en historias sobre cuidado de los animales, amistad y alimentación saludable vinculadas al universo de Clan TV. Quienes busquen una obra compleja o dirigida a público adulto no encontrarán aquí su registro. Catherine Kalengula construye el relato alrededor de una clínica en Naturlandia y de un tigre con dolor de muelas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 32 páginas en tapa dura permiten alternar la lectura acompañada con los primeros intentos de lectura autónoma. La cubierta rígida facilita conservar el ejemplar para volver a consultar el cuento cuando surjan conversaciones familiares sobre higiene dental o alimentación.",
+      "texto": "Solo se ofrece en tapa dura, en una edición de Hachette de 32 páginas en castellano. Ese acabado resiste bien el uso frecuente en casa y encaja como regalo infantil. No hay alternativa en e-book ni en audio dentro de los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se emparenta con Vida la Veterinaria. Rayito no puede dormir, de Catherine Kalengula, por compartir protagonista, autora, extensión de 32 páginas y tapa dura. La diferencia está en el enfoque del episodio: aquí el eje es la higiene dental y los dulces, frente a las dificultades para conciliar el sueño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388034657"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2779f1aa04dd878",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4ad33d01340f0ada",
+  "origen": "gemini-web"
 }

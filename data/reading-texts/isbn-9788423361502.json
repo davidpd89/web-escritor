@@ -4,45 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los clásicos literarios y la narrativa contemporánea en castellano. La obra de Carmen Laforet responde a un interés por la ficción literaria, distinto del de quienes buscan ensayos biográficos o libros de consulta.",
+      "texto": "Encaja con lectores de narrativa contemporánea y clásicos en castellano que busquen una novela de 304 páginas. No se ajusta a quienes prefieran ensayos, obras técnicas o libros fuera de la ficción narrativa.",
       "evidencias": [
-        "autores",
         "categorias",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El elemento distintivo de esta edición es el prólogo de Elvira Lindo, que acompaña al texto de Carmen Laforet. Publicada por Austral Editorial el 2022-05-18, presenta 304 páginas en castellano, encuadernación en tapa dura e ISBN 9788423361502.",
+      "texto": "Esta edición de Nada: Prólogo de Elvira Lindo, firmada por Carmen Laforet, reúne su texto en castellano bajo el sello Austral Editorial con fecha de publicación del 2022-05-18. Añade el Prólogo de Elvira Lindo como rasgo distintivo frente a otras reimpresiones del título. Se ofrece en tapa dura con 304 páginas y código ISBN 9788423361502.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "edicion",
         "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "edicion",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 304 páginas de Carmen Laforet. Su encuadernación rígida resulta apropiada para conservar el volumen en una biblioteca personal o entregarlo como regalo, mientras que el prólogo de Elvira Lindo forma parte de esta edición concreta.",
+      "texto": "En tapa dura, sus 304 páginas resisten mejor el uso repetido, la estantería y el regalo que una edición rústica. Resulta menos cómoda que un lector digital si se busca ligereza en desplazamientos largos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "titulo",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de Carmen Laforet: Vista por sí misma (Imago Mundi) comparte con esta obra la autoría de Carmen Laforet, aunque incorpora también a Agustín Cerezales. Mientras que el presente volumen pertenece a la narrativa contemporánea, el otro título sitúa a la escritora como objeto central de la lectura.",
+      "texto": "Dialoga con El libro de Carmen Laforet: Vista por sí misma (Imago Mundi), de Agustín Cerezales, Carmen Laforet por la presencia de Carmen Laforet. La diferencia para quien lee es el registro: Nada: Prólogo de Elvira Lindo es una obra narrativa, mientras que el volumen afín se aproxima a la figura desde una perspectiva documental y biográfica.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788423359844"
@@ -51,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23402c108aaa9ed8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1ec3b494df866497",
+  "origen": "gemini-web"
 }

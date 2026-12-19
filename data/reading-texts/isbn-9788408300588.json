@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788408300588",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Está dirigido a lectores infantiles que disfrutan de libros ilustrados con un misterio en el supermercado. Sus 40 páginas lo alejan de quien busque una novela juvenil larga.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se publica solo en tapa dura, un encuadernado que aguanta mejor el manejo infantil, abrirlo sobre la mesa y volver a sus 40 páginas ilustradas muchas veces. Para regalarlo o dejarlo en la estantería del cuarto funciona como objeto duradero; la lectura en pantalla queda fuera de esta edición.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y escenario de supermercado con El jamón de york no existe: La guía para comprar saludable y descubrir los secretos del supermercado (BOLSILLO), de Boticaria García, pero aquel es una guía para adultos. Frente a 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta, aquí hay un relato ilustrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413848303",
+        "isbn-9791370342135"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "1ab8d9f0d7923dd0",
+  "origen": "meta-web"
+}

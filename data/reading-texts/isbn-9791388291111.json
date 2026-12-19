@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Saint-lô. La batalla del bocage, de David Garth, Charles H Taylor, un volumen de 156 páginas centrado en un episodio bélico concreto. La editorial lo incluye en Historia, así que no encaja si se busca ficción o una síntesis general de largo recorrido.",
+      "texto": "Está dirigido a lectores de historia militar que buscan profundizar en una batalla concreta. Su delimitación temática encaja menos con quienes desean una panorámica histórica de distintos periodos o una novela ambientada en tiempos de guerra.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 156 páginas en la edición de HRM Editorial del 27 de enero de 2027. Ese acabado ligero sirve para lectura seguida y para consulta breve en casa.",
+      "texto": "La edición en tapa blanda tiene 156 páginas, una extensión contenida para un volumen dedicado a un episodio militar. Su formato permite transportarlo con facilidad y consultarlo junto a otras lecturas históricas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Saint-lô. La batalla del bocage y 100 años de Pulgarcito: La revista donde empezó todo comparten el interés por temas históricos delimitados. El primero se ocupa de un episodio militar, mientras que el segundo aborda la trayectoria de una publicación periódica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c8c967fbb436ef85",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la serie Evangelion Anima y quieren continuar la historia tras los volúmenes anteriores. No encaja con quien busque una lectura independiente, porque el título lo identifica como el n.º 04 y la trama depende de la Lanza de Longinus.",
+      "texto": "Encaja con lectores que ya siguen esta historia y quieren continuar con la Lanza de Longinus y el futuro del mundo en juego. El título lo identifica como el n.º 04, así que no encaja como primer contacto sin conocer lo anterior.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -12,19 +12,33 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El libro de khara propone una novela de ciencia ficción en la que una lanza antigua condiciona el destino del planeta. La Tierra padece desastres ligados a ese artefacto, mientras la Luna crece. La trama gira en torno a quién controla ese poder y qué consecuencias deja.",
+      "texto": "Propone ciencia ficción de escala planetaria, con la Tierra afectada por calamidades y la Luna expandida. El eje es el poder de la Lanza de Longinus, presentado como lo que decidirá el futuro del mundo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 296 páginas resultan manejables para leer en casa o llevar en la mochila. Esa edición en papel invita a una lectura seguida, con el volumen completo en la mano.",
+      "texto": "Solo consta en tapa blanda, con 296 páginas en rústica con solapas. Es el formato para leerlo en papel y guardarlo junto a los volúmenes anteriores, sin opción digital en esta ficha.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara de forma directa con Evangelion Anima (Novela) 03 (Manga novela) porque khara firma ambos y este título lo identifica como el n.º 04. Frente a 1984, de George Orwell, la diferencia es que aquí la amenaza pasa por la Lanza de Longinus y por la Luna expandida.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387920333",
+        "isbn-9788445021248"
       ]
     }
   ],

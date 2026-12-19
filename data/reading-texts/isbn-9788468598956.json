@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Busca a lectores de Fantasía y Aventuras que siguen series de Juvenil. Guardianes: El punto débil de los sangrecalientes, de Belén Argaya, con 154 páginas en edición de Bubok Publishing, no encaja con quien evita mundos con magia y criaturas.",
+      "texto": "Guardianes: El punto débil de los sangrecalientes encaja con lectores juveniles interesados en la fantasía y las aventuras. Belén Argaya desarrolla esta propuesta en 154 páginas, una extensión relativamente breve dentro de la narrativa fantástica. Quien busque una historia realista, alejada de los elementos fantásticos, encontrará una orientación temática distinta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda de Guardianes: El punto débil de los sangrecalientes facilita llevar sus 154 páginas en la mochila y subrayar. En Kindle ocupa poco y se lee entero en el móvil sin añadir peso.",
+      "texto": "Con 154 páginas, Guardianes: El punto débil de los sangrecalientes ofrece una lectura de extensión reducida tanto en tapa blanda como en Kindle. La edición física de Bubok Publishing permite tener el libro en papel, mientras que la digital facilita transportarlo sin ocupar espacio en la mochila. Belén Argaya es la autora de ambas opciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guardianes: El punto débil de los sangrecalientes comparte el ámbito fantástico con Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao. La diferencia visible está en sus planteamientos nominales: el primero alude a guardianes y sangrecalientes, mientras que el segundo identifica a un aprendiz y menciona la magia. Belén Argaya firma el primero, disponible en tapa blanda y Kindle.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
         "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e68cba1bdb2395e0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

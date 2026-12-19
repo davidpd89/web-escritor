@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren una novela clásica extensa con trama de misterio. La casa lúgubre, de Charles Dickens, suma 1072 páginas en libro de bolsillo de Penguin Clásicos. No encaja con quien busca cuento breve o lectura juvenil de pocas páginas.",
+      "texto": "Encaja con quien quiere leer a Charles Dickens en una obra extensa de 1072 páginas, en la edición de Penguin Clásicos que la editorial sitúa entre clásicos, historia y misterio. Exige tiempo y constancia, porque no es una lectura de un fin de semana ni un primer acercamiento breve al autor. No es para quien busque una novela contemporánea, un thriller rápido o un clásico corto para probar.",
       "evidencias": [
-        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en edición de Penguin Clásicos. Con 1072 páginas, la tapa blanda aligera peso para leer en casa por capítulos. No hay en la ficha edición en tapa dura ni en Kindle.",
+      "texto": "La tapa blanda en libro de bolsillo ayuda a manejar un volumen de 1072 páginas de Penguin Clásicos sin el peso añadido de una cubierta rígida. Aun así, por extensión resulta más cómodo para leer en casa, apoyado y con sesiones largas, que para llevar a diario en un bolso. Quien lo transporte mucho notará el grosor y deberá cuidar el lomo blando.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Canción de Navidad, de Charles Dickens, y con Casa desolada (NARRATIVA), también de Charles Dickens, así que la comparación natural es dentro de su obra. Frente a esos títulos, La casa lúgubre se distingue en esta edición por sus 1072 páginas y por el misterio que le atribuye la editorial. Quien prefiera empezar por el Dickens navideño del título afín encontrará aquí una apuesta mucho más larga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408292074",
+        "isbn-9788416995905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02308320d310c12e",
+  "fuente_hash": "47d0e810eabcfb16",
   "origen": "meta-web"
 }

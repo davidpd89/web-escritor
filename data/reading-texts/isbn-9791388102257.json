@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Aventuras, Ciencia ficción y Cómic y novela gráfica que siguen a Hayao Miyazaki y quieren Nausicaa (català) nº 07: 7 (Manga Seinen). No encaja con quien busca inicio de historia, porque el título lo identifica como el n.º 07.",
+      "texto": "Encaja con lectores de manga en catalán que siguen a Hayao Miyazaki y buscan aventuras con ciencia ficción. El título lo identifica como el n.º 07, así que no encaja como primer contacto si se quiere empezar por el principio.",
       "evidencias": [
         "titulo",
         "autores",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición listada es Tapa blanda de Planeta Cómic, con 224 páginas. Ese formato facilita pasar páginas ilustradas y conservar la colección en estantería.",
+      "texto": "Solo consta en tapa blanda, el formato habitual para leer sus 224 páginas en orden y guardar el tomo junto al resto de la serie. No hay edición digital citada para leerlo en tableta.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nausicaa nº 07: 7 (Manga Seinen) es la misma entrega en castellano del mismo autor, Hayao Miyazaki, con idéntico número de páginas. Nausicaa nº 06: 6 (Manga Seinen) es el tomo previo, útil para retomar la lectura sin salto argumental.",
+      "texto": "La comparación natural es Nausicaa nº 06: 6 (Manga Seinen), de Hayao Miyazaki, el tomo anterior según la numeración del título. Frente a Nausicaa Edición Coleccionista (Manga Seinen), también de Hayao Miyazaki, este es un volumen suelto en catalán.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
         "autores",
-        "numero_paginas"
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9791388102264",
+        "isbn-9791388102752",
         "isbn-9791388100017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e3ecc0a88c40b70",
+  "fuente_hash": "412c90ddd01ae2d4",
   "origen": "meta-web"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788408280309",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con público infantil en un libro dudú de YOYO de 6 páginas, pensado para el momento de dormir. Su extensión es muy breve. No encaja con quien busque un cuento largo para leer en voz alta.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en tapa dura según los formatos disponibles, como libro de tela de Yoyo. Con 6 páginas, está pensado para manipularlo con las manos pequeñas. Es la opción disponible para ese uso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Buenas noches pequeño Oso (Libro dudú), también de YOYO. Ambos comparten serie, autoría y planteamiento de buenas noches. La diferencia es el animal del título: Zorro aquí, Oso en el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408280293"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "24d246ba3d1e2332",
+  "origen": "meta-web"
+}

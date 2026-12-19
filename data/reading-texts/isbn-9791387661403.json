@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791387661403",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de ensayo e historia interesados en la figura de Espartero y su tiempo, en 266 páginas. No encaja con quien busque ficción o una biografía breve de lectura ligera.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 266 páginas resultan manejables para leer y subrayar en casa. Es el único formato disponible, así que la elección no pasa por tapa dura ni por lectura en pantalla.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Aquí nunca pasó nada III: Ciudad Real entre líneas (XIX al XXI): 22 (Ciudad Real Ensayo) por el enfoque de ensayo histórico de Varios autores. La diferencia es el foco: Espartero aquí, frente a un recorrido por siglos en el otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387661809",
+        "isbn-9791387661908"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "295117cdda31a949",
+  "origen": "meta-web"
+}

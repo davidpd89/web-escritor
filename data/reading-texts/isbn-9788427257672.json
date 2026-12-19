@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan ciencia ficción con romance; La sexta facción 1 - La sexta facción (Veronica Roth), de Veronica Roth, se incluye en romance, juvenil, ciencia ficción y narrativa juvenil. El título lo identifica como el n.º 1. No encaja con quien evita sagas largas, porque consta de 608 páginas.",
+      "texto": "La sexta facción 1 - La sexta facción (Veronica Roth) se dirige a lectores juveniles interesados en la ciencia ficción con elementos románticos. Sus 608 páginas la sitúan entre las lecturas extensas, por lo que encaja menos con quienes buscan novelas cortas. Tampoco responde a la búsqueda de un romance exclusivamente realista, ya que combina ese género con la ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. En tapa blanda, las 608 páginas se prestan a conservar y prestar el primer volumen; en Kindle permite llevar el texto en el móvil y ajustar el tamaño de letra.",
+      "texto": "La sexta facción 1 - La sexta facción (Veronica Roth) puede elegirse en tapa blanda o Kindle. La edición impresa de Molino tiene 608 páginas y permite conservar el volumen físico en la estantería o prestarlo. Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro de papel, una diferencia práctica en una obra de esta extensión.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Divergente 3 - Leal (Best Seller | Ficción) y Divergente 1 - Divergente (Best Seller | Ficción), también de Veronica Roth, La sexta facción 1 - La sexta facción (Veronica Roth) inicia otra historia de la misma autora. Comparten autora y encuadre juvenil de ciencia ficción, pero cambian universo y personajes.",
+      "texto": "La sexta facción 1 - La sexta facción (Veronica Roth) comparte autora y orientación juvenil de ciencia ficción con Divergente 1 - Divergente (edición especial con cantos pintados) (Veronica Roth). La diferencia editorial está en los formatos: La sexta facción 1 - La sexta facción (Veronica Roth) tiene 608 páginas y se ofrece en tapa blanda y Kindle, mientras que la edición citada de Divergente se presenta en tapa dura con cantos pintados. Ambos títulos se identifican como el n.º 1 de sus respectivas series.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388147951",
         "isbn-9791388147999",
         "isbn-9788427257757",
-        "isbn-9791388147920",
-        "isbn-9791388147937"
+        "isbn-9791388147920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f327c66210087c9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

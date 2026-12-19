@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9781291271393",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para lectores de poesía en castellano que prefieren volúmenes de extensión media. Alimentos innegables, de Rocio Escobar Robles, con 142 páginas, no encaja con quien busca novela o ensayo expositivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Disponible en tapa blanda, con 142 páginas de Lulu.com, formato habitual para poemarios de lectura pausada. Permite marcar poemas y releer.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 100 poemas para matar el tiempo, de Manuel Vivanco, ambos son poesía en castellano en tapa blanda. Alimentos innegables reúne la voz de Rocio Escobar Robles, mientras 100 poemas para matar el tiempo propone una antología de otro autor con distinta estructura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "870c66597179f3fc",
+  "origen": "meta-web"
+}

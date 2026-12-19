@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791388356513",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan una obra poética de extensión reducida y prefieren alternar la lectura con pausas. Sus 98 páginas corresponden a un libro de poesía, no a una novela con una trama continuada.",
+      "texto": "Encaja con quien busca poesía en un libro breve, de 98 páginas, firmado por Roberto Vudoyra. Quien prefiera narrativa o un poemario extenso encontrará aquí una propuesta más concentrada.",
       "evidencias": [
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 98 páginas en tapa blanda permiten disponer de un volumen de extensión reducida para llevar fuera de casa. El soporte impreso también permite marcar poemas y volver sobre determinados versos durante la relectura.",
+      "texto": "La edición disponible es en tapa blanda, publicada por Valparaíso Ediciones en castellano, con 98 páginas. Para un libro de poesía de Roberto Vudoyra, ese tamaño reducido encaja con leerlo a ratos, abrirlo por un poema suelto y llevarlo en un bolso o una mochila. A cambio, una cubierta flexible de un volumen tan fino se dobla con más facilidad si se guarda entre objetos pesados.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 100 poemas para matar el tiempo, de Manuel Vivanco, por reunir también poesía en un solo volumen. Frente a (B)andadas, de David Rejas Plazas, Corte/frecuencia: 652 se identifica por un título numérico y por la autoría de Roberto Vudoyra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "199b9bbb1e2cebf8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e82b2235a5f2142a",
+  "origen": "meta-web"
 }

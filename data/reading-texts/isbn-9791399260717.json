@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los relatos donde coinciden el terror y el humor. Su combinación de géneros se aleja tanto de las preferencias por el terror estrictamente serio como de quienes buscan comedia sin elementos inquietantes.",
+      "texto": "Zobreviviendo en Mijaz encaja con lectores que buscan relatos breves de terror y humor escritos de forma colectiva por Rocío Clavero Calderón, Julio Conejo Aguilar y Ana Cristina Salazar Yuste. Con 118 páginas, se lee en poco tiempo y resulta poco adecuado para quien prefiera una novela extensa de un solo autor o tramas sin mezcla de tono humorístico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 118 páginas y facilita el transporte del volumen. Su extensión y su estructura de relatos permiten distribuir la lectura en distintas sesiones sin necesidad de abordar una novela larga.",
+      "texto": "El libro se encuentra en tapa blanda en la edición de Veiga Ediciones en castellano. Al tener 118 páginas, este formato ligero facilita llevarlo en el bolso o la mochila para leer en trayectos cortos y resulta práctico para una lectura casual.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Diario de Rowley: Historias Supergeniales de Miedo 2 / Rowley Jeffersons Awesome Friendly Spooky Stories 2 (Diario de Rowley / Rowley Jefferson's Journal), de Jeff Kinney, que también combina miedo y humor, Zobreviviendo en Mijaz está firmado por tres autores y publicado por Veiga Ediciones. También se puede cotejar con 4 dormitorios con piscina, de Inés Galiano, aunque el libro de Rocío Clavero Calderón, Julio Conejo Aguilar y Ana Cristina Salazar Yuste tiene una extensión de 118 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890989802",
+        "isbn-9788412958409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8733068fced5bab0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -3,32 +3,41 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, que para Los niños tontos: Edición a cargo de Dolors Madrenas: 16 (Austral Educación) facilita la anotación en clase con sus 144 páginas. La edición de Austral Editorial resulta manejable para llevar al aula y conservar subrayados.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores jóvenes que quieren relatos de Ana María Matute en una edición de 144 páginas a cargo de Dolors Madrenas. No encaja con quien espera una novela extensa o solo narrativa para adultos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de Austral Editorial mantiene ligero un volumen de 144 páginas, cómodo para subrayar, llevar a clase y leer por piezas. Es la única opción recogida en castellano, sin pantalla ni audio. Para trabajar con marcadores y notas al margen, el papel blando se maneja sin el peso de un tomo rígido.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Los niños tontos (Cátedra base), de Ana María Matute, que presenta el mismo núcleo de relatos pero con aparato crítico distinto al de la edición a cargo de Dolors Madrenas: 16 (Austral Educación). Frente a El Libro De Ana María Matute: Antología de literatura y vida (BLACKIE BOOKS), de Ana María Matute, coincide en autora y en tono, pero difiere en alcance: antología amplia frente a 144 páginas centradas en un solo título.",
+      "texto": "La comparación inmediata es Los niños tontos, sin el añadido editorial que trae esta edición en el título. Frente a Cuentos de Ana María Matute, aquí el conjunto se identifica con un título concreto y una edición a cargo de Dolors Madrenas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418187797",
+        "isbn-9788423370047",
         "isbn-9788437635712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cf7e107f9dc73cd",
+  "fuente_hash": "38af065847dfac42",
   "origen": "meta-web"
 }

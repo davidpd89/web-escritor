@@ -4,18 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que quieran empezar una historia en varias partes, pues el título lo identifica como la I Parte. Quien busque una novela autoconclusiva o un libro de divulgación científica no encontrará aquí ese planteamiento.",
+      "texto": "Encaja con lectores de ciencia ficción que buscan el inicio de una historia, porque el título lo identifica como la I Parte. Con 236 páginas, queda corto para quien espera una novela extensa y cerrada en un solo volumen.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 236 páginas se leen en pocas sesiones y se guardan sin ocupar mucho espacio. Al ser el único formato disponible, conviene valorar si se prefiere este ejemplar físico para seguir la primera parte.",
+      "texto": "La edición de Las Entrañas del mundo: I Parte - El Secreto de Lúmin consta solo en tapa blanda, así que no hay opción digital para leerla en el móvil. Sus 236 páginas dan un volumen de ciencia ficción manejable para llevar a diario y para dejar espacio en la estantería si se continúa la serie. Para quien colecciona en papel, esa cubierta flexible es también la que habrá que proteger si se relee.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1984, de George Orwell, por compartir el terreno de la ciencia ficción en el catálogo. Se diferencia en autoría y en planteamiento seriado, ya que Las Entrañas del mundo: I Parte - El Secreto de Lúmin se presenta como primera parte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370678531",
+        "isbn-9788445021248"
       ]
     }
   ],

@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788466238816",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien quiere una galería de genios históricos en formato breve. Con 157 páginas, sirve para picoteo y consulta escolar. No encaja con quien busca biografía profunda de un solo personaje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa dura. Con 157 páginas, es un volumen compacto que resiste el uso en estantería y funciona como regalo. No existe versión en tapa blanda ni en Kindle.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Leonardo. El Genio Universal: 3 (Arte), ambos de Alberto Jiménez García y en edición de Libsa. Frente a ese monográfico centrado en Leonardo, Grandes genios de la historia (Grandes Personajes) reúne varios personajes según su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466239028"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "b4157eafdfd99858",
+  "origen": "meta-web"
+}

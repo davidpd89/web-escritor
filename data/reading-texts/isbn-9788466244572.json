@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788466244572",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien disfruta con historias de fugas reales contadas en formato divulgativo. Con 224 páginas, se lee por casos sueltos. No encaja con quien busca ensayo teórico o ficción carcelaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa dura. Sus 224 páginas le dan cuerpo para estantería y para consulta ocasional. No hay versión en tapa blanda ni digital en los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Asesinos en Serie: 1 (Criminología) por compartir autor, Alberto Jiménez García, y tono divulgativo para público interesado en hechos reales. Frente a Grandes Robos de la Historia: 3 (Criminología), que trata robos, este título se centra en fugas según indica su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466242745",
+        "isbn-9788466243285"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "972c55d852a1a468",
+  "origen": "meta-web"
+}

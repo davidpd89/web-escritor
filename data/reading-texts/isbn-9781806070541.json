@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Atlas ilustrado del mundo de Tom Mumbray en castellano y quiere un atlas de 48 páginas incluido en infantil; no encaja con quien necesita un atlas universitario extenso o una guía de viaje para adultos.",
+      "texto": "Atlas ilustrado del mundo está pensado para el público infantil interesado en conocer el mundo mediante un atlas ilustrado. Sus 48 páginas ofrecen una extensión breve dentro de los libros de consulta. Por su planteamiento, responde mejor a quien busca información geográfica que a quien prefiere una historia de ficción con personajes y argumento.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atlas ilustrado del mundo está solo en tapa dura, con 48 páginas de Ediciones Usborne que resisten el manejo infantil y se abren planas sobre mesa. El cartoné protege las láminas y aguanta el uso repetido mejor que una edición blanda para este atlas de Tom Mumbray.",
+      "texto": "Las 48 páginas de Atlas ilustrado del mundo se presentan en tapa dura, publicada por Ediciones Usborne. Este formato permite conservar el volumen como libro de consulta y volver a sus páginas durante distintas sesiones de lectura. Su extensión también facilita manejarlo como un atlas infantil de tamaño contenido en número de páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte intención divulgativa con Atlas de animales con solapas (Atlas con solapas), de Equipo Todolibro, pero aquel se centra en fauna mientras Atlas ilustrado del mundo abarca el mundo; frente a Atlas de mitos (Myth Atlas - Spanish Edition), de Thiago de Moraes, uno mapea geografía y el otro relatos mitológicos.",
+      "texto": "Atlas de animales con solapas (Atlas con solapas) comparte con Atlas ilustrado del mundo el formato conceptual de atlas infantil, pero concentra su temática en los animales e incorpora solapas. El libro de Tom Mumbray plantea una consulta más general sobre el mundo. La diferencia principal está entre explorar un tema concreto mediante elementos desplegables y acudir a un atlas ilustrado de alcance geográfico.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410693111",
-        "isbn-9788417222208"
+        "isbn-9788410693111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "42f13161df630460",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

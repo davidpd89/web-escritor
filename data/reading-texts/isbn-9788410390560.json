@@ -1,0 +1,38 @@
+{
+  "id": "isbn-9788410390560",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue la historia del videojuego en España y quiere el tramo 1987-1989 que anuncia el título. No es el punto de arranque de la serie, así que quien empiece desde cero puede preferir el volumen anterior de Diego Vargas.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en Tapa dura y suma 304 páginas. Ese acabado favorece conservar el tomo junto al resto de la serie, sin alternativa digital entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cinco Duros: La historia del videojuego en españa para todos vol. 1, de Diego Vargas, por autoría y serie compartidas. La diferencia está en el tramo tratado, ya que este segundo volumen se centra en 1987-1989.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410031463",
+        "isbn-9791387689865"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "a8f8952f59be4530",
+  "origen": "meta-web"
+}

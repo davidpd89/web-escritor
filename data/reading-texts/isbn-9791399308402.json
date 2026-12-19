@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Nina 3, de Sabine Lemire, en castellano y en formato cómic breve. Son 104 páginas incluidas en cómic y novela gráfica, infantil y juvenil, en tapa blanda; quien no quiera ese formato o busque texto sin viñetas no encaja.",
+      "texto": "Conviene a lectores jóvenes y familias que prefieren el cómic breve frente a novelas de prosa densa o lectura adulta. Sus 104 páginas, publicadas por Gato Sueco Editorial S. Coop. Mad., ofrecen un recorrido ágil; quien busque una obra autoconclusiva sin vínculo con una serie puede preferir otro título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion",
-        "idioma"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 104 páginas y fecha 2026-11-11, resulta manejable para llevar y conservar.",
+      "texto": "Únicamente está disponible en tapa blanda, con 104 páginas editadas por Gato Sueco Editorial S. Coop. Mad. Resulta cómodo para llevar en mochila y leer de una sentada, sin edición en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 7 Rebolling street (Súper Humor Mortadelo 48), de Francisco Ibáñez, Nina 3 propone una entrega de 104 páginas firmada por Sabine Lemire con otro tono de viñeta. Respecto a 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril), de Atolonia, comparte el formato de historieta breve, pero conserva su propia numeración y editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468377667",
+        "isbn-9788402431790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2bfb897d4ea42f9e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

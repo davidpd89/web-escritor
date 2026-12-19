@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mano de sombra (Hispánica), de Javier Marías, se dirige a lectores interesados en el ensayo en castellano. Sus 336 páginas corresponden a una obra de no ficción, por lo que se aleja de quienes buscan una novela de aventuras o una historia de fantasía.",
+      "texto": "Encaja con quien busca ensayo de Javier Marías en un volumen de fondo, con 336 páginas para leer por partes durante varios días. La edición de Alfaguara en tapa blanda lo orienta a quien ya lee al autor fuera de la novela. No encaja con quien quiera una primera toma de contacto breve ni con quien espere ficción continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mano de sombra (Hispánica) se presenta en tapa blanda, con 336 páginas y edición de Alfaguara. El volumen permite consultar distintos pasajes en papel y conservar referencias mediante marcadores físicos, sin depender de un dispositivo electrónico.",
+      "texto": "Está disponible en tapa blanda, formato adecuado para leerlo por partes y marcar pasajes. Con 336 páginas, conviene tratarlo como libro de mesa o de mochila, no como lectura de bolsillo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa junto a Aquí me paro (Hispánica) y Así que pasen treinta años (Hispánica), ambos de Javier Marías. La diferencia visible está en la extensión de este volumen, que llega a 336 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387975449",
+        "isbn-9791387846039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "106123efca7c35a9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b1fc034d66d9ca65",
+  "origen": "meta-web"
 }

@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que quieren resolver los 201 acertijos de La isla de los misterios (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados). No encaja con quien busca una novela seguida, porque Varios Autores Varios autores plantea pruebas de ingenio en formato de No ficción ilustrados.",
+      "texto": "Encaja con lectores infantiles que disfrutan con acertijos y pruebas de ingenio, como anuncia el título. No encaja con quien busca una historia seguida sin actividades, porque se presenta con 201 acertijos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 192 páginas que se abren bien sobre mesa para subrayar pistas. Ese tamaño en tapa blanda facilita llevarlo de habitación en habitación y compartir los retos.",
+      "texto": "Solo consta en tapa blanda de Alfaguara, ligera para que un lector infantil maneje sus 192 páginas en casa, en el coche o de viaje. El formato flexible facilita abrirlo por cualquier acertijo de los 201 anunciados y resolverlos en ratos sueltos sin seguir un orden estricto. Para escribir respuestas o marcar avances conviene tener lápiz a mano junto al ejemplar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La mansión de los enigmas (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados) porque comparte serie y planteamiento de acertijos. Se diferencian en el escenario del título: isla frente a mansión.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420487694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3e32f94d772f09d",
+  "fuente_hash": "4b9af8c76322936b",
   "origen": "meta-web"
 }

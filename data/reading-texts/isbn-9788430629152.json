@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Emilia Pardo Bazán sobre feminismo en un texto breve de la Serie Great Ideas. No encaja con quien busque una novela de la autora ni un manual extenso sobre el tema.",
+      "texto": "Algo de feminismo (Serie Great Ideas) se dirige a lectores adultos interesados en el feminismo y el ensayo de Emilia Pardo Bazán. Por su orientación temática, encaja menos con quienes buscan una novela de ficción o una colección de cuentos. Sus 120 páginas ofrecen una extensión relativamente breve para acercarse a esta vertiente de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 120 páginas se leen en pocas sesiones y se prestan a subrayar y volver a consultar. En Kindle, ese mismo texto cabe entero en el móvil para leerlo en trayectos.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Insolación, de Emilia Pardo Bazán, Algo de feminismo (Serie Great Ideas) es un ensayo breve, no una novela. Frente a La Tribuna (Clásicos), de Emilia Pardo Bazán, comparte autora, pero cambia la forma: aquí el texto expone ideas en 120 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Algo de feminismo (Serie Great Ideas) puede leerse en tapa blanda o en Kindle. La edición física de Taurus tiene 120 páginas y permite conservar el ensayo en papel; Kindle ofrece la alternativa digital para llevarlo en un lector electrónico o consultarlo desde la aplicación de lectura en el móvil.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo de feminismo (Serie Great Ideas) puede compararse con Literatas: 10 (Bolsilibros Clásicos) y Cuentos: 12 (Siempreviva), títulos vinculados a Emilia Pardo Bazán. Literatas: 10 (Bolsilibros Clásicos) reúne también a Gertrudis Gómez de Avellaneda y Rosalía de Castro, mientras que Cuentos: 12 (Siempreviva) se presenta como una colección de cuentos. Algo de feminismo (Serie Great Ideas) se distingue por su enfoque ensayístico sobre el feminismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399337624",
-        "isbn-9791399094633"
+        "isbn-9791399016130",
+        "isbn-9788479934446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec31646be86fd160",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

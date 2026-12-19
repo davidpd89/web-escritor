@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños aficionados a los cuentos clásicos de animales, especialmente si les interesan los personajes traviesos. Sus 72 páginas responden a una búsqueda distinta de la de quienes desean una novela juvenil extensa.",
+      "texto": "Beatrix Potter presenta a dos ratoncitos malvados en un cuento para infancia; no encaja con quien busca animales sin conflicto o una recopilación completa. Sus 72 páginas permiten una lectura pausada en varias tandas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 72 páginas se presentan en una edición de tapa dura, pensada para quienes prefieren conservar el cuento en papel. La rigidez de la cubierta ayuda a protegerlo durante las sucesivas lecturas infantiles.",
+      "texto": "Tapa dura es el formato disponible para sus 72 páginas y aguanta el uso repetido; no consta tapa blanda entre los formatos disponibles. Beatrix Potter queda en un volumen físico suelto, fácil de guardar junto a otros cuentos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sastre de Gloucester, de Beatrix Potter, comparte autora y cuento independiente, aunque cambia los ratoncitos por un sastre; El cuento de Peter Conejo también aísla un personaje animal. Beatrix Potter se diferencia aquí por el dúo malvado anunciado en El cuento de Los dos ratoncitos malvados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388154362",
+        "isbn-9791387748500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "192c3b03d8f6aece",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4dd67ac8e924c382",
+  "origen": "meta-web"
 }

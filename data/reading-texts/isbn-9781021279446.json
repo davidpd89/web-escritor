@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021279446",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el comentario y la interpretación de textos bíblicos. Su carácter de recopilación de estudios sobre la Sagrada Escritura lo aleja de quienes buscan una narración histórica independiente o una lectura de ficción religiosa.",
+      "texto": "Encaja con lectores adultos que buscan comentarios sobre la Sagrada Escritura en forma de extracto. No encaja con quien quiere el texto bíblico sin comentarios o una lectura devocional breve.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,22 +12,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este volumen de 510 páginas está publicado en tapa blanda por Legare Street Press y en castellano. La edición física permite consultar los extractos de comentarios bíblicos y regresar a pasajes concretos, aunque su extensión requiere una lectura o consulta pausada.",
+      "texto": "El extracto de comentarios sobre la Sagrada Escritura ocupa 510 páginas en Tapa blanda, un volumen claro de consulta. Su uso natural es tenerlo abierto en la mesa, buscar un comentario y marcarlo para volver después. Para lectura continuada resulta pesado, así que conviene pensarlo como libro de estudio en casa.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Commentaria In Quatuor Prophetas Maiores, Pages 1-924 comparte autoría con este volumen de Cornelius À Lapide ((S I )) y se ocupa de comentarios sobre profetas. Tesoros De Cornelio Á Lápide: Extracto De Los Comentarios De Este Célebre Autor Sobre La Sagrada Escritura. D-imp, Volume 2... presenta, en cambio, una selección de comentarios bíblicos y se identifica en el título como volumen 2.",
+      "texto": "Se puede comparar con Commentaria In Quatuor Prophetas Maiores, Pages 1-924, del mismo autor citado en el catálogo. Este se diferencia porque se presenta como extracto de comentarios sobre la Sagrada Escritura.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781021293282"
@@ -36,6 +33,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d778154f72f65576",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1329598cd8639ca0",
+  "origen": "meta-web"
 }

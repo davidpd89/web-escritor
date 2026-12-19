@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad que quieren una reflexión breve sobre el sentido del amén desde Jaime Comabella Callizo. No encaja con quien busca un tratado extenso o un libro fuera de ese ámbito.",
+      "texto": "Con 90 páginas, el texto de Jaime Comabella Callizo encaja con lectores interesados en cuestiones de religión y espiritualidad que prefieran una lectura breve. No resulta adecuado para quien busque ficción narrativa, manuales técnicos o desarrollos exhaustivos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amén (pero no a todo) (Ahora lo entiendo) circula en tapa blanda, el formato de Editorial San Pablo en castellano con 90 páginas. El libro corto de Jaime Comabella Callizo se lee de una sentada y cabe en cualquier bolsillo. Publicación editorial de 2026-09-01.",
+      "texto": "La edición en tapa blanda de Editorial San Pablo reúne 90 páginas ligeras, fáciles de transportar o entregar como detalle impreso. Al no constar versiones en Kindle ni en audiolibro, la consulta se limita al ejemplar físico.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa cerca de 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, por compartir el marco eclesial y espiritual. Frente a ese volumen o a 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, Amén (pero no a todo) (Ahora lo entiendo) concentra su propuesta en 90 páginas sin tarjetas complementarias.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "edicion",
-        "idioma",
         "numero_paginas",
-        "autores",
-        "fecha_publicacion"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413686349",
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d91df89266975d4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica sobre historia, en concreto la batalla de Midway, contado por Delitte/ Baiguera. Quien busque una novela solo de texto o un manual extenso no lo encontrará en estas 56 páginas.",
+      "texto": "Historia y cómic y novela gráfica definen Las Grandes batallas navales 7. MIDWAY, de Delitte y Baiguera. Batallas navales en cómic es su propuesta, así que no encaja con quien busca un ensayo histórico solo en texto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, edición de Norma Editorial, con 56 páginas en castellano. El cartoné protege mejor las viñetas de Las Grandes batallas navales 7. MIDWAY y resiste la relectura y el préstamo; al tener 56 páginas, se hojea y se guarda sin ocupar apenas balda.",
+      "texto": "Tapa dura es el único formato de Las Grandes batallas navales 7. MIDWAY, de Delitte y Baiguera, con 56 páginas de Norma Editorial. Tapa dura protege un cómic breve de historia y favorece ver las planchas en papel y coleccionarlo junto a otros volúmenes de batallas navales. Norma Editorial lo edita para conservarlo en estantería, no como lectura ligera de bolsillo para llevar a cualquier parte.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Delitte y Baiguera no firman Danubio rojo, de Óscar Ezquerra. Las Grandes batallas navales 7. MIDWAY nombra una batalla naval concreta en el título, frente al río que sugiere aquel otro enunciado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399175837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbabaadd21265a58",
+  "fuente_hash": "a578eb7b0dcb22d0",
   "origen": "meta-web"
 }

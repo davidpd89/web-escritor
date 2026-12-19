@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores jóvenes que disfrutan de los cuentos de terror y quieren acercarse a los clásicos mediante adaptaciones. Encaja menos con quienes buscan una novela de argumento continuo o prefieren evitar las historias orientadas a provocar miedo.",
+      "texto": "Cuentos breves de terror enmarcados en la colección Nuevos clásicos juveniles encajan con lectores jóvenes que buscan relatos de misterio sin la extensión de una novela. Quienes prefieran historias extensas o ajenas al terror pueden descartarlo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor el ejemplar durante las relecturas y el uso compartido. Con 96 páginas, constituye un volumen de extensión reducida que también puede utilizarse para sesiones de lectura en voz alta.",
+      "texto": "La única opción disponible en el catálogo es la tapa dura de Susaeta Ediciones, con 96 páginas. Este formato resiste mejor el trajín en mochila o estantería que una edición frágil, aunque no ofrece alternativa digital ni de audio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte firma y colección con El Principito, de Adaptación de Sara Torrico: El Principito, de Adaptación de Sara Torrico y con Heidi, de Adaptación de Sara Torrico: Heidi, de Adaptación de Sara Torrico. La diferencia para quien lee está en el registro: aquí predominan los relatos de terror, frente a las adaptaciones de tono clásico y costumbrista de esos títulos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467739879",
+        "isbn-9788467739848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9c0f51b8f4b7caf",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

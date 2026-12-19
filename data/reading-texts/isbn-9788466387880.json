@@ -4,49 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las novelas de misterio y suspense. Su planteamiento de género se aleja de las lecturas centradas exclusivamente en el romance o la aventura fantástica.",
+      "texto": "Encaja con lectores adultos que buscan misterio y thriller en una edición de 400 páginas. No es la opción indicada para quienes prefieren ensayo, divulgación o un volumen sin cantos tintados.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial. Penguin Bolsillo publicó este volumen de 400 páginas en octubre de 2025, con una presentación orientada también al coleccionismo.",
+      "texto": "Se distingue por ser una edición especial con cantos pintados dentro del sello Penguin Bolsillo. Conserva la encuadernación en tapa dura, las 400 páginas y la fecha de publicación del 15 de octubre de 2025.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 400 páginas del volumen y proporciona mayor rigidez durante la lectura. Los cantos pintados aportan un elemento decorativo para quienes conservan sus libros en la biblioteca personal o buscan una edición para regalar.",
+      "texto": "En este catálogo figura en tapa dura, con 400 páginas y sello Penguin Bolsillo. Esa presentación física encaja mejor en estantería o para regalar que en una lectura ligera pensada para llevar en el móvil.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La paciente silenciosa (edición limitada) (Campaña Libros firmados) comparte obra y autoría con este volumen, cuya particularidad son los cantos pintados. Las Doncellas (edición especial limitada Verano) (Campaña | Ahora por menos) permite continuar con una obra distinta de Alex Michaelides, también presentada en edición especial.",
+      "texto": "Comparte autoría con La furia (Best Seller | Ficción), de Alex Michaelides, y con Las Doncellas (edición especial limitada Verano) (Campaña | Ahora por menos), de Alex Michaelides. A diferencia de esos títulos individuales o de Pack Alex Michaelides (contiene: La paciente silenciosa | La furia | Las Doncellas) (Best Seller | Ficción), reúne esta obra concreta en una tirada especial con cantos pintados.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466351935",
-        "isbn-9788466376785",
-        "isbn-9788466391450"
+        "isbn-9788466381949",
+        "isbn-9788466391450",
+        "isbn-9788466382748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "47f6e0563bd4365a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

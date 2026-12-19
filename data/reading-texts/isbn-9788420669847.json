@@ -1,47 +1,42 @@
 {
   "id": "isbn-9788420669847",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Bertolt Brecht y busca tres obras teatrales reunidas en un volumen de 224 páginas editado por Alianza Editorial. No encaja si espera una novela o un manual de historia y arte y diseño al uso, porque el contenido es teatro.",
+      "texto": "Encaja con lectores adultos que quieren leer teatro de Bertolt Brecht en un volumen con varias piezas nombradas en el título. No encaja con quien busca ensayo teatral, porque aquí el título lo identifica como Teatro completo, 6.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro solo se ofrece en Tapa dura, con 224 páginas en edición de Alianza Editorial. Ese acabado protege mejor los tres textos de Teatro completo, 6 de Bertolt Brecht y aguanta la consulta continuada y el préstamo en estantería.",
+      "texto": "Solo consta en tapa dura de Alianza Editorial, así que la elección es entre comprarlo en papel o no comprarlo en otro soporte. Con 224 páginas y varias piezas de Bertolt Brecht reunidas, la cubierta rígida ayuda a abrirlo por una obra concreta y a consultarlo repetidas veces sin castigar el lomo. Pesa más que un bolsillo para llevar a diario, pero encaja mejor en estantería junto a otros volúmenes teatrales.",
       "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Vida de Galileo. Madre Coraje y sus hijos: (Teatro completo, 7) (El libro de bolsillo - Bibliotecas de autor - Biblioteca Brecht), también de Bertolt Brecht, este volumen 6 reúne otro trío de piezas del mismo proyecto de Teatro completo. Con La ópera de los tres centavos, del mismo autor, comparte autoría y origen teatral, pero aquella es una sola obra y esta es una recopilación de tres.",
+      "texto": "Se compara con Escritos sobre teatro (Artes escénicas) porque ambos son de Bertolt Brecht y giran en torno al teatro. Se diferencian en que este volumen reúne piezas teatrales y el otro se anuncia como escritos sobre teatro.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420609645",
-        "isbn-9791399130072",
-        "isbn-9788437630434"
+        "isbn-9788484282129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1174a1c6604a4d5",
+  "fuente_hash": "976f9166337d49db",
   "origen": "meta-web"
 }

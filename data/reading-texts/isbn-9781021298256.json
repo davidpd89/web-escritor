@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021298256",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en los escritos religiosos de Thérèse D'Avila y en las recopilaciones históricas de su obra. Por su carácter de edición extensa formada a partir de publicaciones anteriores, responde mejor a una lectura de estudio que a quien busque una biografía breve o una introducción narrativa.",
+      "texto": "Encaja con lectores que quieren las obras de Santa Teresa De Jesus en una edición presentada como completísima. No encaja con quien busca una introducción corta, porque el volumen tiene 504 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 504 páginas en castellano, una extensión apropiada para distribuir la lectura de esta recopilación en varias sesiones. La edición de Legare Street Press permite mantener los escritos de Thérèse D'Avila en un volumen físico para consulta y relectura.",
+      "texto": "La opción es tapa blanda, con 504 páginas de las obras de Santa Teresa De Jesus reunidas por Thérèse D'Avila en Legare Street Press. Conviene para lectura y consulta en casa, abriendo por la obra que se necesite en cada momento. Para transporte diario o para leer en el móvil, este tomo extenso exige más espacio y más sesiones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "titulo",
-        "autores"
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014) por moverse en religión y espiritualidad. Se diferencia porque aquí se reúnen obras de Thérèse D'Avila.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484654629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67c1279f88c0eda1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "786478db51937a12",
+  "origen": "meta-web"
 }

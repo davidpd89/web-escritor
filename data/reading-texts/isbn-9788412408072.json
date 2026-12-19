@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías de músicos y en las figuras individuales del ámbito artístico. Su atención a la pianista Sara Guzman responde a un interés biográfico antes que al aprendizaje práctico de un instrumento.",
+      "texto": "Encaja con personas interesadas en la trayectoria vital de la pianista Sara Guzman y en la historia vinculada al arte. Quienes busquen ficción narrativa o un tratado técnico de interpretación musical encontrarán un enfoque distinto al esperado.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,28 +12,39 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Francisco Javier Laso Guzmán centra su obra en la figura de la pianista Sara Guzman. El planteamiento combina la perspectiva biográfica con el interés por el ámbito artístico, tomando a una intérprete musical como objeto de estudio.",
+      "texto": "El volumen se aproxima a la figura de Sara Guzman desde el cruce entre la vida personal y el ámbito artístico. Francisco Javier Laso Guzmán firma esta obra publicada por Editorial Amarante en septiembre de 2021.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Amarante publica esta biografía en tapa blanda, con 255 páginas en castellano. El formato impreso permite alternar la lectura continuada con anotaciones personales sobre la figura de la pianista.",
+      "texto": "La edición disponible en tapa blanda reúne 255 páginas en un formato manejable para lectura en casa o en desplazamientos. Resulta adecuada para subrayar o conservar en estantería sin el peso de una encuadernación rígida.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por trayectorias artísticas con 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer y con Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad), de María del Pilar García Herrador. A diferencia de esos títulos, El silencio de una artista, la pianista Sara Guzman (Ensayo y biografias) se centra en una intérprete de piano con una autoría individual.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ca122369b6fede4f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

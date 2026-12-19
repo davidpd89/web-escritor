@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un Ensayo de Filosofía en castellano de 288 páginas firmado por Higinio Marín Pedreño. No encaja con quien no quiera ese enfoque ni Teoría de la cordura: y de los hábitos del corazón (Ensayo) en tapa blanda.",
+      "texto": "Higinio Marín Pedreño firma un ensayo filosófico pensado para lectores adultos interesados en la reflexión conceptual más que en la ficción. Quien busque narrativa, trama o manuales prácticos encontrará aquí un registro distinto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, la edición de Editorial Pre-Textos de 288 páginas resulta manejable para subrayar y transportar. Es la presentación registrada para Teoría de la cordura: y de los hábitos del corazón (Ensayo) y se ajusta a la lectura continuada de ensayo.",
+      "texto": "Editorial Pre-Textos ofrece Teoría de la cordura: y de los hábitos del corazón (Ensayo) en tapa blanda con 288 páginas. Es un volumen manejable para subrayar en mesa de estudio o llevar en mochila sin el peso de una encuadernación rígida.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
         "editorial",
-        "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, este título comparte el terreno del ensayo, aunque se acerca más a la especulación filosófica que al retrato de figuras inconformistas. Con Almas sin cuerpo, cuerpos sin alma: Obra ganadora de la X Edición del Premio Diderot de Ensayo 2026, de Eduardo Abril Acero, coincide en el formato ensayístico pero plantea un interrogante centrado en razón y locura.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387964719",
+        "isbn-9791399308396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "189e372482d17e25",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

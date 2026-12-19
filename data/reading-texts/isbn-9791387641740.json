@@ -1,43 +1,46 @@
 {
   "id": "isbn-9791387641740",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Novela histórica en edición breve de 272 páginas, con el sello de Impedimenta y autoría de Steve Sem-Sandberg. No encaja con quien quiere ensayo histórico con aparato crítico, porque consta como narrativa.",
+      "texto": "Encaja con lectores de novela histórica que busquen una obra de 272 páginas de Steve Sem-Sandberg. Quien prefiera narrativa ambientada en el presente o una lectura muy breve no encontrará aquí ese perfil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Océano (Impedimenta) está en Tapa blanda y en Kindle. La edición en tapa blanda de Impedimenta conserva las 272 páginas para quien prefiere papel. Kindle deja llevar el texto completo en el móvil y ajustar cuerpo de letra para trayectos.",
+      "texto": "El Océano, de Steve Sem-Sandberg, se puede elegir en tapa blanda de Impedimenta, con 272 páginas, o en Kindle. En papel encaja para leer en casa por capítulos, marcar pasajes, dejarlo en la mesilla y prestarlo después; en Kindle se lleva en el móvil o en un lector electrónico para avanzar en trayectos sin sumar peso a la mochila. La elección depende de si se quiere conservar el ejemplar físico en castellano o priorizar leer en pantalla en cualquier sitio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, comparte el sustrato histórico y la dimensión marítima, con distinta autoría y formato. Con 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, coincide en el marco de relato extenso y difiere en periodo y enfoque.",
+      "texto": "1898-El padre ausente, de Alfonso De Sas, comparte el interés por el pasado que sugiere su título. 36-39: Malos tiempos: Edición total, de Carlos Giménez, se diferencia en autoría y en el periodo que anuncia.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467985542",
-        "isbn-9798951264879"
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de989bef8b1de0e0",
+  "fuente_hash": "d76a2a4fca088cd5",
   "origen": "meta-web"
 }

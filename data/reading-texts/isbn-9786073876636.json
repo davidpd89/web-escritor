@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca novela histórica de Enrique Serna en edición extensa de 576 páginas. No encaja con quien quiere un relato breve, porque esta edición supera las quinientas páginas en castellano.",
+      "texto": "Conviene a lectores de novela histórica y narrativa contemporánea dispuestos a abordar un volumen de 576 páginas firmado por Enrique Serna. No encaja con quien prefiera relatos breves o busque tramas ajenas al trasfondo histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El dios hambriento / The Hungry God de Enrique Serna, con 576 páginas, aparece en Tapa blanda y Kindle. La Tapa blanda de 576 páginas aligera el volumen frente a la dura para llevarlo a clase o de viaje; el Kindle reduce el peso de una novela histórica larga y permite buscar términos.",
+      "texto": "Disponible en tapa blanda y en Kindle, combina una edición en papel de 576 páginas con alternativa digital. La tapa blanda resulta manejable para el trayecto diario y Kindle permite leer en el móvil, sin audiolibro ni tapa dura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a 1898-El padre ausente, de Alfonso De Sas, por su anclaje histórico, mientras que 36-39: Malos tiempos: Edición total, de Carlos Giménez, aporta una mirada desde la historieta. El dios hambriento / The Hungry God mantiene la extensión de 576 páginas de Enrique Serna.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85241a2bf123d8e2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

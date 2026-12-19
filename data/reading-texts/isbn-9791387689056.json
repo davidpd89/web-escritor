@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791387689056",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos que siguen esta revista y quieren el número indicado en el título, con 192 páginas para hojear por partes. Es una lectura de ocio para entrar y salir, no una historia continuada. Quien busque una novela, un manual de estudio o un texto de economía aplicada, pese a una de sus clasificaciones, encontrará otro tipo de publicación.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa blanda, formato propio de una revista de 192 páginas que se hojea y se deja a medias sin perder el hilo. Se transporta con facilidad y se puede consultar por secciones. Al no constar edición digital entre los formatos disponibles, la lectura queda en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación directa es Revista manual 16, el número siguiente de la misma cabecera. Frente a Cómo dibujar anime nº 02: 2 (Manga Shonen), este título es una revista general y no una guía de dibujo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387689971",
+        "isbn-9791387919351"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "9778445bdc6cd065",
+  "origen": "meta-web"
+}

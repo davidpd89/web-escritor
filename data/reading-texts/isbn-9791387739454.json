@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que quieren tres historias reunidas bajo un mismo volumen, Bajo el mismo techo, Atrapados y Bajo cero, como indica el título. No encaja con quien busca misterio, fantasía o novela histórica, ni con quien evita el romance contemporáneo.",
+      "texto": "Del odio al amor: Bajo el mismo techo. Atrapados. Bajo cero (Novela romántica), de Ali Hazelwood, se sitúa en el romance y presenta varios títulos bajo una misma cubierta. Encaja con lectores adultos interesados en historias sentimentales y en la transición del enfrentamiento al amor que anuncia su título. No responde a quien busca fantasía o aventuras como género principal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, edición de Tubolsillo de 448 páginas publicada el 2026-09-03. El cartoné sostiene bien un volumen que reúne Bajo el mismo techo, Atrapados y Bajo cero en un solo libro. Para llevarlo a diario pesa más que una blanda y no hay versión Kindle entre los disponibles.",
+      "texto": "Las 448 páginas de Del odio al amor: Bajo el mismo techo. Atrapados. Bajo cero (Novela romántica) se publican en tapa dura. La edición de Tubolsillo reúne bajo una cubierta física los títulos que aparecen en su nombre, una presentación útil para conservarlos juntos o regalar el volumen. Su extensión y encuadernación deben tenerse en cuenta si se busca una lectura cómoda para transportar.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del odio al amor: Bajo el mismo techo. Atrapados. Bajo cero (Novela romántica) comparte autora y género con Caída libre (Novela romántica), de Ali Hazelwood. La diferencia más clara para elegir está en la presentación: el primero agrupa varios títulos identificados en su nombre, mientras que Caída libre (Novela romántica) se presenta con un título individual. Ambos pertenecen a la vertiente romántica de la autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387739386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e52b6671d6f11bb1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

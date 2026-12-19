@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Novela histórica que siguen a Juan Manuel Del Valle Pascual y buscan narrativa en castellano con poso de historia. No encaja con quien quiere un manual o una lectura de consulta, porque es una novela de 352 páginas publicada por Editorial Amarante.",
+      "texto": "Encaja con lectores adultos de novela histórica que aceptan una extensión media de 352 páginas de Juan Manuel Del Valle Pascual. Pide varias sesiones y gusto por el pasado como marco narrativo, así que no encaja con quien busca ciencia ficción, cómic o una lectura infantil breve. Tampoco es para quien prefiere relatos sueltos que se puedan abandonar entre uno y otro sin perder el hilo.",
       "evidencias": [
         "categorias",
-        "autores",
-        "idioma",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda en los formatos disponibles, con 352 páginas en edición de Editorial Amarante. Ese formato facilita llevarlo, anotar y guardarlo sin pensar en funda, aunque ocupa más que un bolsillo.",
+      "texto": "Está en tapa blanda, en la edición de Editorial Amarante de 352 páginas. Ese formato se transporta con más comodidad que una tapa dura y se flexiona mejor para leer en el sofá o en la cama durante sesiones largas. A cambio, un lomo de ese grosor sufre si se abre en exceso, así que conviene apoyarlo y no forzarlo al pasar páginas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1898-El padre ausente también remite a un pasado concreto desde su propio título fechado. Acaso haya esquinas sin embustes se diferencia por presentarse como novela histórica en texto, con 352 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "314507f3069426a9",
+  "fuente_hash": "9d723391d7d839ed",
   "origen": "meta-web"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788408271055",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles que quieren consultar personajes de Star Wars en una enciclopedia júnior de 160 páginas. No encaja con quien busca una novela de Star Wars, porque este volumen de Star Wars se presenta como enciclopedia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 160 páginas aguantan mejor la consulta repetida y el regalo. En Kindle se lleva entero en el móvil y permite consultar personajes sin cargar con el ejemplar en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeña Biblioteca Disney. Grogu quiere a su papá (Star Wars) comparte autor, Star Wars, y personaje, Grogu, pero es una colección de cuentos para primeros pasos en la lectura. Esta enciclopedia, en cambio, sirve para consultar personajes en lugar de seguir un cuento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408331940"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "996b6ba2eb1fa64b",
+  "origen": "meta-web"
+}

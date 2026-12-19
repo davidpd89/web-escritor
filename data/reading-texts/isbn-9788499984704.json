@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos V (Contemporánea), de Joseph Pérez, encaja con quien quiere una aproximación sintética a Carlos V en 272 páginas. Su encuadre en historia y edición en tapa blanda apunta a lectura de divulgación, no a novela. Quien busque ficción histórica con trama novelada no encontrará aquí ese registro.",
+      "texto": "Carlos V (Contemporánea) encaja con lectores interesados en la historia y en obras centradas en personajes históricos. Joseph Pérez firma este volumen de 272 páginas, publicado en castellano por Austral Editorial. Por su orientación histórica, resulta menos adecuado para quien busque ficción, aventuras inventadas o una novela romántica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carlos V (Contemporánea) está recogido en tapa blanda, con 272 páginas manejables para llevar y anotar. Al ser el único formato disponible, no hay versión en tapa dura, Kindle o audio dentro de lo listado. Ese formato sostiene bien una lectura de consulta y subrayado.",
+      "texto": "Carlos V (Contemporánea) se presenta en tapa blanda y tiene 272 páginas. Es una edición física de Austral Editorial que permite consultar y releer pasajes sin depender de un dispositivo electrónico. Su extensión exige más tiempo de lectura que un folleto introductorio, aunque mantiene un formato manejable para llevarlo fuera de casa.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mirada del otro: La imagen de España, ayer y hoy: 28 (Señales) comparte con Carlos V (Contemporánea) el interés por la historia y la presencia de Joseph Pérez en la autoría. La diferencia está en el enfoque anunciado: el primero aborda la imagen de España desde varias firmas, mientras que Carlos V (Contemporánea) concentra su título en una figura histórica concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416247806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4154b08fa0641164",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

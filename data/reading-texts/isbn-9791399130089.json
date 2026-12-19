@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que entran por la imagen y con mediadores que buscan un álbum de 24 páginas para leer juntos. No encaja con quien necesita texto largo o capítulos para lectura autónoma extensa.",
+      "texto": "Encaja con lectores infantiles que empiezan con libros breves en cartón. Ladrón de gallinas, de Béatrice Rodriguez, tiene 24 páginas, así que no responde a quien busca una lectura larga o un texto para lectores mayores.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se usa pasando páginas y siguiendo la narración visual, sin texto corrido. Al ser libro de cartón editado por Libros del Zorro Rojo, aguanta la manipulación repetida y la lectura en voz alta a corta distancia.",
-      "evidencias": [
-        "formato_edicion",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa dura como libro de cartón, con 24 páginas, editado por Libros del Zorro Rojo en castellano. El cartón resiste la manipulación repetida y el formato de 24 páginas permite una lectura seguida en pocos minutos. Queda como pieza visible en la estantería de infantil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "idioma",
+        "edicion",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), que expone datos históricos, Ladrón de gallinas se apoya en imagen sin texto explicativo. Frente a 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), que es informativo, este es un álbum para interpretar con la vista.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se maneja como un libro de cartón de 24 páginas, pensado para pasar las hojas con manos pequeñas y volver a empezar sin una sesión larga. La edición de Libros del Zorro Rojo mantiene ese formato breve en castellano.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La opción disponible es Tapa dura, en edición de libro de cartón. Con 24 páginas, ese soporte resiste mejor la manipulación repetida que un pliego fino y se guarda como pieza breve para releer.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 cuentos cortos, que reúne muchos relatos en un solo volumen, Ladrón de gallinas se concentra en un único título breve de 24 páginas. También se diferencia de 100 juegos divertidos - el fútbol, orientado al juego, porque aquí la propuesta es un libro infantil en cartón.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788427218062",
-        "isbn-9788427215023"
+        "isbn-9791370343132",
+        "isbn-9789403239484"
       ]
     }
   ],

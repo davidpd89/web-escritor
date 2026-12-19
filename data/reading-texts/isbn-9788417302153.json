@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en formato breve y directo. No encaja con quien espera divulgación o narrativa contemporánea extensa, porque Ojos de muñeca (FICCIÓN) de Ingrid Desjours consta de 224 páginas y la editorial lo incluye en misterio.",
+      "texto": "Encaja con quien busca misterio y thriller de Ingrid Desjours en 224 páginas, una extensión media para leer en pocas sesiones. La edición de Libros del Lince en tapa blanda apunta a una lectura transportable, no a un volumen de consulta. No encaja con quien prefiera una novela muy extensa o evite el suspense.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este caso solo hay tapa blanda, en edición de Libros del Lince en castellano. Ojos de muñeca (FICCIÓN), de Ingrid Desjours consta de 224 páginas y figura como tapa blanda, un volumen de 224 páginas que se transporta sin peso y se lee en pocas sentadas.",
+      "texto": "La tapa blanda de Libros del Lince hace manejables sus 224 páginas para llevar en la mochila y leer en trayectos. Al no ser un tomo grueso, se guarda sin ocupar como una edición rígida. Para prestarlo o moverlo entre casa y trabajo, la cubierta flexible resulta práctica si se cuida el lomo.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "idioma",
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 25 días hasta Navidad por el terreno del thriller que anuncia su descripción en el catálogo. Se diferencia en la autoría, Ingrid Desjours aquí frente a Per Jacobsen en el otro título.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],

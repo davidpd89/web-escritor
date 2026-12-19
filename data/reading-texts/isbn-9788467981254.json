@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Cómic y novela gráfica que buscan Aventuras y Ciencia ficción con protagonista asesino, como propone Killer peter 01: 1 de Junghyun Kim, Lina Lim. No encaja con quien prefiere romance o historias autoconclusivas sin violencia, ya que el título lo identifica como el n.º 1 de una serie de acción.",
+      "texto": "Atrae a quien busca acción y ciencia ficción en viñetas con el respaldo de Junghyun Kim y Lina Lim, y encaja menos con quienes prefieren prosa extensa o relatos realistas. Sus 288 páginas en castellano sitúan la lectura en un tramo medio dentro de Norma Editorial.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Killer peter 01: 1 de Junghyun Kim, Lina Lim circula solo en Tapa blanda, con 288 páginas en la edición de Norma Editorial del 2026-09-04. El tomo resulta manejable para llevar y para iniciar la colección en papel, sin edición Kindle o audiolibro disponible aquí.",
+      "texto": "En este catálogo solo figura en Tapa blanda, una opción manejable para sus 288 páginas y para llevar en desplazamientos diarios. Quien busque edición en tapa dura, lectura en Kindle o audiolibro no encontrará aquí esas alternativas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Killer peter 02: 2 de Junghyun Kim, Lina Lim, comparte autores y línea de Ciencia ficción, pero avanza la trama con la reincorporación a Gloria. Frente a Assassin's creed. Forgotten temple 04: 4 de TABII, SHYATAN, ARC, coincide en Aventuras en cómic, aunque con otra franquicia y otro equipo creativo.",
+      "texto": "Comparte autoría y continuidad directa con Killer peter 02: 2, de Junghyun Kim, Lina Lim, donde Peter se reincorpora a Gloria y afronta un análisis de sangre obligatorio. Frente a Unholy Blood 01: 1, de Lina Lim, centrado en un mundo sobrenatural con un toque de romance, aquí el foco parte de este primer tomo de Norma Editorial.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "autores",
+        "titulo",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788467981261",
-        "isbn-9788467975130"
+        "isbn-9788467985139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ae700ae82a79c48e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

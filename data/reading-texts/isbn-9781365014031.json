@@ -4,26 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en castellano en formato corto y directo, firmado por Dr. Pedro L. Cartagena. No encaja con quien espere saga extensa o cruce con otros géneros, porque Pasajero de verano se encuadra en romance y en tapa blanda de 118 páginas.",
+      "texto": "Encaja con quien busca una historia romántica breve, de 118 páginas, titulada Pasajero de verano y firmada por Dr. Pedro L. Cartagena. No encaja con quien busca una saga larga o un género distinto del romance.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, en edición Tapa blanda · Lulu.com de Lulu.com en castellano. Pasajero de verano tiene 118 páginas en formato tapa blanda, una extensión que cabe en un bolso y se lee en dos ratos sin necesidad de cargador ni de aplicación.",
+      "texto": "Solo consta en tapa blanda, ligera para llevar sus 118 páginas en un bolso o en un viaje corto. No consta otra opción entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 31 días para enamorarte: Cada día, una carta, de Sophie Jomain, por el tema amoroso que anuncian ambos títulos. Se diferencia en la forma sugerida: Pasajero de verano no anuncia cartas, mientras que el otro título sí las menciona.",
+      "evidencias": [
         "titulo",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],

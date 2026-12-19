@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que ya conocen Dune y quieren acercarse a su universo desde otra mirada. No encaja con quien busque la novela original, porque Los mundos de Dune, de Tom Huddleston, es una aproximación a ese universo.",
+      "texto": "Encaja con lectores adultos que ya conocen Dune y quieren una aproximación a su universo. No encaja con quien busque empezar la saga con una novela, porque Los mundos de Dune, de Tom Huddleston, se presenta como un libro sobre ese universo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los mundos de Dune, de Tom Huddleston, propone un acercamiento distinto al universo creado en Dune. La lectura se centra en esos mundos y en cómo están construidos, no en contar una trama de principio a fin.",
+      "texto": "La lectura propuesta es de consulta y contexto alrededor de Dune, una novela de ciencia ficción citada como referencia central. Sus 208 páginas se orientan a recorrer ese mundo creado, no a continuar una trama con personajes nuevos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 208 páginas aguantan bien la relectura y el regalo para un lector de Dune. Al ser el único formato disponible, la edición de Lunwerg Editores es la opción para tenerlo en la estantería y consultarlo.",
+      "texto": "La única opción es la tapa dura de Lunwerg Editores, con 208 páginas, adecuada para conservar Los mundos de Dune como libro de consulta sobre ese universo. Pesa más como objeto de estantería y hojeo en casa que como lectura de transporte, y no consta Kindle entre los formatos indicados.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo aparece junto a 1984, de George Orwell, otro título asociado a un universo literario muy conocido. La diferencia es clara: 1984 es la obra de George Orwell, mientras que Los mundos de Dune, de Tom Huddleston, trata sobre el universo Dune.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],

@@ -3,31 +3,42 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 360 páginas en la edición de La Galera. Ese tamaño intermedio se sostiene bien en mano para lecturas largas y, al ser blanda, facilita llevarlo en mochila.",
+      "modulo": "para_quien",
+      "texto": "Fantasía, romance y ciencia ficción conviven en Luna 174: 60 (Luna roja), de Clara Duarte, dentro del ámbito juvenil. Romance y fantasía quedan en primer plano, así que no encaja con quien busca realismo contemporáneo sin elementos especulativos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el único formato de Luna 174: 60 (Luna roja), de Clara Duarte, con 360 páginas de La Galera. Tapa blanda supone leer en papel un volumen ya considerable de fantasía, romance y ciencia ficción juvenil, cómodo en casa y menos ligero para llevar a diario. La Galera lo ofrece así para quien colecciona en papel a Clara Duarte y no busca lectura en pantalla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cada seis meses (Elastic Books), de Clara Duarte, comparte autora y público juvenil, pero Luna 174: 60 (Luna roja) se sitúa en ciencia ficción con numeración de saga. Con Manual de ghosting para principiantes (Ficción crossover), de Clara Duarte, la diferencia está en el tema: uno explora relaciones contemporáneas y el otro construye universo de Luna roja.",
+      "texto": "Clara Duarte firma también Cada seis meses, por lo que comparte autoría con Luna 174: 60 (Luna roja). Aunque se acabe el mundo, también de Clara Duarte, plantea una cúpula sobre la Tierra, un punto de partida distinto al que sugiere el título lunar.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419478597",
-        "isbn-9788427255692",
-        "isbn-9788427248229"
+        "isbn-9788427255968",
+        "isbn-9788419478597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "025dbc2df5b2e628",
+  "fuente_hash": "4b2482f13a32bf2f",
   "origen": "meta-web"
 }

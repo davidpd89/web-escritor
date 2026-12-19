@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Allá vamos! (Nate el Grande [Cómic]) (Ficción Kids), de Lincoln Peirce, encaja con lectores infantiles que prefieren el cómic y el humor a la prosa continua. Son 224 páginas en formato de cómic, así que quien busque novela larga sin viñetas o un tema adulto no lo encontrará aquí.",
+      "texto": "Encaja con lectores infantiles que buscan humor en cómic y ya conocen a Nate el Grande por el título. Sus 224 páginas dan una lectura más larga que un álbum breve; no encaja con quien quiera solo texto.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Allá vamos! (Nate el Grande [Cómic]) (Ficción Kids) se publica únicamente en tapa blanda, en la edición de Molino. Sus 224 páginas se manejan con facilidad para un niño y sirven como regalo sencillo; no hay Kindle ni audiolibro.",
+      "texto": "En tapa blanda, ¡Allá vamos! (Nate el Grande [Cómic]) (Ficción Kids), de Lincoln Peirce, suma 224 páginas sin convertirse en un tomo rígido difícil de meter en la mochila. Ese grosor en papel viene bien para leerlo por tandas, volver a una viñeta de humor y enseñársela a otro lector sin pasar un dispositivo. Para casa también es práctico: se abre plano con más facilidad que un álbum duro y aguanta mejor el trasiego diario que una edición pensada solo para guardar.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con En la cima del mundo (Nate el Grande [Cómic] 1) (Ficción Kids) y con ¡A todo volumen! (Nate el Grande [Cómic] 2) (Ficción Kids), de Lincoln Peirce. Comparten personaje y autor; este título, ¡Allá vamos! (Nate el Grande [Cómic]) (Ficción Kids), no lleva número en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427216440",
+        "isbn-9788427216730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3cf9a88e8b77fa2f",
-  "origen": "perplexity-web"
+  "origen": "meta-web"
 }

@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Biografías y memorias sobre Jeffrey Epstein firmado por James Patterson, Tim Malloy, John Connolly. No encaja con quien busca ficción, porque consta de 336 páginas editadas por Tendencias.",
+      "texto": "James Patterson, Tim Malloy y John Connolly firman Jeffrey Epstein: Asquerosamente rico, de 336 páginas. Encaja con quien busque biografías y memorias; no encaja con quien prefiera ficción o lectura infantil.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 336 páginas de Jeffrey Epstein: Asquerosamente rico (Tendencias) se prestan a lectura continuada y a tenerlo a mano. En Kindle, la edición de Tendencias permite llevar las 336 páginas en el móvil y buscar nombres o fechas.",
+      "texto": "Tapa blanda y Kindle son las opciones disponibles para Jeffrey Epstein: Asquerosamente rico, firmado por James Patterson, Tim Malloy y John Connolly. En tapa blanda, sus 336 páginas de biografías y memorias se leen con marcadores, se subrayan pasajes y el ejemplar se puede prestar al terminar. En Kindle, ese mismo volumen se lleva en el móvil o en un lector para avanzar por ratos fuera de casa sin cargar papel. La elección práctica es papel para consulta y préstamo, o pantalla para transporte y lectura fragmentada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Hijos de Eva (Serie Charlie Parker 23) (Andanzas), de John Connolly, que comparte autor John Connolly pero es novela de la serie Charlie Parker, no biografía. Y con La hora de la araña (Duomo bolsillo), de James Patterson, que también firma James Patterson pero presenta secuestro de Maggie Rose, hija de actriz, como ficción frente al enfoque biográfico de este título.",
+      "texto": "Hijos de Eva (Serie Charlie Parker 23) (Andanzas) comparte a John Connolly entre sus autores. La hora de la araña comparte a James Patterson, mientras que Jeffrey Epstein: Asquerosamente rico reúne a tres autores.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788411078061",
@@ -39,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6a22fd637512b0b",
+  "fuente_hash": "27bf1cd8dfe0b396",
   "origen": "meta-web"
 }

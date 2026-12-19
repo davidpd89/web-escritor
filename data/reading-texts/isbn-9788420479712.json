@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores interesados en los textos bíblicos y en la traducción histórica de Casiodoro de Reina. Por sus 3592 páginas y su amplitud temática, responde menos a quien busca una introducción religiosa breve o una selección reducida de pasajes.",
+      "texto": "Casiodoro de Reina aparece como autor de una edición adulta de religión y espiritualidad con 3592 páginas. Quien busque una lectura breve o un texto devocional corto encontrará aquí un volumen de consulta mucho más extenso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición de Alfaguara recupera la traducción de Casiodoro de Reina vinculada a Basilea y al año 1569. Publicada en 2021, reúne 3592 páginas que abarcan textos históricos, proféticos y sapienciales, además del Nuevo testamento.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La Biblia del Oso (Libros históricos I | Libros históricos II | Libros proféticos y sapienciales | Nuevo testamento): Según la traducción de Casiodoro ... en Basilea en el año 1569 (Hispánica) es la edición de Alfaguara de 2021-11-11. Reúne libros históricos, libros proféticos y sapienciales y Nuevo testamento en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda comprende un conjunto de 3592 páginas. Su considerable extensión favorece la lectura por secciones y la consulta doméstica frente al transporte habitual de toda la obra.",
+      "texto": "Tapa blanda es el único formato disponible para las 3592 páginas de la edición de Alfaguara. El grosor resultante lo hace más adecuado para consultarlo apoyado en una mesa que para sostenerlo durante una lectura larga. También conviene reservarle un hueco amplio en la estantería y evitar llevarlo a diario en la bolsa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, comparte el ámbito religioso, pero plantea perspectivas para la Iglesia. 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer, se orienta en cambio a la evangelizacion.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798988975045",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3a62825a34aa595b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

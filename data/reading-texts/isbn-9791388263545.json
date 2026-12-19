@@ -1,45 +1,43 @@
 {
   "id": "isbn-9791388263545",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa juvenil breve, de 178 páginas, en tapa blanda. Catorce lunas: 246 (Narrativa), de Paz Martín-Pozuelo, se incluye en juvenil. No encaja con quien quiere ensayo histórico o poesía extensa, porque su encuadre editorial es narrativa.",
+      "texto": "Adecuado para quien busca una obra de Paz Martín-Pozuelo vinculada a la memoria o a la narrativa juvenil en castellano. Quienes prefieran un manual práctico o un tratado académico encontrarán otro registro. Su extensión de 178 páginas admite una lectura sostenida sin resultar abrumadora.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 178 páginas. Ese formato aligera el peso y facilita la lectura seguida. Al no listar tapa dura, no aporta la rigidez para regalo de vitrina, y no hay Kindle ni audiolibro recogidos.",
+      "texto": "En tapa blanda, las 178 páginas ofrecen un ejemplar ligero para llevar en mochila o leer en desplazamientos. Resulta práctico para uso cotidiano y lectura en papel sin el peso de una encuadernación rígida. No consta en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Canto de silencio (Poesía), de Paz Martín-Pozuelo por compartir autoría de Paz Martín-Pozuelo y público lector joven, aunque cambia de género. Se diferencia de 10 citas a ciegas (Ficción), de Ashley Elston, que es ficción juvenil centrada en citas, no en la propuesta de Catorce lunas. La extensión y el sello Loto Azul refuerzan su perfil de narrativa juvenil.",
+      "texto": "Comparte autora y sello con Canto de silencio (Poesía), de Paz Martín-Pozuelo, pero se orienta hacia la prosa y la memoria frente al registro poético. Respecto a (Historias) Bajo cero: De Barcelona a la Costa Brava: 28 (Narrativa), de Juan Vallejo Llanos, mantiene el pulso narrativo con otra firma y otro horizonte.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387838461",
-        "isbn-9788408234401"
+        "isbn-9788482169446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90ef953a69773ec9",
-  "origen": "meta-web"
+  "fuente_hash": "e377bf51f468caf4",
+  "origen": "gemini-web"
 }

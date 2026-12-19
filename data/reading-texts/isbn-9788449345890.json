@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Slavoj Žižek y busca Ensayo, Filosofía y Política y actualidad en tapa blanda. No encaja con quien espera ficción o un manual práctico, porque son 312 páginas de reflexión.",
+      "texto": "Encaja con quien sigue debates de política y actualidad y quiere leer a Slavoj Žižek sobre fascismos liberales en un ensayo de 312 páginas, también clasificado en filosofía. No encaja con quien busque ficción, ni con quien espere economía y empresa aplicada a gestionar un negocio, aunque esa materia figure entre las clasificaciones. Tampoco sirve a quien quiera una introducción breve, porque son 312 páginas de reflexiones.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "formato_edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 312 páginas de Ediciones Paidós permiten subrayar y llevar el volumen a clase; es la edición en tapa blanda de Ediciones Paidós. En Kindle, el mismo texto de Slavoj Žižek se consulta por palabras y se lleva entero en el móvil sin sumar peso.",
+      "texto": "Fascismos liberales: Reflexiones n.º 003 (Contextos), de Slavoj Žižek, consta en tapa blanda y en Kindle, con 312 páginas en la edición de Ediciones Paidós. La tapa blanda permite subrayar y llevar el ensayo a un club de lectura; el Kindle evita cargar 312 páginas y facilita buscar un nombre o un concepto. Para regalar, el ejemplar impreso se entrega tal cual; para leer en desplazamientos, manda la opción digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion",
-        "autores"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Lo sublime en Wagner; Cuatro lecturas lacanianas de óperas clásicas, de Slavoj Žižek, por compartir autoría. Se diferencia en que Fascismos liberales: Reflexiones n.º 003 (Contextos) trata fascismos liberales, no óperas clásicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425451911"
       ]
     }
   ],

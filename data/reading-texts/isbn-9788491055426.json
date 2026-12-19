@@ -3,22 +3,29 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos que buscan novela histórica vinculada a poder y política, firmada por Alessandro Manzoni. La extensión marca la decisión: 672 páginas exigen varias sesiones y dejan fuera a quien quiera una lectura breve. Tampoco encaja con quien prefiera narrativa contemporánea frente a un título histórico.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Penguin Clásicos, las 672 páginas se manejan mejor para lectura en mesa y anotaciones. En Kindle, el mismo texto se vuelve portátil y permite saltar entre capítulos sin añadir peso a la mochila.",
+      "texto": "En tapa blanda, la edición de Penguin Clásicos permite leer en papel y subrayar, pero 672 páginas pesan al llevarla a diario. En Kindle se evita ese peso y se puede retomar en el móvil o en un lector en cualquier momento. Para regalar o conservar en estantería, el papel tiene presencia física; para leer en desplazamientos, pesa menos la opción digital.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El puño del emperador (Best Seller | Ficción), de Alberto Caliani, comparte el encuadre de novela histórica pero Los novios (Penguin Clásicos) viene en edición de Penguin Clásicos. Con Demasiado lejos (Hispánica), de Eduardo Sacheri, coincide en poder y política, aunque con distinta época editorial y distinta colección.",
+      "texto": "Puede compararse con Demasiado lejos (Hispánica), de Eduardo Sacheri, por su presencia en el mismo catálogo de narrativa. Se diferencia de El puño del emperador (Best Seller | Ficción), de Alberto Caliani, en autoría y en que aquí firma Alessandro Manzoni.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788420439792",
@@ -28,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8ffe893b0b69b67",
+  "fuente_hash": "4bc3e616a652cd43",
   "origen": "meta-web"
 }

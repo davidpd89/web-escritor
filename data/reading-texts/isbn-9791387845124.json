@@ -4,50 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que buscan historias románticas con elementos especulativos y conflictos relacionados con la memoria y la identidad. Su planteamiento se aleja del romance cotidiano: la relación entre los protagonistas queda condicionada por una intervención que modifica sus recuerdos y por las consecuencias emocionales de empezar de nuevo.",
+      "texto": "Encaja con lectores adultos de historias de amor marcadas por el duelo y por empezar de cero. No encaja con quien busca ciencia ficción de mundos o tecnología, porque el elemento especulativo es un tratamiento para borrar recuerdos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La mejor parte propone una historia romántica con un elemento especulativo: un tratamiento permite eliminar recuerdos y modifica la relación entre sus protagonistas. El conflicto combina el amor, las consecuencias de las decisiones personales y la posibilidad de recuperar una conexión afectiva sin conservar los recuerdos de la relación anterior.",
+      "texto": "Mezcla historia de amor y borrado de memoria: tras un accidente, Rose se somete a un tratamiento y deja de recordar a Landon. Al coincidir de nuevo en Edimburgo, surge la duda de si la atracción puede nacer otra vez sin recuerdos compartidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 344 páginas de La mejor parte en una edición física de Suma de Letras. Es el formato disponible para leer la historia completa en papel y conservar una novela que combina romance y ciencia ficción.",
+      "texto": "La mejor parte, de Evann Normandin, consta en tapa blanda en Suma de Letras y suma 344 páginas. Ese tamaño encaja con lectura en trayectos, antes de dormir o en sesiones seguidas sin cargar un volumen rígido. Como regalo resulta más sencillo y ligero, pero menos resistente si va a pasar por varias manos o guardarse durante años.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aunque se acabe el mundo comparte el componente especulativo y presenta una alteración extraordinaria de la vida humana mediante una cúpula que transforma a parte de la humanidad. La mejor parte se centra en la memoria y en una relación amorosa, mientras que el otro título plantea un escenario de transformación colectiva a escala mundial.",
+      "texto": "Frente a Aunque se acabe el mundo, de Clara Duarte, donde una cúpula cambia a la humanidad, aquí el cambio es íntimo y afecta a los recuerdos de Rose. Con Bajo mi piel: Edición con cantos tintados (Ficción), de TJ Klune, la diferencia visible es la edición con cantos tintados frente a la tapa blanda de La mejor parte.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427255968"
+        "isbn-9788427255968",
+        "isbn-9788408321156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ee271995e91a490",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f633c290c3510ff3",
+  "origen": "meta-web"
 }

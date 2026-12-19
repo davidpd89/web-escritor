@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen a Cynthia Rimsky y prefieren narración breve. Ramal (Cuad. Catedra Alfonso Reyes) tiene 164 páginas y se mueve entre narrativa contemporánea y ensayo, así que no encaja con quien busca novela larga o poesía lírica.",
+      "texto": "Encaja con quien sigue la narrativa contemporánea de Cynthia Rimsky y busca un libro breve, de 164 páginas, para leer en pocas sesiones. No encaja con quien busca una guía práctica, un texto de consulta o una trama de género cerrada. Su atractivo está en la autoría y en la forma narrativa, no en una utilidad inmediata.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
         "categorias"
@@ -14,12 +13,22 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Sus 164 páginas en edición de F.c.econom hacen un volumen compacto para llevar en bolso y para anotar.",
+      "texto": "Solo consta en tapa blanda, formato ligero para una lectura de 164 páginas que se termina en pocos días. Se lleva en el bolso sin el peso de una edición rígida y se lee bien en trayectos cortos. No hay opción digital para seguirlo en el móvil si se deja en casa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El futuro es un lugar extraño, también de Cynthia Rimsky, comparte autoría y narrativa contemporánea. La elección entre ambos depende del título concreto que se quiera seguir de su obra.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439745228"
       ]
     }
   ],

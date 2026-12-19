@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y misterio que busquen una novela de 244 páginas firmada por Natalie Lof. No encaja si prefiere un relato corto o ajeno a los mundos que sugiere La herencia de selene.",
+      "texto": "La herencia de selene, de Natalie Lof, se orienta a lectores interesados en historias que combinan fantasía y misterio. Sus 244 páginas ofrecen una extensión intermedia para quienes prefieren una novela de estos géneros frente a una obra de gran volumen. Encaja menos con quienes buscan ficción estrictamente realista o una lectura sin componentes fantásticos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La herencia de selene está en Tapa blanda, con 244 páginas en la edición de Malas Artes. Ese formato sostiene bien una lectura seguida de una novela de esa extensión y permite llevarla de viaje.",
+      "texto": "La herencia de selene está disponible en tapa blanda, con 244 páginas en castellano. La edición de Malas Artes ofrece un volumen físico de extensión intermedia que puede transportarse y guardarse sin ocupar tanto espacio como una novela especialmente larga. Es una opción en papel para quienes desean conservar sus lecturas de fantasía y misterio.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La herencia de selene puede compararse con Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado y Bárbara Montes, por la presencia de una herencia en ambos títulos y su relación con lecturas de misterio. La obra de Natalie Lof está clasificada también como fantasía, mientras que el título de Juan Gómez-Jurado y Bárbara Montes identifica expresamente una entrega numerada. La coincidencia en la herencia no permite afirmar que ambas historias desarrollen el mismo conflicto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9580e06fb55245c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

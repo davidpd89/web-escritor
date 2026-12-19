@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la reflexión filosófica sobre la libertad desde el pensamiento de Epicteto. Su naturaleza ensayística encaja menos con quienes buscan una narración de ficción o una lectura basada en acontecimientos y personajes.",
+      "texto": "Encaja con lectores adultos de filosofía que quieren un texto breve de Epicteto centrado en la libertad. Sus 102 páginas se prestan a leer por fragmentos, subrayar y releer sin dedicar muchas sesiones. No encaja con quien busca una novela, una biografía extensa o un ensayo largo con aparato académico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Olañeta Ediciones publica este volumen en tapa blanda, con 102 páginas en castellano. Su extensión permite abordar la lectura en pocas sesiones o distribuirla en momentos de reflexión. El ejemplar físico facilita conservar anotaciones junto a los pasajes que susciten preguntas sobre la libertad.",
+      "texto": "Sobre la libertad: 236 (Los pequeños libros de la sabiduria) está en tapa blanda en Olañeta Ediciones. Con 102 páginas, ocupa poco, se guarda en cualquier bolsa y sirve para consultar a ratos. Para regalo es un volumen breve; para uso personal, el papel facilita marcar pasajes y volver a ellos.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse junto a Manual de vida, de Epicteto, porque ambos ofrecen al autor en formato breve y de consulta. Este título pone el acento en la libertad y tiene 102 páginas en Olañeta Ediciones. Si ya se tiene Manual de vida, conviene revisar el enfoque anunciado en el título para no repetir una lectura demasiado cercana.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491057079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e2e45d402f211fcb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

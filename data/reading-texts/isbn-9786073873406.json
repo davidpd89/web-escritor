@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos que buscan una novela vinculada al pasado histórico y al misterio, con el nazismo como referencia temática explícita. Por su combinación de novela histórica y thriller, se diferencia de los estudios académicos sobre historia y de la narrativa centrada exclusivamente en relaciones cotidianas.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Secreto nazi / Nazi Secret está disponible en tapa blanda, con 464 páginas en castellano publicadas por Penguin Random House Grupo Editorial. El ejemplar físico reúne la obra en un único volumen y permite conservarla o prestarla después de la lectura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Aquitania: Edición limitada a precio especial (Colección Especial) comparte con Secreto nazi / Nazi Secret su vinculación con la novela histórica y el misterio. La obra de Leopoldo Mendívil López se distingue por la referencia al nazismo de su título, mientras que Aquitania identifica otro marco histórico y está firmada por Eva García Sáenz de Urturi.",
+      "texto": "Encaja con lectores adultos de novela histórica y misterio que buscan una historia extensa, de 464 páginas, firmada por Leopoldo Mendívil López. No encaja con quien prefiera lecturas breves o ajenas al pasado evocado por el título Secreto nazi / Nazi Secret.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda, un formato manejable para leer en casa o llevarlo en una bolsa pese a sus 464 páginas. Para regalar o conservar, conviene tener en cuenta que la cubierta es flexible y se marca con más facilidad que una rígida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Alarcón y el caso protestante, de Adrián Fonseca, por el peso del enigma en el título, aunque Secreto nazi / Nazi Secret remite a otro contexto histórico. También se diferencia de A oscuras (Andanzas), de Thomas Pynchon, porque aquí la autoría es de Leopoldo Mendívil López y el eje anunciado es el secreto nazi.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408326649"
+        "isbn-9788411077651",
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac1e6410a3fb4cb8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

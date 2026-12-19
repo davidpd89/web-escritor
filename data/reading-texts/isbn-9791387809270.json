@@ -4,26 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que busquen fantasía con romance, tal como lo clasifica la editorial en fantasía, romance y novela juvenil. No encaja con quien evite historias con componente romántico marcado, porque Luna de sangre se presenta dentro de Romantasy y tiene 400 páginas de desarrollo.",
+      "texto": "Encaja con lectores juveniles de fantasía y romance que aceptan una novela de 400 páginas de Britney S. Lewis. No encaja con quien busca una historia realista sin elementos fantásticos o una lectura muy breve.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Luna de sangre (Lo más visto) figura solo en tapa blanda en Montena, con 400 páginas. Son 400 páginas en castellano que piden marcapáginas y margen para anotar, algo que la tapa blanda resuelve sin añadir peso. La editorial la incluye en fantasía, romance y novela juvenil, por lo que el bloque único sirve para lectura seguida en casa y para préstamo.",
+      "texto": "La tapa blanda facilita llevar una novela de 400 páginas y leerla en varias sesiones. Es la opción disponible para quien quiere el ejemplar físico sin el peso de una edición rígida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Academia selentia por el ambiente fantástico que sugiere su título. Se diferencia de A siete años de ti en que Luna de sangre (Lo más visto) se presenta dentro de la fantasía y el romance juvenil.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410391154",
+        "isbn-9791399059663"
       ]
     }
   ],

@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Devociones. Poesía reunida (edición bilingüe inglés-español): Poesía reunida / Collected Poetry está dirigida a lectores adultos interesados en la poesía de Mary Oliver y en la lectura bilingüe. Su extensión y su carácter recopilatorio la distinguen de los poemarios breves y de las obras narrativas con una historia continua.",
+      "texto": "Encaja con lectores adultos de poesía que buscan una reunión extensa de Mary Oliver en edición bilingüe inglés-español. Sus 776 páginas piden lectura por partes, así que no encaja con quien busca un poemario breve o una novela con trama seguida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Lumen es que reúne la poesía de Mary Oliver en inglés y español. Publicada en marzo de 2025, se identifica mediante el ISBN 9788426431943 y permite consultar los poemas en ambos idiomas.",
+      "texto": "Esta edición de Lumen, publicada el 2025-03-06, reúne poesía de Mary Oliver en tapa blanda y en formato bilingüe inglés-español. El título añade Collected Poetry, dato útil para distinguirla de volúmenes sueltos de la autora.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Devociones. Poesía reunida (edición bilingüe inglés-español): Poesía reunida / Collected Poetry. Sus 776 páginas reúnen una colección extensa que puede consultarse por poemas, sin necesidad de seguir una lectura narrativa continua. El volumen permite alternar la lectura en inglés y español sobre papel.",
+      "texto": "Solo consta en tapa blanda, por lo que la elección es esa edición física de 776 páginas. Conviene para consultar poemas en casa y comparar el texto en inglés y en español sin depender de pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pájaro Rojo (Red bird), también de Mary Oliver, se acerca por la observación de la naturaleza y las grandes preguntas de la vida. Devociones. Poesía reunida (edición bilingüe inglés-español): Poesía reunida / Collected Poetry se diferencia por reunir poesía en 776 páginas, frente a un título concreto de la misma autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388356438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1eeae6bc2465cebf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

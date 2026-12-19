@@ -4,40 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren acercarse a un clásico de aventuras en versión adaptada, con 144 páginas de lectura ágil. No encaja con quien busca el texto íntegro sin adaptar o una novela juvenil actual con protagonista adolescente contemporáneo.",
+      "texto": "Encaja con lectores jóvenes que quieren leer El lazarillo de Tormes en una edición adaptada para jóvenes. No encaja con quien busca el texto sin adaptar o una lectura para adultos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda y Kindle. La blanda, con 144 páginas, es manejable para clase y mochila; el Kindle permite llevarla en el móvil y ajustar letra para lectura adaptada.",
+      "texto": "En tapa blanda tiene 144 páginas y sirve para leer en clase o en casa. En Kindle se lleva en el móvil o en un lector y ocupa menos en la mochila.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Las mil y una noches (Panorama), coincide en la autoría de Anónimo y en el tono de clásico que se cuenta noche a noche, pero El lazarillo de Tormes (edición adaptada para jóvenes) (Alfaguara Clásicos) está pensado para público joven por su edición adaptada para jóvenes. Frente a 99 Sudoku (LIBROS SINGULARES), también de Anónimo, cambia el tema y el público: uno es relato de aventuras y el otro es un libro de pasatiempos sin historia.",
+      "texto": "Se puede comparar con Las mil y una noches (Panorama), también firmado por Anónimo y con relatos encadenados noche a noche. Este, en cambio, se ofrece adaptado para jóvenes y se centra en Tormes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387752842",
-        "isbn-9788411724425"
+        "isbn-9791387752842"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd14817bec0cc616",
+  "fuente_hash": "60f6d49769a2be0e",
   "origen": "meta-web"
 }

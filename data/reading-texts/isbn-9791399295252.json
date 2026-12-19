@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Historia en formato Cómic y novela gráfica y quiere una lectura corta sobre aviación firmada por Richard D. Nolane y Vladimir Aleksic. No encaja con quien busca un ensayo extenso sin viñetas o una novela de muchas páginas.",
+      "texto": "Warbirds 03. b-25 mitchell - tormenta sobre tokyo encaja con lectores adultos interesados en el cómic de temática histórica y militar. Su título remite a la aviación y a un escenario bélico relacionado con Tokyo. No responde a la búsqueda de un estudio académico extenso ni de una biografía personal.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Warbirds 03. b-25 mitchell - tormenta sobre tokyo solo está en Tapa dura, con 56 páginas que se leen de una sentada sobre el b-25 Mitchell. El cartoné de 2026-12-03 de Cascaborra mantiene firme un volumen tan breve de Richard D. Nolane y Vladimir Aleksic y evita que se curve en la mochila.",
+      "texto": "Warbirds 03. b-25 mitchell - tormenta sobre tokyo se presenta en tapa dura y tiene 56 páginas. La encuadernación rígida ofrece protección para conservar el volumen y consultarlo repetidamente. Es una edición en castellano de Cascaborra Ediciones, con una extensión más breve que la habitual en una novela histórica extensa.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "editorial",
-        "autores"
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Che / Evita, de Héctor Germán Oesterheld y Alberto Breccia, ofrece una comparación por su relación con personajes y asuntos históricos. Warbirds 03. b-25 mitchell - tormenta sobre tokyo, de Richard D. Nolane y Vladimir Aleksic, desplaza el interés hacia la aviación militar. La diferencia para el lector está entre una referencia a figuras personales y otra centrada en un avión y un escenario bélico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419940568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c26c4e189028974",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

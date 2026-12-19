@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788408268284",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de misterio que aceptan una novela larga, de 720 páginas, de Camilla Läckberg y Henrik Fexeus. No encaja con quien busca una lectura corta o alejada del crimen.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta la tapa blanda, que reduce el peso de un libro de 720 páginas frente a una cubierta rígida. Por volumen, se lee mejor en casa o en trayectos donde no importe cargar un ejemplar grueso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con La secta: 2 (Crimen y misterio), de Camilla Läckberg y Henrik Fexeus. Se diferencia porque el título lo identifica como el n.º 1, mientras que La secta: 2 (Crimen y misterio) aparece identificado con el n.º 2.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408286080"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "6cb8947a07082503",
+  "origen": "meta-web"
+}

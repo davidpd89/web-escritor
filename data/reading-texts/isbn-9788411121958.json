@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee manga de Star Wars y ciencia ficción en formato cómic. No encaja con quien busca solo novela escrita, porque es un tomo de Planeta Cómic de 144 páginas en tapa blanda.",
+      "texto": "Encaja con lectores juveniles que buscan manga de ciencia ficción en un volumen de 144 páginas. No encaja con quien prefiere narrativa sin dibujos, porque el título lo identifica como manga.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda de Planeta Cómic, con 144 páginas en castellano. Star Wars. The High Republic: El filo del equilibrio nº 01 (manga): 1 (Star Wars: Manga) en este formato de manga se abre bien por capítulos y ocupa poco en estantería junto a otros tomos de la misma serie.",
+      "texto": "Solo consta en tapa blanda de Planeta Cómic, ligera para transportar un manga de 144 páginas y leerlo en desplazamientos. La cubierta flexible ayuda a abrir el tomo y a colocarlo en la estantería junto a otros volúmenes de la misma línea. No consta en pantalla, así que la lectura es en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion",
         "titulo",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Star Wars Clásicos Marvel USA nº 03: 3 (Star Wars: Cómics Tomo Marvel) porque ambos pertenecen al mismo universo gráfico. Se diferencian en la línea anunciada: este se presenta como manga y el otro como tomo de cómics.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388101489"
       ]
     }
   ],

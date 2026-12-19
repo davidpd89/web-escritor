@@ -4,43 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a Primo Levi en formato de cómic y novela gráfica, biografías y memorias e historia en 120 páginas. No encaja con quien busca una biografía extensa en prosa ni con quien evita el relato histórico en viñetas.",
+      "texto": "Encaja con lectores adultos de cómic y novela gráfica sobre biografías e historia, con Primo Levi: 0 de Matteo Mastragostino. No encaja con quien busque una biografía extensa solo en prosa, porque suma 120 páginas gráficas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda de La Otra H, con 120 páginas en castellano. Para un cómic y novela gráfica de biografías y memorias e historia, la blanda deja ver bien la viñeta a doble página y se abre sin forzar el lomo. No hay edición en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "En tapa blanda, Primo Levi: 0 reúne 120 páginas de La Otra H en un tomo breve de cómic y novela gráfica. El papel facilita leerlo seguido, volver a una viñeta y colocarlo junto a otros volúmenes de biografías e historia. Quien prefiera pantalla no tiene esa vía entre los formatos ofrecidos.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "formato_edicion",
-        "titulo"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cisneros, ambos figuran como cómic y novela gráfica de corte biográfico en el catálogo, con distinto protagonista y periodo. Respecto a Diario de Anne Frank (pack con: Diario de Anne Frank | Dónde está Anne Frank) (Best Seller | Ficción), coincide la presencia en biografías y memorias e historia, con formato de diario frente a cómic.",
+      "texto": "Se compara con Che / Evita, de Héctor Germán Oesterheld y Alberto Breccia, por el cruce de cómic e historia que anuncian ambos. Se diferencia de Einstein en el país de Kafka, de Ken Krimstein, por la figura del título, Primo Levi: 0 frente a aquella otra cabecera.",
       "evidencias": [
         "afines_catalogo",
         "categorias",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791399295290",
-        "isbn-9788466374217"
+        "isbn-9788419940568",
+        "isbn-9788418621178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "faf0eddf6d550548",
+  "fuente_hash": "ba88bcec1a66421c",
   "origen": "meta-web"
 }

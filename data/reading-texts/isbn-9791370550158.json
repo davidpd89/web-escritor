@@ -1,37 +1,40 @@
 {
   "id": "isbn-9791370550158",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes que se preguntan cómo enseñar cuando la máquina ya da la respuesta. El título lo sitúa en la enseñanza y en la técnica, así que no encaja con quien busque una novela o un manual de uso de una herramienta concreta.",
+      "texto": "Enseñar cuando la máquina ya “sabe” la respuesta: 01 (Ciencia y técnica) encaja con quien se forme en enseñanza y busque un manual de 230 páginas. No encaja con quien prefiera ficción, lectura infantil o un texto breve de divulgación general.",
       "evidencias": [
         "titulo",
-        "autores"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 230 páginas. Ese formato se lleva bien en la mochila o en la mesa de trabajo y permite subrayar y volver a los pasajes que sirven para preparar clase.",
+      "texto": "Tapa blanda es el formato disponible para Enseñar cuando la máquina ya “sabe” la respuesta: 01 (Ciencia y técnica). Las 230 páginas de manuales y formación se consultan en papel con notas al margen y marcadores para volver a apartados concretos. Quien prefiera leer en pantalla tendrá que asumir el ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "50 cosas que hay que saber sobre IA, de Keith Mansfield, trata la inteligencia artificial en general. Enseñar cuando la máquina ya “sabe” la respuesta: 01 (Ciencia y técnica) trata la enseñanza cuando la máquina ya da la respuesta. Quien enseñe encontrará más cercano el segundo; quien quiera una visión amplia de la inteligencia artificial, el primero.",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, también anuncia metodologías y transformación digital. Enseñar cuando la máquina ya “sabe” la respuesta: 01 (Ciencia y técnica) se diferencia por centrarse en enseñar según su título.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434441309"
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76c354c8f6722dcf",
+  "fuente_hash": "eac75e05d2689073",
   "origen": "meta-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller en castellano que buscan una historia contenida en tapa blanda. No encaja con quien necesita un ensayo o poesía breve, porque Rhodia. Ahora ya sé que me amas., de philip bates, se edita como narrativa con 236 páginas.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 236 páginas de Philip Bates. Quien espere un manual o relatos cortos encontrará una obra narrativa en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda. Sus 236 páginas permiten una lectura de varios días sin depender de batería, y la edición de Lulu Press, Inc. de 2009-09-18 se presta bien al préstamo y al subrayado.",
+      "texto": "Rhodia. Ahora ya sé que me amas., de Philip Bates, está en tapa blanda con 236 páginas. Es un formato cómodo para leer en el transporte, guardar en un bolso mediano y avanzar por sesiones sin apoyar el libro en una mesa. Si se quiere conservar tras varias relecturas, la cubierta flexible se marca antes en esquinas y lomo que una rígida.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, como lectura de novela contemporánea. Se diferencia en autoría y extensión, ya que Rhodia. Ahora ya sé que me amas. es de Philip Bates y tiene 236 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86a0b59df32c93ae",
+  "fuente_hash": "ad1a0489e4a03e88",
   "origen": "meta-web"
 }

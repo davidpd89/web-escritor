@@ -4,32 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de narrativa detectivesca que desean reunir todas las historias originales del investigador en una misma colección. Encaja menos con quienes prefieren adquirir una única novela policial o buscan exclusivamente investigaciones ambientadas en la actualidad.",
+      "texto": "Encaja con lectores de misterio clásico que quieran leer a Sherlock Holmes acompañado por el doctor Watson en el Londres victoriano y en Dartmoor. No encaja con quien busque una sola novela breve, porque el estuche reúne el canon completo en tres volúmenes.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina investigaciones de extensión novelesca con casos desarrollados en relatos breves, lo que permite alternar sesiones de lectura de distinta duración. Los conflictos incluyen crímenes aparentemente inexplicables, organizaciones clandestinas y amenazas vinculadas al profesor Moriarty. La ambientación victoriana proporciona el contexto histórico de las investigaciones.",
+      "texto": "Estuche Sherlock Holmes: Ediciones icónicas agrupa la obra detectivesca de Sir Arthur Conan Doyle en tres volúmenes: cuatro títulos de extensión novelística y cinco conjuntos de historias cortas. Entre los asuntos aparecen maldiciones, crímenes difíciles de explicar, grupos secretos y el profesor Moriarty.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche físico distribuye cuatro novelas y cinco recopilaciones de cuentos en tres tomos de bolsillo con cubierta flexible. Esta presentación permite conservar la colección reunida y transportar cada volumen por separado. Kindle ofrece una alternativa digital para leer desde el móvil o un lector electrónico.",
+      "texto": "La tapa blanda en libro de bolsillo conviene para tener el estuche en casa y leer volumen a volumen. El Kindle evita cargar con los tres volúmenes y permite llevar todo el canon en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "edicion",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Estudio en escarlata: Ediciones icónicas y con Las aventuras de Sherlock Holmes (edición especial conmemorativa) (Ediciones Conmemorativas), ambos de Sir Arthur Conan Doyle. Frente a esos títulos sueltos, el estuche permite leer seguidos los casos largos y los breves protagonizados por Sherlock Holmes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491057888",
+        "isbn-9788491057765",
+        "isbn-9788491055143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cae52ead2c36911f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2bdfbaba51ad7de2",
+  "origen": "meta-web"
 }

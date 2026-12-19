@@ -3,33 +3,39 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La litosfera del duelo: Tratado epigenético de las herencias invisibles: 892 (POESÍA HIPERIÓN) ofrece 106 páginas fáciles de llevar y subrayar. El formato es el único disponible entre los formatos disponibles y corresponde a la edición de Ediciones Hiperión SL.",
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee poesía sobre el duelo y las herencias invisibles, en un libro de 106 páginas de Lietty Aylet Navarro Oliveros. No encaja con quien busca una historia con trama y personajes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, que reúne cien piezas, este título de Lietty Aylet Navarro Oliveros es un tratado poético unitario de 106 páginas. Con (B)andadas, de David Rejas Plazas, comparte la adscripción a poesía, pero se diferencia por colección y autoría.",
-      "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, formato ligero para leer poemas sueltos y volver sobre ellos con marcas. Con 106 páginas sobre el duelo, se lleva bien en el bolso sin ocupar como una novela larga. No hay opción digital, así que la relectura depende de tener el volumen a mano.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, también breve y poético, este se anuncia desde el duelo y lo epigenético. Coinciden en extensión contenida, pero el tema que marca el título es distinto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bcc29cd5cd93c64",
+  "fuente_hash": "4a9fe25fa1f2d4bf",
   "origen": "meta-web"
 }

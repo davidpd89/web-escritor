@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Los crímenes de Fjällbacka y busca una entrega larga de Camilla Läckberg con 560 páginas. No encaja con quien quiere iniciarse sin orden, porque el título lo identifica como el n.º 12 y pertenece a misterio.",
+      "texto": "El llanto de los muertos (Los crímenes de Fjällbacka): 12 encaja con lectores adultos que buscan misterio y novelas criminales extensas. Es una obra de Camilla Läckberg con 560 páginas, y el título la identifica como el n.º 12 de Los crímenes de Fjällbacka. No responde a quien prefiere una novela corta o una historia centrada principalmente en el romance.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro figura solo en tapa dura en castellano, con 560 páginas en la edición de Editorial Planeta. Ese formato en tapa dura sostiene mejor un volumen de 560 páginas para relectura y préstamo, y ocupa presencia en estantería dentro de misterio y thriller.",
+      "texto": "Esta ficha corresponde a la edición en tapa dura de Editorial Planeta, con 560 páginas. La encuadernación rígida resulta adecuada para mantener el libro en una estantería y protegerlo durante sucesivas lecturas. Es una opción física para quienes prefieren conservar un volumen de misterio extenso, aunque resulta menos flexible para transportarlo que una edición en tapa blanda.",
       "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Llanto de Los Muertos (Novela Negra) / The Weeper (Noir): 12 (Crímenes de Fjällbacka) es la comparación más directa por compartir autora, título y numeración con esta edición. Ambas obras están firmadas por Camilla Läckberg y tienen 560 páginas. La diferencia está en la presentación editorial: El llanto de los muertos (Los crímenes de Fjällbacka): 12 se publica en tapa dura por Editorial Planeta, mientras que el título afín identifica una edición en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "editorial",
-        "formato_edicion",
-        "idioma",
-        "categorias"
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073948753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6196bb630cddc0c",
-  "origen": "meta-web"
+  "fuente_hash": "215f7fad31a9ee51",
+  "origen": "copilot-web"
 }

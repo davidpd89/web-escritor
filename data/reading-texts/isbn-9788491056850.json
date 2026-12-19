@@ -4,51 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que prefieren el formato de relato y disfrutan de la narrativa detectivesca clásica. Se distancia de las novelas que desarrollan una única investigación a lo largo de todo el volumen.",
+      "texto": "Resulta idóneo para seguidores del misterio clásico y los relatos de investigación protagonizados por Sherlock Holmes. No encaja con quien busca una novela de trama continua o un acercamiento puramente académico sin componente narrativo.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Clásicos incorpora ilustraciones y presenta la obra de Sir Arthur Conan Doyle en tapa dura. Contiene 320 páginas en castellano y el título la identifica como el n.º 4.",
+      "texto": "Corresponde al sello Penguin Clásicos en castellano, con 320 páginas y componente ilustrado indicado en el título. El título lo identifica como el n.º 4, dentro de un conjunto de entregas vinculadas al personaje.",
       "evidencias": [
         "titulo",
         "editorial",
-        "autores",
-        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona un soporte físico resistente para conservar las 320 páginas de esta edición ilustrada. La encuadernación permite destinar el ejemplar tanto a la lectura habitual como a una colección de narrativa detectivesca.",
+      "texto": "La tapa dura es la única opción de Las memorias de Sherlock Holmes (edición ilustrada): 4 en Penguin Clásicos, en castellano. Sus 320 páginas conservan mejor el lomo y las láminas ante relecturas, estanterías compartidas o un regalo, aunque pesan más en trayectos diarios que una rústica. En esta ficha no se ofrece versión en tapa blanda, Kindle ni audiolibro para leer o escuchar en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte protagonista y autor con Las aventuras de Sherlock Holmes (edición especial conmemorativa) (Ediciones Conmemorativas), otro volumen de Sir Arthur Conan Doyle. La diferencia editorial está en el carácter ilustrado de esta edición frente al planteamiento conmemorativo del otro título.",
+      "texto": "Mantiene el universo y la firma de Sir Arthur Conan Doyle que presenta Las aventuras de Sherlock Holmes (edición especial conmemorativa) (Ediciones Conmemorativas), con estructura de casos breves. En cambio, El perro de los Baskerville (edición especial en tapa dura) (Ediciones Conmemorativas), de Sir Arthur Conan Doyle, se desarrolla como novela extensa en torno a una sola investigación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788491057765",
+        "isbn-9788491055389",
         "isbn-9788491055143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2766a932287ae24f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "85ff909dc66bf9ac",
+  "origen": "gemini-web"
 }

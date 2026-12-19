@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca aventuras contadas en tono contemporáneo, como propone Vatanescu y la liebre (Literaturas) de Tuomas Kyrö. No encaja con quien quiere un manual o un ensayo; la editorial lo incluye en narrativa contemporánea y novela juvenil y tiene 352 páginas de ficción.",
+      "texto": "Encaja con quien busca aventuras en narrativa contemporánea y una historia articulada en torno a Vatanescu y la liebre. Sus 352 páginas piden varias sesiones y dejan espacio para seguir el recorrido sin resolverlo en una tarde. No encaja con quien busca un ensayo, relatos sueltos o una lectura breve para terminar en un trayecto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda, de 352 páginas en la edición de Alfaguara, funciona para relectura y préstamo; el Kindle permite llevar las 352 páginas en el móvil y leer sin peso.",
+      "texto": "En tapa blanda, sus 352 páginas se leen como una novela tradicional, se prestan y se dejan marcadas en el punto de lectura. En Kindle, Vatanescu y la liebre (Literaturas) se lleva entero en el móvil y pesa menos en viajes o en la mochila. La elección depende de si se prefiere el papel en casa o seguir leyendo fuera sin cargar el tomo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, por el terreno de la aventura y el viaje. Vatanescu y la liebre (Literaturas), de Tuomas Kyrö, se diferencia porque su título centra a Vatanescu y una liebre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789871129492"
       ]
     }
   ],

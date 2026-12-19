@@ -1,29 +1,43 @@
 {
   "id": "isbn-9781021244130",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Destinado a lectores adultos que estudian la historia política, los gobiernos y los documentos institucionales. El texto se centra en la rendición de cuentas de una administración al concluir un periodo constitucional; resulta menos adecuado para quien busca una biografía narrativa o una introducción general a la historia.",
+      "texto": "Los actos de gobierno de Porfirio Díaz constituyen el asunto de este informe dirigido a sus compatriotas al término de un periodo constitucional. Con 60 páginas, interesa a quienes investigan la política mexicana y los documentos de gobierno; no es una biografía completa del presidente ni una novela histórica.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 60 páginas en castellano y está publicada por Legare Street Press. Su brevedad facilita trabajar con el informe como documento individual, señalar las referencias a la administración presidencial y recuperar los pasajes necesarios para una consulta histórica.",
+      "texto": "Sus 60 páginas hacen de este informe presidencial un volumen breve para consultar y anotar en papel. La edición de Legare Street Press está disponible en tapa blanda y en castellano, una combinación práctica para trabajar directamente con el documento político sin manejar un libro extenso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la sombra del Estado comparte con el informe de Porfirio Díaz el interés por el ejercicio del poder político. Luis de la Corte Ibáñez trata el espionaje, las operaciones encubiertas y la desinformación, mientras que el texto de Porfirio Díaz presenta los actos de su propia administración presidencial. La diferencia está entre el estudio de mecanismos clandestinos y la exposición pública de una gestión gubernamental.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434441057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb8e0773b2c18bcd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cabd0cfe5d49f041",
+  "origen": "copilot-web"
 }

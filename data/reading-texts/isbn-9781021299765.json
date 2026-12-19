@@ -1,29 +1,41 @@
 {
   "id": "isbn-9781021299765",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la conciencia moral y los escrúpulos desde una perspectiva filosófica. Su planteamiento instructivo encaja menos con quien busca una novela o una introducción general a la historia.",
+      "texto": "Encaja con lectores que buscan instrucciones para ilustrar, dirigir, consolar y curar a las personas escrupulosas, según el título de L Grimes. No encaja con quien espera una novela o un texto sin enfoque de conciencia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 212 páginas en castellano, publicadas por Legare Street Press. El formato permite consultar y releer las instrucciones por escrito, con la posibilidad de marcar pasajes durante el estudio de las cuestiones morales tratadas.",
+      "texto": "La edición disponible es en tapa blanda, con 212 páginas del tratado de L Grimes sobre escrúpulos de conciencia. Su extensión permite leerlo seguido para seguir las instrucciones o abrirlo por pasajes cuando se busca consolar o dirigir a una persona escrupulosa. Para quien lo consulte a menudo, el papel facilita marcar páginas y volver al mismo punto.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 2050: Perspectivas para la Iglesia porque ambos se sitúan en religión y espiritualidad. Se diferencia porque este tratado trata los escrúpulos de conciencia y aquel mira hacia la Iglesia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8101f75102c3743c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "656c1e2957e1b71c",
+  "origen": "meta-web"
 }

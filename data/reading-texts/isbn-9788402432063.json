@@ -4,9 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mortadeluxe está orientado a lectores de historietas humorísticas que buscan aventuras de Mortadelo y Filemón relacionadas con la Navidad. Su edición está catalogada para adultos y reúne material de una colección retrospectiva, por lo que responde menos a quienes buscan una novela en prosa o una historia continua.",
+      "texto": "Está dirigido al público adulto aficionado al humor gráfico de Francisco Ibáñez, especialmente a quienes desean reunir historietas de temática navideña. Su carácter recopilatorio encaja menos con lectores que buscan una novela de argumento continuo.",
       "evidencias": [
-        "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,22 +14,33 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Este volumen reúne historietas de humor de Francisco Ibáñez alrededor de las celebraciones navideñas, el paso del tiempo y los recuerdos del pasado. Combina aventuras de distinta extensión con material adicional, dentro de una colección dedicada a recuperar trabajos del autor.",
+      "texto": "Mortadeluxe propone una lectura humorística organizada en historietas que pueden abordarse por separado. Es la tercera entrega de una colección recopilatoria y combina aventuras relacionadas con las celebraciones navideñas, situaciones vinculadas al paso del tiempo y material adicional inédito.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Mortadeluxe contiene 120 páginas, acabados metalizados y material extra e inédito, características relevantes para conservarla o regalarla. Kindle ofrece una alternativa digital para leer las historietas sin llevar el volumen físico, aunque la presentación material de la edición impresa es distinta.",
+      "texto": "La tapa dura de 120 páginas incorpora acabados metalizados y responde a un uso de colección o regalo. La versión Kindle permite acceder a las historietas desde dispositivos compatibles sin ocupar espacio en la biblioteca física.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mortadeluxe y La vida según Ibáñez comparten la autoría de Francisco Ibáñez y el humor expresado mediante viñetas. El primero reúne historietas alrededor de las fiestas navideñas, mientras que el segundo recoge situaciones y reflexiones humorísticas relacionadas con la vida cotidiana.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431554"
       ]
     }
   ],

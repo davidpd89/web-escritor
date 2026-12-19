@@ -4,17 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el bienestar psicológico y la búsqueda del equilibrio personal. Queda fuera de los intereses de quienes buscan una obra de ficción o un manual especializado en una disciplina médica.",
+      "texto": "Encaja con lectores adultos de desarrollo personal y psicología interesados en el equilibrio que anuncia el título. Sus 388 páginas no encajan con quien busque una lectura rápida o una novela.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 388 páginas en un volumen físico. Este formato permite distribuir la lectura en varias sesiones, subrayar pasajes y volver a ellos durante el proceso de reflexión personal.",
+      "texto": "Bienestar: Habitar el equilibrio, de Silvia Caselles Martínez, viene en tapa blanda con 388 páginas. Ese formato permite subrayar, dejar marcadores y retomar capítulos de desarrollo personal y psicología en sesiones separadas. Es la única opción recogida, así que la lectura será en papel y el ejemplar ocupará un hueco apreciable en la mochila.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "categorias"
@@ -22,20 +24,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y colección con Conciencia: Despertar a lo que somos (Conversaciones con mis hijos). Ambos títulos abordan cuestiones relacionadas con el desarrollo personal, aunque el primero pone el acento en el bienestar y el equilibrio, mientras que el segundo se centra en la conciencia.",
+      "texto": "Se acerca a Conciencia: Despertar a lo que somos por compartir autoría de Silvia Caselles Martínez. Frente a Abecedario emocional (Serendipity): 252, Bienestar: Habitar el equilibrio pone el acento en habitar el equilibrio.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788409915774"
+        "isbn-9788409915774",
+        "isbn-9788433039699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01348babc62f6edc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "18fd2706dd67387d",
+  "origen": "meta-web"
 }

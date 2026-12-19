@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre Trazos, quizá también sea tu historia, de Susanna Cabos Ruiz, encaja con quien busca una memoria personal vinculada al arte. La editorial lo sitúa en biografías y memorias y arte y diseño, con 208 páginas en castellano. Quien no busque relato biográfico centrado en lo artístico no lo encontrará aquí.",
+      "texto": "Encaja con quien lee biografías y memorias vinculadas al arte y al diseño, y acepta una historia personal contada desde los trazos. Sus 208 páginas lo sitúan como lectura adulta breve, no como manual técnico. No encaja con quien busque ficción, ejercicios de dibujo o una biografía de una figura histórica lejana.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De momento está en Tapa blanda, con 208 páginas. Ese formato de Uno Editorial resulta manejable para lectura seguida y para anotaciones al margen. Al ser la única opción listada, no hay alternativa en tapa dura o digital que valorar.",
+      "texto": "La tapa blanda es el único formato y favorece una lectura seguida de sus 208 páginas, con opción de subrayar y prestar el libro al terminar. Al tratarse de biografías y memorias vinculadas al arte y al diseño, el papel también ayuda a volver a pasajes concretos sin depender de pantalla. No sirve para quien quiera leer en móvil, porque no hay Kindle entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 10 lecciones en mi vida: Lo que de verdad importa por el relato en primera persona de una trayectoria. Se diferencia porque el título remite a los trazos y a una historia personal ligada a crear.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],

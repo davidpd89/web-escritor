@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores de cómic y novela gráfica de fantasía y romance que disfrutan de historias de convivencia con dragones; el título lo identifica como el n.º 02 y conviene haber leído el primero. No encaja con quien busque prosa sin ilustraciones o una obra cerrada, porque pertenece a una serie.",
+      "texto": "Encaja con público juvenil que lee cómic de fantasía y romance con un dragón en el título. El título lo identifica como 02, así que encaja menos con quien quiera empezar por el primer tomo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 188 páginas en la edición de Milky Way Ediciones. Ese formato permite leer las viñetas con comodidad y guardarlo junto al resto de tomos de la colección.",
+      "texto": "En tapa blanda, El hogar de la brisa y el dragon 02 forma un tomo de cómic de 188 páginas, ligero para leer en casa, en trayectos o de una sentada. No figura otro formato, así que se lee en papel y se guarda junto al resto de la serie. Ese grosor permite llevarlo en la mochila sin que ocupe como una novela larga.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara de forma directa con El hogar de la brisa y el dragón, vol. 3, de Asato Shima, porque continúa la misma serie de cómic juvenil de fantasía y romance. Este tomo, identificado en el título como 02, va antes en la numeración y conviene leerlo antes que ese volumen siguiente. Frente a otros cómics sueltos, aquí manda la continuidad con el dragón y con la autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495342"
       ]
     }
   ],

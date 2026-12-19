@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la economía política, la desigualdad y las interpretaciones críticas del crecimiento económico. Su posicionamiento frente al neoliberalismo encaja menos con quienes buscan un manual de gestión empresarial, instrucciones sobre finanzas personales o una exposición introductoria de conceptos económicos.",
+      "texto": "Encaja con lectores adultos interesados en economía y política que buscan una crítica al neoliberalismo. Quien prefiera ficción o una exposición neutral del crecimiento del PIB encontrará un planteamiento de confrontación directa.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Michael Roberts aborda la relación entre crecimiento económico y empobrecimiento desde una perspectiva crítica con el neoliberalismo. Cuestiona que el aumento del PIB pueda considerarse por sí mismo una respuesta suficiente a la expansión de la pobreza. El marco geográfico y temporal del ensayo corresponde a Iberia y América durante la década de 2020.",
+      "texto": "Michael Roberts examina la situación reciente de Iberia y América y cuestiona el chamanismo neoliberal. También discute que aumentar el PIB baste para compensar que crezca la miseria.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,17 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 270 páginas en castellano y permite realizar una lectura detenida de los argumentos económicos. El soporte impreso facilita anotar interpretaciones, señalar discrepancias y recuperar pasajes concretos durante el estudio de cuestiones relacionadas con el crecimiento y la desigualdad.",
+      "texto": "La edición de Ediciones de Intervención Cultural se ofrece en tapa blanda, con 270 páginas en castellano. Es un volumen impreso para leer con calma, marcar pasajes y volver sobre los argumentos de Michael Roberts sin depender de una pantalla.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global, de Laleh Khalili, por su mirada crítica sobre la economía global. Frente a A toda máquina: China y la gran carrera por el futuro, de Dan Wang, este libro se centra en Iberia y América y en el debate sobre el PIB y la miseria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410424470",
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec1a66c0adafd2a9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

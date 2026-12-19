@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Diario De Bolivia, de Ernesto Guevara, que buscan un testimonio directo incluido en biografías y memorias e historia. Con 76 páginas en tapa blanda, es una lectura breve y documental, no una novela ni un ensayo extenso; no encaja con quien espera ficción.",
+      "texto": "Encaja con quien busca un diario breve, de 76 páginas, vinculado a Bolivia y firmado por Ernesto Guevara. No encaja con quien espera una novela o una biografía extensa escrita por otra persona.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es Tapa blanda. Con 76 páginas, la edición de Linkgua Ediciones en tapa blanda se maneja fácil para lectura directa y consulta del diario.",
+      "texto": "Diario De Bolivia, de Ernesto Guevara, se ofrece en tapa blanda de Linkgua Ediciones. Con 76 páginas, es un volumen fino para leer en una tarde, llevar en una carpeta o consultar sin ocupar apenas sitio. La cubierta flexible basta para ese grosor, aunque conviene guardarlo plano si se va a releer o prestar.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Glossarium. Apuntes desde 1947 a 1951: Anotaciones desde 1947 hasta 1958: 21, de Carl Schmitt, por el formato de apuntes o diario que anuncian ambos títulos. Se diferencia en autoría y lugar nombrado: aquí firma Ernesto Guevara y el título menciona Bolivia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494811241"
       ]
     }
   ],

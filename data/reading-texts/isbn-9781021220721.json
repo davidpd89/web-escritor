@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guerras De Flandes Y Francia En Tiempo De Alejandro Farnese ...: Ahora Por Primera Vez Dadas Á Luz Por El Marqués De La Fuensanta Del Valle Y D. José Sancho Rayon ...... se dirige a lectores interesados en historia militar y conflictos históricos. Sus 596 páginas corresponden a una obra histórica extensa, alejada de la ficción bélica y de los relatos de aventuras.",
+      "texto": "Guerras De Flandes Y Francia En Tiempo De Alejandro Farnese ... se dirige a lectores adultos interesados en la historia militar europea y los conflictos de Flandes y Francia. Sus 596 páginas permiten abordar el periodo con una extensión considerable. Encaja menos con quienes buscan una introducción breve a la historia o una narración de ficción histórica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra se ocupa de las guerras de Flandes y Francia durante el tiempo de Alejandro Farnese. El título presenta un estudio histórico centrado en los conflictos de ese periodo y atribuye la autoría a Alonso Vazquez (Capitan).",
+      "texto": "La obra trata las guerras de Flandes y Francia durante el periodo de Alejandro Farnese, desde una perspectiva histórica centrada en esos conflictos. Alonso Vazquez (Capitan) figura como autor, mientras que el título atribuye su primera publicación a El Marqués De La Fuensanta Del Valle Y D. José Sancho Rayon. El interés principal está en el contexto bélico y en la recuperación editorial de este texto histórico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,19 +23,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 596 páginas en castellano. Por su extensión, el ejemplar físico permite repartir la lectura en sesiones y conservar referencias mediante marcadores.",
+      "texto": "La edición disponible es en tapa blanda, con 596 páginas en castellano. Es un volumen físico extenso, apropiado para mantenerlo en una biblioteca de consulta y volver a pasajes concretos durante el estudio de las guerras de Flandes y Francia. Legare Street Press publicó esta edición el 18 de julio de 2023.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), por su atención a la historia europea y las relaciones entre poderes. La diferencia está en el objeto de estudio: Guerras De Flandes Y Francia En Tiempo De Alejandro Farnese ... se centra en conflictos militares, mientras que la obra de Álvaro Adot Lerga y Óscar Villarroel González aborda la actividad diplomática de los embajadores.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "492916ecfee950e9",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

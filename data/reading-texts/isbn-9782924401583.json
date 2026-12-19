@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores que buscan fantasía infantil en castellano y relatos cortos ilustrados, como La hija del pescador: Una historia china: 2 (Cuentos del mundo) de Veronica Tavalica. Con 32 páginas en tapa blanda, funciona para lectura compartida; quien busque novela juvenil larga o fantasía adulta no encaja.",
+      "texto": "La hija del pescador: Una historia china: 2 (Cuentos del mundo) se dirige al público infantil interesado en cuentos de fantasía y relatos ambientados en otras culturas. Sus 32 páginas permiten plantear una lectura breve, mientras que su pertenencia a Cuentos del mundo la distingue de las novelas juveniles extensas. No está orientada a quienes buscan ficción adulta.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda entre los formatos disponibles, edición de Vektrodesign. Sus 32 páginas se manejan bien en papel para pasar páginas en voz alta y no existe en esta ficha versión en tapa dura, Kindle o audiolibro.",
+      "texto": "La hija del pescador: Una historia china: 2 (Cuentos del mundo) se ofrece en tapa blanda, con 32 páginas en castellano. La edición de Vektrodesign permite manejar el cuento en papel y compartir su lectura. Por su extensión, se presta a sesiones breves y ocupa menos espacio que un volumen infantil de mayor número de páginas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hija del pescador: Una historia china: 2 (Cuentos del mundo) puede compararse con A lomo de cuento por Argentina: el Coquena por su referencia a relatos vinculados con lugares concretos. La obra de Veronica Tavalica presenta una historia china dentro de Cuentos del mundo, mientras que la de Antonio Orlando Rodríguez sitúa Argentina en su título. Ambas permiten buscar lecturas relacionadas con tradiciones narrativas de distintos territorios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781543394030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a90eca360243cb86",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,29 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lector de narrativa contemporánea que sigue a Camilo José Cela y quiere una edición con prólogo añadido. Encaja con quien busca novela en castellano de 296 páginas; no encaja con quien busca poesía o manual práctico.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea de Camilo José Cela. No encaja con quien busque una lectura breve o juvenil, porque Mazurca Para Dos Muertos: Prólogo de Agustín Fernández Mallo: 37 suma 296 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa blanda · Ediciones del Viento,s.l, de Ediciones del Viento, con prólogo de Agustín Fernández Mallo. Consta de 296 páginas y se publicó el 2015-11-23 en tapa blanda.",
+      "texto": "Se distingue por el prólogo de Agustín Fernández Mallo que anuncia Mazurca Para Dos Muertos: Prólogo de Agustín Fernández Mallo: 37. La edición es de Ediciones del Viento, en tapa blanda y con 296 páginas.",
       "evidencias": [
-        "edicion",
-        "editorial",
         "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 296 páginas quedan en un ejemplar físico para leer y guardar junto a otros títulos de Camilo José Cela. Quien lo quiera en pantalla no encontrará alternativa digital en esta ficha.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "formato_edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cristo versus Arizona (Contemporánea | Narrativa), de Camilo José Cela, por compartir autor. Se diferencia de La colmena (Contemporánea | Narrativa), también de Camilo José Cela, porque esta edición incorpora el prólogo de Agustín Fernández Mallo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466354974",
+        "isbn-9788466349338"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ab2d9fd8a654ccc",
+  "fuente_hash": "1ff97763af71094c",
   "origen": "meta-web"
 }

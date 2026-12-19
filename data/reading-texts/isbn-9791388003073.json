@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791388003073",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de cómic y misterio interesados en un culto olvidado, según el título. Quien prefiera una novela solo en texto o evite el misterio puede buscar otra obra.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está solo en tapa dura, en la edición de Cartem Cómics, sin versión digital para leer las viñetas en pantalla. Sus 192 páginas quedan protegidas por una cubierta rígida, útil si el volumen se hojea a menudo o se guarda en estantería junto a otros cómics. A cambio, pesa más para llevarlo a diario que un tomo en tapa blanda.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona con File Number. El camino legal, de Frankman Román, por compartir serie y autor. File Number 2: El culto olvidado se identifica como el segundo y desplaza el foco hacia ese culto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388003080"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e09344f40955e781",
+  "origen": "meta-web"
+}

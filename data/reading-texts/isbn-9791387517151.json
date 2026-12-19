@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos los te quiero que escribimos en la nieve, de Marie Baviera, conecta con lectores de romance y narrativa juvenil que buscan una historia de 352 páginas en castellano. No encaja con quien busca un álbum infantil de formato muy breve o un ensayo con aparato crítico.",
+      "texto": "El romance juvenil es el principal punto de entrada a Todos los te quiero que escribimos en la nieve, de Marie Baviera. Sus 352 páginas y su clasificación como narrativa juvenil lo sitúan entre las lecturas de ficción sentimental para adolescentes. Encaja menos con quien busca aventuras de acción o relatos sin componente romántico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sale en Tapa blanda y Kindle, con 352 páginas que en tapa blanda ocupan poco en la mochila y en Kindle se lee a una mano en el transporte. La blanda deja marcar escenas con pósits, el digital guarda las citas destacadas.",
+      "texto": "Todos los te quiero que escribimos en la nieve está disponible en tapa blanda y Kindle. La edición física de Roca Infantil tiene 352 páginas y permite conservar el libro en papel. La versión Kindle facilita llevar la lectura en un dispositivo electrónico sin cargar con el volumen impreso.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano) comparte con Todos los te quiero que escribimos en la nieve una orientación romántica reconocible en sus títulos. La diferencia está en el marco sugerido: el verano y un amor que deja de ocultarse frente a las declaraciones amorosas escritas en la nieve. Marie Baviera firma el segundo, mientras que Tatiana C.R. es la autora del primero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409928682"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b2c436de4fed1e7",
-  "origen": "meta-web"
+  "fuente_hash": "1cdf462d15df5775",
+  "origen": "copilot-web"
 }

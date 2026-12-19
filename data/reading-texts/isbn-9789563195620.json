@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien investiga erotismo y homosexualidad en la narrativa chilena desde el ensayo. Erotismo y homosexualidad en la narrativa chilena, de Augusto Sarrocchi, consta de 266 páginas. No encaja con quien busca novela o poesía.",
+      "texto": "Erotismo y homosexualidad en la narrativa chilena se dirige a lectores adultos interesados en el análisis literario del erotismo y la homosexualidad. Augusto Sarrocchi aborda esta materia desde un libro clasificado como ensayo, con 266 páginas. No es una novela romántica ni una recopilación de relatos eróticos, sino una obra centrada en el estudio de la narrativa chilena.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 266 páginas de Mago Editores sostiene anotaciones y lectura por capítulos. La edición en tapa blanda facilita subrayar y llevar a clase.",
+      "texto": "Erotismo y homosexualidad en la narrativa chilena está disponible en tapa blanda. La edición de Mago Editores contiene 266 páginas en castellano y permite trabajar con un ejemplar físico durante la lectura o el estudio. Este formato facilita volver a pasajes concretos y consultar el libro junto con otras obras de análisis literario.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 comparte con Erotismo y homosexualidad en la narrativa chilena el enfoque de no ficción. La obra de Francisco Martín Moreno aborda mitos históricos de México, mientras que Augusto Sarrocchi estudia el erotismo y la homosexualidad en la narrativa chilena. La diferencia principal está en el objeto de estudio: historia frente a análisis literario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3ce0a66c281ca524",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

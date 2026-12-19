@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que buscan la faceta romántica de Rebecca Yarros fuera de la serie Empíreo. Quien espere la fantasía de Empíreo o no lea romance contemporáneo encontrará aquí otra propuesta, marcada como 1 en el título.",
+      "texto": "Encaja con lectores adultos de romance que conocen a Rebecca Yarros por la serie Empíreo. Quien busque fantasía encontrará aquí la faceta romántica que anuncia el título, en 432 páginas.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 432 páginas forman un volumen manejable para leer y prestar. En Kindle se lee en el móvil o en lector electrónico sin ocupar espacio en la estantería.",
+      "texto": "En tapa blanda se lleva bien para leer fuera de casa. En Kindle, las 432 páginas quedan en el móvil para retomar la lectura en cualquier momento.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada comparte autora, Rebecca Yarros. Legacy. Donde todo comienza: La faceta más romántica de la autora de la serie Empíreo: 1 se presenta desde el romance, frente al volumen de la serie Empíreo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408310129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1185d41b483efd23",
+  "fuente_hash": "b221c7900d708c58",
   "origen": "meta-web"
 }

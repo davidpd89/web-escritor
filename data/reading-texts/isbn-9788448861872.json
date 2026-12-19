@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El cuento de Perico el Conejo de Beatrix Potter en castellano para lectura compartida en una sentada, con 32 páginas. No encaja con quien quiera una antología completa o una novela larga, porque es un cuento suelto incluido en clásicos.",
+      "texto": "Beatrix Potter centra el cuento en Perico el Conejo para infancia; no encaja con quien busca la recopilación completa o varias historias en un tomo. Sus 32 páginas se leen en una sesión breve.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la edición especial por el 120º aniversario publicada por Beascoa el 27 de octubre de 2022. Se presenta en tapa dura, en castellano, con 32 páginas dentro de Cuentos infantiles.",
+      "texto": "Beascoa publica esta edición especial por el 120º aniversario en tapa dura y con 32 páginas, dato que la distingue de otras presentaciones del cuento; Beatrix Potter es la autora indicada. Su fecha de publicación es 2022-10-27.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 32 páginas aguantan mejor el uso repetido y el regalo por el aniversario. Al ser el único formato listado para esta referencia, no hay alternativa en blanda o digital aquí.",
+      "texto": "Tapa dura es el formato disponible para sus 32 páginas y protege una edición especial de uso frecuente; no consta tapa blanda entre los formatos disponibles. Beatrix Potter queda en un cuento físico breve y coleccionable por su aniversario.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuento de Peter Conejo, de Beatrix Potter, comparte autora y conejo protagonista con nombre distinto en el título; Cuentos completos: Cuentos Completos (All Stories in One Volume) reúne muchas historias frente a este cuento suelto. Beatrix Potter se distingue aquí por la edición especial por el 120º aniversario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788448819101",
+        "isbn-9791388154362"
       ]
     }
   ],

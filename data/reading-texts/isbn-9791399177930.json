@@ -4,18 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno Bunik: 65 (Comba) de Celso Castro encaja con lectores de poesía que buscan textos breves, con 112 páginas en tapa blanda. No encaja con quien busca narrativa con trama o novela larga, porque la editorial lo incluye en poesía.",
+      "texto": "La poesía es el género de Cuaderno Bunik: 65, de Celso Castro, una obra de 112 páginas publicada por Editorial Comba. Su clasificación orienta la elección hacia lectores de poesía, especialmente adultos que buscan este género. No responde a quien busca una novela con una trama narrativa convencional.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, edición de Editorial Comba con 112 páginas. Ese formato conserva el cuaderno como objeto de lectura breve y de colección; no consta en esta ficha edición en tapa dura, Kindle o audiolibro.",
+      "texto": "Cuaderno Bunik: 65 se publica en tapa blanda y tiene 112 páginas. Esta combinación permite llevar el volumen en papel y consultarlo sin un lector electrónico. La edición de Editorial Comba ofrece así un libro físico de extensión contenida para leer o releer sus páginas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
@@ -23,11 +25,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El gran ensueño, de Celso Castro, comparte autoría con Cuaderno Bunik: 65 (Comba) y el trabajo en poesía, pero es un título distinto dentro del catálogo. 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el género poesía y en la brevedad, aunque cambia de autor y de propuesta.",
+      "texto": "El gran ensueño es la referencia más directa para comparar Cuaderno Bunik: 65, porque ambos títulos pertenecen a Celso Castro. También figura 100 poemas para matar el tiempo, de Manuel Vivanco, como alternativa vinculada expresamente a la poesía. La diferencia de autoría permite distinguir entre seguir leyendo a Celso Castro y acercarse a otro poeta.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788410234130",
@@ -37,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "429c2ef9b2633bcc",
-  "origen": "meta-web"
+  "fuente_hash": "58d0ee62bc25042e",
+  "origen": "copilot-web"
 }

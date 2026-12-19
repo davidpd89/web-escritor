@@ -1,38 +1,42 @@
 {
   "id": "isbn-9788414224168",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien prepara la oposición al Cuerpo de Profesores de Enseñanza Secundaria en Lengua Castellana y Literatura y necesita el volumen 2 del temario. No encaja con quien busca ensayo literario o lectura de divulgación general.",
+      "texto": "Encaja con lectores adultos que preparan el temario de Lengua Castellana y Literatura para enseñanza secundaria. Quien busque una lectura general encontrará aquí un manual de 564 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 2. MASTER-D con 564 páginas en tapa blanda y autoría de Francisco Alejo Fernández, Alberto del Campo Tejedor y Josefina Prado Aragonés entre otros",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "autores"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en tapa blanda, con 564 páginas de Editorial MAD. El formato en rústica permite subrayar, añadir pestañas y transportarlo junto a los otros volúmenes del temario.",
+      "texto": "Solo consta en tapa blanda, en la edición de Editorial MAD del temario de Lengua Castellana y Literatura identificado en el título como Volumen 2. Con 564 páginas es un volumen para estudiar en casa, marcar temas y volver a apartados concretos durante la preparación. Llevarlo a diario ocupa mucho en la mochila, y no consta opción en Kindle para consultarlo fuera de casa.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 3 en compartir materia y autoría. Se diferencia porque el título lo identifica como Volumen 2 frente a Volumen 3.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414212257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c130da12ec7dc2f",
+  "fuente_hash": "3fb071853287fe4c",
   "origen": "meta-web"
 }

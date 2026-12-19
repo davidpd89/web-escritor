@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la ciencia ficción histórica y en las posibilidades narrativas de modificar el curso del pasado. Su planteamiento alternativo se aleja de lo que busca quien prefiere una biografía documentada o una reconstrucción estrictamente factual de la historia.",
+      "texto": "Encaja con lectores de ciencia ficción interesados en una historia alternativa centrada en Franco y firmada por varios autores. Quien busque una novela de un solo autor o una trama ajena a ese planteamiento histórico encontrará un encaje menor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una recopilación de relatos de ciencia ficción que plantea una historia alternativa en torno a Franco. Pertenece a la ficción ucrónica, que explora posibilidades históricas distintas de los acontecimientos reales, y reúne textos de varios autores.",
+      "texto": "Propone una lectura de ciencia ficción construida desde el título como historia alternativa sobre Franco. La autoría colectiva, con nombres como Eduardo Vaquerizo Rodríguez y Javier Negrete, marca el carácter del volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 448 páginas en un volumen de cubiertas rígidas. Esta encuadernación protege el contenido durante las consultas repetidas y resulta apropiada para conservar la recopilación en una biblioteca personal o entregarla como regalo.",
+      "texto": "Está disponible en tapa dura, formato que protege mejor sus 448 páginas ante consultas y relecturas. Para leer fuera de casa conviene tener en cuenta ese volumen, porque no consta otra edición entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Coramante: 121, de Eduardo Vaquerizo Rodríguez, porque comparte autoría con uno de los firmantes. También se acerca a Sertorio, el elegido de la diosa blanca (NARRATIVA HISTÓRICA), de Javier Negrete, aunque ese título se presenta desde la narrativa histórica y este desde la ciencia ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788498891614",
+        "isbn-9788410643024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a88771d453d6307",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3f577eb229cb5d0e",
+  "origen": "meta-web"
 }

@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La muerte ajena (Hispánica), de Claudia Piñeiro, encaja con lectores de misterio y narrativa contemporánea interesados en conflictos vinculados al entorno familiar. Sus 384 páginas y su clasificación editorial la sitúan lejos de las lecturas breves de aventuras o de fantasía.",
+      "texto": "Encaja con quien lee misterio en novela de 384 páginas de Claudia Piñeiro. No encaja con quien busque lectura breve o infantil, por extensión y por género.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La muerte ajena (Hispánica) se publica en tapa blanda, con 384 páginas en castellano. El formato permite llevar una novela de esta extensión en papel sin añadir el peso de una cubierta rígida, tanto para leer en casa como durante los desplazamientos.",
+      "texto": "Solo consta en tapa blanda, en la edición de Alfaguara de 384 páginas, sin alternativa en pantalla entre los formatos disponibles. Es un volumen para leer en casa o llevar en bolsa, con sitio para marcar páginas y prestarlo después. Quien suela leer en el móvil tendrá que cargar el ejemplar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El canto invisible (Hispánica), de Claudia Piñeiro, por compartir autoría y colección en el título. Se diferencia en el asunto anunciado para aquel, duelo y amistad, frente al misterio de este.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387975753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ebffa3d50622c10",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5703a2643ec3b00f",
+  "origen": "meta-web"
 }

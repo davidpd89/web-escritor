@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en arte y diseño a través de la figura de José María Gil. No encaja con quien busca novela, ensayo político o manual práctico.",
+      "texto": "José María Gil: 10 (Islas de Memoria) se dirige a lectores interesados en las biografías vinculadas al ámbito artístico y cultural. Su enfoque biográfico lo distingue de los manuales de técnicas artísticas y de las novelas de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda dentro de la colección Islas de Memoria de Fundación César Manrique, con 168 páginas que permiten una lectura concentrada en una tarde. Ese formato facilita guardar la obra junto a otros títulos de arte y diseño y consultarla con comodidad.",
+      "texto": "La edición en tapa blanda de Fundación César Manrique reúne 168 páginas en castellano. Su extensión permite distribuir la lectura biográfica en varias sesiones, mientras que la cubierta flexible facilita el transporte y la consulta fuera de casa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por las trayectorias personales con Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad). Mientras este último sitúa su atención en el cine y la actividad académica, José María Gil: 10 (Islas de Memoria) aborda una figura vinculada al ámbito artístico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b0d2471664552fbe",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

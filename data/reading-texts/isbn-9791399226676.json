@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un volumen de historia de Federico Goded publicado por Art Literum. No encaja con quien espera otro género, porque la editorial lo incluye en historia y consta de 653 páginas en tapa blanda.",
+      "texto": "Encaja con lectores adultos de historia que busquen una obra extensa de Federico Goded y acepten dedicarle muchas sesiones. El título, El siglo de la libertad, anuncia un marco temporal amplio, no un episodio concreto. No encaja con quien quiera una síntesis breve, una novela histórica o una lectura de 653 páginas repartida en pocos días.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El siglo de la libertad reúne sus 653 páginas en un solo volumen de Art Literum. Es el único formato disponible en castellano, útil para tenerlo en estantería, subrayar y llevar de casa a la biblioteca.",
+      "texto": "Solo consta en tapa blanda, en la edición de Art Literum, y ese dato pesa con 653 páginas. El ejemplar será grueso para llevarlo a diario y el lomo sufrirá si se abre del todo o se transporta suelto. Resulta más práctico para leer en casa, apoyado en mesa, que para trayectos largos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "edicion",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo, centrado en una publicación, El siglo de la libertad abarca por su título un periodo amplio. Ambos se sitúan en la historia, pero con objetos de estudio distintos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

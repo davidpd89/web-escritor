@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen a Anabel Colazo y buscan historias cortas en castellano. No encaja con quien espera novela de texto largo, porque son 116 páginas en tapa blanda ilustrada.",
+      "texto": "Encaja con quien busca cómic y novela gráfica de Anabel Colazo en un volumen breve de 116 páginas, Encuentros cercanos (Anabel Colazo). También se incluye en misterio y thriller y en ciencia ficción, así que no es solo álbum infantil. No encaja con quien busca una novela larga solo en texto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 116 páginas de Encuentros cercanos (Anabel Colazo) se leen de una sentada y se prestan bien. Al figurar solo tapa blanda entre los formatos disponibles, no hay versión Kindle ni audiolibro para este título.",
+      "texto": "Solo consta en tapa blanda, con 116 páginas en edición de Ediciones la Cúpula. Es manejable para leer en papel de una sentada, llevarlo en una bolsa y prestarlo. No consta en Kindle, por lo que la lectura en móvil no está entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a El Cristal Imposible (La mansión en llamas), de Anabel Colazo, por compartir autora y estante de cómic y novela gráfica. Frente a No mires atrás (NOVELA GRAFICA), de Anabel Colazo, mantiene el dibujo de la autora pero cambia la historia y los personajes.",
+      "texto": "Se puede comparar con Espada (Anabel Colazo), de Anabel Colazo, por compartir autora y formato de novela gráfica. También guarda cercanía con Noche eterna. (NOVELA GRAFICA), de Anabel Colazo. Se diferencia porque este se titula Encuentros cercanos (Anabel Colazo) y tiene 116 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788494323270",
-        "isbn-9788410264816"
+        "isbn-9788410264786",
+        "isbn-9788418809170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cb2237b14a09903",
+  "fuente_hash": "79b61bfcabfd43b3",
   "origen": "meta-web"
 }

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788409813070",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viaje del alma: Una mirada amorosa a la vida después de la muerte se orienta a lectores interesados en el desarrollo personal y en las reflexiones sobre la existencia tras la muerte. Su planteamiento temático lo distingue de los manuales centrados en hábitos cotidianos, productividad o técnicas de organización.",
+      "texto": "Paqui Caballero aborda la vida después de la muerte desde una mirada amorosa, en el terreno de la religión y la espiritualidad. Quien busque una explicación científica o una novela debe esperar otro enfoque.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viaje del alma: Una mirada amorosa a la vida después de la muerte se publica en tapa blanda, con 258 páginas en castellano. El formato físico permite subrayar reflexiones y volver a fragmentos concretos, mientras que su extensión facilita repartir la lectura en distintas sesiones.",
+      "texto": "El viaje del alma, de Paqui Caballero, tiene 258 páginas y se vende en tapa blanda de Ediciones Integral Cuántica, sin alternativa digital. Para un tema como la vida después de la muerte, el papel permite detenerse, señalar pasajes y releerlos en otro momento con calma.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, también se mueve en un terreno religioso. El viaje del alma, de Paqui Caballero, se centra en la vida después de la muerte, mientras el título afín mira hacia la Iglesia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37fa67abe450c27d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "083ed44f3af3347a",
+  "origen": "meta-web"
 }

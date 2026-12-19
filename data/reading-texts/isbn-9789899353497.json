@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector que busca cómic y novela gráfica en castellano de Filipe Abranches, en edición breve. No encaja con quien busca novela sin imágenes, porque consta de 68 páginas en tapa dura y la editorial lo incluye en cómic y novela gráfica.",
+      "texto": "Encaja con lectores de cómic y novela gráfica que quieren una obra breve, de 68 páginas. Quien busque una novela solo en texto o una lectura extensa no encontrará ese formato aquí.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 68 páginas en tapa dura de Cartem Cómics. Ese formato protege el dibujo y aguanta la relectura.",
+      "texto": "En tapa dura, ¡Selva! se lee en papel con sus 68 páginas protegidas por una cubierta rígida, algo útil en un cómic breve que se hojea y se revisita por escenas. El formato favorece ver las páginas completas sin depender de una pantalla. Es el único formato disponible, sin alternativa en tapa blanda ni digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 1984 (novela gráfica): Basado en la obra de George Orwell comparte la lectura en viñetas. Se diferencia en la autoría y el punto de partida, porque aquel título se anuncia como basado en otra obra y este lleva la firma de Filipe Abranches.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],

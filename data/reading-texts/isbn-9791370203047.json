@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia y poder y política interesados en AZAÑA Y ALCALÁ-ZAMORA, DOS HOMBRES Y UNA REPUBLICA. No encaja con quien busca novela o lectura ligera, porque plantea Anatomía de un desencuentro.",
+      "texto": "Resulta apropiada para lectores adultos atraídos por la historia política y las dinámicas sociales vinculadas a este periodo. No encaja con quienes prefieren relatos de ficción, síntesis de bolsillo o temas ajenos al poder y la política.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el desencuentro entre dos hombres y una república, Azaña y Alcalá-Zamora, como anatomía política. Lo hace desde historia y poder y política, dentro de Historia de las dinámicas sociales, culturales y políticas.",
+      "texto": "Analiza el desencuentro entre Azaña y Alcalá-Zamora a partir de sus dimensiones sociales, culturales y políticas. Javier Arjona García-Borreguero sitúa el estudio en la intersección entre historia y poder político.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, edición de Almuzarauniversidad con 232 páginas en castellano publicada el 2026-04-07. Ese volumen resulta manejable para lectura de estudio con notas al margen sobre AZAÑA Y ALCALÁ-ZAMORA, DOS HOMBRES Y UNA REPUBLICA. El formato facilita subrayar la Anatomía de un desencuentro dentro de historia y poder y política.",
+      "texto": "En tapa blanda, sus 232 páginas permiten una lectura manejable en casa o en desplazamientos sin el peso de un volumen mayor. No dispone de edición en tapa dura ni de versiones electrónicas o en audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en firma con Entre el Big Bang y Dios: 73, de Javier Arjona García-Borreguero, pero se aparta de su eje temático para centrarse en un conflicto político e histórico. A diferencia de Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, enfoca el choque entre dos figuras republicanas.",
+      "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387731991",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8a22c26e8befedf0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

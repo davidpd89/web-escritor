@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la vida de Yves Saint-Laurent y en la historia de la moda desde la divulgación. No encaja con quien busque una novela o un manual técnico, porque la editorial lo sitúa entre biografías y memorias, ensayo e historia.",
+      "texto": "Encaja con lectores adultos que quieren acercarse a Yves Saint-Laurent en un libro breve de divulgación, de 128 páginas y firmado por Varios autores. Permite una primera aproximación en ratos cortos y hojearlo como ejemplar de consulta. No encaja con quien busca una biografía extensa, una novela o un estudio técnico detallado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 128 páginas forman un volumen compacto que se consulta y se regala con facilidad. En Kindle, ese mismo contenido se lleva en el móvil para leerlo en trayectos cortos.",
+      "texto": "En tapa dura funciona como ejemplar de consulta y regalo, con 128 páginas. En Kindle se lleva en el móvil o lector sin cargar el volumen.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Chanel (Divulgación) comparte la colección de divulgación y el enfoque en una figura de la moda, como Yves Saint-Laurent (Divulgación). La diferencia está en la persona retratada: cada volumen se centra en un creador distinto.",
+      "texto": "Se compara con Chanel (Divulgación) porque ambos son libros breves de divulgación firmados por Varios autores y centrados en un nombre propio. Se diferencian en la figura que encabeza cada título, Yves Saint-Laurent frente a la del libro afín. Para elegir, manda el interés por una u otra trayectoria y el uso como consulta o regalo.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410989672"
@@ -35,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9b5d48570b8e9f1",
+  "fuente_hash": "307e7110db5ea85a",
   "origen": "meta-web"
 }

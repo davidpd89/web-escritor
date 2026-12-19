@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Musashi: 0 (La otra h) encaja con lectores de cómic y novela gráfica que buscan biografías y memorias en viñetas, en edición de La Otra H de 176 páginas. No encaja con quien quiere novela solo en texto o ensayo histórico sin imágenes, porque la obra es tapa blanda y se incluye en cómic y novela gráfica.",
+      "texto": "Encaja con lectores adultos interesados en biografías contadas en cómic y en relatos de aventuras. No encaja con quien busca una biografía solo en texto, porque aquí la narración es gráfica.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 176 páginas de La Otra H que permiten ver el dibujo a buen tamaño y conservarlo en estantería. Es un formato pensado para lectura visual seguida, no para Kindle o audio.",
+      "texto": "La única opción es la tapa blanda de La Otra H, con 176 páginas de cómic biográfico y de aventuras. Al ser flexible, se abre mejor que un tomo rígido para seguir las viñetas sin forzar el lomo y cabe en una mochila para leer fuera de casa. A cambio, la cubierta se marca antes si se lleva suelta entre otros libros, así que conviene guardarla en una funda o en un compartimento separado.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almudena. Una biografía: Una biografía / A Biography también presenta una vida en formato gráfico. Musashi: 0 se diferencia por centrarse en la figura que da título al libro y por su componente de aventuras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426426536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc557ff37d98dc86",
+  "fuente_hash": "70ff2a3afd1a4280",
   "origen": "meta-web"
 }

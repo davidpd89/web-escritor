@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manuscrito de las montañas se dirige a lectores que buscan ficción de carácter histórico y prefieren una novela de cierta extensión. Sus 378 páginas requieren una dedicación mayor que la de una lectura breve y responden a un interés distinto del que suscitan los manuales de historia.",
+      "texto": "Encaja con lectores habituales de novela histórica que buscan una obra de cierta extensión para repartir en varias sesiones. Sus 378 páginas se alejan de lo que busca quien prefiere relatos históricos breves o ensayos centrados en la exposición de acontecimientos reales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 378 páginas de esta edición en tapa blanda permiten distribuir la lectura en varias sesiones sin recurrir a una encuadernación rígida. El ejemplar de Avant Editorial está escrito en castellano y puede transportarse para continuar la novela fuera de casa.",
+      "texto": "La edición en tapa blanda de Avant Editorial contiene 378 páginas en castellano. Su encuadernación resulta práctica para alternar la lectura en casa con los desplazamientos, especialmente si se prefiere un ejemplar físico frente a la lectura en pantalla.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El manuscrito de las montañas comparte el interés por la ficción histórica con 1898-El padre ausente, de Alfonso De Sas. También admite comparación con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo), de Xavier Dorison y Thimothee Montaigne, que se diferencia por presentar su historia mediante el lenguaje del cómic.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971",
+        "isbn-9791387643850"
       ]
     }
   ],

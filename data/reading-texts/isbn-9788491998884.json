@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia sobre España entre 1939 y 1975 a partir de historias enterradas, con el enfoque de Alfredo González Ruibal. Quien no quiera lectura de 384 páginas centrada en ruinas y memoria franquista encontrará poco ajuste.",
+      "texto": "Está orientado a lectores interesados en recuperar historias del franquismo y profundizar en el conocimiento de aquella etapa histórica. Su marco cronológico, comprendido entre 1939 y 1975, lo distingue de las obras que ofrecen una panorámica de toda la historia de España o recurren a la ficción histórica.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El núcleo temático es la España franquista y la recuperación de historias vinculadas a ese periodo. El marco temporal abarca desde 1939 hasta 1975, con una atención centrada en episodios del pasado que el propio título presenta como enterrados.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece una edición física de 384 páginas, apropiada para quienes acostumbran a subrayar o incorporar anotaciones durante la lectura histórica. La versión Kindle permite ajustar el tamaño de letra, buscar términos dentro del texto y consultar la obra desde dispositivos compatibles sin transportar el volumen impreso.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda el intervalo 1939-1975 a partir de País en ruinas: Historias enterradas de la España franquista (1939-1975) (Tiempo de Historia), centrado en historias enterradas y en ruinas materiales. Lo hace desde historia, en la línea de Tiempo de Historia de Editorial Crítica, con 384 páginas de desarrollo, no desde ficción.",
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 100 años de Pulgarcito: La revista donde empezó todo por el interés de ambas obras en recuperar aspectos del pasado. El libro de Alfredo González Ruibal se ocupa de las historias enterradas del franquismo, mientras que el de Antoni Guiral centra su atención en la trayectoria de una revista.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas permiten lectura seguida y transporte sin volumen excesivo. En Kindle, las mismas 384 páginas se llevan en el móvil y permiten buscar nombres y lugares.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f05a65fc81a5ec1",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

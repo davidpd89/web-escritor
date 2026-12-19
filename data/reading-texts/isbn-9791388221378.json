@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue filosofía y ensayo en castellano y busca una lectura breve de 192 páginas de José Manuel García. No encaja con quien busca novela o manual técnico, porque El libro de oro de séneca -XS se incluye en filosofía y ensayo.",
+      "texto": "Está dirigido a lectores interesados en la filosofía clásica y en el pensamiento del filósofo que da nombre al volumen. Su planteamiento ensayístico responde a quienes buscan una lectura de reflexión filosófica, antes que una narración de ficción o un manual de formación profesional.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El libro de oro de séneca -XS ofrece 192 páginas en castellano, cómodo para llevar y anotar. Al figurar como único formato entre los disponibles, sirve tanto para lectura diaria como para regalo.",
+      "texto": "El volumen de José Manuel García se presenta en tapa blanda, con 192 páginas en castellano. La encuadernación flexible y su extensión permiten llevarlo fuera de casa, distribuir la lectura en sesiones breves y recuperar posteriormente los pasajes que susciten mayor interés filosófico.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la reflexión filosófica con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio, de Frédéric Lenoir. Este último aborda la sabiduría aplicada a la incertidumbre cotidiana, mientras que José Manuel García centra su obra en una figura del pensamiento clásico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dc26b86e49b4a48",
-  "origen": "meta-web"
+  "fuente_hash": "57ac81bf1c09d860",
+  "origen": "chatgpt-web"
 }

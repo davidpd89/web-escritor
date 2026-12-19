@@ -1,27 +1,41 @@
 {
   "id": "isbn-9781021295330",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de la meteorología, las sequías y los problemas ambientales de Murcia y Almería. Su atención a las causas físicas y a las medidas de mitigación encaja menos con quien busca una descripción turística de ambas provincias o una narración de acontecimientos históricos.",
+      "texto": "Encaja con quien busca una memoria de Manuel Rico Y Sinobas sobre las causas meteorológicas-físicas de las constantes sequías de Murcia y Almería. También interesa a quien quiera ver qué medios se señalaban para atenuar sus efectos. No encaja con quien busca una previsión del tiempo, datos climáticos actuales o soluciones de hoy para la sequía.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 420 páginas dedicadas al estudio de las sequías en Murcia y Almería, con espacio para consultar tanto las causas examinadas como las medidas propuestas. El formato impreso permite marcar apartados y volver a las explicaciones meteorológicas durante una lectura de investigación.",
+      "texto": "La edición de Legare Street Press es en tapa blanda, con 420 páginas en castellano. Conviene leerla por partes y marcar dónde se tratan las causas y dónde los medios para atenuar los efectos. No consta en Kindle, así que la consulta queda ligada al volumen en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, esta memoria de Manuel Rico Y Sinobas estudia sequías. Ambos son textos de formación, pero uno mira al clima y el otro a la empresa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8f4193ee6d91120",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f8ab4f9ba3d3e6e",
+  "origen": "meta-web"
 }

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa clásica de misterio y en las novelas que forman parte de una serie detectivesca. Su adscripción al misterio clásico responde a una preferencia literaria diferente de la búsqueda exclusiva de thrillers contemporáneos.",
+      "texto": "Un club como escenario y Lord Peter Wimsey como eje sitúan este caso de Dorothy L. Sayers entre los misterios de serie para adultos. Quien busque fantasía o una historia autoconclusiva sin personaje recurrente encontrará aquí otro planteamiento.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 328 páginas y permite disponer de un ejemplar físico para leer en casa o transportar. Kindle ofrece una alternativa para quienes prefieren ajustar la presentación del texto y llevar varias novelas de la serie en un mismo dispositivo.",
+      "texto": "328 páginas se leen con comodidad en la tapa blanda de Lumen si se quiere el ejemplar físico para la colección. Kindle evita el peso en desplazamientos y permite llevar otros títulos de la serie en el mismo dispositivo.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los secretos de Oxford (Serie Lord Peter Wimsey): Ediciones icónicas es el afín más directo porque repite a Dorothy L. Sayers y a Lord Peter Wimsey. Frente a El misterio del Bellona Club (Serie Lord Peter Wimsey) (Narrativa), cambia el lugar nombrado en el título y la edición.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491057956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74821a3a247e1efe",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

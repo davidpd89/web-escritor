@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las historias románticas que incorporan elementos fantásticos y se desarrollan mediante narrativa gráfica. Se aleja de las preferencias de quienes buscan romances realistas o novelas de fantasía sin componente sentimental.",
+      "texto": "Mermaid prince 01 se orienta a lectores de cómic que buscan fantasía con elementos románticos. Su clasificación combina romance y romantasy, mientras que el título introduce una referencia a una figura fantástica marina. No corresponde a quien prefiere narrativa realista sin componentes sobrenaturales ni a quien busca exclusivamente una novela en prosa.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda y formato Bunko contiene 210 páginas. Su encuadernación facilita llevar el cómic fuera de casa, mientras que su extensión permite distribuir la lectura entre varias sesiones sin depender de un dispositivo electrónico.",
+      "texto": "Mermaid prince 01 está disponible en tapa blanda, en una edición bunko de 210 páginas. Es un volumen físico en castellano publicado por Panini Comics. La encuadernación flexible permite transportarlo y leerlo sin el peso añadido de unas cubiertas rígidas, mientras que su extensión facilita calcular el tiempo dedicado a cada volumen.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Castillos en el mar, volumen 2, de Wendy Martin, es una referencia afín por la presencia del mar en el título. Mermaid prince 01, de Tanaka Ogerutsu, incorpora además una figura fantástica y se clasifica dentro del romance y la fantasía. La diferencia identificable está en la numeración de los títulos: uno se presenta como volumen 2 y el otro se identifica como 01.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388034633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4213e7e78e21f49a",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

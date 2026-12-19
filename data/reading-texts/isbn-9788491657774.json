@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender la liturgia vivida en comunidad desde la colección Celebrar y sigue a Rodolf Puigdollers i Noblom. No encaja con quien busca un estudio histórico extenso o un libro de oraciones.",
+      "texto": "Encaja con lectores interesados en vivir la liturgia desde la experiencia de Iglesia, en solo 64 páginas. Quien busque una novela o un tratado extenso encontrará una lectura breve y temática.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda entre los formatos disponibles, con 64 páginas de Vivir como Iglesia: vivir la liturgia: 116 (Celebrar). Esa extensión corta del Centre de Pastoral Litúrgica facilita la lectura de una sentada y el transporte en bolso.",
+      "texto": "En tapa blanda, Vivir como Iglesia: vivir la liturgia se lee de una sentada o en dos ratos, con solo 64 páginas fáciles de llevar encima. El formato flexible encaja para lectura personal y para repartir o prestar sin un volumen pesado. Es el único formato disponible, sin tapa dura ni versión digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 2050: Perspectivas para la Iglesia comparte el interés por la Iglesia como tema central. Se diferencia en la escala, aquí vivir la liturgia en 64 páginas frente a una mirada de perspectivas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],

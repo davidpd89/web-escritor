@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía romántica con guerras entre seres fae, alianzas inciertas y conflictos sentimentales. Se aleja de las historias románticas ligeras en las que la relación amorosa apenas depende de amenazas externas.",
+      "texto": "Se dirige a lectores juveniles interesados en la fantasía romántica, las alianzas entre personajes y los conflictos del mundo fae. Encaja menos con quienes buscan una historia sentimental ajena a enfrentamientos bélicos o amenazas de traición.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,23 +12,37 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de fantasía romántica en la que la supervivencia y la confianza entre los protagonistas tienen un peso similar. La necesidad de conseguir aliados introduce conflictos de lealtad, mientras que las experiencias pasadas de Emelin y Creon condicionan su relación.",
+      "texto": "Blanco de niebla y locura combina fantasía bélica y romance mediante un conflicto que exige cooperación entre sus protagonistas. La búsqueda de aliados introduce problemas de confianza, mientras que las experiencias pasadas de Emelin y Creon condicionan su relación.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 736 páginas en un volumen pensado para conservar en la biblioteca personal. Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra sin cargar con un libro de semejante extensión.",
+      "texto": "La edición en tapa dura reúne 736 páginas en un volumen físico destinado a conservarse en la biblioteca personal. Kindle permite leer una novela de esta extensión durante desplazamientos sin cargar con el peso del ejemplar.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al oeste de la maldad (DARK ROMANCE), de Nikki St. Crowe, ofrece otro punto de comparación desde el interés por las relaciones sentimentales. Frente a la orientación romántica oscura que anuncia ese título, Blanco de niebla y locura incorpora una guerra fae y la búsqueda de alianzas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47deda5741e15163",
+  "fuente_hash": "f344b673f536a9cc",
   "origen": "chatgpt-web"
 }

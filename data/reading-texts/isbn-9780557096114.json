@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9780557096114",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue Laberinto, de Juan Antonio Sonera Méndez, y busca una lectura breve de narrativa contemporánea en castellano. No encaja con quien quiere poesía extensa o manual práctico, porque son 104 páginas de ficción en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, con 104 páginas en formato tapa blanda. Ese formato aligera el transporte y la lectura en una sentada, sin la rigidez de la tapa dura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en autoría y brevedad con Evolución, de Juan Antonio Sonera Méndez, ambos firmados por Juan Antonio Sonera Méndez y editados en tapa blanda. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que suma dos autoras y otra voz narrativa, Laberinto mantiene una sola firma y un recuento de páginas más corto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9780557081110",
+        "isbn-9791399148749"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "27f55aa147e9315f",
+  "origen": "meta-web"
+}

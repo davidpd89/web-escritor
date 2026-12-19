@@ -1,29 +1,41 @@
 {
   "id": "isbn-9781021248039",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la devoción a los ángeles y en textos religiosos sobre su papel protector y espiritual. Su tratamiento de los siete príncipes de los ángeles y de las prácticas devocionales lo separa de una historia general de las religiones o de una narración de ficción fantástica.",
+      "texto": "Encaja con lectores interesados en los siete principes de los angeles y en la práctica de su devoción, según el título de Andres Serrano ((S I )). No encaja con quien busca una lectura breve, porque son 622 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 622 páginas en castellano, una extensión considerable para una lectura continuada o para consultar distintos pasajes devocionales. Legare Street Press la presenta como un único volumen físico, que permite conservar y revisar el texto en papel.",
+      "texto": "Está en tapa blanda, con 622 páginas sobre los siete principes de los angeles y la práctica de su devoción, de Andres Serrano ((S I )). Es un tomo para casa, para consultar por partes y dedicar sesiones separadas a cada bloque del texto. Quien lo quiera llevar a diario o leerlo en trayectos tendrá que asumir un volumen extenso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 2050: Perspectivas para la Iglesia por compartir terreno religioso. Se diferencia porque este se centra en los angeles y su devoción, no en perspectivas para la Iglesia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0a3db4fac23c775",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5168b8ef5e174064",
+  "origen": "meta-web"
 }

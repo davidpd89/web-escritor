@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee teatro clásico y quiere leer Hamlet de William Shakespeare en castellano en libro de bolsillo. Quien no lee teatro puede notar que el texto está escrito para la escena y no como una novela.",
+      "texto": "Encaja con quien quiere leer Hamlet, de William Shakespeare, en una edición de 160 páginas. No encaja con quien busca prosa narrativa o una obra breve para niños, porque es un texto teatral clásico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "edicion",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 160 páginas se llevan con facilidad y se consultan sin aparato. En Kindle, el mismo texto se lee en el móvil o en el lector sin cargar con el ejemplar físico.",
+      "texto": "En tapa blanda se lee como libro de bolsillo de 160 páginas, cómodo para llevar y anotar. En Kindle se lleva en el móvil o en un lector y ocupa menos espacio en viajes.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El sueño de una noche de verano, también de William Shakespeare, por compartir autoría. Se diferencia por la pieza elegida: este volumen es Hamlet y el otro se titula El sueño de una noche de verano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467080117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c3db7d4903beee7",
+  "fuente_hash": "722dac2d5f32d8f8",
   "origen": "meta-web"
 }

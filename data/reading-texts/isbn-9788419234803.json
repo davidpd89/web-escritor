@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca unas memorias en primera persona sobre vida, música y The Dream Syndicate, con atención al oficio del músico. No encaja con quien espera una novela o un manual, porque el libro se mueve en Biografías y memorias y Arte y diseño.",
+      "texto": "La trayectoria musical y los recuerdos personales de Steve Wynn son el centro de No lo diría si no fuese cierto: Memorias de mi vida, mi música y The Dream Syndicate (BIHOTZA). Sus 368 páginas se orientan a lectores adultos interesados en memorias de músicos y experiencias vinculadas a la creación artística, más que a quienes buscan una novela de ficción o una guía práctica de música.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 368 páginas aguantan la relectura, el subrayado y el uso en estantería sin que el lomo sufra. Al ser el único formato, es la opción tanto para lectura en casa como para regalo.",
+      "texto": "Las 368 páginas de No lo diría si no fuese cierto: Memorias de mi vida, mi música y The Dream Syndicate (BIHOTZA) se presentan en tapa dura. Esta encuadernación permite conservar el volumen en una biblioteca personal y utilizarlo como regalo físico. La edición de Liburuak está publicada en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción) comparte con las memorias de Steve Wynn el interés por las experiencias personales vinculadas a la música. La diferencia está en el enfoque: Fernando Navarro trata la historia de cuatro amigos, mientras que Steve Wynn presenta su propia vida, su música y The Dream Syndicate.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c0fd0c4c906c18ca",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

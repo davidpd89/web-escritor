@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica breve de Andrés Amorós y Arturo Pérez-Reverte, de 256 páginas. La editorial lo incluye en novela juvenil, así que no encaja si se busca ensayo taurino o poesía solo de uno de los autores.",
+      "texto": "Encaja con quien busca novela histórica con humor en 256 páginas, en edición vinculada a Andrés Amorós y Arturo Pérez-Reverte. No encaja con quien quiere un ensayo histórico sin ficción.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
         "categorias"
@@ -14,17 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 256 páginas de Castalia Ediciones. Esa edición didáctica pesa poco y cabe en mochila, útil para clase o lectura en transporte.",
+      "texto": "Solo aparece en tapa blanda, ligera para leer y estudiar un volumen de 256 páginas de novela histórica con humor. Se lleva mejor a clase que una edición rígida del mismo grosor y admite subrayados de estudio. Sin versión digital, la lectura en trayectos exige cargar el libro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte, por autoría y ficción histórica. Este suma a Andrés Amorós en la edición, así que su presentación no es solo de novela suelta.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490626603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caa0c81a06786186",
+  "fuente_hash": "a50992601a802753",
   "origen": "meta-web"
 }

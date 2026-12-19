@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del humor y del cómic y novela gráfica de Francisco Ibáñez con edificios sin fachada y gags por apartamentos. No encaja con quien busca novela juvenil de texto corrido, porque 7 Rebolling street recopila páginas de tira en 192 páginas de Bruguera.",
+      "texto": "Conecta con público infantil y familiar aficionado al humor gráfico y a las historias de edificio sin fachada. Quienes busquen prosa extensa o un drama realista no encontrarán aquí su registro.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura sus 192 páginas aguantan mejor la relectura y el regalo como Súper Humor; en Kindle se lleva entero en el móvil para consulta rápida de las tiras. Ambas versiones recogen todas las páginas creadas para 7, Rebolling Street por Francisco Ibáñez.",
+      "texto": "La tapa dura de 192 páginas resiste mejor el paso por varias manos y el uso como regalo de colección. La opción Kindle permite llevar las páginas en pantalla cuando se prioriza el espacio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y humor con Mi primer 13, Rue del Percebe: ¡Con más de 60 historietas para partirse de risa!, de Francisco Ibáñez, y con Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166), de Francisco Ibáñez. Se separa de 7 Rebolling street (Súper Humor Mortadelo 48), de Francisco Ibáñez, en el planteamiento espacial de dos páginas con más estancias o en el foco en los agentes.",
+      "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431776",
+        "isbn-9788402431998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0312e1357f00525d",
-  "origen": "meta-web"
+  "fuente_hash": "3adfa8fec4bb19dc",
+  "origen": "gemini-web"
 }

@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de lectores que disfrutan de las biografías y las memorias contadas mediante recursos gráficos. Su combinación de narrativa visual y contenido biográfico se aleja tanto de la lectura exclusivamente textual como de los cómics centrados únicamente en aventuras ficticias.",
+      "texto": "Encaja con lectores adultos de Ximena Maier que buscan cómic y memorias en un mismo tomo de 232 páginas. Una casa portuguesa se presenta desde el título como un espacio concreto, así que conviene a quien acepta un relato personal y gráfico antes que una trama de ficción cerrada. No encaja con quien quiere novela en prosa, sin dibujo ni componente autobiográfico.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 232 páginas de narrativa gráfica en castellano. La encuadernación rígida favorece la conservación del volumen y su consulta repetida, especialmente cuando el lector desea detenerse en las imágenes o regresar a páginas anteriores.",
+      "texto": "Solo consta en tapa dura de Lumen, con 232 páginas, sin Kindle entre los formatos disponibles. Es una edición para leer en casa, releer y conservar en estantería junto a Cuaderno del Prado si ya se tiene. Quien prefiera leer en el móvil o viajar ligero tendrá que asumir el tomo impreso.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuaderno del Prado (Lumen Gráfica) comparte con Una casa portuguesa (Lumen Gráfica) la autoría de Ximena Maier y la pertenencia a la misma colección gráfica, aunque sus títulos apuntan a espacios diferentes. Almudena. Una biografía: Una biografía / A Biography (Lumen Gráfica) comparte el componente biográfico, pero corresponde a otras autoras.",
+      "texto": "Se compara con Cuaderno del Prado, también de Ximena Maier. Comparten autoría y formato gráfico, pero Una casa portuguesa pone el foco en una casa portuguesa y el otro en el Prado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426432933",
-        "isbn-9788426426536"
+        "isbn-9788426432933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "157064d09dbba8a8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "551047c3a108adae",
+  "origen": "meta-web"
 }

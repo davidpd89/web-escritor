@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de derecho de la biotecnología, de Luis Sarrato Martínez, está dirigido a lectores que estudian o trabajan con cuestiones jurídicas relacionadas con la actividad biotecnológica. Su contenido aborda garantías, riesgos, responsabilidades y protección del conocimiento, por lo que no corresponde a una lectura general de divulgación científica ni a una introducción recreativa a la biotecnología.",
+      "texto": "Está dirigido a lectores que necesitan estudiar las implicaciones jurídicas de la biotecnología, especialmente sus garantías, riesgos y responsabilidades. Su enfoque sistemático encaja con la formación y la consulta especializada en derecho. No está orientado a quien busca una introducción científica a las técnicas biotecnológicas sin abordar su regulación.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Manual de derecho de la biotecnología propone un estudio jurídico organizado de la actividad biotecnológica. Luis Sarrato Martínez aborda las garantías aplicables, los riesgos, las responsabilidades y los instrumentos de protección del conocimiento. El contenido se centra en comprender el marco legal de este sector, no en explicar procedimientos científicos o experimentales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,45 +23,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 384 páginas en una encuadernación resistente, adecuada para una obra de consulta que puede utilizarse de forma recurrente. Kindle ofrece una alternativa digital para consultar el manual desde distintos dispositivos y evitar transportar el volumen físico.",
+      "texto": "La tapa dura permite conservar las 384 páginas de Manual de derecho de la biotecnología como volumen físico de consulta. La edición Kindle ofrece el mismo título en formato digital, accesible desde dispositivos compatibles para estudiar sin transportar el libro. La elección depende de si se prefiere consultar el manual en papel o llevarlo en formato electrónico.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "titulo",
-        "sinopsis_editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acoso en el trabajo: Guía práctica para trabajadores, mandos y empresas: reconocerlo, prevenirlo y actuar. Laboral, sexual, por razón de sexo y LGTBI. Con 50 casos y sentencias, test y protocolos, de José Luis Efraín Zeballos, comparte con Manual de derecho de la biotecnología el enfoque jurídico aplicado a cuestiones concretas. Se diferencian por su materia: uno aborda el acoso en el ámbito laboral y el otro las garantías, responsabilidades y protección del conocimiento en biotecnología.",
+      "texto": "Actas de derecho industrial y derecho de autor comparte con Manual de derecho de la biotecnología el interés por las cuestiones jurídicas vinculadas al conocimiento. La diferencia es el alcance: Luis Sarrato Martínez examina la actividad biotecnológica, sus riesgos y responsabilidades, mientras que el título de Anxo Tato Plaza y Julio Costas Comesaña se centra en derecho industrial y de autor. Son enfoques jurídicos distintos sobre materias relacionadas.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399320732"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Manual de derecho de la biotecnología, de Luis Sarrato Martínez, es una obra de consulta jurídica especializada en la actividad biotecnológica. Su contenido relaciona esta actividad con las garantías y responsabilidades que la acompañan, además de examinar los riesgos y la protección del conocimiento desde una perspectiva sistemática.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "isbn-9791388286506"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: módulo no permitido"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "6fdae7d5f2652639",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica ambientada en Menorca en 1558; Hasta la Muerte: Usque ad mortem, Menorca 1558, de Sr. Josep Bosch, consta de 232 páginas y lo edita Voyage Of Discovery. No encaja con quien evita relatos bélicos situados en esa fecha, porque el título sitúa la acción en 1558.",
+      "texto": "Hasta la Muerte: Usque ad mortem, Menorca 1558 encaja con lectores interesados en novelas históricas vinculadas a lugares y fechas concretos. Su título sitúa la referencia en Menorca y 1558, mientras que la edición cuenta con 232 páginas. No responde a la búsqueda de una obra presentada como fantasía o ciencia ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 232 páginas de Hasta la Muerte: Usque ad mortem, Menorca 1558 se manejan bien para lectura seguida; edición de Voyage Of Discovery. En Kindle se transporta sin peso y permite buscar nombres y fechas de 1558.",
+      "texto": "Hasta la Muerte: Usque ad mortem, Menorca 1558 puede leerse en tapa blanda o Kindle. La edición en papel de Voyage Of Discovery tiene 232 páginas y permite conservar un ejemplar físico; Kindle facilita transportar la lectura en un dispositivo compatible. La tapa blanda evita depender de una pantalla, mientras que la edición digital prescinde del volumen físico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta la Muerte: Usque ad mortem, Menorca 1558 puede compararse con 1898-El padre ausente, de Alfonso De Sas. Ambos títulos incorporan una referencia histórica mediante una fecha, aunque el primero identifica expresamente Menorca y 1558. También se diferencian por la autoría: Sr. Josep Bosch firma el primero y Alfonso De Sas el segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "737fdd1c277d0eeb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

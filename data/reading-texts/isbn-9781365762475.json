@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en historia y en la relación entre Venezuela y Gran Bretaña. No encaja con quien busca ficción o lectura ligera de pocas páginas.",
+      "texto": "Encaja con quien estudia la relación entre Venezuela y Gran Bretaña en perspectiva histórica, en un trabajo de María Verónica Valarino de Abreu. Con 264 páginas, pide lectura atenta y no funciona como resumen rápido para salir del paso. Quien busque historia general o una introducción muy breve encontrará un foco bilateral concreto desde el título.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 264 páginas. Ese formato de Lulu.com, publicado el 2017-02-16, resulta práctico para subrayar y llevar en mochila.",
+      "texto": "La opción disponible es tapa blanda de Lulu.com, con 264 páginas en castellano. Permite subrayar, poner notas y consultar Venezuela y Gran Bretaña en Perspectiva Histórica sobre la mesa sin el peso de una edición rígida. Para llevarlo a clase es razonable, aunque su grosor ya no es el de un cuadernillo ligero.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos), de Pablo Javier Davoli, por el interés histórico y político. Venezuela y Gran Bretaña en Perspectiva Histórica acota dos países en su título, frente a un foco puesto en Washington.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388375002"
       ]
     }
   ],

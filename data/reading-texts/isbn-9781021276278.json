@@ -1,27 +1,41 @@
 {
   "id": "isbn-9781021276278",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores adultos que investigan la economía pesquera, la explotación de recursos y la historia de las actividades industriales. Su enfoque sectorial resulta menos adecuado para quien busca una explicación general de la economía o una narración de aventuras marítimas.",
+      "texto": "Encaja con lectores interesados en estudios económicos, industriales y cientificos sobre pesquerias y consumo de sus productos. No encaja con quien busca economía general sin entrar en explotación pesquera ni en una factoria.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 240 páginas dedicadas al estudio económico e industrial de las pesquerías. Este soporte permite consultar físicamente los distintos asuntos del trabajo y volver a los apartados sobre explotación, consumo y establecimiento de una factoría.",
+      "texto": "Está en tapa blanda, con 240 páginas de estudios económicos, industriales y cientificos sobre pesquerias de Ramon de Silva Ferro. Permite leer por partes el análisis de explotación, riqueza y consumo, y volver a los datos cuando se compara con el proyecto de factoria. Para llevarlo a una reunión o consultarlo fuera de casa, su extensión sigue siendo manejable.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital porque ambos se relacionan con economía y empresa. Se diferencia porque este estudia pesquerias y aquel gestión del talento.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "068cf796bab11263",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2d221acf8609bd29",
+  "origen": "meta-web"
 }

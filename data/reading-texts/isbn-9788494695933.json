@@ -3,26 +3,36 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 242 páginas y publicación de 2017-11-01. Ese soporte facilita el subrayado y el transporte, sin que aparezcan otras ediciones.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de poesía que buscan un volumen amplio, de 242 páginas. Quien prefiera narrativa o un poemario muy breve encontrará aquí otra propuesta.",
       "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tripas, de Alberte Momán Noval, solo consta en tapa blanda, sin opción en Kindle entre los formatos disponibles. Con 242 páginas es un poemario impreso de cierto grosor, flexible para llevar y abrir por cualquier página en casa o fuera. Encaja peor para quien lee poesía en el móvil o busca una edición en tapa dura para regalar y conservar.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Las que duermen sobre la paja, de Alberte Momán Noval, comparte autor y editorial, con continuidad en poesía. Frente a Bondage, de Alberte Momán Noval, ambos son del mismo autor, pero Tripas suma 242 páginas y otro título dentro de su producción poética.",
+      "texto": "Se compara con Las que duermen sobre la paja porque ambos títulos son de Alberte Momán Noval, así que sirve para seguir con el mismo autor. Se diferencia porque este volumen es Tripas, se presenta como poesía y tiene 242 páginas, una extensión amplia para un poemario. Quien ya conozca al autor por el otro título encontrará aquí otra obra suya, no una continuación señalada en el título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781326569884",
-        "isbn-9781326920104"
+        "isbn-9781326569884"
       ]
     }
   ],

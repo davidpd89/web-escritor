@@ -1,40 +1,40 @@
 {
   "id": "isbn-9791254990865",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que quieren aprender a manejar ChatGPT y aprovecharlo en actividades cotidianas, académicas o laborales. Su orientación práctica y gradual encaja con quienes están familiarizándose con la herramienta, frente a quienes buscan una formación especializada en el desarrollo técnico de modelos de inteligencia artificial.",
+      "texto": "Uso personal, educativo y profesional de ChatGPT: ese triple destino anuncia Bonaventura Di Bello en el subtítulo. Quien ya domine la herramienta o busque teoría de la IA encontrará un enfoque práctico y progresivo, no un tratado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 240 páginas y permite consultar el manual mientras se utiliza ChatGPT en un ordenador o dispositivo móvil. El formato impreso facilita señalar procedimientos y añadir anotaciones sin ocupar la pantalla destinada a practicar con la herramienta.",
+      "texto": "Hoepli Ediciones publica esta nueva edición actualizada en Tapa blanda, con 240 páginas. Tenerlo en papel permite seguir pasos junto al ordenador; no consta versión para leer en el móvil.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y orientación formativa con IA generativa para Dummies y Escribir prompts eficaces para Dummies: Técnicas de prompting adaptadas a cualquier IA - Generar prompts eficaces utilizando los metaprompts. La edición actualizada se concentra en el manejo de ChatGPT, mientras el primer título aborda la inteligencia artificial generativa en sentido amplio y el segundo se especializa en la formulación de instrucciones para distintas herramientas.",
+      "texto": "Escribir prompts eficaces para Dummies: Técnicas de prompting adaptadas a cualquier IA - Generar prompts eficaces utilizando los metaprompts comparte autor, Bonaventura Di Bello. Ese título se concentra en prompts para cualquier IA, mientras este se limita a obtener respuestas de ChatGPT.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791254990346",
         "isbn-9791254990926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae2d4e74a074cec4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "17860967c95c6979",
+  "origen": "meta-web"
 }

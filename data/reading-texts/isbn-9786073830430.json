@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9786073830430",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos de ensayo sobre arte que quieren ocuparse de la nueva música clásica, tema declarado en el título de José Agustín. Sus 416 páginas piden lectura pausada y no convienen a quien busca una novela suya, una guía breve de audición o lectura juvenil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa blanda para un volumen de 416 páginas pensado para lectura en casa y consulta. No hay Kindle entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La tumba (Edición conmemorativa) / The Tomb (Commemorative Edition), también de José Agustín. Comparten autoría; este título trata de música clásica y el otro se presenta como edición conmemorativa de La tumba.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073851794"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "424c7fb7e75fb3a6",
+  "origen": "meta-web"
+}

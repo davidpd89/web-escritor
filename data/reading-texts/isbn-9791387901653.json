@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños interesados en las aventuras de Toy Story 5 que buscan una publicación relacionada con la película. Sus 96 páginas responden a un interés distinto del de quienes buscan exclusivamente ejercicios para iniciarse en la lectura.",
+      "texto": "Encaja con lectores infantiles interesados en Toy Story 5 y en un libro amplio vinculado a la película. Con 96 páginas, no encaja igual con quien busca una lectura muy breve para empezar.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,16 +13,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 96 páginas en un volumen físico destinado a la biblioteca infantil o al regalo. La edición Kindle ofrece acceso al libro desde dispositivos compatibles y evita transportar el ejemplar durante los desplazamientos.",
+      "texto": "La tapa dura de Libros Disney protege mejor las 96 páginas de Toy Story 5. Gran Libro de la película si se va a releer en casa o a regalar a un lector infantil. Kindle conviene para llevarlo en el móvil o en un lector electrónico durante un desplazamiento, sin cargar con el volumen físico en castellano. La elección depende de si prima conservar el ejemplar o tenerlo disponible fuera de casa.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte universo cinematográfico y autoría con Disney. Aprende a leer con letra MAYÚSCULA - Toy Story. El nuevo juguete: La historia de Toy Story: 5 (Aprendo con Disney), centrado en el aprendizaje lector mediante mayúsculas. Este volumen, de 96 páginas, se presenta como el gran libro de la película.",
+      "texto": "Se compara con Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), también de Disney y sobre Toy Story 5. Aquel se presenta como cómic para primeros lectores; Toy Story 5. Gran Libro de la película es el libro amplio de la película, con 96 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +33,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419487636"
+        "isbn-9788419487889",
+        "isbn-9788419487704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd747cbd3fec65c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bcf227fa607c731c",
+  "origen": "meta-web"
 }

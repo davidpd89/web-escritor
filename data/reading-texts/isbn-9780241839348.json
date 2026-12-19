@@ -4,34 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren explorar fotografías de escarabajos, ranas de colores, conchas marinas, cristales, hongos y plumas. Las formas de la naturaleza: Un caleidoscopio del mundo natural (Enciclopedia visual juvenil), de Ben Hoare, reúne 96 páginas con textos entretenidos y sencillos en tapa dura. Quien busque una historia con protagonista y capítulos de ficción no encuentra ese planteamiento aquí.",
+      "texto": "Está dirigido a niños curiosos por las formas, los colores y los detalles de animales, hongos y minerales. Las fotografías y las explicaciones sencillas permiten compartir la lectura en familia, aunque su enfoque visual se ajusta menos a quienes necesitan un tratado científico especializado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas con fotografías a gran formato se abren planas y aguantan la consulta repetida en familia. En Kindle, el mismo contenido se lleva entero en el móvil para revisar detalles, aunque la experiencia visual es menor que en papel.",
+      "texto": "La tapa dura permite apreciar las fotografías a gran tamaño y facilita la consulta compartida de sus 96 páginas. La edición Kindle resulta más cómoda para transportar el libro, especialmente si se utiliza una tableta con pantalla en color.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Atlas de la noche (¡incluye un póster que brilla en la oscuridad!): Explora las constelaciones y las historias de las estrellas (Cuentos que cuentan), de Davide Cenadelli, que también es atlas visual para jóvenes, este título deja las constelaciones y se centra en formas de la naturaleza con escarabajos y ranas. Con Enciclopedia del océano, de Camilla de la Bedoyere, comparte el formato enciclopedia visual juvenil, pero uno recorta el tema al océano y el otro al caleidoscopio de conchas, cristales y plumas.",
+      "texto": "Comparte con Enciclopedia del océano el interés divulgativo por el entorno natural. Ben Hoare amplía el campo de observación más allá del medio marino mediante fotografías de insectos, hongos, anfibios y cristales, con especial atención a sus formas y detalles.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410318823",
         "isbn-9788410553903"
       ]
     }
@@ -39,5 +34,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "22857204aca6dc6e",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

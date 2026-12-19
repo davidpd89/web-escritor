@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca cómic y novela gráfica en castellano con enfoque autobiográfico y humor. Amores, del primero al penúltimo, de Eduardo Diaz Zalamea, consta de 218 páginas. No es para quien quiere manual o poesía.",
+      "texto": "Encaja con quien busca cómic y novela gráfica con humor sobre amores, como sugiere Amores, del primero al penúltimo. No encaja con quien busca una novela en prosa o una biografía extensa, porque son 218 páginas en ese formato gráfico.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 218 páginas. Ese volumen en tapa blanda facilita la lectura seguida y el préstamo. La edición es de Lulu.com en tapa blanda.",
+      "texto": "Solo consta en tapa blanda, con 218 páginas de cómic y novela gráfica para hojear viñetas a tamaño de página. En papel se vuelve a una escena de Amores, del primero al penúltimo sin ampliar la imagen ni desplazarla en una pantalla. Quien prefiera leer en el móvil no tiene Kindle entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Disfuncional (Random Cómics), de Galder Varas, por el terreno del cómic que indica su título. Amores, del primero al penúltimo, de Eduardo Diaz Zalamea, se diferencia porque su título centra el tema en una sucesión de amores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418040924"
       ]
     }
   ],

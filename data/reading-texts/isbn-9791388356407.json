@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee poesía contemporánea en español y sigue colecciones como Colección Valparaíso de Poesía. La huella del cimarrón: 631 (Colección Valparaíso de Poesía) de Abimael Flores López son 98 páginas breves, por lo que funciona para lectores que alternan poemarios cortos; no encaja con quien busca narrativa o ensayo.",
+      "texto": "Encaja con lectores adultos de poesía que buscan un libro corto, de 98 páginas, para leer por partes y volver a poemas concretos. El título, La huella del cimarrón: 631, orienta hacia una imagen central más que hacia una trama. No encaja con quien quiera novela, argumento continuo o lectura infantil.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente Tapa blanda, en la edición de Valparaíso Ediciones. Con 98 páginas, es un volumen ligero que se lee con calma y se presta bien a la relectura por poemas sueltos. La edición en tapa blanda mantiene el formato habitual de la colección.",
+      "texto": "La tapa blanda es el único formato y encaja con un poemario fino de 98 páginas que se relee a saltos. Resulta fácil de llevar y de dejar marcado entre lecturas. No ofrece lectura en móvil ni escucha, así que la experiencia queda en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, que propone antología amplia para matar ratos, La huella del cimarrón: 631 (Colección Valparaíso de Poesía) de Abimael Flores López es un poemario de autor único dentro de una colección numerada. Con (B)andadas, de David Rejas Plazas, comparte autoría poética actual en español, pero se diferencia en editorial y en el número de colección que lo identifica.",
+      "texto": "Se compara con 100 poemas para matar el tiempo porque ambos se presentan como poesía en volumen breve. También dialoga con (B)andadas en ese terreno poético, pero aquí el título pone el foco en la huella del cimarrón. Quien elija entre ellos puede fijarse en si prefiere una recopilación numerada o un libro articulado por una imagen titular.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfd5ee47b60c4da5",
+  "fuente_hash": "f4bd1f01c2976ebd",
   "origen": "meta-web"
 }

@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran bazar del ferrocarril (Literaturas) se dirige a lectores interesados en viajes y narrativa contemporánea, con presencia también en el ámbito juvenil. Sus 440 páginas ofrecen una lectura de extensión media, distinta de una guía práctica de viajes o un relato especialmente breve.",
+      "texto": "Encaja con lectores de viajes interesados en el ferrocarril y en una lectura de 440 páginas de Paul Theroux. Quien busque una guía práctica breve encontrará aquí un libro extenso de otro tipo.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El gran bazar del ferrocarril (Literaturas) está editado en tapa blanda, con 440 páginas en castellano. La edición de Alfaguara reúne en papel esta obra vinculada a viajes y narrativa contemporánea, con una encuadernación flexible para transportarla durante la lectura.",
+      "texto": "En tapa blanda, El gran bazar del ferrocarril (Literaturas) es un volumen físico de 440 páginas para leer en casa y marcar el recorrido de Paul Theroux. En Kindle, ese mismo libro de viajes se lleva en un lector o en el móvil sin cargar el peso durante trayectos largos. Para leer en movimiento prima la versión digital; para anotar y conservar, el ejemplar impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viejo expreso de la Patagonia (Best Seller | Ficción) comparte autor, Paul Theroux, y la referencia ferroviaria en el título. 33 islas: Un periplo mediterráneo. De Marettimo a Venecia. cambia autor y escenario anunciado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466361583",
+        "isbn-9791387873127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f28cf77e65bf339",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b6dada0295e0cb76",
+  "origen": "meta-web"
 }

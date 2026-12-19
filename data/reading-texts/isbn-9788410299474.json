@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TIM (Hispánica), de Ray Loriga, encaja con lectores interesados en narrativa contemporánea en castellano y libros relativamente breves. Con 136 páginas, se aleja de las novelas extensas y puede leerse en sesiones repartidas a lo largo de pocos días. No está orientado específicamente a quienes buscan una obra de poesía o un manual práctico.",
+      "texto": "Encaja con quien busca narrativa contemporánea breve, ya que TIM (Hispánica) tiene 136 páginas. Quien prefiera una novela extensa o un libro de consulta encontrará aquí una lectura mucho más corta, firmada por Ray Loriga.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "TIM (Hispánica) cuenta con una edición en tapa blanda de 136 páginas publicada por Alfaguara. Su extensión y encuadernación facilitan transportarlo y leerlo en papel fuera de casa. Es un volumen físico breve que también ocupa poco espacio al guardarlo junto a otros libros.",
+      "texto": "Solo consta en tapa blanda, un formato ligero para sus 136 páginas y cómodo para llevar fuera de casa. Sin Kindle entre los formatos disponibles, quien lea en pantalla tendrá que pasar al papel en esta edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a 25 últimos veranos (Memorias) para contrastar una obra de Ray Loriga con un título presentado como memorias. También se diferencia de 4 Pecados capitales en la autoría, ya que aquel es de Manuel Amores Torrijos.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023",
+        "isbn-9791388477720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c465c1a4a5af1493",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3a88fd73c4aa61f9",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a David Casino Rubio y busca una obra breve de arte y diseño para consulta visual. Genealogías (in)verosímiles tiene 64 páginas y está pensado para lectura pausada de imágenes y genealogías, no para quien espera una novela larga o un manual técnico extenso.",
+      "texto": "Genealogías (in)verosímiles encaja con lectores interesados en el arte y el diseño que busquen una obra breve de David Casino Rubio. Quien espere una novela extensa o un tratado técnico denso encontrará aquí una propuesta distinta por su extensión de 64 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. En grapado y con 64 páginas, se transporta fácil en mochila y se abre bien sobre mesa para revisar las láminas, sin el peso de una edición de gran formato.",
+      "texto": "Con 64 páginas, la edición de Editorial Rueda, S.l. en formato grapado resulta ligera y manejable para llevar o consultar. El catálogo recoge su disponibilidad en Tapa blanda, adecuada para una lectura directa y sin volumen excesivo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, esta obra comparte el vínculo con el diseño pero se apoya en la firma de David Casino Rubio y en una extensión de 64 páginas. También se distancia de 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, centrada en otro enfoque vital.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "44ea593c57e9df67",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los clásicos literarios y dispuestos a dedicar tiempo a una obra extensa de Fiódor M. Dostoievski. Sus 792 páginas se alejan de lo que busca quien prefiere relatos breves o lecturas que puedan completarse en pocas sesiones.",
+      "texto": "Se ajusta a lectores adultos interesados en novelas extensas de Fiódor M. Dostoievski con 792 páginas en castellano. Quien busque una lectura rápida o un relato de iniciación breve puede sentirse desbordado por el metraje.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite incorporar a la biblioteca personal una edición de bolsillo de 792 páginas. Kindle facilita la lectura de una obra tan extensa sin transportar el volumen físico, mientras que el audiolibro permite distribuir la escucha entre desplazamientos y actividades cotidianas.",
+      "texto": "La tapa blanda de bolsillo facilita manejar sus 792 páginas en casa o en trayectos cotidianos. Kindle permite llevar el texto en pantalla sin sumar volumen, mientras que Audiolibro sirve para escuchar el relato en desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "edicion"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y catálogo con El doble, aunque el enfoque de un hombre frente a su doble difiere del recorrido de este volumen. Con El jugador mantiene la firma de Fiódor M. Dostoievski con un planteamiento narrativo distinto.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058571",
+        "isbn-9788491057048"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d34cccd7c8cfd9c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "27286970d2513f6c",
+  "origen": "gemini-web"
 }

@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen a Tank Girl en la etapa de Alan Martin, Rufus Dayglo, Christian Krank, Sofie Dodgson y buscan un integral. No encaja si quieres una historia autoconclusiva breve o humor blanco para primeros lectores.",
+      "texto": "Encaja con lectores adultos de cómic y humor que quieren un volumen integral y no un tomo suelto y breve. Sus 404 páginas, con Alan Martin entre los autores, piden varias sesiones y sitio en la estantería. Lo aleja de quien busca una lectura de una tarde, un álbum infantil o una novela solo con texto.",
       "evidencias": [
+        "categorias",
+        "numero_paginas",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 404 páginas en la edición de Norma Editorial en tapa dura. El volumen grueso resiste mejor el peso y las relecturas que un rústico, y ocupa como un artbook en la estantería.",
+      "texto": "La tapa dura ayuda a sostener y conservar un tomo integral de 404 páginas que se abre y se cierra muchas veces. Es el único formato indicado, así que la lectura es en papel y conviene leerlo en mesa o en sillón. No consta una opción digital para llevarlo ligero en trayectos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formato_edicion",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte tono de humor gráfico con 7 Rebolling street (Súper Humor Mortadelo 48), de Francisco Ibáñez. Se diferencia de A Business Proposal nº 10 (Manhwa) porque este se presenta como integral y suma 404 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9791387918552"
       ]
     }
   ],

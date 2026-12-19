@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la fantasía con imperios, guerra y protagonistas que no buscan ser héroes. Quien prefiera historias cortas o sin conflicto bélico puede no encajar, porque el libro plantea una guerra que no termina.",
+      "texto": "Encaja con lectores adultos de fantasía que siguen a un campesino arrastrado hacia un imperio y una guerra que no termina. Quien busque una lectura breve debe contar con un volumen extenso y un arranque centrado en Drislán Delós.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de fantasía sobre un joven campesino de veinticinco años que quiere una vida tranquila junto a los suyos. Durante la visita de la corte imperial a su localidad, aflora en él un recuerdo ajeno y una voz antigua que lo apartan de esa calma.",
+      "texto": "La lectura se sitúa en Grensai, donde Drislán Delós vive como campesino y espera ver al emperador. Ese encuentro activa en él una memoria ajena y una voz antigua, dentro de un imperio marcado por una guerra persistente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura con sobrecubierta, la edición de Minotauro en castellano sostiene bien las 712 páginas en lecturas largas y relecturas. En Kindle, ese mismo texto se lleva entero en el móvil y evita cargar con un tomo voluminoso en desplazamientos. Quien quiera marcar pasajes o volver a escenas concretas encontrará más cómodo el ejemplar físico; quien lea fuera de casa, la versión digital.",
+      "texto": "En tapa dura, sus 712 páginas quedan mejor protegidas para una lectura larga y para conservarlo en la estantería. En Kindle se evita el peso del volumen y se puede retomar en el móvil en cualquier pausa.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Academia selentia, de Judith Camacho, dentro de una selección de fantasía y romance. Este título parte de un campesino de veinticinco años y de una corte imperial, mientras que aquel título remite por su nombre a un entorno de academia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399059663"
       ]
     }
   ],

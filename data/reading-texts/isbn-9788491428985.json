@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía infantil de 48 páginas con agencia dental y aventura nevada. No encaja con quien evita historias breves centradas en dientes de leche y criaturas de nieve.",
+      "texto": "Agencia Dental Magica 6 - El Diente Del Yeti encaja con lectores infantiles que disfrutan de relatos breves de fantasía nevada; no es la opción indicada para quienes prefieran novelas extensas o tramas sin elementos mágicos. Nacho Golfe concentra la historia en 48 páginas alrededor de los dientes de leche y una aventura invernal.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, que con sus 48 páginas se maneja fácil en mano y mochila para lecturas sueltas. El título Agencia Dental Magica 6 - El Diente Del Yeti lo identifica como el n.º 6 por su título.",
+      "texto": "La tapa blanda de Agencia Dental Magica 6 - El Diente Del Yeti resulta práctica para primeras lecturas o como detalle breve, gracias a sus 48 páginas editadas por Algar. No dispone de tapa dura, Kindle ni audiolibro en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador, de Mar Benegas, Agencia Dental Magica 6 - El Diente Del Yeti comparte la fantasía dirigida al público infantil, pero se presenta como sexta entrega y con un planteamiento más breve. Con A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte coincide en el número de serie, aunque difiere en tono y autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410558595",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a45cb148a1cdaf2b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

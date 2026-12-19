@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ciencia ficción que aborda el fin de los tiempos desde una perspectiva religiosa y espiritual. Se ajusta menos a quienes buscan exclusivamente un tratado doctrinal, un manual de oración o una lectura científica sobre el futuro.",
+      "texto": "Encaja con lectores interesados en religión y espiritualidad y en el fin de los tiempos que anuncia su título, en un volumen de 300 páginas. También encaja con quien busque una historia planteada desde ese marco religioso. No encaja con quien quiera una novela ajena a temas religiosos o una lectura de divulgación neutral.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 300 páginas en castellano y permite distribuir la lectura en varias sesiones. Su encuadernación flexible resulta práctica para alternar la lectura en casa con los desplazamientos habituales sin depender de un dispositivo electrónico.",
+      "texto": "Solo consta en tapa blanda, para leer en papel sus 300 páginas con un tomo flexible. Ese formato facilita llevarlo, anotarlo y subrayar pasajes para volver a ellos. Es la opción disponible para quien lo quiera en papel y no en pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, por mirar también hacia el futuro. Se diferencia en autoría, con David di Marco y Lo de Davi, y en su extensión de 300 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a8cb5bbfc96a3068",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

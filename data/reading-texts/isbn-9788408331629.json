@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de clásicos interesados en el humor absurdo, la sátira social y las críticas al funcionamiento de la burocracia. Encaja menos con quienes prefieren una ficción estrictamente realista, puesto que su conflicto nace de una situación físicamente inverosímil.",
+      "texto": "Encaja con quien busca humor a partir de una situación imposible: un cocodrilo de exhibición se traga a Iván Matvéich y este sigue vivo dentro. Quien busque una novela extensa o un drama realista encontrará una pieza breve de 112 páginas centrada en la burocracia y en la negativa a liberarlo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura satírica en la que una circunstancia extraordinaria pone de manifiesto el comportamiento de las personas ante un problema inesperado. El contraste entre la gravedad del incidente y las reacciones del funcionario y del propietario del animal constituye la base del humor.",
+      "texto": "Propone una lectura satírica donde el funcionario sigue vivo dentro del animal y más cómodo de lo previsto. La esposa pide ayuda al propietario, pero este no quiere abrir el vientre del cocodrilo, y ahí se sostiene el choque con la burocracia.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 112 páginas en castellano, una extensión que permite abordar la obra en pocas sesiones. El ejemplar físico facilita volver sobre los pasajes satíricos, marcar fragmentos y realizar anotaciones durante una lectura centrada en la crítica social.",
+      "texto": "En tapa blanda, El cocodrilo queda en 112 páginas: un ejemplar ligero para llevar en el bolso, terminar en un trayecto y prestar sin que ocupe como una novela larga de Fiódor M. Dostoievski. En Kindle conviene si se lee en el móvil a ratos, porque la situación de Iván Matvéich dentro del animal se retoma sin cargar papel y se puede alternar con otros títulos breves.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El doble comparte autoría con este libro y también plantea una situación extraordinaria que altera la existencia de un hombre. La diferencia reside en el conflicto central: aquel enfrenta al personaje con su propio doble, mientras que El cocodrilo (Austral Esenciales) utiliza un incidente absurdo para cuestionar la burocracia.",
+      "texto": "Comparte autor con El doble, de Fiódor M. Dostoievski, pero El cocodrilo parte de un funcionario tragado por un animal expuesto al público. Frente a Cuentos de Fiódor Dostoievski, de Fiódor M. Dostoievski, aquí la lectura se concentra en una sola situación y en su carga humorística.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -38,12 +39,13 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408320449",
         "isbn-9788491058571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cce74ea61bbe132",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e157a5384cad57f5",
+  "origen": "meta-web"
 }

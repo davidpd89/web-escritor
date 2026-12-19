@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan combinar fantasía y romance en una novela extensa. Sus 608 páginas se ajustan menos a quienes prefieren historias breves o relaciones sentimentales sin elementos fantásticos.",
+      "texto": "Juvenil y fantasía marcan el terreno de Élite plateada (Romantasy), de Dani Francis, pensada para quienes buscan romance con componente fantástico. Quien prefiera ciencia ficción pura o prosa breve en formato de bolsillo puede notarlo menos afín. Publicada en castellano el 2026-09-03 por Tubolsillo, reúne 608 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de una novela de 608 páginas durante lecturas prolongadas. Es una presentación adecuada para regalar o guardar en la biblioteca, aunque su extensión resta comodidad para transportarla a diario.",
+      "texto": "Con 608 páginas en tapa dura, la edición de Tubolsillo resiste bien la biblioteca y el uso repetido. Si el objetivo es regalar un volumen físico con presencia en estantería, este formato cumple sin depender de batería.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Paloma caída: Élite plateada 2, de Dani Francis, por lo que mantienen el mismo universo de fantasía y romance. Frente a A siete años de ti, de Ashley Poston, el cruce se limita a coincidir en catálogo y en el atractivo del romance juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388108143",
+        "isbn-9788410391154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e556b5b90ba6572f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

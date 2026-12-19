@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Te dejo, amor, en prenda el mar (Hispánica), de Carme Riera, está dirigido a lectores de relatos y narrativa contemporánea. Sus 176 páginas corresponden a una edición en castellano que se diferencia de una novela extensa por su clasificación dentro del relato.",
+      "texto": "Encaja con quien lee relatos y narrativa contemporánea en castellano, en un volumen de 176 páginas de Carme Riera. No encaja si se busca una novela larga con una única trama continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Te dejo, amor, en prenda el mar (Hispánica) cuenta con una edición en tapa blanda de 176 páginas, publicada por Alfaguara. Su extensión permite transportar el volumen en papel y consultar los relatos sin necesidad de utilizar un lector electrónico.",
+      "texto": "En tapa blanda, los relatos de Carme Riera se leen bien a ratos: se abre por una pieza, se marca y se retoma otro día sin perder el hilo de una novela. Las 176 páginas dan un tomo ligero para llevar y para releer fragmentos. La edición de Alfaguara en papel también sirve para regalar a quien ya lee narrativa contemporánea.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, porque ambos reúnen relatos. Se diferencia de 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, que anuncia amor y un poema en el título.",
+      "evidencias": [
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7d926e99377236c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d25310f6fcc9defe",
+  "origen": "meta-web"
 }

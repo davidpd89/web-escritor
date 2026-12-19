@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el pensamiento religioso y filosófico, especialmente a quienes desean consultar una obra en edición bilingüe. Su planteamiento encaja menos con quienes buscan una guía práctica de espiritualidad cotidiana.",
+      "texto": "Encaja con lectores adultos interesados en filosofía y religión y espiritualidad que quieran leer Upanishads en edición bilingüe. Quien busque una narración contemporánea encontrará un texto clásico con introducción académica.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,18 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición combina la presentación bilingüe con un estudio introductorio a cargo de un docente de la Universidad de Cambridge. Penguin Clásicos publica el volumen en formato de bolsillo, con 264 páginas.",
+      "texto": "Esta edición de Penguin Clásicos, en libro de bolsillo y con 264 páginas, presenta Upanishads en edición bilingüe. Incluye introducción de un profesor de la Universidad de Cambridge, un dato útil para quien quiere contexto académico antes de abordar un texto de filosofía y religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra reúne intereses propios de la filosofía y el pensamiento religioso. Su presentación bilingüe y el acompañamiento de una introducción académica permiten abordar la lectura desde una perspectiva textual y reflexiva.",
+      "texto": "Trata cuestiones de filosofía y religión y espiritualidad desde el texto de Upanishads. La edición bilingüe y la introducción universitaria orientan la lectura hacia el estudio comparado.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -30,16 +31,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo facilita el transporte de sus 264 páginas y permite consultar el texto durante sesiones de estudio. El soporte impreso también resulta práctico para subrayar pasajes y añadir anotaciones personales.",
+      "texto": "Solo consta en tapa blanda, el formato a elegir si se quiere subrayar y volver sobre pasajes de Upanishads en papel. Sus 264 páginas permiten transportar la edición bilingüe y consultar la introducción sin depender de una pantalla.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a El Corán por reunir textos de religión y espiritualidad firmados por Varios autores. Upanishads se diferencia por presentarse en edición bilingüe y con introducción de un profesor de la Universidad de Cambridge.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491050728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3efd70e32e4485c3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b28ee09f31199c58",
+  "origen": "meta-web"
 }

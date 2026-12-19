@@ -1,44 +1,40 @@
 {
   "id": "isbn-9791388205590",
-  "familia": "no_ficcion",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue música y quiere un relato breve de 118 páginas sobre una trayectoria, de Carlos Rego, dentro de Sílex Música. No encaja con quien busca novela o un ensayo teórico, porque la editorial lo incluye en arte y diseño y es de tapa blanda.",
+      "texto": "Encaja con quien lee biografías y memorias vinculadas al arte y el diseño y prefiere un libro breve, de 118 páginas, como No malgastes tu juventud, de Carlos Rego. La extensión permite una lectura completa sin entrar en una biografía monumental. No encaja con quien busca ficción, un manual técnico o una historia general del arte.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 118 páginas, No malgastes tu juventud (Sílex Música) cabe en cualquier bolso, se lee en una tarde y funciona bien para regalar a quien colecciona la colección Sílex Música.",
+      "texto": "Sílex Ediciones lo ofrece en tapa blanda, práctica para un libro breve de 118 páginas que se lee en sesiones cortas. La cubierta flexible facilita llevarlo encima y abrirlo sin rigidez, también para subrayar pasajes. Si se quiere conservar como ejemplar de referencia, habrá que tratarlo con más cuidado que una edición dura.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Amaia: Plano secuencia (Sílex Música) comparte colección, Sílex Música, y foco en música desde la mirada biográfica, aunque cambia el protagonista. Con Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción) también aborda una historia musical real, pero con más extensión y centrado en una banda.",
+      "texto": "Se acerca a 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, por el tono de balance personal. Se diferencia porque este título apela directamente a no malgastar la juventud.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466388597",
-        "isbn-9791388205606"
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d90d76b7774e150e",
+  "fuente_hash": "de8ec84796ec8878",
   "origen": "meta-web"
 }

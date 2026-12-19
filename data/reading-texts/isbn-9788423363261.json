@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Lorenzo Silva y busca una novela de misterio en la colección Áncora & Delfín. No encaja si quiere relatos breves o historias fuera del misterio y la narrativa contemporánea donde lo sitúa la editorial.",
+      "texto": "Encaja con lectores de misterio y thriller que siguen a Lorenzo Silva en una novela de 464 páginas. Quien busque una lectura breve o sin componente de misterio encontrará aquí otra propuesta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 464 páginas de Púa (Áncora & Delfín) aguantan mejor el uso intensivo y lucen como regalo. En Kindle, el mismo texto de Lorenzo Silva se lee completo en el móvil sin cargar el volumen físico.",
+      "texto": "En tapa dura de Ediciones Destino, sus 464 páginas de misterio y thriller de Lorenzo Silva se conservan mejor para relectura, préstamo o regalo. En Kindle, esa misma novela se lleva en el móvil y evita cargar un volumen grueso si la lectura se hace en trayectos o fuera de casa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "categorias",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con La marca del meridiano, de Lorenzo Silva, dentro del misterio. Se diferencia de Afanes sin provecho (Relatos), también de Lorenzo Silva, porque aquel se presenta como relatos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408031239",
+        "isbn-9788423370863"
       ]
     }
   ],

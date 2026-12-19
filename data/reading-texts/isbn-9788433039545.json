@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788433039545",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos interesados en el duelo y la inteligencia artificial, los dos temas del título. Con 152 páginas, no es un tratado extenso ni una novela sobre la pérdida.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Duelo e inteligencia artificial (A los cuatro vientos): 123, de José Carlos Bermejo Higuera, solo consta en tapa blanda. Sus 152 páginas permiten leerlo en sesiones cortas, llevarlo en una bolsa y releer capítulos sueltos sin manejar un tomo grueso. El papel también facilita subrayar ideas y dejar marcas para volver a ellas en una segunda lectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación natural es El principio de humanizacion: 127 (A los cuatro vientos), del mismo autor, José Carlos Bermejo Higuera. Ambos comparten colección, pero este se centra en el duelo y la inteligencia artificial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433039897"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e5ce9ef04b2c6ea5",
+  "origen": "meta-web"
+}

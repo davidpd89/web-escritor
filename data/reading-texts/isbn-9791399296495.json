@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro de arte y diseño sobre telenovela, con Historias para el corazón como eje, firmado por Reyes Collado. No encaja con quien espera una novela romántica extensa o un estudio académico de televisión ajeno al enfoque de arte y diseño.",
+      "texto": "Encaja con quien busca historias breves reunidas bajo el título Telenovela: Historias para el corazón, de Reyes Collado, en 208 páginas. Quien busque un manual de arte y diseño puede llevarse una impresión distinta, porque el título pone el acento en las historias y no en una técnica o disciplina.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, con 208 páginas en la edición de 100 Acres. La tapa blanda sirve para hojear y regalar; el Kindle permite llevarlo entero en el móvil y consultar en cualquier momento.",
+      "texto": "En tapa blanda se lee como un volumen de 208 páginas fácil de transportar y de prestar. En Kindle, el mismo contenido se lleva en el móvil o en un lector electrónico, una ventaja si se lee a ratos fuera de casa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 historias breves sobre diseño, de Cristóbal Páez, por la idea de reunir historias breves en un solo volumen. Se diferencia de 100 fotografías que remueven la conciencia, de Varios autores, porque aquel título anuncia fotografías y este anuncia historias para el corazón.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],

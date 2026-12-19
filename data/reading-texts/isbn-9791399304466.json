@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la ciencia ficción y quieren continuar Crónicas de las flores rojas II: Destino, de María José Rodríguez Rámos. El título lo identifica como el n.º II, así que conviene haber leído la primera entrega. No encaja con quien busque una historia autoconclusiva o fuera de la ciencia ficción.",
+      "texto": "Es para lectores de ciencia ficción que siguen una serie, porque el título lo identifica como el n.º II. Con 266 páginas, no es el punto de entrada si se busca empezar desde el principio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 266 páginas. Resulta manejable para leer en casa o llevar en la bolsa y para seguir la saga sin un volumen pesado. También funciona como regalo para quien ya lee la serie.",
+      "texto": "Crónicas de las flores rojas II: Destino consta solo en tapa blanda, sin opción digital para seguir la serie en pantalla. Sus 266 páginas forman un volumen intermedio de ciencia ficción, cómodo para leer en casa y para colocarlo junto a la entrega anterior en la estantería. Quien lea en desplazamientos tendrá que llevar el ejemplar en papel, aunque su extensión no es de las más voluminosas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 2.350, ¡El año del contacto!, de Carlos García Barbé, comparte el marco de ciencia ficción del catálogo. Crónicas de las flores rojas II: Destino se diferencia por ser una segunda entrega firmada por María José Rodríguez Rámos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560809582"
       ]
     }
   ],

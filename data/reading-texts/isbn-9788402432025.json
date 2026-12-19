@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras narradas mediante viñetas y prefieren historias de corta extensión. Sus 48 páginas se ajustan menos a quienes buscan una novela extensa en prosa.",
+      "texto": "Encaja con público infantil que busque aventuras en viñetas firmadas por Francisco Ibáñez. No es la mejor elección para quien desee un tomo largo, ya que Mortadelo y Filemón. ¡El capo se escapa! (Magos del Humor 180) cuenta con 48 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura protege las 48 páginas del cómic durante su manejo habitual. Es un formato adecuado para conservar el ejemplar, regalarlo o incorporarlo a una colección de historietas.",
+      "texto": "La tapa dura es el único formato disponible para Mortadelo y Filemón. ¡El capo se escapa! (Magos del Humor 180). Sus 48 páginas quedan resguardadas en físico, sin alternativa digital ni sonora.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte serie, humor y autoría de Francisco Ibáñez con Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166). A diferencia de Mi primer Mortadelo y Filemón - ¡Detectives del montón!, pertenece a la numeración de Magos del Humor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402432148",
+        "isbn-9788402431998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60ad463a05d6825c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5e99d76862415918",
+  "origen": "gemini-web"
 }

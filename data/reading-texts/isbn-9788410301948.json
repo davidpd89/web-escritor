@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en aventuras fantásticas y personajes vinculados a Miraculous. Sus 96 páginas ofrecen una extensión reducida frente a las novelas largas que buscan otros lectores de fantasía.",
+      "texto": "Encaja con lectores infantiles de aventuras y fantasía; el título lo identifica como el n.º 3 y anuncia una momia muy viva. No encaja con quien busque una historia realista sin elementos fantásticos, en 96 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen de 96 páginas con cubiertas rígidas para conservarlo en la biblioteca infantil o regalarlo. La edición Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el ejemplar físico.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, de Hachette, sus 96 páginas aguantan mejor la relectura infantil, el préstamo entre hermanos y el uso como regalo que se guarda en la estantería. En Kindle, la misma aventura de fantasía se lleva en el móvil o la tableta, ocupa menos en la mochila y sirve para leer fuera de casa sin cargar el tomo. Si el niño todavía manipula mucho el libro, la tapa dura da más margen; si prima viajar ligero, el Kindle resuelve mejor.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Regreso a la Grecia de los mitos (Aventuras con enigmas) comparte la autoría colectiva y el componente de aventuras. Mientras ese título se orienta hacia los mitos griegos y los enigmas, esta entrega pertenece al universo de Miraculous.",
+      "texto": "Se compara con Regreso a la Grecia de los mitos (Aventuras con enigmas) por la aventura infantil con enigmas. Se diferencia de Ulises (Novelas ficción), un título de ficción sin el marco infantil de esta momia.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781836069522"
+        "isbn-9781836069522",
+        "isbn-9791370314170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8af7bd5df26c392",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0bd6f71caf85f714",
+  "origen": "meta-web"
 }

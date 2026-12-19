@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nacido Salvaje de Oscaraibar encaja con lectores de cómic y novela gráfica que buscan relatos breves en castellano. No encaja con quien espera una novela larga, porque consta de 96 páginas.",
+      "texto": "Encaja con lectores adultos de cómic y relatos que prefieren un volumen breve de 96 páginas. Encaja menos con quien busque una novela gráfica larga y continua, por su extensión y su vínculo con los relatos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas quedan protegidas y funcionan bien como regalo o para relectura. Es el único formato que figura para la edición de Devir.",
+      "texto": "La tapa dura da consistencia a Nacido Salvaje, un tomo de cómic de 96 páginas, y lo hace apto para regalar, conservar y releer sin que la cubierta se doble. Es el único formato disponible, para leer en papel y apreciar el volumen como objeto breve. Quien busque una lectura corta en formato cuidado tiene ahí su motivo principal.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a Animales domésticos, otro título breve de cómic en el mismo entorno de catálogo. Nacido Salvaje se distingue por el contraste que sugiere su título frente a lo doméstico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419981233"
       ]
     }
   ],

@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que quieren leer El rey Lear (Clásicos de la literatura) de William Shakespeare en castellano. No encaja con quien busca narrativa contemporánea en prosa ni con quien prefiere una lectura infantil o juvenil breve.",
+      "texto": "Encaja con quien quiere leer El rey Lear (Clásicos de la literatura), de William Shakespeare, en una edición de 208 páginas. No encaja con quien busca narrativa contemporánea o una lectura infantil, porque es teatro clásico.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa dura, en la edición de RBA Libros. Sus 208 páginas quedan en un volumen pensado para guardar, releer por escenas o regalar, sin opción de lectura en móvil entre los formatos indicados.",
+      "texto": "El rey Lear (Clásicos de la literatura), de William Shakespeare, se ofrece en tapa dura de RBA Libros. Con 208 páginas, esa cubierta rígida protege mejor las esquinas en relecturas, préstamos y estantería. Es la opción a valorar si se busca un ejemplar para conservar o regalar, más que el más ligero para llevar a diario.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Coriolano (Clásica), también de William Shakespeare, por la autoría compartida. Se diferencia por la obra y la presentación: aquí es El rey Lear (Clásicos de la literatura) y allí es Coriolano (Clásica).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408299820"
       ]
     }
   ],

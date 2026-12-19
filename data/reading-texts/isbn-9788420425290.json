@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos está dirigido a lectores de relatos y narrativa juvenil o contemporánea. La recopilación de Roald Dahl permite acercarse a textos independientes dentro de un mismo volumen. Por su extensión de 936 páginas, encaja menos con quien busca un libro breve o una única historia continuada.",
+      "texto": "Encaja con lectores de relatos de Roald Dahl que quieren una recopilación amplia para leer cuento a cuento durante semanas. Cuentos completos, en Alfaguara, suma 936 páginas, extensión de volumen de referencia en casa. No encaja con quien busca un libro infantil breve ni con quien quiere terminarlo en pocas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos completos se presenta en tapa blanda y reúne 936 páginas en castellano. Es un volumen extenso para leer en papel, tanto por partes como en sesiones sucesivas. La edición de Alfaguara concentra la recopilación en un solo libro físico, sin necesidad de manejar varios tomos.",
+      "texto": "Solo consta en tapa blanda de Alfaguara, así que sus 936 páginas forman un volumen grueso pensado sobre todo para leer en casa. En papel se puede abrir por un relato concreto y marcar favoritos. No consta Kindle ni audiolibro para llevar esa recopilación en el móvil.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Juan y la habichuela mágica, de Roald Dahl, por compartir autor. Se diferencia porque Cuentos completos reúne relatos en 936 páginas y aquel título se centra en Juan y la habichuela.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388277030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9e0bfe31fd38145",
-  "origen": "chatgpt-web"
+  "fuente_hash": "845cd639aaa1135d",
+  "origen": "meta-web"
 }

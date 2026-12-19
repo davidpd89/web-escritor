@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Amélie Nothomb y quiere una lectura breve de narrativa contemporánea de 144 páginas. No encaja con quien busca una novela extensa o un manual de consulta.",
+      "texto": "Encaja con lectores adultos de Amélie Nothomb que prefieren novelas breves, aquí de 144 páginas. No encaja con quien busca narrativa extensa, porque Estupor y temblores: 747 (Compactos) es un volumen corto de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de libro de bolsillo de Editorial Anagrama con 144 páginas. Ese formato de 144 páginas pesa poco, cabe en bolsillo y permite subrayar sin preocuparse por la encuadernación, pensado para llevar Estupor y temblores: 747 (Compactos) a diario.",
+      "texto": "En libro de bolsillo y tapa blanda, las 144 páginas de Amélie Nothomb caben en un bolso pequeño y se leen bien en trayectos o esperas. El papel permite doblar una esquina, subrayar y dejarlo a la vista para retomarlo. Si la lectura habitual es en pantalla, conviene buscar otra edición de Editorial Anagrama.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Antichrista: 754 (Compactos) porque ambos son de Amélie Nothomb y de la misma colección anunciada. Se diferencia de El imposible retorno (Panorama de narrativas) porque ese título se anuncia en otra colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433960788",
+        "isbn-9788433952271"
       ]
     }
   ],

@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca 101 platos de pescado y marisco (SABORES), de Jeni Wright, en castellano y dentro de Cocina y Ocio y tiempo libre. No encaja con quien busca novela o ensayo, porque es un recetario centrado en pescado y marisco.",
+      "texto": "Encaja con quien cocina pescado y marisco en casa y quiere reunir 101 platos en un solo volumen de 216 páginas de Jeni Wright. También encaja con quien prefiere consultar recetas en papel, con tapa dura, mientras cocina. No encaja con quien busca platos de carne, repostería o una lectura narrativa sin recetas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 216 páginas de la edición de Ilustrados Grijalbo/lumen resisten el uso en cocina y aguantan el apoyo sobre la encimera. Al estar solo en Tapa dura entre los formatos disponibles, funciona como libro de consulta de 101 platos de pescado y marisco (SABORES), de Jeni Wright, dentro de Cocina y Ocio y tiempo libre, y como regalo que se mantiene abierto.",
+      "texto": "101 platos de pescado y marisco (SABORES), de Jeni Wright, se ofrece en tapa dura. Con 216 páginas, la cubierta rígida ayuda a mantener el libro abierto en la encimera y protege mejor frente a salpicaduras y uso repetido en cocina. Es menos práctico para llevar de compra o de viaje, pero más resistente para consultar recetas a menudo.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
         "titulo",
         "autores",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 101 recetas de pasta (SABORES), también de Jeni Wright, por compartir autoría y el número de propuestas en el título. Se diferencia en el ingrediente central: aquí es pescado y marisco y allí es pasta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425342738"
       ]
     }
   ],

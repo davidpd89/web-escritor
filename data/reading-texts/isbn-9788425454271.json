@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Voces de la mística I: Invitación a la contemplación (Fuera de Colección), de Javier Melloni, por interés en religión y espiritualidad y contemplación. Con 160 páginas, pide lector de no ficción reflexiva; quien busque solo narrativa no encajará.",
+      "texto": "Encaja con lectores interesados en la contemplación y la espiritualidad; quienes busquen ficción o un manual técnico encontrarán otro enfoque. Javier Melloni firma una obra breve de 160 páginas editada por Herder Editorial en castellano. El título lo identifica como el n.º I dentro de esta serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda y Kindle. En tapa blanda, sus 160 páginas sirven para subrayar y regalo; en Kindle se lleva entero en el móvil para lectura fragmentada.",
+      "texto": "En tapa blanda, sus 160 páginas resultan manejables para subrayar o guardar en una estantería tras la lectura. En Kindle, el mismo texto cabe en el móvil o en el lector electrónico para consultarlo en desplazamientos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y línea contemplativa con Voces de la mística II (Fuera de Colección), de Javier Melloni, aunque aquel funciona como continuación de la serie. Frente a 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, se centra en la contemplación más que en el panorama eclesial.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454288",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48a55d9fd8cc7a2e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

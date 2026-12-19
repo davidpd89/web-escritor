@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica interesados en la memoria familiar, las migraciones y el exilio. La persecución política y las injusticias laborales ocupan un lugar central, por lo que se aleja de las historias familiares de tono ligero.",
+      "texto": "Encaja con lectores adultos de novela histórica interesados en una familia llegada a Badalona a principios del siglo XX. No encaja con quien evite relatos de huelgas, injusticias y huida, porque en 1936 los personajes se enfrentan a la brutalidad del franquismo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Hojas rojas aborda la historia contemporánea mediante las experiencias de tres generaciones de una familia asentada en Badalona. Los conflictos laborales, la represión y la necesidad de abandonar el país condicionan las decisiones de sus personajes.",
-      "evidencias": [
-        "titulo",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Hojas rojas reúne en 114 páginas la historia de tres generaciones familiares, desde su llegada a Badalona hasta la persecución franquista y el exilio. Su extensión reducida facilita llevar el ejemplar durante los desplazamientos y completar la lectura en pocas sesiones. El soporte impreso también permite marcar pasajes relacionados con la memoria familiar, los conflictos laborales y la conservación de la identidad cultural.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone seguir a tres generaciones entre la búsqueda de libertad y dignidad y la persecución que obliga a cruzar los Pirineos. En 114 páginas, Carles Martret i Adrubau concentra memoria familiar, identidad y lengua.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en Tapa blanda, suficiente para una novela de 114 páginas que se lee en pocas sesiones. Para subrayar o prestar el ejemplar, el papel facilita marcar pasajes y compartirlo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 1898-El padre ausente, de Alfonso De Sas, por situar el conflicto familiar en un marco histórico señalado desde el título. Frente a 36-39: Malos tiempos: Edición total, de Carlos Giménez, Hojas rojas se presenta como novela de tres generaciones vinculadas a Badalona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "663f52e1741fa92e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

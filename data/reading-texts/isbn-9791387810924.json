@@ -1,40 +1,42 @@
 {
   "id": "isbn-9791387810924",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen romance en serie y autores como Tarah DeWitt, con historias continuadas. No encaja con quien busca infantil o novela histórica sin componente romántico.",
+      "texto": "Se dirige a lectores que buscan una novela romántica integrada en una serie y disfrutan de historias centradas en las relaciones sentimentales. Encaja menos con quienes prefieren lecturas breves, dado que esta obra tiene 392 páginas.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "autores",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 392 páginas de Para toda la vida: Serie Spunes 2 (Contraluz) se sostienen cómodas para lectura larga en casa. En Kindle, el mismo texto se lleva entero en el móvil y permite ajustar letra y buscar nombres.",
+      "texto": "La tapa blanda reúne las 392 páginas en un ejemplar físico que puede conservarse junto a otros libros de la serie. Kindle permite transportar la novela en un dispositivo compatible y adaptar el tamaño de letra durante sesiones prolongadas de lectura.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "10 citas a ciegas (Ficción) comparte el terreno del romance contemporáneo, pero es título autoconclusivo frente a la segunda entrega de serie que indica Para toda la vida: Serie Spunes 2 (Contraluz). 25 citas y un café (ACTUAL) también se mueve en citas y relaciones actuales, con autoría distinta de Laura Alonso y sin numeración de saga.",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte con Para toda la vida: Serie Spunes 2 el interés por las relaciones sentimentales, pero distribuye su contenido en relatos de ambientación navideña. 31 días para enamorarte: Cada día, una carta presenta una estructura basada en cartas diarias, frente a la novela romántica integrada en una serie de Tarah DeWitt.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9791399120578"
+        "isbn-9788409929177",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d3aefb6c49ea034",
-  "origen": "meta-web"
+  "fuente_hash": "3a5552a08101c7d2",
+  "origen": "chatgpt-web"
 }

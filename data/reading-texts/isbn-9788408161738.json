@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen Star Wars. Aventuras en el espacio salvaje. La huida: Narrativa 1 de Cavan Scott y buscan ciencia ficción corta en castellano dentro de Aventuras e Infantil y juvenil. No encaja con quien quiere novela extensa sin vínculo previo a la saga.",
+      "texto": "Encaja con lectores infantiles que buscan aventuras y ciencia ficción en un volumen breve de 96 páginas. Quien busque una novela larga para adultos o un cómic encontrará aquí otra propuesta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda entre los formatos disponibles para Star Wars. Aventuras en el espacio salvaje. La huida: Narrativa 1. Con 96 páginas, es un volumen ligero que se lleva en mochila y se lee en ratos cortos.",
+      "texto": "La edición disponible es en tapa blanda, un formato ligero para llevar y leer fuera de casa. Sus 96 páginas hacen que el volumen resulte manejable para lectores infantiles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Star Wars. The High Republic: Tormenta Creciente (novela) (Star Wars: Novelas) en compartir autor, Cavan Scott, y universo. Se diferencia porque este título se presenta como Narrativa 1 y tiene 96 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411121156"
       ]
     }
   ],

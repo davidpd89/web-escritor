@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Drácula (CLÁSICOS - Clásicos a Medida), de Bram Stoker, encaja con lector juvenil que busca Terror y Clásicos en edición de Anaya Infantil y Juvenil. Con 192 páginas en tapa blanda, se aleja de quien quiere una edición extensa para adulto sin sello infantil.",
+      "texto": "Encaja con lectores juveniles que se acercan a Bram Stoker en una edición de 192 páginas. Quien busque el texto en una edición extensa para adultos preferirá otra presentación más larga.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 192 páginas, Drácula (CLÁSICOS - Clásicos a Medida) resulta ligero para llevar y manejar en clase. No hay otras opciones.",
+      "texto": "La edición disponible es en tapa blanda de Anaya Infantil y Juvenil, con 192 páginas. Es ligera para mochila, lectura escolar o personal, y se abre con facilidad sin manejar un tomo grueso de Bram Stoker. Quien quiera conservarla muchos años o regalarla en una presentación más sólida no tiene aquí opción en tapa dura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Drácula: 65 (Piel de clásicos), también de Bram Stoker. Esta edición, Drácula (CLÁSICOS - Clásicos a Medida), suma 192 páginas y se orienta al público juvenil, frente a una presentación distinta del mismo autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788497945356"
       ]
     }
   ],

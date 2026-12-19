@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788419958457",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca filosofía de Aristóteles sobre la amistad en solo 96 páginas. Queda fuera para quien quiera un tratado político extenso o narrativa.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda se maneja un ejemplar breve de 96 páginas, fácil de llevar y prestar. Es el formato que consta para leerlo en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Metafísica porque ambos son de Aristóteles y se sitúan en filosofía. Se diferencia por el tema de la amistad y por la brevedad de 96 páginas en tapa blanda.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791387896652",
+        "isbn-9791387896294"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f17f1fa3befeaf80",
+  "origen": "meta-web"
+}

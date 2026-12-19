@@ -1,29 +1,41 @@
 {
   "id": "isbn-9781021264350",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la alquimia y en los tratados vinculados a la historia de las ideas y las creencias. Su planteamiento como tratado de 352 páginas se aleja de una novela de aventuras o de una introducción general a la historia.",
+      "texto": "Encaja con lectores que buscan un tratado del arte de la alchimia, presentado por George Storkey con la imagen del palacio del rey. No encaja con quien espera química moderna o una novela de aventuras.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 352 páginas del tratado en castellano. Es una opción física para leer sus explicaciones y volver a pasajes relacionados con la alquimia, conservando el volumen como material de consulta.",
+      "texto": "La edición en tapa blanda suma 352 páginas del tratado del arte de la alchimia de George Storkey, publicado por Legare Street Press. Conviene para lectura seguida en casa, marcando pasajes y volviendo a ellos cuando se compara una parte con otra. Para llevarlo a diario resulta menos ligero que un ensayo breve sobre el mismo tema.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ceremonial Manual De Todo Lo Perteneciente Al Santo Sacrificio De La Misa Rezada Y Cantada...... porque ambos tienen forma de tratado o manual antiguo. Se diferencia porque este trata la alchimia y aquel la misa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021255303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e62baf814ae7f793",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a621c1cd620432f2",
+  "origen": "meta-web"
 }

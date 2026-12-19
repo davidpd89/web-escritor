@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Versos para no dormir (Alborada) está dirigido al público infantil interesado en la poesía y en la lectura compartida de textos en verso. Su propuesta encaja menos con niños que prefieren relatos narrativos o buscan una historia extensa.",
+      "texto": "Está destinado al público infantil que disfruta de la lectura en verso y de la poesía compartida en voz alta. Por su naturaleza poética, encaja menos con quienes prefieren cuentos en prosa o novelas con una trama extensa.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 48 páginas se presentan en una edición en tapa dura de Bookolia. Las cubiertas rígidas protegen el libro durante su manipulación por parte de los pequeños lectores, tanto en casa como en espacios de lectura compartida.",
+      "texto": "Sus 48 páginas en tapa dura permiten disponer de un volumen breve para la lectura individual o acompañada. La cubierta rígida aporta protección durante el uso repetido y facilita su conservación en una biblioteca infantil.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la expresión poética con Al norte de los versos, de Proyecto Versicos, y Antonio Machado. Poemas, de Antonio Machado. Frente a estas propuestas de distinta autoría, el libro de Nono Granero se presenta expresamente como poesía destinada al público infantil.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781471672040",
+        "isbn-9788467760149"
       ]
     }
   ],

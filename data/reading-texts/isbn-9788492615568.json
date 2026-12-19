@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan humor gráfico y relatos vinculados a la fantasía. Se dirige a quienes disfrutan de la narrativa visual frente a quienes prefieren una novela convencional desarrollada exclusivamente mediante texto.",
+      "texto": "Encaja con lectores adultos de cómic y humor que buscan una obra breve de 144 páginas, como ¿Pero qué es esto?, de Alex Gamsu Jenkins. No encaja con quien espera una novela solo en texto.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura resulta adecuada para conservar el cómic y consultarlo repetidamente. Sus 144 páginas ofrecen una extensión manejable para la lectura en papel y la incorporación a una colección de narrativa gráfica.",
+      "texto": "¿Pero qué es esto?, de Alex Gamsu Jenkins, viene en tapa dura, un formato que protege un cómic de 144 páginas pensado para hojearse y releerse. La cubierta rígida aguanta mejor el uso en la mochila y ayuda a mantener el ejemplar en buen estado si se presta. Es la única opción disponible, sin lectura en pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se diferencia de A calzón quitado (La Volátil), de Agustina Guerrero, en autoría y título, porque ¿Pero qué es esto? es de Alex Gamsu Jenkins. Ambos se comparan dentro del humor gráfico, pero con voces distintas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52f7fdbb2d5a50cb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9a0677c40b759afe",
+  "origen": "meta-web"
 }

@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien disfruta de relatos sobre la plaga de Midas y otras distopías contra el capitalismo, reunidos en 352 páginas por Frederik Pohl. No encaja con quien busca historias de pareja o de corte costumbrista, porque el foco está en futuros críticos del sistema.",
+      "texto": "Encaja con aficionados a la ciencia ficción y a los relatos que busquen un volumen denso de 352 páginas. Quienes prefieran una novela lineal de un solo arco o un texto ajeno a la especulación social notarán otra dinámica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La plaga de Midas y otras distopías contra el capitalismo: 133 (Alamut Serie Fantástica) solo está en Tapa dura, edición de Alamut con 352 páginas. La tapa dura protege el lomo de una antología de relatos que se relee por partes y queda bien como ejemplar de colección en estantería.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Pórtico (La Saga de los Heechee 1) (Nova), ambos de Frederik Pohl en ciencia ficción, pero aquel abre una saga y este reúne distopías contra el capitalismo. Frente a Abrazando la revolución, que también toca temas sociales, La plaga de Midas y otras distopías contra el capitalismo: 133 (Alamut Serie Fantástica) lo hace desde el relato fantástico en tapa dura.",
+      "modulo": "que_formato_elegir",
+      "texto": "Disponible en tapa dura, protege mejor sus 352 páginas en estantería y soporta bien las consultas o relecturas. Es una edición pensada para lectura de mesa o regalo antes que para llevar sin peso.",
       "evidencias": [
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Pórtico (La Saga de los Heechee 1), de Frederik Pohl, La plaga de Midas y otras distopías contra el capitalismo: 133 mantiene al mismo autor y el marco de ciencia ficción, pero se apoya en relatos en lugar de una novela de saga. Con Afectófono: Cuentos de ciencia ficción sobre dramas relacionales: 225 (Narrativa), de Jordi Brandia Lluis, coincide en el formato cuentístico y se separa por autoría y extensión.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788419260093",
-        "isbn-9788412354393"
+        "isbn-9791388263439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aae64902c1c7f401",
-  "origen": "meta-web"
+  "fuente_hash": "1c1f505797855bb4",
+  "origen": "gemini-web"
 }

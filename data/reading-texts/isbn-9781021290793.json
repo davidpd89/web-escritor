@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9781021290793",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Va dirigido a quien ya sigue la obra de Cayo Cornelio Tácito y quiere leer Los Anales De Cayo Cornelio Tácito, Volume 4... en castellano. Con 466 páginas, no es la entrada más cómoda para quien se acerque por primera vez al autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La única opción es la tapa blanda, que hace más llevaderas las 466 páginas tanto en lectura seguida como en consulta. La edición de Legare Street Press se presta a subrayar y a llevar el libro de un sitio a otro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Anales De Cayo Cornelio Tácito, Volume 3... es el paso previo natural dentro de la misma serie de Cayo Cornelio Tácito, con la misma materia y el mismo autor. El cuarto volumen, en cambio, continúa donde aquel se detiene.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021311924"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "904ab93197e16ce7",
+  "origen": "meta-web"
+}

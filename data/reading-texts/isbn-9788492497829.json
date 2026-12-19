@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en poder y política y en debates sobre movilización no violenta. Son 192 páginas en tapa blanda con autoría colectiva de Varios autores. No encaja con quien busca novela o un análisis académico de un solo autor.",
+      "texto": "Encaja con lectores adultos interesados en política y en una revolución mundial no violenta, como anuncia el título. No encaja con quien busca ficción o temas ajenos al debate político.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Hacia una revolucion mundial no violenta (SIN COLECCION) presenta 192 páginas en una edición manejable de Manuscritos. Es el único formato disponible, útil para lectura continuada y préstamo.",
+      "texto": "Solo consta en tapa blanda de Manuscritos, práctica para leer, subrayar y llevar sus 192 páginas a reuniones o clases. El formato flexible facilita anotar ideas y compartir pasajes en papel durante una conversación. No consta en pantalla, así que la consulta queda en el ejemplar físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Centroamérica: Un futuro en disputa (REALIDADES) porque ambos se mueven en asuntos políticos y sociales. Se diferencian en el alcance del título: este habla de una revolución mundial y el otro nombra una región concreta.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786072647442"
       ]
     }
   ],

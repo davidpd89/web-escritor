@@ -4,21 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan en castellano trucos de belleza, organización y vida cotidiana con Patry Jordan. No encaja si buscas novela o manual técnico, porque Secretos de chicas se encuadra en ocio y aficiones y ocio y tiempo libre.",
+      "texto": "Encaja con público juvenil interesado en un libro de Patry Jordan vinculado al ocio y al arte y diseño. No encaja con quien busca una novela juvenil de ficción o un manual de dibujo paso a paso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 288 páginas en la edición de Montena. La tapa blanda sirve para consultar con fotos y marcar páginas; el Kindle permite llevar las 288 páginas en el móvil y buscar rápido.",
+      "texto": "En tapa blanda, sus 288 páginas se llevan con facilidad en una mochila para consultarlas fuera de casa. En Kindle se lee en el móvil sin cargar el volumen impreso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Aprende a dibujar personajes en 50 modelos. Guías de dibujo paso a paso en su orientación práctica y juvenil hacia actividades creativas. Se diferencia porque aquel enseña dibujo de personajes, mientras este es un libro de Patry Jordan titulado Secretos de chicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410650664"
       ]
     }
   ],

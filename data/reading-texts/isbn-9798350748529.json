@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798350748529",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la dimensión espiritual del legado personal y la realización de buenas obras. Por su orientación religiosa, encaja menos con quienes buscan una narración de aventuras bélicas o un estudio histórico sobre mujeres guerreras.",
+      "texto": "Es para lectores adultos interesados en religión y espiritualidad y desarrollo personal, los ámbitos de El verdadero legado de una guerrera: Destinada para toda buena obra. No es para quien busca ficción o un texto sin componente espiritual.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se ofrece en tapa dura y cuenta con 310 páginas en castellano. Esta presentación permite conservarla como volumen físico de cubierta rígida y volver a consultar su contenido sobre legado personal y buenas obras.",
+      "texto": "Consta en Tapa dura, una elección adecuada para conservar o regalar El verdadero legado de una guerrera: Destinada para toda buena obra, de Elizabeth Plasencia, con 310 páginas. La cubierta rígida protege mejor un volumen de religión y espiritualidad y desarrollo personal que se consulta o se relee por partes. Para llevarlo a diario, en cambio, ese mismo formato añade peso frente a una tapa flexible.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Aprender a ser valiente / How We Learn to Be Brave, de Mariann Edgar Budde, por el eje de crecimiento personal que anuncia. Aquí escribe Elizabeth Plasencia y el libro alcanza 310 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073865227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b701863b414f3405",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63ccecf3575c0956",
+  "origen": "meta-web"
 }

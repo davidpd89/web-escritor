@@ -4,18 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Virginia Woolf y en reunir obras de una misma autora. Su combinación de ensayo y narrativa resulta menos adecuada para quien busque exclusivamente textos ensayísticos.",
+      "texto": "Encaja con lectores adultos que buscan a Virginia Woolf en un estuche con Una habitación propia y La señora Dalloway. Quien busque una sola obra extensa encontrará un conjunto breve de 163 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Clásicos se presenta como un estuche especial que reúne Una habitación propia y La señora Dalloway. Publicada el 19 de marzo de 2025, figura en formato de bolsillo y tiene 163 páginas en su ficha editorial.",
+      "texto": "Es la edición especial en estuche de Penguin Clásicos, en libro de bolsillo, publicada el 2025-03-19 dentro de Ediciones icónicas. Su rasgo frente a ediciones sueltas es reunir Una habitación propia y La señora Dalloway de Virginia Woolf en un solo conjunto de 163 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "fecha_publicacion",
@@ -24,7 +25,7 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La selección reúne Una habitación propia y La señora Dalloway, dos obras de Virginia Woolf de distinta naturaleza literaria. La primera corresponde al ámbito ensayístico y la segunda al narrativo, de modo que el conjunto permite acercarse a ambas vertientes de su escritura.",
+      "texto": "Aborda la obra de Virginia Woolf desde dos títulos reunidos en un mismo estuche. El enfoque combina Una habitación propia con La señora Dalloway, en lugar de limitarse a un único texto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -33,30 +34,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación disponible es en tapa blanda y formato de bolsillo, con 163 páginas registradas. Permite conservar juntas las obras anunciadas en el estuche y resulta más fácil de transportar que una edición de mayor tamaño.",
+      "texto": "Solo consta en tapa blanda, así que la elección es entre llevar este estuche en papel o buscar cada título por separado. Con 163 páginas en total, resulta ligero para leer Una habitación propia y La señora Dalloway seguidos y también manejable como regalo de Virginia Woolf.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un cuarto propio (Ensayo) comparte con este estuche la autoría de Virginia Woolf y la presencia de su obra ensayística, mientras que aquí se incorpora también La señora Dalloway. La casa encantada y otros cuentos (Contemporánea | Narrativa) ofrece otra aproximación a la narrativa de la misma escritora, centrada en cuentos en lugar de la combinación de obras del estuche.",
+      "texto": "Se compara con Un cuarto propio (Ensayo), también de Virginia Woolf, por centrarse en un texto ensayístico concreto. Este estuche se diferencia porque añade La señora Dalloway junto a Una habitación propia.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466373562",
-        "isbn-9788426430984"
+        "isbn-9788426430984",
+        "isbn-9788466373852"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07c94d8180c79617",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2d62a31e29b1a498",
+  "origen": "meta-web"
 }

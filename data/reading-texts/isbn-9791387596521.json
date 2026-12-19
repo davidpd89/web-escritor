@@ -4,48 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela gráfica interesados en la fantasía que explora las decisiones personales y sus consecuencias. Su conflicto existencial, centrado en el arrepentimiento y la insatisfacción vital, se aleja de las historias fantásticas orientadas principalmente a la acción.",
+      "texto": "Encaja con quien quiere seguir a Nora en novela gráfica, cuando a medianoche llega a una biblioteca y puede probar vidas que podría haber vivido. Quien prefiera solo texto sin dibujo encontrará aquí 256 páginas ilustradas a partir de la obra de Matt Haig, con Fred Fordham.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura combina narrativa gráfica y fantasía de carácter introspectivo. Las existencias alternativas que Nora puede experimentar sirven para explorar el peso de las decisiones, las oportunidades perdidas y la búsqueda de una vida satisfactoria, mediante la versión gráfica realizada por Fred Fordham.",
+      "texto": "Propone una lectura de fantasía sobre arrepentimientos y vidas alternativas, ordenada por una biblioteca a la que Nora llega a las doce de la noche. El centro está en elegir cómo vivir cuando se abren muchas opciones posibles.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 256 páginas de narrativa gráfica. El soporte físico permite apreciar la composición de las páginas y seguir la relación entre imágenes y texto, mientras que la cubierta rígida protege el volumen durante su conservación y relectura.",
+      "texto": "Solo consta en tapa dura, en la edición de Adn Editorial Grupo Anaya con 256 páginas. Para la novela gráfica de Matt Haig sobre Nora y la biblioteca de medianoche, ese acabado protege mejor el volumen si se relee, se presta o se regala. No hay opción en Kindle ni en tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vida imposible (Novela contemporánea) comparte autoría con esta obra de Matt Haig, aunque pertenece a una modalidad narrativa diferente. La Biblioteca de la Medianoche: La novela gráfica (AdN Editorial Grupo Anaya) incorpora el lenguaje visual de Fred Fordham para desarrollar una historia fantástica sobre las consecuencias de las decisiones personales.",
+      "texto": "Se compara con El Tren de la Medianoche, de Matt Haig, por compartir autoría y un título ligado a la medianoche, aunque este volumen es una novela gráfica sobre Nora. Frente a La vida imposible (Novela contemporánea), también de Matt Haig, la diferencia principal está en el formato visual de 256 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387596491",
         "isbn-9791387739324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca84c31f35ec5f49",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1e138812de031881",
+  "origen": "meta-web"
 }

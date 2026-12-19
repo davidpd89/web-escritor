@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía infantil y juvenil que siguen historias invernales de Anna Manso Munné. No encaja con quien busca ensayo o cocina, porque la editorial lo incluye en fantasía e infantil.",
+      "texto": "Está dirigido a lectores infantiles que disfrutan de la fantasía y buscan historias ambientadas en torno al invierno. Sus 192 páginas requieren mayor dedicación que un cuento breve, por lo que encaja menos con quienes todavía prefieren lecturas de pocas páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Especial Liana. El regalo de invierno, de Anna Manso Munné, solo está en Tapa dura, con 192 páginas en castellano de Ediciones SM publicado el 2026-10-15. La tapa dura resiste el uso repetido, queda bien como regalo y mantiene abiertas las páginas de fantasía infantil.",
+      "texto": "La edición en tapa dura reúne 192 páginas en castellano y ofrece una encuadernación rígida para conservar el libro después de su lectura. Su extensión permite repartir la historia en varias sesiones de lectura individual o acompañada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito de la fantasía infantil con Abril Abremundos 1 - El bosque susurrador, de Mar Benegas. Mientras este último combina magia, aventuras y humor, Especial Liana. El regalo de invierno presenta una temática estacional vinculada al invierno desde su propio título.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "412a73711ff964ba",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

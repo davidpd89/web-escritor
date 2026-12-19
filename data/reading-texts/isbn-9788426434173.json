@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan combinar la lectura de Federico García Lorca con una propuesta visual. Quienes prefieran una novela con una trama continuada encontrarán aquí una experiencia de lectura diferente, centrada en el lenguaje poético.",
+      "texto": "Esta edición se dirige a lectores interesados en la poesía de Federico García Lorca que también disfrutan de su interpretación visual. Encaja menos con quienes prefieren una experiencia de lectura exclusivamente textual o buscan una narración en prosa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +13,30 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Lumen es su carácter ilustrado y la participación de Ilu Ros junto a Federico García Lorca. Presenta la obra en castellano, dentro de un volumen de 176 páginas encuadernado en tapa dura.",
+      "texto": "Romancero gitano (edición ilustrada) reúne la obra poética de Federico García Lorca con la aportación visual de Ilu Ros. Lumen publica esta versión en castellano, encuadernada en tapa dura y con una extensión de 176 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar la edición ilustrada como volumen de biblioteca personal o destinarla a regalo. Sus 176 páginas ofrecen una extensión manejable para alternar la lectura de los poemas con la observación de las ilustraciones.",
+      "texto": "La tapa dura protege las 176 páginas de esta edición ilustrada durante su conservación y relectura. Su presentación física permite apreciar conjuntamente los poemas y las imágenes, tanto en una biblioteca personal como en un ejemplar destinado a regalo.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS) comparte la autoría de Federico García Lorca y el tratamiento visual de su poesía, aunque reúne una selección de veinte textos. Llanto por Ignacio Sánchez Mejías: (edición glosada): 47 (el paseo central) ofrece otro acercamiento al mismo poeta, mediante una edición acompañada de glosas en lugar de una propuesta centrada en la ilustración.",
+      "texto": "Romancero gitano (edición ilustrada) comparte con Manos de primavera: Antología poética (No ficción ilustrados) la combinación de poesía de Federico García Lorca y expresión visual. La primera presenta un poemario concreto acompañado por Ilu Ros, mientras la segunda reúne una selección poética con la participación de Aitor Saraiba.",
       "evidencias": [
         "titulo",
         "autores",
@@ -42,13 +44,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419188632",
-        "isbn-9791388306570"
+        "isbn-9788417671419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e15bab22c72d44b0",
+  "fuente_hash": "4dbdd265eb4d848e",
   "origen": "chatgpt-web"
 }

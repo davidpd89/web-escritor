@@ -4,17 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia, la escritura biográfica y el ensayo. Por su orientación hacia la no ficción, responde a intereses distintos de quienes buscan una novela histórica o una narración de aventuras.",
+      "texto": "Dominus Dei encaja con lectores interesados en la no ficción histórica, el ensayo y la literatura biográfica. Su orientación temática se aleja de las preferencias de quienes buscan principalmente novelas de ficción o relatos de aventuras.",
       "evidencias": [
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 157 páginas, la edición en tapa blanda resulta manejable para alternar la lectura en casa con los desplazamientos. Su extensión también facilita distribuir la lectura en sesiones breves.",
+      "texto": "La tapa blanda presenta Dominus Dei en un volumen de 157 páginas. Su extensión permite llevarlo durante desplazamientos y utilizar el ejemplar físico para marcar pasajes o incorporar notas de lectura.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benito Arias Montano: En la escondida senda (Ensayo) comparte con Dominus Dei su vinculación con el género ensayístico. Se distinguen por su planteamiento nominal y su autoría: el primero identifica expresamente a una figura histórica en el título, mientras que el segundo está firmado por Javier M. Pernía Casas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388127298"
       ]
     }
   ],

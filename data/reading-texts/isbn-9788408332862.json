@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que disfrutan de escenarios donde las apariencias resultan engañosas y escapar constituye un desafío. Al tratarse del segundo volumen de una saga, se ajusta menos a quienes prefieren comenzar una historia independiente.",
+      "texto": "Encaja con lectores de misterio que siguen sagas con un escenario cerrado y engañoso. No es el punto de entrada para quien quiera empezar desde el principio, porque es el segundo volumen.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Victor Dixen combina el misterio con elementos de aventura en una historia centrada en Eversand. La dificultad para abandonar este lugar constituye uno de los conflictos de una trama que continúa la desarrollada en el volumen anterior.",
+      "texto": "Victor Dixen sitúa la acción en Eversand, con la idea de que entrar es fácil y escapar es otra historia. Sus 416 páginas continúan una saga, así que la lectura pide seguir el orden de los volúmenes.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite incorporar las 416 páginas de este volumen a una colección física de la saga. Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra sin transportar el ejemplar.",
+      "texto": "En tapa blanda, sus 416 páginas forman un ejemplar manejable para leer en casa o llevar. En Kindle se lleva entero en el móvil, útil si se leen varios volúmenes seguidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Los misterios de Eversand 1. La doncella, de Victor Dixen, porque comparte saga y lugar. Se diferencia de Los misterios de Eversand 3. La esposa, también de Victor Dixen, por ir antes en la serie, como segundo volumen frente al tercero.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408331506",
+        "isbn-9788408332886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ab55e3cf15fc6d9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d8dd9f3e98b59fd8",
+  "origen": "meta-web"
 }

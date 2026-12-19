@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en filosofía, religión y espiritualidad y ensayo que buscan un homenaje a Manuel Sacristán desde voces como Lopez y Vazquez. No encaja con quien busque ficción o una introducción breve, porque El legado en un maestro : homenaje a Manuel Sacristán se presenta en 328 páginas en tapa blanda.",
+      "texto": "Encaja con quien busca un homenaje a Manuel Sacristán en un volumen de 328 páginas firmado por Lopez y Vazquez. No encaja con quien espera una novela o una biografía narrativa al uso, porque el título lo plantea como legado y homenaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en edición de Ediciones de Intervención Cultural. Esas 328 páginas en tapa blanda facilitan el subrayado y la consulta pausada propia del ensayo.",
+      "texto": "El legado en un maestro: homenaje a Manuel Sacristán se ofrece en tapa blanda de Ediciones de Intervención Cultural. Con 328 páginas, la cubierta flexible ayuda a abrirlo sobre la mesa, subrayar y volver a pasajes concretos durante el estudio. Si se va a consultar a menudo o a prestar, conviene protegerlo porque ese grosor castiga más el lomo flexible.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "edicion",
+        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Breve historia de la esperanza, de Mathieu Bélisle, por el tono reflexivo que anuncia ese título. Se diferencia en el centro: este libro es un homenaje a Manuel Sacristán, mientras que el otro se organiza en torno a la esperanza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399185881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbcf374adbd8c474",
+  "fuente_hash": "031c4b8d7b4b09e0",
   "origen": "meta-web"
 }

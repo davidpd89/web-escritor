@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales de producto y diseño que quieren medir complejidad de interfaz con el método de Antonio Santafé Castellar. No encaja con quien busca ficción o manuales de otra materia, porque es un texto técnico centrado en interfaz.",
+      "texto": "GED Complexity Index: La metodología para medir la complejidad de una interfaz se dirige a lectores que necesitan estudiar la medición de complejidad en interfaces. Su planteamiento metodológico y sus 217 páginas lo sitúan en el ámbito de los manuales y la formación técnica. No responde a quien busque una introducción narrativa a la tecnología ni una lectura de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "GED Complexity Index: La metodología para medir la complejidad de una interfaz, de Antonio Santafé Castellar, solo está en Tapa blanda, con 217 páginas editadas por Greyframe_ en castellano. Ese volumen en tapa blanda permite tenerlo abierto sobre la mesa, subrayar definiciones y volver a los esquemas durante una auditoría de interfaz.",
+      "texto": "GED Complexity Index: La metodología para medir la complejidad de una interfaz está editado en tapa blanda y consta de 217 páginas. Esta presentación permite trabajar con el libro físicamente, consultar apartados y tomar notas durante el estudio de la metodología. La edición de Greyframe_ está escrita en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte con GED Complexity Index: La metodología para medir la complejidad de una interfaz el carácter de manual formativo, pero trata fiscalidad y no interfaz. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, también es de formación, con foco en talento y transformación digital.",
+      "texto": "(ADGD349PO) Programa avanzado en transformación digital y GED Complexity Index: La metodología para medir la complejidad de una interfaz comparten una orientación formativa relacionada con la tecnología. El libro de María José Rivas aborda la transformación digital, mientras que Antonio Santafé Castellar se centra específicamente en medir la complejidad de una interfaz. La diferencia principal está entre estudiar un proceso amplio de transformación y una metodología de evaluación concreta.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6598b800bf8082a",
-  "origen": "meta-web"
+  "fuente_hash": "f27c13e10334ee2c",
+  "origen": "copilot-web"
 }

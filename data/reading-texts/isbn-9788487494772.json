@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita identificar especies leñosas ibéricas en campo, por su planteamiento como Guía de las especies fundamentales. No encaja con quien busca narrativa o ensayo generalista, porque Flora leñosa ibérica: Guía de las especies fundamentales de José Luis Lozano Terrazas es una guía de referencia de 300 páginas.",
+      "texto": "José Luis Lozano Terrazas orienta Flora leñosa ibérica: Guía de las especies fundamentales hacia lectores que buscan consulta botánica y divulgación científica sobre especies leñosas. Quienes prefieran narrativa o un acercamiento panorámico a otros ámbitos naturales no encontrarán aquí el enfoque principal.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se encuentra solo en Tapa blanda, con 300 páginas en castellano de Valencia Fruits. Flora leñosa ibérica: Guía de las especies fundamentales de José Luis Lozano Terrazas, con 300 páginas, resulta manejable para consulta en campo. La tapa blanda de Valencia Fruits pesa menos que la dura y entra en mochila junto al resto del equipo.",
+      "texto": "Disponible en Tapa blanda, esta edición de Valencia Fruits reúne 300 páginas en un volumen manejable para consulta puntual o transporte en mochila. No dispone de edición en tapa dura, Kindle ni audiolibro para quienes prioricen resistencia de biblioteca o escucha.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "titulo",
-        "autores",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El libro de los pájaros: Una guía de campo para los amantes de la belleza, de Robert Macfarlane comparte la vocación de obra de referencia vinculada a la naturaleza, pero se ciñe a la flora leñosa ibérica frente a la mirada ornitológica y literaria del título inglés. Respecto a Atlas de aves nidificantes de la Comarca de Pamplona = Iruñerriko hegazti habiagileen atlasa, de Xabier Esparza, Maite Laso, Olatz Aizpurua, Luis M. Carrascal, Javier Rodríguez-Pérez, Juan Arizaga, difiere en el ámbito geográfico y en el grupo taxonómico.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410192508",
+        "isbn-9791388324253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7312ed0aa1cba2a9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

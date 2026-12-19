@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca relatos breves en castellano firmados por Peter Stamm con una lectura contenida. Cuando oscurece: 399 (Narrativa del Acantilado) suma 160 páginas y se inscribe en narrativa contemporánea, así que no encaja si se espera novela larga o trama continuada.",
+      "texto": "Peter Stamm reúne en Cuando oscurece: 399 una propuesta pensada para quienes buscan relatos breves y narrativa contemporánea. Resulta menos indicada para lectores que prefieran novelas extensas de trama continuada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda según formatos disponibles. Con 160 páginas resulta ligero de llevar y de manejar, cómodo para lectura en trayectos cortos y para tener a mano en estantería.",
+      "texto": "La edición en Tapa blanda reúne 160 páginas ligeras, fáciles de llevar en mochila o leer en sesiones cortas. Editorial Acantilado publicó este ejemplar en castellano el 2026-09-09.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis en el formato de piezas cortas, pero se separa por la autoría de Peter Stamm y su extensión de 160 páginas. Tampoco comparte el tono festivo ni infantil de 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio: 100% Jaimito.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256774",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0093a29420ad4cda",
-  "origen": "meta-web"
+  "fuente_hash": "5cc3a64213bb1fd9",
+  "origen": "gemini-web"
 }

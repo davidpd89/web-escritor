@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue debates sobre inteligencia artificial y quiere 21 diálogos sobre la coevolución Humano+IA firmados por Florin Armasu Popu. Con 415 páginas de ensayo y filosofía, no encaja con quien busca guía técnica inmediata o ficción.",
+      "texto": "Se orienta a lectores interesados en las implicaciones filosóficas de la inteligencia artificial y su relación con el ser humano. El planteamiento mediante 21 diálogos responde a una búsqueda de reflexión conceptual más que de instrucciones técnicas para utilizar herramientas informáticas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. Con 415 páginas, la tapa blanda aguanta mejor la lectura con marcas y la consulta por diálogos, y el Kindle permite llevar los 21 diálogos y buscar términos.",
+      "texto": "La edición en papel contiene 415 páginas y permite realizar anotaciones manuscritas durante la lectura de los diálogos. Kindle facilita la consulta del ensayo en distintos dispositivos compatibles y permite ajustar el tamaño de la letra.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tercera inteligencia: Seth & Noēsis: 21 diálogos sobre la coevolución Humano+IA comparte el terreno de la reflexión filosófica con (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano). Florin Armasu Popu aborda la relación entre humanidad e inteligencia artificial, mientras que Alejandro Llano Cifuentes centra su estudio en la filosofía trascendental.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431340995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e178a22e7fe56055",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

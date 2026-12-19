@@ -4,37 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los orígenes del fútbol sevillano y en la historia del Sevilla Fútbol Club, de Alberto del Campo Tejedor. Quien busque una crónica centrada en el fútbol actual o en otro club encontrará aquí un enfoque histórico y local.",
+      "texto": "Encaja con quien busca historia del fútbol sevillano a través del Sevilla Fútbol Club y acepta un volumen de 536 páginas. Alberto del Campo Tejedor centra el título en los orígenes, así que sirve para consultar etapas concretas y leer con calma. No encaja con quien prefiere un repaso breve o una historia general sin foco en ese club.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 536 páginas se prestan a la lectura pausada en casa y a la consulta por capítulos. Es un volumen extenso, así que conviene reservarlo para ratos largos más que para llevarlo a todas partes.",
+      "texto": "La opción es la tapa blanda de El Paseo Editorial, con fecha de 18 de mayo de 2026 y 536 páginas. Conviene para lectura pausada y consulta en casa, con marcadores en los orígenes del fútbol sevillano. Para transportarla cada día resulta gruesa, y la tapa blanda exige cuidado si se consulta a menudo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Historia del Real Betis Balompié: Los orígenes del fútbol sevillano (el paseo memoria), también de Alberto del Campo Tejedor, comparte el mismo periodo y la misma ciudad, pero cambia el club protagonista. El gran teatro del fútbol: Héroes y villanos del deporte que explica nuestro mundo, del mismo autor, aborda el fútbol desde personajes y episodios, no desde la historia de un club.",
-      "evidencias": [
-        "afines_catalogo",
-        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "titulo"
-      ],
-      "enlaces": [
-        "isbn-9788413843858",
-        "isbn-9788419188878"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: repite otro bloque",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "38640213455a061c",
+  "fuente_hash": "ee310969ec4f9649",
   "origen": "meta-web"
 }

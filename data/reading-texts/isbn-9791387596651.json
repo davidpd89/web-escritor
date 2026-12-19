@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Triángulo, de Carlos Bardem, encaja con lectores de narrativa contemporánea que buscan una novela extensa de 496 páginas en castellano. Quien espere un libro infantil breve o una trama juvenil de instituto no encontrará aquí ese registro.",
+      "texto": "Triángulo, de Carlos Bardem, pertenece a la narrativa contemporánea y se orienta a lectores adultos de ficción general. Sus 496 páginas plantean una lectura de extensión considerable. Por su clasificación literaria, encaja menos con quien busca específicamente fantasía, literatura infantil o manuales de carácter práctico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Circula en Tapa blanda y Kindle, con 496 páginas que en papel piden lectura asentada y en digital permiten llevar el texto completo en el móvil. La tapa blanda facilita el préstamo y la anotación, el Kindle la lectura nocturna con luz regulable.",
+      "texto": "Triángulo puede leerse en tapa blanda o Kindle, con una edición impresa de 496 páginas. El papel permite mantener el volumen en una biblioteca física y leer sin dispositivo electrónico. Kindle facilita transportar una novela de esta extensión en un lector digital o en el móvil.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Triángulo comparte etiqueta de narrativa contemporánea pero con autoría individual de Carlos Bardem y mayor extensión de 496 páginas. Comparado con 25 últimos veranos (Memorias), de Stephan Schäfer, se distingue por ser ficción narrativa y no relato de memorias, aunque ambos se presentan en tapa blanda.",
+      "texto": "Triángulo y (A)típicas comparten su presencia en un catálogo de narrativa, aunque tienen autorías diferentes: Carlos Bardem firma el primero y Laura Távora de la Riva y Paula Domínguez Domínguez aparecen vinculadas al segundo. La diferencia comprobable está en esa autoría individual frente a la compartida. Triángulo se presenta expresamente como narrativa contemporánea.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24b8454572711e5f",
-  "origen": "meta-web"
+  "fuente_hash": "056350dcaa9555ee",
+  "origen": "copilot-web"
 }

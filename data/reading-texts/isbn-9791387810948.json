@@ -3,17 +3,26 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 444 páginas de Temporada de cosecha: Trilogía Masacre 2 (Contraluz) se conservan mejor para relectura y préstamo; en Kindle se lleva entera en el móvil y facilita continuar la trilogía. La elección depende de si se quiere objeto o lectura ligera en desplazamiento.",
+      "modulo": "para_quien",
+      "texto": "Brynne Weaver firma Temporada de cosecha: Trilogía Masacre 2, una propuesta que cruza romance, misterio y humor en 444 páginas. Resulta adecuada para lectores acostumbrados a tramas oscuras con giro irónico y menos indicada para quienes busquen un drama realista sin tensión criminal.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 444 páginas se reparten entre Tapa blanda y Kindle. Quien quiera estantería o subrayado físico tiene la edición impresa, mientras que Kindle facilita leerlo en el móvil o en viajes sin sumar peso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Leather & Lark: La trilogía del amor caótico, 2 (Novela romántica) es de la misma autora, Brynne Weaver, y comparte tono entre romance y humor oscuro, aunque pertenece a otra trilogía. Scythe & Sparrow: La trilogía del amor caótico, 3 (Novela romántica) continúa esa línea caótica, mientras que Temporada de cosecha: Trilogía Masacre 2 (Contraluz) avanza la Trilogía Masacre como segundo volumen.",
+      "texto": "Resulta cercana a Temporada de turistas: Trilogía Masacre 1 y a Leather & Lark: La trilogía del amor caótico, 2 (Novela romántica), ambas de Brynne Weaver. Frente a la primera, el título lo identifica como el n.º 2 de la serie; frente a la segunda, cambia de trilogía dentro de la misma autora.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,12 +30,12 @@
       ],
       "enlaces": [
         "isbn-9791387739379",
-        "isbn-9791387739621"
+        "isbn-9791387810313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd8f8858130f6b73",
-  "origen": "meta-web"
+  "fuente_hash": "0f5f933eec5b52c7",
+  "origen": "gemini-web"
 }

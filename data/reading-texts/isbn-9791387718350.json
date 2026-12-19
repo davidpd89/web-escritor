@@ -4,8 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del cómic y la novela gráfica con un toque de ciencia ficción, porque El oso bipolar, de Federico Cacciapaglia, cuenta su historia en 112 páginas de lectura visual. No encaja con quien busque una novela larga solo de texto ni con quien prefiera historias sin elemento fantástico.",
+      "texto": "Federico Cacciapaglia firma El oso bipolar, cómic y novela gráfica de 112 páginas con humor y aventuras. Encaja con público infantil que lea cómic; no encaja con quien busque solo texto.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el formato disponible para El oso bipolar, de Federico Cacciapaglia. Las 112 páginas de cómic y novela gráfica en papel permiten seguir las viñetas a página completa y compartirlo con lectores infantiles. Quien prefiera pantalla tendrá que asumir el ejemplar físico.",
+      "evidencias": [
+        "formatos_disponibles",
         "titulo",
         "autores",
         "numero_paginas",
@@ -13,33 +24,21 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 112 páginas en castellano de El oso bipolar se manejan con facilidad y se llevan en la mochila o el bolso. La edición de Cómic es la única presentación disponible, así que es la opción para leerlo en casa o fuera sin preocuparse por un volumen rígido.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Astro-ratón y Bombillita 08: El planeta robot (MAMUT 6+), El oso bipolar comparte el formato de cómic infantil con un protagonista animal. Frente a Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), se diferencia por su autoría de Federico Cacciapaglia y su extensión de 112 páginas.",
+      "texto": "Astérix y los normandos. Edición especial, de René Goscinny, es otra lectura de cómic con autoría distinta. El oso bipolar se diferencia por Federico Cacciapaglia y por sus 112 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788413714905",
-        "isbn-9788427222823"
+        "isbn-9788469646472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7dd54c22dd279fc9",
+  "fuente_hash": "c6b7453c8d43eded",
   "origen": "meta-web"
 }

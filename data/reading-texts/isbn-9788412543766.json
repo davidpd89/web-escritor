@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una lectura muy breve de 54 páginas firmada por Errikarta Rodríguez y Eduardo Blázquez Mateos, con vínculo a Arte y diseño. Quien busque novela extensa con desarrollo largo de personajes no lo encontrará en Las lágrimas de Julieta (AMARANTE NARRATIVA).",
+      "texto": "Encaja con quien busca narrativa contemporánea breve de Errikarta Rodríguez y Eduardo Blázquez Mateos, en 54 páginas. La edición de Editorial Amarante de 2022 se lee en poco tiempo y deja espacio para releerla. No encaja con quien quiere una novela extensa.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las lágrimas de Julieta (AMARANTE NARRATIVA) está disponible en Tapa blanda, con 54 páginas que se leen de una sentada y se guardan fácil. Ese formato permite regalarlo o llevarlo en el bolso sin ocupar sitio.",
+      "texto": "Solo está en Tapa blanda, en Editorial Amarante, muy ligera por sus 54 páginas. Las lágrimas de Julieta se lleva en un bolso y se presta con facilidad. Quien prefiera pantalla tendrá que usar el papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Juana I, reina sonámbula (AMARANTE NARRATIVA), de Errikarta Rodríguez, Eduardo Blázquez Mateos, comparte autores y sello Editorial Amarante, con otra figura femenina como eje. Frente a Los laberintos del Caballero Oscuro: Viaje interior a Florencia (AMARANTE NARRATIVA), también de Eduardo Blázquez Mateos, mantiene la veta artística, cambiando el escenario a Florencia.",
+      "texto": "Se acerca a Juana I, reina sonámbula, de Errikarta Rodríguez y Eduardo Blázquez Mateos, por autoría compartida. Se diferencia porque Las lágrimas de Julieta tiene 54 páginas y salió en Editorial Amarante en 2022. Quien busque una lectura muy breve de ambos autores tiene aquí esa medida.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ],
       "enlaces": [
-        "isbn-9788412637335",
-        "isbn-9788412798425"
+        "isbn-9788412637335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3591c181106ad8f6",
+  "fuente_hash": "497600423d1d405a",
   "origen": "meta-web"
 }

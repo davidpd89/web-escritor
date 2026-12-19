@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las familias, las desigualdades sociales y las políticas públicas, especialmente en un contexto universitario. No encaja con quien busque un manual de consejos domésticos ni una lectura ligera sobre crianza.",
+      "texto": "Encaja con lectores de ensayo sobre familias, desigualdades sociales y políticas públicas, en 256 páginas. No encaja con quien busque consejos prácticos de crianza o una novela sobre la familia.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar sus 256 páginas con notas y marcadores durante el estudio. Esa extensión permite trabajar el texto por capítulos sin que resulte un volumen difícil de transportar.",
+      "texto": "La tapa blanda de Bellaterra Edicions facilita subrayar, anotar al margen y consultar sus 256 páginas en un uso académico o profesional sobre familias y políticas públicas. Su peso contenido ayuda a llevarlo a clase, a una reunión o a la biblioteca junto a otros ensayos. Es el formato disponible, sin edición en tapa dura para archivo ni en pantalla para buscar términos al instante.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de escribir ficción: Apuntes de escritores contemporáneos (Guías del escritor/Textos de referencia), de Varios autores, comparte la autoría colectiva y el carácter de referencia, aunque trata de escritura y no del cuidado. #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, también es una obra colectiva de consulta, centrada en la fiscalidad y no en las familias.",
+      "texto": "Se compara con Cartografía social de Chile 2025 por el interés social y territorial que anuncia su título. Se diferencia de Espill 77, un número suelto frente a este ensayo centrado en el cuidado.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411782289",
-        "isbn-9788434440869"
+        "isbn-9789563575385",
+        "isbn-9788411187411"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27f83c2eb734aa22",
+  "fuente_hash": "466a86465405f520",
   "origen": "meta-web"
 }

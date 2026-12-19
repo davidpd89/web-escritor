@@ -4,15 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes y adultos interesados en los relatos navideños con elementos sobrenaturales y conflictos morales. Quienes busquen una historia exclusivamente festiva encontrarán también episodios inquietantes relacionados con la muerte y el arrepentimiento.",
+      "texto": "Encaja con quienes buscan un relato breve de fantasía clásica centrado en la redención en Nochebuena; no es la opción indicada para quien espere una novela extensa o realismo sin elementos sobrenaturales. Charles Dickens firma esta edición de 112 páginas en Gribaudo.",
       "evidencias": [
+        "autores",
         "categorias",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un clásico fantástico que utiliza las apariciones sobrenaturales para explorar la transformación personal. El conflicto gira alrededor de la conducta de un hombre de negocios enfrentado a distintas perspectivas temporales de su existencia.",
+      "texto": "Propone una lectura fantástica de corta extensión articulada en torno a la visita de Jacob Marley y los tres Espíritus de la Navidad a Ebenezer Scrooge. El conflicto gira en torno al cambio de actitud de un empresario avaro durante una sola noche.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,16 +23,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta una edición de 112 páginas que permite completar el relato en pocas sesiones y conservarlo para futuras lecturas navideñas. Kindle facilita leerlo en el móvil o en un lector electrónico sin transportar el ejemplar físico.",
+      "texto": "Tapa blanda ofrece un objeto ligero de 112 páginas, práctico para regalar o leer de una sentada; Kindle resulta útil para llevarlo en el móvil o tablet sin sumar volumen. Gribaudo publica esta edición en castellano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte obra y autoría con Cuento de Navidad: 46 (Pequeños Placeres), de Charles Dickens, aunque esta edición se presenta bajo el sello de Gribaudo. Frente a Cuentos de Navidad: Edición especial con cantos tintados, de Charles Dickens, se diferencia por centrarse en un único relato sin el reclamo de edición especial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9789361909955",
+        "isbn-9791370192709",
+        "isbn-9791399221107",
+        "isbn-9791370093457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d9284eed10dcbcd",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

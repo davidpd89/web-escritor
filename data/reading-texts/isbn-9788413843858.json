@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el fútbol como fenómeno cultural y quiere leer a Alberto del Campo Tejedor sobre héroes y villanos. No encaja con quien busca una novela o una biografía de un solo jugador, porque el libro se incluye en ensayo y tiempo libre.",
+      "texto": "Encaja con quien lee ensayo sobre fútbol y quiere pensar el deporte desde sus héroes y villanos, como anuncia El gran teatro del fútbol. Alberto del Campo Tejedor lo plantea en 472 páginas, para una lectura pausada y con subrayados. No encaja con quien busca solo resultados, alineaciones o una guía práctica de entrenamiento.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 472 páginas dan un tomo extenso pero manejable para subrayar y llevar. La editorial La Esfera de los Libros lo publica en castellano en ese formato, pensado para consulta continua.",
+      "texto": "La opción es la tapa blanda de La Esfera de los Libros, publicada el 22 de junio de 2022, con 472 páginas. Es un volumen para leer en casa, marcar pasajes sobre fútbol y volver a capítulos concretos. Para llevarlo a diario pesa más que un ensayo breve, y la tapa blanda se resiente antes con el uso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Antropología del fútbol: La cara oculta del jugador: 18, de Alberto del Campo Tejedor, por autor y tema. Este título plantea el fútbol como gran teatro y suma 472 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410043275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "538e8c514a074027",
+  "fuente_hash": "5a296bc415c8489a",
   "origen": "meta-web"
 }

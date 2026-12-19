@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que siguen League of Legends y buscan una novela de 448 páginas en tapa dura de Montena. No encaja con quien evite fantasía vinculada a videojuegos o prefiera historias sin universo de juego.",
+      "texto": "Encaja con quien quiere una novela de fantasía y aventuras ligada a League of Legends, con 448 páginas. No encaja con quien busca una historia independiente de ese universo.",
       "evidencias": [
-        "categorias",
         "titulo",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Ruination. Una novela de League of Legends (Montena) de Anthony Reynolds, con 448 páginas, aguanta mejor la relectura y luce en estantería. En Kindle se transporta ligero y permite leerlo en el móvil.",
+      "texto": "La tapa dura protege mejor un volumen de 448 páginas pensado para conservar. En Kindle se evita el peso y se lee en pantalla en cualquier sitio.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
-        "autores",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, por la fantasía de aventuras. Se diferencia en que este libro se presenta como novela de League of Legends.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddf466c99267946d",
+  "fuente_hash": "bb8ca4c383bc1b08",
   "origen": "meta-web"
 }

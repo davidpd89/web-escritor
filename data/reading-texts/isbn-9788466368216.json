@@ -4,46 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en interpretar la actualidad mediante cifras y razonamientos cuantitativos. Encaja menos con quienes buscan un manual especializado de matemáticas o una guía de gestión empresarial.",
+      "texto": "Encaja con quien lee divulgación científica y economía y empresa y quiere usar los números para interpretar lo que sucede, como plantea Tim Harford en 10 reglas para comprender el mundo. Sus 336 páginas piden una lectura seguida de no ficción, no una consulta rápida de datos sueltos. No encaja con quien busque ficción, un manual técnico de una sola materia o respuestas sin razonamiento numérico.",
       "evidencias": [
+        "categorias",
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la utilidad de los números para interpretar acontecimientos y comprender la realidad. Tim Harford organiza este planteamiento alrededor de 10 reglas que relacionan el conocimiento cuantitativo con cuestiones económicas y científicas.",
+      "texto": "Tim Harford organiza el libro en 10 reglas para comprender el mundo y parte de una idea clara: cómo los números pueden explicar y mejorar lo que sucede. El enfoque cruza economía y empresa con divulgación científica, así que una misma regla sirve para mirar cifras cotidianas y decisiones públicas. En 336 páginas, el recorrido es de explicación general, no de cálculo especializado paso a paso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo facilita el transporte de sus 336 páginas y la lectura fuera de casa. El soporte impreso también permite marcar las reglas y recuperar pasajes durante consultas posteriores.",
+      "texto": "Está disponible en tapa blanda, en libro de bolsillo de Penguin Bolsillo, fácil de llevar para leer por partes. Sus 336 páginas se leen en papel, sin otro formato entre los disponibles.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Inteligencia Artificial2027: Presente y futuro el interés por comprender cuestiones del mundo contemporáneo. Mientras ese título se concentra en la inteligencia artificial y su evolución, Tim Harford aborda la interpretación de la realidad mediante los números.",
+      "texto": "Se parece a Coexistencia: La nueva era de la IA (Desarrollo personal), de Ethan Mollick, en tratar un asunto actual para público general. Se diferencia de CIENCIA de los ALIMENTOS: Diseño experimental, de Cristian Rojas y Davide Ballabio, cuyo título apunta a un diseño experimental concreto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409942893"
+        "isbn-9788420013541",
+        "isbn-9791387513788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ded9e32d862cfd51",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

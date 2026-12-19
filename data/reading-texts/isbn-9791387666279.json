@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien trabaja con políticas públicas y quiere entender cómo evaluarlas por efectos. No encaja con quien busca historia política narrada o manual partidista, sino con lector de economía y poder y política.",
+      "texto": "Adecuado para quienes siguen la economía aplicada, la gestión pública o el debate sobre políticas públicas y buscan un criterio basado en resultados. No convencerá a lectores que esperen un manual introductorio de teoría económica general ni un texto de opinión partidista.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la evaluación de las políticas públicas y defiende evaluar por sus efectos y no por sus intenciones. Lo plantea desde economía y política, con 160 páginas de exposición breve.",
+      "texto": "Defiende evaluar las políticas públicas por sus efectos reales y no por las intenciones declaradas, bajo la autoría de Juan Luis Jiménez y Javier Campos. Se sitúa en el cruce entre economía, ensayo y análisis político en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda y Kindle, ambos con 160 páginas de lectura breve. La Tapa blanda de Aula Magna Proyecto Clave Mcgraw Hill permite subrayar y prestar en clase o despacho. En Kindle cabe entero en el móvil y facilita buscar por términos como efectos o intenciones durante reuniones.",
+      "texto": "En tapa blanda, sus 160 páginas en Aula Magna Proyecto Clave Mcgraw Hill resultan cómodas para subrayar y consultar en clase o despacho. En Kindle, el mismo contenido cabe en el móvil o lector electrónico para repasos rápidos y desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global por su atención a los mecanismos económicos, pero aquí el foco recae en la evaluación técnica de políticas públicas. Frente a A toda máquina: China y la gran carrera por el futuro, ofrece una mirada más acotada al diseño y control de intervenciones públicas que a la geopolítica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410424470",
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "090f02c447eec131",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

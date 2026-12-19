@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eclipses. La Sombra de un gigante se dirige a lectores interesados en los fenómenos astronómicos y la divulgación científica. Su temática resulta menos acorde con quienes buscan relatos de ficción ambientados en el espacio o lecturas sobre astrología.",
+      "texto": "Encaja con lectores de ciencia interesados en los eclipses, en un volumen de 220 páginas. No encaja con quien busque ficción o un manual de matemáticas, porque el tema es el eclipse como fenómeno.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda proporciona un ejemplar físico de 220 páginas para leer en casa o durante desplazamientos. Este formato permite incorporar marcadores y anotaciones para recuperar posteriormente los pasajes de interés científico.",
+      "texto": "En tapa blanda, sus 220 páginas sobre eclipses se leen bien en casa, se subrayan y se transportan sin mucho peso para consultarlas antes o después de observar el cielo. Es una extensión media: da para desarrollar el tema sin convertirse en un volumen de referencia pesado. Es el único formato disponible para esta edición, sin tapa dura para regalar ni versión en pantalla para llevar en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cuántica: 23 y con El libro de la geografía: 39 (El libro de...) por el enfoque de ciencia de Varios autores. La diferencia es el objeto: eclipses aquí, frente a cuántica o geografía en los otros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399089080",
+        "isbn-9788446058830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b43a239f05e9338",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

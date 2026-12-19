@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo y filosofía interesados en la creatividad como proceso mental. Teoría de la inteligencia creadora (Compactos), de José Antonio Marina, consta de 400 páginas y la editorial la incluye en ciencia, ensayo y filosofía, no en autoayuda breve ni en narrativa.",
+      "texto": "Filosofía y ensayo sostienen Teoría de la inteligencia creadora (Compactos), de José Antonio Marina, dirigido a quienes buscan reflexión conceptual sostenida; no resultará cómodo para quien prefiera tramas narrativas o recetas exprés. Sus 400 páginas piden lectura reposada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en formato libro de bolsillo de Editorial Anagrama con 400 páginas fáciles de transportar. Esa extensión invita a lectura por capítulos y a subrayar sin miedo al lomo.",
+      "texto": "Tapa blanda en edición de bolsillo define Teoría de la inteligencia creadora (Compactos), de Editorial Anagrama. Sus 400 páginas mantienen un volumen compacto para llevar a diario y releer por capítulos. No consta edición Kindle ni audiolibro en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La vacuna contra las adicciones: Inmunología mental para una especie vulnerable coincide en el autor, José Antonio Marina, pero se centra en otro objeto de estudio. Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, cambia la autoría y el planteamiento de ensayo y filosofía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440586",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e892d948e8cb6cf2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,43 +1,42 @@
 {
   "id": "isbn-9786125239235",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una síntesis en castellano sobre historia a través de Explorando el Imperio Romano, de Nostica Editorial. Su inclusión en historia y su presentación en tapa blanda lo sitúan con lectores que quieren contexto general sin monografía extensa. Quien busque ficción o ensayo especializado no encajará con este enfoque.",
+      "texto": "Orienta su propuesta a público infantil y juvenil que da sus primeros pasos en la historia de este título. Quienes busquen monografías académicas extensas o ficción de fantasía encontrarán otro registro en sus 128 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Explorando el Imperio Romano se presenta en Tapa blanda con 128 páginas, fácil de transportar y de consultar con marcadores. Al estar solo en ese formato, la lectura se apoya en el papel para anotar y compartir.",
+      "texto": "La tapa blanda es el único formato de Explorando el Imperio Romano, publicado por Nóstica Editorial S.a.c. en castellano. Sus 128 páginas resultan manejables para consulta escolar, relecturas rápidas o regalo infantil sin depender de pantalla. Quien busque lectura en el móvil o escucha en audio no encontrará alternativas en esta ficha.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Explorando el mundo maya, de Nostica Editorial comparte con Explorando el Imperio Romano, de Nostica Editorial la misma autoría y el encuadre en historia. Explorando la antigua Grecia, de Nostica Editorial mantiene esa colección y ese formato en tapa blanda, variando la cultura abordada.",
+      "texto": "Forma pareja natural con Explorando el antiguo Egipto, de Nostica Editorial, por compartir firma y enfoque introductorio. La diferencia radica en el marco histórico que plantea cada obra dentro del catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786125239280",
-        "isbn-9786125239228"
+        "isbn-9786125239259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e69e12c48004783c",
-  "origen": "meta-web"
+  "fuente_hash": "926f6842e93cc986",
+  "origen": "gemini-web"
 }

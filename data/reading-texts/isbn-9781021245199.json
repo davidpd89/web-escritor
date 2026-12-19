@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021245199",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la vida religiosa y las virtudes vinculadas al estado monástico. Su enfoque espiritual y sus 486 páginas lo alejan de quienes buscan una narración histórica general o una introducción breve a la religión.",
+      "texto": "Encaja con lectores adultos de espiritualidad clásica interesados en la vida religiosa femenina que anuncia el título. El título lo identifica como el n.º 2. No encaja con quien busque lectura breve o ficción.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 486 páginas en castellano. Este formato permite consultar y releer los pasajes sobre virtudes religiosas en papel, aunque su extensión exige reservar espacio para una lectura prolongada.",
+      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, para un volumen grueso de 486 páginas de Alfonso Maria de Ligorio. Conviene leerlo por partes, con apoyo, y marcar los pasajes de consulta con separadores. Al no constar en Kindle, no se puede aligerar el peso leyéndolo en pantalla.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona directamente con La Verdadera Esposa De Jesucristo Ó Sea La Monja Santa En El Ejercicio De De Las Virtudes Peculiares A Su Estado ..., 1... por compartir título y autor. Se diferencia de Las fiestas de María (Neblí), centrado en fiestas marianas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021255884",
+        "isbn-9788432175497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8af1849d57241246",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c073fb56f1724793",
+  "origen": "meta-web"
 }

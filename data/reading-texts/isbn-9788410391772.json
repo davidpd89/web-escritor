@@ -4,50 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazón de una bridgerton (Titania época) encaja con lectores adultos de romance histórico interesados en relaciones marcadas por el duelo, los sentimientos no correspondidos y las segundas oportunidades. El conflicto gira alrededor de una viuda y del hombre que lleva años enamorado de ella; no es una historia de aventuras ni una novela centrada en la investigación criminal.",
+      "texto": "Encaja con lectores adultos de romance que siguen a Francesca Bridgerton y a Michael, enamorado de la viuda de su primo John. No encaja con quien busque una relación sin duelo previo ni conflicto de lealtad familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela plantea un romance condicionado por la pérdida de un familiar y la lealtad hacia el fallecido. Michael debe afrontar sus sentimientos por Francesca, viuda de su primo John, mientras ella se enfrenta a la posibilidad de rehacer su vida sentimental. El conflicto combina atracción, culpa y vínculos familiares.",
+      "texto": "Propone un romance de amor contenido durante años, marcado por el exilio voluntario de Michael en la India y su regreso. Francesca debe decidir si reinicia su vida con un nuevo amor que ha tenido cerca como amigo y confidente.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 352 páginas en una edición física que permite conservar el ejemplar y leerlo sin dispositivos electrónicos. Es el formato disponible para este título, por lo que no figura una edición Kindle o un audiolibro entre las alternativas registradas.",
+      "texto": "La edición de Titania viene solo en tapa blanda, con 352 páginas, así que la elección es leer Corazón de una bridgerton en papel o esperar a otro formato. Ese volumen se presta y se coloca junto a A Sir Phillip con amor o Buscando esposa, también de Julia Quinn, si se coleccionan sus historias de Francesca Bridgerton y Michael.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Bridgerton: Felices para siempre (Titania época), de Julia Quinn, comparte autora y referencia familiar con Corazón de una bridgerton (Titania época). El vizconde que me amó (Bridgerton 2) (Titania época), también de Julia Quinn, permite comparar otro título identificado con la familia Bridgerton; aquí el conflicto sentimental se centra en Francesca, su viudez y los sentimientos de Michael hacia ella.",
-      "evidencias": [
+        "numero_paginas",
+        "editorial",
         "titulo",
         "autores",
         "afines_catalogo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con A Sir Phillip con amor y con Buscando esposa, ambos de Julia Quinn, por compartir autoría y universo familiar. Aquí el centro es Francesca Bridgerton, viuda de John, y el sentimiento de Michael hacia ella.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788410391536",
         "isbn-9788410391710",
-        "isbn-9788410391642"
+        "isbn-9788410391611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d77182f18f36895e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5653f422e97217b",
+  "origen": "meta-web"
 }

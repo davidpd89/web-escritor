@@ -4,40 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Carl Schmitt y quiere entrar en El concepto de lo político: Texto de 1932 con un prólogo y tres corolarios (Alianza Ensayo) por su formulación original. Encaja con lectores de ensayo y filosofía interesados en teoría política; no encaja con quien busque divulgación breve o introducción generalista.",
+      "texto": "Encaja con quien quiere leer a Carl Schmitt en El concepto de lo político, con el texto de 1932 acompañado de prólogo y tres corolarios. Sus 184 páginas lo hacen abordable para estudiarlo con notas, sin enfrentarse a un tratado voluminoso. No encaja con quien busca novela, actualidad política inmediata o una introducción divulgativa sin aparato de lectura.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa blanda · Alianza de Alianza Editorial, publicada el 2014-01-30 con 184 páginas en español. Se presenta como Texto de 1932 con un prólogo y tres corolarios, lo que la diferencia de ediciones que solo incluyen el texto base.",
+      "texto": "Esta edición de Alianza Editorial se publicó el 30 de enero de 2014 en tapa blanda y tiene 184 páginas. Su rasgo distintivo está en el propio título: texto de 1932 con un prólogo y tres corolarios. Esa combinación sirve para distinguirla de ediciones que solo nombren El concepto de lo político.",
       "evidencias": [
-        "edicion",
         "editorial",
         "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La opción es la tapa blanda de Alianza Editorial, con 184 páginas y fecha de publicación del 30 de enero de 2014. Es manejable para transportar, subrayar y consultar el prólogo y los tres corolarios junto al texto de 1932. Para uso continuo en biblioteca, conviene protegerla porque no consta en tapa dura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El concepto de lo político (El libro de bolsillo - Ciencias sociales), de Carl Schmitt comparte autor y obra pero cambia de colección y presentación. Con Leviathan en la teoria estado toma hobbe (Sin coleccion), de Carl Schmitt coincide en autor, Carl Schmitt, y en el área de filosofía política, aunque aborda otro autor de referencia.",
+      "texto": "Se compara con Legalidad y legitimidad (Sin coleccion), también de Carl Schmitt, por la autoría compartida. Este volumen se diferencia por centrarse en el concepto de lo político y añadir prólogo y corolarios.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788411485357",
-        "isbn-9788484447641"
+        "isbn-9788498361216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfc46b231fd09fbc",
+  "fuente_hash": "dc073ff69412fb97",
   "origen": "meta-web"
 }

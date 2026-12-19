@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una historia corta de 72 páginas en castellano, publicada en tapa dura por Blackie Books y firmada por Susie Morgenstern. No encaja con quien no quiera un título infantil ni También las princesas van al cole (Huesitos).",
+      "texto": "Susie Morgenstern dirige También las princesas van al cole (Huesitos) al público infantil, en especial para lectura compartida o primeros tramos autónomos. Quienes prefieran ensayos extensos o tramas complejas para adultos no hallarán aquí su registro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 72 páginas que facilitan la lectura en voz alta y el manejo por manos pequeñas. Ese acabado de Blackie Books resiste mejor el uso repetido que otras opciones no listadas para este ISBN.",
+      "texto": "La edición en tapa dura de Blackie Books reúne 72 páginas pensadas para resistir el manoseo diario y encajar como regalo infantil. Su extensión breve permite leerla de una sentada antes de dormir.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 juegos divertidos- princesas y unicornios, de BALLON, coincide en el motivo de princesas y en público infantil, pero es un libro de juegos y no una narración de Susie Morgenstern. 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, también es infantil y se diferencia por ser no ficción centrada en historia.",
+      "texto": "En comparación con 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa, comparte el enfoque para lectores jóvenes pero se apoya en una única pieza breve en lugar de una antología. Respecto a 100 juegos divertidos- princesas y unicornios, de BALLON, mantiene el guiño a las princesas sin plantear un cuaderno de pasatiempos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "categorias"
       ],
       "enlaces": [
+        "isbn-9791370343132",
         "isbn-9789403239484",
-        "isbn-9789403239460",
-        "isbn-9788427218062"
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e26293297c67ce4a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

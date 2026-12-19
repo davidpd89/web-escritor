@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane. Una biografía literaria de Jane Austen: Una Biografía Literaria/ a Literary Biography (Lumen Gráfica) encaja con lectoras de biografías y novela gráfica interesadas en la vida de Jane Austen contada en imágenes. No encaja con quien busca solo texto académico extenso, pues son 160 páginas en formato gráfico.",
+      "texto": "Encaja con lectores adultos que buscan una aproximación biográfica a Jane Austen en formato de 160 páginas. No es la mejor opción para quien prefiere un tratado técnico o una novela extensa sin componente visual.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,27 +13,44 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la vida y la obra literaria de Jane Austen desde la biografía. Cristina Oñoro y Ana Jarén lo presentan en 160 páginas como biografía literaria en formato de cómic y novela gráfica de Lumen. El enfoque combina biografías y memorias con narrativa gráfica para seguir su trayectoria como escritora.",
+      "texto": "Se centra en la dimensión literaria de Jane Austen a partir del trabajo conjunto de Cristina Oñoro y Ana Jarén. Combina el enfoque biográfico con el registro de obra ilustrada en un volumen breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 160 páginas editadas por Lumen. La tapa dura protege la ilustración y aguanta mejor el regalo y la relectura, con páginas que se abren bien para apreciar el dibujo.",
+      "texto": "La tapa dura es el formato disponible en este catálogo para Jane. Una biografía literaria de Jane Austen: Una Biografía Literaria/ a Literary Biography, firmada por Cristina Oñoro y Ana Jarén. Con 160 páginas en castellano editadas por Lumen el 2025-09-10, la cubierta rígida resguarda mejor el lomo y las páginas frente a consultas repetidas o al transporte cuidadoso. Es una presentación más sólida para regalar o conservar en estantería que una edición de bolsillo, aunque no ofrece versión digital en el catálogo.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la firma de Ana Jarén con Almudena. Una biografía: Una biografía / A Biography, de Ana Jarén, Aroa Moreno Durán, y con Escritoras: Una historia de amistad y creación, de Ana Jarén, Carmen G. de la Cueva. Frente a esos títulos, este volumen se centra en Jane Austen en una edición de 160 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788426426536",
+        "isbn-9788426424761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fc5a288a8d3032e",
-  "origen": "meta-web"
+  "fuente_hash": "daa48081f68cc7d8",
+  "origen": "gemini-web"
 }

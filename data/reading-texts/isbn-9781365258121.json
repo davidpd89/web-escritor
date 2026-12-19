@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere Ciencia ficción en formato muy breve, Un cerebro prodigioso, de Eudelio Pérez, entra por tema y por 58 páginas. No encaja con quien busca novela extensa o evita el relato corto de ciencia ficción.",
+      "texto": "Encaja con quien busca ciencia ficción breve de Eudelio Pérez, en un libro que también se vincula al ensayo y a los relatos. Un cerebro prodigioso suma 58 páginas, así que se lee como una pieza corta y no como una novela de desarrollo largo. Quien espere una trama extensa, muchos personajes o una saga quedará fuera de lo que ofrece esta edición de Lulu.com.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 58 páginas, una extensión que se termina en una tarde y se guarda sin ocupar sitio. Un cerebro prodigioso en ese soporte se lleva doblado en el bolsillo y se presta sin cuidado por peso.",
+      "texto": "La única opción es la tapa blanda de Lulu.com, con 58 páginas en castellano. Es un volumen ligero para leer de una sentada, llevar en el bolso o dejarlo sobre la mesa sin ocupar apenas. No hay alternativa en tapa dura ni en digital entre los formatos disponibles, así que la elección es entre papel breve o nada.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 1984, de George Orwell, por compartir el terreno de la ciencia ficción. La diferencia inmediata está en la extensión: Un cerebro prodigioso, de Eudelio Pérez, se queda en 58 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],

@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer la vida secreta y el gran amor de Freddie Mercury a través de Lesley-Ann Jones. No encaja con quien busca una discografía técnica o un análisis musical centrado solo en canciones.",
+      "texto": "Encaja con lectores interesados en conocer la dimensión privada y sentimental de Freddie Mercury mediante una biografía. Su enfoque en la vida personal responde a un interés distinto del de quienes buscan exclusivamente información sobre su producción musical.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 328 páginas de Alianza Editorial se prestan a la lectura prolongada y a conservar el ejemplar. En Kindle, dentro de los formatos disponibles, se transporta completo en el móvil para consultas rápidas.",
+      "texto": "La tapa blanda ofrece una edición física de 328 páginas en castellano, adecuada para conservar el volumen en una colección de biografías. La versión Kindle permite leer la obra en dispositivos compatibles, ajustar el tamaño de letra y evitar transportar el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1 de 700. Mi historia, de Rocío Ortega López, comparte el interés por las experiencias personales. La diferencia reside en la perspectiva biográfica: Lesley-Ann Jones aborda la intimidad de Freddie Mercury, mientras que el otro título se presenta como una historia personal de su propia autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78347933b870e04b",
-  "origen": "meta-web"
+  "fuente_hash": "9815417e77d9911d",
+  "origen": "chatgpt-web"
 }

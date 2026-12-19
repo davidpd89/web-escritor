@@ -1,40 +1,43 @@
 {
   "id": "isbn-9791387810580",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rojo sangre (Serie Mindf*ck #5) (Contraluz), de S.T. Abby, encaja con quien sigue una serie de misterio y thriller con romance y quiere continuar la historia. El título lo identifica como el n.º 5, así que quien empiece por aquí entrará en una trama ya en marcha.",
+      "texto": "Rojo sangre (Serie Mindf*ck #5) se dirige a quienes buscan una lectura de romance y thriller dentro de una serie. El título lo identifica como el n.º 5 de Mindf*ck y su extensión es de 304 páginas. No responde a la búsqueda de una novela independiente de la serie ni a la de una lectura clasificada exclusivamente como romántica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 304 páginas aguantan mejor la relectura y el regalo dentro de la serie de Contraluz. En Kindle se lleva entero en el móvil, una opción práctica para seguir la serie fuera de casa.",
+      "texto": "Rojo sangre (Serie Mindf*ck #5) puede elegirse en tapa dura o Kindle. La edición física de Contraluz tiene 304 páginas y permite conservar esta entrega de la serie en papel; Kindle facilita llevar el libro en un dispositivo compatible y continuar la lectura sin transportar el volumen. La elección depende de si se prefiere una edición física o digital.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Mentiras (Serie Mindf*ck #4) (Contraluz), el volumen anterior de la misma serie, frente al cual Rojo sangre continúa la historia. Frente a Ángel escarlata (Serie Mindf*ck #3) (Contraluz), la diferencia está en el lugar dentro de la serie: el título identifica a Rojo sangre como el n.º 5.",
+      "texto": "Rojo sangre (Serie Mindf*ck #5) se relaciona directamente con Mentiras (Serie Mindf*ck #4), también de S.T. Abby. Ambos títulos pertenecen a la misma serie y están clasificados como romance y thriller. El primero se identifica como el n.º 5 y el segundo como el n.º 4, por lo que representan entregas distintas de una misma colección narrativa.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387810566",
-        "isbn-9791387810542"
+        "isbn-9791387810566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37bb1b90cfaf4548",
-  "origen": "meta-web"
+  "fuente_hash": "308f4b55703f9388",
+  "origen": "copilot-web"
 }

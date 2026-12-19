@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9781435754287",
+  "familia": "practico",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca una obra de consulta sobre las flores de Bach, identificada como tomo 1 y con 230 páginas de Liliana Dercye. Su uso natural es buscar información concreta y volver a ella, más que leerla de principio a fin como una novela. No encaja con quien quiera una introducción de pocas páginas o una lectura narrativa.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa blanda, práctica para consultar un vademécum de 230 páginas en casa. Para uso frecuente conviene apoyarlo sobre una superficie por su cubierta flexible.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Enciclopedia de plantas medicinales y fitoterapia, de Josep Lluís Berdonces, por su carácter de consulta sobre plantas. Se diferencia porque este volumen se limita a las flores de Bach y se identifica como tomo 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411326513"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "8aebdcf4cb4cc042",
+  "origen": "meta-web"
+}

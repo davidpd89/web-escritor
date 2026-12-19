@@ -1,27 +1,39 @@
 {
   "id": "isbn-9781021277176",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores adultos que estudian la legislación histórica y la evolución de las disposiciones administrativas de Michoacán. Su carácter recopilatorio responde a necesidades de consulta documental, más que a las de quien busca una explicación divulgativa de acontecimientos históricos.",
+      "texto": "Encaja con lectores que consultan leyes, decretos, reglamentos y circulares expedidas en el Estado De Michoacán. No encaja con quien busca doctrina comentada, porque es una recopilación normativa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 814 páginas de esta recopilación legislativa en un único ejemplar de consulta. Por su extensión, resulta más apropiada para trabajar sobre una mesa y localizar disposiciones durante una investigación que para una lectura breve durante los desplazamientos.",
+      "texto": "La tapa blanda tiene 814 páginas de leyes, decretos, reglamentos y circulares expedidas en el Estado De Michoacán. Sirve para consulta puntual en casa, buscando una norma concreta entre los volumes que recoge el título. Su extensión lo hace poco práctico para llevarlo a diario o para leerlo de principio a fin en pocas sesiones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Acceso a la justicia e integración digital de las personas mayores (Estudios) por compartir ámbito jurídico. Se diferencia porque este recopila normas de Michoacán y aquel estudia acceso a la justicia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610128"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba05797d3ead9e5d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ce0cd70d00a1cd78",
+  "origen": "meta-web"
 }

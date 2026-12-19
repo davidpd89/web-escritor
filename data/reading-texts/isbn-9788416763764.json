@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lector juvenil que entra a la figura de Rosa Parks a través del cómic biográfico. Rosa parks: 0 (La otra h), de MariaPaola Pesce, se presenta en 128 páginas en tapa blanda y combina biografías y memorias con cómic y novela gráfica. No encaja si se busca un ensayo extenso en prosa.",
+      "texto": "Rosa parks: 0, de MariaPaola Pesce, encaja con lectores juveniles que quieren acercarse a una biografía en cómic y novela gráfica sin afrontar un texto extenso. Sus 128 páginas permiten leerlo en una o dos sesiones y comentarlo después. No encaja con quien busca una biografía detallada solo en prosa o una novela de ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de La Otra H, con 128 páginas. Ese formato ligero favorece la lectura en clase o en trayectos y el préstamo entre lectores. Al ser breve, se completa sin necesidad de otro soporte.",
+      "texto": "La edición en tapa blanda, con 128 páginas, es ligera para llevar a clase, a la biblioteca o en la mochila. Ese formato facilita prestarla y releerla por escenas, aunque la cubierta flexible se marca antes que una rígida. Para uso continuado en aula conviene protegerla con una funda.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Angela Davis: 0 por presentar a una figura histórica con el mismo número en el título. Se diferencia de Almudena. Una biografía: Una biografía / A Biography en la persona biografiada y en la autoría, aquí de MariaPaola Pesce.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426426536",
+        "isbn-9788416763665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0b30b197c79f211",
+  "fuente_hash": "5091a02455071d04",
   "origen": "meta-web"
 }

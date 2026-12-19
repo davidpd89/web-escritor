@@ -4,19 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una pieza breve de humor teatral de Florián Recio, pensada para leer y representar, como sugiere el título La armadura. No encaja con quien espera novela extensa o ensayo técnico sobre diseño.",
+      "texto": "Encaja con lectores adultos de humor y teatro que buscan una obra breve de Florián Recio, con 108 páginas. Queda fuera de quien busca una novela extensa o un ensayo sobre arte sin forma teatral.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, edición de Eride Ediciones. Sus 108 páginas permiten llevar el texto a ensayo y anotar acotaciones sin peso extra.",
+      "texto": "La edición disponible es en tapa blanda, un formato manejable para una obra de 108 páginas y para llevarla o prestarla. Quien prefiera leer en pantalla o escuchar tendrá que buscar otra edición, porque aquí consta solo tapa blanda.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Grecia con gracia. VOL.2: 080, también de Florián Recio y situado en humor y teatro. Se diferencia en el título y la serie, porque este libro se llama La armadura y el otro forma parte de Grecia con gracia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388581083"
       ]
     }
   ],

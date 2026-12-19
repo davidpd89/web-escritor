@@ -4,44 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran viaje (NUBEOCHO), de Chris Saunders, encaja con quien busca un libro en castellano de 40 páginas incluido en Infantil y juvenil. No encaja con quien busca una novela larga o un texto sin ilustración para lectura autónoma extensa.",
+      "texto": "Encaja con público infantil que empieza con libros breves, porque El gran viaje, de Chris Saunders, tiene 40 páginas. No encaja con quien ya busca capítulos largos o una novela infantil extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, El gran viaje (NUBEOCHO) ofrece sus 40 páginas en un volumen de Nubeocho que resiste el uso repetido y el regalo. Es el formato disponible para esta edición en castellano.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, El gran viaje (NUBEOCHO) comparte la orientación infantil, pero es obra de Chris Saunders centrada en relato y no en preguntas. Con 100 juegos divertidos - el fútbol, de BALLON, coincide en público infantil, aunque difiere en tema y en autoría.",
+      "texto": "El gran viaje, de Chris Saunders, viene en tapa dura, el formato que mejor aguanta un libro infantil de 40 páginas que se abre muchas veces. La cubierta rígida protege las esquinas en la mochila y ayuda a apoyarlo para mirar las páginas con calma. Es la única opción disponible, sin edición para pantalla.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 cuentos cortos, que reúne muchos cuentos, El gran viaje se presenta como un solo viaje en 40 páginas. Ambos son para público infantil, pero uno ofrece variedad y el otro una historia única.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788353755235",
-        "isbn-9789403239484"
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee117b88ddc845cd",
+  "fuente_hash": "fdcd452595f3c676",
   "origen": "meta-web"
 }

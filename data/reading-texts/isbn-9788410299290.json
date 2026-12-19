@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas) se dirige a lectores interesados en los clásicos literarios y las obras de largo recorrido. Sus 648 páginas requieren más tiempo que una novela breve; el título la identifica como el n.º 2 de En busca del tiempo perdido, por lo que no se presenta como una lectura independiente de esa serie.",
+      "texto": "Encaja con quienes buscan narrativa extensa de Marcel Proust y no encaja con lectores que prefieran relatos breves o tramas ligeras. Sus 648 páginas y su presencia en clásicos y narrativa contemporánea marcan una lectura pausada. Quienes busquen guías prácticas o libros infantiles no encontrarán aquí lo que piden.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alfaguara publica esta edición en tapa blanda, con 648 páginas en castellano. La encuadernación flexible permite manejar el volumen sin la rigidez de una cubierta dura, aunque su extensión conviene tenerla en cuenta para transportarlo a diario.",
+      "texto": "En tapa blanda, el volumen reúne 648 páginas en una edición de Alfaguara pensada para la lectura continuada en casa o en trayectos. El formato Kindle permite llevar la obra completa en un dispositivo ligero y ajustar el tamaño de letra. Si se prioriza el papel tradicional de esta tirada, la edición impresa cumple ese uso.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y ciclo con Por el camino de Swann (En busca del tiempo perdido 1): En busca del tiempo perdido / In Search of Lost Time (Literaturas) y con En busca del tiempo perdido IV: Albertine desaparecida. El tiempo recuperado, ambos de Marcel Proust. La semejanza está en pertenecer al mismo proyecto literario, mientras que la diferencia radica en el tramo del ciclo que ocupa cada entrega.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466360999",
+        "isbn-9788411782920",
+        "isbn-9788420479224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "787116717c330409",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be474b9eb7f96e8f",
+  "origen": "gemini-web"
 }

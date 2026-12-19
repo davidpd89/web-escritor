@@ -4,44 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la filosofía religiosa y en el estudio de textos en sánscrito acompañados de su versión española. Responde menos a las expectativas de quien busca ejercicios prácticos de desarrollo personal.",
+      "texto": "Encaja con lectores adultos de filosofía y religión y espiritualidad que busquen Bhagavad Gita en edición bilingüe sánscrito-español. Quien prefiera ficción actual encontrará un texto anónimo con introducción académica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Penguin Clásicos, en libro de bolsillo, ofrece Bhagavad Gita en edición bilingüe sánscrito-español con 352 páginas. Incluye introducción de un profesor de la Universidad de Cambridge, lo que la diferencia de una edición solo en español pensada para lectura seguida.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda Bhagavad Gita desde la filosofía y la religión y espiritualidad, con el texto presentado en sánscrito y en español. Ese enfoque bilingüe sirve para contrastar términos y traducción pasaje a pasaje, mientras la introducción de un profesor de la Universidad de Cambridge aporta el marco de lectura.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición es la combinación del texto en sánscrito y su versión española con una introducción académica. El volumen pertenece a Penguin Clásicos y reúne 352 páginas en formato de bolsillo.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El pensamiento filosófico y la espiritualidad constituyen los ámbitos de lectura de esta obra anónima. La presentación en sánscrito y español permite acercarse al texto desde el interés religioso o desde el estudio comparado de ambas lenguas.",
-      "evidencias": [
-        "categorias",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra 352 páginas en un volumen de bolsillo adecuado para transportar entre sesiones de lectura. El ejemplar físico permite señalar pasajes en sánscrito y español para consultarlos posteriormente.",
+      "texto": "Solo consta en tapa blanda, adecuada para anotar y consultar las 352 páginas de Bhagavad Gita durante el estudio. En papel se comparan con más comodidad el sánscrito y el español de la edición bilingüe sánscrito-español que en una lectura rápida en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Dhammapada (edición bilingüe): con introducción de un profesor de la Universidad de Cambridge en autoría anónima y presentación bilingüe. Bhagavad Gita se distingue porque su edición es sánscrito-español.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491050711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "574049f2648de162",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7cde911247e93302",
+  "origen": "meta-web"
 }

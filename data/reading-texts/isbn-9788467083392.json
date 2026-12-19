@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un manual de autoayuda orientado a economía y a tomar el control de su vida. No encaja si espera una novela de intriga de James Patterson y Patrick Leddin ni un ensayo académico.",
+      "texto": "James Patterson y Patrick Leddin orientan Rompe con todo y triunfa: Toma el control de tu vida a lectores interesados en desarrollo personal y economía y empresa. No encaja con quienes prefieran ficción de misterio o lectura puramente literaria.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 312 páginas sirven para subrayar y llevar a reuniones; en Kindle se lleva entero en el móvil para consultas rápidas. Las dos opciones cubren lectura en papel y lectura digital sin audiolibro listado.",
+      "texto": "Ofrece Tapa blanda para quien prefiera un volumen físico de 312 páginas y Kindle para llevar el texto en lector electrónico o móvil. Editorial Espasa lo editó en castellano el 2026-09-09.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Jeffrey Epstein: Asquerosamente rico (Tendencias), aunque aquel es crónica de caso real y este es autoayuda. Frente a La hora de la araña (Duomo bolsillo), cambia el secuestro y la investigación por propuestas de desarrollo personal.",
+      "texto": "Comparte autoría principal con La hora de la araña, de James Patterson: Maggie Rose, la hija de una famosa actriz de Hollywood, ha sido secuestrada, aunque se diferencia por su enfoque de autoayuda y economía frente al suspense. También contrasta con Vias cruzadas, de James Patterson: Tras pasar más de treinta años en Washington, el célebre detective Alex Cross regresa a Starksville, su ciudad natal, centrada en una investigación.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788492917488",
-        "isbn-9791388273001"
+        "isbn-9791388273001",
+        "isbn-9791388273032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b04855eec471c83d",
-  "origen": "meta-web"
+  "fuente_hash": "4fac49d858cbe076",
+  "origen": "gemini-web"
 }

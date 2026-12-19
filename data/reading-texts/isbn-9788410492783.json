@@ -1,0 +1,38 @@
+{
+  "id": "isbn-9788410492783",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee novela gráfica de Joe Sacco y quiere un título centrado en Gorazde. No encaja con quien prefiere novela solo en texto o busca una lectura ligera para niños.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne 296 páginas en un volumen manejable para leer en casa. El Kindle reduce el peso al viajar, pero la lectura gráfica suele agradecer la página completa en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Palestina (Novela gráfica), de Joe Sacco, en autoría y en planteamiento como novela gráfica. La diferencia visible está en el territorio del título, Gorazde frente a Palestina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411618458"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "0a0b99000076e0a8",
+  "origen": "meta-web"
+}

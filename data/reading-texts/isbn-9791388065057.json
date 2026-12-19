@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388065057",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a personas que preparan oposiciones para Auxiliar de Bibliotecas y necesitan practicar preguntas mediante test comentados. Su orientación hacia el razonamiento y la respuesta en pruebas de selección lo diferencia de una lectura general sobre bibliotecas o de un ensayo literario juvenil.",
+      "texto": "Pilar Del Campo Puerta prepara test comentado para oposiciones de Auxiliar de Bibliotecas, como complemento al manual que nombra el subtítulo. Quien no prepare esa oposición no tiene uso para un volumen de test tan dirigido.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Vision Libros se presenta en tapa blanda y contiene 314 páginas. El soporte físico permite trabajar los test comentados, señalar preguntas y revisar las respuestas durante la preparación de las oposiciones.",
+      "texto": "314 páginas en tapa blanda de Vision Libros permiten responder, corregir y marcar fallos directamente sobre el papel de estudio. Es el formato disponible para trabajar Todas las Bibliotecas a tu alcance Vol. II - 2ª edición: Test comentado. Test para razonar y contestar. Un complemento al Manual de Oposiciones para Auxiliar de Bibliotecas sin pantalla.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, también es material de estudio especializado, pero de materia fiscal y con autoría colectiva. Todas las Bibliotecas a tu alcance Vol. II - 2ª edición: Test comentado. Test para razonar y contestar. Un complemento al Manual de Oposiciones para Auxiliar de Bibliotecas se limita a test para Auxiliar de Bibliotecas y lo firma Pilar Del Campo Puerta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b09cef02c966ac22",
-  "origen": "chatgpt-web"
+  "fuente_hash": "29a4cb96102a28a3",
+  "origen": "meta-web"
 }

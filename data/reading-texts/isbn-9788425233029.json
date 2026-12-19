@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o estudia diseño como actitud y sigue a Alice Rawsthorn; El diseño como actitud (SIN COLECCION) figura en arte y diseño. No encaja con quien busca narrativa contemporánea o cómic, porque su enfoque es ensayo sobre diseño.",
+      "texto": "Encaja con lectores adultos que se acercan al diseño como actitud, como anuncia el título de Alice Rawsthorn. Con 200 páginas no encaja con quien busca ficción o instrucciones técnicas cerradas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 200 páginas de Editorial Gustavo Gili. S.l. Esa encuadernación blanda reduce peso para llevarlo a estudio y permite lectura continuada sin el volumen de la tapa dura.",
+      "texto": "La tapa blanda facilita llevarlo y abrirlo para consultar. Es el único formato indicado para sus 200 páginas.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 historias breves sobre diseño por compartir el tema del diseño en un formato accesible para empezar. Frente a 100 fotografías que remueven la conciencia, este se centra en el diseño como actitud y no en fotografía. Con 200 páginas, pide más lectura seguida que un libro de historias breves.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],

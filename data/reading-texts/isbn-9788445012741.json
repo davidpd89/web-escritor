@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren una entrada amplia al terror clásico reunido en un solo volumen de Varios autores. Con 592 páginas y la etiqueta de clásicos y terror de la editorial, exige tiempo; no encaja con quien busca una novela corta de un único autor.",
+      "texto": "Encaja con lectores adultos que quieren terror reunido en un pack de Varios autores, en lugar de elegir un solo título suelto. Sus 592 páginas piden tiempo y gusto por lecturas largas o por ir avanzando por partes. No encaja con quien evita el miedo en la ficción, busca una historia breve o prefiere un único autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack esenciales del terror (Austral Esenciales), de Varios autores, figura solo en Tapa blanda, edición Tapa blanda · Austral Editorial de Austral Editorial. Las 592 páginas lo convierten en un bloque para leer por relatos en casa y alternar autores sin cargar varios libros. En tapa blanda se maneja mejor para marcar cuentos y llevarlo de una estantería a otra.",
+      "texto": "Solo consta en tapa blanda de Austral Editorial, pese a reunir 592 páginas en un pack. La cubierta flexible reduce algo el peso frente a una rígida, pero el grosor sigue orientándolo a lectura en casa y a guardarlo en estantería. Para llevarlo a diario en bolso o mochila resulta voluminoso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Creepy nº 11/29 porque ambos se vinculan al terror y figuran como obras de Varios autores. Se diferencian en la presentación: este se anuncia como pack y el otro como número de una serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "edicion",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411406130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7416c2a93506a6b4",
+  "fuente_hash": "6e49dcd828927e07",
   "origen": "meta-web"
 }

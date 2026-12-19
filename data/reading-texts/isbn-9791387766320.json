@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la vulnerabilidad humana, la incertidumbre y las posibilidades de encontrar refugio emocional en el entorno. Quien busque una historia articulada mediante personajes y acontecimientos encontrará aquí una propuesta de naturaleza lírica.",
+      "texto": "Encaja con lectores adultos de poesía que buscan una mirada sobre el miedo, lo impredecible y lo cercano. No encaja con quien espere una historia con personajes y desenlace, porque su propuesta se apoya en imágenes y en el arte y la naturaleza.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,25 +12,36 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura poética centrada en la fragilidad humana frente a las circunstancias del presente. Vanesa Pérez-Sauquillo explora el miedo y la pérdida de humanidad, contraponiéndolos a las posibilidades de consuelo que ofrecen la creación artística y el mundo natural.",
+      "texto": "Propone una lectura poética breve, de 80 páginas, centrada en la deshumanización y en la fragilidad de nuestro tiempo. El tono combina cercanía y extrañeza, con la naturaleza y el arte como refugio frente a la lluvia de lo impredecible.",
       "evidencias": [
-        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 80 páginas en tapa blanda permiten alternar la lectura continuada con sesiones dedicadas a poemas concretos. La edición impresa también facilita señalar versos y recuperar fragmentos para una relectura posterior.",
+      "texto": "Solo consta en tapa blanda, un formato ligero para sus 80 páginas y cómodo para llevar y releer poemas sueltos. Para regalarlo, esa misma ligereza lo hace manejable sin el peso de un volumen mayor.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Vientos verdes Genias de la poesía Antología ilustrada porque Vanesa Pérez-Sauquillo figura entre sus autoras y ambos libros se mueven en la poesía. Se diferencia en que Bestiario de lo frágil (Un pájaro de niebla) es un libro de una sola autora, frente a una antología con muchas voces.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399026931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b199336ca85d2a49",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

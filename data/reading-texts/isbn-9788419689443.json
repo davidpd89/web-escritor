@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía reunida por Varios autores en una antología vinculada a la revista Lares. Sus 176 páginas piden una lectura por piezas, no una novela seguida. No encaja con quien espera una historia única con principio y desenlace.",
+      "texto": "Encaja con lectores adultos de poesía interesados en una antología de poetas de una revista, como anuncia el título. No encaja con quien busca una novela o un solo autor, porque figura como obra de Varios autores.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en Tapa blanda, con 176 páginas. Es el formato para leer en papel y llevarlo en una bolsa sin el peso de un volumen mayor. Quien prefiera leer en el móvil tendrá que buscar otra edición fuera de esta ficha.",
+      "texto": "Solo consta en tapa blanda de Los Aciertos, ligera para leer poesía en sesiones sueltas y volver a un poema concreto. Sus 176 páginas se manejan bien en casa, en transporte o en una lectura compartida, sin el peso de una cubierta rígida. No consta en pantalla, así que marcar páginas y anotar se hace en el ejemplar.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El libro de los Fandanguillos (OTRAS COLECCIONES) porque ambos reúnen a Varios autores en piezas breves. Frente a Antes de los dieciocho. Antología de cuentos (Contemporánea), aquí el centro está en los poetas de la revista Lares y no en cuentos.",
+      "texto": "Se compara con Antología final: 282 porque ambos se presentan como antologías. Se diferencian en el origen anunciado: este reúne poetas de una revista y el otro se anuncia como antología final.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399042245",
-        "isbn-9788408309819"
+        "isbn-9788412931075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55bd6e9527bcca02",
+  "fuente_hash": "cbba3c119372f60a",
   "origen": "meta-web"
 }

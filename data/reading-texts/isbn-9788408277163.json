@@ -4,25 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores infantiles interesados en la fantasía y a quienes disfrutan de los clásicos literarios ilustrados. Su naturaleza fantástica lo aleja de las historias infantiles centradas exclusivamente en situaciones cotidianas y realistas.",
+      "texto": "Encaja con lectores infantiles y juveniles que buscan fantasía y un clásico de Lewis Carroll en 160 páginas. Quien prefiera una historia contemporánea o busque una lectura larga encontrará aquí un volumen breve y de otro registro.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Frente a Alicia (Panorama), esta es Alicia en el país de las maravillas. Edición ilustrada, de Lewis Carroll, publicada por Austral Editorial el 2023-09-13 con isbn13 9788408277163. Viene en tapa dura y en castellano, con 160 páginas, y se clasifica en fantasía, clásicos e infantil y juvenil. También existe en Kindle, así que la tapa dura es la opción para quien quiera el ejemplar físico ilustrado para conservar o regalar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "edicion",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 160 páginas de la edición ilustrada y facilita la lectura compartida con niños. Kindle ofrece una alternativa digital para leer desde un dispositivo compatible sin llevar el volumen físico.",
+      "texto": "En tapa dura, las 160 páginas se prestan a conservar el ejemplar y a regalarlo con más presencia. En Kindle, el mismo libro se lleva en el móvil o en el lector electrónico sin ocupar espacio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alicia (Panorama), también de Lewis Carroll, esta opción se distingue por ser la edición ilustrada de Austral Editorial en tapa dura. Alicia En El Pais De Las Maravillas N/e (Aula de Literatura) - 9788468200392 suma a Luis Maristany Del Rayo y Agustín Sánchez Aguilar junto a Lewis Carroll, mientras aquí la autoría recae solo en Lewis Carroll.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410206779",
+        "isbn-9788468200392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "044a51fc262d734a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3f7a6d1e00650799",
+  "origen": "meta-web"
 }

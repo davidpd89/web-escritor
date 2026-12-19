@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer El rústico, el indio y el bárbaro: La Modernidad y la construcción del otro entre Europa y América (Sendas), de David Martín Marcos, un ensayo de historia sobre la construcción del otro. No encaja si busca ficción o memorias personales, porque es un texto de 224 páginas encuadrado en historia y en tapa blanda.",
+      "texto": "Se dirige a lectores adultos interesados en la historia cultural y las relaciones entre Europa y América. Su atención a la construcción histórica de la alteridad responde a intereses distintos de quienes buscan ficción histórica o relatos de aventuras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas de El rústico, el indio y el bárbaro: La Modernidad y la construcción del otro entre Europa y América (Sendas) se prestan a anotación y préstamo; en Kindle ocupa poco y se lee en el móvil. Alianza Editorial lo publica en esos dos formatos según los formatos disponibles.",
+      "texto": "La edición en tapa blanda tiene 224 páginas y permite realizar anotaciones directamente sobre el papel. El formato Kindle facilita la consulta de términos y la lectura desde dispositivos electrónicos con tamaño de letra ajustable.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adiós, Europa del Este: Una historia íntima de una tierra dividida (La espuma de los días) el interés por las identidades colectivas y su construcción. David Martín Marcos aborda las relaciones entre Europa y América durante la Modernidad, mientras que Jacob Mikanowski examina la diversidad cultural de una región definida desde el exterior.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399165142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15d3260f6015a3e2",
-  "origen": "meta-web"
+  "fuente_hash": "7740a89c51acb9b4",
+  "origen": "chatgpt-web"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9781291544138",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien busca un poemario extenso en castellano de J. Porcupine, con 456 páginas publicado por Lulu.com el 2013-08-31. Encaja si quiere poesía en tapa blanda para leer por partes y volver a versos. No encaja si quiere ensayo breve o manual, porque la editorial lo incluye en poesía.",
+      "evidencias": [
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa blanda, con 456 páginas. Ese volumen voluminoso se maneja mejor en papel para volver a versos concretos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 100 poemas para matar el tiempo, Empecé mirándote comparte el género poético y el lector afín al verso, pero con autoría de J. Porcupine y un corpus propio. Con (B)andadas coincide en edición en castellano en tapa blanda, variando la propuesta lírica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "6792d26c38e14152",
+  "origen": "meta-web"
+}

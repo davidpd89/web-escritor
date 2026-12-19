@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791387788254",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien siga la serie Roma Caput Mundi de Andrea Frediani y busque una novela histórica de 480 páginas. Quien no haya leído la primera entrega puede perderse, porque esta continúa la secuencia de la serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, en la edición de Newton Compton Editores. Sus 480 páginas se llevan bien fuera de casa y se leen en sesiones tranquilas; para este título no hay otra presentación disponible.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El último pretoriano (KING) es la entrega anterior de la misma serie y del mismo autor, Andrea Frediani. La última batalla: Roma Caput Mundi (KING) es la entrega posterior, así que El último césar: Roma Caput Mundi (KING) queda en medio del recorrido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387575359",
+        "isbn-9791387788537"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "c6f71973614aefd1",
+  "origen": "meta-web"
+}

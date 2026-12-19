@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer figuras individuales mediante la lectura biográfica y su relación con la historia. Su planteamiento se distancia de las novelas de conspiraciones, puesto que pertenece al ámbito de la no ficción biográfica.",
+      "texto": "Fermín Requena y el complot del silencio responde al interés de quienes buscan biografías y memorias con dimensión histórica, firmadas por José Luis Sánchez-Garrido y Reyes. Quienes prefieran novelas de ficción o síntesis breves sin desarrollo biográfico se quedarán fuera de su alcance.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 238 páginas y encuadernación en tapa blanda, el volumen resulta manejable para distribuir la lectura en varias sesiones. Las cubiertas flexibles facilitan su transporte y permiten incorporarlo a una colección de biografías en papel.",
+      "texto": "Disponible en tapa blanda, reúne 238 páginas editadas por Exlibric en un formato manejable para lectura continuada o transporte diario. No contempla tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Adolfo Suárez: La opción más difícil (Biografías) el enfoque biográfico centrado en una persona concreta. También guarda una relación de autoría con El grito desgarrado de la sedienta agricultura andaluza, aunque este último aborda cuestiones agrícolas en lugar de centrarse en una figura individual.",
+      "texto": "Junto a Deambulando por Antequera, de José Luis Sánchez-Garrido y Reyes: Deambulando por Antequera, de José Luis Sánchez-Garrido y Reyes., mantiene el mismo autor, aunque este volumen se orienta a la figura de Fermín Requena. Respecto a 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro: 1599., coincide en el cruce entre vida e historia, con la diferencia de su autoría y su edición en Exlibric.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791388445576",
-        "isbn-9788430628537"
+        "isbn-9791388445767",
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "692cba9856b905f9",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

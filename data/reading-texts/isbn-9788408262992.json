@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en español una novela de Jota Linares catalogada en misterio dentro de Autores Españoles e Iberoamericanos. No encaja con quien evita las historias contemporáneas que la editorial sitúa también en familia y crianza.",
+      "texto": "Encaja con quien busca misterio en una novela extensa de 480 páginas de Jota Linares, con tiempo para sostener la tensión durante muchas sesiones. El título, El último verano antes de todo (Autores Españoles e Iberoamericanos), sitúa el verano como marco reconocible. No encaja con quien quiere una lectura breve, un relato cerrado en una tarde o una historia sin componente de misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 480 páginas de Editorial Planeta se sostienen mejor para la relectura y el préstamo. En Kindle, el mismo texto de El último verano antes de todo (Autores Españoles e Iberoamericanos) se lleva completo en el móvil sin añadir volumen.",
+      "texto": "La tapa dura de Editorial Planeta conserva mejor un volumen de 480 páginas de Jota Linares y encaja si se va a guardar, prestar o regalar sin que la cubierta se marque con el uso. En Kindle, esa misma novela de misterio se lee en el móvil o en un lector sin cargar el peso de un libro grueso en viajes o trayectos. Si la lectura será sobre todo en casa, compensa el papel; si será a ratos fuera, compensa la pantalla.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 25 días hasta Navidad, de Per Jacobsen, presentado como thriller. Se diferencia en el marco temporal del título: aquí el último verano y allí los días hasta Navidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],

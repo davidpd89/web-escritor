@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la contemplación dentro de los Libros sobre el Opus Dei. La carta de Fernando Ocáriz Braña se dirige a quien ya practica o quiere practicar esa vida de oración. Quien busque ficción, historia general o un manual de otra tradición no encontrará aquí ese contenido.",
+      "texto": "Encaja con lectores adultos de religión y espiritualidad interesados en la contemplación, tema que anuncia el título. Sus 52 páginas no encajan con quien busque un tratado amplio o una novela.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de 52 páginas, fácil de llevar y de consultar en momentos de lectura pausada. Ese formato acompaña una lectura breve y repetida, sin el peso de un volumen extenso. Para un uso diario de pocas páginas, la tapa blanda resulta práctica.",
+      "texto": "Carta pastoral 16.X.2026: Sobre la contemplación (Libros sobre el Opus Dei), de Fernando Ocáriz Braña, está en tapa blanda con Ediciones Rialp. Con 52 páginas, es un cuadernillo ligero para llevar a una reunión, leer de una vez y guardar entre otros textos breves. No figura formato digital, así que las anotaciones sobre la contemplación se harán en el propio ejemplar.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 2050: Perspectivas para la Iglesia por el ámbito religioso compartido. Frente a 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, Carta pastoral 16.X.2026: Sobre la contemplación (Libros sobre el Opus Dei) se presenta como carta y no como devocional con tarjetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349",
+        "isbn-9798190512571"
       ]
     }
   ],

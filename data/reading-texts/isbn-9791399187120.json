@@ -4,49 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela corta basada en entrevistas sobre mujeres en Colombia. Luz Elena madre sola y María Juana en orden religiosa sostienen una historia de desamparo y estigma, por lo que no encaja con quien espera una trama ligera o evasiva.",
+      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan historias de mujeres con escaso margen para decidir sobre su vida. El abandono familiar y el ingreso en una orden religiosa ocupan el centro, por lo que no encaja con quien prefiere una trama de género o un escenario actual.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Esa lluvia que amansa y escuece (Amarillo), de Andrea Mateos, plantea una lectura de narrativa contemporánea basada en vidas reales. A partir de entrevistas con sus protagonistas, entrelaza la historia de Luz Elena, madre de un niño, y de María Juana, que ingresa en una orden religiosa, con la de mujeres que no han tenido el privilegio de elegir.",
-      "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela basada en vidas reales recogidas en entrevistas con sus protagonistas. Sigue a Luz Elena, madre abandonada por el padre de su niño, y a María Juana, que ingresa en una orden religiosa, en 166 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en tapa blanda. Con 166 páginas de Amarillo Editora, es una edición manejable para una lectura seguida y para anotar.",
+      "texto": "Está disponible en tapa blanda, un formato ligero para una novela de 166 páginas. Resulta práctico para llevar y leer fuera de casa, frente a una edición pensada sobre todo para conservar en una estantería.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte foco en experiencias de mujeres con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, aunque este último aborda la atipicidad desde otro ángulo. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, que es memoria personal, Esa lluvia que amansa y escuece parte de entrevistas ajenas y retrato coral.",
+      "texto": "Se puede situar junto a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, dentro de la narrativa actual escrita por mujeres. Esa lluvia que amansa y escuece parte de entrevistas con protagonistas reales y se ambienta en Colombia durante la segunda mitad del siglo pasado, un marco concreto que lo diferencia.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "796c4020cc5c8a0e",
+  "fuente_hash": "2f55ae066ae4049e",
   "origen": "meta-web"
 }

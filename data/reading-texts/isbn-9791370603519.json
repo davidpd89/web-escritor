@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque una historia de ciencia ficción y aventuras de Ricardo Domingo Nacher en un volumen breve de 148 páginas. No encaja con quien prefiera una novela larga y muy extensa, porque aquí la lectura se resuelve en pocas páginas.",
+      "texto": "Encaja con lectores adultos de ciencia ficción que buscan una historia de príncipes en 148 páginas. Quien prefiera narrativa realista contemporánea encontrará otro planteamiento en Beïllum: La historia de los Príncipes, de Ricardo Domingo Nacher.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero que facilita llevar sus 148 páginas en la mochila o en el bolso. Esa misma encuadernación lo hace práctico para una lectura seguida sin el peso de un volumen grande.",
+      "texto": "Beïllum: La historia de los Príncipes, de Ricardo Domingo Nacher, se vende en tapa blanda en la edición de Grupo Editorial Círculo Rojo en castellano. Sus 148 páginas se leen en papel con un volumen contenido, cómodo para llevar fuera de casa. Quien acostumbre a leer ciencia ficción en pantalla no encontrará aquí esa vía entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 1984, de George Orwell, por compartir espacio con la ciencia ficción en el catálogo. Se diferencia de ese título en la autoría de Ricardo Domingo Nacher y en el asunto de los príncipes que anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],

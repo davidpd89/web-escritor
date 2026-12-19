@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en Carmen Martín Gaite y en el papel de las mujeres en la literatura. Su carácter biográfico y ensayístico responde a intereses distintos de los de quien busca una novela escrita por la propia autora.",
+      "texto": "Encaja con lectores interesados en la trayectoria literaria de Carmen Martín Gaite y en el ensayo biográfico de 244 páginas. No encaja con quien busca una introducción ligera sin contexto crítico ni con ficción novelada.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El tema central es la figura de Carmen Martín Gaite como representante de la creación literaria femenina. José Teruel Benavente aborda esta cuestión en una publicación conmemorativa que combina el interés biográfico con el ensayo literario.",
+      "texto": "Examina la figura de Carmen Martín Gaite en el marco conmemorativo de 1925-2025 desde una perspectiva biográfica y ensayística. José Teruel Benavente firma el volumen en Ediciones Universidad de Salamanca.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 244 páginas en castellano. El formato impreso permite incorporar anotaciones y marcadores durante la lectura o utilizar el volumen como material de consulta literaria.",
+      "texto": "La edición en tapa blanda de 244 páginas ofrece un formato ligero para lectura sostenida y anotaciones. Encaja bien en biblioteca personal o como obsequio para aficionados a la historia literaria.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, por el vínculo con escritoras de peso literario, aunque aquí el foco recae en el estudio sobre Carmen Martín Gaite. Frente a Arrugas [Español], de Paco Roca, cambia por completo el registro del cómic a la prosa biográfica y crítica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410415836",
+        "isbn-9788496815391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb716b5c16b72193",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

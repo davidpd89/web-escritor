@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien busca una historia de Galicia centrada en los pueblos septentrionales y occidentales antes de la conquista romana, en la edición de José Verea Y Aguiar. No encaja con quien quiere historia contemporánea de Galicia o una guía breve, por su recorte temporal y su desarrollo en 484 páginas.",
+      "texto": "Conecta con lectores adultos atraídos por los orígenes prerromanos de Galicia y la historiografía en castellano; queda lejos de quienes prefieren novelas históricas o síntesis breves. Su volumen exige constancia.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda los orígenes y el estado de los pueblos septentrionales y occidentales antes de su conquista por los Romanos, tal como enuncia su título. El planteamiento es histórico, centrado en ese periodo previo a la conquista.",
+      "texto": "Trata los orígenes y el estado de los pueblos septentrionales y occidentales antes de la conquista romana en la obra de José Verea Y Aguiar. Se sitúa en el marco de Historia con atención a la antigüedad territorial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 484 páginas, cómodo para lectura seguida en mesa y para marcar pasajes. Al contar con un solo formato disponible, no hay opción de lectura en móvil o escucha.",
+      "texto": "Únicamente está disponible en tapa blanda, editada por Legare Street Press el 2023-07-18 con 484 páginas en castellano. Sin alternativa en Kindle ni tapa dura, es una opción pensada para lectura sostenida en casa o en escritorio, donde se aprovechan mejor sus casi quinientas páginas. Si el objetivo es un regalo de biblioteca o consultar pasajes en el móvil, el formato impreso impone sus propios límites.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte interés por el pasado peninsular con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González. A diferencia de ese estudio centrado en la diplomacia bajomedieval, Historia De Galicia: Que Comprende Los Orígenes Y Estado De Los Pueblos Septentrionales Y Occidentales De La España Antes De Su Conquista Por Los Romanos... se detiene en el origen de los pueblos septentrionales y occidentales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5fce38d52c47a85d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

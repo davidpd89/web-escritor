@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una memoria personal contada con humor sobre cómo afrontar una etapa difícil, en la línea de Biografías y memorias y Desarrollo personal. No encaja con quien espera novela o ensayo académico; es un relato en primera persona de Maria Antonieta Collins de 209 páginas.",
+      "texto": "Encaja con quien busca biografías y memorias con desarrollo personal y un tono de risa, como anuncia el título. No encaja con quien busca ficción o un ensayo teórico, porque son 209 páginas en clave personal.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 209 páginas de PRH Grupo Editorial, cómodo para lectura seguida y para anotar. Al ser edición en tapa blanda, se guarda fácil y se presta sin depender de dispositivo.",
+      "texto": "Solo consta en tapa blanda, con 209 páginas de biografías y memorias y desarrollo personal para leer y prestar después. En papel se marcan pasajes personales, se vuelve a una anécdota y se deja el ejemplar a otra persona sin compartir una cuenta. Quien busque Kindle o audiolibro no los encontrará entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Alzar el duelo: Cómo seguir viviendo para superar la ausencia y recuperar la calma, de Paz Padilla, por unir experiencia personal y desarrollo personal. Este libro, de Maria Antonieta Collins, se diferencia porque su título pone la risa en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410645813"
       ]
     }
   ],

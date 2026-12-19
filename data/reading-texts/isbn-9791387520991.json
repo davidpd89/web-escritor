@@ -4,21 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes desean ampliar su repertorio doméstico con recetas tradicionales asiáticas, desde preparaciones rápidas al wok hasta platos de cocción lenta. Su enfoque práctico responde menos a los intereses de quienes buscan estudiar la historia de la gastronomía.",
+      "texto": "Cocina asiática se dirige a personas que desean ampliar su repertorio doméstico con preparaciones tradicionales de distintas cocinas asiáticas. Encaja menos con quienes buscan un estudio exclusivamente histórico o cultural de la gastronomía, dado su enfoque práctico mediante recetas.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne 100 recetas con instrucciones detalladas para preparar platos de distintas tradiciones culinarias asiáticas. Incluye curris, caldos, empanadillas, arroces y postres, con técnicas que abarcan desde la cocción al vapor hasta los salteados al wok. Las preparaciones permiten organizar tanto comidas cotidianas como menús para ocasiones especiales.",
+      "texto": "El recetario reúne 100 preparaciones con instrucciones detalladas para reproducirlas en casa. Incluye técnicas de cocción al vapor, salteado en wok y cocción lenta, además de propuestas de curris, caldos, arroces, fideos y postres. Las recetas abarcan tanto comidas cotidianas como celebraciones.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 240 páginas en un volumen pensado para conservar y consultar durante la preparación de las recetas. La encuadernación rígida favorece su resistencia al uso frecuente y permite presentarlo como regalo gastronómico.",
+      "texto": "La edición en tapa dura contiene 240 páginas de recetas y preparaciones culinarias. Su encuadernación rígida resulta funcional para las consultas repetidas en la cocina y para conservar el recetario como parte de una colección gastronómica.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -27,11 +29,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y enfoque práctico con Curso de cocina - Recetas italianas, de Séverine Augé. Ambos recetarios explican las preparaciones por pasos, pero este volumen reúne tradiciones gastronómicas asiáticas, mientras que el otro se concentra en la cocina italiana.",
+      "texto": "Curso de cocina - Recetas italianas, también de Séverine Augé, comparte con Cocina asiática el planteamiento práctico basado en instrucciones sucesivas. La diferencia está en la tradición gastronómica: el primero se concentra en la cocina italiana y el segundo reúne preparaciones procedentes de distintos países asiáticos.",
       "evidencias": [
+        "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9780241831397"
@@ -40,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f204ac0e83959fb1",
+  "fuente_hash": "16ac7ee320cf5192",
   "origen": "chatgpt-web"
 }

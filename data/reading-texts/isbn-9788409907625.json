@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en cuestionar sus hábitos cotidianos y la relación entre bienestar y autonomía personal. Su orientación filosófica encaja menos con quienes buscan una novela de entretenimiento o un manual de ejercicios prácticos.",
+      "texto": "Encaja con quien quiere pensar cómo la búsqueda de comodidad condiciona la libertad en la vida diaria. No encaja con quien busca datos históricos o una narración con personajes, porque el planteamiento es ensayístico y filosófico.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,24 +12,39 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El asunto central es la influencia que ejerce la comodidad sobre la libertad individual. Desde una perspectiva filosófica, plantea una reflexión sobre cómo las preferencias cotidianas pueden condicionar las decisiones personales.",
+      "texto": "La cuestión central es de qué manera la comodidad moldea las vidas y limita la libertad, tal como anuncia el subtítulo de J. L. Vanaclocha. El enfoque se sitúa entre el ensayo y la filosofía, en un texto breve de 142 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 142 páginas de este ensayo de J. L. Vanaclocha forman un volumen breve para subrayar pasajes sobre comodidad y libertad y volver a ellos sin cargar peso. En Kindle conviene más si se va a leer a ratos en el móvil o en trayectos, porque el texto corto se retoma bien en sesiones sueltas y no ocupa espacio junto a otros libros de ensayo o filosofía.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 142 páginas en un volumen de extensión moderada, adecuado para subrayar argumentos y recuperar pasajes durante la reflexión. La edición Kindle permite consultar el ensayo desde el móvil o un lector electrónico sin transportar el ejemplar físico.",
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse junto a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, por compartir el terreno del ensayo de ideas. Se diferencia porque este libro concentra su argumento en cómo buscar comodidad condiciona la libertad cotidiana.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b0c9771fed6cb79",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

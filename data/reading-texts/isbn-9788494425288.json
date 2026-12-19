@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Diario de canadá: 6 (Eidos) de Walt Whitman atraídos por biografías y memorias y viajes en formato breve. No encaja con quien busca una novela extensa o poesía reunida, porque son 104 páginas de diario.",
+      "texto": "Diario de canadá: 6 (Eidos) se dirige a lectores interesados en los diarios personales, la literatura de viajes y la faceta no poética de Walt Whitman. Su planteamiento se aleja de lo que busca quien prefiere una historia de ficción o una guía turística de consulta práctica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 104 páginas, en edición Tapa blanda · Ápeiron Ediciones de Ápeiron Ediciones del 2026-08-02. Diario de canadá: 6 (Eidos), de Walt Whitman, se encuadra en biografías y memorias y viajes y se lee en poco tiempo. Ese volumen ligero cabe en un bolsillo de chaqueta y se presta a lectura en trayectos y a consulta rápida.",
+      "texto": "La tapa blanda de Ápeiron Ediciones contiene 104 páginas, una extensión que facilita llevar el libro durante desplazamientos. El formato permite abordar el diario en pocas sesiones y ocupa menos espacio que un volumen de mayor extensión.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hojas de hierba permite acercarse al mismo autor, Walt Whitman, desde una propuesta literaria distinta a la del diario personal. Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, comparte el interés por las experiencias de viaje, pero centra su contenido en los encuentros y recuerdos del recorrido a pie.",
+      "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467083859",
+        "isbn-9791388099496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6355444df6ce4022",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

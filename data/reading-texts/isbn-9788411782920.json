@@ -4,24 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa clásica interesados en obras de largo recorrido. Sus 680 páginas requieren una dedicación distinta de la que busca quien prefiere novelas breves e independientes.",
+      "texto": "Encaja con lectores adultos que ya están dentro de En busca del tiempo perdido y llegan a Albertine desaparecida y El tiempo recuperado. Sus 680 páginas exigen tiempo y continuidad, no una lectura suelta de fin de semana. Quien no haya leído los volúmenes anteriores entra por el tramo final de la obra de Marcel Proust.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 680 páginas en un volumen pensado para conservar en la biblioteca personal. La encuadernación rígida protege el libro durante las sucesivas consultas y relecturas.",
+      "texto": "Solo consta en tapa dura, un formato que sostiene mejor un volumen de 680 páginas pensado para conservarse. Es la opción para leer en casa y guardar junto al resto de la serie de Alba Editorial. No hay alternativa en Kindle dentro de los formatos disponibles para llevarlo ligero en el móvil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y ciclo narrativo con A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas). Mientras aquel título identifica una entrega anterior, este volumen reúne Albertine desaparecida y El tiempo recuperado.",
+      "texto": "La comparación natural es Por el camino de Swann (En busca del tiempo perdido 1): En busca del tiempo perdido / In Search of Lost Time (Literaturas), de Marcel Proust, que abre el ciclo. También se sitúa tras A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas), del mismo autor. Este tomo reúne Albertine desaparecida y El tiempo recuperado, así que su lugar es el cierre, no el arranque.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,12 +30,13 @@
       ],
       "enlaces": [
         "isbn-9788410299290",
-        "isbn-9788466360999"
+        "isbn-9788466360999",
+        "isbn-9788420479224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52368b436bb2bd4b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee2731665f30f882",
+  "origen": "meta-web"
 }

@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen cómic y novela gráfica de aventuras infantil con 96 páginas y humor visual de Anne Didier, Olivier Muller. No encaja con quien busca texto largo sin ilustración; el título lo identifica como el n.º 5 de la serie.",
+      "texto": "Encaja con lectores infantiles que siguen cómics de humor por volúmenes breves. El título lo identifica como Vol.5, por lo que encaja mejor tras los tomos anteriores que como primera lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anatol Lapifia Vol.5 !Ultramegasecreto! consta en tapa blanda, con 96 páginas que se abren planas y se llevan fácil al colegio. No hay edición en Kindle ni audiolibro en los formatos disponibles.",
+      "texto": "Está en tapa blanda, en la edición de Kómikids de 96 páginas. El tomo resulta ligero para un lector infantil, se lleva bien en la mochila y se ordena junto a los demás volúmenes de la serie ocupando poco. Su punto débil es la cubierta: si se lee mucho fuera de casa, conviene protegerla para que no se doblen las esquinas.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatol Lapifia Vol.4 !Record conseguido! es el tomo inmediatamente anterior, con la misma autoría de Anne Didier y Olivier Muller. Anatol Lapifia Vol.5 !Ultramegasecreto! continúa esa numeración, así que la elección depende del punto de la serie en el que esté el lector. Quien venga del Vol.4 puede seguir aquí sin cambio de autores; quien empiece, tiene antes varios volúmenes por leer.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419183026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61cbd4ba5e7235a4",
+  "fuente_hash": "0ee3092a233ffdf9",
   "origen": "meta-web"
 }

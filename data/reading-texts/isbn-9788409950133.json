@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Hesed: El amor detrás del canto poesía vinculada a religión y espiritualidad, de Saul Hidalgo Ibañez. No encaja con quien espera una novela romántica al uso, porque la obra se encuadra en poesía según la editorial.",
+      "texto": "Se dirige a lectores interesados en textos poéticos y reflexiones vinculadas a la espiritualidad, más que a quienes buscan una trama narrativa convencional. Cuenta con 152 páginas editadas por Saul Hidalgo Ibañez en castellano. Quienes prefieran ensayo técnico o ficción extensa pueden quedar fuera de su registro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Hesed: El amor detrás del canto suma 152 páginas y funciona como libro para subrayar y regalar. En Kindle, esas mismas 152 páginas se llevan en el móvil y permiten buscar versos concretos sin cargar peso.",
+      "texto": "Está disponible en tapa blanda y en Kindle, con 152 páginas en su edición impresa. La tapa blanda funciona bien para subrayar o regalar en papel, mientras que Kindle facilita llevar el texto en el móvil o lector electrónico. No consta edición en tapa dura ni audiolibro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El profeta, de Kahlil Gibran, Hesed: El amor detrás del canto mantiene un registro meditativo y breve, aunque con autoría de Saul Hidalgo Ibañez y 152 páginas. Respecto a Gitánjali (ofrenda de poemas): 45 (Litteraria), de Rabindranath Tagore, comparte la cercanía con la lírica espiritual, pero responde a una publicación fechada en noviembre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411191296",
+        "isbn-9791388147357",
+        "isbn-9788427152090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0bb6f5684a1894df",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

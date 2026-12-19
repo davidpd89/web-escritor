@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción de Lao She en castellano y acepta una lectura de 272 páginas en tapa blanda. No encaja con quien quiere ensayo actual o relato breve suelto, porque Crónica de la Ciudad de los Gatos: 1 (Yinghuo) se presenta como narrativa con 272 páginas.",
+      "texto": "La obra de Lao She encaja con lectores de ciencia ficción interesados en propuestas que también admiten una lectura literaria y ensayística. Su planteamiento se distancia de las preferencias de quienes buscan exclusivamente ficción realista o textos de divulgación científica.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para Crónica de la Ciudad de los Gatos: 1 (Yinghuo) figura Tapa blanda entre los formatos disponibles. Sus 272 páginas en ese acabado sirven para lectura seguida en casa y para llevar en bolsa sin depender de batería.",
+      "texto": "La edición en tapa blanda reúne 272 páginas en castellano y permite repartir la lectura entre varias sesiones. Su cubierta flexible facilita el transporte del volumen y su manejo durante los desplazamientos cotidianos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La obra de Lao She comparte con 1984, de George Orwell, el marco de la ciencia ficción. Frente a la referencia temporal que da título al libro de George Orwell, Lao She presenta una ciudad como elemento central de su título y combina intereses narrativos y ensayísticos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "10fc3fb58179cbbe",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

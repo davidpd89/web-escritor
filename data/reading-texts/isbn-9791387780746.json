@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9791387780746",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores juveniles de manga que ya siguen la serie, porque el título lo identifica como el n.º 23. Quien empiece desde cero puede preferir un tomo inicial antes que este de 192 páginas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se puede elegir entre tapa blanda y Kindle: el papel sirve para coleccionar el tomo y el Kindle para leerlo en pantalla. Sus 192 páginas se recorren rápido en cualquiera de los dos formatos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Ball Super nº 01: 1 (Manga Shonen) es el punto de comparación para empezar la misma serie. Dragon Ball Super nº 23 (Manga Shonen) se diferencia por avanzar hasta el n.º 23 y contar con Akira Toriyama y Toyotarô.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491460008"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "0ae33a5fe2509307",
+  "origen": "meta-web"
+}

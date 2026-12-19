@@ -1,29 +1,42 @@
 {
   "id": "isbn-9781021274670",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores adultos interesados en la meditación cristiana y en la devoción al Sagrado Corazon De Jesus. Su estructura de 33 meditaciones encaja con una lectura espiritual por sesiones, pero menos con quien busca una biografía histórica o un estudio académico de las religiones.",
+      "texto": "Encaja con lectores adultos que quieren 33 meditaciones repartidas en un mes, en un libro de 342 páginas de François-Xavier Gautrelet. El uso es devocional y por sesiones cortas, no una lectura seguida. No encaja con quien busque ensayo teológico, ficción o lectura no religiosa.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press se ofrece en tapa blanda y contiene 342 páginas en castellano. El formato impreso permite avanzar por las 33 meditaciones, señalar las ya leídas y recuperar pasajes durante sesiones sucesivas de lectura espiritual.",
+      "texto": "Solo consta en tapa blanda, práctica para abrir cada día una de sus 342 páginas y dejar marcado el punto siguiente. Se maneja bien en casa, sobre una mesa o junto a la cama, para la meditación diaria. Al no constar en Kindle, ese uso cotidiano queda en papel.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas por el uso devocional por días. Se diferencia de A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014), centrado en una cofradía.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798190512571",
+        "isbn-9788484654629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b0926ec0c59d202",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1b4282d2497552aa",
+  "origen": "meta-web"
 }

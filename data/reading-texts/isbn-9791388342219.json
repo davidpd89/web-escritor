@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Mariano San Félix Martín y quiere una vida ligada al damasquinado. Oro incrustado. Latidos del corazón: Una vida dedicada al arte del damasquinado se encuadra en Biografías y memorias y Arte y diseño, por lo que no encaja con quien busque manual técnico o ficción.",
+      "texto": "Se dirige a lectores interesados en las trayectorias personales vinculadas a los oficios artísticos, especialmente al damasquinado. Su enfoque vital y artístico se aleja de los intereses de quienes buscan narrativa de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 152 páginas se manejan con comodidad y caben en bolso para lectura intermitente. Oro incrustado. Latidos del corazón: Una vida dedicada al arte del damasquinado está disponible en ese formato.",
+      "texto": "La edición en tapa blanda de Mariano San Félix Martín reúne 152 páginas en castellano dedicadas a una trayectoria vital ligada al damasquinado. Su extensión permite transportarla con facilidad y repartir la lectura en varias sesiones. Como ejemplar físico, también puede destinarse a una biblioteca personal sobre artesanía y oficios artísticos o regalarse a alguien interesado en esta disciplina.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad) el interés por las trayectorias vitales relacionadas con disciplinas artísticas. Mientras Mariano San Félix Martín centra su obra en el damasquinado, el otro título aborda una vida vinculada al cine y al ámbito académico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17aedb3a729af62b",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

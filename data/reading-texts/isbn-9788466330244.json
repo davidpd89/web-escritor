@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que buscan una novela extensa. Reír al viento (Best Seller | Ficción), de Sandra Barneda, tiene 616 páginas, así que no es para quien quiere relato breve o ensayo.",
+      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela extensa de Sandra Barneda. No encaja con quien prefiere una lectura breve o un thriller como propuesta principal.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reír al viento (Best Seller | Ficción) está en Tapa blanda y en Kindle, en la edición Libro de bolsillo · Penguin Bolsillo de Penguin Bolsillo. Con 616 páginas en tapa blanda, la versión en papel pesa para lectura continuada; en Kindle se lleva entero en el móvil, permite ajustar letra, buscar nombres y llevar marca sin cargar peso.",
+      "texto": "En tapa blanda, la edición de Penguin Bolsillo de 616 páginas se transporta mejor que un volumen rígido del mismo grosor y sirve para leer Reír al viento (Best Seller | Ficción) por partes fuera de casa. En Kindle se lleva entero en el móvil o en un lector, útil para avanzar a diario sin cargar un libro de bolsillo tan extenso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
         "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Las olas del tiempo perdido (Autores Españoles e Iberoamericanos) en la autoría de Sandra Barneda. Se diferencia en el título y en la extensión de este volumen, de 616 páginas, frente a aquella otra novela de la autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408261919"
       ]
     }
   ],

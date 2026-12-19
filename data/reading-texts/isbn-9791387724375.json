@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan Misterio y thriller, Aventuras y Cómic y novela gráfica en 128 páginas, como ofrece Cazatesoros 3 - El pastel infinito (Montena). No encaja si quiere una novela larga sin apoyo visual o temas solo para adultos.",
+      "texto": "Encaja con público infantil que lee cómic y novela gráfica de misterio y aventuras, con Enrique Carlos Martín como autor. El título lo identifica como el n.º 3 y el caso es el pastel infinito, en 128 páginas. Conviene conocer los anteriores y no es para quien busque solo texto.",
       "evidencias": [
         "categorias",
+        "autores",
         "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 128 páginas de Cazatesoros 3 - El pastel infinito (Montena) de Enrique Carlos Martín se manejan bien para manos pequeñas y lectura por entregas. En Kindle, la misma edición permite llevar la serie completa y aumentar el tamaño de viñeta en trayectos.",
+      "texto": "En tapa blanda, la edición de Montena de Cazatesoros 3 - El pastel infinito tiene 128 páginas de Enrique Carlos Martín que se hojean bien en papel para seguir las viñetas de cómic y novela gráfica de misterio y aventuras. En Kindle se lee en pantalla, mejor si es grande, y se lleva sin cargar el ejemplar en la mochila. Para público infantil que comparte la lectura y vuelve atrás en las imágenes, el papel resulta más manejable que el móvil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cazatesoros 1 - El cromo de oro, de Enrique Carlos Martín, y con Cazatesoros 2 - El patinete alado, de Enrique Carlos Martín, por ser la misma serie. Aquí el caso es el pastel infinito.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387809126",
+        "isbn-9791387809133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1eeb350256bf5ae",
+  "fuente_hash": "e38a18d7f715b3b6",
   "origen": "meta-web"
 }

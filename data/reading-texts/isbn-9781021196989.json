@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021196989",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos interesados en la controversia religiosa y en los argumentos históricos de defensa del cristianismo católico. Su tratamiento explícitamente polémico de otras tradiciones religiosas no responde a las expectativas de quien busca una exposición neutral y comparativa de las creencias.",
+      "texto": "Encaja con lectores adultos interesados en textos de religión cristiana de carácter polémico, organizados en cinco tratados. No encaja con quien busca espiritualidad práctica o una lectura devocional breve.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 432 páginas en castellano, publicadas por Legare Street Press. La extensión permite reunir los tratados anunciados en el título en un solo volumen, adecuado para consultar y contrastar los argumentos religiosos que desarrolla.",
+      "texto": "La Tapa blanda reúne 432 páginas divididas en cinco tratados, un volumen para consultar en casa más que para transportar. El papel facilita ir a un tratado concreto, marcar una impugnación y compararla con otra parte del libro. Quien lo lea seguido necesitará apoyarlo, porque no es un formato ligero de bolsillo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley por su interés doctrinal. Se diferencian en el tono declarado: este se presenta como impugnación, no como guía de estudio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88c359b87326b5b3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fae3763dd363e95e",
+  "origen": "meta-web"
 }

@@ -4,21 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue manga de humor cotidiano sobre convivencia con mascotas. El título lo identifica como el n.º 3, por lo que no encaja como entrada aislada para quien no conoce la serie de Umi Sakurai.",
+      "texto": "Encaja con lectores de cómic y humor que siguen series por entregas, ya que el título lo identifica como el n.º 3. No encaja con quien busca una historia única y cerrada en un solo volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 144 páginas en la edición de Norma Editorial. Ese formato ligero facilita llevarlo en mochila y continuar la colección en el mismo acabado que los anteriores.",
+      "texto": "La tapa blanda hace que sus 144 páginas se manejen bien para leer de una sentada o en trayectos. También facilita guardar varios volúmenes seguidos sin que ocupen demasiado espacio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hombre y el gato 13 pertenece a la misma serie y mantiene la misma autoría de Umi Sakurai. Frente a ese volumen posterior, este se sitúa al principio de la colección, como indica su numeración.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467981407"
       ]
     }
   ],

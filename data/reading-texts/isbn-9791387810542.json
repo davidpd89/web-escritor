@@ -1,40 +1,42 @@
 {
   "id": "isbn-9791387810542",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de las historias románticas combinadas con elementos de misterio y thriller. El título lo identifica como el n.º 3 de la serie Mindf*ck, por lo que responde mejor a los intereses de quienes buscan continuar una saga que a los de quienes prefieren novelas independientes.",
+      "texto": "Ángel escarlata (Serie Mindf*ck #3) está dirigido a lectores que buscan una combinación de romance y thriller en una obra perteneciente a una serie. El título lo identifica como el n.º 3 de Mindf*ck y tiene 240 páginas. No encaja con quien prefiera una novela presentada como independiente o busque exclusivamente romance sin elementos de misterio.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura contiene 240 páginas y permite conservar este volumen junto a las demás entregas de la serie. La edición Kindle facilita continuar la lectura en el móvil o en un lector electrónico compatible, sin necesidad de transportar varios libros físicos.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Ángel escarlata (Serie Mindf*ck #3) se ofrece en tapa dura y Kindle. La edición física de Contraluz tiene 240 páginas y permite conservar esta entrega como volumen de colección. Kindle resulta una alternativa para leerla en formato digital, especialmente cuando se quiere evitar transportar el libro en papel.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Mentiras (Serie Mindf*ck #4) (Contraluz) pertenece a la misma serie de S.T. Abby y su título lo identifica como el n.º 4, frente al n.º 3 de este volumen. Estuche Mindf*ck. Serie completa en castellano (Contraluz) reúne los cinco libros, una diferencia relevante para quienes desean adquirir la saga completa en lugar de entregas individuales.",
+      "texto": "Ángel escarlata (Serie Mindf*ck #3) comparte autoría y pertenencia a Mindf*ck con Mentiras (Serie Mindf*ck #4), de S.T. Abby. Los títulos identifican entregas diferentes: el primero señala el n.º 3 y el segundo el n.º 4. Para quien quiera reunir la serie, la distinción permite localizar cada volumen sin confundirlos.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388337079",
         "isbn-9791387810566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "116c740734d5a467",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c3c013adf70ec99c",
+  "origen": "copilot-web"
 }

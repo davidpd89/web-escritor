@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue shônen de acción con clanes enfrentados y quiere continuar la saga tras el volumen cinco, con la entrada del escuadrón Kikoku. No encaja con quien busque una historia autoconclusiva o no conozca la serie de Yura Urushibara; es un tomo de 376 páginas de Distrito Manga.",
+      "texto": "Dirigido a lectores juveniles de cómic fantástico que buscan enfrentamientos entre facciones sobrenaturales y conflictos que continúan de un tomo a otro. La aparición de una organización que pretende exterminar a sus enemigos introduce una violencia temática que puede incomodar a quienes prefieren historias sin persecuciones ni amenazas de muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone lectura serializada de fantasía con acción, dentro de cómic y novela gráfica y juvenil. Tougen Anki: La leyenda de la sangre maldita 6 (Shônen): La leyenda de la sangre maldita de Yura Urushibara continúa la batalla, introduce el escuadrón Kikoku y abre nuevo arco, con 376 páginas en edición de Distrito Manga.",
+      "texto": "Es un cómic de fantasía y acción centrado en el enfrentamiento entre demonios, cazademonios y grupos con objetivos enfrentados. El escuadrón Kikoku incorpora otra fuerza al conflicto: sus integrantes no pertenecen al clan Oni y persiguen la eliminación de los Momotarô. El título identifica esta entrega como el n.º 6 y la trama abre un nuevo arco argumental.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 376 páginas se leen como tomo de manga manejable para llevar y coleccionar junto a los anteriores. En Kindle mantiene el mismo contenido de Distrito Manga y permite tenerlo en el móvil sin ocupar sitio en estantería.",
+      "texto": "La tapa blanda permite conservar físicamente las 376 páginas de esta entrega de Tougen Anki: La leyenda de la sangre maldita 6 (Shônen): La leyenda de la sangre maldita. La edición de Distrito Manga resulta apropiada para colocar el volumen junto a otros tomos de la colección, mientras que Kindle permite llevar la lectura en un dispositivo compatible sin transportar el ejemplar impreso.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tougen Anki: La leyenda de la sangre maldita 5 (Shônen): La leyenda de la sangre maldita y Tougen Anki: La leyenda de la sangre maldita 4 (Shônen): La leyenda de la sangre maldita comparten autoría con esta entrega: las tres son de Yura Urushibara. La diferencia identificable es su numeración dentro de la colección; el título de este volumen lo identifica como el n.º 6 y su argumento introduce al escuadrón Kikoku como nueva fuerza enfrentada a los Momotarô.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410305007",
+        "isbn-9788410305113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb26f145a9558716",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

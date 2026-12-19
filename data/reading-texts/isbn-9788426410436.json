@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La marca del agua (Narrativa) encaja con quien busca Novela histórica de Montserrat Iglesias y una lectura de 272 páginas en tapa blanda. Quien no disfrute de ese género o prefiera otro tipo de narrativa tendrá menos encaje.",
+      "texto": "La marca del agua (Narrativa) se dirige a lectores adultos que buscan narrativa histórica. La obra de Montserrat Iglesias tiene 272 páginas y está clasificada como novela histórica. No es una elección orientada a quien busca un manual de historia o un libro divulgativo, pues su clasificación corresponde a la ficción narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, formato que para La marca del agua (Narrativa) aporta 272 páginas manejables para lectura continuada y anotación. Al ser la única opción de los formatos disponibles, concentra la compra en papel de Lumen.",
+      "texto": "La marca del agua (Narrativa) está disponible en tapa blanda, con una extensión de 272 páginas. La edición de Lumen permite leerla en papel sin el peso añadido de una encuadernación de tapa dura. Es una presentación práctica para transportarla y mantener una lectura continuada durante varios días.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La marca del agua (Narrativa) puede ponerse junto a 1898-El padre ausente por su vinculación con la narrativa de carácter histórico. La primera es una novela de Montserrat Iglesias, mientras que la segunda figura como obra de Alfonso De Sas y señala una fecha histórica en su título. Para quien compara ambas lecturas, la diferencia comprobable está en la autoría y en la referencia temporal explícita de la segunda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eca184fb817d0c8d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

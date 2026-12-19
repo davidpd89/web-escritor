@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos jóvenes que disfrutan de las historias donde coinciden la fantasía y el romance. Encaja menos con quienes prefieren las relaciones sentimentales dentro de escenarios estrictamente realistas.",
+      "texto": "Encaja mejor con quien busca fantasía y romance en una extensión media de 328 páginas. Quien prefiera relatos realistas o lecturas centradas en el ensayo encontrará menos afinidad con Pociones y prejuicios (Lit - New Adult).",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de RBA Libros contiene 328 páginas en castellano y está disponible para quienes prefieren leer en papel. La cubierta rígida protege el volumen durante las relecturas y favorece su conservación a largo plazo. Frente a una encuadernación flexible, ofrece mayor protección exterior, aunque resulta menos cómoda para llevar a diario en el bolso o la mochila.",
+      "texto": "Tapa dura es la única opción disponible para Pociones y prejuicios (Lit - New Adult), con 328 páginas publicadas por RBA Libros. Ofrece un lomo resistente para consulta repetida o regalo, sin alternativa digital ni audio en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Academia selentia, de Judith Camacho, la propuesta de Tee Harlowe comparte el espacio de fantasía con un sello y una extensión de 328 páginas propios. Con Adversaria del villano, de Hannah Nicole Maehrer, se acerca en registro fantástico pero mantiene otra firma y planteamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399059663",
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ce88653f5f242e2",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

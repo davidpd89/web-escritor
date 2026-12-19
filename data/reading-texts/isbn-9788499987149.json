@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788499987149",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere ensayo breve y divulgativo de Ana Galvañ, Patricia Escalona sobre feminismo desde el juego; no encaja con quien espera ficción o cómic narrativo largo. Juegos reunidos feministas (temas de hoy) son 124 páginas en tapa blanda de Editorial Planeta.",
+      "texto": "Encaja con quien busca humor y ocio en torno a juegos reunidos feministas, de Ana Galvañ y Patricia Escalona. No encaja con quien espera una novela larga, porque tiene 124 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 124 páginas en la edición de Editorial Planeta. Ese acabado pesa poco, se abre bien para consultar y subrayar, y es el que está disponible para compra; no hay listado de tapa dura, Kindle ni audiolibro para este título.",
+      "texto": "Consta solo en tapa blanda, con 124 páginas. Es una edición ligera para hojear, compartir en una reunión o llevar en el bolso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Realidad Cer0, de Ana Galvañ, por compartir una de las autoras. Aquí la firma es doble, con Patricia Escalona, y el planteamiento gira en torno a juegos reunidos feministas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788492615575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45d6c52299d1f239",
+  "fuente_hash": "1527ee481f203acf",
   "origen": "meta-web"
 }

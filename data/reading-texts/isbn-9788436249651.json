@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788436249651",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido principalmente a estudiantes universitarios que necesitan introducirse en el estudio de los compuestos de coordinación y organometálicos. Su especialización temática y sus 383 páginas lo sitúan en el ámbito de la formación académica, frente a las lecturas de divulgación química destinadas al público general.",
+      "texto": "Antonio José López Peinado, María Elena Pérez Mayoral y María Luisa Rojas Cervantes firman un manual de grado sobre compuestos de coordinación y organometálicos, con 383 páginas. Quien busque divulgación general o ficción encontrará un texto universitario de ciencia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Uned reúne 383 páginas y está orientada al estudio académico. El formato físico permite mantener el manual abierto junto a los apuntes, incorporar anotaciones y señalar contenidos que requieran repasos durante la preparación de la asignatura.",
+      "texto": "Introducción a los compuestos de coordinación y organometálicos (GRADO), de Antonio José López Peinado, María Elena Pérez Mayoral y María Luisa Rojas Cervantes, alcanza 383 páginas de manual universitario. La tapa blanda de Uned permite estudiar con el libro abierto, subrayar fórmulas y llevarlo a tutorías o a la biblioteca; es el único formato disponible, así que el trabajo diario es sobre papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte el carácter formativo con código de curso. Difiere en materia y autoría, gestión del talento frente a compuestos de coordinación y organometálicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68ccb93d71171b74",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3d8c7a9cb62fc3a6",
+  "origen": "meta-web"
 }

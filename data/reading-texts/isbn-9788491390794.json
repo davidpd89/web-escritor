@@ -1,43 +1,39 @@
 {
   "id": "isbn-9788491390794",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren pasar de la discusión ideológica a la filosofía, con un texto corto de 208 páginas. No encaja con quien busque una novela o un estudio académico extenso, ya que Harpercollins lo incluye en autoayuda, ensayo y filosofía.",
+      "texto": "Se dirige a lectores interesados en examinar sus ideas y la relación entre ideología y pensamiento filosófico. Su orientación reflexiva encaja menos con quienes buscan una narración de ficción o un manual de procedimientos técnicos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 208 páginas de Pensar sin trincheras: De la ideología a la filosofía se prestan al subrayado y al préstamo. En Kindle, ese mismo texto de Adrián Sanz Moya se lleva completo en el móvil y permite búsquedas rápidas.",
+      "texto": "La tapa blanda contiene 208 páginas y permite trabajar sobre el texto mediante subrayados y anotaciones manuscritas. En Kindle, las funciones de búsqueda y marcado digital facilitan recuperar conceptos o pasajes durante la relectura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Despierta, humanidad, de Fernando Varela de Ugarte, comparte la voluntad de clarificar el debate público, pero el de Adrián Sanz Moya se centra en el paso de la ideología a la filosofía. Respecto a El código bushido: La filosofía de los samuráis / Edición comentada por Marcos Cartagena, de Inazo Nitobe, ambos son filosofía en tapa blanda, con distinta tradición de referencia.",
+      "texto": "(A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano) comparte con Pensar sin trincheras: De la ideología a la filosofía el interés por el pensamiento filosófico. La primera obra se concentra en una corriente filosófica concreta, mientras que la segunda aborda la relación entre ideología y filosofía.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410907355",
-        "isbn-9791388080968"
+        "isbn-9788431340995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "294b80fda26a0839",
-  "origen": "meta-web"
+  "fuente_hash": "1de923fb03b858ea",
+  "origen": "chatgpt-web"
 }

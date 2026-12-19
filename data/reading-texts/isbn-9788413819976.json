@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788413819976",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la maternidad subrogada desde una perspectiva social, jurídica e internacional. Su objeto de estudio son los servicios reproductivos, por lo que responde a intereses distintos de los de una guía práctica sobre embarazo o crianza.",
+      "texto": "Eva Fernández Arrúe aborda las maternidades subrogadas y el espacio ibérico en 432 páginas. No es lectura para quien busque ficción ni para quien evite debates sobre servicios reproductivos globales.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 432 páginas en tapa blanda. Su encuadernación flexible permite manejar el volumen durante sesiones de estudio y consultas sobre cuestiones sociales o jurídicas.",
+      "texto": "Maternidades subrogadas: El espacio ibérico en los servicios reproductivos globales (Biblioteca de Gobernanza y Derechos Humanos) tiene 432 páginas y solo tapa blanda de Marcial Pons Ediciones Jurídicas y Sociales. Sirve para lectura seguida con notas al margen y para regalo académico manejable; quien prefiera leer en móvil no tiene esa opción en esta edición.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Democracia en tensión comparte interés por cuestiones públicas y de gobernanza. Se aparta en el objeto: Maternidades subrogadas: El espacio ibérico en los servicios reproductivos globales (Biblioteca de Gobernanza y Derechos Humanos) se concentra en maternidades subrogadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ae9a3609e970c81",
-  "origen": "chatgpt-web"
+  "fuente_hash": "93aa72fa066f0a63",
+  "origen": "meta-web"
 }

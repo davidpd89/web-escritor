@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788412782769",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para quien busca una novela actual extensa de Belinda McKeon, con 472 páginas bajo el título Frágil. Quien prefiera lecturas cortas o de género muy marcado puede encontrarlo largo y menos orientado a una trama de evasión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Consta en tapa blanda, un formato manejable para un volumen de 472 páginas que se lee en varias sesiones. El papel permite señalar pasajes y retomarlos después.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, se anuncia como memorias, frente a la novela de Belinda McKeon. (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, cambia la autoría compartida frente a la firma única de Frágil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e36784a42d2d6a2a",
+  "origen": "meta-web"
+}

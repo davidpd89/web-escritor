@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ilustrador de hombres se dirige a lectores que buscan terror, misterio y thriller dentro de una obra de narrativa contemporánea. Sus 508 páginas corresponden a una lectura extensa; encaja menos con quienes prefieren historias cortas o desean evitar los elementos inquietantes del terror.",
+      "texto": "Encaja con quien busca terror con misterio y acepta una novela larga, de 508 páginas, para seguir durante varias sesiones sin cerrarla en un fin de semana. La firma de Zaida C. M., la edición de Titanium Editorial y el título El ilustrador de hombres lo sitúan como propuesta adulta y oscura por género. No encaja con quien evite el terror, prefiera lecturas breves o busque un tono ligero y luminoso.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ilustrador de hombres está disponible en tapa blanda, con 508 páginas en castellano. La encuadernación flexible facilita abrir y manejar el volumen durante sesiones prolongadas, aunque su extensión añade peso al transportarlo. Es una edición física para leer y conservar en la biblioteca personal.",
+      "texto": "La tapa blanda contiene 508 páginas, por lo que conviene para leer en casa con apoyo o en sesiones largas. Aun así, sigue siendo más flexible y ligera que una edición rígida de igual extensión.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 25 días hasta Navidad, cercano por moverse también en el terreno del thriller y la tensión sostenida. La diferencia práctica está en el compromiso de lectura y en el género: aquí firma Zaida C. M., son 508 páginas en tapa blanda y el terror figura junto al misterio. Quien quiera una cuenta atrás navideña tiene la otra opción; quien prefiera terror extenso, esta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7b1263986373269",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f82320c251c862eb",
+  "origen": "meta-web"
 }

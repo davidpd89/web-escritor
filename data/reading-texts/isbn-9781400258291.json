@@ -1,43 +1,46 @@
 {
   "id": "isbn-9781400258291",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren leer las siete historias de Narnia en orden, dentro de un único tomo. Quien busque un solo volumen breve puede verlo como una lectura larga, porque reúne 816 páginas de fantasía y aventuras.",
+      "texto": "Está dirigido al público infantil interesado en la fantasía y las aventuras, especialmente a quienes prefieren leer una colección completa. Reúne siete libros de C S Lewis en un volumen de 816 páginas. Por su extensión, encaja menos con lectores que buscan historias breves o prefieren adquirir cada entrega por separado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura con estuche, un formato pensado para conservar los 7 libros en 1 y tenerlos reunidos en la estantería. Sus 816 páginas hacen que resulte más cómodo para leer en casa que para llevarlo a diario en la bolsa.",
+      "texto": "La tapa dura con estuche permite conservar los siete libros reunidos en una única edición física, también apropiada para entregar como regalo. Las Crónicas de Narnia, Edición de lujo, tapa dura con estuche: 7 libros en 1 tiene 816 páginas y está publicada por Grupo Nelson. Su presentación prioriza el volumen encuadernado y el estuche frente a la lectura en pantalla o la escucha.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Crónicas de Narnia: El sobrino del mago (Libro 1) (JUVENIL) permite empezar el ciclo por su primer libro, mientras esta edición reúne los 7 libros en 1 en un solo volumen. El gran divorcio: Un relato intemporal sobre el cielo y el infierno comparte autoría de C. S. Lewis, pero es un relato independiente y no parte de Narnia.",
+      "texto": "Las Crónicas de Narnia: El sobrino del mago (Libro 1) (JUVENIL) comparte autor y universo con esta recopilación, pero se centra en una entrega. Narnia: El sobrino del mago (el libro de la película) también pertenece a C S Lewis y presenta una aventura con dos amigos, un anillo mágico y una hechicera. Frente a esos títulos individuales, la edición de Grupo Nelson reúne siete libros en tapa dura con estuche y tiene 816 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9781400351428",
-        "isbn-9788418774942"
+        "isbn-9788418774942",
+        "isbn-9788410647329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40bf49ca86fa50d2",
-  "origen": "meta-web"
+  "fuente_hash": "e5b41db50b08d879",
+  "origen": "copilot-web"
 }

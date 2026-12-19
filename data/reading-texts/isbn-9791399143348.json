@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Precio de Comer: la libertad envasada: 2, de Javier Rincón Díaz, encaja con quien busca ensayo sobre economía y actualidad alimentaria. Quien no quiera un texto de 227 páginas centrado en el sistema alimentario encontrará poco aquí.",
+      "texto": "El Precio de Comer: la libertad envasada: 2 se dirige a lectores interesados en la dimensión económica y social de la alimentación. Su planteamiento ensayístico se aparta de las necesidades de quienes buscan recetas, menús semanales o instrucciones prácticas de cocina.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El Precio de Comer: la libertad envasada: 2 ofrece sus 227 páginas en edición de Fuego y Silencio, práctica para anotar y consultar. Al ser un volumen breve, se presta a lectura por capítulos y a llevar en mochila.",
+      "texto": "La edición en tapa blanda contiene 227 páginas y permite trabajar sobre el texto mediante subrayados y anotaciones manuscritas. Este formato facilita volver a determinados argumentos económicos durante una lectura de estudio o consulta.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Precio de Comer: la libertad envasada: 2 comparte el interés por la economía aplicada a necesidades cotidianas con Deconstruyendo el problema de la vivienda: Mitos, realidades y políticas para solucionarlo. Javier Rincón Díaz sitúa la alimentación en el centro de su título, mientras que Josep María Raya aborda el acceso a la vivienda.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423441556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ee1898d4d74d33f",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

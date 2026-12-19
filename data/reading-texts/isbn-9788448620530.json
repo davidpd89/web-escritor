@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para estudiantes universitarios que cursan Matemáticas para Economía. Encaja con lectores de Economía y empresa y de Manuales y formación que necesitan base para asignaturas de grado; no encaja con quien busca narrativa o divulgación sin ejercicios.",
+      "texto": "Encaja con estudiantes que necesitan matemáticas aplicadas a la economía en un manual universitario de 400 páginas. No encaja con quien busca divulgación ligera o lectura de ocio.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores",
-        "editorial"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta la tapa blanda para este manual de 400 páginas, así que el uso previsto es en papel: llevarlo a clase, abrirlo junto a los apuntes y subrayar o anotar al margen. Al ser un volumen grueso, pesa más que un cuaderno y conviene dejarlo en el escritorio si se consulta a diario. No hay versión para buscar fórmulas en pantalla ni para llevarlo en el móvil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte área de Economía y empresa pero este es manual de matemáticas y aquel de fiscalidad. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, ambos son formación, con distinto enfoque: cálculo económico frente a gestión y transformación digital.",
+      "texto": "Se puede poner junto a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) por su uso formativo en economía. Se diferencia en la materia: aquí el centro son las matemáticas y allí el sistema fiscal.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b45668497b27eb41",
+  "fuente_hash": "f3ca8d77605f7d70",
   "origen": "meta-web"
 }

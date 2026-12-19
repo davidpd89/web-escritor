@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788410390584",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espiderman (Los cabezones de Enrique V. Vegas) se dirige a lectores interesados en las publicaciones de Enrique V. Vegas y en títulos clasificados como ensayo. Sus 144 páginas en castellano ofrecen una extensión relativamente breve; encaja menos con quien busca una novela extensa de aventuras o terror.",
+      "texto": "Encaja con quien busca cómic y novela gráfica con humor dentro de Los cabezones de Enrique V. Vegas, la serie que nombra el título Espiderman (Los cabezones de Enrique V. Vegas). Sus 144 páginas lo hacen legible de una sentada o en ratos cortos. No encaja con quien prefiera una novela solo en texto o un tono serio sin parodia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Espiderman (Los cabezones de Enrique V. Vegas) está disponible en tapa dura, con 144 páginas en castellano. Esta encuadernación permite conservar el volumen en una estantería y utilizarlo como regalo físico; su extensión facilita transportarlo sin manejar un libro especialmente voluminoso.",
+      "texto": "La edición de Plan B Publicaciones es en tapa dura, con 144 páginas, adecuada para conservar el álbum en estantería y releerlo sin que se doble la cubierta. Ese formato también lo hace más presentable para regalar y más resistente si se presta. A cambio, pesa algo más que una edición blanda para llevar en mochila.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con El bárbaro, porque ambas obras son de Enrique V. Vegas y se mueven en el humor gráfico. La diferencia está en el personaje anunciado: Espiderman (Los cabezones de Enrique V. Vegas) suma 144 páginas en tapa dura y se apoya en esa serie nombrada en el título. Quien ya conozca al autor puede elegir por el personaje que le atraiga más.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791388074424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d9cf88f3b91c58f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d568701e87028d40",
+  "origen": "meta-web"
 }

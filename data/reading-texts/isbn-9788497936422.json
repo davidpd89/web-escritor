@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano La danza de la realidad (Best Seller | Ficción), de Alejandro Jodorowsky, con interés por relatos de una vida contada por su protagonista. No encaja con quien busca una novela inventada sin base real, porque su materia es la propia trayectoria del autor.",
+      "texto": "Encaja con lectores adultos de biografías y memorias interesados en Alejandro Jodorowsky. No encaja con quien busque un texto breve, porque esta edición de bolsillo tiene 440 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma"
+        "autores",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 440 páginas en libro de bolsillo de Penguin Bolsillo, resulta manejable para llevar y subrayar, sin alternativa en dura o digital en esta edición.",
+      "texto": "La tapa blanda en formato de bolsillo facilita llevar las 440 páginas y leer por partes. No constan opciones para pantalla ni para escucha entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Cabaret místico (Best Seller | Ficción), de Alejandro Jodorowsky, por compartir autoría. Se diferencia de Antes del Incal en que aquel título aparece firmado también por Zoran Janjetov.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418052613",
+        "isbn-9788483463062",
+        "isbn-9788416709298"
       ]
     }
   ],

@@ -4,22 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia naval en castellano centrada en ELCANO: 100 años en la mar. No encaja con quien quiere ficción o ensayo breve, porque es un volumen de 516 páginas incluido por la editorial en historia.",
+      "texto": "Encaja con lectores adultos interesados en la historia y en un recorrido de 100 años en la mar, como anuncia ELCANO: 100 años en la mar. Sus 516 páginas piden una lectura pausada; quien busque una obra breve o narrativa de ficción encontrará aquí un planteamiento distinto.",
       "evidencias": [
         "titulo",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y edición de Editorial 4 Palos SL. Con 516 páginas, la tapa dura aguanta mejor el peso y la consulta en mesa de ELCANO: 100 años en la mar.",
+      "texto": "Está disponible en Tapa dura, un formato que protege mejor un volumen de 516 páginas pensado para conservar y consultar. Para leer fuera de casa resulta menos ligero que una edición flexible, pero la cubierta rígida ayuda a mantener el ejemplar en buen estado.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, porque ambos títulos ponen el acento en un centenario. La diferencia está en el objeto de estudio: ELCANO: 100 años en la mar se centra en la mar, mientras que el otro se anuncia como la historia de una revista.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],

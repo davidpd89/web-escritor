@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hijos del Mediodía se dirige a lectores interesados en la historia cultural española y en la relación entre literatura y política. Su atención a la vida intelectual de Sevilla lo distingue de las novelas históricas centradas principalmente en campañas militares.",
+      "texto": "Se dirige a lectores de novela histórica interesados en la vida cultural sevillana y los cambios políticos que precedieron a la Guerra Civil. Sus 528 páginas y su ambientación literaria favorecen una lectura centrada en la reconstrucción de una época, frente a quienes buscan una narración breve o una crónica exclusivamente bélica.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela reconstruye una etapa de transformación cultural y política a través del ambiente literario de Sevilla. La generación del 27, la Exposición Iberoamericana de 1929 y la llegada de la Segunda República proporcionan referencias históricas para situar la narración.",
+      "texto": "Propone una lectura histórica en la que la actividad literaria convive con las transformaciones políticas de la época. La revista Mediodía y la Exposición Iberoamericana de 1929 sirven como referencias culturales dentro de ese marco. El volumen incorpora además un recorrido literario por la Sevilla de aquellos años.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El Paseo Editorial contiene 528 páginas e incorpora un recorrido literario por la Sevilla histórica. La encuadernación flexible permite alternar la lectura de la novela con la consulta de ese contenido dedicado a la ciudad.",
+      "texto": "La tapa blanda contiene las 528 páginas de la novela en castellano. Por su extensión, resulta un ejemplar pensado para varias sesiones de lectura, con la posibilidad de consultar por separado el recorrido literario que incorpora.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hijos del Mediodía y 36-39: Malos tiempos: Edición total remiten a periodos próximos de la historia española. El libro de Carlos Giménez toma como referencia temporal los años indicados en su título, mientras que Eva Diaz Perez sitúa su novela en el ambiente cultural y político anterior al estallido de la Guerra Civil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387740245"
       ]
     }
   ],

@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carta al padre: Edición con prólogo y notas se orienta a lectores adultos interesados en los textos personales de Franz Kafka y en las ediciones con material de acompañamiento. Por su clasificación editorial como narrativa contemporánea y ensayo, no responde a la búsqueda de una novela de aventuras ni de una guía práctica de relaciones familiares.",
+      "texto": "Encaja con lectores adultos de Franz Kafka que quieren acercarse a su escritura personal en una edición breve de 88 páginas. Quien busque una novela o relatos de ficción encontrará aquí una carta, no una narración inventada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Carta al padre: Edición con prólogo y notas se distingue por incorporar un prólogo y anotaciones que acompañan al texto principal. Editorial Letra Minúscula publica esta versión en castellano, con 88 páginas y el ISBN 9788410908239.",
+      "texto": "La edición de Editorial Letra Minúscula presenta Carta al padre con prólogo y notas, un apoyo para situar el texto de Franz Kafka antes de leerlo. Está en castellano, en tapa blanda y suma 88 páginas, por lo que el aparato editorial forma parte de una lectura breve.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "isbn13"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carta al padre: Edición con prólogo y notas puede leerse en tapa dura, tapa blanda o audiolibro. Para sus 88 páginas, la tapa blanda facilita el transporte, la tapa dura ofrece una encuadernación más rígida para conservar el ejemplar y el audiolibro permite escuchar el texto durante otras actividades.",
+      "texto": "Con 88 páginas, la tapa blanda cabe bien para una lectura de una sentada y para consultar el prólogo y las notas. La tapa dura conviene si se va a conservar o regalar, mientras que el audiolibro sirve para escucharla en desplazamientos y dejar el papel para revisar las notas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El castillo, de Franz Kafka, por compartir autoría, pero Carta al padre: Edición con prólogo y notas es una carta con aparato editorial. Frente a La Metamorfosis. Y otros relatos, también de Franz Kafka, aquí no hay relatos, sino un texto dirigido a su padre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408317319",
+        "isbn-9788441444928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78022ef5c1bc2ba1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

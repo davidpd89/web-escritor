@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la animación japonesa y quiere un repaso histórico de 270 páginas de David Heredia Pitarch en castellano. No encaja si buscas manga para leer o ensayo ajeno al arte, porque Diana Larosa lo edita en tapa dura.",
+      "texto": "Anime! anime! 100 años de animación Japonesa (SIN COLECCION) está dirigido a lectores interesados en la historia de la animación japonesa y su dimensión artística. David Heredia Pitarch aborda esta materia en un volumen de 270 páginas. Por su enfoque histórico, encaja menos con quienes buscan leer directamente una historia de ficción en formato cómic.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 270 páginas aguantan bien la consulta y el regalo; es el formato disponible de Anime! anime! 100 años de animación Japonesa (SIN COLECCION) en Diana Larosa. El volumen se maneja como libro de referencia visual en estantería.",
+      "texto": "Anime! anime! 100 años de animación Japonesa (SIN COLECCION) tiene una edición en tapa dura de 270 páginas, publicada por Diana Larosa. La encuadernación rígida favorece la conservación de un libro dedicado a la historia de la animación japonesa. Por su extensión y formato, puede mantenerse como volumen de consulta en una biblioteca personal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo permite comparar dos obras dedicadas a la trayectoria histórica de medios gráficos y de animación. Antoni Guiral se centra en una revista concreta, mientras que Anime! anime! 100 años de animación Japonesa (SIN COLECCION), de David Heredia Pitarch, anuncia un recorrido por la animación japonesa. Comparten una perspectiva histórica, pero sus objetos de estudio son diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ef2f502e33c5fffa",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de economía y empresa y política y actualidad que quieren entender cómo unas pocas plataformas se apropiaron de dinero, datos y atención según Tim Wu. No encaja con quien busca manual técnico de IA o criptomonedas, porque el enfoque es histórico y de regulación a partir de la promesa de internet.",
+      "texto": "Encaja con lectores interesados en la economía digital, la concentración del poder empresarial y las consecuencias sociales de la inteligencia artificial. Su enfoque económico y político se aleja de los manuales destinados a aprender a utilizar herramientas tecnológicas o desarrollar aplicaciones.",
       "evidencias": [
         "categorias",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de 240 páginas que explica cómo un puñado de plataformas se convirtió en instrumento de extracción de riqueza, datos y atención. Sigue la trayectoria de una red que prometió reparto y acabó reforzando concentración, con capítulos sobre IA generativa, datos predictivos, legislación antimonopolio y criptomonedas narrados por Tim Wu.",
+      "texto": "Plantea una lectura de análisis económico sobre la relación entre las plataformas tecnológicas y la distribución de la riqueza. Tim Wu examina la explotación de los datos y la atención, relaciona estos mecanismos con la desigualdad y considera alternativas vinculadas a la regulación de los mercados.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas sirven para lectura subrayada y consulta de argumentos sobre economía. Al no existir otras ediciones listadas, todo el uso recae en ese formato portátil.",
+      "texto": "La edición en tapa blanda de Shackleton Books contiene 240 páginas y permite trabajar directamente sobre el texto impreso. Su formato resulta funcional para quienes acostumbran a subrayar argumentos, incorporar anotaciones en los márgenes o volver sobre determinados conceptos económicos.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) comparte el interés por las relaciones entre economía y política. Mientras ese libro examina los fundamentos intelectuales del anarcocapitalismo, Tim Wu analiza la concentración de riqueza en las plataformas digitales y las posibilidades de regulación económica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388182457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d0ab9f7ca5b10d5",
-  "origen": "meta-web"
+  "fuente_hash": "9ec83bf402189b5c",
+  "origen": "chatgpt-web"
 }

@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y misterio que quieren empezar una serie larga con Arcanos 1: Fatum (Gribaudo) de Javier Santolobo. Con 576 páginas y clasificación en juvenil, no encaja con quien evita libros extensos o historias con estructura de saga.",
+      "texto": "Encaja con lectores juveniles de fantasía y misterio que aceptan una novela larga, de 576 páginas. El título lo identifica como el n.º 1, así que quien prefiera una historia cerrada en un solo tomo debe tenerlo en cuenta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 576 páginas de Gribaudo aguantan mejor la relectura y el préstamo. En Kindle, se lleva entero en el móvil y permite buscar nombres al ser una novela larga.",
+      "texto": "Arcanos 1: Fatum tiene 576 páginas, por lo que la tapa dura de Gribaudo protege mejor un volumen grueso pensado para guardar junto a entregas posteriores y releer. Kindle evita llevar ese grosor en la mochila y permite seguir la fantasía y el misterio en el móvil. Para un lector juvenil que lee fuera de casa, el digital es más cómodo; para coleccionar la serie en papel, la tapa dura aguanta mejor el uso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Bestias extrañas por el componente fantástico, aunque cambian autoría y planteamiento. Bungou stray dogs 02 (Nuevo pvp): 2 también trabaja el misterio, pero su título lo sitúa como entrega numerada de otra serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399274523",
+        "isbn-9788467984620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3faee7cd345f4b8b",
+  "fuente_hash": "f3cb201bd07edf41",
   "origen": "meta-web"
 }

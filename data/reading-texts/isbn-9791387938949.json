@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro encaja con lectores interesados en la no ficción vinculada al ocio que prefieren publicaciones breves. Sus 104 páginas se ajustan menos a quienes buscan una obra extensa de consulta o una lectura de ficción.",
+      "texto": "Miura: Morir en el campo: 07 (Cromos) se dirige a lectores adultos interesados en publicaciones relacionadas con el ocio y en títulos de extensión breve. Toni Padilla firma esta obra de 104 páginas, incluida en la colección Cromos. No encaja con quien busque un estudio extenso o una novela de gran recorrido narrativo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta manejable para una publicación de 104 páginas. Su extensión facilita llevar el ejemplar durante los desplazamientos y distribuir la lectura en sesiones cortas.",
+      "texto": "Miura: Morir en el campo: 07 (Cromos) se publica en tapa blanda y tiene 104 páginas. Esta edición de Altamarea Ediciones ofrece un volumen relativamente corto y fácil de transportar. Su extensión permite incorporarlo a una colección física sin ocupar el espacio de una obra de varios centenares de páginas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miura: Morir en el campo: 07 (Cromos) puede ponerse junto a 366 futbolistas de todos los tiempos que han hecho historia, de Alfredo Relaño, por su relación editorial con el ocio. La diferencia es temática: el segundo título anuncia expresamente un recorrido por futbolistas, mientras que el de Toni Padilla identifica a Miura y pertenece a la colección Cromos. Este último tiene 104 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f703551d28e0fe3",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

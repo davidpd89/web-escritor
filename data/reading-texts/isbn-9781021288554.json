@@ -1,29 +1,39 @@
 {
   "id": "isbn-9781021288554",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de la educación moral, política y cristiana de niños y jóvenes. Aunque su título presenta una finalidad pedagógica infantil y juvenil, su lectura actual encaja más con adultos que estudian modelos educativos históricos que con quienes buscan materiales escolares contemporáneos.",
+      "texto": "Encaja con quien busca enseñanza y buena educación de niños, niñas y jóvenes desde un planteamiento político cristiano. No encaja con quien espera cuentos infantiles o una lectura sin intención formativa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 264 páginas en castellano, una extensión que permite trabajar el texto por apartados y volver a consultar sus contenidos educativos. Legare Street Press la publica en un volumen físico que puede utilizarse para lectura continuada o consulta sobre historia de la enseñanza.",
+      "texto": "Está en tapa blanda, con 264 páginas, pensado para la enseñanza y buena educación de niños, niñas y jóvenes. Ese formato sirve para trabajar por sesiones en casa o en clase, avanzando por partes y repasando lo leído. No es un cuaderno ligero de lectura rápida: quien lo use con menores tendrá que planificar ratos de lectura acompañada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Catecismo Histórico O Compendio De La Historia Sagrada Y De La Doctrina Cristiana ...... por su finalidad de enseñanza cristiana. Se diferencia porque este se dirige expresamente a niños, niñas y jóvenes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021294067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d251095d7a2c987d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "235ad0097abb809e",
+  "origen": "meta-web"
 }

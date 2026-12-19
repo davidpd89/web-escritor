@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan romance y narrativa juvenil de Care Santos, con 256 páginas. La editorial lo incluye en misterio, así que no encaja con quien quiere solo romance sin intriga o con quien evita lectura juvenil.",
+      "texto": "Amaranta (Jóvenes lectores) está dirigida a lectores juveniles interesados en historias que combinan romance y misterio. Care Santos firma una novela de 256 páginas incluida en narrativa juvenil. No se presenta como una obra de formación ni como una novela romántica dirigida específicamente al público adulto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, edición de Montena de 256 páginas. Ese papel es cómodo para lectura en casa y para regalo juvenil, sin versión Kindle listada aquí.",
+      "texto": "Amaranta (Jóvenes lectores) se publica en tapa blanda. La edición de Montena reúne 256 páginas en castellano, una extensión que permite leerla por sesiones y conservarla como volumen físico. Es la presentación indicada para quien prefiere leer en papel o regalar un ejemplar impreso.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mentira: 71 y Ben: 106 (Periscopio) permiten comparar Amaranta (Jóvenes lectores) con otros títulos de Care Santos. Las tres obras comparten autoría, mientras que Amaranta aparece identificada como narrativa juvenil vinculada al romance y al misterio. Esta comparación sirve para localizar más libros de la escritora sin atribuirles el mismo argumento ni una continuidad narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468315775",
+        "isbn-9788468351582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e80870370e036e84",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

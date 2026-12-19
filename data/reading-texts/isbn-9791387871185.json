@@ -4,60 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de Andy Weir y busca ciencia ficción de supervivencia con suspense técnico; Proyecto Hail Mary (edición especial limitada) (Campaña | Edición con cantos tintados) mantiene esa autoría y ese tono. No encaja con quien evita novelas extensas de 544 páginas en castellano o prefiere romance o ensayo.",
+      "texto": "Se dirige a lectores que disfrutan de la ciencia ficción combinada con aventuras y elementos de misterio. Sus 544 páginas ofrecen una lectura extensa, alejada de lo que busca quien prefiere relatos breves o novelas centradas principalmente en conflictos cotidianos sin componentes de ficción científica.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la Tapa dura · Penguin Bolsillo de Proyecto Hail Mary (edición especial limitada) (Campaña | Edición con cantos tintados), en castellano, con 544 páginas y cantos tintados. Se distingue por el formato tapa dura y por ser la edición de campaña con cantos tintados de Penguin Bolsillo publicada en abril de 2026.",
+      "texto": "Esta edición especial limitada incorpora cantos tintados y encuadernación en tapa dura, características físicas relevantes para quienes coleccionan libros. Publicada por Penguin Bolsillo el 8 de abril de 2026, contiene 544 páginas en castellano y se identifica mediante el ISBN 9791387871185.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "editorial",
         "formato_edicion",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "sinopsis_editorial",
-        "idioma"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 544 páginas de Andy Weir aguantan mejor la relectura y el regalo con cantos tintados; en Kindle se lleva entero en el móvil. El Audiolibro permite escuchar Proyecto Hail Mary (edición especial limitada) (Campaña | Edición con cantos tintados) sin pasar páginas, y los tres figuran como Tapa dura, Kindle y Audiolibro.",
+      "texto": "La tapa dura permite conservar la edición limitada con sus cantos tintados como objeto de colección o regalo. El formato Kindle evita transportar las 544 páginas del ejemplar impreso y facilita la lectura durante desplazamientos. El audiolibro permite seguir la narración mientras se realizan otras actividades que dejan las manos ocupadas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El marciano (Best Seller | Ficción), comparte autor Andy Weir y la inclusión en ciencia ficción y aventuras, pero Proyecto Hail Mary (edición especial limitada) (Campaña | Edición con cantos tintados) es una edición especial limitada en tapa dura con cantos tintados. Respecto a Proyecto Hail Mary (Best Seller | Ficción), mantiene título y autor y cambia la presentación a campaña con cantos tintados de Penguin Bolsillo.",
+      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte con esta novela la autoría de Andy Weir, el género de ciencia ficción y el tratamiento físico de edición limitada. Otra opción es Universo Andy Weir (edición estuche con: El marciano | Proyecto Hail Mary | Artemisa) (Best Seller | Ficción), que reúne varias obras del autor frente al volumen individual de 544 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788413143781",
-        "isbn-9791388147272",
-        "isbn-9788413148465",
-        "isbn-9788410466876",
-        "isbn-9791388147494"
+        "isbn-9791388147470",
+        "isbn-9791387652043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "94484911f05cd733",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

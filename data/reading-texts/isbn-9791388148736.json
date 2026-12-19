@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la economía y la actividad empresarial desde la perspectiva del ensayo. La referencia al oficio del toldero en el título delimita un interés profesional más concreto que el de las lecturas sobre economía general.",
+      "texto": "Lo que el toldero no te dice...: (porque tiene prisa) encaja con lectores adultos interesados en economía y ensayo. Quien busque ficción o una guía práctica paso a paso encontrará un enfoque distinto, en 264 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y anotar las 264 páginas del libro en papel, especialmente durante una lectura de interés profesional. La edición Kindle facilita llevar el texto en dispositivos electrónicos y ajustar el tamaño de letra.",
+      "texto": "Lo que el toldero no te dice...: (porque tiene prisa), de Vicente Pacheco Carrasco, se ofrece en tapa blanda y en Kindle. El papel conviene si se va a subrayar, doblar esquinas o volver a pasajes sobre economía durante la lectura de sus 264 páginas. Kindle encaja mejor para llevarlo en el móvil, buscar términos dentro del texto y leer en ratos sueltos sin cargar el ejemplar de Uno Editorial.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 99 fraudes: Así nos engañan por mirar de frente prácticas económicas cuestionables. Se diferencia porque Lo que el toldero no te dice...: (porque tiene prisa) lo firma Vicente Pacheco Carrasco y aquel título es de Rubén Sánchez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbd1db7453882012",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

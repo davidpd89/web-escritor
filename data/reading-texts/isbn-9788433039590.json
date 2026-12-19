@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788433039590",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lenguaje silencioso: La técnica de la caja de arena en la adolescencia: 0 (AMAE) se orienta a lectores interesados en psicología y técnicas de intervención durante la adolescencia. Su enfoque especializado encaja menos con quienes buscan una introducción general a la psicología o una lectura narrativa sobre jóvenes.",
+      "texto": "Encaja con profesionales y lectores adultos interesados en la técnica de la caja de arena en la adolescencia. No encaja con quien busca lectura general sobre adolescentes sin enfoque psicológico o formativo.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,23 +12,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desclée de Brouwer ofrece esta obra en tapa blanda, con 248 páginas en castellano. El ejemplar físico permite consultar y volver a localizar apartados sobre la técnica de la caja de arena durante el estudio o el trabajo con contenidos de psicología adolescente.",
+      "texto": "Solo consta en tapa blanda de Desclée de Brouwer, con 248 páginas, sin tapa dura ni digital entre los formatos disponibles. Para un libro sobre la técnica de la caja de arena en la adolescencia, ese formato facilita subrayar, poner notas y llevarlo a sesiones o clases. A cambio, aguantará peor el uso intensivo continuado que una edición rígida.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "categorias",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) comparte el interés por la intervención psicológica con adolescentes. Mientras Matthew D. Selekman se centra en soluciones de terapia breve, José Luis Gonzalo Marrodán e Iván Rodríguez Ibarra abordan específicamente la técnica de la caja de arena.",
+      "texto": "Se compara con Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar), también centrado en adolescentes. Se diferencia porque El lenguaje silencioso: La técnica de la caja de arena en la adolescencia: 0 (AMAE) se centra en la caja de arena y el otro en terapia breve.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a5171e7fc1bd039",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ed9345049c9ab6a9",
+  "origen": "meta-web"
 }

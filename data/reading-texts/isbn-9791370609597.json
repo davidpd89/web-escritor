@@ -1,39 +1,40 @@
 {
   "id": "isbn-9791370609597",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la comunicación desde una perspectiva ensayística vinculada al ámbito empresarial. Queda fuera de los intereses de quienes buscan una lectura de ficción o prefieren el entretenimiento narrativo.",
+      "texto": "Encaja con quien busca trabajar la comunicación a partir de 20 leyes, en 164 páginas de Javier Abellán Rubio. Las 20 leyes de la comunicación ordena la propuesta en leyes numeradas, así que se puede leer por partes y volver a una ley concreta. No encaja con quien prefiera una novela, un tratado académico extenso o una lectura sin aplicación práctica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite manejar con comodidad sus 164 páginas durante sesiones de lectura breves. Su extensión facilita alternar la lectura continuada con la consulta puntual de determinados pasajes.",
+      "texto": "La tapa blanda permite subrayar, doblar una esquina y volver a las 164 páginas en papel cuando se quiere repasar una ley. Al ser un libro breve, el ejemplar físico se lleva sin mucho peso y se consulta en una mesa de trabajo. Para quien anota ejemplos propios al margen, ese uso en papel resulta más directo que leer en pantalla.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección) el interés por la comunicación en un contexto de no ficción. Mientras este último sitúa las conversaciones en un periodo histórico concreto, Las 20 leyes de la comunicación centra su atención en los principios comunicativos.",
+      "texto": "Aprendiendo de los mejores 5: Tu desarrollo personal es tu destino comparte el enfoque de desarrollo personal que anuncia su título. Las 20 leyes de la comunicación se diferencia porque ordena su propuesta en leyes de comunicación.",
       "evidencias": [
         "titulo",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419132697"
+        "isbn-9788413444819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fbb1033ae8a4470",
-  "origen": "chatgpt-web"
+  "fuente_hash": "423622b648c32339",
+  "origen": "meta-web"
 }

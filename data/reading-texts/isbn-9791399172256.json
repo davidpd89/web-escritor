@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vidas opuestas: Francesc Macià y Alfonso XII encaja con lectores de novela histórica interesados en dos figuras enfrentadas. Con 252 páginas en tapa blanda, de José M. Carrera, publicado por Laetoli, requiere seguir dos biografías cruzadas; no encaja si se busca ficción infantil o relato breve.",
+      "texto": "Encaja con quien busca novela histórica centrada en Francesc Macià y Alfonso XII, como anuncia el título de José M. Carrera. Quien prefiera ficción contemporánea sin personajes históricos encontrará aquí un planteamiento opuesto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
         "autores",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vidas opuestas: Francesc Macià y Alfonso XII está solo en Tapa blanda, con 252 páginas y edición de Laetoli. La tapa blanda facilita subrayar y llevar el libro fuera de casa, y con esa paginación sostiene una lectura continua de dos biografías cruzadas.",
+      "texto": "La edición disponible es en tapa blanda, publicada por Laetoli en castellano, con 252 páginas. Para una novela histórica centrada en Francesc Macià y Alfonso XII, ese grosor permite leerla en papel en varias sesiones sin cargar un tomo voluminoso. Como regalo o para conservarla en la estantería, la tapa blanda exige más cuidado en las esquinas y el lomo que una encuadernación rígida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 1898-El padre ausente, de Alfonso De Sas, por situarse también en torno a un pasado histórico identificable en el título. Frente a 36-39: Malos tiempos: Edición total, de Carlos Giménez, Vidas opuestas: Francesc Macià y Alfonso XII se presenta como novela histórica de José M. Carrera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387643850",
+        "isbn-9791387740245"
       ]
     }
   ],

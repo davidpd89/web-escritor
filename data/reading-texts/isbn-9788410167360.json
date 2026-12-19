@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788410167360",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien necesita una versión en lectura fácil en castellano y maneja textos extensos. La obra consta de 4000 páginas y la editorial la incluye en derecho. No encaja con quien busca novela.",
+      "evidencias": [
+        "numero_paginas",
+        "categorias",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda (Bunko), sus 4000 páginas están pensadas para consulta intensiva y transporte en formato de bolsillo editorial. Al ser el único formato disponible, concentra todo el texto legal en un solo volumen manejable de Ediciones Cinca.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte familia jurídica con Constituciones fundacionales del Perú: 49 (Leyes), de Varios autores, aunque uno es la versión española en lectura fácil y el otro recopila textos peruanos. Con Constitución cubana de 2019: 166 (Leyes) coincide en ser constitución nacional, con distinto país y edición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498161427",
+        "isbn-9788498166668"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "65898455e112334e",
+  "origen": "meta-web"
+}

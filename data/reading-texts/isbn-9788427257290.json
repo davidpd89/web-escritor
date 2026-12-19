@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una fantasía con romance de K.F. Breene y 464 páginas de saga fae. No encaja con quien quiere solo novela histórica o misterio clásico, porque Los fae de las sombras 1 - Obsidian (Ficción crossover) se incluye en Fantasía, Romance y Juvenil.",
+      "texto": "Juvenil con componente romántico y fantasía encaja en Los fae de las sombras 1 - Obsidian (Ficción crossover), de K.F. Breene; queda lejos de quien busque realismo cotidiano o rechazo al romance. Su extensión de 464 páginas exige constancia en el tramo inicial. El título lo identifica como el n.º 1.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, edición de Molino con 464 páginas. Ese volumen en tapa blanda aguanta bien la lectura larga y sirve como inicio de colección para seguir con la duología.",
+      "texto": "Tapa blanda es la única opción registrada para Los fae de las sombras 1 - Obsidian (Ficción crossover), de Molino. Con 464 páginas, resulta manejable en mochila y adecuada para subrayar o prestar. No hay edición digital ni de audio en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Los fae de las sombras 2 - Diamante roto (Ficción crossover), comparte autora y universo de fantasía romántica, pero este volumen abre la historia mientras el segundo cierra la duología. Con Academia selentia coincide en el cruce juvenil, aunque cambia el foco de mundo y el reparto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427258235",
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3ac14901e2b949c2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

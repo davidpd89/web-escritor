@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788445022023",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee a Ursula K. Le Guin y busca un libro de 240 páginas dentro de Biblioteca Ursula K. Le Guin. Quien prefiera un volumen mucho más extenso o de otra autoría encontrará aquí una extensión media.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, en edición de Minotauro. Sus 240 páginas dan un libro manejable para llevar y leer en varias sesiones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La mano izquierda de la oscuridad (Singular Contemporánea), también de Ursula K. Le Guin. La diferencia visible está en la colección del título: este se presenta en Biblioteca Ursula K. Le Guin.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445020203"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "1f6b4f9109943b45",
+  "origen": "meta-web"
+}

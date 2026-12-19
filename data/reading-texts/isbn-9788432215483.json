@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788432215483",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue a Rosa Montero y busca La ridícula idea de no volver a verte (Biblioteca Breve), de 240 páginas. No encaja con quien busque novela de ficción extensa, sino un texto ligado a biografía y ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Consta en Tapa blanda en los formatos disponibles. La edición en castellano en tapa blanda permite lectura cómoda y subrayado.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Misma autora que El peligro de estar cuerda (Novela). La ridícula idea de no volver a verte (Biblioteca Breve) parte de una reflexión personal ligada a la memoria, mientras El peligro de estar cuerda (Novela) explora la relación entre creatividad y mente.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788432251252"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "ff77f85b8256b6c8",
+  "origen": "meta-web"
+}

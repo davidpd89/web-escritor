@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al fútbol que disfrutan de las lecturas biográficas centradas en figuras individuales. Sus 96 páginas ofrecen una extensión adecuada para quienes prefieren una lectura deportiva breve frente a las historias generales del fútbol o los estudios técnicos sobre este deporte.",
+      "texto": "Adecuado para aficionados a las biografías y memorias que busquen una lectura breve de 96 páginas. Quienes esperen una obra extensa o ficción ajena al recuerdo quedarán fuera de su registro.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 96 páginas en castellano, una extensión que facilita su lectura durante desplazamientos o sesiones cortas. El ejemplar físico también permite incorporarlo a una colección personal de biografías deportivas o regalarlo a un aficionado al fútbol.",
+      "texto": "Tapa blanda concentra las 96 páginas de Altamarea Ediciones en un ejemplar fino, cómodo para llevar encima o leer de una sentada. No figura edición en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El doblete: 30 años de emoción colchonera (Córner), de Rubén Uría, Iván Vargas, el vínculo pasa por la firma compartida de Iván Vargas y el tono de memoria. Con 366 futbolistas de todos los tiempos que han hecho historia, de Alfredo Relaño, difiere en amplitud y autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387905835",
+        "isbn-9788467081947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "719756941729c38c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

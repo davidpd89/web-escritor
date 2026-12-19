@@ -1,41 +1,47 @@
 {
   "id": "isbn-9791387662462",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere mejorar su descanso con técnicas y consejos prácticos, en un libro de 288 páginas de Aronne Romano. No encaja con quien busque una novela o un tratado clínico, porque la editorial lo incluye en psicología y ensayo.",
+      "texto": "Encaja con lectores adultos que quieren técnicas y consejos para lograr un descanso de calidad, como anuncia Cómo dormir mejor: Técnicas y consejos para lograr un descanso de calidad (SALUD Y BIENESTAR). Quien busque una novela o un tratado médico especializado encontrará en cambio una guía práctica de Aronne Romano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se consultan con facilidad y se subrayan las técnicas que se quieran probar. En Kindle se lleva entero en el móvil para consultarlo antes de dormir, y en audiolibro se escucha sin tener que leer.",
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye técnicas y consejos orientados a dormir mejor y a conseguir un descanso de calidad. Sus 288 páginas permiten usarlo como consulta práctica sobre el sueño, dentro de la línea SALUD Y BIENESTAR que indica el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 288 páginas se consultan y se marcan con facilidad en casa. En Kindle se lleva en el móvil para revisar un consejo fuera, y en audiolibro se escucha sin leer, útil antes de acostarse.",
+      "evidencias": [
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento), de Casilda Sánchez Varela, Cómo dormir mejor: Técnicas y consejos para lograr un descanso de calidad (SALUD Y BIENESTAR) se centra en el descanso, no en la soledad. Frente a Confía en tu mente: Abraza los matices en un mundo diseñado para que calles tu verdad, de Jenara Nerenberg, comparte el enfoque en la mente, pero se distingue por ofrecer técnicas concretas para dormir.",
+      "texto": "Se acerca a 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito, de Liz Moody, en el interés por la salud, pero este se concentra solo en el descanso. Frente a 30 días para un vientre firme (Ejercicios cuerpo y mente), de Céline Roy, Virginie Parée, aquí el objetivo no es el ejercicio, sino dormir mejor.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418967931",
-        "isbn-9791387974145"
+        "isbn-9798890981776",
+        "isbn-9788491182801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b4249f31de9d82f",
+  "fuente_hash": "c8ac399010ee83e9",
   "origen": "meta-web"
 }

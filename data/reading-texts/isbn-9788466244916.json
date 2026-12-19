@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788466244916",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para personas interesadas en organizar su actividad física mediante un plan de ejercicios de duración definida. Su orientación al fitness lo diferencia de los libros centrados en alimentación, asesoramiento jurídico o lectura recreativa.",
+      "texto": "Encaja con lectores adultos que buscan un plan de ejercicios de 30 días para organizar su actividad física. Quien prefiera leer sobre deporte sin seguir un plan encontrará aquí una propuesta práctica.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 192 páginas dedicadas a un plan de ejercicios. El soporte impreso permite consultar el volumen durante la organización de las sesiones y volver a las páginas necesarias sin depender de un dispositivo electrónico.",
+      "texto": "Fitness: Plan de Ejercicios 30-Días: 2, de Giovanni Costa, está en tapa blanda de Libsa. Sus 192 páginas se consultan en papel al preparar la sesión, al revisar qué toca en el plan de 30 días o al dejar el libro abierto en casa sin depender de batería ni notificaciones. Para llevarlo al gimnasio en el móvil, los formatos disponibles obligan a cargar el ejemplar físico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, Fitness: Plan de Ejercicios 30-Días: 2 se orienta al ejercicio individual programado. Ambos se relacionan con la actividad física, pero difieren en finalidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74221791d2379e54",
-  "origen": "chatgpt-web"
+  "fuente_hash": "49ad2a21305e6d5e",
+  "origen": "meta-web"
 }

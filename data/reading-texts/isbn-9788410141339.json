@@ -1,36 +1,37 @@
 {
   "id": "isbn-9788410141339",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Invisibles: 87 (Narrativa), de Natalia Déleva, encaja con lectores de Narrativa contemporánea que buscan una novela breve de 192 páginas en castellano. No encaja con quien espera un manual formativo o una novela histórica extensa.",
+      "texto": "Invisibles: 87 pertenece a la narrativa contemporánea y está firmado por Natalia Déleva. Sus 192 páginas lo sitúan entre las novelas de extensión contenida para lectores adultos interesados en ficción contemporánea. No responde a quien busca específicamente un manual, una obra histórica documental o una lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 192 páginas hacen de Invisibles: 87 (Narrativa) un libro ligero para llevar y terminar en pocos ratos. Al estar solo en ese formato en este catálogo, la lectura se plantea en papel.",
+      "texto": "Invisibles: 87 tiene 192 páginas y se publica en tapa blanda. El formato permite leer la obra de Natalia Déleva en papel y conservarla en una biblioteca personal. La edición está en castellano y pertenece al sello Narrativa.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que reúne dos autorías en un proyecto compartido, Invisibles: 87 (Narrativa) es una obra individual de Natalia Déleva. Ambas pertenecen a Narrativa contemporánea, pero se diferencian por autoría y por extensión, con 192 páginas en este caso.",
+      "texto": "Por su pertenencia a la narrativa contemporánea, Invisibles: 87 puede ponerse junto a (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez. Natalia Déleva firma Invisibles: 87 en solitario, mientras que (A)típicas tiene autoría compartida. La diferencia comprobable entre ambas propuestas está en sus responsables literarias; sus títulos, por sí solos, no permiten equiparar argumentos ni tonos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399148749"
@@ -39,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a42d55d16d00287",
-  "origen": "meta-web"
+  "fuente_hash": "dd34a0d1bf657cb2",
+  "origen": "copilot-web"
 }

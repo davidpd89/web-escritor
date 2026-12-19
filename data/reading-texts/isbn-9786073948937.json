@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica y quiere una historia de 336 páginas en castellano. Quien busque solo romance actual sin contexto histórico no lo encontrará aquí, porque Traidores (Novela Histórica) / Traitors (a Historical Novel) se ubica en ese marco.",
+      "texto": "Traidores (Novela Histórica) / Traitors (a Historical Novel) se dirige a lectores adultos interesados en la ficción histórica y el romance. La obra de Will Fowler tiene 336 páginas y combina esas dos líneas editoriales. Quien busque una novela contemporánea sin componente histórico encontrará una propuesta distinta.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 336 páginas de esta novela histórica en un volumen adecuado para alternar la lectura en casa con los desplazamientos. Su extensión permite repartir la narración entre varias jornadas sin manejar un ejemplar especialmente voluminoso.",
+      "texto": "La opción de compra para Traidores (Novela Histórica) / Traitors (a Historical Novel) es la tapa blanda. El libro de Will Fowler tiene 336 páginas, por lo que conviene tener en cuenta su extensión si se va a transportar o leer fuera de casa. Este formato permite disfrutar de la lectura en papel sin depender de una pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Traidores (Novela Histórica) / Traitors (a Historical Novel) puede compararse con 1898-El padre ausente por su vinculación con la narrativa de temática histórica. La diferencia comprobable está en la autoría: Will Fowler firma el primero y Alfonso De Sas el segundo. Traidores (Novela Histórica) / Traitors (a Historical Novel) incorpora además el romance a su clasificación editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "264043bc4db5c8f7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

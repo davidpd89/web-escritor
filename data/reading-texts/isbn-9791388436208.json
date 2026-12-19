@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público infantil y a quienes buscan una lectura breve que puedan compartir entre generaciones. Su planteamiento como historia para todas las edades y su extensión de 40 páginas lo alejan del formato de las novelas juveniles largas.",
+      "texto": "Se dirige a lectores infantiles y a familias que buscan una lectura breve susceptible de compartirse entre generaciones. Su presentación como historia para todas las edades y sus 40 páginas la alejan de las preferencias de quienes buscan obras extensas para lectores adultos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,22 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar este volumen de 40 páginas para sucesivas lecturas compartidas. Su encuadernación rígida protege el interior durante el uso doméstico y facilita su conservación como libro de regalo.",
+      "texto": "La edición en tapa dura reúne 40 páginas en castellano. La encuadernación aporta resistencia para el uso familiar y las consultas repetidas, mientras que su extensión permite compartir la lectura entre adultos y niños en sesiones relativamente cortas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Teresa: Historia para todas las edades (WOOOBOOKS) comparte público infantil con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil). El primero se presenta como una historia abierta a distintas edades, mientras que el segundo organiza su contenido alrededor de acontecimientos históricos.",
+      "texto": "100 cuentos cortos comparte con Teresa: Historia para todas las edades (WOOOBOOKS) la posibilidad de acercar la lectura al público infantil. El primero reúne múltiples cuentos, mientras que la obra de Katia Campos ocupa un volumen de 40 páginas y se presenta como una historia abierta a distintas generaciones.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788427218062"
+        "isbn-9791370343132"
       ]
     }
   ],

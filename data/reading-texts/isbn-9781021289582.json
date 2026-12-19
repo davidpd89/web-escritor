@@ -1,29 +1,42 @@
 {
   "id": "isbn-9781021289582",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en la moral cristiana, los proverbios y las formas históricas de transmitir enseñanzas sobre la conducta. Su combinación de consejos, enigmas filosóficos y emblemas se aleja de una lectura centrada en acontecimientos históricos o en una narración de ficción.",
+      "texto": "Encaja con lectores de proverbios morales y consejos cristianos, con enigmas y emblemas según el título de Cristóbal Pérez de Herrera. No encaja con quien espera una historia seguida o consejos sin marco religioso.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 396 páginas en castellano y permite consultar físicamente los proverbios, consejos y enigmas de la obra. Esta edición de Legare Street Press reúne una extensión considerable para quien prefiera leer por secciones y regresar a determinadas reflexiones morales.",
+      "texto": "La edición en tapa blanda tiene 396 páginas de proverbios morales, consejos cristianos, enigmas y emblemas de Cristóbal Pérez de Herrera. Se presta a leer por piezas cortas, subrayar un proverbio y volver a consultarlo sin leer el libro entero. Para quien busca lectura seguida de una sentada, su extensión pide varias sesiones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El profeta por su tono de consejo y reflexión en piezas breves. Se diferencia porque este se anuncia como proverbios morales y consejos cristianos de Cristóbal Pérez de Herrera.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411191296",
+        "isbn-9791388147357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c43492e7d6a8954",
-  "origen": "chatgpt-web"
+  "fuente_hash": "84449c0315eb42de",
+  "origen": "meta-web"
 }

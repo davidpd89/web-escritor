@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788425367564",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en revisar creencias sobre medicina, alimentación y hábitos saludables. Su temática sanitaria lo aleja de quienes buscan divulgación sobre ciencias sin relación con el bienestar cotidiano.",
+      "texto": "Encaja con adultos que quieren revisar creencias sobre medicina y alimentación en Alto en mitos, de Dr. Nico Soto, en 360 páginas de nutrición y bienestar. No encaja con quien busque ficción, un recetario paso a paso o lectura juvenil.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grijalbo publica esta edición en tapa blanda, con 360 páginas en castellano. El formato físico permite volver a las cuestiones sobre medicina y alimentación y consultar sus explicaciones por separado.",
+      "texto": "Consta en tapa blanda de Grijalbo, con 360 páginas en castellano sobre medicina y alimentación. El papel permite subrayar, marcar un capítulo y consultar una creencia concreta sin pantalla, aunque no hay versión digital para buscar en el móvil.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alto en proteína: Rigor y ciencia para tu salud. Lo que sabes, lo que crees saber y lo que aún no sabes sobre la proteína (Alimentación saludable) también revisa ideas sobre alimentación. Alto en mitos: Sobre medicina y alimentación. Derriba las creencias que te impiden tener una vida saludable (Bienestar, salud y vida sana) amplía el foco a la medicina y es de Dr. Nico Soto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425374135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "731d6a956d7bd826",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c9a818837d6a9ee5",
+  "origen": "meta-web"
 }

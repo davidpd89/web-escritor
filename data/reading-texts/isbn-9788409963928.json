@@ -1,46 +1,40 @@
 {
   "id": "isbn-9788409963928",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un ensayo extenso sobre semiología firmado por Dr. Salvatore Giardullo. No encaja con quien busca ficción ligera, porque consta de 415 páginas y la editorial lo incluye en ensayo.",
+      "texto": "Encaja con lectores adultos interesados en la semiología y en un ensayo extenso de Dr. Salvatore Giardullo. Sus 415 páginas piden lectura pausada y no encajan con quien busca una introducción breve o una novela.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en Salvatore Giardullo Ediciones, con 415 páginas que piden lectura con marca y notas al margen. Al ser el único formato disponible, es el que sostiene la consulta continuada de La Semiología.",
+      "texto": "Está disponible en Tapa blanda, un formato manejable para subrayar y consultar por partes. Con 415 páginas, resulta más práctico para leer en casa o en un escritorio que para llevarlo a diario en un bolso pequeño.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, ambos constan como ensayo en castellano según editorial. La Semiología aporta 415 páginas en tapa blanda de Salvatore Giardullo Ediciones y el otro aborda historia de México, con distinta autoría y objeto.",
+      "texto": "Se puede comparar con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, también orientado a un lector adulto y especializado. Se diferencia en el tema, porque La Semiología se centra en la semiología frente al contenido fiscal de aquel título, y en la autoría individual de Dr. Salvatore Giardullo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
         "afines_catalogo",
-        "editorial",
-        "formato_edicion",
-        "idioma"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786073848442"
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aba4e1da323d63b1",
+  "fuente_hash": "edd505f112ba8cb4",
   "origen": "meta-web"
 }

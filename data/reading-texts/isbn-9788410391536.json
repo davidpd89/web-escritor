@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A Sir Phillip con amor (Titania época) encaja con lectores de novela romántica que prefieren las historias ambientadas en épocas pasadas. Su componente sentimental lo diferencia de las novelas históricas destinadas a lectores interesados principalmente en acontecimientos políticos, militares o sociales.",
+      "texto": "Encaja con quien busca romance histórico de Julia Quinn en 320 páginas. No encaja con quien prefiera una trama actual, un ensayo o una lectura infantil.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 320 páginas para quienes desean conservar el ejemplar junto a otros libros de Julia Quinn. El formato Kindle permite leer la obra en dispositivos compatibles, ajustar la tipografía y continuar la lectura durante los desplazamientos sin llevar el volumen impreso.",
+      "texto": "En tapa blanda, la edición de Titania resulta cómoda para subrayar, prestar o dejar el ejemplar en la mesilla entre sesiones. En Kindle se consultan las 320 páginas desde el móvil sin cargar el libro físico y se puede ampliar la letra. Si se va a regalar, el papel se entrega mejor; si se lee fuera de casa a ratos, el digital ocupa menos.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El duque y yo (Bridgerton 1) (Titania época) y El vizconde que me amó (Bridgerton 2) (Titania época) comparten autora y línea editorial con A Sir Phillip con amor (Titania época). Los títulos de las otras novelas identifican expresamente su posición numerada dentro de Bridgerton y presentan referentes aristocráticos distintos del personaje al que alude el título de esta obra.",
+      "texto": "Buscando esposa comparte autora y romance histórico con A Sir Phillip con amor. El vizconde que me amó (Bridgerton 2) se distingue porque su título lo identifica como el n.º 2.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410391710",
-        "isbn-9788410391581",
+        "isbn-9788410391611",
         "isbn-9788410391642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09712e2d1781b65c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eb0220654ae87cc5",
+  "origen": "meta-web"
 }

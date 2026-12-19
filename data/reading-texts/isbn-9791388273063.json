@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela policíaca de investigación en barrio adinerado, con mujer y niño hallados en un sótano y sin registros de desaparición. No encaja con quien quiere fantasía o romance, porque el peso está en interrogar vecinos, secretos bajo aire inocente y un caso del pasado sin resolver.",
+      "texto": "Encaja con lectores adultos de novela policíaca que disfrutan siguiendo a un inspector, Adam Fawley, entre vecinos que ocultan secretos en Oxford. El arranque, con una mujer y un niño hallados encerrados en un sótano, marca un tono duro desde el principio. Quien evite tramas con menores en peligro o encierros prolongados puede preferir un misterio menos áspero.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela policíaca con investigación en un barrio adinerado de Oxford, donde aparecen una mujer y un niño sin identificar en un sótano. La mujer no habla, el propietario asegura no conocerlos y el inspector Adam Fawley sigue una pista ligada a un caso del pasado que quedó sin resolver.",
+      "texto": "Plantea un caso policíaco en Oxford a partir de un hallazgo en un sótano: una mujer sin identificar y un menor, ambos casi sin vida. Adam Fawley busca la conexión con una desaparición antigua que quedó sin resolver.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El sótano de Oxford en tapa blanda deja sus 416 páginas a mano para consultar declaraciones, marcar nombres del vecindario y comprobar qué afirma el anciano propietario de la casa. Esa vuelta atrás en papel ayuda cuando Adam Fawley enlaza el hallazgo de la mujer y el niño con una desaparición anterior sin resolver. En Kindle, la edición de Duomo Ediciones cabe en el móvil y permite retomar la investigación en pausas cortas fuera de casa. Quien lea subrayando pistas preferirá el ejemplar; quien lea en movimiento, el archivo de Cara Hunter.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 25 días hasta Navidad, de Per Jacobsen, por compartir terreno de thriller. Aquí manda el procedimiento de Adam Fawley en Oxford, con una mujer que no habla y sin registros de desapariciones similares.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2268117e1108770f",
+  "fuente_hash": "4b4a0d5f45583de7",
   "origen": "meta-web"
 }

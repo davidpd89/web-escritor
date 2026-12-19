@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El informante, de Sheila Fitzpatrick, encaja con quien quiere una lectura corta de historia contemporánea en 104 páginas. No encaja con quien busque una obra extensa de referencia o un manual con aparato crítico amplio.",
+      "texto": "Encaja con lectores de historia que quieran una lectura breve y cerrada de Sheila Fitzpatrick: El informante tiene 104 páginas y está en castellano. Es una opción manejable para quien prefiere un texto corto de historia frente a un volumen extenso de consulta. No encaja con quien busque una novela histórica, una trama de ficción o una obra larga para varias semanas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El informante, de Sheila Fitzpatrick, está en Tapa blanda y en Kindle, ambos con 104 páginas según la edición de Siglo XXI de España Editores. La Tapa blanda sirve para subrayar y conservar un libro de historia breve. El Kindle ocupa lo mismo que el móvil, permite buscar nombres y llevar las 104 páginas sin peso extra.",
+      "texto": "En tapa blanda, de Siglo XXI de España Editores, El informante es un ejemplar de 104 páginas fácil de llevar, prestar y anotar en los márgenes. En Kindle conviene si se lee en trayectos o en el móvil y no se quiere cargar otro libro. Para regalar o conservar en estantería, la tapa blanda deja un objeto físico; para acumular lecturas sin ocupar espacio, pesa más el Kindle.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) por el interés histórico y documental que anuncia su título. Se diferencia de 100 años de Pulgarcito: La revista donde empezó todo, de Antoni Guiral, centrado según su título en una revista, mientras El informante es de Sheila Fitzpatrick.",
+      "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413195520",
+        "isbn-9788402425171"
       ]
     }
   ],

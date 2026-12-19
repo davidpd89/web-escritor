@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y docentes de Filosofía y Derecho interesados en los errores en la creación y aplicación del derecho. No encaja con quien busca un código comentado, casos prácticos o introducción general al derecho para no juristas.",
+      "texto": "Encaja con lectores interesados en el ámbito jurídico que buscan un volumen de 294 páginas sobre creación y aplicación del derecho. No encaja con quien busca narrativa de ficción ni con lectores sin interés previo en cuestiones legales.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda los errores que aparecen al crear y al aplicar el derecho, desde la colección Filosofía y Derecho. El planteamiento es teórico y lo firman Flavia Carbonell Bellolio y Carolina Fernández Blanco, con 294 páginas en castellano.",
+      "texto": "Aborda los errores en la creación y aplicación del derecho desde la intersección entre filosofía y derecho. Flavia Carbonell Bellolio y Carolina Fernández Blanco firman una obra publicada por Marcial Pons Ediciones Jurídicas y Sociales en enero de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda y suma 294 páginas. Ese acabado en rústica facilita el subrayado, las anotaciones al margen y el traslado diario a clase o a la biblioteca.",
+      "texto": "La edición disponible en tapa blanda reúne 294 páginas en un formato manejable para consulta y subrayado en escritorio. Resulta adecuada para el estudio continuado del texto en castellano.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría y línea con Eficacia, efectividad y entramado normativo: Pensar el derecho en dialogo con las normas sociales y las políticas públicas (Filosofía y Derecho), de Carolina Fernández Blanco, que también piensa el derecho en diálogo con normas sociales. Se diferencia de Filosofia Del Derecho, de Luigi Miraglia, que es una obra de referencia clásica y no un estudio centrado en errores de creación y aplicación.",
+      "texto": "Comparte el terreno jurídico con Eficacia, efectividad y entramado normativo: Pensar el derecho en dialogo con las normas sociales y las políticas públicas (Filosofía y Derecho), de Carolina Fernández Blanco, aunque aquí coincide una de las autoras. Frente a Derecho, legislación y libertad (3ª edición) (Clásicos de la libertad), de F.A. Hayek, este volumen se centra en los errores de creación y aplicación.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387913427",
-        "isbn-9789564077758"
+        "isbn-9788472099937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2638b8bacae8db6d",
-  "origen": "meta-web"
+  "fuente_hash": "ea70e8334e2f60e9",
+  "origen": "gemini-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9781021224811",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la mecánica naval, la construcción de embarcaciones y los tratados técnicos de navegación. Su contenido especializado se aparta de las historias de viajes marítimos y de las introducciones generales a la navegación recreativa.",
+      "texto": "Encaja con quien busca el Examen Marítimo Theórico Práctico de Jorge Juan, un tratado de mecánica aplicado a la construcción, conocimiento y manejo de los navíos y demás embarcaciones. Sus 512 páginas lo hacen una obra de estudio, no de lectura rápida. No encaja con quien busca aprender a navegar hoy con normas, instrumentos y embarcaciones actuales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press se presenta en tapa blanda y contiene 512 páginas en castellano. Para una obra centrada en mecánica y construcción naval, el soporte impreso permite avanzar por apartados y consultar pasajes técnicos durante el estudio.",
+      "texto": "La edición de Legare Street Press es en tapa blanda, con 512 páginas en castellano. Es un volumen grueso para estudiar en mesa, por partes, el tratado de mecánica aplicado a la construcción, conocimiento y manejo de los navíos de Jorge Juan. No consta en Kindle ni en audiolibro, y no cabe como lectura ligera en una bolsa pequeña.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "titulo"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, este examen de Jorge Juan trata de navíos y embarcaciones. Ambos son textos de formación, pero difieren en materia y época.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2413d76ec8af4352",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3430c2d814968f63",
+  "origen": "meta-web"
 }

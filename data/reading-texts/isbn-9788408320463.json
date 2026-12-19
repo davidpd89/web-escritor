@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los cuentos de Stefan Zweig y de los clásicos en castellano, en lecturas breves y concentradas. No encaja con quien busca una novela larga o una trama que se desarrolle durante muchos capítulos.",
+      "texto": "Encaja con lectores de relatos y clásicos en castellano que prefieran piezas breves reunidas en 144 páginas. Resulta menos adecuado para quien busque una novela continua o ensayo técnico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Austral Editorial es en castellano y en tapa blanda, con 144 páginas, y se publicó el 2026-05-27. Al reunir cuentos de Stefan Zweig, sirve para leer un relato en un trayecto corto y dejar el siguiente para otro día. El libro es ligero, fácil de llevar y de terminar en pocas sentadas, cuento a cuento.",
+      "texto": "La tapa blanda de 144 páginas de Austral Editorial facilita la lectura fragmentada en ratos libres y el transporte diario. En esta ficha no hay opciones de tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
-        "idioma",
         "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Amok, de Stefan Zweig, y con La curación por el espíritu, de Stefan Zweig, aunque este último se presenta como ensayo biográfico. Cuentos de Stefan Zweig se distingue por reunir relatos en 144 páginas bajo el sello Austral Editorial.",
+      "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9781021186362",
+        "isbn-9788466379021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cb468791a29d7eb",
-  "origen": "meta-web"
+  "fuente_hash": "f6d754ad03543797",
+  "origen": "gemini-web"
 }

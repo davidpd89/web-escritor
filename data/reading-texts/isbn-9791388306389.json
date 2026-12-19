@@ -4,16 +4,14 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cochero se dirige a lectores adultos interesados en el terror literario con componentes sobrenaturales y conflictos morales. Su combinación de folclore sueco, espiritualidad y reflexión existencial lo distancia de las historias centradas exclusivamente en amenazas físicas o violencia explícita.",
+      "texto": "Encaja con lectores adultos atraídos por preguntas de conciencia, creencias y conducta situadas en Suecia a comienzos del siglo xx. No encaja con quien busca solo sustos, porque el peso recae en dilemas existenciales y paisajes morales.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El cochero combina una narración de carácter realista con elementos místicos procedentes del folclore de Suecia. Selma Lagerlöf utiliza ese marco para examinar las creencias religiosas, la responsabilidad moral y los conflictos interiores de sus personajes, con una escritura vinculada al simbolismo y al modernismo.",
+      "texto": "Propone una novela de Selma Lagerlöf escrita con tono lírico, entre lo realista y lo místico. El folclore sueco sirve para examinar la conciencia individual y las normas morales compartidas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,17 +20,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cochero puede leerse en tapa blanda o en Kindle, dos opciones para acceder a sus 200 páginas. La primera permite conservar y consultar el ejemplar físico de Nórdica Libros; la segunda facilita llevar la novela en un lector electrónico o en un dispositivo compatible.",
+      "texto": "En tapa blanda de Nórdica Libros, El cochero suma 200 páginas en un ejemplar para llevar en bolso, subrayar y prestar. En Kindle conviene si se lee en trayectos o de noche en el móvil, con ajuste de letra y sin cargar el libro físico. Para conservarlo en estantería junto a otros títulos de Selma Lagerlöf, la edición en papel deja el lomo visible.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Anna Svärd: (Trilogía del Anillo 3) (Clásicos) por compartir autoría de Selma Lagerlöf. Se diferencia porque El cochero se anuncia en torno a fe, moralidad y folclore sueco, mientras que el otro título lo identifica como el n.º 3 de una trilogía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419386632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c8ddcea338dbfb2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

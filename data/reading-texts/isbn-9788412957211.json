@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Expediente Z 1. Infección encaja con lectores que buscan terror, misterio y elementos de thriller. También se clasifica dentro del ocio y tiempo libre, por lo que se aleja de las lecturas centradas exclusivamente en romance o narrativa cotidiana; el terror puede resultar poco adecuado para quienes evitan ese género.",
+      "texto": "Encaja con quien busca terror y misterio en una historia de infección, como anuncia Expediente Z 1. Infección. Con 360 páginas y cuatro autores, Fernando Lafuente, Jacobo Feijóo, Raelana Dsagan y Pedro Escudero, no encaja con quien evite el terror.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Expediente Z 1. Infección cuenta con una edición en tapa blanda de 360 páginas. El volumen publicado por Suseya Ediciones permite mantener toda la lectura en papel, con una encuadernación flexible para transportarlo y consultar páginas anteriores.",
+      "texto": "Expediente Z 1. Infección reúne a Fernando Lafuente, Jacobo Feijóo, Raelana Dsagan y Pedro Escudero en tapa blanda de Suseya Ediciones, publicada el 2025-02-03. Con 360 páginas de terror y misterio, la cubierta flexible aligera un volumen ya grueso para leerlo en trayectos, aunque se doblará antes si va suelto en la mochila o se presta. La decisión es solo en papel: quien quiera alternar con el móvil o escucharlo tendrá que buscar otro título, porque los formatos disponibles se limitan a la tapa blanda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), este libro se presenta como una infección dentro de un expediente. 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, se orienta al juego colaborativo y no al terror.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419982919",
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74ef1bc9e82543fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "59061c17b7f8eab0",
+  "origen": "meta-web"
 }

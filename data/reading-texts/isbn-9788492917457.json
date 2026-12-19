@@ -4,20 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Hwang Bo-reum que quieren un recorrido breve por el hábito lector a través de El placer de leer cada día: 53 maneras de acercarte a los libros (Tendencias), catalogado en Ensayo. No encaja con quien busca novela, manual académico o biografía.",
+      "texto": "Encaja con lectores que quieren acercarse a los libros mediante 53 maneras planteadas en clave de ensayo. Quien busque una novela o una historia única encontrará una estructura por propuestas en 192 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, El placer de leer cada día se conserva como ejemplar de 192 páginas para volver a sus 53 maneras y marcar las que se quieran probar. En Kindle se lleva en el móvil y permite leer una propuesta en ratos cortos sin cargar el libro. En Audiolibro se escucha mientras se camina o se hace otra tarea, sin leer en pantalla.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, centrado en historia, El placer de leer cada día: 53 maneras de acercarte a los libros (Tendencias) se queda en el hábito lector y el ensayo breve. Coincide con otros títulos de ensayo en tono expositivo, pero se diferencia por estructura en 53 propuestas concretas.",
+      "texto": "Con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 comparte la lectura por piezas breves enumeradas. Se diferencia en el asunto, aquí maneras de acercarse a los libros frente a mitos históricos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9786073848442"
@@ -26,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70353ff7b21cde0d",
+  "fuente_hash": "335f8ef550bd3093",
   "origen": "meta-web"
 }

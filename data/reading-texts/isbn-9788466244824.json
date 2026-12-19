@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788466244824",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien sigue la serie Laboratorio del Terror dedicada a monstruos clásicos. Con 192 páginas, funciona como ensayo breve ilustrado. No es para quien busca novela de Frankenstein o biografía del autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa dura. Con 192 páginas, es un volumen compacto para regalo y para estantería temática. No hay edición en tapa blanda ni en Kindle.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Su pareja es Drácula: Anatomía del Horror: 1 (Laboratorio del Terror), del mismo Alberto Jiménez García y misma colección Laboratorio del Terror. Frente a ese título centrado en Drácula, Frankenstein: 2 (Laboratorio del Terror) se centra en Frankenstein.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466244817"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7fc20e75280cecc9",
+  "origen": "meta-web"
+}

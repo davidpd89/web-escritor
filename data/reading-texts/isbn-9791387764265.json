@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791387764265",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de CICLOS FORMATIVOS y con quien se inicia en el cuidado de personas mayores y dependientes y necesita técnicas básicas. No encaja con quien busca una lectura divulgativa general sobre bienestar, porque Manual para el cuidado de personas mayores y dependientes: Técnicas de higiene, movilización, alimentación y cuidados (CICLOS FORMATIVOS) detalla procedimientos de higiene, movilización y alimentación.",
+      "texto": "Encaja con alumnado de ciclos formativos que necesita técnicas de higiene, movilización, alimentación y cuidados de personas mayores y dependientes. No encaja como lectura general de autoayuda: son 370 páginas de manual.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 370 páginas, editado por Ra-ma S.a. Editorial y Publicaciones. Ese formato facilita tenerlo a mano en prácticas, subrayar protocolos y consultar pasos durante el estudio.",
+      "texto": "La edición es en tapa blanda y suma 370 páginas. Es práctica para tenerla abierta mientras se repasan técnicas de higiene, movilización y alimentación.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con (IFCD0099) Inteligencia artificial generativa y mejora de la productividad (CERTIFICADOS DE PROFESIONALIDAD) por la autoría de Beatriz Coronado García y el carácter formativo. Se diferencia en el campo: cuidados de personas mayores frente a productividad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410360860"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b17a5cd3428552a0",
+  "fuente_hash": "5f69794463351cb8",
   "origen": "meta-web"
 }

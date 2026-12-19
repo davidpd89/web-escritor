@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano Clasicos rimas y leyendas, de Gustavo Adolfo Bécquer, con poemas y relatos cortos. No encaja con quien busca solo novela juvenil actual, porque la editorial lo incluye en clásicos, poesía y relatos y tiene 216 páginas.",
+      "texto": "Encaja con lectores juveniles de poesía y relatos que se acercan a Gustavo Adolfo Bécquer. No encaja con quien busque solo novela, porque el título reúne rimas y leyendas en 216 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 216 páginas de Santillana Educación, S.l. permiten subrayar rimas y leyendas. En Kindle se lleva entero en el móvil para clase; en Audiolibro se pueden escuchar los versos y las narraciones sin pasar página.",
+      "texto": "La tapa blanda de Clasicos rimas y leyendas sirve para subrayar versos, anotar en los márgenes y trabajar en clase o en casa las 216 páginas de Gustavo Adolfo Bécquer. El Kindle permite llevarlo en el móvil y repasar una rima suelta, mientras que el audiolibro facilita escuchar rimas y leyendas sin seguir el texto impreso, útil para una primera escucha completa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de los gorriones y otras rimas, de Gustavo Adolfo Bécquer comparte autoría de Gustavo Adolfo Bécquer y se centra en la poesía, mientras Clasicos rimas y leyendas combina rimas y leyendas. Cuentos góticos (Álbumes ilustrados), de Johann Wolfgang von Goethe, Jane Austin, Washington Irving, Mary Shelley, Frederick Marryat, Alfred Tennyson, Edgar Allan Poe, Emily Brontë, Gustavo Adolfo Bécquer, Christina Georgina Rossetti, Charles Dickens, Guy de Maupassant, Lafcadio Hearn, Grace James, Bram Stoker reúne a Bécquer con otros autores góticos, no solo su obra.",
+      "texto": "Se compara con El libro de los gorriones y otras rimas, de Gustavo Adolfo Bécquer, por compartir autoría y las rimas del título. Se diferencia de Cuentos góticos (Álbumes ilustrados) en que aquel reúne a muchos autores.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788414073575",
@@ -38,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ff7d6db9787082f",
+  "fuente_hash": "8488010dca58faa1",
   "origen": "meta-web"
 }

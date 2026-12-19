@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021255303",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores adultos interesados en las ceremonias de la misa y en la práctica litúrgica. Su carácter de manual sobre celebraciones rezadas y cantadas lo diferencia de una obra de reflexión espiritual general o de una historia del cristianismo.",
+      "texto": "Encaja con lectores adultos que necesitan un ceremonial manual sobre el Santo Sacrificio De La Misa rezada y cantada. No encaja con quien busca espiritualidad general sin normas ceremoniales.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Legare Street Press tiene 292 páginas y está publicada en castellano. El soporte físico permite consultar el ceremonial durante el estudio de las distintas modalidades de misa y volver a sus apartados cuando sea necesario.",
+      "texto": "La Tapa blanda de 292 páginas sirve como ceremonial manual para preparar lo perteneciente a la misa rezada y cantada. En papel se puede dejar abierto en el apartado necesario y pasar páginas con rapidez durante la preparación. Es un formato de trabajo para sacristía o mesa, no una lectura devocional para llevar en el bolsillo.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Catecismo Histórico O Compendio De La Historia Sagrada Y De La Doctrina Cristiana ...... por su contenido religioso formativo. Se diferencian en el objeto: este trata del ceremonial de la misa, no de historia sagrada y doctrina en compendio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021294067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa0593fb517a0ee8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eb3a8fb78bac443c",
+  "origen": "meta-web"
 }

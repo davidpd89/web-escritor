@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chica = Tonta, Chica = Mala, Chica = Débil: 7 (Garum), de Laura Sagaz, se dirige a quien busca un ensayo en castellano sobre arte y diseño con enfoque de actualidad, en 238 páginas. Encaja con lectores adultos interesados en estos temas. Quien busque ficción o un manual práctico no hallará aquí ese tipo de libro.",
+      "texto": "Encaja con lectores adultos de ensayo interesados en los estereotipos que el título enumera sobre la chica. Sus 238 páginas dan un desarrollo medio; no encaja con quien busque ficción o una lectura infantil.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Chica = Tonta, Chica = Mala, Chica = Débil: 7 (Garum) se ofrece solo en tapa blanda. Sus 238 páginas en ese formato resultan manejables para llevar encima y leer a ratos. No hay edición en tapa dura, Kindle ni audiolibro.",
+      "texto": "La tapa blanda y sus 238 páginas forman un volumen cómodo para llevar y anotar. Para leer en casa o en transporte, ese grosor no resulta pesado y se guarda bien en una estantería pequeña.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Haciendo espacio: Por una arquitectura feminista (GENERAL), de Grupo Matrix, por el enfoque feminista que anuncia su subtítulo. Se diferencia de Cuando el cine filmó el futuro: Las películas que anunciaron la era Trump, de Luis Antonio López Belda, porque aquí el título pone el foco en estereotipos sobre la chica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399329001",
+        "isbn-9791387872960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4934e27e711aebd9",
-  "origen": "perplexity-web"
+  "origen": "meta-web"
 }

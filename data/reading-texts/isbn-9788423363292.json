@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller de J.D. Barker con el título El último juego (Crimen y misterio). Sus 528 páginas en tapa blanda piden lectores de novela larga y de género criminal, no de relato corto ni de otro formato.",
+      "texto": "El último juego (Crimen y misterio) se dirige a lectores adultos que buscan ficción criminal y de misterio de cierta extensión. J.D. Barker firma una obra de 528 páginas publicada por Booket. Su clasificación y longitud la alejan de las lecturas breves y de quienes prefieren historias sin componentes de intriga o investigación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 528 páginas de El último juego (Crimen y misterio) se llevan en mochila, se subrayan y se prestan con facilidad. Es el único formato recogido, así que concentra toda la lectura de este libro en esa edición.",
+      "texto": "El último juego (Crimen y misterio) está disponible en tapa blanda, concretamente en una edición de bolsillo de Booket. Sus 528 páginas ofrecen una lectura extensa en un formato físico pensado para transportarse con más facilidad que una edición de mayor tamaño. Es una alternativa para quien quiera leer en papel y conservar el volumen después.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El último juego (Crimen y misterio) puede compararse con El pacto (Áncora & Delfín) y Cofre Trilogía El Cuarto Mono: (El Cuarto Mono + La quinta víctima + La sexta trampa) (Áncora & Delfín), también de J.D. Barker. La afinidad más clara es la autoría, aunque el segundo título reúne varias obras en un cofre. El último juego (Crimen y misterio), en cambio, se presenta como un volumen de bolsillo de 528 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "edicion",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788423369652",
+        "isbn-9788423369737"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a6772bf85d4e938",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

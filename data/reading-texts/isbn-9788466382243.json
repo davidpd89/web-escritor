@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788466382243",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Está orientado a lectores adultos de terror y fantasía en relatos, con Stephen King como autor. Sus 512 páginas piden tiempo, frente a quien busque una novela corta de misterio.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Puede elegirse en tapa blanda o Kindle. La tapa blanda es libro de bolsillo de Penguin Bolsillo con 512 páginas, mientras que Kindle evita cargar ese grosor y permite leer en el móvil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casa Negra (El Talismán 2) (Éxitos), de Stephen King y Peter Straub, comparte a Stephen King. Pesadillas y alucinaciones II (Best Seller | Ficción) se diferencia por presentarse en relatos y llevar solo la firma de Stephen King.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788401040290",
+        "isbn-9788401034541"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f468ba996c0ed366",
+  "origen": "meta-web"
+}

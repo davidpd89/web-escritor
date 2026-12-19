@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias vinculadas a ocio y tiempo libre y una lectura de 225 páginas como Aventura africana. Félix barrado. Camerún y guinea ecuatorial de Vicente Amat Lanzarote. No encaja con quien espera ficción o manual técnico, porque la edición en tapa dura se incluye en tiempo libre.",
+      "texto": "Encaja con quien disfruta relatos de aventura situados en Camerún y guinea ecuatorial, con 225 páginas. No encaja con quien busca una guía turística al uso o una novela de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 225 páginas de Aventura africana. Félix barrado. Camerún y guinea ecuatorial aguantan mejor el uso y el regalo. Es el formato disponible para esta edición de Vicente Amat Kalima Ediciones, por lo que prima la conservación frente a la ligereza.",
+      "texto": "Aventura africana. Félix barrado. Camerún y guinea ecuatorial viene en tapa dura, un acabado coherente si se va a prestar, guardar o releer. Las 225 páginas quedan mejor protegidas en los bordes y el lomo que en una cubierta flexible. A cambio, pesa más para llevarlo a diario, así que encaja mejor como lectura de casa o de viaje con equipaje.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Alpinismo de secano: La esencia de la escalada natural, de Eduard Sallent Vilanova, por el componente de aventura al aire libre. Se diferencia en el escenario africano que anuncia su título frente a la escalada del otro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498297461"
       ]
     }
   ],

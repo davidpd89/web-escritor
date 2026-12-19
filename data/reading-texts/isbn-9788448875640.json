@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta colección está destinada a pequeños lectores interesados en los cuentos clásicos protagonizados por animales y a familias que practican la lectura compartida. Sus historias independientes permiten alternar personajes en cada sesión, frente a una novela infantil que exige seguir una trama continuada.",
+      "texto": "Beatrix Potter reúne a Perico, el conejito Benjamín, los conejitos Pelusa y el señor Raposo para infancia que quiere varias historias seguidas; no encaja con quien busca un único cuento suelto. Sus 272 páginas se reparten entre los personajes citados.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición distribuye sus 272 páginas entre 4 cuentos ilustrados que se guardan juntos en un estuche. Cada cuento conserva la presentación original, con cubierta rígida y sobrecubierta, lo que permite escoger una historia sin necesidad de manejar toda la colección durante la lectura.",
+      "texto": "Tapa dura es el formato disponible, con sobrecubierta según la descripción, para sus 272 páginas y un uso prolongado; no consta tapa blanda entre los formatos disponibles. Beatrix Potter queda en un estuche físico de primera biblioteca.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos completos: Cuentos Completos (All Stories in One Volume), de Beatrix Potter, comparte autora y espíritu recopilatorio, aunque abarca los cuentos completos; El cuento de Peter Conejo aísla una historia. Beatrix Potter se presenta aquí con Perico y sus acompañantes en un conjunto cerrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788448819101",
+        "isbn-9791388154362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "57a07ca2f35b42a4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

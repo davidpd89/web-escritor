@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo de Andres Flores Colombino sobre sexualidad en el adulto mayor. No encaja con quien quiere ficción o un manual para otras edades, porque el foco es el adulto mayor.",
+      "texto": "Sexualidad en el adulto mayor se dirige a lectores adultos interesados en la sexualidad durante el envejecimiento desde el ámbito de la psicología y el ensayo. Andres Flores Colombino firma esta obra de 176 páginas, publicada por Lumen Argentina. Por su tema, encaja menos con quien busca una novela romántica o un manual general de educación sexual sin atención específica a la vejez.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 176 páginas de Lumen Argentina. Ese formato ligero facilita llevarlo en bolso y consultarlo, sin el peso de la tapa dura.",
+      "texto": "Sexualidad en el adulto mayor está disponible en tapa blanda, con 176 páginas en castellano. La edición impresa permite consultar el contenido por separado y conservarlo como referencia física sobre la sexualidad en edades avanzadas. Publicada por Lumen Argentina, lleva la firma de Andres Flores Colombino.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
-        "formato_edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sexualidad en el adulto mayor puede compararse con Asexualidad: Una guía fácil y rápida: 69 (La pasión de Mary Read) por abordar cuestiones relacionadas con la sexualidad. La obra de Andres Flores Colombino se centra en la etapa de la vejez, mientras que la de Molly Muldoon y Will Hernandez trata la asexualidad desde un planteamiento de guía. Son enfoques distintos dentro de un ámbito temático próximo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419323835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "83b7f5985e09583b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

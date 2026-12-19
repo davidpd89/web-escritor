@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el teatro de Federico García Lorca que desean acercarse a varias piezas del autor en una misma lectura. Responde menos a quienes prefieren la narrativa en prosa o buscan exclusivamente una recopilación poética.",
+      "texto": "Encaja con lectores interesados en la literatura dramática y en conocer distintas obras de Federico García Lorca dentro de un mismo volumen. Su estructura teatral responde a intereses diferentes de los de quien busca una novela narrada en prosa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,12 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene ambas obras teatrales en 160 páginas. Permite alternar la lectura individual de cada pieza con la consulta de los textos durante actividades académicas o lecturas dramatizadas.",
+      "texto": "La edición en tapa blanda reúne ambas obras en 160 páginas. Su extensión permite llevar el volumen durante los desplazamientos y utilizarlo como ejemplar de estudio en el que realizar anotaciones.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Bodas de sangre (Contemporánea | Narrativa), que presenta por separado una de las obras reunidas en este volumen. La casa de Bernarda Alba (Contemporánea | Narrativa) permite ampliar la lectura de Federico García Lorca con una obra distinta, mientras que esta edición reúne dos títulos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466337878",
+        "isbn-9791399165524",
+        "isbn-9791370093549",
+        "isbn-9788466337854"
       ]
     }
   ],

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la trayectoria de Locus y quiere un relato en primera persona sobre arte y diseño en 156 páginas. Desde que era un crío reúne biografías y memorias y arte y diseño en tapa blanda; quien busque ficción o un manual técnico no encaja.",
+      "texto": "Desde que era un crío encaja con lectores interesados en las experiencias personales relacionadas con el mundo artístico. Su orientación biográfica lo aleja de las necesidades de quien busca un manual de técnicas de arte o diseño.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 156 páginas se llevan fácil y se subrayan sin miedo, útil para repasar bocetos o notas. Es el único formato, sin edición en tapa dura ni Kindle listada.",
+      "texto": "Ediciones Fatcap publica el libro en tapa blanda, con 156 páginas en castellano. Su extensión permite llevarlo durante los desplazamientos y distribuir la lectura en sesiones relativamente breves.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde que era un crío comparte el enfoque biográfico vinculado a la cultura con Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción). La diferencia está en que Fernando Navarro aborda una trayectoria colectiva, mientras que el libro de Locus presenta una perspectiva personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33c78cdca8bf3672",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

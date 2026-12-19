@@ -4,49 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa gráfica interesados en las relaciones de cuidado, la expresión visual y las historias de carácter íntimo. Se aleja de quienes buscan aventuras extensas, acción continuada o relatos sostenidos principalmente por la palabra escrita.",
+      "texto": "Encaja con quien busca un libro ilustrado breve en castellano, de solo 32 páginas, firmado por Georgina Palazón Gray. No encaja con quien espere una novela larga o una lectura de texto continuo sin peso de la ilustración.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Globo de helio propone una narración ilustrada breve que desarrolla de manera progresiva el tema de la protección. Las imágenes monocromáticas combinan procedimientos tradicionales y digitales, mientras que el texto de Òscar Palazón incorpora una dimensión familiar e íntima al conjunto.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 32 páginas de narrativa ilustrada. Su extensión permite recorrer la historia en una sesión y volver después sobre las imágenes monocromáticas para apreciar sus texturas y la evolución visual del tema de la protección.",
+      "texto": "La edición disponible es en tapa blanda, adecuada para hojear sus 32 páginas y guardarlo junto a otros libros ilustrados. No hay opción digital citada, así que la lectura queda ligada al ejemplar en papel de Globo de helio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Globo de helio y Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1, de Crystal S Chan, comparten el lenguaje gráfico y el interés por las relaciones de cuidado. Frente a la historia de adopción vinculada a la vida en una granja, Georgina Palazón Gray desarrolla el tema de la protección mediante una narración breve e imágenes monocromáticas.",
+      "texto": "Frente a Alice desde el espacio núm. 01: 1, de Kiko Urino, Globo de helio se presenta como libro ilustrado único y muy breve. La diferencia práctica está en la autoría de Georgina Palazón Gray y en esas 32 páginas frente a una entrega numerada.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
         "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467983074"
+        "isbn-9791387885755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0be0355d67abdf5f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2e0ec29bb938ce36",
+  "origen": "meta-web"
 }

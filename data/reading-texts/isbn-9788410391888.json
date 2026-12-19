@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clásico moderno (Titania fresh) encaja con lectores adultos que buscan una novela romántica de Emily Henry. Su extensión de 432 páginas permite distinguirla de los relatos breves; no responde a quien prefiera una obra de historia o un ensayo político.",
+      "texto": "Clásico moderno se dirige a quienes buscan narrativa romántica y desean continuar leyendo a Emily Henry. Por su género, queda fuera de las preferencias de lectores que quieren una historia alejada del romance.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Clásico moderno (Titania fresh) se publica en tapa blanda, con 432 páginas en castellano. La edición de Titania reúne la novela en un volumen físico que puede transportarse y prestarse, una opción para quienes prefieren leer en papel.",
+      "texto": "La edición de Titania presenta 432 páginas en tapa blanda y en castellano. El formato físico permite distribuir la lectura en varias sesiones y señalar pasajes para volver a ellos posteriormente.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Book Lovers: Amor entre libros (Novela) comparte autoría con Clásico moderno y presenta desde su título una conexión entre el amor y los libros. Frente a estas obras de Emily Henry, 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, ofrece una aproximación al romance mediante relatos de ambientación navideña.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408318095",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be2318948c88bdcf",
+  "fuente_hash": "86e602eb7dfdb5ae",
   "origen": "chatgpt-web"
 }

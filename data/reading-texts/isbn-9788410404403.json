@@ -4,18 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia del Japón feudal y en los samuráis. La era de los samuráis: Pasajes de la historia del Japón feudal, de R. Ibarzabal, presenta el tema por pasajes, no como una novela. No encaja con quien busque ficción de samuráis o una guía de viaje por Japón.",
+      "texto": "Encaja con quien busca historia del Japón feudal centrada en los samuráis, en un volumen de 392 páginas de R. Ibarzabal. No encaja con quien prefiera una novela o una lectura breve de ficción, porque La era de los samuráis: Pasajes de la historia del Japón feudal se presenta como historia.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 392 páginas en casa o en desplazamiento. La encuadernación ligera facilita avanzar por pasajes sin cargar con un volumen pesado. No hay edición en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "La era de los samuráis: Pasajes de la historia del Japón feudal solo está en tapa blanda, en la edición de Satori Ediciones de 392 páginas. Para un libro de historia de esa extensión, la cubierta flexible facilita abrirlo por pasajes, marcar páginas y llevarlo en una bolsa sin cargar un tomo rígido. Quien lo quiera para regalar o conservar en estantería tendrá que asumir ese acabado en tapa blanda.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), también centrado en un periodo histórico concreto, aunque ese título trata de embajadores y no del Japón feudal. Frente a 100 años de Pulgarcito: La revista donde empezó todo, la diferencia está en el objeto: aquí son los samuráis y allí una revista.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788402425171"
       ]
     }
   ],

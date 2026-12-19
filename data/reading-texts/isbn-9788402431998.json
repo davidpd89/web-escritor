@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del humor en cómic y de las trastadas de Mortadelo y Filemón. No encaja con quien busque una novela larga o una historia sin viñetas, porque este volumen se lee como historieta.",
+      "texto": "Conviene a lectores infantiles aficionados al humor, las aventuras y el cómic de Francisco Ibáñez. Quien prefiera un volumen recopilatorio de muchas horas de lectura puede quedarse corto con las 48 páginas de Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166).",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas aguantan bien la relectura y la lectura compartida. Es el formato disponible de Bruguera para este volumen de Francisco Ibáñez dentro de Magos del Humor 166.",
+      "texto": "Solo se ofrece en tapa dura, una presentación firme para un álbum de 48 páginas. No contempla edición en tapa blanda, Kindle ni audiolibro para Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166).",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Mortadelo y Filemón. ¡Miseria, la bacteria! (Magos del Humor 172) en personajes, tono cómico y autoría de Francisco Ibáñez. Frente a 7 Rebolling street (Súper Humor Mortadelo 48), se centra en una entrega numerada de Magos del Humor.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9788402432001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7851dfce24e82fb9",
-  "origen": "meta-web"
+  "fuente_hash": "980d9b9681f09608",
+  "origen": "gemini-web"
 }

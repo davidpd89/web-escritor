@@ -1,28 +1,38 @@
 {
   "id": "isbn-9788409904174",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hemos sido engañados: Un libro brainrot, de Manuel Martín Acosta, encaja con quien sigue lecturas de economía, ensayo y poder y política y busca una explicación directa del engaño colectivo. No encaja con quien busque narrativa de ficción o un manual técnico de inversión con pasos operativos.",
+      "texto": "Hemos sido engañados: Un libro brainrot se dirige a lectores interesados en las relaciones entre economía, política y poder. Por su carácter ensayístico, encaja menos con quienes buscan una historia de ficción o una lectura exclusivamente recreativa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 220 páginas de Hemos sido engañados: Un libro brainrot permiten lectura continua y anotaciones al margen. En Kindle, ese mismo texto de 220 páginas se lleva entero en el móvil y facilita buscar términos de economía y política sin cargar con el libro.",
+      "texto": "La edición en tapa blanda contiene 220 páginas y permite realizar anotaciones directamente sobre el papel. El formato Kindle facilita la consulta de términos, el subrayado digital y la lectura desde dispositivos compatibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la economía y el poder con Escapar del capitalismo: Una intervención (Ensayo), cuyo título delimita el análisis al sistema capitalista. Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global aborda un ámbito más específico, centrado en los recursos naturales y las relaciones de influencia económica.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424647",
+        "isbn-9791399229981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e39439c9aa1a515e",
-  "origen": "meta-web"
+  "fuente_hash": "524927e5eb1623b5",
+  "origen": "chatgpt-web"
 }

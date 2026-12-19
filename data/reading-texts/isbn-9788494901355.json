@@ -1,0 +1,38 @@
+{
+  "id": "isbn-9788494901355",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien se acerca a un libro visual de 173 páginas firmado por Spen73 y prefiere hojearlo con calma. No encaja con quien espera una historia con trama o instrucciones paso a paso, porque el atractivo está en mirar y recorrer sus páginas.",
+      "evidencias": [
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 173 páginas se hojean en papel, algo útil si se quiere mirar el libro con calma en casa. No consta Kindle, así que no es la opción para consultar en el móvil fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 100 fotografías que remueven la conciencia, de Varios autores, por el interés visual que anuncia su título. Se diferencia de 100 historias breves sobre diseño, de Cristóbal Páez, porque aquel título se organiza en historias breves y este se firma como obra de Spen73.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "74d644593fa58a5f",
+  "origen": "meta-web"
+}

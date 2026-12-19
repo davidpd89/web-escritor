@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kronicas de un pueblo, de Francisco Javier García Elizalde, encaja con quien busca una novela de ciencia ficción en castellano y con tiempo para una lectura larga. Sus 448 páginas piden constancia, así que no encaja con quien prefiera novelas cortas o lecturas fragmentadas.",
+      "texto": "Es para lectores de ciencia ficción que aceptan una novela larga, de 448 páginas. Quien prefiera lecturas breves o historias infantiles encontrará aquí una extensión y un género distintos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 448 páginas se prestan a la lectura en casa y a guardar el libro en la estantería. En Kindle se lleva entero en el móvil y resulta más cómodo para avanzar en trayectos o fuera de casa.",
+      "texto": "Kronicas de un pueblo se puede leer en tapa blanda o en Kindle, y la diferencia pesa por sus 448 páginas de ciencia ficción. En papel se tiene el volumen completo para leer en casa y seguir el avance a simple vista; en Kindle esa extensión se lleva en el móvil o en el lector sin cargar el libro físico. Para leer en desplazamientos largos, el formato digital evita el bulto de una novela extensa.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estantería de ciencia ficción con 1984, de George Orwell. Kronicas de un pueblo se diferencia por la autoría de Francisco Javier García Elizalde y por centrar su título en un pueblo, frente al año que da título a la otra obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],

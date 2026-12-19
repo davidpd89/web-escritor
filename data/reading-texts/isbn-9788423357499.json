@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un alegato breve sobre insurrección pacífica e inspiración para movimientos sociales. No encaja con quien busque un tratado extenso de historia o poder y política con desarrollo académico.",
+      "texto": "Es para lectores adultos interesados en política, movimientos sociales e insurrección pacífica. No encaja con quien busque un análisis extenso de un partido o de una elección concreta, porque Stéphane Hessel lo plantea como alegato en 64 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "¡Indignaos!: El mayor alegato a favor de la insurrección pacífica que sigue inspirando a los movimientos sociales (Referentes) defiende la protesta pacífica como respuesta ciudadana. Su enfoque es el del manifiesto breve, no el del tratado histórico ni el de la crónica periodística.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la indignación como motor de insurrección pacífica, desde la perspectiva de Stéphane Hessel. El planteamiento es de ensayo corto publicado por Editorial Planeta, con 64 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda son 64 páginas, fáciles de prestar, regalar o releer de una sentada. En Kindle se lleva en el móvil y resulta práctico para consultar un pasaje concreto fuera de casa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 64 páginas se lee de una sentada y sirve como regalo o lectura de bolsillo. En Kindle, ¡Indignaos!: El mayor alegato a favor de la insurrección pacífica que sigue inspirando a los movimientos sociales (Referentes) ocupa mínimo espacio en el móvil y permite releerlo en trayectos.",
+      "modulo": "lecturas_afines",
+      "texto": "¡Indignaos!: Manifiesto a favor de la insurrección pacífica, de Stéphane Hessel, es la comparación más directa por autoría y por la defensa de la insurrección pacífica. Algoritmos de resistencia (Ensayo), de Emiliano Treré y Tiziano Bonini, comparte la preocupación por la resistencia, pero la traslada al terreno de los algoritmos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423366972",
+        "isbn-9788483813218"
       ]
     }
   ],

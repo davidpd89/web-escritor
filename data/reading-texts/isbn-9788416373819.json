@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia de la medicina antigua a partir de fuentes primarias. Quien no quiera un estudio centrado en papiros médicos y en De materia medica de Dioscórides encontrará el enfoque demasiado específico.",
+      "texto": "Se dirige a lectores interesados en la historia de la medicina y la transmisión de conocimientos terapéuticos entre civilizaciones antiguas. Su enfoque histórico queda alejado de las necesidades de quien busca consejos sanitarios aplicables en la actualidad.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,27 +12,35 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la transmisión de saberes terapéuticos del antiguo Egipto hacia la medicina grecorromana. El recorrido va de los papiros médicos a De materia medica de Dioscórides, como indica el propio título de José María Manuel García Osuna.",
+      "texto": "La obra examina la influencia de los conocimientos terapéuticos egipcios en la medicina grecorromana. Su enfoque histórico relaciona los textos médicos antiguos con la transmisión de conocimientos sobre los tratamientos entre distintas culturas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Herencia terapéutica del antiguo Egipto en la medicina grecorromana: De los papiros médicos a de materia médica de dioscórides de José María Manuel García Osuna solo figura en Tapa blanda en los formatos disponibles. Con 375 páginas en edición de Alderaban Alfonsipolis Editorial en castellano, es un volumen de mesa que admite subrayado y consulta con notas al margen.",
+      "texto": "La edición en tapa blanda contiene 375 páginas y permite consultar la obra en papel. Su encuadernación flexible facilita el manejo durante sesiones de estudio, la toma de apuntes y la consulta de pasajes concretos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por los documentos históricos con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia). Ambos libros parten de textos antiguos, aunque el primero aborda los conocimientos médicos y el segundo se centra en los registros de la administración municipal.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c9254b970eea2cf0",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la narrativa contemporánea de Manuel Chaves Nogales y en conocer su producción literaria. Por su género, queda fuera de las preferencias de quienes buscan específicamente poesía o textos de formación.",
+      "texto": "Encaja con lectores de narrativa contemporánea y de Manuel Chaves Nogales que buscan la historia de Juan Martínez. No encaja con quien prefiera un volumen breve o una edición flexible para llevar a diario.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura resulta adecuada para conservar el volumen en una biblioteca personal o entregarlo como regalo. Sus 320 páginas y la encuadernación rígida favorecen un uso doméstico frente a una lectura que requiera transportar poco peso.",
+      "texto": "Se ofrece en tapa dura, con 320 páginas, un formato pensado para conservar la edición y releerla en casa. La cubierta rígida protege mejor un volumen de esa extensión en la estantería.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -21,15 +21,14 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con A sangre y fuego, que aborda el enfrentamiento desde el testimonio literario. El maestro Juan Martínez que estaba allí permite acceder a la misma obra de Manuel Chaves Nogales bajo otro título editorial, por lo que conviene distinguir entre ambas ediciones.",
+      "texto": "Se compara con El maestro Juan Martínez que estaba allí, de Manuel Chaves Nogales, porque comparte título principal y autor. Se diferencia de A sangre y fuego, de Manuel Chaves Nogales, centrado en el enfrentamiento.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788408331810",
-        "isbn-9791387752590",
         "isbn-9788466390736",
         "isbn-9781291817645"
       ]
@@ -37,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7820c37d5c3942ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "39234da5a6ff59d1",
+  "origen": "meta-web"
 }

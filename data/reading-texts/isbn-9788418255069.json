@@ -1,42 +1,41 @@
 {
   "id": "isbn-9788418255069",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y profesionales interesados en los fundamentos de la calidad aplicada a la construcción. Por su especialización temática, encaja menos con quienes buscan divulgación científica general o contenidos sobre otras disciplinas técnicas.",
+      "texto": "Encaja con lectores adultos que estudian o trabajan en construcción y buscan fundamentos de calidad en un texto breve de 60 páginas. Lo firman Alejandra Vidales Barriguete, Rafael Vicente Lozano Díez y Óscar López Zaldívar, un dato útil para quien sigue manuales de formación del sector. No encaja con quien busque ficción, divulgación general sin enfoque técnico o un libro infantil.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta una encuadernación grapada y 60 páginas en castellano. Su extensión reducida facilita el transporte junto con otros materiales académicos y permite organizar la lectura en sesiones de estudio breves.",
+      "texto": "Se ofrece en tapa blanda, en edición grapada de 60 páginas, fácil de llevar a clase, a la oficina o a una visita de obra. Su brevedad lo hace práctico para consultar sin cargar un manual grueso y para subrayar apartados concretos. Al no haber Kindle, quien quiera consultarlo en el móvil no tiene esa opción en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte materia y autoría con Marco teórico y principios normativos de la Calidad en la Edificación y Gestión y verificación de la calidad en la edificación (Grado en Edificación y Doble Grado en Edificación y ADE). Mientras estos títulos delimitan aspectos normativos y procedimientos de gestión, respectivamente, el presente volumen aborda los fundamentos generales de la calidad en la construcción.",
+      "texto": "Comparte tema y autoría con Marco teórico y principios normativos de la Calidad en la Edificación, de Alejandra Vidales Barriguete. Este título se diferencia porque nombra el sector de la construcción y sus fundamentos de calidad.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418255892",
         "isbn-9788418255861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "212d8a985bbe90e7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "24b9a88881677842",
+  "origen": "meta-web"
 }

@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jotadé (Jotadé 1) (Alfaguara Negra) se dirige a lectores de misterio y thriller que buscan ficción contemporánea en castellano. Sus 392 páginas plantean una lectura de extensión media, menos ajustada a quienes prefieren poesía o narrativa breve. El título lo identifica como el n.º 1 de Jotadé.",
+      "texto": "Encaja con quien busca misterio y thriller de Santiago Díaz en 392 páginas. El título lo identifica como el n.º 1, así que no encaja igual con quien quiera empezar por una entrega posterior.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jotadé (Jotadé 1) (Alfaguara Negra) está disponible en tapa blanda, con 392 páginas en castellano. Esta edición de Alfaguara permite leerlo en papel y conservarlo en una estantería sin el volumen habitual de una encuadernación de tapa dura. Su extensión también permite repartir la lectura entre varias sesiones.",
+      "texto": "En tapa blanda se maneja mejor para leer fuera de casa pese a sus 392 páginas. En Kindle se lleva entero en el móvil y evita cargar el volumen físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación directa es El amo (Jotadé 2), también de Santiago Díaz y en el mismo terreno de misterio. Este título se identifica como Jotadé (Jotadé 1), así que marca el arranque frente al n.º 2 del otro. Leerlos en ese orden evita entrar en la serie por la entrega posterior.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788420479286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd13457ac79da1f6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7d14698ffd09e2f1",
+  "origen": "meta-web"
 }

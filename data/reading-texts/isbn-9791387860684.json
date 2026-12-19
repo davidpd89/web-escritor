@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un ensayo sobre la risa y sus formas, firmado por Javier Barraycoa Martínez. Con 338 páginas y encuadre en ensayo, no encaja con quien espera chistes cortos o un manual de técnicas cómicas.",
+      "texto": "Encaja con lectores adultos de ensayo y filosofía que quieran pensar la risa, la sonrisa y la carcajada, como anuncia el título de Javier Barraycoa Martínez. Sus 338 páginas piden lectura pausada y subrayado, no consumo rápido. No encaja con quien busque un libro de humor breve, chistes o una novela cómica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda según los formatos disponibles, con 338 páginas en la edición de CEU Ediciones de Javier Barraycoa Martínez. Con esa extensión, la blanda permite subrayar y llevar Risa, sonrisa, carcajada. La tragedia del homo ridens: 4 (Custodia) en mochila sin el peso de un cartoné, y deja sitio para notas al margen. Al ser el único formato para este título, no hay alternativa en tapa dura, Kindle o audiolibro.",
+      "texto": "Solo consta en tapa blanda, en la edición de CEU Ediciones. Con 338 páginas es transportable y cómodo para subrayar, aunque grueso para llevarlo siempre encima. No figura en tapa dura ni en formato digital, así que quien lo consulte a menudo deberá cuidar lomo y cubierta.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, centrado en perfiles inconformistas según su título, este ensayo se ocupa de la risa, la sonrisa y la carcajada. Ambos se mueven en el ensayo, pero uno mira a las personas y el otro a una conducta humana.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],

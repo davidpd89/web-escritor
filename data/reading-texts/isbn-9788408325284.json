@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que buscan humor gráfico con observaciones críticas sobre la propia identidad y el paso del tiempo. No responde al planteamiento de una aventura infantil ni al de una novela convencional centrada en una trama extensa.",
+      "texto": "Encaja con lectores adultos que siguen a Moderna de Pueblo y buscan humor con mirada crítica sobre cómo se ve diez años después. No encaja con quien espera una historia infantil o una novela solo de texto.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los capullos regalan flores combina el cómic con el humor y una perspectiva crítica sobre la evolución personal. Moderna de Pueblo examina su propia imagen tras diez años, de modo que el interés se sitúa en la mirada retrospectiva y en la distancia entre distintas etapas vitales.",
+      "texto": "Propone una lectura de cómic y humor en primera persona, centrada en el paso de diez años y en mirarse a sí misma. El tono declarado es humorístico y crítico, más de balance personal que de aventura con trama externa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta una edición en cartoné de 272 páginas, apropiada para conservar el volumen en una colección de cómics. También existe en tapa blanda, una alternativa física para quien prefiere una encuadernación flexible frente a las cubiertas rígidas.",
+      "texto": "En tapa dura, sus 272 páginas aguantan mejor la relectura y el regalo. En tapa blanda pesa menos para llevarlo en el bolso o leerlo de viaje, manteniendo el mismo contenido en papel.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con A calzón quitado (La Volátil) porque también se presenta desde una voz personal con humor. Se diferencia de 7 Rebolling street (Súper Humor Mortadelo 48) en que Moderna de Pueblo se cuenta a sí misma diez años después, frente a un título de Francisco Ibáñez.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "425765c7cde3e0ed",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

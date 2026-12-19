@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cartas del desamor encaja con lectores interesados en la poesía íntima y en las distintas experiencias emocionales que acompañan una ruptura sentimental. Su planteamiento gira alrededor de la pérdida y la reconstrucción personal mediante la escritura, por lo que no se dirige a quienes buscan poesía centrada en asuntos épicos, históricos o humorísticos.",
+      "texto": "Encaja con lectores adultos de poesía interesados en una ruptura contada desde la negación hasta la aceptación. No encaja con quien busca una novela con trama continua o poemas alejados del desamor.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cartas del desamor adopta una estructura de diario íntimo mediante correspondencia que permanece sin enviar. Los poemas recorren diferentes momentos del duelo sentimental, desde la dificultad de aceptar la separación hasta la recuperación personal a través de la escritura.",
+      "texto": "Mariam Bustos construye Cartas del desamor como un diario íntimo a partir de cartas que quedaron sin enviar. El recorrido sigue una ruptura por fases, desde no aceptar lo ocurrido hasta asumir la pérdida y empezar a rehacerse mediante la escritura. Sus 236 páginas en poesía piden una lectura pausada, por fragmentos, más que seguir una trama con personajes y desenlace.",
       "evidencias": [
+        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 236 páginas de Cartas del desamor en una edición física de Valparaíso Ediciones. Su extensión permite abordar la lectura por partes y volver a distintos pasajes, una posibilidad vinculada a su estructura de escritura íntima.",
+      "texto": "Solo está en tapa blanda, en la edición de Valparaíso Ediciones, así que la elección no es entre formatos sino si ese acabado basta para el uso previsto. Con 236 páginas se transporta bien y permite volver a cartas concretas en ratos cortos, subrayar o releer por etapas de la ruptura. Para regalo o conservación a largo plazo ofrece menos protección que una cubierta rígida.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cartas del desamor y 100 poemas para matar el tiempo, de Manuel Vivanco, comparten la expresión poética como forma de escritura. La obra de Mariam Bustos organiza sus textos alrededor de una ruptura sentimental y su evolución emocional, mientras que el título de Manuel Vivanco presenta una propuesta de poemas vinculada al paso del tiempo.",
+      "texto": "Puede compararse con 100 poemas para matar el tiempo, de Manuel Vivanco, porque ambos se presentan como libros de poesía. Cartas del desamor adopta la forma de un diario de cartas no enviadas sobre una ruptura, mientras que el otro reúne 100 poemas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9789560116741"
@@ -47,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2098c9ddb0d184a0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "10a8a42943f186b0",
+  "origen": "meta-web"
 }

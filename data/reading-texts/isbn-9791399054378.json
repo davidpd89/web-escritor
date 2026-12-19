@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo y ocio y tiempo libre que sigan a Marina Porcelli y quieran Boxeadoras: No tan distintas. No encaja con quien busque un manual técnico de boxeo o una novela, porque el enfoque es ensayístico y de 178 páginas.",
+      "texto": "Encaja con quien lee ensayo sobre deporte y quiere mirar el boxeo desde las boxeadoras, como anuncia Marina Porcelli en Boxeadoras: No tan distintas. Sus 178 páginas no apuntan a una crónica de combates ni a un manual de entrenamiento con rutinas. No encaja con quien busque resultados, técnica de golpeo o una biografía de una sola deportista.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,22 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 178 páginas en la edición de Ediciones la Tormenta. Ese formato corto se presta a lectura de un tirón y a llevarlo al gimnasio o al viaje.",
+      "texto": "En tapa blanda, las 178 páginas se leen bien fuera de casa, en transporte o entre entrenamientos, porque el volumen no resulta rígido ni pesado. Se puede alternar con otra lectura y guardar en una bolsa de deporte sin que ocupe mucho. Para subrayar ideas del ensayo, el papel permite marcar y volver a una página concreta.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Antropología del fútbol: La cara oculta del jugador: 18, de Alberto del Campo Tejedor, porque ambos miran un deporte desde dentro. Se diferencia en que Boxeadoras: No tan distintas se centra en boxeadoras, no en futbolistas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410043275"
       ]
     }
   ],

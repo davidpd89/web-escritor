@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788490435113",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan diario ilustrado adolescente en clave de aventuras y cómic. No encaja con quien quiere novela sin imágenes o ensayo, porque Nina. Diario de una adolescente / Nina: Diary of a Teenager (Libros ilustrados) es obra gráfica de Agustina Guerrero de 136 páginas.",
+      "texto": "Nina. Diario de una adolescente / Nina: Diary of a Teenager (Libros ilustrados) se dirige a lectores juveniles interesados en historias ilustradas sobre la adolescencia. La obra de Agustina Guerrero combina su identificación como diario adolescente con el humor y el cómic. No responde a quien busca una novela exclusivamente en prosa o una lectura técnica.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, en edición Tapa blanda · Montena de Montena. Con 136 páginas en castellano, resulta manejable para clase, recreo o lectura a ratos. Al no haber tapa dura, la portada sufre más si va sin funda en la mochila.",
+      "texto": "Nina. Diario de una adolescente / Nina: Diary of a Teenager (Libros ilustrados) se ofrece en tapa blanda. La edición de Montena tiene 136 páginas y permite consultar las ilustraciones directamente sobre papel. Es una opción física para quienes prefieren conservar y hojear el libro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A calzón quitado (La Volátil) permite seguir leyendo a Agustina Guerrero después de Nina. Diario de una adolescente / Nina: Diary of a Teenager (Libros ilustrados). La coincidencia principal es la autoría, mientras que Nina se identifica expresamente como diario adolescente y libro ilustrado. La Volátil Mamma Mia! (edición en español) ofrece otra comparación dentro de la obra de la misma autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426403377",
+        "isbn-9788426402035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9668e5f3ce313c27",
-  "origen": "meta-web"
+  "fuente_hash": "7f52a9f0f82d9a49",
+  "origen": "copilot-web"
 }

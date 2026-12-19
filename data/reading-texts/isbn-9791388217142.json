@@ -4,10 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que quieran conocer los bosques en Nuestros bosques: 2 (Nuestras maravillas), de Yuval Zommer. No encaja con lectores que busquen una novela larga, porque la editorial lo incluye en infantil y tiene 48 páginas.",
+      "texto": "Encaja con niños y familias que buscan un libro infantil de 48 páginas centrado en la naturaleza y el entorno de los bosques. No responde a lectores que necesiten una novela larga o narrativa juvenil.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
         "sinopsis_editorial"
@@ -15,32 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nuestros bosques: 2 (Nuestras maravillas), de Yuval Zommer, se ofrece en tapa dura, con 48 páginas en castellano. La cubierta rígida aguanta la lectura repetida en casa o en clase y protege las páginas con el uso de niños. Sirve para leer en voz alta, para mirar las páginas con calma y para regalar.",
+      "texto": "Nuestros bosques: 2 (Nuestras maravillas) solo está disponible en tapa dura, con 48 páginas publicadas por Editorial Eccomi. La encuadernación rígida resiste mejor el manejo frecuente de manos infantiles y resulta adecuada para regalar.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, el carácter divulgativo para niños. Nuestros bosques: 2 (Nuestras maravillas) se centra en los bosques, mientras el otro recorre momentos de la historia.",
+      "texto": "A diferencia de 1.100 preguntas, respuestas y curiosidades, de F. Valiente y Equipo Susaeta, o de 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein y Michael Espinosa, que reúnen contenidos variados en formato recopilatorio, Nuestros bosques: 2 (Nuestras maravillas), de Yuval Zommer, se enfoca en un solo tema a lo largo de 48 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427218062"
+        "isbn-9791370342135",
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "208dea690953e0bf",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

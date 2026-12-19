@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788423349647",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca aventuras en castellano actual y acepta un volumen de 1040 páginas. Queda fuera para quien quiera una lectura corta o el texto sin puesta al día lingüística.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura de Ediciones Destino, las 1040 páginas quedan en un volumen para leer en casa, conservar y regalar, aunque resulta pesado para llevar a diario. Kindle resuelve el peso en pantalla y el audiolibro permite avanzar escuchando sin cargar el libro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Ayer no más (Contemporánea) porque ambos llevan la firma de Andrés Trapiello. Se diferencia en extensión y planteamiento: este suma 1040 páginas y anuncia castellano actual en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423347148"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "b8f5eff7a69b61f2",
+  "origen": "meta-web"
+}

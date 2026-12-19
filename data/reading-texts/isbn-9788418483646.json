@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a Invictor y Mayo y buscan aventuras en formato visual, porque Invictor y Mayo 1 - En busca de la esmeralda perdida (Lo más visto), de Invictor, Mayo, se incluye en cómic y novela gráfica. No encaja con quien evite el formato cómic o busque texto corrido sin viñetas.",
+      "texto": "Encaja con público infantil que lee aventuras en cómic y novela gráfica de Invictor y Mayo. El título lo identifica como el n.º 1, así que no es el punto para empezar por un volumen posterior.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda en Montena con 192 páginas, ligera para mochila y lectura por ratos. Al ser el inicio, el título lo identifica como el n.º 1 y deja la serie a mano para continuar.",
+      "texto": "La edición disponible es en tapa blanda de Montena, con 192 páginas de Invictor y Mayo 1 - En busca de la esmeralda perdida. Es un tomo para llevar en la mochila y leer por partes, más largo que un álbum breve pero sin el peso de una tapa dura. Como el título lo identifica como el n.º 1, en papel también sirve para empezar a guardar la serie en orden.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids) por la aventura seriada para público infantil. Se diferencia por sus protagonistas, Invictor y Mayo, frente a la protagonista que anuncia el otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427222823"
       ]
     }
   ],

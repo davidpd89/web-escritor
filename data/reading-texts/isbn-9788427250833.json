@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de fantasía, misterio y thriller y narrativa juvenil que buscan la historia de tres hermanas y tres legados de Iguazel Serón. No encaja con quien espera no ficción o un ensayo sobre historia.",
+      "texto": "Encaja con lectores juveniles de fantasía y misterio que siguen historias de hermanas y legados. Quien busque una lectura breve o realista tiene aquí 432 páginas de Iguazel Serón en ficción crossover.",
       "evidencias": [
         "categorias",
         "titulo",
+        "numero_paginas",
         "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial con cantos pintados de Herederas de sombras (edición especial con cantos pintados): Tres hermanas. Tres legados (Ficción crossover), de Iguazel Serón. Es de Molino, en castellano, en tapa blanda y consta de 432 páginas.",
+      "texto": "Esta es la edición especial con cantos pintados de Herederas de sombras, publicada por Molino. Se presenta en tapa blanda, dentro de Ficción crossover, con el subtítulo Tres hermanas. Tres legados.",
       "evidencias": [
         "titulo",
-        "autores",
-        "edicion",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa blanda, en la edición especial con cantos pintados de Molino. Con 432 páginas, ese formato pesa menos que una tapa dura para llevarlo a diario y conserva el detalle de los cantos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, edición de Molino con 432 páginas, en la edición especial con cantos pintados. La rústica mantiene el acabado coleccionable y resulta más manejable que una tapa dura para 432 páginas.",
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Seda blanca, fuego malva, de Marta Álvarez, Iguazel Serón, porque comparte a Iguazel Serón en la autoría. Un secreto flota en el aire: 1, de Anna Ruhe, cambia de autora y el título lo identifica como el n.º 1, mientras que este se anuncia con tres hermanas y tres legados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "edicion"
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445014738",
+        "isbn-9791387752187"
       ]
     }
   ],

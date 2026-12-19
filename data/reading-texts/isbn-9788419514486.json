@@ -4,49 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las relaciones sentimentales dentro de historias contemporáneas. Su orientación hacia la narrativa realista y el romance se aleja de las preferencias de quienes buscan principalmente fantasía o aventuras sobrenaturales.",
+      "texto": "Encaja con lectores de narrativa juvenil contemporánea interesados en historias con componente romántico y en la obra de Eloy Moreno. Su orientación literaria responde a quienes buscan ficción juvenil, antes que a lectores que prefieren ensayos o manuales sobre redes.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se trata de una edición especial publicada por Nube de Tinta en castellano, con encuadernación rígida y una extensión de 288 páginas. El título lo identifica como el n.º 2 de Invisible.",
+      "texto": "La edición especial de Nube de Tinta presenta 288 páginas en castellano y encuadernación en tapa dura. El título identifica la obra como el n.º 2 de Invisible y permite distinguir esta presentación editorial mediante su denominación y formato.",
       "evidencias": [
         "titulo",
         "editorial",
+        "numero_paginas",
         "idioma",
-        "formato_edicion",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aporta rigidez a la cubierta de esta edición especial de 288 páginas. Es un formato orientado a la conservación del ejemplar en la biblioteca personal, la relectura y el regalo.",
+      "texto": "La tapa dura de esta edición especial protege las 288 páginas mediante una cubierta rígida, una característica útil para conservar el ejemplar después de varias lecturas. Su presentación física también responde a quienes buscan un regalo literario o desean incorporar el volumen a su biblioteca.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Redes (edición Luna) (Invisible 2) comparte autoría, título principal y numeración con esta edición especial. La comparación entre ambos ejemplares se centra en la presentación editorial de la novela, en lugar de plantear la elección entre dos historias diferentes.",
+      "texto": "Invisible (edición Luna) comparte autoría con Redes (Invisible 2) (edición especial) y constituye una referencia directa por la denominación de ambos títulos. Diferente (edición limitada · Verano) (Campaña | Ahora por menos) ofrece otra obra de Eloy Moreno para quienes desean ampliar sus lecturas del autor fuera de esa vinculación nominal.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387652296",
-        "isbn-9788419514318",
-        "isbn-9788419514882"
+        "isbn-9788419514318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3996efeaed73a0ca",
+  "fuente_hash": "6aff2954ad284e71",
   "origen": "chatgpt-web"
 }

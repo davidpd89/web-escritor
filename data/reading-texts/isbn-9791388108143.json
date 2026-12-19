@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen historias de fantasía y romance con entregas largas. El título lo identifica como el n.º 2 de Élite plateada, así que conviene haber leído la primera parte para seguir la trama. Quien busque una historia autoconclusiva o un romance sin elementos fantásticos puede quedarse fuera.",
+      "texto": "El título lo identifica como el n.º 2 de la serie vinculada a Élite plateada, de modo que encaja con lectores juveniles atraídos por romance y ciencia ficción. Quienes busquen una historia cerrada o un volumen ligero pueden chocar con sus 704 páginas. Llegó en castellano el 2026-06-11 bajo el sello Faeris.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 704 páginas forman un volumen grueso para leer en casa y releer pasajes. En Kindle se lleva entero en el móvil y resulta más manejable para una entrega tan extensa. Quien lo lea en trayectos agradecerá la versión digital, mientras que el papel se presta mejor a tener la saga en la estantería.",
+      "texto": "Tapa blanda y Kindle son las opciones de Paloma caída: Élite plateada 2 para repartir 704 páginas. El papel de Faeris resulta manejable en casa, mientras que Kindle facilita llevar el tomo completo en el móvil o lector digital.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Élite plateada (Romantasy), de Dani Francis, repite firma y continuidad directa de lectura. Con Divergente 3 - Leal (Best Seller | Ficción), de Veronica Roth, comparte el peso de la ficción juvenil de largo aliento, aunque cambia de autora y de desarrollo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387739478",
+        "isbn-9791388147951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fd9425fefe3a8d5",
-  "origen": "meta-web"
+  "fuente_hash": "97c865cd3a87db55",
+  "origen": "gemini-web"
 }
