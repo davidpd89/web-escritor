@@ -19,6 +19,8 @@ from meta_control import Control, control_dir
 
 # Cargar la página tarda segundos: una navegación que no acaba en 90 s está colgada; no se espera el turno entero.
 NAVEGAR_MS = 90000
+# 19/12: Copilot responde en 1-2 min; con 20 min por turno un turno atascado retenía 6 libros media hora.
+TURNO_MAX_S = 6 * 60
 URL = 'https://copilot.cloud.microsoft/home'
 EDITOR = '[role="textbox"][contenteditable="true"], [role="textbox"][aria-label*="Copilot"]'
 RESPONSE = '[data-testid="markdown-reply"]'
@@ -296,7 +298,7 @@ def make_send(puerto, aviso=None):
         estado['turnos'] = 0
 
     def send(question, _port, wait_min, follow_up):
-        turn_seconds = max(120, wait_min * 60)
+        turn_seconds = min(TURNO_MAX_S, max(120, wait_min * 60))
         timeout_ms = turn_seconds * 1000
         comprobar_pausa(control)
         with lifecycle.worker():
