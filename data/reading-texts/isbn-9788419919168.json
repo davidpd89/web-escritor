@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788419919168",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tiros al aire (Vivezas) encaja con lectores adultos interesados en la poesía y la escritura ensayística de extensión breve. Sus 96 páginas responden a una preferencia distinta de la de quienes buscan novelas extensas.",
+      "texto": "Víctor Jiménez firma un libro de 96 páginas entre poesía, ensayo y arte y diseño para lector adulto. Quien quiera una novela con trama o un manual práctico encontrará aquí otro tipo de escritura.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 96 páginas adecuado para llevar durante los desplazamientos cotidianos. La extensión facilita repartir la lectura en sesiones breves y volver sobre fragmentos concretos.",
+      "texto": "96 páginas en tapa blanda se llevan sin esfuerzo y se leen en ratos cortos, con vueltas a páginas concretas. Como regalo es un detalle ligero, más de recomendación personal que de gran tomo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Senderos entre los árboles, de Jordi Doce, comparte el espacio poético con imagen natural en el título. Underground poetry, de Andres Ramirez Pinilla, se anuncia en inglés desde el título, frente a Tiros al aire (Vivezas) de Víctor Jiménez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412486483",
+        "isbn-9798998064043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62fd6f00414cd098",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a347da2216a1e59c",
+  "origen": "meta-web"
 }

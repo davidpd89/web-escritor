@@ -1,41 +1,49 @@
 {
   "id": "isbn-9788478128884",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde al interés de lectores adultos vinculados a la arquitectura, el urbanismo y la gestión municipal en Madrid; no es lo que busca quien prefiera novela, divulgación generalista o guías turísticas convencionales. La autoría institucional del Ayuntamiento de Madrid marca un perfil documental.",
+      "texto": "Premios Antonio Palacios de Urbanismo y Arquitectura en su II Edición convocan a quien sigue urbanismo madrileño. Ayuntamiento de Madrid figura como editorial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se edita solo en tapa blanda, un formato práctico para archivo, consulta de mesa o reparto institucional. Sus 64 páginas lo hacen un cuaderno breve, sin alternativas en tapa dura, e-book o audio.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Premios Antonio Palacios, urbanismo y arquitectura delimitan esta II Edición publicada por Ayuntamiento de Madrid. Sus 64 páginas se concentran en esa convocatoria, sin abarcar toda la arquitectura madrileña.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Guarda afinidad territorial y administrativa con Una mirada al Catálogo de Elementos Protegidos de Madrid, de Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad, aunque se centra en el palmarés de los premios. Frente a 100 historias breves sobre diseño, de Cristóbal Páez, prioriza el registro de una convocatoria concreta.",
+      "modulo": "que_formato_elegir",
+      "texto": "64 páginas en tapa blanda edita Ayuntamiento de Madrid en castellano para II Edición Premios Antonio Palacios de Urbanismo y Arquitectura. No consta aquí en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "idioma",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arquitectura de Madrid. Siglo XXI abarca la arquitectura madrileña del siglo XXI. Este volumen se limita a la II Edición de los Premios Antonio Palacios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788478128891",
-        "isbn-9788419555601"
+        "isbn-9788478128778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "202d251b7fb53a39",
-  "origen": "gemini-web"
+  "fuente_hash": "224b65a8f62ec4f6",
+  "origen": "meta-web"
 }

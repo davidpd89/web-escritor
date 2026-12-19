@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan terror en formato breve y directo. El terror en tiempos de cólera, de Federico Saura Quiles, tiene 124 páginas y está incluido en terror por Lulu.com, por lo que no encaja con quien busca manual, ensayo o historia infantil.",
+      "texto": "El cólera marca el contexto de El terror en tiempos de cólera, obra de terror de Federico Saura Quiles de 124 páginas. Lulu.com la publicó en 2016 en castellano, con una extensión cercana a la novela corta. El título une enfermedad y terror, frente a relatos de miedo centrados en un lugar o un monstruo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El terror en tiempos de cólera solo consta en tapa blanda, con 124 páginas en edición de Lulu.com. Son poco más de cien páginas en castellano, en formato tapa blanda, manejables para una lectura seguida sin visor. Como tapa blanda, se guarda fácil y se lleva fuera de casa sin funda.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "editorial",
-        "formato_edicion",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Respecto a La rebelión de los hombres, de Federico Saura Quiles, comparte autor y editorial, pero El terror en tiempos de cólera se centra en terror mientras el otro se mueve en otro planteamiento del mismo autor. Frente a A ciegas: 51 (Noches Negras), de Josh Malerman, coincide en género de terror y se diferencia en autoría y en extensión de 124 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "124 páginas en tapa blanda componen El terror en tiempos de cólera en la edición de Lulu.com de 2016. Las opciones no incluyen Kindle ni audiolibro, por lo que la obra de Federico Saura Quiles se adquiere en ese impreso en castellano. Es un volumen breve de terror, no una novela extensa en varios formatos.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
+        "editorial",
+        "fecha_publicacion",
         "autores",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La rebelión de los hombres, de Federico Saura Quiles, comparte autor con El terror en tiempos de cólera, pero anuncia rebelión frente a cólera. Hotel París, de Manuel Ballagas, centra el título en un hotel y en París.",
+      "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781794880580",
-        "isbn-9791387690458"
+        "isbn-9781312430501"
       ]
     }
   ],

@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro encaja con lectores que buscan cuentos breves que combinan misterio, ciencia ficción y atmósferas inquietantes; la edición en tapa blanda facilita la lectura portátil. No suele gustar a quienes prefieren novelas extensas o universos de alta fantasía, ya que su formato de relatos cortos y su tono clásico pueden resultar poco atrayente.",
+      "texto": "Los cuentos de Leopoldo Lugones reúnen una propuesta narrativa vinculada a la ciencia ficción, el terror y el misterio. Colecciones de cuentos presenta relatos en lugar de una novela de argumento continuo, con una combinación de registros que permite acercarse a distintas vertientes de la ficción especulativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo, Colecciones de cuentos comparte con Abrazando la revolución, de Carla Bataller Estruch, la forma de colección de relatos y la disponibilidad en tapa blanda; ambos provienen de autores diferentes, Lugones y Bataller Estruch. A diferencia de nuestro libro, catalogado bajo misterio, ciencia ficción y relatos, el título de Bataller Estruch sugiere un enfoque distinto, lo que brinda al lector una alternativa temática.",
+      "texto": "Cuentos de Ciencia Ficción: 2, de Howard Phillips Lovecraft, comparte con Colecciones de cuentos la estructura de relatos y la presencia de ciencia ficción. La propuesta de Leopoldo Lugones incorpora también el terror y el misterio, mientras que el título de Howard Phillips Lovecraft destaca expresamente la ciencia ficción como eje de la colección.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412354393"
+        "isbn-9788412917857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80c0c19ad80e6ba4",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "origen": "copilot-web"
 }

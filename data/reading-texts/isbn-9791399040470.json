@@ -3,30 +3,26 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda facilita llevar la antología fuera de casa y recuperar poemas concretos en distintos momentos. Sus 132 páginas permiten alternar la lectura continuada con sesiones breves y relecturas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con la antología de Nima Yushij la posibilidad de leer composiciones por separado. La diferencia reside en el enfoque editorial: una obra presenta un conjunto numerado de poemas y la otra pertenece a una colección dedicada a la poesía oriental y mediterránea.",
+      "modulo": "para_quien",
+      "texto": "Nima Yushij reúne aquí una antología poética de 132 páginas para quien lee poesía en traducción al castellano. Quien busque novela, ensayo histórico extenso o lectura infantil queda al margen de esta propuesta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9789560116741"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Pesa poco en tapa blanda y sus 132 páginas se prestan a lectura pausada, con idas y vueltas. Para anotar al margen funciona mejor en papel que en pantalla, y cabe en un bolso sin esfuerzo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1cd7852fec5c9e5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f453442a8786e21c",
+  "origen": "meta-web"
 }

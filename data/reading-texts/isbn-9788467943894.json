@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Caja De Música 4. La Misteriosa Desaparición, de Gijé, Carbone, encaja con lectores infantiles que siguen series de cómic y quieren una entrega corta. El título lo identifica como el n.º 4, así que quien empiece por aquí entra en una serie ya en marcha.",
+      "texto": "El título La Caja De Música 4. La Misteriosa Desaparición identifica esta entrega como la n.º 4 de La Caja De Música. La obra de Gijé y Carbone pertenece a la fantasía infantil en formato de cómic, con una desaparición como asunto anunciado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 56 páginas. Esa encuadernación aguanta la relectura de viñetas y se conserva bien junto a otros tomos de la serie.",
+      "texto": "Con 56 páginas, La Caja De Música 4. La Misteriosa Desaparición tiene una edición en tapa dura publicada por Norma Editorial. El volumen de Gijé y Carbone está editado en castellano y lleva fecha de publicación del 2020-12-10.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic), comparte el formato de cómic infantil y la presencia de animales fantásticos. Este tomo es el cuarto de su serie, mientras el otro título presenta una aventura independiente. También se distingue de Alas de Estrella (Disney Manga) por serie y por universo, aunque ambas usen fantasía en cómic.",
+      "texto": "La Caja De Música 2. El Secreto De Cyprien es la comparación más directa para La Caja De Música 4. La Misteriosa Desaparición: ambos títulos pertenecen a La Caja De Música. El primero se identifica como la entrega n.º 2 y anuncia un secreto relacionado con Cyprien; el segundo lleva el n.º 4 y plantea una desaparición.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788448875381",
-        "isbn-9791388545931"
+        "isbn-9788467939149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7498e550901fcfe4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

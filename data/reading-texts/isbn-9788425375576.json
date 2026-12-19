@@ -1,40 +1,51 @@
 {
   "id": "isbn-9788425375576",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a espectadores adultos interesados en la producción audiovisual, el diseño de criaturas y los materiales utilizados durante la creación de la serie. Encaja menos con quienes buscan una novela ambientada en su universo o prefieren evitar contenidos relacionados con el desenlace televisivo.",
+      "texto": "Stranger Things, de Gina McIntyre, está dirigido a público adulto interesado en el proceso creativo y visual de la serie. La obra reúne materiales relacionados con sus creadores, el reparto y el equipo técnico, desde los comienzos de la producción hasta su desenlace. Su clasificación en arte, cine y música refuerza el enfoque sobre la elaboración audiovisual.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edad_recomendada",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Stranger Things propone una lectura documental y visual sobre el proceso de creación de la serie, desde sus comienzos hasta el desenlace. Combina entrevistas con el reparto, comentarios de los creadores, diseños de criaturas, fotografías del vestuario y extractos de guiones. También incluye mapas, planos y un código para acceder a contenidos adicionales en internet.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Stranger Things examina cómo se construyó la serie mediante testimonios de sus responsables y documentación de producción. Gina McIntyre incorpora declaraciones de los hermanos Duffer, conversaciones con intérpretes, diseños de criaturas, bocetos de escenas y reproducciones de vestuario. También incluye planos, mapas, objetos, extractos de guiones y un código secreto para acceder a material adicional en una web. El enfoque combina el desarrollo artístico con las decisiones de creación audiovisual.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 304 páginas de materiales gráficos y testimonios sobre la serie. La encuadernación rígida favorece su conservación como libro de consulta o de colección, especialmente para revisar fotografías, planos y diseños de criaturas.",
+      "texto": "Stranger Things se presenta en tapa dura, con 304 páginas en castellano. Grijalbo publicó esta edición de Gina McIntyre el 2026-10-29, con el ISBN 9788425375576. La encuadernación corresponde al volumen que reúne materiales visuales y documentales sobre la serie.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Stranger Things comparte autora y universo televisivo con Stranger Things. Mundos del revés: La guía oficial (Música, cine y series), también de Gina McIntyre. Frente al planteamiento de guía oficial de ese título, Stranger Things reúne materiales de producción y testimonios que abarcan desde el comienzo de la serie hasta su desenlace.",
+      "texto": "Stranger Things. Mundos del revés: La guía oficial (Música, cine y series) comparte con Stranger Things, de Gina McIntyre, la autora y la producción audiovisual que estudian. La primera se presenta como guía oficial, mientras que la segunda anuncia entrevistas exclusivas, arte conceptual, documentos de producción y materiales que abarcan desde el inicio hasta el desenlace de la serie. La diferencia permite distinguir una guía de referencia de una recopilación centrada en el proceso creativo completo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788417338688"
@@ -43,6 +54,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8908f0ad5f8b1b6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "65b64e3b57b65928",
+  "origen": "copilot-web"
 }

@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de narrativa contemporánea que ya conocen a Kristin Hannah o quieren leerla fuera de un contexto histórico concreto. No encaja con quien busca una novela corta, porque esta edición tiene 456 páginas.",
+      "texto": "La niña salvaje (Best Seller | Ficción) pertenece a la narrativa contemporánea de Kristin Hannah. Su título sitúa a una niña caracterizada como salvaje en el centro de la propuesta narrativa, dentro de una novela de 456 páginas publicada en la línea Best Seller | Ficción.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,30 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro de bolsillo de Penguin Bolsillo, manejable pese a sus 456 páginas. En Kindle, el mismo texto se lleva en el móvil o en un lector sin cargar con el volumen en papel.",
+      "texto": "La niña salvaje (Best Seller | Ficción) se ofrece en tapa blanda y Kindle. La edición de bolsillo de Penguin Bolsillo contiene 456 páginas en castellano y se publicó en marzo de 2026. Kindle constituye la alternativa electrónica de esta novela de Kristin Hannah.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Regreso a Summer Island (Best Seller | Ficción), de Kristin Hannah, centrado según su descripción en el primer amor, la familia y el perdón. Frente a El Ruiseñor (edición especial película) (Best Seller | Ficción), también de Kristin Hannah, este título no se presenta ligado a la Segunda Guerra Mundial.",
+      "texto": "Regreso a Summer Island (Best Seller | Ficción) comparte con La niña salvaje (Best Seller | Ficción) la autoría de Kristin Hannah y su pertenencia a la ficción literaria. Regreso a Summer Island (Best Seller | Ficción) se centra en el primer amor, la familia y el perdón, mientras que La niña salvaje (Best Seller | Ficción) identifica a una niña mediante una característica que da título a la novela.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466392839",
-        "isbn-9788466396813",
-        "isbn-9788466376457"
+        "isbn-9788466392839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5fc5268bd5cbe978",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

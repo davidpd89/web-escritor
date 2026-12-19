@@ -1,20 +1,19 @@
 {
   "id": "isbn-9788467984125",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clamp color kuro está dirigido a lectores interesados en la ilustración y el trabajo gráfico de CLAMP, tanto seguidores de su manga como aficionados al arte relacionado con el anime. Su planteamiento es el de una publicación artística, no el de una historia de ficción que avance mediante capítulos narrativos.",
+      "texto": "Quien busca el arte de CLAMP fuera de una serie concreta tiene en Clamp color kuro uno de los dos libros nacidos de la exposición de Tokyo de 2024. Su referencia temporal arranca en el debut profesional de CLAMP en el 1989.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Clamp color kuro pertenece a los libros de arte dedicados a la producción gráfica de CLAMP. Su contexto editorial está ligado a una muestra celebrada en Tokyo en 2024, que sirve de punto de partida para estas publicaciones sobre la trayectoria visual del grupo, iniciada profesionalmente en 1989.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Tokyo y su Centro Nacional de Arte articulan el origen de Clamp color kuro tras la exposición de 2024. Antes, el texto sitúa la técnica de CLAMP y su universo etéreo más allá de la fantasía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,33 +22,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición en tapa blanda contiene 148 páginas en castellano, reunidas en un único volumen físico. El formato permite consultar el contenido impreso y conservarlo como parte de una colección dedicada al trabajo de CLAMP; es la única edición incluida en el catálogo para este título.",
+      "texto": "Clamp color kuro comparte extensión con su volumen compañero: 148 páginas en tapa blanda. Norma Editorial lo fecha el 2026-12-04, en castellano, ISBN 9788467984125. No aparece Kindle ni otra encuadernación entre los formatos disponibles.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Clamp color shiro es su título complementario más directo: ambos pertenecen a los libros de arte de CLAMP vinculados a la exposición de 2024. En cambio, Magic knight rayearth premium collection 01: Primera parte: 1 presenta una historia de estudiantes que reciben una llamada para salvar otro mundo, por lo que pertenece a la vertiente narrativa del trabajo del grupo.",
+      "texto": "Clamp color shiro es el otro libro de arte de CLAMP vinculado a la exposición del Centro Nacional de Arte de Tokyo. X nº 02: 2 (Manga Shojo) pertenece en cambio a una serie de manga de CLAMP.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467984118",
-        "isbn-9788467984590"
+        "isbn-9791387918057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ed6abcbca492b62",
-  "origen": "chatgpt-web"
+  "fuente_hash": "557714c67619eabc",
+  "origen": "meta-web"
 }

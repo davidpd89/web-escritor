@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Karl encaja con lectores interesados en las implicaciones emocionales y filosóficas de la inteligencia artificial. Se distancia de la ciencia ficción centrada exclusivamente en la acción tecnológica al plantear preguntas sobre la conciencia y los sentimientos.",
+      "texto": "Magda recibe en herencia una mansión y también a Karl, cuya conducta pone en cuestión qué distingue a una máquina. Conciencia y sentimientos ocupan el centro de esta novela gráfica de ciencia ficción.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra combina el misterio familiar con la ciencia ficción de carácter introspectivo. El comportamiento de un androide permite explorar la frontera entre la inteligencia artificial y la experiencia emocional humana dentro de una narración gráfica.",
+      "texto": "Cyril Bonin dibuja en 108 páginas una herencia con mansión y androide tras la muerte del padre de Magda. La conducta de Karl convierte conciencia, sentimientos e inteligencia artificial en el conflicto central.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 108 páginas y ofrece un volumen manejable para leer fuera de casa. El soporte impreso permite apreciar la composición gráfica de las páginas y detenerse en los detalles visuales de la narración.",
+      "texto": "108 páginas en tapa blanda de Elephant Books, en castellano y con fecha 2027-01-14, forman Karl, de Cyril Bonin. No constan Kindle ni audiolibro, así que solo figura ese impreso gráfico.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Karl comparte el lenguaje de la narración gráfica con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic). La diferencia está en su planteamiento: Cyril Bonin explora la conciencia artificial, mientras que el otro volumen parte de una obra literaria previa.",
+      "texto": "Antes del Incal consta en el catálogo afín como título gráfico vinculado por su nombre a Incal. Karl se diferencia por centrarse en Magda, una mansión heredada y un androide.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411615327"
+        "isbn-9788418052613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cce4754e8ccefc4e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

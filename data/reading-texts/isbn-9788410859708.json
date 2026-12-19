@@ -1,44 +1,48 @@
 {
   "id": "isbn-9788410859708",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga o ejerce y quiere la obra completa de Eduardo García de Enterría. Con 7000 páginas en tapa dura y encuadre en derecho, no encaja con quien busca una lectura breve o de ficción.",
+      "texto": "Los trabajos jurídicos de Eduardo García de Enterría son el centro de esta obra de 7000 páginas. Su pertenencia a Estudios y Comentarios y su extensión la sitúan como una recopilación jurídica de gran volumen para lectores interesados en la producción del autor.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, en edición de Civitas. Sus 7000 páginas en tapa dura sostienen mejor el peso y la consulta continuada en biblioteca o despacho.",
+      "texto": "Civitas publica Eduardo García de Enterría. Obra jurídica completa (Estudios y Comentarios) en tapa dura, con 7000 páginas en castellano. La edición está fechada el 28 de septiembre de 2026 y pertenece a la colección Estudios y Comentarios.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Obra jurídica completa, de Eduardo García de Enterría, porque comparte autoría y reúne su producción jurídica completa con el mismo planteamiento recopilatorio. Frente a Acceso a la justicia e integración digital de las personas mayores (Estudios), de Ana Isabel Blanco García, coincide en tratar asuntos jurídicos dirigidos a un público profesional del derecho, aunque con objeto distinto y alcance mucho más acotado.",
+      "texto": "Obra jurídica completa comparte con Eduardo García de Enterría. Obra jurídica completa (Estudios y Comentarios) la autoría de Eduardo García de Enterría y el carácter de recopilación jurídica. La edición de Civitas se identifica por su pertenencia a Estudios y Comentarios, su encuadernación en tapa dura y sus 7000 páginas; esos datos permiten distinguir la edición sin atribuir diferencias de contenido entre ambas obras.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425921551",
-        "isbn-9791370610128"
+        "isbn-9788425921551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afbb41c8277ced4a",
-  "origen": "meta-web"
+  "fuente_hash": "7437d87475cb4453",
+  "origen": "copilot-web"
 }

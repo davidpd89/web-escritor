@@ -4,55 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en acercarse a Lev Tolstói mediante relatos breves y material complementario. Su extensión contenida y la presencia de notas responden mejor a ese propósito que a la búsqueda de una novela extensa con una única trama.",
+      "texto": "Dos piezas de Lev Tolstói, La tormenta de nieve y Amo y criado, componen un volumen de 150 páginas para quien prefiere relatos a una novela larga. Quien busque una única historia continuada tendrá aquí dos lecturas separadas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Editorial Letra Minúscula reúne ambos relatos en una edición en castellano de 150 páginas, publicada en octubre de 2026. El volumen incorpora un prólogo y notas que complementan la lectura de los textos de Lev Tolstói.",
-      "evidencias": [
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "fecha_publicacion",
-        "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne los relatos, el prólogo y las notas en un volumen de 150 páginas. Su extensión facilita una lectura repartida en pocas sesiones, mientras que el soporte impreso permite alternar la consulta de las notas con los textos principales.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) permite explorar otra vertiente de la narrativa de Lev Tolstói, centrada en el adulterio. Frente a esa historia, este volumen reúne relatos en 150 páginas e incorpora prólogo y notas, lo que ofrece una aproximación más breve a la producción literaria del mismo autor.",
+      "modulo": "esta_edicion",
+      "texto": "Editorial Letra Minúscula reúne ambos relatos con prólogo y notas, con fecha de publicación 2026-10-01. Esa combinación de dos títulos en un solo volumen es lo que separa esta edición de las que ofrecen cada texto por separado.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 150 páginas forman un libro manejable para leer un relato y retomar el otro en otro momento. No hay otro formato disponible, por lo que la decisión depende de si ese acabado ligero encaja con el uso previsto.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jadzhi Murat lleva el nombre de su protagonista al título, mientras que aquí se combinan La tormenta de nieve y Amo y criado. La felicidad conyugal: Edición con prólogo y notas comparte autor, Lev Tolstói, y el mismo tipo de acompañamiento editorial.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058397",
-        "isbn-9791388015878"
+        "isbn-9791388306235",
+        "isbn-9788408325802",
+        "isbn-9788410907904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5a56f429c274fa49",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

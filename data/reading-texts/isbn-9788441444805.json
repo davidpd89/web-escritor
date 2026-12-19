@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror clásico y de narraciones breves de Edgar Allan Poe, en una edición de 256 páginas. Quien busque una novela contemporánea con una sola trama encontrará relatos de otra época y estructura.",
+      "texto": "256 páginas reúnen las Narraciones extraordinarias de Edgar Allan Poe en formato de relatos. Su extensión queda por debajo de colecciones más amplias del mismo autor y permite avanzar cuento a cuento.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer en papel una edición de 256 páginas y llevarla con facilidad. Kindle resulta práctico para consultar los relatos en el móvil o en un lector electrónico.",
+      "texto": "Narraciones extraordinarias se ofrece en tapa blanda y en Kindle, ambas opciones vinculadas a Editorial Edaf. El impreso tiene 256 páginas y fecha de 2026-03-13; Kindle mantiene la misma recopilación de Edgar Allan Poe sin ese tomo físico en castellano.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) por reunir relatos de Edgar Allan Poe. Se diferencia en el formato, ya que aquella se anuncia en tapa dura y esta en tapa blanda.",
+      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) anuncia trece relatos de Edgar Allan Poe en su presentación. Cuentos de terror nombra directamente ese género en el título, frente a Narraciones extraordinarias, que subraya lo extraordinario.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491058458"
+        "isbn-9788491058458",
+        "isbn-9788467083927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30fa1d8d78418e15",
+  "fuente_hash": "18d5eef558426ce6",
   "origen": "meta-web"
 }

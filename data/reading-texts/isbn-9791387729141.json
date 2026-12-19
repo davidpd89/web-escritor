@@ -1,44 +1,42 @@
 {
   "id": "isbn-9791387729141",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue arte y diseño y quiere una monografía en castellano de 232 páginas sobre Irma alvarez-laviada. Irma alvarez-laviada. Dentro y fuera delmarco, de Varios autores, es edición de Fundacion Thyssen en tapa blanda. No encaja con quien busca novela o manual técnico.",
+      "texto": "Irma alvarez-laviada centra este volumen, cuyo subtítulo Dentro y fuera delmarco sitúa la mirada en el marco como problema. Varios autores lo firman dentro de arte y diseño, con fecha editorial de 2026-02-01.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 232 páginas permiten ver obra y texto con peso contenido para mesa o estantería. Al estar editado por Fundacion Thyssen en este formato, mantiene el carácter de catálogo manejable.",
+      "texto": "232 páginas en tapa blanda, identificadas con 9791387729141, forman la presentación de Fundacion Thyssen. Al no registrarse otro soporte, esa encuadernación y esa extensión definen el ejemplar disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con AV casas 2026, de Varios autores, comparte el foco en arte y diseño y la edición en castellano en 2026, pero uno es monográfico sobre Irma alvarez-laviada y el otro recopila casas. Frente a Banksy: I want to be what you saw in me (MISCELANEAS), ambos son de arte contemporáneo, con distinta artista y enfoque.",
+      "texto": "Permanencia de lo efimero comparte el ámbito del arte y la autoría de Varios autores. Irma alvarez-laviada. Dentro y fuera delmarco se diferencia por nombrar a Irma alvarez-laviada en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399265019",
-        "isbn-9789509509504"
+        "isbn-9791388127083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df5d0962fc9bc649",
+  "fuente_hash": "699b38b9b652e69d",
   "origen": "meta-web"
 }

@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título sitúa la lectura a partir de los 9 años, para lectores que ya leen solos y quieren un libro con una regla de juego clara. Encaja con quienes disfrutan de los libros infantiles de Planeta Junior en tapa blanda. Quien busque una novela larga o una lectura para adultos no encontrará aquí ese tipo de libro.",
+      "texto": "No abras este libro hasta que cumplas 9 (Varios) marca los 9 años como umbral en el título. Planeta Junior y Varios autores lo incluyen en infantil, con 160 páginas dirigidas a esa edad señalada.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para llevarlo en la mochila o leerlo en casa. Sus 160 páginas lo hacen un volumen de extensión contenida, fácil de terminar en varias sesiones. La edición es de Planeta Junior, en castellano.",
+      "texto": "160 páginas en tapa blanda forman No abras este libro hasta que cumplas 9 (Varios) en Planeta Junior. En castellano y fechado en 2026-06-03, no ofrece tapa dura ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atrápame si puedes (Libro interactivo) comparte el planteamiento de seguir pistas y descartar sospechosos, pero lo hace desde un libro interactivo. Busca y encuentra: Monstruos se parece más en el juego visual por páginas, con escenas llenas de sorpresas, y se aleja del formato de reto con regla de edad. El lector que busque resolver un caso encontrará más cerca el primero.",
+      "texto": "No abras este libro hasta que cumplas 8 (Varios) repite la fórmula cambiando 9 por 8 en el título. Minecraft. El gran libro del crafteo se diferencia porque centra su título en Minecraft y el crafteo, no en una edad.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388220500",
-        "isbn-9788410333963"
+        "isbn-9788408321118",
+        "isbn-9788408305293"
       ]
     }
   ],

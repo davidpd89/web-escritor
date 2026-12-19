@@ -1,42 +1,43 @@
 {
   "id": "isbn-9788498726220",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca a Richard Bach en clave de viajes y reflexión. No encaja con quien espere novela romántica o thriller, porque Biplano (Best Seller | No Ficción) se incluye en viajes, religión y espiritualidad y autoayuda.",
+      "texto": "Richard Bach aparece aquí con Biplano (Best Seller | No Ficción), situado entre viajes y religión y espiritualidad. Son 256 páginas de no ficción, con el biplano como elemento del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda como libro de bolsillo, sus 256 páginas de Penguin Bolsillo se llevan bien en viajes. Al figurar solo ese formato, es la vía directa para tener Biplano (Best Seller | No Ficción) en papel.",
+      "texto": "Penguin Bolsillo lo ofrece como libro de bolsillo en tapa blanda, con 256 páginas. Biplano (Best Seller | No Ficción) no consta en otro formato en esta ficha.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo aparece junto a Viajes con Puff (Best Seller | No Ficción), también de Richard Bach y orientado al viaje aéreo con tono memorialístico. Frente a Juan Salvador Gaviota: La fábula más inspirada de nuestro tiempo, comparte autor y vuelo, pero Biplano (Best Seller | No Ficción) se presenta como no ficción viajera.",
+      "texto": "Viajes con Puff (Best Seller | No Ficción) comparte autor, Richard Bach, y la marca de no ficción en el título. Biplano (Best Seller | No Ficción) pone el acento en el biplano, mientras el otro título lo pone en Puff.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788490709054",
-        "isbn-9788490707432"
+        "isbn-9788490709054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d63eba8a69bdd231",
+  "fuente_hash": "cc5b06a4d8538585",
   "origen": "meta-web"
 }

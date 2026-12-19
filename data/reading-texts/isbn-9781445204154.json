@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 236 páginas de Philip Bates. Quien espere un manual o relatos cortos encontrará una obra narrativa en tapa blanda.",
+      "texto": "Rhodia. Ahora ya sé que me amas., de Philip Bates, se sitúa en el terreno del misterio y el thriller, con una referencia explícita al amor en su título. La editorial también la incluye en narrativa contemporánea, por lo que ambas etiquetas sirven para orientar la elección de esta novela de 236 páginas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "formatos_disponibles"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rhodia. Ahora ya sé que me amas., de Philip Bates, está en tapa blanda con 236 páginas. Es un formato cómodo para leer en el transporte, guardar en un bolso mediano y avanzar por sesiones sin apoyar el libro en una mesa. Si se quiere conservar tras varias relecturas, la cubierta flexible se marca antes en esquinas y lomo que una rígida.",
+      "texto": "Rhodia. Ahora ya sé que me amas. cuenta con una edición de 236 páginas en tapa blanda. Lulu Press, Inc. la publicó en castellano el 18 de septiembre de 2009, con el ISBN 9781445204154.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, como lectura de novela contemporánea. Se diferencia en autoría y extensión, ya que Rhodia. Ahora ya sé que me amas. es de Philip Bates y tiene 236 páginas.",
+      "texto": "El detective que tenía mariposas en el estómago (Midian), de Alfredo Álamo Marzo, ofrece un punto de comparación con Rhodia. Ahora ya sé que me amas. Ambos títulos combinan referencias afectivas con su ubicación en un catálogo de misterio. El primero identifica expresamente a un detective; el segundo pone el foco de su título en Rhodia y en una declaración amorosa.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388058615"
+        "isbn-9788494756542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ad1a0489e4a03e88",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

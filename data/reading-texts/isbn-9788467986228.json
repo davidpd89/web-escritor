@@ -1,51 +1,53 @@
 {
   "id": "isbn-9788467986228",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Crow: La historia definitiva está dirigido a lectores interesados en el cine, los procesos de producción y la trayectoria de una franquicia cinematográfica. También aborda la relación entre el cómic original, las películas y su repercusión cultural, por lo que su contenido se orienta más al análisis audiovisual que a la narración de ficción.",
+      "texto": "Jeff Bond recorre El cuervo, la película de 1994, desde el cómic The Crow de James OBarr hasta sus secuelas. Quien sigue a Alex Proyas o a Brandon Lee como Eric Draven encontrará ese eje en The Crow: La historia definitiva.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es un libro de historia cinematográfica centrado en la producción y el legado de El cuervo. Jeff Bond examina las decisiones visuales de la película, el trabajo creativo de su equipo, las circunstancias que rodearon su realización y la evolución posterior de la franquicia mediante entrevistas, anécdotas y análisis.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Jeff Bond ordena su recorrido entre el cómic de James OBarr, el rodaje con Alex Proyas y Brandon Lee como Eric Draven. Añade entrevistas, anécdotas y el paso por las secuelas de la franquicia.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 192 páginas en una edición física concebida para consultar y conservar el material sobre la película. Es el único formato disponible para esta edición de Norma Editorial, por lo que no hay una alternativa digital o de escucha entre las opciones de compra.",
+      "texto": "The Crow: La historia definitiva suma 192 páginas en tapa dura bajo Norma Editorial, fechado el 2026-12-04. Jeff Bond firma esta edición en castellano, ISBN 9788467986228. No aparece versión en tapa blanda ni digital entre los formatos disponibles.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 fotografías que remueven la conciencia comparte el interés por documentar la cultura a través de imágenes, aunque se centra en la fotografía y no en la historia de una producción cinematográfica. The Crow: La historia definitiva, de Jeff Bond, aborda una película concreta, su origen en el cómic y la evolución de su franquicia.",
+      "texto": "Star Wars: Escena por escena: Episodio V también revisita una película concreta, El Imperio contraataca, estrenada en 1980. The Crow: La historia definitiva se ocupa en cambio de El cuervo de 1994 y de su origen en el cómic de James OBarr.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791388074226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6869b1d68e1aeaa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bd1780ce07acc473",
+  "origen": "meta-web"
 }

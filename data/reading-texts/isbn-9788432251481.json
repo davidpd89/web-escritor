@@ -4,59 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de 9 a 12 años que disfrutan del humor cotidiano y de las historias familiares contadas desde una perspectiva infantil. Se aleja de quienes buscan aventuras sobrenaturales o grandes conflictos fantásticos, ya que parte de la convivencia familiar y la vida de barrio.",
+      "texto": "De 9 a 12 años, Manolito Gafotas cuenta su visión desde Carabanchel (Alto), con padres, abuelo Nicolás y hermano pequeño. Quien busque fantasía o misterio encontrará humor familiar y de barrio.",
       "evidencias": [
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Seix Barral presenta el primer libro del personaje creado por Elvira Lindo en una edición especial de tapa dura con sobrecubierta. El volumen contiene 192 páginas en castellano y permite comenzar la lectura desde la primera entrega.",
+      "texto": "Seix Barral presenta el primer libro del personaje de Elvira Lindo en edición especial. Son 192 páginas en tapa dura con sobrecubierta.",
       "evidencias": [
         "editorial",
+        "sinopsis_editorial",
         "autores",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "La edad recomendada es de 9 a 12 años y la edición impresa tiene 192 páginas. La encuadernación en tapa dura con sobrecubierta proporciona una cubierta rígida para una lectura autónoma o compartida en familia.",
-      "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
         "edicion"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "192 páginas en tapa dura con sobrecubierta se recomiendan de 9 a 12 años, una extensión para lectura autónoma y no un álbum breve. El humor viene de la visión de Manolito sobre su barrio de Carabanchel (Alto) y su familia. También hay audiolibro recogido.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "edad_recomendada",
+        "categorias",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con sobrecubierta ofrece un ejemplar de 192 páginas que puede conservarse en la biblioteca familiar o utilizarse como regalo. El audiolibro permite seguir la narración mediante la escucha, durante los desplazamientos o en sesiones compartidas sin necesidad de leer el texto impreso.",
+      "texto": "Audiolibro sirve para escuchar a Manolito Gafotas sin leer, mientras la tapa dura conserva la edición especial para regalar o guardar. No consta Kindle entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el humor dirigido al público infantil con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids). Mientras este último plantea historias breves, el libro de Elvira Lindo desarrolla su humor mediante la perspectiva de un personaje infantil sobre su familia y su entorno.",
+      "texto": "Don de gentes (Biblioteca Breve), de Elvira Lindo, comparte autora con Manolito Gafotas. Frente a ese título, este se recomienda de 9 a 12 años y presenta al personaje en Carabanchel (Alto).",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "categorias",
+        "edad_recomendada",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427256774"
+        "isbn-9788432249846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9facaddfd7aac26",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

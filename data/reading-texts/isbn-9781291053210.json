@@ -1,41 +1,40 @@
 {
   "id": "isbn-9781291053210",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia o trabaja en laboratorio clínico y busca un texto centrado en Grupo sanguíneo y pruebas pretransfusionales. Por su inclusión en Manuales y formación y sus 91 páginas, encaja con consulta técnica breve; no encaja con quien quiera narrativa o temas no sanitarios.",
+      "texto": "Grupo sanguíneo y pruebas pretransfusionales nombran el tema exacto tratado en 2012. Quien prepara ese contenido de laboratorio tiene aquí su manual específico de manuales y formación. Su eje pretransfusional lo distingue de los volúmenes sobre alteraciones.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, en edición de Lulu.com de 91 páginas. Ese formato facilita llevarlo al laboratorio y anotar procedimientos junto al puesto de trabajo.",
+      "texto": "Con 91 páginas, Lulu.com lo ofrece en tapa blanda. No aparece una edición digital entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Alteraciones de los hematíes y técnicas de laboratorio comparte enfoque de pruebas de laboratorio, pero uno se centra en hematíes y este en Grupo sanguíneo y pruebas pretransfusionales. Con Alteraciones leucocitarias y pruebas de laboratorio la diferencia es similar: misma línea técnica breve de 91 páginas, distinto objeto de estudio dentro del laboratorio.",
+      "texto": "Alteraciones leucocitarias y pruebas de laboratorio sigue la línea analítica de la autora, aunque su objeto son las alteraciones leucocitarias. Métodos de determinación de proteínas plasmáticas cambia el foco a las proteínas plasmáticas.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781291081534",
-        "isbn-9781291076714"
+        "isbn-9781291076714",
+        "isbn-9781291094961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70b60f07ac6f08d2",
+  "fuente_hash": "4b60306e101e3e0a",
   "origen": "meta-web"
 }

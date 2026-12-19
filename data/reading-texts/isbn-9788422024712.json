@@ -1,47 +1,50 @@
 {
   "id": "isbn-9788422024712",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la iniciación cristiana y en el redescubrimiento del bautismo dentro de la Iglesia. No es un devocionario de uso diario ni una historia general del cristianismo.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de reflexión religiosa sobre el origen y sentido de este carisma tras sus primeros 60 años. Ezechiele Pasotti plantea si viene de Dios o de Kiko y Carmen, y recoge palabras del papa León XIV.",
+      "texto": "Adultos en iniciación cristiana son el centro del Camino Neocatecumenal que explica Ezechiele Pasotti. Tras 60 años, el libro pregunta si viene de Dios o de Kiko y Carmen.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Biblioteca Autores Cristianos tiene 232 páginas en castellano, tamaño manejable para llevar a encuentros, catequesis o grupos donde se comente por partes. Permite consultar con facilidad los pasajes sobre el bautismo y las palabras del papa León XIV sin cargar un tomo rígido. Para quien solo quiera una lectura personal en casa, esa misma ligereza facilita retomarlo en sesiones cortas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Bautismo y fe se redescubren según san Juan Pablo II y León XIV, citados en el texto. La autoridad de la Iglesia y el carisma concreto de Kiko y Carmen articulan la discusión.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "232 páginas en tapa blanda de Biblioteca Autores Cristianos contienen El camino neocatecumenal, de Ezechiele Pasotti. La edición en castellano lleva fecha de publicación 2026-11-25.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, comparte la mirada sobre el futuro eclesial. El camino neocatecumenal se limita a una forma concreta de iniciación cristiana para adultos y a su relación con el bautismo.",
+      "texto": "Formar el corazón. Un camino de formación cristiana (FORTES) comparte la idea de camino de formación cristiana. Ezechiele Pasotti se concentra en una forma concreta, el Camino Neocatecumenal, y en su relación con el bautismo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413686349"
+        "isbn-9788431341756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b898ece420d1f3bb",
+  "fuente_hash": "4176c4fd09851837",
   "origen": "meta-web"
 }

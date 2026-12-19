@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paradise Kiss, Glamour Edition 02, de Ai Yazawa, encaja con quien ya sigue la serie y quiere continuar la historia en 300 páginas. El título lo identifica como el n.º 02, por lo que quien no haya leído el primero puede perderse parte de la trama.",
+      "texto": "La numeración 02 de Paradise Kiss, Glamour Edition 02 lo identifica como un volumen posterior al 01 de la colección Glamour Edition. Es un cómic de Ai Yazawa vinculado al romance, cuya posición en la colección interesa a quienes siguen los títulos de Paradise Kiss en esta presentación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, la edición de Editorial Ivrea mantiene el mismo manejo que el primer tomo. Sus 300 páginas se guardan junto a los demás volúmenes sin ocupar demasiado estante.",
+      "texto": "Las 300 páginas de Paradise Kiss, Glamour Edition 02 están editadas en tapa blanda por Editorial Ivrea. El volumen de Ai Yazawa se publicó en castellano con fecha 2022-02-09 y se identifica mediante el ISBN 9788419096722. La denominación Glamour Edition 02 distingue esta entrega dentro de la colección.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 01/07: 1 (Manga Shojo), también de Ai Yazawa, comparte autora y tono romántico con Paradise Kiss, Glamour Edition 02. Cada serie sigue a personajes distintos, así que la elección depende de qué historia se quiera seguir.",
+      "texto": "Paradise Kiss, Glamour Edition 01 y Paradise Kiss, Glamour Edition 02 forman parte de la misma colección de Ai Yazawa. El título del primero indica 01, mientras que el segundo lleva 02. Paradise Kiss Glamour Edition 03 mantiene la denominación de la colección, pero su título lo identifica como el volumen 03, posterior a los otros dos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411618250"
+        "isbn-9788419185662",
+        "isbn-9788418963674"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fe200809b108cdcd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

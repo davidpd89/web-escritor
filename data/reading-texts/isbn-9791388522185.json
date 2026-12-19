@@ -1,40 +1,39 @@
 {
   "id": "isbn-9791388522185",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ruido: Un fallo en el juicio humano se dirige a lectores adultos interesados en psicología, razonamiento y toma de decisiones. Sus ejemplos abarcan diagnósticos médicos, sentencias judiciales y decisiones laborales, por lo que se aleja de la ficción y de los manuales centrados exclusivamente en técnicas profesionales.",
+      "texto": "Daniel Kahneman, Olivier Sibony y Cass R. Sunstein parten de médicos que diagnostican distinto y jueces que sentencian distinto ante casos similares. Su propuesta sirve a quien toma decisiones en medicina, derecho, contratación o en la vida cotidiana y quiere reducir esa variabilidad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Ruido: Un fallo en el juicio humano estudia por qué distintas personas pueden llegar a conclusiones diferentes ante situaciones equivalentes. Daniel Kahneman, Olivier Sibony y Cass R. Sunstein examinan esa variabilidad en los juicios humanos y plantean procedimientos para reducir sus efectos en decisiones individuales y colectivas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Ruido nombra la variabilidad en juicios que deberían ser iguales, presente en decisiones individuales y colectivas. El enfoque pasa de ejemplos en sanidad, economía, protección infantil y contratación a remedios prácticos para pensar mejor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra sus 496 páginas en un volumen físico para quien prefiere consultar y releer el contenido en papel. Kindle permite acceder a la misma obra en formato digital, una alternativa para leerla desde un dispositivo electrónico.",
+      "texto": "496 páginas separan las dos vías de Ruido: Un fallo en el juicio humano (Psicología): tapa blanda de Debate o Kindle. Daniel Kahneman, Olivier Sibony y Cass R. Sunstein firman esta edición en castellano fechada el 2026-12-09, sin audiolibro registrado.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "edicion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atención y esfuerzo, de Daniel Kahneman, aborda cómo la mente distribuye sus recursos limitados; Ruido: Un fallo en el juicio humano estudia la variabilidad de las decisiones. Pensar rápido, pensar despacio (edición limitada) (Campaña | Ahora por menos), también de Daniel Kahneman, completa la comparación desde el mismo ámbito de investigación sobre el pensamiento humano.",
+      "texto": "Atención y esfuerzo explica cómo la mente distribuye sus limitados recursos, según Daniel Kahneman. Ruido: Un fallo en el juicio humano (Psicología) desplaza el problema hacia la dispersión de diagnósticos y sentencias, y añade remedios para reducirla.",
       "evidencias": [
         "titulo",
         "autores",
@@ -42,14 +41,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388387524",
-        "isbn-9788466363785",
-        "isbn-9788490322505"
+        "isbn-9791388387524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec209c93f9298664",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5a38a35d21ccb75",
+  "origen": "meta-web"
 }

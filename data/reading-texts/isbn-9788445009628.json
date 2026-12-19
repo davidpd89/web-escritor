@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en filosofía y humor a partir de Deadpool. No encaja con público infantil que busque un cuento de Marvel.",
+      "texto": "Deadpool sirve de eje a un libro de filosofía y humor incluido en la colección No ficción friki. Marvel firma un volumen juvenil de 128 páginas, distinto de un cuento infantil de superhéroes.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, ligera para llevar en la mochila y leer por apartados en ratos cortos. Sus 128 páginas lo mantienen como volumen breve, fácil de terminar y de prestar. Para regalarlo a un lector juvenil, la cubierta flexible es práctica aunque menos resistente que una tapa dura.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Minotauro publica La filosofía de Deadpool (No ficción friki) solo en tapa blanda, con 128 páginas en castellano. Marvel firma este volumen juvenil de humor y filosofía, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se sitúa junto a Los Vengadores. La hora del Doctor Doom: Cuento (Marvel. Los Vengadores), de Marvel, por compartir universo editorial. La filosofía de Deadpool (No ficción friki) se diferencia porque es no ficción sobre filosofía y no un cuento.",
+      "texto": "¿Qué pasaría si Wanda y Peter Parker fueran hermanos?: Narrativa (Marvel. Narrativa juvenil) comparte universo Marvel y público juvenil. Aquella propuesta es narrativa sobre Wanda y Peter Parker; esta se presenta como filosofía de Deadpool.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788410362666"
+        "isbn-9788410362536"
       ]
     }
   ],

@@ -1,43 +1,47 @@
 {
   "id": "isbn-9789584508393",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Economía y empresa sobre el futuro de la administración, tema de Futuro de la administracion/ The Future of Administration de Gary Hamel. No encaja con quien quiere narrativa o guía operativa inmediata, porque es un análisis de gestión en tapa dura de Norma S a Editorial.",
+      "texto": "El futuro de la administración es el asunto central de Futuro de la administracion/ The Future of Administration, de Gary Hamel. Su enfoque pertenece al ámbito de la economía y la empresa, con la gestión administrativa como tema identificado en el título. La obra se presenta en castellano y tiene una extensión de 376 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Futuro de la administracion/ The Future of Administration cuenta con 376 páginas y aguanta bien el uso continuado en despacho o biblioteca. Al estar solo en ese formato, prioriza la conservación y la lectura de consulta frente al transporte ligero.",
+      "texto": "Las 376 páginas de Futuro de la administracion/ The Future of Administration están encuadernadas en tapa dura. Norma S a Editorial publicó esta edición en castellano el 30 de marzo de 2008. El formato disponible corresponde al volumen impreso de Gary Hamel.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte el foco en empresa y gestión, pero desde habilidades y talento. (ADGD352PO) Transformación digital de la empresa, de María José Rivas, también trata transformación organizativa, aunque más centrada en digitalización que en el futuro de la administración que plantea Gary Hamel.",
+      "texto": "Anticiparse al futuro: Pensamiento estratégico y liderazgo anticipador, de Miquel Lladó, comparte con Futuro de la administracion/ The Future of Administration la atención al futuro de la gestión empresarial. El título de Gary Hamel se centra en la administración, mientras que el de Miquel Lladó identifica expresamente el pensamiento estratégico y el liderazgo anticipador como sus asuntos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726",
-        "isbn-9791388334429"
+        "isbn-9791387813437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ed8ba4b68b25e2e",
-  "origen": "meta-web"
+  "fuente_hash": "b7378b4454288ed3",
+  "origen": "copilot-web"
 }

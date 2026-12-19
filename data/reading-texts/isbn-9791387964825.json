@@ -4,59 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los poetas del Barroco y en temas como lo fugaz y la cuenta atrás de la existencia. No encaja con quien busque una novela o una lectura breve, porque suma 1024 páginas.",
+      "texto": "Los lectores interesados en la poesía del Barroco encontrarán en Tiempo y caída un estudio de sus temas, símbolos y preocupaciones espirituales. Ramón Andrés reúne voces poéticas mayores y menores para examinar cómo expresaron la fugacidad de la existencia, el desengaño y la melancolía.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tiempo y caída: Abismos, desengaños y melancolías de los poetas del Barroco: 536, de Ramón Andrés, es la edición de Editorial Acantilado en tapa dura y castellano, con ISBN 9791387964825. Sus 1024 páginas ordenan poetas mayores y menores por temas y símbolos, con un prólogo nuevo del autor y fecha de publicación 2026-11-04.",
+      "texto": "Editorial Acantilado publica Tiempo y caída en noviembre de 2026, con un nuevo prólogo de Ramón Andrés. El volumen organiza los poemas por temas y símbolos, y utiliza ediciones autorizadas como base para la selección de autores barrocos.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "isbn13",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el Barroco por temas y símbolos, con poetas mayores y menores tomados de ediciones autorizadas. Ramón Andrés ordena ese inventario en torno a lo mudable, lo fugaz y la escisión espiritual.",
+      "texto": "La fugacidad del tiempo, la conciencia de la muerte y el desengaño articulan el recorrido por la poesía barroca de Tiempo y caída. Ramón Andrés relaciona esas inquietudes con los recursos expresivos de los poetas y con la tensión entre elaboración estética y conflicto espiritual.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa dura entre los formatos disponibles. Para un volumen de 1024 páginas pensado para consulta y relectura, esa encuadernación protege mejor el ejemplar, a cambio de mayor peso.",
+      "texto": "Tiempo y caída se presenta en un volumen de 1024 páginas encuadernado en tapa dura. Es el formato disponible de Editorial Acantilado para esta publicación en castellano, identificada con el ISBN 9791387964825.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1927: La revolución de la cultura (Historia), de José-Carlos Mainer, este libro se centra en poetas del Barroco y no en un año concreto. También se distingue de 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, por su enfoque temático y poético.",
+      "texto": "Tiempo y caída y Auge y caída de imperios II: Las edades de la monarquía (Pensamiento) comparten el interés por las concepciones históricas del tiempo. Ramón Andrés estudia su expresión en la poesía barroca, mientras que el segundo título examina la sucesión de imperios y su relación con la llegada del reino de Dios en el Antiguo Régimen.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073848442",
-        "isbn-9788430631100"
+        "isbn-9791399179323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77858babfa5cccee",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

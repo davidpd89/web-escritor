@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en urbanismo, vivienda y crecimiento económico a partir del caso de Madrid que estudia Juan Ramon Fernandez Torres. No encaja con quien busque una visión de la vivienda sin ese anclaje territorial y jurídico.",
+      "texto": "El urbanismo, la vivienda y su relación con el crecimiento económico en Madrid son el objeto de Urbanismo, vivienda y crecimiento económico: El caso de Madrid (Monografías), de Juan Ramon Fernandez Torres. Sus 280 páginas y su clasificación jurídica orientan la lectura hacia adultos interesados en estas materias. No es una guía práctica para comprar o alquilar una vivienda.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, un formato ligero para leer y consultar sus 280 páginas fuera de la mesa de trabajo. Es la edición de Aranzadi en castellano y no aparece alternativa en Kindle.",
+      "texto": "Urbanismo, vivienda y crecimiento económico: El caso de Madrid (Monografías) está disponible en tapa blanda. Sus 280 páginas forman un volumen físico manejable para estudiar y consultar cuestiones jurídicas y económicas relacionadas con la vivienda. Aranzadi publica esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ahorra impuestos en todo: Trabajo, vivienda, herencias e inversiones comparte con Urbanismo, vivienda y crecimiento económico: El caso de Madrid (Monografías) el interés por cuestiones económicas y jurídicas relacionadas con la vivienda. El libro de Andrés Millán aborda la fiscalidad de distintos ámbitos personales y patrimoniales, mientras que Juan Ramon Fernandez Torres delimita su estudio al urbanismo, la vivienda y el crecimiento económico en Madrid. El alcance temático y territorial es, por tanto, diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ecc7d5c9806c33e",
-  "origen": "meta-web"
+  "fuente_hash": "38f247c6f45ccb1e",
+  "origen": "copilot-web"
 }

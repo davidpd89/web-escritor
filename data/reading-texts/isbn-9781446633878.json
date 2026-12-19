@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura de misterio de 230 páginas firmada por María del Carmen Ramírez Torres. Quien busque fantasía declarada no encontrará esa clasificación en la indicación editorial recogida.",
+      "texto": "María del Carmen Ramírez Torres centra Calisto y Jean en dos nombres propios, dentro de fantasía. Son 230 páginas de narrativa en castellano protagonizada, según el título, por Calisto y Jean.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Calisto y Jean está en Tapa blanda, en la edición de Lulu Press, Inc. de 230 páginas. Es un tamaño cómodo para leer en varias sesiones y transportar sin que ocupe como un tomo de tapa dura. La alternativa en pantalla no aparece entre los formatos.",
-      "evidencias": [
+        "autores",
         "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Aparece junto a A donde te lleve el tiempo / Wherever Time Takes You, de Ana Lilia Cepeda. La diferencia inmediata es la autoría, frente a Calisto y Jean, de María del Carmen Ramírez Torres.",
+      "modulo": "que_formato_elegir",
+      "texto": "María del Carmen Ramírez Torres publicó Calisto y Jean en Lulu Press, Inc. el 6 de enero de 2011. Se cita en tapa blanda, con 230 páginas en castellano dentro de fantasía, y sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "afines_catalogo",
+        "autores",
         "titulo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Caballero Tempestad y la Joya Géminis, de Zack Quintero, también anuncia un personaje y un elemento fantástico en el título. Calisto y Jean se diferencia por nombrar a dos protagonistas sin objeto mágico en portada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073862240"
+        "isbn-9781304790347"
       ]
     }
   ],

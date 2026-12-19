@@ -1,28 +1,30 @@
 {
   "id": "isbn-9788433009364",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Manuales y formación sobre mejora del rendimiento y busca lo que expone Guillermo Barrallo Villar en Mejora del rendimiento deportivo III. Agua, electrolitos, oligoelementos (Monografías de medicina deportiva). No encaja si quiere ocio general sin base técnica.",
+      "texto": "Agua, electrolitos y oligoelementos centran este volumen de Guillermo Barrallo Villar dentro de Monografías de medicina deportiva. El título lo identifica como el III, así que responde a una consulta concreta sobre rendimiento deportivo y esos tres componentes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 172 páginas permiten llevarlo al entrenamiento y consultar tablas de agua y electrolitos. Es el único formato disponible en Desclée de Brouwer para esta monografía.",
+      "texto": "Desclée de Brouwer edita Mejora del rendimiento deportivo III. Agua, electrolitos, oligoelementos (Monografías de medicina deportiva), de Guillermo Barrallo Villar, solo en tapa blanda. El volumen suma 172 páginas en castellano y no tiene versión en Kindle ni audiolibro dentro de Monografías de medicina deportiva.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mejora del rendimiento deportivo I. Sueño, calzado, vestido, cuidado de la piel y sexualidad (Monografías de medicina deportiva) pertenece a la misma serie de Guillermo Barrallo Villar, pero trata sueño y equipamiento y no agua y electrolitos. Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, que plantea juegos para convivencia, este título es técnico sobre hidratación deportiva.",
+      "texto": "Mejora del rendimiento deportivo I. Sueño, calzado, vestido, cuidado de la piel y sexualidad (Monografías de medicina deportiva), de Guillermo Barrallo Villar, trata hábitos y equipamiento, no agua ni electrolitos. Electroestimulación de cuerpo completo: Manual didáctico para entrenadores personales y emprendedores, de Rafa Gil, se orienta a una técnica de entrenamiento concreta.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +32,12 @@
       ],
       "enlaces": [
         "isbn-9788433009340",
-        "isbn-9791399267525"
+        "isbn-9788409959495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29dc076ced56c7fa",
+  "fuente_hash": "34c64baa5d709753",
   "origen": "meta-web"
 }

@@ -4,20 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que empieza con fábulas, leyendas y mitos en formato muy breve. Fábulas, leyendas y mitos: La contadora de historias, de Carolina Lesa Brown, tiene 12 páginas. Quien necesite una historia larga para varios días de lectura tendrá aquí solo una pieza corta.",
+      "texto": "Dirigido al público infantil atraído por relatos breves vinculados a fábulas, leyendas y mitos. Quien busque una obra extensa o desarrollo narrativo complejo no lo hallará en sus 12 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es grapada y figura en tapa blanda, un formato ligero para un cuadernillo de 12 páginas. Resulta práctico para leer en una sentada y guardar junto a otros títulos breves. No hay edición en tapa dura entre los formatos disponibles.",
+      "texto": "Con Tapa blanda como opción disponible, la edición de Editorial Luis Vives figura en grapado y reúne 12 páginas. Resulta práctica para una lectura rápida o para guardar sin ocupar espacio, aunque menos robusta ante un uso intensivo.",
       "evidencias": [
-        "edicion",
         "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas"
       ]
     }
@@ -25,5 +25,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "af8efed4a3c97f73",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

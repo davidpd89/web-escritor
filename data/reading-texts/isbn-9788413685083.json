@@ -1,42 +1,45 @@
 {
   "id": "isbn-9788413685083",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida eterna (Mundo y cristianismo) encaja con lectores adultos que desean leer sobre espiritualidad y pensamiento cristiano contemporáneo. No está pensado para quien busca narrativa de ficción ni textos ajenos a la reflexión religiosa.",
+      "texto": "La vida eterna (Mundo y cristianismo) es el título de Roberto Pasolini en Ediciones Palabra dentro de religión y espiritualidad. Quien busque ese tema concreto, y no la culpa o la gramática de la fe del mismo autor, tiene aquí el volumen diferenciado por su título y colección.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se edita únicamente en Tapa blanda bajo el sello de Ediciones Palabra, con 160 páginas en castellano. Es un tamaño ligero y práctico que funciona bien tanto para la lectura personal continuada como para hacer un obsequio en papel.",
+      "texto": "La vida eterna (Mundo y cristianismo), de Roberto Pasolini, se publica en tapa blanda de Ediciones Palabra, con 160 páginas y sin Kindle. Es la edición impresa de la colección Mundo y cristianismo para este título concreto del autor.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con La gramática de la fe (Meditaciones) y No hemos sido nosotros: Sobre el sentimiento de culpa (Patmos), ambos firmados por Roberto Pasolini. Frente al enfoque en el sentimiento de culpa y el mal de No hemos sido nosotros: Sobre el sentimiento de culpa (Patmos), La vida eterna (Mundo y cristianismo) se enfoca en el diálogo entre mundo y cristianismo con 160 páginas.",
+      "texto": "La divinidad de Cristo (Mundo y cristianismo), de Brant Pitre, comparte colección y desplaza el foco a Cristo. La gramática de la fe (Meditaciones), de Roberto Pasolini, mantiene autor y cambia el asunto anunciado frente a La vida eterna (Mundo y cristianismo).",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788497157193",
-        "isbn-9788432175558"
+        "isbn-9788413685601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a354975cdb454ae",
-  "origen": "gemini-web"
+  "fuente_hash": "f380348ad614fe18",
+  "origen": "meta-web"
 }

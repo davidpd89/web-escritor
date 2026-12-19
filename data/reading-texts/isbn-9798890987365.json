@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura biográfica y su relación con la historia y el poder político. Encaja menos con quienes buscan ficción histórica o una lectura de entretenimiento desvinculada de los asuntos políticos.",
+      "texto": "Encaja con lectores adultos que siguen biografías y memorias ligadas a poder y política, historia y política y actualidad, y que quieren leer a Rafael Tovar Y de Teresa en De la paz al olvido / From Peace to Oblivion. Sus 376 páginas piden tiempo y atención a nombres y cargos, así que no encaja igual con quien busque una novela, una lectura ligera de fin de semana o un texto sin contexto político.",
       "evidencias": [
-        "categorias"
+        "categorias",
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de PRH Grupo Editorial contiene 376 páginas en castellano. Su encuadernación resulta práctica para quienes prefieren leer en papel y transportar un volumen de cierta extensión sin el peso adicional de unas cubiertas rígidas.",
+      "texto": "La edición de PRH Grupo Editorial es en tapa blanda y tiene 376 páginas, un grosor que se dobla bien para leer en sillón y permite subrayar o marcar páginas con pestañas. Para regalar a alguien que colecciona biografías conviene asumir una cubierta flexible, menos rígida en la estantería que una tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Adolfo Suárez: La opción más difícil (Biografías), también centrado en una figura pública y en decisiones políticas. Frente a Secretos y mentiras: Crónica sentimental de la Transición, este título se presenta desde la autoría de Rafael Tovar Y de Teresa y no como crónica de testimonios ajenos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430628537",
+        "isbn-9788467084269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "994944ab923b7225",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

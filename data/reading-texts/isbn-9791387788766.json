@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque un clásico de terror y misterio de Gastón Leroux, en castellano y con una historia de ambiente teatral. No encaja con quien prefiera relatos ligeros o actuales, porque la editorial lo incluye en terror y tiene 288 páginas.",
+      "texto": "El fantasma de la Ópera (VINTAGE), de Gastón Leroux, se sitúa entre el terror y el misterio clásico. Su clasificación también lo vincula con el thriller, por lo que reúne tres referencias concretas para identificar el tipo de narrativa: terror, intriga y literatura clásica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 288 páginas quedan bien como ejemplar de colección y aguantan la relectura. Es la única presentación disponible, así que no hay versión Kindle ni audiolibro para esta edición.",
+      "texto": "El fantasma de la Ópera (VINTAGE) tiene 288 páginas en tapa dura, publicadas por Newton Compton Editores. La edición está en castellano y corresponde a la colección identificada como VINTAGE en el título.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Déjalo entrar (THRILLER) comparte con El fantasma de la Ópera (VINTAGE) su vinculación con la narrativa de intriga. La diferencia documentada está en la clasificación: el libro de Gastón Leroux figura también como clásico y terror, mientras que el título de William Friend se presenta en el catálogo bajo la denominación THRILLER.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387575540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "baa4b939555d9a8b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

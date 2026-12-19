@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía con romance y de novelas de 528 páginas. Quien busque una historia sin componente romántico o una lectura breve encontrará aquí una propuesta larga y centrada en ese cruce.",
+      "texto": "Alexandria Warwick firma El viento del Sur en 528 páginas, una historia extensa para quien ya sigue sus libros de los vientos y lee tomos largos de una sentada o por entregas. Quien busque una lectura breve, cerrada en pocas tardes y sin continuidad con otros títulos de la misma autora, encontrará aquí demasiada extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 528 páginas resultan cómodas para leer en casa y para regalar. En Kindle se lleva entero en el móvil y permite avanzar en lecturas largas sin cargar el volumen.",
+      "texto": "El viento del Sur, de Alexandria Warwick, tiene 528 páginas en tapa blanda de Faeris o en Kindle, una extensión que se nota al llevar el tomo en la mochila. Kindle permite seguir la novela en el móvil, de viaje o en ratos cortos, sin cargar ese grosor. La tapa blanda queda para quien prefiera papel, marcar páginas y guardar el volumen junto a otros de Alexandria Warwick, asumiendo su peso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viento del Norte, de Alexandria Warwick, comparte autora y la serie de los vientos, cambiando el Sur por el Norte. El viento del Este, de Alexandria Warwick, mezcla el cuento de Rapunzel con el mito de Psique y Cupido, un punto de partida distinto dentro del mismo conjunto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108433",
+        "isbn-9788419988164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a5c3e2c4d641529",
+  "fuente_hash": "ab0ac004710d555f",
   "origen": "meta-web"
 }

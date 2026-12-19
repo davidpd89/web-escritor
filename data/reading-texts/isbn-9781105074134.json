@@ -1,45 +1,44 @@
 {
   "id": "isbn-9781105074134",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Caminos de Ifá. Iwori y Omolúos, de Ernesto Valdés Jane, y busca material específico de religión y espiritualidad centrado en Iwori y Omolúos. No encaja con quien espera novela, historia general o una introducción ajena a Ifá.",
+      "texto": "Iwori junto a Omolúos da la combinación exacta de Caminos de Ifá. Iwori y Omolúos, de Ernesto Valdés Jane, en religión y espiritualidad. Entre las entregas afines, Omolúos se repite y lo que decide es Iwori. Por eso el título funciona como identificador de esta parte.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caminos de Ifá. Iwori y Omolúos, de Ernesto Valdés Jane, circula solo en tapa blanda, con 256 páginas en castellano editadas por Lulu.com el 18 de enero de 2012. Ese tamaño permite subrayar, marcar oduns y llevarlo a consultas sin añadir bulto.",
+      "texto": "256 páginas contiene Caminos de Ifá. Iwori y Omolúos en tapa blanda. Su editorial es Lulu.com y el idioma indicado es castellano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con Caminos de Ifá. Eyiogbe y Omolúos, de Ernesto Valdés Jane. Frente a ese volumen y a Caminos de Ifá. Ika y Omolúos, este título se centra en Iwori y mantiene el enfoque en Omolúos.",
+      "texto": "Iwori contrasta con Ofun en Caminos de Ifá. Ofun y Omolúos y con Irete en Caminos de Ifá. Irete y Omolúos. Los tres títulos conservan Caminos de Ifá y Omolúos, así que la diferencia práctica está en el primer nombre de la segunda parte. Ernesto Valdés Jane firma también los afines citados.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074110",
-        "isbn-9781105074226"
+        "isbn-9781105074257",
+        "isbn-9781105074288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7933d47974046626",
+  "fuente_hash": "c1775c6613266904",
   "origen": "meta-web"
 }

@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores infantiles aficionados al humor, las aventuras y el cómic de Francisco Ibáñez. Quien prefiera un volumen recopilatorio de muchas horas de lectura puede quedarse corto con las 48 páginas de Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166).",
+      "texto": "Jimmy «El Cachondo» aparece como adversario en el título de este Mortadelo y Filemón de Francisco Ibáñez. El título lo identifica como Magos del Humor 166. Son 48 páginas en castellano, editadas por Bruguera.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa dura, una presentación firme para un álbum de 48 páginas. No contempla edición en tapa blanda, Kindle ni audiolibro para Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166).",
+      "texto": "Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166) consta en tapa dura de 48 páginas. Bruguera lo fecha el 2026-06-05, sin Kindle ni audiolibro disponibles. Solo figura ese álbum impreso.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Mortadelo y Filemón. ¡Miseria, la bacteria! (Magos del Humor 172) en personajes, tono cómico y autoría de Francisco Ibáñez. Frente a 7 Rebolling street (Súper Humor Mortadelo 48), se centra en una entrega numerada de Magos del Humor.",
+      "texto": "Mortadelo y Filemón. ¡El capo se escapa! (Magos del Humor 180) comparte protagonistas, autor Francisco Ibáñez y colección Magos del Humor. Aquí el caso se anuncia contra Jimmy «El Cachondo», en el n.º 166.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788402431790",
-        "isbn-9788402432001"
+        "isbn-9788402432025"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "980d9b9681f09608",
-  "origen": "gemini-web"
+  "fuente_hash": "d290f11f5ce959ea",
+  "origen": "meta-web"
 }

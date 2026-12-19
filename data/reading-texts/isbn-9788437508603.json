@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la novela histórica y de las aventuras, el terreno de El olor de las especias (Tezontle), de Alfonso Mateo-Sagasta. Con 311 páginas, pide una lectura continuada más que una consulta puntual. No encaja con quien busque un libro infantil ni con quien quiera un ensayo sobre historia.",
+      "texto": "Encaja con lectores adultos de novela histórica y aventuras que aceptan 311 páginas de Alfonso Mateo-Sagasta. El olor de las especias (Tezontle) pide gusto por el pasado como escenario narrativo. No encaja con quien busque una lectura muy breve o narrativa situada en el presente.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda, con 311 páginas y el sello de Fondo de Cultura Económica de España. Esa extensión da para una novela histórica de largo recorrido, pensada para leer capítulo a capítulo. Al no haber versión Kindle ni audiolibro entre los formatos disponibles, conviene valorar si se prefiere el ejemplar físico para esa lectura continuada.",
+      "texto": "Fondo de Cultura Económica de España lo edita en tapa blanda, con 311 páginas en castellano. Es práctica para transportar una novela de esa extensión en papel y leerla fuera de casa. La cubierta flexible ayuda a sostener un volumen grueso sin añadir el peso de una tapa dura.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Circo de gallos: 227 por compartir autoría de Alfonso Mateo-Sagasta, así que sirve para seguir su escritura en otro registro. Se diferencia porque El olor de las especias (Tezontle) se presenta como novela histórica y de aventuras. La elección depende de si se prefiere ese marco histórico o la propuesta juvenil del otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387599522"
       ]
     }
   ],

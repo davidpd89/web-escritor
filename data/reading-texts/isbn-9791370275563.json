@@ -1,40 +1,53 @@
 {
   "id": "isbn-9791370275563",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a profesionales, alumnos o responsables de control sanitario que necesiten identificar instalaciones de riesgo de Legionella y otros organismos nocivos. Queda lejos de quienes busquen lectura recreativa o análisis macroeconómico general. Leyre Sánchez Barrionuevo firma este título publicado por IC Editorial.",
+      "texto": "Leyre Sánchez Barrionuevo firma esta unidad SEA_A_1700_02 sobre instalaciones de riesgo de Legionella y otros organismos nocivos. Sirve a quien cursa SEA_C_002_4B y necesita identificar esos puntos de riesgo.",
       "evidencias": [
         "titulo",
-        "autores",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Identificar instalaciones de riesgo de Legionella centra las 96 páginas de IC Editorial. El enfoque es el del módulo SEA_A_1700_02 dentro de SEA_C_002_4B, con otros organismos nocivos también en el título.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda con 96 páginas, un volumen manejable para llevar a formaciones, revisiones o carpetas de trabajo. Como regalo solo tiene sentido en entornos profesionales o académicos. No ofrece tapa dura, Kindle ni audiolibro.",
+      "texto": "SEA_A_1700_02, sobre instalaciones de riesgo de Legionella, existe solo como impreso blando de 96 páginas de IC Editorial. Leyre Sánchez Barrionuevo firma la unidad SEA_C_002_4B en castellano, con ISBN 9791370275563 y fecha 2026-12-04. Quien necesite Kindle o audiolibro no los encontrará entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con SEA_A_1700_01. Reconocimiento de la Legionella y otros organismos nocivos. SEA_C_002_4B, de Leyre Sánchez Barrionuevo, comparte autoría, código y materia de control de Legionella, con el paso del reconocimiento a la identificación de instalaciones. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, cambia por completo el ámbito operativo hacia la sanidad ambiental.",
+      "texto": "SEA_A_1700_01. Reconocimiento de la Legionella y otros organismos nocivos. SEA_C_002_4B comparte autora y serie SEA_C_002_4B con este volumen. Aquel se centra en el reconocimiento de la Legionella; este pasa a identificar las instalaciones de riesgo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370274627",
-        "isbn-9788434440869"
+        "isbn-9791370274627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba09447e45401f77",
-  "origen": "gemini-web"
+  "fuente_hash": "61168ac775a92ac1",
+  "origen": "meta-web"
 }

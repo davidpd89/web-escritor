@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de las novelas de misterio de Agatha Christie y de seguir una investigación hasta su resolución. Quien busque una lectura infantil o una novela contemporánea de otro género no encontrará aquí ese enfoque.",
+      "texto": "Un puñado de centeno (Biblioteca Agatha Christie) suma a Agatha Christie en 224 páginas de misterio. Quien coleccione Biblioteca Agatha Christie lo reconocerá por esa pertenencia editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas resultan manejables para leer en casa o fuera y para guardar en la estantería. En Kindle se lleva entero en el móvil y permite retomar la investigación en cualquier momento.",
+      "texto": "Booket edita Un puñado de centeno (Biblioteca Agatha Christie), de Agatha Christie, en libro de bolsillo de 224 páginas y en Kindle. No consta audiolibro para esta entrega de Biblioteca Agatha Christie.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y género con Asesinato en el campo de golf (Biblioteca Agatha Christie), de Agatha Christie, así que quien disfrute de uno reconocerá la misma forma de plantear el enigma. Frente a El enigmático míster Quin, de Agatha Christie, este título es una novela y no una colección de doce relatos.",
+      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) anuncia un escenario deportivo concreto. Un puñado de centeno (Biblioteca Agatha Christie) se presenta con una imagen de centeno y 224 páginas en Booket.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788467083507",
-        "isbn-9788408331520"
+        "isbn-9788467083507"
       ]
     }
   ],

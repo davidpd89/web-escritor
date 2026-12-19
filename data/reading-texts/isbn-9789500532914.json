@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789500532914",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Arturo Jauretche y quiere sus textos sobre política y economía reunidos en un volumen de Obras Completas. No encaja con quien busca una introducción general actual, porque es el Volumen 11 de un corpus histórico.",
+      "texto": "Política y economía: Obras Completas Volumen 11 (Obras Completas Arturo Jauretche) reúne textos de Arturo Jauretche relacionados con el poder político y la economía. Pertenece a Obras Completas Arturo Jauretche y el título lo identifica como el volumen 11, un dato relevante para seguir la colección.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 208 páginas, manejable para lectura de consulta y subrayado. Al ser parte de una colección, la encuadernación blanda facilita tener varios tomos juntos sin ocupar tanto como tapa dura.",
+      "texto": "Política y economía: Obras Completas Volumen 11 (Obras Completas Arturo Jauretche) tiene 208 páginas en tapa blanda. Ediciones Corregidor | Argentina publicó esta edición en castellano en enero de 2020. El volumen forma parte de Obras Completas Arturo Jauretche.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), ambos tratan economía y política desde perspectivas opuestas. Política y economía: Obras Completas Volumen 11 aporta pensamiento argentino de Arturo Jauretche, mientras el afín expone el anarcocapitalismo contemporáneo.",
+      "texto": "Buena economía para tiempos difíciles: En busca de mejores soluciones a nuestros mayores problemas (Pensamiento) comparte con Política y economía: Obras Completas Volumen 11 (Obras Completas Arturo Jauretche) el interés por la relación entre economía y problemas colectivos. Esther Duflo y Abhijit Banerjee plantean la búsqueda de soluciones económicas, mientras que Arturo Jauretche reúne textos sobre política y economía dentro de sus obras completas.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388182457"
+        "isbn-9788430619832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aea76ba1740d9021",
-  "origen": "meta-web"
+  "fuente_hash": "4d594fe0e105fa35",
+  "origen": "copilot-web"
 }

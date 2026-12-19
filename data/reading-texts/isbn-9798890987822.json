@@ -4,25 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de novela romántica que buscan una obra de 416 páginas. Por su género, se aparta de las preferencias de quienes desean una lectura centrada en la investigación criminal o la divulgación deportiva.",
+      "texto": "El romance es el género de Cambiar El Juego / Game Changer, de Rachel Reid, publicado por Montena. Sus 416 páginas lo sitúan entre las novelas de cierta extensión; quien busque principalmente ensayo, divulgación o una lectura documental encontrará aquí una propuesta de ficción romántica.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer en papel las 416 páginas de esta edición en castellano. Su cubierta flexible resulta práctica para transportar el ejemplar y repartir la lectura entre distintas sesiones.",
+      "texto": "Cambiar El Juego / Game Changer cuenta con una edición en tapa blanda de 416 páginas. Montena la publica en castellano, de modo que quien prefiera leer en papel puede optar por este volumen físico, teniendo en cuenta su extensión para llevarlo en desplazamientos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e0e06eb61809d62",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

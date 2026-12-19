@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan cómic y novela gráfica de fantasía con Mort Cinder de Alberto Breccia. Encaja con quien disfruta de novela gráfica clásica en volumen amplio, menos con quien busque relato corto sin imágenes.",
+      "texto": "Mort Cinder (Sillón Orejero), de Alberto Breccia, combina la narrativa gráfica con elementos de fantasía. Su pertenencia a Sillón Orejero permite situarlo dentro de una colección que también reúne otras obras de Alberto Breccia, entre ellas Los mitos de Cthulhu (Sillón Orejero).",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, con 256 páginas de Astiberri Ediciones en castellano, y esa edición de 13 de noviembre de 2017 de Mort Cinder (Sillón Orejero) aguanta bien la relectura. Ese formato de Alberto Breccia luce en estantería y protege el trazo en blanco y negro durante años.",
+      "texto": "Astiberri Ediciones publicó Mort Cinder (Sillón Orejero) en tapa dura, con 256 páginas en castellano, y también figura una versión Kindle entre los formatos disponibles. La edición impresa corresponde al 13 de noviembre de 2017 y lleva el ISBN 9788416251469.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
         "fecha_publicacion",
-        "autores",
-        "formato_edicion"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El corazón delator y otros relatos extraordinarios de E. A. Poe (CMYK), de Alberto Breccia, comparte autor y presentación en cómic, pero uno es fantasía clásica y otro terror. Con Buck Jones: 1 (GRAN OESTE), de Alberto Breccia, coincide en autor, aunque uno es aventuras del oeste y otro fantasía.",
+      "texto": "Los mitos de Cthulhu (Sillón Orejero) comparte con Mort Cinder (Sillón Orejero) la participación de Alberto Breccia, la colección Sillón Orejero y una vinculación con lo fantástico. La diferencia identificable está en el referente de cada título: Los mitos de Cthulhu remite a H. P. Lovecraft, mientras que Mort Cinder presenta un nombre propio como centro de la obra.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788412858471",
-        "isbn-9788417575953"
+        "isbn-9788419670496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50be974f94958a17",
-  "origen": "meta-web"
+  "fuente_hash": "19cf6102667aceff",
+  "origen": "copilot-web"
 }

@@ -1,38 +1,44 @@
 {
   "id": "isbn-9788448049317",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un calendario de cachorritos para 2027 y quiere tener el año a la vista en casa o en el trabajo. Su formato breve, de 28 páginas, no encaja con quien busca una agenda con espacio diario para anotar citas o un libro de lectura.",
+      "texto": "Cachorritos y 2027 definen Calendario cachorritos 2027 (Calendarios y agendas), clasificado en Ocio y tiempo libre y Ocio y aficiones. Ediciones la Cúpula lo publica con Varios autores. Su fecha editorial, 2026-09-16, precede al año del calendario.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la elección es directa. Sus 28 páginas lo hacen ligero para colgar y pasar de mes sin bultos, y también funciona como detalle sin necesidad de dispositivo ni auriculares.",
+      "texto": "28 páginas en tapa blanda componen Calendario cachorritos 2027 (Calendarios y agendas). Cupula lo publica en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores, este calendario sirve para consultar el año, mientras el bloc propone pasatiempos para resolver. Frente a Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, de Varios autores, comparte el carácter práctico, pero aquí no hay que bordar ni seguir diagramas.",
+      "texto": "Calendario perritos 2027 (Calendarios y agendas) comparte año, serie y cercanía animal con Calendario cachorritos 2027 (Calendarios y agendas). Calendario el espacio 2027 (Calendarios y agendas) cambia los cachorritos por el espacio.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788498748208",
-        "isbn-9789493361850"
+        "isbn-9788448049348",
+        "isbn-9788448049294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "886f6a040fc15011",
+  "fuente_hash": "c321082bac5b8408",
   "origen": "meta-web"
 }

@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía en castellano en formato breve, ya que Días enteros para una sopa, de Jimmy Valdez, consta de 62 páginas. No encaja con quien busque narrativa juvenil o novela larga, porque la editorial lo incluye en poesía.",
+      "texto": "Días enteros para una sopa pertenece a la poesía en castellano y está firmado por Jimmy Valdez. Sus 62 páginas sitúan el libro entre las publicaciones poéticas breves, con una extensión concreta para quien busca una obra de este género.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 62 páginas que se leen de una sentada y se guardan fácil. Esa edición de Lulu.com de 2010 funciona para subrayar y llevar en la mochila.",
+      "texto": "Días enteros para una sopa se presenta en tapa blanda, con 62 páginas y edición de Lulu.com. El volumen de Jimmy Valdez está publicado en castellano y lleva la fecha editorial 2010-06-03.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (B)andadas, de David Rejas Plazas, comparte la adscripción a poesía en castellano y la edición breve. Se diferencia en autoría y voz, ya que Días enteros para una sopa es de Jimmy Valdez, lo que cambia el repertorio temático dentro del mismo género.",
+      "texto": "Arqueologías: 1765 (La Cruz del Sur), de Ada Salas, figura entre las lecturas relacionadas con Días enteros para una sopa. Ambos títulos se encuentran en el ámbito poético del catálogo, pero el de Jimmy Valdez cuenta con 62 páginas y fue publicado por Lulu.com, mientras que el de Ada Salas se identifica con la colección La Cruz del Sur.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122"
+        "isbn-9788418935619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dae753af7cec5b94",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

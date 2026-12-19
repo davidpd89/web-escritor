@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue en castellano el manga shojo de Ai Yazawa y busca Romance y Cómic y novela gráfica; el título lo identifica como el n.º 4 de 21. No encaja si no quiere continuar una serie, porque son 192 páginas en tapa blanda que avanzan una historia ya iniciada.",
+      "texto": "El título Nana nº 04/21: 4 (Manga Shojo) identifica este volumen como el n.º 4 de una colección numerada sobre 21. La obra de Ai Yazawa se sitúa en el manga juvenil y el romance, por lo que su numeración resulta especialmente relevante para lectores que siguen esta presentación de la serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, con 192 páginas en la edición de Planeta Cómic del 21 de marzo de 2017. Ese formato conserva el sentido de lectura y el dibujo en papel, frente a una lectura en móvil que reduciría las viñetas.",
+      "texto": "Planeta Cómic editó Nana nº 04/21: 4 (Manga Shojo) en castellano, con 192 páginas y encuadernación en tapa blanda. Esta edición salió el 21 de marzo de 2017 y se identifica mediante el ISBN 9788491460114.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nana nº 01/21: 1 (Manga Shojo), de Ai Yazawa, comparte autora, serie y demografía, pero es el inicio, mientras que Nana nº 04/21: 4 (Manga Shojo) es continuación y el título lo identifica como el n.º 4. Historias cortas Ai Yazawa nº 03 (Usubeni no arashi / escape) también es de la misma autora, pero recopila relatos breves y personales, no la trama larga de Nana.",
+      "texto": "Nana nº 01/21: 1 (Manga Shojo) y Nana nº 04/21: 4 (Manga Shojo) comparten la colección numerada sobre 21 y la autoría de Ai Yazawa. Sus títulos los identifican respectivamente como los números 1 y 4. Nana nº 02/07: 2 (Manga Shojo) pertenece a otra presentación numerada sobre 07, una diferencia relevante al distinguir los volúmenes del catálogo.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388102202",
-        "isbn-9788491460084"
+        "isbn-9788491460084",
+        "isbn-9788411619011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "595d28c389a7f237",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

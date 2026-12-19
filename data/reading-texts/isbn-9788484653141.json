@@ -1,41 +1,47 @@
 {
   "id": "isbn-9788484653141",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un manual de portales y aplicaciones web de A. Martin Romero y Juan J. Martin Romero. No encaja con quien busca narrativa o poesía, porque Portales de Internet: aplicaciones web es de 375 páginas incluido en ciencia por Mira Editores.",
+      "texto": "Portales de Internet: aplicaciones web se centra en el ámbito técnico de los portales de Internet y las aplicaciones web. A. Martin Romero y Juan J. Martin Romero firman este libro de formación publicado por Mira Editores en 2009, con 375 páginas dedicadas a esa materia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Portales de Internet: aplicaciones web circula en tapa blanda de Mira Editores con 375 páginas útiles para consulta con marcadores. Al figurar solo ese formato, no hay alternativa Kindle ni audiolibro para este manual.",
+      "texto": "Las 375 páginas de Portales de Internet: aplicaciones web se presentan en tapa blanda. Mira Editores, S.a. publicó esta edición en castellano el 1 de septiembre de 2009, con el ISBN 9788484653141.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "edicion",
+        "idioma",
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Instalación y mantenimiento de servicios de redes de área local no está en la lista proporcionada, pero dentro del catálogo afín, (ADGD352PO) Transformación digital de la empresa de María José Rivas comparte enfoque de manual digital, aunque orientado a empresa. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital es también de formación en transformación digital, distinta de portales web.",
+      "texto": "Instalación y mantenimiento de servicios de redes de área local comparte con Portales de Internet: aplicaciones web el ámbito de la informática aplicada. El título de Arturo MARTÍN ROMERO se centra en instalar y mantener servicios de redes locales, mientras que el de A. Martin Romero y Juan J. Martin Romero trata sobre portales de Internet y aplicaciones web.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388334726",
-        "isbn-9791388334429"
+        "isbn-9788484651857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20ef62fdbabbf3dd",
-  "origen": "meta-web"
+  "fuente_hash": "d9da75e6d5ac7295",
+  "origen": "copilot-web"
 }

@@ -1,45 +1,48 @@
 {
   "id": "isbn-9781291398601",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan psicología aplicada en formato corto y divulgativo. Psicología aplicada I (Viendo pasar…), de Luis Fernández, con 138 páginas, se mueve en psicología y familia y crianza; quien espere un manual académico con casos clínicos extensos no encaja con esta propuesta.",
+      "texto": "Luis Fernández abre Psicología aplicada I (Viendo pasar…) con una primera parte numerada en el título. Son 138 páginas de psicología publicadas por Lulu.com en 2013. El isbn en castellano es 9781291398601.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, edición de Lulu.com en castellano con 138 páginas. Esa extensión en tapa blanda permite una lectura seguida sin dividirla en tomos y facilita tomar notas.",
+      "texto": "138 páginas en tapa blanda forman la edición de Lulu.com, fechada en 2013-04-26. Psicología aplicada I (Viendo pasar…) no aparece en Kindle ni audiolibro. Tampoco consta tapa dura para el isbn 9781291398601.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "titulo",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sin equilibrio no hay paz ni libertad. III. Evolución de la prehumanidad, también de Luis Fernández, comparte autoría pero cambia el foco hacia evolución de la prehumanidad. 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia mantiene el ámbito de la psicología, aunque centrado en clínica infantojuvenil, mientras Psicología aplicada I (Viendo pasar…) se presenta como psicología aplicada general.",
+      "texto": "El algoritmo del miedo: Radiografía del acoso escolar concreta su tema en el acoso escolar. Psicología aplicada I (Viendo pasar…), de Luis Fernández, anuncia en cambio psicología aplicada en general en 138 páginas. El contraste está entre un problema escolar nombrado y una disciplina amplia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781471678110",
-        "isbn-9791388501142"
+        "isbn-9791388080104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a138d34cdd584af",
+  "fuente_hash": "dcc47e8dc6d565a6",
   "origen": "meta-web"
 }

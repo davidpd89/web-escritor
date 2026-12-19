@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee poesía en sesiones cortas, en un libro de 48 páginas de Juan Carlos Martín Ramos. No encaja con quien busca una narración seguida con capítulos y una trama única.",
+      "texto": "Poemas breves pensados para lectura compartida definen Rondas de Rodari (Poesía), de Juan Carlos Martín Ramos, un título breve de 48 páginas. No resulta adecuado para quien prefiera narrativa extensa o ensayos complejos.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,16 +14,16 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, adecuada para conservar un poemario infantil breve de 48 páginas y para regalarlo. No se ofrece en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Únicamente se edita en tapa dura con Kalandraka Editora, un acabado resistente para manos pequeñas y lectura en voz alta. Sus 48 páginas lo hacen sencillo de regalar y de conservar en una estantería infantil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9779a2e8229bd643",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

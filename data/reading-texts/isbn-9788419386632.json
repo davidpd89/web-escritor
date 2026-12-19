@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de clásicos que siguen una trilogía, porque el título lo identifica como el n.º 3 de la Trilogía del Anillo. Quien busque una obra suelta de Selma Lagerlöf o una lectura breve tiene aquí 384 páginas y una entrega numerada.",
+      "texto": "Anna Svärd: (Trilogía del Anillo 3) (Clásicos) encaja con lectores de narrativa clásica interesados en la historia y el misterio. El título lo identifica como el n.º 3 de la trilogía, por lo que su numeración importa a quienes prefieren leer las obras en orden.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Libros de Seda. Con 384 páginas, ese formato resulta más ligero para llevar y para leer fuera de casa que una edición rígida del mismo grosor.",
+      "texto": "La edición en tapa blanda contiene 384 páginas en castellano. La cubierta flexible permite transportar un volumen de esta extensión sin añadir el peso de una encuadernación rígida.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cochero permite acercarse a otra novela de Selma Lagerlöf, centrada en cuestiones de fe y moralidad. Anna Svärd: (Trilogía del Anillo 3) (Clásicos) comparte autoría, pero combina historia y misterio y ocupa una posición numerada dentro de una trilogía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388306389"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "009b9e5b48c4630c",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

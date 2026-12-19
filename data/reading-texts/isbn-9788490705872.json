@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emociones tóxicas (Best Seller | Ficción), de Bernardo Stamateas, encaja con quien quiere un libro de 256 páginas sobre emociones que entorpecen decisiones en clave de autoayuda. No encaja con quien busca una novela negra, porque la edición de Penguin Bolsillo en libro de bolsillo lo incluye en Desarrollo personal.",
+      "texto": "Emociones tóxicas (Best Seller | Ficción) trata el ámbito emocional desde el desarrollo personal, con el enfoque de autoayuda que caracteriza su clasificación editorial. Bernardo Stamateas firma una obra de 256 páginas centrada en este tema, dirigida a lectores adultos interesados en comprender las emociones desde esa perspectiva.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Emociones tóxicas (Best Seller | Ficción), de Bernardo Stamateas, está en Tapa blanda, Kindle y Audiolibro. El libro de bolsillo de 256 páginas es cómodo para trayecto; el Kindle lo guarda en el móvil y el audiolibro permite retomarlo sin páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Penguin Bolsillo publica Emociones tóxicas (Best Seller | Ficción) en una edición de bolsillo de 256 páginas y tapa blanda. El mismo título figura también en Kindle y audiolibro, por lo que permite elegir entre la lectura impresa, la digital y la escucha.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Gente Tóxica, Emociones tóxicas (Best Seller | Ficción), de Bernardo Stamateas, comparte autor y tono de autoayuda, pero el primero pone el foco en personas y el segundo en emociones. Uno clasifica perfiles, el otro recorre estados internos.",
+      "texto": "Heridas emocionales (Best Seller | Ficción) comparte con Emociones tóxicas (Best Seller | Ficción) la atención a las dificultades emocionales y la autoría de Bernardo Stamateas. Los títulos delimitan asuntos distintos: las heridas emocionales en el primero y las emociones tóxicas en el segundo.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498727357"
+        "isbn-9788490705896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "23159fda25c6c14e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

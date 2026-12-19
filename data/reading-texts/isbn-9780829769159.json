@@ -1,43 +1,46 @@
 {
   "id": "isbn-9780829769159",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de religión y espiritualidad que buscan un texto en castellano sobre el Espíritu Santo, firmado por Cash Luna. Con 194 páginas en libro de bolsillo de Vida, ofrece una lectura de extensión media. No encaja con quien busque ficción o un ensayo ajeno a lo religioso.",
+      "texto": "El Espíritu Santo entendido como alguien y no como algo es la cuestión central de En honor al Espíritu Santo: ¡No es algo, es alguien!, de Cash Luna. La formulación del título sitúa la obra en la reflexión religiosa sobre su identidad personal, dentro de la literatura de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El único formato listado es tapa blanda, en la edición de libro de bolsillo de Vida. Con 194 páginas resulta fácil de transportar y subrayar. Es el formato que consta para este título.",
+      "texto": "En honor al Espíritu Santo: ¡No es algo, es alguien! se presenta como libro de bolsillo en tapa blanda, con 194 páginas. Vida publicó esta edición en castellano el 2019-01-22, con el ISBN 9780829769159. La presentación corresponde a la obra de Cash Luna dedicada al Espíritu Santo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de lo afín, 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas comparte el ámbito devocional cristiano, pero se estructura como devocional de 40 días con tarjetas, mientras que En honor al Espíritu Santo: ¡No es algo, es alguien! se centra en la figura del Espíritu Santo como alguien. Ambos están en religión y espiritualidad.",
+      "texto": "El Espíritu Santo: 11 (Biblioteca de Patrística), de Cirilo, Santo, Obispo de Jerusalén, comparte con En honor al Espíritu Santo: ¡No es algo, es alguien! el estudio de la misma figura religiosa. La obra de Cirilo pertenece a Biblioteca de Patrística y se identifica como el número 11, mientras que Cash Luna plantea desde el título una reflexión sobre el carácter personal del Espíritu Santo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9788497156943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4ac85da451636df",
-  "origen": "meta-web"
+  "fuente_hash": "cf3c5fcae77f2e01",
+  "origen": "copilot-web"
 }

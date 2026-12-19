@@ -1,42 +1,45 @@
 {
   "id": "isbn-9788402431899",
-  "familia": "infantil",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores infantiles y familiares de la historieta que quieran organizar el año 2027 con viñetas. No sirve para quien busque una novela continua ni una obra de consulta extensa.",
+      "texto": "13, Rue del Percebe protagoniza este calendario 2027 de Francisco Ibáñez. Bruguera lo publica en castellano con 24 páginas y fecha 2026-09-10. Su función de calendario lo separa de un álbum de historietas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 24 páginas en tapa blanda cumplen una función práctica de calendario y regalo ligero de temporada. Es el único formato disponible en la ficha, pensado para consulta cotidiana más que para lectura lineal.",
+      "texto": "Calendario 13, Rue del Percebe 2027 consta solo en tapa blanda, con 24 páginas de Bruguera. Su fecha editorial es 2026-09-10 y no hay Kindle ni audiolibro. Es un impreso breve pensado como calendario.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se empareja con Calendario Ibáñez 2027, de Francisco Ibáñez, por su utilidad anual, y con 7 Rebolling street (Súper Humor Mortadelo 48), de Francisco Ibáñez, por su raíz en el cómic. Frente a Calendario 13, Rue del Percebe 2027, de Francisco Ibáñez, el álbum recopilatorio se centra en la historieta continua sin función de almanaque.",
+      "texto": "Calendario Ibáñez 2027 comparte año 2027, autor Francisco Ibáñez y condición de calendario. Este otro se identifica por 13, Rue del Percebe en el título. La elección entre ambos pasa por ese nombre propio frente al apellido Ibáñez.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788402431608",
-        "isbn-9788402431790"
+        "isbn-9788402431608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e98cd0721a977f49",
-  "origen": "gemini-web"
+  "fuente_hash": "fd49cbbe96bfc99f",
+  "origen": "meta-web"
 }

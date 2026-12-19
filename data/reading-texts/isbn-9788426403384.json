@@ -1,29 +1,35 @@
 {
   "id": "isbn-9788426403384",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de Agustina Guerrero que quieren conocer el origen de su personaje en 128 páginas de viñetas, en una edición de 2016-12-01. Sirve como puerta de entrada breve a sus memorias dibujadas o como pieza para completar la serie si ya se conocen otros libros suyos. No encaja con quien busca una guía práctica, una novela sin dibujos o una historia pensada para público infantil.",
+      "texto": "Érase una vez la Volátil (La Volátil) presenta a la Volátil desde un comienzo de cuento en el título. Agustina Guerrero lo firma como cómic y humor, con 128 páginas en Lumen.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "fecha_publicacion",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Puede leerse en tapa blanda o en Kindle, con 128 páginas en papel. El papel favorece ver el dibujo a tamaño completo; Kindle ayuda a llevarlo en el móvil.",
+      "texto": "128 páginas en tapa blanda forman la salida de Lumen de Érase una vez la Volátil (La Volátil), en castellano y con ISBN 9788426403384. Kindle es la segunda opción registrada; no consta audiolibro para estas viñetas de Agustina Guerrero.",
       "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se pone junto a La Volátil Mamma Mia! (edición en español), de Agustina Guerrero, por compartir autora y personaje. Este mira al comienzo de esa figura, y el otro se centra en la maternidad.",
+      "texto": "La Volátil Mamma Mia! comparte la Volátil con Érase una vez la Volátil (La Volátil), de Agustina Guerrero. La diferencia está en el subtítulo visible: Mamma Mia! frente a Érase una vez la Volátil (La Volátil).",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -36,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e91ea722fc4d4463",
+  "fuente_hash": "efe2fe6f08d0fdf3",
   "origen": "meta-web"
 }

@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan fantasía con romance y aventuras y que aceptan empezar una serie, pues el título lo identifica como el libro 1 de Pasión Fae. No encaja con quien busca una novela cerrada, porque esta entrega abre la serie.",
+      "texto": "Jeneane O'Riley abre Pasión Fae con el libro 1, según el título, en 384 páginas de fantasía, romance y aventuras. Encaja con quien quiera empezar una serie con componente romántico y seguirla en entregas posteriores. Quien prefiera historias cerradas en un solo volumen o sin romance quedará fuera.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, una encuadernación que aguanta bien la relectura de sus 384 páginas. Es una opción más adecuada para leer en casa o regalar que para llevar como libro ligero de bolsillo.",
+      "texto": "¿Qué se siente?: Pasión Fae: libro 1 (Romantasy) tiene 384 páginas en tapa dura de Tubolsillo, un formato que se guarda bien como inicio de serie. Es el único formato disponible, menos práctico para leer en transporte por peso y rigidez. A cambio, el ejemplar aguanta mejor la relectura y el préstamo entre lectoras de la serie.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Dónde has estado?: Pasión fae: libro 3, de Jeneane O'Riley, pertenece a la misma serie que ¿Qué se siente?: Pasión Fae: libro 1 (Romantasy). La diferencia principal es el lugar que cada título ocupa en la secuencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419988997"
       ]
     }
   ],

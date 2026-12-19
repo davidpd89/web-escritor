@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de misterio con trasfondo familiar, como sugiere La hija de un buen hombre (ESPASA NARRATIVA). Sus 352 páginas dan espacio para seguir la trama sin prisas. No encaja con quien busque un manual sobre familia y crianza ni una historia infantil.",
+      "texto": "La hija de un buen hombre, de Mercedes de Vega, se sitúa entre el misterio y la narrativa contemporánea, con una dimensión familiar señalada por su clasificación editorial. Sus 352 páginas permiten identificarla como una novela de extensión intermedia. Encaja con quienes buscan ficción vinculada a conflictos familiares y elementos de misterio, pero no con quienes prefieren una lectura centrada exclusivamente en la aventura o la fantasía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 352 páginas. Ese formato permite leer la novela en casa o llevarla de viaje sin depender de una pantalla. Para este libro concreto, la decisión es entre comprarlo en papel o esperar a otro formato.",
+      "texto": "La hija de un buen hombre cuenta con una edición en tapa blanda de 352 páginas, publicada por Editorial Espasa. Es una opción física para leer en papel, transportarla o conservarla en una biblioteca personal. Su extensión permite valorar el tamaño de la lectura antes de comprarla, sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ce3d560393cb88e",
-  "origen": "meta-web"
+  "fuente_hash": "e7237b4072939707",
+  "origen": "copilot-web"
 }

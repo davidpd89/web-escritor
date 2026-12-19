@@ -1,41 +1,40 @@
 {
   "id": "isbn-9791399264562",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una visita a Tokyo o disfruta de los libros ilustrados sobre ciudades y cultura nipona. No encaja con quien busque una guía exhaustiva de horarios ni un relato de ficción.",
+      "texto": "Tokyo se recorre aquí a través de ilustraciones de Joana Blasi, desde barrios emblemáticos hasta otros menos conocidos. También incluye cinco destinos cercanos para visitar en un día, así que sirve tanto para preparar una estancia como para mirar la ciudad desde casa.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Colores de Tokyo propone una visión íntima de Tokyo a través de ilustraciones. Recorre barrios emblemáticos y menos conocidos, cinco destinos cercanos, gastronomía, arquitectura, ocio, arte y tradiciones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Arquitectura, ocio, arte, gastronomía y tradiciones se cruzan en el retrato de Tokyo. Una sección se dedica a su diversidad gastronómica y otra muestra el proceso de creación del libro, con las calles como hilo conductor.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 52 páginas hacen el libro fácil de llevar durante el viaje y de hojear por barrios o temas. Al ser el único formato disponible, funciona como cuaderno visual antes y durante la visita.",
+      "texto": "Sekai Editorial publica Colores de Tokyo: - en tapa blanda, con 52 páginas. Es el único formato recogido, y su brevedad concentra el recorrido ilustrado por los barrios y los cinco destinos cercanos.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Siempre París: Guía ilustrada de una ciudad infinita, de Marin Montagut, comparte la mirada ilustrada de una ciudad y su vida cotidiana. Colores de Tokyo se centra en Tokyo y añade destinos cercanos y el proceso de creación del libro.",
+      "texto": "Siempre París: Guía ilustrada de una ciudad infinita comparte la mirada ilustrada sobre una gran ciudad, pero cambia Tokyo por París. Frente a ese destino único, Joana Blasi añade cinco lugares cercanos y una sección gastronómica propia.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387761356"
@@ -44,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5cf175db4371e92",
+  "fuente_hash": "7141bb31aa04b9b4",
   "origen": "meta-web"
 }

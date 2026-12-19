@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos que quieran seguir a Thomas Mann y a su familia durante los primeros meses de exilio en 1933. No es una biografía completa de su vida: se concentra en un verano en Sanary-sur-Mer y en cómo cada hijo reacciona ante la ruptura.",
+      "texto": "Situado en el verano de 1933 en Sanary-sur-Mer, el relato de Florian Illies responde a quien busca una crónica coral del exilio intelectual alemán. Sigue a Thomas Mann, a su hermano Heinrich y a sus hijos a partir de diarios, cartas y documentos.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Florian Illies sigue a los Mann tras salir de Alemania en 1933, cuando el nazismo gana terreno y la vuelta a Múnich deja de ser segura. Con diarios, cartas y documentos, contrapone a Thomas, que aún espera regresar, con Heinrich y con los hijos, ocupados en sacar bienes, sostener una revista o proteger ahorros.",
-      "evidencias": [
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "La narración examina el desarraigo y las reacciones dispares ante el ascenso nazi, desde la esperanza de Thomas Mann de volver a Múnich hasta las gestiones de Erika, Klaus, Golo y Elisabeth. Se apoya en fuentes documentales y coincide con el 150 aniversario del nacimiento del escritor.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, una edición de 320 páginas manejable para leer de forma continuada o para regalar a quien sigue historia europea. Al no figurar Kindle entre los formatos disponibles, la lectura queda ligada al ejemplar físico.",
+      "texto": "Salamandra publica esta obra en tapa blanda con 320 páginas y fecha prevista del 11 de marzo de 2027. No figura en tapa dura ni en otras presentaciones dentro de los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, en acotar un periodo breve para mirar una vida conocida desde otro ángulo. Se diferencia de Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, porque aquí el centro es una familia en el exilio y no una trayectoria política española.",
+      "texto": "A diferencia de Recuerdos de un soldado: Las memorias del militar alemán que cambió la forma de hacer la guerra: 23 (Malentendido), centrado en la trayectoria bélica de Heinz Guderian, este título aborda la emigración familiar y cultural. Con Caja de alegria. Federico Garcia Lorca en la huerta de san Vicente 2026 coincide en el retrato de figuras literarias, pero se aleja del exilio de la familia Mann.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388032813",
-        "isbn-9788430628537"
+        "isbn-9791387799618",
+        "isbn-9791370331931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49d4608476a9d182",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

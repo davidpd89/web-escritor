@@ -1,51 +1,67 @@
 {
   "id": "isbn-9781021173638",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el estudio de los textos bíblicos desde la tradición católica. Su carácter de traducción anotada responde a una búsqueda distinta de la lectura de novelas o de los manuales de espiritualidad práctica.",
+      "texto": "Felipe Scio de San Miguel (Bishop) firma este volumen que el título identifica como el n.º 6 de la traducción anotada de la Vulgata. Interesa a quienes siguen la serie completa en español a lo largo de 566 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Legare Street Press corresponde al volumen 6 de la traducción bíblica de Felipe Scio de San Miguel (Bishop). Publicada en 2023, reúne 566 páginas en castellano y conserva el enfoque de interpretación católica anunciado en el título.",
+      "texto": "Legare Street Press publicó este Volume 6 el 2023-07-18 en castellano bajo el ISBN 9781021173638. Presenta 566 páginas en tapa blanda con la mención de autoría Felipe Scio de San Miguel (Bishop).",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Notas de Santos Padres y expositores católicos acompañan el texto bíblico en esta entrega vinculada a religión, espiritualidad e historia. Conserva el criterio exegético de la traducción de la Vulgata.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 566 páginas de texto bíblico anotado. Su presentación física permite realizar anotaciones personales, señalar pasajes y consultar fragmentos durante el estudio religioso.",
+      "texto": "Tapa blanda figura como única opción disponible para La Santa Biblia: Traducida Al Español De La Vulgata Latina Y Anotada Conforme Al Sentido De Los Santos Padres Y Espositores Católicos; Volume 6. Cuenta con 566 páginas en el sello Legare Street Press.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte traducción, orientación religiosa y autoría con La Santa Biblia: Traducida Al Español De La Vulgata Latina Y Anotada Conforme Al Sentido De Los Santos Padres Y Espositores Católicos, Volume 1... La diferencia entre ambos libros reside en el volumen de la obra bíblica al que corresponde cada edición.",
+      "texto": "La Santa Biblia: Traducida Al Español De La Vulgata Latina Y Anotada Conforme Al Sentido De Los Santos Padres Y Espositores Católicos, Volume 1..., de Felipe Scio de San Miguel (Bishop) abre la serie con el mismo criterio anotado. Frente a La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 3, de Felipe Scio De San Miguel, este tomo alcanza 566 páginas y cambia la forma del título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781021274700"
+        "isbn-9781021274700",
+        "isbn-9781021235541",
+        "isbn-9781021173331",
+        "isbn-9781021174758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b1039c51d7ef3ba",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4207af7b360581dc",
+  "origen": "gemini-web"
 }

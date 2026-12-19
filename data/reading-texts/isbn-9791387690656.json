@@ -1,45 +1,41 @@
 {
   "id": "isbn-9791387690656",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca tiempo libre para colorear y le interesa Magia oscura. Colorea: Fantasía gótica: 7 (COSY), de Varios autores, en fantasía. No encaja si busca novela extensa, pues consta de 96 páginas y la editorial la incluye en Ocio y aficiones.",
+      "texto": "Fantasía gótica para colorear define Magia oscura. Colorea: Fantasía gótica: 7 (COSY), de Varios autores. El título lo identifica como el n.º 7 dentro de COSY, con un planteamiento de tiempo libre centrado en colorear.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 96 páginas pensadas para usar con lápices sobre mesa. Es la edición de Nocturna Ediciones en castellano, sin versión Kindle ni audiolibro en los formatos disponibles.",
+      "texto": "96 páginas en tapa blanda componen la edición de Nocturna Ediciones en castellano. Es el único formato de Magia oscura. Colorea: Fantasía gótica: 7 (COSY) que consta entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, ambos son libros de Ocio y tiempo libre para hacer, pero Magia oscura. Colorea: Fantasía gótica: 7 (COSY) propone colorear fantasía gótica. Frente a Bloc de Crucigramas 12 (\"Desafío\"), coincide en tiempo libre en tapa blanda, aunque uno es pasatiempo de letras y el otro de color.",
+      "texto": "Bloc de Crucigramas 12 (\"Desafío\") comparte el uso como pasatiempo en papel, pero cambia colorear fantasía gótica por resolver crucigramas. Bloc de Crucigramas 20 mantiene esa diferencia frente a las láminas de Magia oscura.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788498748208",
-        "isbn-9789493361850"
+        "isbn-9789493361850",
+        "isbn-9789493361928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34cdb7b0a2a0c90f",
+  "fuente_hash": "cf1c6860caf088d5",
   "origen": "meta-web"
 }

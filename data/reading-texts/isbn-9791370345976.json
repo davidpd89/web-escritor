@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este título funciona para bebés y niños pequeños a los que les llaman la atención los coches de rally. Quien necesite capítulos o lecturas autónomas no lo encontrará aquí, porque Susaeta - Rally (Preparados, listos, ¡ya!) es un libro de cartón de 10 páginas incluido en infantil.",
+      "texto": "Rally, con Preparados, listos, ¡ya!, es la carrera infantil que propone Susaeta Ediciones. Tiene 10 páginas en libro de cartón.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "sinopsis_editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega abriendo y cerrando el libro de cartón de Susaeta Ediciones, señalando cada vehículo. Susaeta - Rally (Preparados, listos, ¡ya!) está pensado para sesiones muy breves de 10 páginas, con apoyo de un adulto que nombre lo que aparece.",
+      "texto": "Arrancar el rally tras el Preparados, listos, ¡ya! ordena las 10 páginas de cartón. Cada página hace avanzar esa carrera nombrada en el título.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Fórmula 1 (Preparados, listos, ¡ya!) comparte serie y cuenta atrás, pero sitúa la salida en Fórmula 1. Cinco traviesos tiburones propone pescar tiburones con caña magnética y encajarlos en un puzle. Frente a ambos, aquí la carrera nombrada es el rally.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370345983",
+        "isbn-9791370344276"
       ]
     },
     {
@@ -31,23 +41,12 @@
         "formato_edicion",
         "numero_paginas"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "A rodar coincide en la temática de ruedas y movimiento, con la pista de accionar interruptores, mientras Susaeta - Rally (Preparados, listos, ¡ya!) se mantiene en la serie de rally de Susaeta Ediciones. Animales (Bebé feliz) es también de Susaeta Ediciones para primera infancia, pero cambia los motores por animales.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370344283",
-        "isbn-9791370341589",
-        "isbn-9791370343064"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "97a0327dd9f94e22",
   "origen": "meta-web"

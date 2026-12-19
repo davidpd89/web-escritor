@@ -1,42 +1,43 @@
 {
   "id": "isbn-9781021293022",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer las epístolas de Santiago, San Pedro, San Juan y San Judas Tadeo en castellano. Quien busque una novela o un estudio histórico general no encontrará aquí ese enfoque.",
+      "texto": "Quienes buscan textos bíblicos de tradición cristiana hallan en Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo una compilación atribuida a Anónimo. Su extensión de 132 páginas permite una lectura seguida o por cartas apostólicas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe la tapa blanda de Legare Street Press, publicada el 2023-07-18, con 132 páginas en castellano. Esa extensión permite leer las cuatro epístolas en varias sesiones sin que el libro resulte pesado. La tapa blanda también facilita marcar el punto de lectura entre una carta y la siguiente.",
+      "texto": "Legare Street Press publica este volumen de 132 páginas únicamente en tapa blanda, con fecha de 2023-07-18. Es la edición en castellano de referencia dentro del catálogo para quien necesita el texto impreso en un solo tomo.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El libro de Enoc, de Anónimo, Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo reúne textos epistolares. El libro de Enoc presenta otro texto religioso, mientras este título recoge cartas atribuidas a Santiago, San Pedro, San Juan y San Judas Tadeo.",
+      "texto": "Frente a Curso Superior De Religion, de Anónimo, este título centra la atención en las cartas católicas en lugar de un recorrido doctrinal amplio. Con La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 1, de Anónimo comparte la autoría anónima y el fondo escriturístico, pero sin el aparato anotado de un volumen bíblico mayor.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786078688999"
+        "isbn-9781021250063",
+        "isbn-9781021174758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "006605d955d6124c",
-  "origen": "meta-web"
+  "fuente_hash": "9a218d356dbf8bbb",
+  "origen": "gemini-web"
 }

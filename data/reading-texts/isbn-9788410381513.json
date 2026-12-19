@@ -4,35 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía de Brandon Sanderson que quieren empezar una trilogía, pues el título lo identifica como el n.º 1. Sus 680 páginas no encajan con quien busque una lectura breve.",
+      "texto": "Sirve como puerta de entrada a la fantasía y las aventuras de Brandon Sanderson para quienes quieran empezar una trilogía desde el primer volumen. No encaja con quien busque un relato autoconclusivo ni con quienes rechacen las novelas de 680 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo presenta esta edición en tapa dura, sin alternativa digital en esta ficha. Las 680 páginas de Brandon Sanderson quedan protegidas para releer, prestar y guardar como inicio de trilogía en la estantería. A cambio, es un tomo pesado para llevar a diario y menos cómodo para leer tumbado.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con El Héroe de las Eras (Trilogía Original Mistborn: edición ilustrada 3) (Nova), de la misma trilogía y del mismo Brandon Sanderson. El Hombre Iluminado: Una novela del Cosmere (Nova) también es de Brandon Sanderson, pero se anuncia como novela del Cosmere.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura es el único formato contemplado para esta edición de 680 páginas. Aporta mayor firmeza en biblioteca y encaja mejor como pieza de colección o regalo que una edición de bolsillo.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El Héroe de las Eras (Trilogía Original Mistborn: edición ilustrada 3), el título lo identifica como el n.º 1 de la trilogía original de Brandon Sanderson y no como su cierre. Comparte autor con El camino de los reyes (El Archivo de las Tormentas 1), si bien pertenece a otra serie.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419260123",
         "isbn-9788418037290"
       ]
     }
@@ -40,5 +37,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "28b1f2c983d93f38",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

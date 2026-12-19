@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa de José María Eça de Queirós en una extensión media, 380 páginas, sin llegar a las casi quinientas de otras ediciones del autor en el catálogo. El título sitúa el conflicto en la calle de las Flores, así que conviene a quien le atrae una tragedia ligada a un lugar concreto. No encaja con quien espera no ficción, una lectura de una tarde o un texto contemporáneo escrito hoy.",
+      "texto": "La tragedia de la calle de las Flores es una obra narrativa de José María Eça de Queirós incluida entre los clásicos por su editorial. Su título sitúa el foco en una tragedia vinculada a una calle concreta, mientras que su clasificación la relaciona con la narrativa contemporánea.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda de Gadir Editorial, con 380 páginas en un volumen que se puede llevar en una bolsa y leer en papel durante varios días. Permite subrayar, poner marcas y prestar el ejemplar sin depender de una cuenta digital. No es la opción para quien solo lee en móvil o necesita ampliar el tamaño de letra.",
+      "texto": "Gadir Editorial ofrece La tragedia de la calle de las Flores en tapa blanda, con 380 páginas en castellano. La edición está fechada el 27 de febrero de 2018 y presenta la obra de José María Eça de Queirós dentro del ámbito de los clásicos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El crimen del Padre Amaro, también de José María Eça de Queirós, por compartir autoría. Se diferencia de 25 últimos veranos (Memorias), de Stephan Schäfer, porque aquel se presenta como memorias y este como novela.",
+      "texto": "El crimen del Padre Amaro comparte autor y pertenencia a la narrativa clásica con La tragedia de la calle de las Flores. Ambos títulos anuncian conflictos graves, pero el primero identifica un crimen relacionado con el Padre Amaro y el segundo sitúa una tragedia en la calle de las Flores. La comparación permite distinguir sus respectivos puntos de partida sin anticipar el desarrollo de las historias.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491053200",
-        "isbn-9791388136023"
+        "isbn-9788491053200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a98c27e3903ca28",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

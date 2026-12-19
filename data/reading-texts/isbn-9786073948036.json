@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela romántica interesados en continuar Pecados, pues el título lo identifica como el n.º 2. Sus 464 páginas se ajustan menos a quienes prefieren romances breves o buscan iniciar una colección desde su primera entrega.",
+      "texto": "Adecuada para seguidores de la narrativa romántica que busquen una novela de extensión media, con 464 páginas en castellano, que el título lo identifica como el n.º 2 de Pecados. No responde al perfil de quien busca no ficción, misterio policial o poesía.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 464 páginas forman un volumen de lectura prolongada con cubiertas flexibles. El formato permite incorporar el ejemplar a una colección física de Pecados y conservarlo para futuras relecturas.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "titulo"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 464 páginas en tapa blanda componen un ejemplar ligero y fácil de manejar en trayectos diarios o en lecturas prolongadas en sofá. Al estar editada en un único formato físico, constituye la vía directa para conservarla en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es Rey de la codicia (Serie Pecados, 3): Edición limitada a precio especial (Colección Especial), también de Ana Huang. Ambos pertenecen a Pecados, pero ocupan posiciones diferentes: el título de esta edición la identifica como el n.º 2, mientras que el otro corresponde a la tercera entrega.",
+      "texto": "Pertenece a la misma serie de Ana Huang que Pecados 3. Rey de la codicia. Edición especial: Edición especial con cantos tintados (Ficción) y Rey de la Gula / King of Gluttony (Pecados 6). Frente a esas entregas posteriores, Rey de la Soberbia / King of Pride (Pecados 2) ocupa el segundo lugar de la colección y ofrece 464 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408328599"
+        "isbn-9788408299707",
+        "isbn-9788408328599",
+        "isbn-9786073947008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "92aec109ed0a54a0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

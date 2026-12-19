@@ -1,45 +1,49 @@
 {
   "id": "isbn-9788410247611",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona libros de arte y diseño sobre cine y quiere el repaso a Regreso al futuro por su 40 aniversario; son 176 páginas en castellano. Quien no siga la saga o busque novela o ensayo histórico no encontrará aquí esa lectura.",
+      "texto": "40 aniversario de Regreso al futuro es el motivo del volumen de Jaime V. Echague, Jesús Antonio López y Jose Luis Ordóñez. Quien coleccione libros de cine de Coleccion aniversarios tiene aquí esa entrega.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Regreso al futuro. El libro del 40 aniversario (Coleccion aniversarios) se presenta como libro conmemorativo. Su enfoque queda definido por ese aniversario y por la colección Coleccion aniversarios.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura de Notorious Ediciones S.l, formato que para 176 páginas protege ilustraciones y aguanta el uso en mesa. El cartoné funciona bien para regalo y para conservarlo a la vista.",
+      "texto": "176 páginas en tapa dura publica Notorious Ediciones para Regreso al futuro. El libro del 40 aniversario (Coleccion aniversarios), con fecha 2026-12-07. Jaime V. Echague, Jesús Antonio López y Jose Luis Ordóñez firman la edición en castellano. No consta tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con 100 historias breves sobre diseño, de Cristóbal Páez, comparte la inclusión en arte y diseño, pero Regreso al futuro. El libro del 40 aniversario se centra en una sola franquicia cinematográfica y no en casos variados. Frente a 100 fotografías que remueven la conciencia, de Varios autores, ambos son libros visuales de 176 y más páginas, aunque uno es cine de aniversario y el otro fotografía documental.",
+      "texto": "Metropolis. El libro del centenario (Coleccion aniversarios), de Quim Casas, Antonio José Navarro y Joaquín Vallet, comparte colección conmemorativa. Regreso al futuro. El libro del 40 aniversario (Coleccion aniversarios) celebra 40 años frente al centenario de Metropolis.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9788410247598"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0996d7606c228e7",
+  "fuente_hash": "f5edaf7bcead5081",
   "origen": "meta-web"
 }

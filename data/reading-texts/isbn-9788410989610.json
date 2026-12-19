@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer El rey Lear (Clásicos de la literatura), de William Shakespeare, en una edición de 208 páginas. No encaja con quien busca narrativa contemporánea o una lectura infantil, porque es teatro clásico.",
+      "texto": "El rey Lear (Clásicos de la literatura), de William Shakespeare, llega en 208 páginas de RBA Libros. Quien busca esa tragedia teatral en castellano tiene aquí una edición identificada como clásico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El rey Lear (Clásicos de la literatura), de William Shakespeare, se ofrece en tapa dura de RBA Libros. Con 208 páginas, esa cubierta rígida protege mejor las esquinas en relecturas, préstamos y estantería. Es la opción a valorar si se busca un ejemplar para conservar o regalar, más que el más ligero para llevar a diario.",
+      "texto": "RBA Libros lo ofrece en tapa dura con 208 páginas y también en tapa blanda. La elección impresa es entre esas dos encuadernaciones, sin Kindle citado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Coriolano (Clásica), también de William Shakespeare, por la autoría compartida. Se diferencia por la obra y la presentación: aquí es El rey Lear (Clásicos de la literatura) y allí es Coriolano (Clásica).",
+      "texto": "Macbeth (Clásicos de la literatura), de William Shakespeare, comparte colección y autor con El rey Lear (Clásicos de la literatura). Cambia el protagonista que nombra el título: Macbeth allí, el rey Lear aquí.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408299820"
+        "isbn-9788410989634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fac279382cde13b6",
+  "fuente_hash": "1fe87b7b61f5bf0a",
   "origen": "meta-web"
 }

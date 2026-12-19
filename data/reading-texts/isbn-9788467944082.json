@@ -4,35 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic europeo que buscan misterio y thriller en formato breve; son 88 páginas de Runberg, Miville-Deschenes. No es una novela de texto ni un infantil ilustrado, aunque tenga tapa dura.",
+      "texto": "Runberg y Miville-Deschenes firman Zaroff (COMIC EUROPEO), un cómic europeo de 88 páginas. Quien lee novela gráfica en ese formato tiene aquí una obra breve y cerrada en un volumen.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura en los formatos disponibles, con 88 páginas que realzan el dibujo y aguantan la relectura. La edición de Norma Editorial en castellano mantiene el álbum europeo en un tomo compacto fácil de regalar y de poner en estantería.",
+      "texto": "Norma Editorial lo edita en tapa dura con 88 páginas. No consta edición en tapa blanda ni en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se deja comparar con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) y con American Caper nº 01: 1 (Thriller). El primero comparte sello de cómic europeo histórico en álbum; el segundo comparte etiqueta de thriller pero con autoría de Dan Houser y tono criminal contemporáneo.",
+      "texto": "Madriguera (COMIC EUROPEO), de Zidrou y Oriol, comparte editorial, Norma Editorial, y la etiqueta de cómic europeo. Zaroff cambia de autores, Runberg y Miville-Deschenes, y de protagonista según el título.",
       "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "editorial",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467981971",
-        "isbn-9788491738107"
+        "isbn-9788467944068"
       ]
     }
   ],

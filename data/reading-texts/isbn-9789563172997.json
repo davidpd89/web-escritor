@@ -4,36 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Últimos poemas, de Vicente Huidobro, y quiere poesía en volumen breve. Con 86 páginas, se lee en pocas sentadas y pide gusto por el poema suelto; no encaja con quien busque novela o desarrollo narrativo extenso.",
+      "texto": "Vicente Huidobro firma Últimos poemas, un título que sitúa los textos al final de su producción poética. Quien lee poesía en volúmenes breves tiene 86 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Últimos poemas circula en Tapa blanda y en Kindle. La Tapa blanda de Mago Editores, con 86 páginas, funciona para anotar y regalar. En Kindle se lleva entero en el móvil y permite buscar versos.",
+      "texto": "Mago Editores ofrece tapa blanda y Kindle para Últimos poemas. La impresa suma 86 páginas, frente a la lectura digital del mismo título.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 100 poemas para matar el tiempo, de Manuel Vivanco, este Últimos poemas, de Vicente Huidobro, comparte poesía como género pero con autor y 86 páginas propias. Frente a (B)andadas, de David Rejas Plazas, aquel es otra propuesta poética del catálogo y este mantiene firma y título propios.",
+      "texto": "Poemas de juventud (1943-1946): 336 (Marginales), de Ida Vitale, remite a una etapa juvenil fechada, al contrario que Últimos poemas. Poemas de amor para Álvaro, de Gilda Espinoza Valenzuela, anuncia un destinatario y un tema amoroso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9789560115768",
+        "isbn-9788411077996"
       ]
     }
   ],

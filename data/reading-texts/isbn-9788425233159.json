@@ -1,42 +1,42 @@
 {
   "id": "isbn-9788425233159",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en la obra de Enzo Mari, con un título que une proyecto y pasión. Con 192 páginas se lee en varias sesiones y se puede consultar por partes. No encaja con quien busca una novela, un catálogo solo de imágenes o un manual paso a paso.",
+      "texto": "Enzo Mari reúne proyecto y pasión en un libro de arte y diseño de 192 páginas. Quien sigue su trabajo como diseñador tiene aquí un texto firmado por él, no un catálogo de otro autor.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, cómoda para leer en mesa, subrayar y llevar a clase o al estudio. Sus 192 páginas se manejan bien sin el peso de un tomo grande de arte. No hay opción digital indicada para consultarlo en pantalla.",
+      "texto": "192 páginas en tapa blanda forman la edición de Editorial Gustavo Gili, S.l. Es el único formato citado.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 100 historias breves sobre diseño porque ambos tratan el diseño y permiten acercarse al tema sin un tratado extenso. Se diferencia porque este título une proyecto y pasión y lleva la firma de Enzo Mari en 192 páginas. El afín anuncia historias breves; este se presenta desde un autor concreto.",
+      "texto": "Arquitectura y turismo: Percepción, representación y lugar (Gg Mixta (gustavo Gili)) comparte el ámbito de diseño y representación, pero su título lo orienta a arquitectura y turismo. Proyecto y pasión (SIN COLECCION) se centra en el proyecto según Enzo Mari.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419555601"
+        "isbn-9788425221057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e80d32f23184e329",
+  "fuente_hash": "0c2a76b9dd7f7492",
   "origen": "meta-web"
 }

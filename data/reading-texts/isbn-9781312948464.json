@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano de Magali Solorza y busca un libro corto de 161 páginas. No encaja con quien espera novela o relato largo, porque la editorial lo incluye en poesía.",
+      "texto": "Magali Solorza firma El clamor de mi alma, un libro de 161 páginas incluido en poesía. El alma y su clamor son la imagen central que anuncia el título. Lulu.com lo publicó el 2015-02-25 en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Lulu.com, con 161 páginas en castellano, publicado el 25 de febrero de 2015 como El clamor de mi alma de Magali Solorza. La blanda deja abrirlo plano para recitar, subrayar versos y marcar estrofas, y su peso ligero lo hace cómodo en bolso para lecturas breves entre trayectos.",
+      "texto": "Lulu.com publica 161 páginas en tapa blanda, con fecha 2015-02-25 y en castellano. Tapa blanda es el único formato que consta para El clamor de mi alma, de Magali Solorza. Es una edición impresa de poesía sin otros formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "fecha_publicacion",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a 100 poemas para matar el tiempo comparte el género poético en castellano con autoría distinta. Frente a 12 sones para 12 poetas mantiene la poesía como eje, pero cambia de voz única a propuesta colectiva.",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, cambia el clamor del alma por la imagen de ir a la deriva. Anarquía Depurada, de Ronnie Lee Ayala Calderón, anuncia otro tono desde el título, distinto al de El clamor de mi alma.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741",
-        "isbn-9791387753689"
+        "isbn-9791387753757",
+        "isbn-9781387608928"
       ]
     }
   ],

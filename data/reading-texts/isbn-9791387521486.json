@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y en la figura del Rey Arturo, tratados por Charles Williams en 184 páginas. No encaja con quien busque una novela artúrica, porque La figura del Rey Arturo (VOCES) se sitúa en historia.",
+      "texto": "La figura del Rey Arturo (VOCES), de Charles Williams, se orienta a lectores adultos interesados en textos de ensayo relacionados con la historia y la figura del Rey Arturo. Sus 184 páginas ofrecen una extensión relativamente breve dentro de la no ficción. No corresponde a quien busca específicamente una novela de aventuras o un thriller.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas hacen de La figura del Rey Arturo (VOCES) un volumen manejable para leerlo en casa o fuera de ella. Es el único formato disponible entre los recogidos para este libro de Charles Williams.",
+      "texto": "Las 184 páginas de La figura del Rey Arturo (VOCES) se presentan en tapa blanda, en castellano y bajo el sello Abada Editores. El formato permite una lectura en papel sin el volumen de una obra de mayor extensión. También ofrece un ejemplar físico para consultar y conservar entre otras lecturas de ensayo.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma total, de Charles Williams, es la comparación más directa por autoría con La figura del Rey Arturo (VOCES). Ambos títulos llevan la firma de Charles Williams, pero responden a intereses diferentes: Calma total se encuadra en el misterio y el thriller, mientras La figura del Rey Arturo (VOCES) pertenece al ensayo y se relaciona con la historia. La elección depende de si se busca ficción de intriga o no ficción histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399109115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1353f98df7027753",
-  "origen": "meta-web"
+  "fuente_hash": "48830a86dfc4bd80",
+  "origen": "copilot-web"
 }

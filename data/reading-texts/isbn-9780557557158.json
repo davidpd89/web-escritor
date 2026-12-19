@@ -1,45 +1,43 @@
 {
   "id": "isbn-9780557557158",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad sobre el Dilogún de la Santería Cubana de la mano de Ernesto Valdés Jane. No encaja con quien quiere una obra extensa, porque consta de 46 páginas en formato breve.",
+      "texto": "La Santería Cubana y su Dilogún dan nombre a El Dilogún de la Santería Cubana. Libreta de Santería Anónima., de Ernesto Valdés Jane. La segunda parte del título lo presenta como libreta anónima.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 46 páginas se leen de una sentada y se guardan como libreta de consulta. Es el único formato para esta edición de Lulu.com.",
+      "texto": "46 páginas forman El Dilogún de la Santería Cubana. Libreta de Santería Anónima. en tapa blanda de Lulu.com, de Ernesto Valdés Jane. No constan Kindle ni audiolibro para esta edición del 22 de julio de 2010. Su ISBN 9780557557158 y sus 46 páginas lo identifican como un impreso breve frente a un tomo extenso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Caminos de Ifá. Odi y Omolúos, de Ernesto Valdés Jane, ambos en religión y espiritualidad. Frente a Caminos de Ifá. Ogunda y Omolúos, de Ernesto Valdés Jane, esta libreta anónima de 46 páginas se centra en El Dilogún de la Santería Cubana.",
+      "texto": "Caminos de Ifá. Odi y Omolúos, de Ernesto Valdés Jane, se ordena por Odi frente al Dilogún de este título. Ceremonia, Ritos y Ofrendas a las Posiciones nombra ritos y ofrendas, no una libreta.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781105074141",
-        "isbn-9781105074202"
+        "isbn-9781105021688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b7532881eff9419",
+  "fuente_hash": "1b585145061789cc",
   "origen": "meta-web"
 }

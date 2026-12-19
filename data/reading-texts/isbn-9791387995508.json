@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a la historia del cómic, el cine y la evolución de los héroes de ficción. Su interés reside en el estudio de un personaje y su trayectoria cultural, frente a la lectura de historietas centradas en nuevas aventuras.",
+      "texto": "The Phantom, creado por Lee Falk, vertebra el recorrido de Francisco Saez de Adana por los orígenes, aventuras y salto al cine del personaje. Resulta adecuado para lectores interesados en la trayectoria histórica de este héroe en historieta y pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Reconstruye la trayectoria cultural de The Phantom, personaje creado por Lee Falk. El estudio conecta sus comienzos en la prensa estadounidense con su evolución dentro de la historieta y su presencia cinematográfica, atendiendo a las transformaciones experimentadas durante su historia.",
+      "texto": "El tránsito de las viñetas a la pantalla y las transformaciones del personaje centran El hombre enmascarado. La historia de el fantasma que camina. Con 230 páginas, el ensayo repasa el anillo de la calavera y el legado de la serie.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 230 páginas dedicadas a la historia del personaje. La rigidez de las cubiertas favorece su conservación como volumen de colección y permite mantenerlo junto a otras obras sobre historieta y cine.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con 1927: La revolución de la cultura (Historia), de José-Carlos Mainer, el interés por la historia cultural. Frente al marco cultural delimitado por el título de esta última obra, El hombre enmascarado. La historia de el fantasma que camina estudia la evolución de un personaje concreto a través de la historieta y el cine.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura es la edición disponible de El hombre enmascarado. La historia de el fantasma que camina, editada por Diabolo Ediciones. Cuenta con 230 páginas en castellano y fecha de publicación del 2026-11-27.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calavera: Una historia cultural del símbolo eterno conecta con un elemento del imaginario del libro, pero examina el símbolo en general en lugar de la biografía editorial de The Phantom. Del ultramarinos al hipermercado: Un recorrido por los sabores, recuerdos y costumbres de toda una generación (Imago Mundi) comparte el tono de recorrido cultural, sin centrarse en la historieta y el cine.",
+      "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430631100"
+        "isbn-9788434441187",
+        "isbn-9788423364015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7858990fb6a12f72",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

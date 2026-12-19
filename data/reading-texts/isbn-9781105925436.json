@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía en español que quieran 142 páginas sobre frontera, amor y otras pasiones firmadas por Javier Armendáriz. No encaja con quien busque novela o manual, porque su propuesta es lírica y breve.",
+      "texto": "Juárez y El Paso Texas delimitan el espacio geográfico de Poesía de la frontera: Juárez, El Paso Texas, amor y otras pasiones, de Javier Armendáriz. El libro se presenta como poesía y anuncia el amor y otras pasiones entre sus asuntos. Sus 142 páginas corresponden a una obra centrada, desde el título, en la frontera y los sentimientos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 142 páginas, resulta cómoda para leer en voz alta y marcar poemas. Al ser la única edición, sirve tanto para biblioteca personal como para lectura pausada en casa.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte territorio fronterizo con Una mirada multiagente a la educación en Ciudad Juárez,, de Nemesio Castillo, Javier Armendáriz, Alberto Ochoa, donde Armendáriz participa en coautoría frente a la autoría individual de Poesía de la frontera: Juárez, El Paso Texas, amor y otras pasiones. Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en género poético pero cambia el enfoque temático hacia Juárez y El Paso.",
+      "modulo": "que_formato_elegir",
+      "texto": "Las 142 páginas de Poesía de la frontera: Juárez, El Paso Texas, amor y otras pasiones están editadas en tapa blanda. Lulu.com publica el volumen de Javier Armendáriz en castellano. La edición se identifica con el ISBN 9781105925436.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poesía de la frontera: Juárez, El Paso Texas, amor y otras pasiones comparte la referencia territorial con Una mirada multiagente a la educación en Ciudad Juárez,, de Nemesio Castillo, Javier Armendáriz y Alberto Ochoa. La diferencia está en el enfoque anunciado: poesía sobre la frontera y las pasiones en el primero, educación en Ciudad Juárez en el segundo. Amor y filosofía, de Gerardo Mora Pérez, ofrece otra comparación temática por la presencia del amor en ambos títulos, aunque el segundo incorpora expresamente la filosofía.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781105157288",
-        "isbn-9789560116741"
+        "isbn-9781387112449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f54595fc9defcd3d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

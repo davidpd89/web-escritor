@@ -1,53 +1,59 @@
 {
   "id": "isbn-9798400515996",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinada a lectores interesados en la lectura bíblica en castellano que prefieren caracteres de gran tamaño. Por su extensión y encuadernación, encaja mejor con quienes realizan consultas frecuentes en casa que con quienes buscan un ejemplar compacto para llevar habitualmente consigo.",
+      "texto": "La letra gigante es una característica central de Biblia Letra Gigante Ntv Con Filament, León (Tapa Dura, Letra Roja). La edición de Nueva Traducción Viviente incorpora además la identificación Ntv, Filament y letra roja en su título. Su extensión de 2016 páginas corresponde a un volumen bíblico publicado por Tyndale House Publishers.",
       "evidencias": [
         "titulo",
-        "idioma",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por combinar letra gigante, letra roja y encuadernación en tapa dura, además de incorporar la denominación Filament. Publicada por Tyndale House Publishers, reúne 2016 páginas en castellano y pertenece a Nueva Traducción Viviente.",
+      "texto": "Filament, León y Letra Roja identifican características concretas de Biblia Letra Gigante Ntv Con Filament, León (Tapa Dura, Letra Roja). Tyndale House Publishers publica esta versión de Nueva Traducción Viviente en castellano, con 2016 páginas y encuadernación de tapa dura. El ISBN 9798400515996 distingue esta publicación de otras ediciones bíblicas.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
+        "autores",
         "idioma",
-        "formato_edicion"
+        "numero_paginas",
+        "edicion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida que protege un volumen de 2016 páginas durante las consultas repetidas. La extensión y el tamaño de letra favorecen su uso como ejemplar de sobremesa, especialmente cuando se prioriza la comodidad visual frente a la facilidad de transporte.",
+      "texto": "Las 2016 páginas de Biblia Letra Gigante Ntv Con Filament, León (Tapa Dura, Letra Roja) se presentan en tapa dura. La edición de Tyndale House Publishers está publicada en castellano y utiliza la denominación Letra Gigante Ntv. El volumen reúne esa extensión y esas características editoriales bajo una única presentación impresa.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito de la lectura religiosa con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte. La diferencia reside en el propósito de cada volumen: esta edición contiene el texto bíblico, mientras que el otro organiza la práctica devocional en jornadas e incorpora tarjetas.",
+      "texto": "Biblia RVR 1960 letra grande, manual, tapa dura Cantar de Cantares flores rosada s / Spanish Bible RVR 1960 Handy Size Large Print HC Song of Solomon Pink Flowe comparte con Biblia Letra Gigante Ntv Con Filament, León (Tapa Dura, Letra Roja) la letra grande y la encuadernación en tapa dura. La diferencia principal está en la traducción identificada: RVR 1960 en la primera y Ntv en la segunda. La Biblia Latinoamérica Español & English - Letra grande: [edición cartoné] añade otra distinción, pues su título identifica una presentación en español e inglés.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "edicion",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9781644737729",
+        "isbn-9788410632646"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "310a66f1228b96e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5dcb7744db4bc121",
+  "origen": "copilot-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ronia.: La hija del bandolero (INFANTIL JUVENIL), de Astrid Lindgren, encaja con lectores infantiles que buscan aventuras y un toque de fantasía. Sus 244 páginas piden más constancia que los álbumes cortos de la misma autora. No es la opción para quien quiera una historia breve de una sola tarde.",
+      "texto": "Ronia, hija de un bandolero, protagoniza una historia infantil de fantasía y aventuras de Astrid Lindgren. Ronia.: La hija del bandolero (INFANTIL JUVENIL) tiene 244 páginas y sitúa la identidad familiar de su protagonista en el centro del título. Su extensión corresponde a una lectura más larga que los volúmenes infantiles breves.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura sostiene bien una lectura de 244 páginas repartida en varios días. Es un formato cómodo para leer en casa y para conservar tras terminar el libro. No hay otro formato en esta ficha.",
+      "texto": "Ronia.: La hija del bandolero (INFANTIL JUVENIL) puede elegirse en tapa dura o audiolibro. La edición impresa de Editorial Kókinos tiene 244 páginas en castellano y se publicó el 2022-11-09. El audiolibro ofrece la alternativa sonora de esta historia de Astrid Lindgren, mientras que la edición en papel corresponde al volumen identificado con el ISBN 9788417742744.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pippi Calzaslargas, de Astrid Lindgren, comparte autora y espíritu de aventuras con Ronia.: La hija del bandolero (INFANTIL JUVENIL), de Astrid Lindgren. Pippi se mueve en un mundo de humor, Ronia en uno de fantasía y bandoleros. Quien termine con Ronia puede probar con Pippi en los mares del sur (PIPPI CALZASLARGAS), de Astrid Lindgren, que vuelve a las aventuras de Pippi.",
+      "texto": "Pippi en los mares del sur (PIPPI CALZASLARGAS) comparte con Ronia.: La hija del bandolero (INFANTIL JUVENIL) la autoría de Astrid Lindgren y el interés por las aventuras infantiles. El título de Pippi sitúa su historia en los mares del sur, mientras que el de Ronia destaca su condición de hija de un bandolero. Son protagonistas y puntos de partida narrativos diferentes dentro de la obra de la misma autora.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788417742096",
@@ -37,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb8137c82cd7a1ce",
-  "origen": "meta-web"
+  "fuente_hash": "831fe5f45986126b",
+  "origen": "copilot-web"
 }

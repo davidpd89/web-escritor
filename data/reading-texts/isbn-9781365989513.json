@@ -1,41 +1,48 @@
 {
   "id": "isbn-9781365989513",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un texto breve de religión y espiritualidad firmado por Jose Luna. Camino a la libertad, con 88 páginas, encaja con lectores que quieren una lectura concentrada en tapa blanda; quien busque novela, ensayo académico o desarrollo argumental extenso no encaja.",
+      "texto": "Jose Luna plantea Camino a la libertad como recorrido hacia la libertad en clave espiritual. Sus 88 páginas, publicadas por Lulu.com en 2017, lo dejan como lectura corta dentro de ese ámbito.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 88 páginas que se leen en una tarde. Es un volumen ligero de Lulu.com, fácil de subrayar y de llevar, pensado para lectura pausada más que para consulta digital.",
+      "texto": "Jose Luna firma Camino a la libertad en la presentación Tapa blanda · Lulu.com, fechada el 24 de mayo de 2017. El código 9781365989513 remite a 88 páginas en castellano. No aparece una segunda encuadernación ni una versión digital para ese mismo título.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "edicion",
+        "fecha_publicacion",
+        "isbn13",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, que se centra en la evangelización y sus obstáculos, Camino a la libertad comparte el área de religión y espiritualidad pero con otro autor y enfoque. El primero apunta a doctrina y estrategia pastoral, el segundo se presenta como camino personal en formato corto.",
+      "texto": "Camino de la cruz comparte con Camino a la libertad la imagen del camino en el título. La diferencia está en el destino nombrado: la cruz en un caso y la libertad en el libro de Jose Luna.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798988975045"
+        "isbn-9781326255633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e79e829513744979",
+  "fuente_hash": "9352a2f6be5098fd",
   "origen": "meta-web"
 }

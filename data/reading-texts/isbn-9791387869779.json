@@ -1,41 +1,42 @@
 {
   "id": "isbn-9791387869779",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere jugar con su madre mediante 80 desafíos para compartir, tal como anuncia el título. No encaja si se busca una historia para leer de principio a fin, porque su planteamiento es de retos.",
+      "texto": "80 desafíos para jugar con tu madre estructuran El reto madre, dentro de Voces de hoy. Temas de Hoy lo presenta como un libro de juego compartido entre madre e hijo o hija, según anuncia el subtítulo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa blanda, con 192 páginas de Temas de Hoy para repartir los 80 desafíos que anuncia el título. Al ser un libro para jugar con tu madre, el papel facilita abrirlo sobre la mesa, escribir en él y pasarlo entre las dos personas sin depender de una pantalla. No hay Kindle ni audiolibro listados para hacer los retos a distancia.",
+      "texto": "192 páginas en tapa blanda reúnen los 80 desafíos de El reto madre en Temas de Hoy. La edición en castellano, fechada en 2026-04-08, no suma Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Atrápame si puedes (Libro interactivo), de Varios autores, en que ambos piden participación de quien lee. Se diferencia de Bloc de Crucigramas 20, de Varios autores, porque aquí los 80 desafíos están dirigidos a jugar con tu madre.",
+      "texto": "Bloc de Crucigramas 12 (\"Desafío\") propone crucigramas, mientras El reto madre plantea 80 desafíos para jugar con tu madre. Bloc de Sudokus 12 (\"Desafío\") cambia el juego a sudokus frente a ese reto compartido.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388220500",
-        "isbn-9789493361928"
+        "isbn-9789493361850",
+        "isbn-9789493482067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e7ee5291ae734ad",
+  "fuente_hash": "d10709a35c8dfd79",
   "origen": "meta-web"
 }

@@ -4,18 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance de generación Z centrado en cómo el amor ocupa espacio. No encaja con quien quiere historia o ensayo, porque Naranja con canela es novela romántica y narrativa según la editorial.",
+      "texto": "Yarea Guillén centra Naranja con canela en una relación amorosa que desborda el espacio personal dentro de la generación Z. Quienes buscan una novela romántica contemporánea sobre la dificultad de situarse ante un vínculo intenso encuentran aquí su eje.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone lectura romántica breve, con 240 páginas, que plantea qué ocurre cuando el amor ocupa tanto espacio. La editorial la sitúa en novela romantica y narrativa y la presenta como novela de amor de la generación Z.",
+      "texto": "Suma de Letras edita esta novela romántica de 240 páginas en torno a la pregunta de qué ocurre cuando el amor ocupa demasiado espacio. El tono responde a la narrativa sentimental de corte generacional.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "categorias",
         "sinopsis_editorial"
@@ -23,27 +24,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas se terminan en pocas sentadas y se prestan bien; en Kindle se lleva en el móvil para ratos cortos. Ambos están para la edición de Suma de Letras.",
+      "texto": "Tapa blanda de 240 páginas y Kindle son los dos formatos disponibles para Naranja con canela. Quienes prioricen el texto ajustable pueden elegir Kindle, frente a la rústica de 240 páginas de Suma de Letras.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, que estructura el romance en torno a citas concertadas, Naranja con canela plantea el amor como espacio que se ocupa. Ambas son romance, pero una usa el dispositivo de las citas y la otra la pregunta por el lugar de cada uno en la pareja.",
+      "texto": "Altitud: No dejes que el pasado te corte las alas (Romántica) comparte la etiqueta romántica, pero Naranja con canela se ancla en la fricción amorosa de la generación Z. Respecto a Entre líneas (Romántica), el contraste reside en su vínculo directo con el desborde afectivo planteado por Yarea Guillén.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408234401"
+        "isbn-9788419831798",
+        "isbn-9788419831590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf09acf8d24c1e5e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

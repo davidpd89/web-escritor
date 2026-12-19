@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia interesados en las mujeres que gobernaron el mundo durante 5000 años, según el título de Elizabeth Norton. Sus 480 páginas lo alejan de quien busque una introducción muy breve.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Las mujeres que gobernaron el mundo: 5000 años de poder femenino (Historia), de Elizabeth Norton, se lee en castellano en la edición de Editorial Pasado y Presente publicada el 2026-03-23. Sus 480 páginas forman un volumen extenso de historia en papel, adecuado para leer por partes, marcar pasajes y volver a consultarlos en casa.",
+      "texto": "Elizabeth Norton plantea en Las mujeres que gobernaron el mundo: 5000 años de poder femenino (Historia) un recorrido histórico amplio, útil para quien busca panorama de larga duración. Quien espere una biografía centrada en una sola reina o ficción novelada notará otro enfoque. Editorial Pasado y Presente edita este volumen en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "categorias",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda concentra sus 480 páginas en una edición pensada para consulta prolongada o regalo de estantería. Editorial Pasado y Presente no ofrece aquí alternativa en Kindle ni audiolibro. Su extensión exige sesiones pausadas en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ea09f56cefc3db6d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,41 +1,43 @@
 {
   "id": "isbn-9789587715064",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Topografía: Conceptos y aplicaciones, de Mario Arturo Arturo Rincón Villalba, encaja con quien necesita bases de topografía para estudio o trabajo técnico. No encaja con quien busca relato, cocina o divulgación ligera, porque su contenido se inscribe en Manuales y formación.",
+      "texto": "Topografía: Conceptos y aplicaciones, de Mario Arturo Arturo Rincón Villalba, se dirige al estudio técnico de la topografía. Ecoe Ediciones lo clasifica en manuales y formación y le da 404 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 404 páginas, un volumen pensado para consulta continua y ejercicios. La tapa blanda lo hace transportable a campo y aula sin la rigidez de una edición de gran formato.",
+      "texto": "Ecoe Ediciones lo publica en tapa blanda con 404 páginas. Los formatos disponibles se quedan en esa tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que aborda normativa tributaria, Topografía: Conceptos y aplicaciones se centra en conceptos y aplicaciones de topografía. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, no trata transformación digital sino medición y representación del terreno.",
+      "texto": "Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA) comparte orientación formativa y el componente geográfico con Topografía: Conceptos y aplicaciones. Aplicaciones informáticas de bases de datos relacionales. Ofimática: 1 (CERTIFICADOS DE PROFESIONALIDAD) cambia el objeto a bases de datos y ofimática.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9788416232475",
+        "isbn-9788436281712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96aabf0774aaba07",
+  "fuente_hash": "89f53f7f7c3c1cd7",
   "origen": "meta-web"
 }

@@ -4,51 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance que siguen a Andrea Longarela y buscan novela contemporánea en formato de bolsillo. No encaja con quien espere ensayo histórico o manual, porque la obra se inscribe en narrativa romántica.",
+      "texto": "Juliette y las canciones perdidas: Edición limitada a precio especial (Colección Especial) pertenece al romance contemporáneo de Andrea Longarela. Juliette y las canciones perdidas son las referencias que identifican esta historia romántica. El título vincula a Juliette con un elemento musical concreto, las canciones.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es de Booket, en libro de bolsillo, presentada como Edición limitada a precio especial dentro de Colección Especial. Consta de 448 páginas y fecha de publicación editorial de 27 de agosto de 2025.",
+      "texto": "Juliette y las canciones perdidas: Edición limitada a precio especial (Colección Especial) identifica esta publicación como una edición limitada de la Colección Especial. Booket la presenta en castellano como libro de bolsillo, con fecha editorial de 2025-08-27. La edición reúne 448 páginas de la obra de Andrea Longarela.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
+        "edicion",
+        "idioma",
         "fecha_publicacion",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juliette y las canciones perdidas: Edición limitada a precio especial (Colección Especial) está en Tapa blanda como libro de bolsillo de Booket. Con 448 páginas, cabe en bolso y deja subrayar sin miedo, y al ser de bolsillo ocupa menos que una tapa dura para lectura en trayectos.",
+      "texto": "Las 448 páginas de Juliette y las canciones perdidas: Edición limitada a precio especial (Colección Especial) corresponden a la versión impresa en tapa blanda. También figura en Kindle y audiolibro, que permiten elegir entre lectura digital y escucha. La encuadernación de bolsillo corresponde a la publicación de Booket.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y registro con El color de las cosas invisibles (Novela) y con El faro de los amores dormidos (Novela), ambos de Andrea Longarela. Mantiene el mismo universo romántico contemporáneo, con distinta historia y personajes que Juliette y las canciones perdidas.",
+      "texto": "Cuando despierten las flores: Edición limitada a precio especial (Colección Especial) comparte con Juliette y las canciones perdidas: Edición limitada a precio especial (Colección Especial) la autoría de Andrea Longarela y la presentación editorial limitada. El primero utiliza el despertar de las flores como referencia, mientras que el segundo identifica a Juliette y unas canciones perdidas. Cambian los motivos anunciados por ambos títulos.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408305996",
-        "isbn-9788408287599"
+        "isbn-9788408320197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f796f274f58e52d9",
-  "origen": "meta-web"
+  "fuente_hash": "f89405ac3733644d",
+  "origen": "copilot-web"
 }

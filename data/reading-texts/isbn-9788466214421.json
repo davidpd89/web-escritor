@@ -1,44 +1,42 @@
 {
   "id": "isbn-9788466214421",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara estancia en Londres y busca una guía de 168 páginas firmada por Fernando Alonso Martinez dentro de Guías Monumentales. No encaja con quien espera novela o ensayo, porque Londres: 3 (Guías Monumentales) está incluida en viajes.",
+      "texto": "Londres es el destino único de esta guía de Fernando Alonso Martinez en Guías Monumentales. Quien prepara una visita centrada en esa ciudad tiene un volumen monográfico, no una ruta por varios países.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Libsa, Londres: 3 (Guías Monumentales) suma 168 páginas, un volumen compacto para llevar en mochila y consultar en calle. Al contar solo con Tapa blanda, se usa como guía de referencia directa.",
+      "texto": "168 páginas en tapa blanda reúnen Londres: 3 (Guías Monumentales), de Fernando Alonso Martinez. Libsa publicó la guía en castellano el 12 de julio de 2007, como único formato disponible para este número 3 de la colección.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en la sección de viajes con 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA) y con 33 islas: Un periplo mediterráneo. De Marettimo a Venecia. Mientras esos títulos proponen planes en Madrid y periplo por islas, Londres: 3 (Guías Monumentales) centra su contenido en Londres como guía monumental.",
+      "texto": "Berlín de cerca 7 (Guías De cerca Lonely Planet), de Andrea Schulte-Peevers, comparte la fórmula de guía urbana monográfica, pero cambia Londres por Berlín y Guías Monumentales por Guías De cerca Lonely Planet. Esa diferencia de colección y ciudad separa ambas consultas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388015946",
-        "isbn-9791387873127",
-        "isbn-9791387873103"
+        "isbn-9788408269908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4efb40db522e98cc",
+  "fuente_hash": "0eba9359d1b2b72e",
   "origen": "meta-web"
 }

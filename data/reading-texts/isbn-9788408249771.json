@@ -1,33 +1,33 @@
 {
   "id": "isbn-9788408249771",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ideas de escapadas por España con enfoque narrativo y visual. España inédita (Nómadas), de Antonio Puente Mayor, tiene 240 páginas; no encaja con quien espera guía con mapas técnicos o novela.",
+      "texto": "Antonio Puente Mayor recorre en España inédita (Nómadas) lugares de España desde una mirada de viajes. Sus 240 páginas lo diferencian de una guía práctica al uso por el enfoque en lo inédito que anuncia el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 240 páginas de España inédita (Nómadas) se meten en la mochila y sirven de lectura en viaje. En Kindle, el mismo contenido se lleva entero en el móvil para consulta rápida sin cargar peso.",
+      "texto": "Geoplaneta edita España inédita (Nómadas) en tapa blanda con 240 páginas y también en Kindle. Quien elija Kindle renuncia al ejemplar impreso de Geoplaneta; quien elija papel se queda con esa edición concreta.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La vuelta al mundo sin salir de España (Guías Singulares), de Antonio Puente Mayor, España inédita (Nómadas) comparte autor y viajes por España con distinto recorte. Comparado con Guía mitológica de Sevilla, de Antonio Puente Mayor, mantiene autor pero pasa de ciudad concreta a recorrido nacional.",
+      "texto": "La vuelta al mundo sin salir de España (Guías Singulares), de Antonio Puente Mayor, también mira España con ojos viajeros, pero desde la idea de dar la vuelta al mundo sin salir. Guía mitológica de Sevilla, del mismo autor, se ciñe a Sevilla frente al alcance nacional de España inédita (Nómadas).",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788491589464",
@@ -37,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c363fa0a9029809",
+  "fuente_hash": "ff92a5677da1558b",
   "origen": "meta-web"
 }

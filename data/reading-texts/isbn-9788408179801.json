@@ -1,49 +1,43 @@
 {
   "id": "isbn-9788408179801",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien prepara viaje a Las Vegas y busca guía en castellano de 160 páginas de Andrea Schulte-Peevers y Benedict Walker. No es para quien busca novela, porque la editorial la incluye en viajes.",
+      "texto": "Las Vegas es el destino de esta guía De cerca de Lonely Planet, firmada por Andrea Schulte-Peevers y Benedict Walker. Geoplaneta la publica en castellano con 160 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 160 páginas de Las Vegas De cerca 1 (Guías De cerca Lonely Planet), de Andrea Schulte-Peevers, Benedict Walker, de Geoplaneta, es un formato pensado para llevar en la mochila y consultar sobre la marcha en Las Vegas. La edición blanda en castellano de 2018-04-05 lo hace ligero para el viaje y cabe en un bolsillo lateral.",
+      "texto": "Con encuadernación en tapa blanda salió esta guía De cerca el 5 de abril de 2018. Geoplaneta no recoge Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores",
-        "editorial",
         "fecha_publicacion",
-        "formato_edicion",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparada con Berlín de cerca 7 (Guías De cerca Lonely Planet), de Andrea Schulte-Peevers, comparte colección Guías De cerca Lonely Planet y autoría de Andrea Schulte-Peevers, cambiando de destino a Las Vegas. Frente a Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), mantiene sello Lonely Planet y formato guía, con 160 páginas enfocadas a ciudad.",
+      "texto": "Berlín de cerca 7 (Guías De cerca Lonely Planet), de Andrea Schulte-Peevers, comparte la serie De cerca. Las Vegas De cerca 1 (Guías De cerca Lonely Planet) cambia la ciudad por Las Vegas y suma a Benedict Walker como coautor.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408288367",
         "isbn-9788408269908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b85f6b3e29613523",
+  "fuente_hash": "ad7105128c48786d",
   "origen": "meta-web"
 }

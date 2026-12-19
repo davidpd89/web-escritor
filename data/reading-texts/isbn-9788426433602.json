@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de Quino que quieren centrarse en Susanita dentro de Los amigos de Mafalda. El volumen suma 192 páginas de cómic y humor gráfico, para leer a ratos o de una sentada larga. No encaja con quien busca la colección completa de Mafalda ni una novela en prosa.",
+      "texto": "Susanita protagoniza esta selección de Quino de 192 páginas, pensada para quien sigue a Los amigos de Mafalda personaje a personaje. Quien prefiera a Mafalda como centro o busque una narración larga sin viñetas tendrá que mirar otro tomo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de Lumen protege las 192 páginas y se presta bien a regalo o a conservar junto a otros tomos de Quino. En Kindle se lleva en el móvil para leer tiras sueltas en esperas y trayectos. Para ver cada viñeta con calma, el papel ofrece una lectura más estable que una pantalla pequeña.",
+      "texto": "Con 192 páginas, la tapa dura aguanta mejor la relectura y el regalo. Kindle permite llevar la selección de Susanita en el móvil y leerla a ratos sin cargar el tomo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo mejor de Felipe (Los amigos de Mafalda) comparte autor, Quino, y planteamiento de selección por personaje, pero cambia a Susanita por Felipe. La vida según Mafalda desplaza el foco hacia Mafalda, mientras aquí el peso recae en su amiga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426428851",
+        "isbn-9788426433824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2220e8c89b41d880",
+  "fuente_hash": "c016c1569b3da3c0",
   "origen": "meta-web"
 }

@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788410316348",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en un balance crítico de los gobiernos navarros 2015-2027 desde poder y política. No encaja con quien busca ficción o un manual general de ciencia política, porque el libro de Varios autores se centra en ese balance crítico.",
+      "texto": "Los gobiernos navarros 2015-2027 son el objeto del balance crítico de Varios autores en Katakrak, dentro de poder y política. El territorio navarro y ese periodo cerrado delimitan un análisis político concreto en 304 páginas en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 304 páginas se prestan a lectura de consulta y a anotaciones al margen. Al constar solo ese formato en Katakrak, la decisión es llevar el volumen físico o no.",
+      "texto": "304 páginas en tapa blanda reúne Mucho ruido y poco cambio: Balance crítico de los gobiernos navarros 2015-2027 en Katakrak, en castellano y con fecha 2026-12-02. No constan tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Andalucía: Pueblo, cultura y conciencia: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI, de Varios autores, comparte el formato de balance colectivo desde Varios autores, pero aborda expresiones culturales andaluzas y no gobiernos navarros 2015-2027. Centroamérica: Un futuro en disputa (REALIDADES), de Varios autores, también es un volumen coral de análisis político, aunque enfocado en otra región y en clave de futuro en disputa.",
+      "texto": "Andalucía: Pueblo, cultura y conciencia: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI mira a Andalucía y al andalucismo. Mucho ruido y poco cambio: Balance crítico de los gobiernos navarros 2015-2027 revisa gobiernos navarros en un periodo concreto.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370201562",
-        "isbn-9786072647442"
+        "isbn-9791370201562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c808b82b5989bbea",
+  "fuente_hash": "9731c6e9ef0cdbda",
   "origen": "meta-web"
 }

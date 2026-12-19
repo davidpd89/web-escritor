@@ -1,43 +1,56 @@
 {
   "id": "isbn-9791399329018",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el trabajo de Alberto Corona, Marta Trivi, Elisa McCausland, Diego Salgado y Flavia Bernárdez Rodríguez y quiere tener reunidas las exposiciones de Divulgacine: Exposiciones 2023 y 2024. No encaja con quien busque una novela o un manual de técnicas artísticas.",
+      "texto": "Las exposiciones de 2023 y 2024 centran este volumen firmado por Alberto Corona, Marta Trivi, Elisa McCausland, Diego Salgado y Flavia Bernárdez Rodríguez. Su extensión de 75 páginas lo sitúa como una entrega breve dentro de Divulgacine.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Alberto Corona, Marta Trivi, Elisa McCausland, Diego Salgado y Flavia Bernárdez Rodríguez firman esta entrega de Divulgacine dedicada a exposiciones de 2023 y 2024. Esplendor en la Quiebra la clasifica en arte y diseño y la publica en castellano el 30 de diciembre de 2026, con 75 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Divulgacine: Exposiciones 2023 y 2024 suma 75 páginas y funciona como cuaderno breve para consulta visual y regalo. Solo está disponible en ese formato, así que no hay opción Kindle ni audiolibro para este título.",
+      "texto": "75 páginas en tapa blanda forman el ejemplar de Esplendor en la Quiebra, fechado el 30 de diciembre de 2026. Divulgacine: Exposiciones 2023 y 2024 sale en castellano con ISBN 9791399329018 y sin alternativa digital recogida entre sus formatos.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 historias breves sobre diseño, ambos pertenecen a arte y diseño, pero aquel recorre piezas y anécdotas de diseño y este recoge exposiciones concretas de 2023 y 2024. Con 100 fotografías que remueven la conciencia comparte el formato breve y visual, aunque aquel se basa en fotografía documental y este en cine desde la mirada de sus cinco autores.",
+      "texto": "La arquería de nuevos ministerios: Cuarenta años de exposiciones y arquitectura. 1973-2023 comparte el interés por las exposiciones, aunque su arco llega a cuarenta años frente a 2023 y 2024. Cuando el cine filmó el futuro: Las películas que anunciaron la era Trump pone el foco en el cine y en la era Trump, no en muestras de dos años concretos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9791399329001",
+        "isbn-9791387634872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa5f6b552cd0fdee",
+  "fuente_hash": "1505a41ac74efe08",
   "origen": "meta-web"
 }

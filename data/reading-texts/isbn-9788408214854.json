@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil y novela histórica definen Ahora que estamos juntos (Ficción), de Roc Casagran Casañas. Narrativa juvenil es su encuadre, por lo que no encaja con quien busca una obra infantil breve ni un ensayo histórico.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne sus 208 páginas en papel para leer y prestar. Kindle permite llevar el mismo texto en el móvil o en un lector electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Roc Casagran Casañas no firma Ciudad alegre- Ciudad de todos, de César Cuero, así que la comparación es de catálogo y no de autoría. Ahora que estamos juntos (Ficción) se presenta como narrativa juvenil, mientras aquel título remite a una ciudad en su propio enunciado.",
+      "texto": "Ahora que estamos juntos (Ficción) es una novela juvenil de Roc Casagran Casañas vinculada también a la ficción histórica. Su título sitúa la unión entre personas como referencia temática, dentro de una obra de 208 páginas. La clasificación juvenil y su componente histórico definen su orientación narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ahora que estamos juntos (Ficción) figura en tapa blanda y Kindle. La edición impresa de Editorial Planeta contiene 208 páginas en castellano y se publicó en octubre de 2019. Kindle constituye la alternativa electrónica de esta novela de Roc Casagran Casañas.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ladrona de libros / The Book Thief: Edición 20º Aniversario / 20th Anniversary Edition: Edición 20º Aniversario / 20th Anniversary Edition comparte con Ahora que estamos juntos (Ficción) su relación con la narrativa juvenil de trasfondo histórico. Markus Zusak presenta una obra identificada mediante una protagonista ladrona de libros, mientras que Roc Casagran Casañas centra su título en la unión entre personas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388424540"
+        "isbn-9798890986016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e5640a53d9364b4f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

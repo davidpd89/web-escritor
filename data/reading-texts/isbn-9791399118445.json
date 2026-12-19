@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia de la campaña italiana y en el avance sobre Roma, según la narración de Francisco Ronco Poce. No encaja con quien busque una novela ni una introducción breve y general a la historia. El avance sobre Roma: La campaña italiana vol. 3 pide seguir una campaña concreta con atención al detalle.",
+      "texto": "Se dirige a lectores interesados en la historia militar y, en particular, en la campaña italiana y el avance sobre Roma. El título lo identifica como el n.º 3, por lo que su planteamiento encaja menos con quienes buscan una introducción general a la historia militar.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, por lo que la lectura será en papel. Sus 428 páginas permiten seguir la campaña con calma y volver a los pasajes clave. La edición de HRM Ediciones en tapa blanda se presta a la lectura por capítulos y a la consulta.",
+      "texto": "Las 428 páginas de la edición en tapa blanda conforman un volumen de lectura histórica extensa con cubiertas flexibles. Este formato permite conservar el ejemplar junto a otros volúmenes y consultarlo en papel durante sesiones de lectura o estudio.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), de Álvaro Adot Lerga, Óscar Villarroel González, comparte con la obra de Francisco Ronco Poce el interés por los acontecimientos históricos. El contraste está en sus respectivos ámbitos de estudio: la actividad diplomática medieval frente al desarrollo de una campaña militar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "867b1bc680f03517",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

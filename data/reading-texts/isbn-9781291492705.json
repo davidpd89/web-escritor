@@ -1,45 +1,46 @@
 {
   "id": "isbn-9781291492705",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca lecturas de viajes y tiempo libre en castellano, de Fernando Sánchez, para planificar o recordar rutas. No encaja con quien busca narrativa contemporánea o poesía, por tema y enfoque.",
+      "texto": "Un blanco casi perfecto..., de Fernando Sánchez, pertenece al ámbito de los viajes y el tiempo libre. Su clasificación editorial permite situarlo entre las lecturas relacionadas con estas actividades, aunque el título no identifica un destino concreto. Es una obra catalogada para el interés general por los viajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un blanco casi perfecto..., de Fernando Sánchez solo figura en tapa blanda, con 200 páginas en castellano en edición de Lulu.com del 17 de julio de 2013. Ese volumen de 200 páginas cabe en mochila y se puede consultar sobre la marcha. Al estar solo en tapa blanda, no hay opción de audiolibro ni de edición en tapa dura para este título.",
+      "texto": "Fernando Sánchez firma las 200 páginas de Un blanco casi perfecto..., publicado por Lulu.com en tapa blanda. El volumen está editado en castellano y lleva fecha del 17 de julio de 2013. La opción de compra recogida para este título es la edición impresa.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion",
-        "fecha_publicacion"
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos), de Gorka Lopez Calleja comparte con Un blanco casi perfecto... el ámbito de viajes, aunque centrado en ascensiones del Pirineo oriental. Adónde y cuándo - Senderismo (Viaje y aventura), de Sarah Baxter, Paul Bloomfield también es de viaje y aventura, pero planteado como guía de senderismo y no como relato personal.",
+      "texto": "Del nacimiento al mar: Diario de un caminante por el Guadalquivir (Otras narrativas) y Un blanco casi perfecto... aparecen vinculados al ámbito de los viajes. El libro de Fernando Morales Astola identifica el Guadalquivir y presenta su recorrido como diario de un caminante; el de Fernando Sánchez tiene un título que no delimita un itinerario geográfico y figura también dentro del tiempo libre.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788482169699",
-        "isbn-9788408310594"
+        "isbn-9788410286658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e76dc4bd0f9a96db",
-  "origen": "meta-web"
+  "fuente_hash": "967cadbabe8702ef",
+  "origen": "copilot-web"
 }

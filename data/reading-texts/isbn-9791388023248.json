@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan fantasía y aventuras en un libro breve de 28 páginas. Quien prefiera una novela larga por capítulos o una historia sin dinosaurio en el título encontrará aquí una propuesta distinta.",
+      "texto": "Los dinosaurios y la fantasía marcan la propuesta infantil de Burnilda y Bruno. El día del dinosaurio, de Valerie Thomas. Con 28 páginas, encaja con lectores que buscan historias breves protagonizadas por personajes recurrentes y elementos fantásticos. No responde a la búsqueda de una novela juvenil extensa ni de un libro divulgativo sobre dinosaurios.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Blume (naturart) en castellano. Con 28 páginas es un formato ligero para leer en casa, llevar en la mochila o regalar sin el peso de un álbum grande.",
+      "texto": "Burnilda y Bruno. El día del dinosaurio cuenta con una edición de 28 páginas en tapa blanda, publicada por Blume. Su extensión permite leerlo en sesiones breves y volver a la historia sin afrontar un volumen largo. El papel facilita compartir la lectura y pasar las páginas directamente, una característica práctica para un libro infantil de estas dimensiones.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brunilda y Bruno ¿Dónde está Bruno?, de Valerie Thomas, es la comparación más directa con Burnilda y Bruno. El día del dinosaurio: comparten autora y protagonistas identificados en sus títulos. La diferencia está en el asunto anunciado, pues uno plantea la búsqueda de Bruno y el otro sitúa al dinosaurio en el centro del título. Ambos pertenecen al ámbito de las historias infantiles de estos personajes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387881344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "974e68006d12bd79",
-  "origen": "meta-web"
+  "fuente_hash": "04dcbd44902db36c",
+  "origen": "copilot-web"
 }

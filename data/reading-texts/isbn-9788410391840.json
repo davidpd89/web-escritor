@@ -4,45 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance extenso, de 544 páginas, con duelo y heridas familiares en ambos protagonistas. Quien busque una lectura breve o sin temas de muerte encontrará aquí a Josefine Resendiz y a Daniel García marcados por pérdidas.",
-      "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone un romance que arranca con un encuentro en Navidad y continúa al compartir asignatura en el semestre. Josefine Resendiz desaparece tras esa noche y Daniel García, jugador de béisbol, oculta la culpa por la muerte de su hermano.",
+      "texto": "El duelo y la dificultad para expresar las propias emociones ocupan un lugar central para quienes buscan una novela romántica centrada en la vulnerabilidad de sus protagonistas. Josefine Resendiz y Daniel García deben afrontar sus respectivos conflictos emocionales mientras desarrollan una relación sentimental.",
       "evidencias": [
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, pese a sus 544 páginas en la edición de Titania. La tapa blanda aligera un volumen largo para leer en casa o llevarlo, aunque exige más cuidado si se transporta a diario.",
+      "modulo": "encaje_documentado",
+      "texto": "Un encuentro durante la Navidad y una asignatura compartida posteriormente articulan el acercamiento entre los protagonistas de Por favor, no te vayas. La resistencia de Josefine Resendiz a reconocer sus sentimientos y la tendencia de Daniel García a ocultar su sufrimiento sostienen la tensión romántica.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Titania publica Por favor, no te vayas en castellano y con encuadernación en tapa blanda. El volumen impreso de E. Salvador alcanza las 544 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 24 historias para enamorarte en navidad: Relatos navideños por el arranque navideño, aunque aquel reúne relatos y este sigue a una sola pareja. Frente a 25 citas y un café (ACTUAL), aquí el peso está en el duelo de Josefine Resendiz y Daniel García.",
+      "texto": "Por favor, no te vayas comparte con A mil por hora, de Hannah Grace, la presencia de un deportista como protagonista romántico. El béisbol y la pérdida de un hermano forman parte del conflicto personal de Daniel García, mientras que la novela de Hannah Grace sitúa a su protagonista masculino en el automovilismo.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177",
-        "isbn-9791399120578"
+        "isbn-9788466683449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78cd0ee4a3bc4d16",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

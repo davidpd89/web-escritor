@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen la serie Fire Force de Atsushi Ohkubo en cómic y novela gráfica de fantasía. No es un tomo de inicio, porque el título lo identifica como el n.º 17 y la edición consta de 192 páginas de continuidad.",
+      "texto": "Fire Force 17, de Atsushi Ohkubo, se sitúa por su título en el tomo 17 de Fire Force. Quien sigue la serie en orden lo coloca tras entregas anteriores como Fire Force 14.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas mantienen el formato ligero de Norma Editorial para esta etapa. Ese tomo de 192 páginas se guarda fácilmente junto a los anteriores.",
+      "texto": "192 páginas en tapa blanda suma Fire Force 17, único formato disponible. Norma Editorial lo edita en castellano, con Atsushi Ohkubo como autor y fecha 2020-12-11. Esa es la encuadernación del tomo 17.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fire Force 15 es del mismo autor, Atsushi Ohkubo, y misma colección de fantasía, pero en tapa dura y número anterior. Fire force 08 comparte autor y cómic y novela gráfica, aunque es el 08 en tapa blanda, mucho más atrás que Fire Force 17.",
+      "texto": "Fire Force 14 y Fire Force 13 quedan antes de Fire Force 17 en la numeración atribuida a Atsushi Ohkubo. Fire force 22 lleva una cifra mayor que este 17, mientras Fire force 08 queda en una cifra menor. Todas comparten el nombre Fire Force y se distinguen por la cifra final del título.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788467948189",
         "isbn-9788467932645",
-        "isbn-9788467937268"
+        "isbn-9788467937244",
+        "isbn-9788467937251"
       ]
     }
   ],

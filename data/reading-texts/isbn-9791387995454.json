@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de cómic de terror que disfrutan de publicaciones colectivas y narraciones breves. Encaja menos con quienes prefieren una novela de miedo desarrollada exclusivamente mediante prosa o una historia extensa de un único autor.",
+      "texto": "Terror, cómic y novela gráfica y relatos definen Cthulhu 34, de Varios autores en Diabolo Ediciones, para lectores adultos que buscan historias inquietantes en viñetas. Quien evita el terror, prefiere prosa continua o busca un tomo infantil quedará fuera de ese planteamiento. Sus 136 páginas también lo sitúan como lectura breve frente a una novela de terror extensa.",
       "evidencias": [
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta 136 páginas en castellano con encuadernación de tipo bunko. Su extensión permite distribuir la lectura de los relatos gráficos en varias sesiones, mientras que la cubierta flexible facilita el transporte del ejemplar.",
+      "texto": "136 páginas en tapa blanda (Bunko) de Diabolo Ediciones dan un tomo manejable para leer relatos sueltos y llevarlo en una bolsa pequeña. Ese formato favorece abrirlo por una historia concreta y releerla sin sostener un álbum grande. Para coleccionar junto a otros tomos de terror, ocupa menos estantería que un volumen en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "edicion",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 11/29 comparte con Cthulhu 34 la autoría colectiva y el interés por las recopilaciones de terror. Cuentos victorianos de fantasmas para Navidad (Clásica) ofrece otra aproximación al miedo mediante trece cuentos de tradición victoriana, frente a la narrativa gráfica de Cthulhu 34.",
+      "texto": "Cuentos victorianos de fantasmas para Navidad (Clásica) comparte el terror en relatos breves de Varios autores. La diferencia está en el formato: cuentos frente a cómic y novela gráfica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445022955",
-        "isbn-9788411406130"
+        "isbn-9788445022955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17e766e27748c331",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

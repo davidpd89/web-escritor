@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel de Cervantes Saavedra firma La ilustre fregona: 82 (Narrativa), para lectores adultos de clásicos en formato breve; no encaja con quien busca narrativa actual o una novela extensa. Sus 64 páginas se leen en una o dos sesiones.",
+      "texto": "La ilustre fregona: 82 (Narrativa) lleva el número 82 en el título y la firma de Miguel de Cervantes Saavedra. Linkgua Ediciones lo publicó el 2004-01-01 en castellano, en una presentación breve de 64 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para sus 64 páginas y resulta ligera para llevar y anotar; no consta edición digital entre los formatos disponibles. Miguel de Cervantes Saavedra queda en un volumen físico corto.",
+      "texto": "64 páginas en tapa blanda componen la presentación de Linkgua Ediciones, con ISBN 9788496428034. La ilustre fregona: 82 (Narrativa) queda en esa edición en castellano de 2004-01-01, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1+1 Clásicos POP, de Varios autores, comparte la referencia a clásicos, aunque reúne a varios autores frente a Miguel de Cervantes Saavedra en solitario; La ilustre fregona: 82 (Narrativa) se centra en una sola pieza. Miguel de Cervantes Saavedra aporta autoría única y título concreto.",
+      "texto": "Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello (Contemporánea) comparte a Miguel de Cervantes en la autoría indicada y anuncia castellano actual. Las ratas (Contemporánea), de Miguel Delibes, cambia de autor manteniendo Contemporánea en el título.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387788476"
+        "isbn-9788423355235",
+        "isbn-9788423357222"
       ]
     }
   ],

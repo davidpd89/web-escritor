@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazonadas (Ficción) encaja con lectores de Benito Taibo que buscan narrativa juvenil en formato de 160 páginas. Con ese tamaño propone novela breve para jóvenes, no para quien busque manual jurídico o relato de terror extenso.",
+      "texto": "Corazonadas (Ficción), de Benito Taibo, entra en novela juvenil y en narrativa contemporánea según la clasificación editorial. Con 160 páginas en castellano, queda por debajo de una novela juvenil de más de doscientas páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Corazonadas (Ficción) se presenta en tapa blanda de 160 páginas. Ese tamaño cabe en una mano y se transporta sin peso, pensado para lectura en trayectos; no figura aquí en tapa dura ni audiolibro.",
+      "texto": "Fechada el 2018-04-10, la edición de Crossbooks ofrece tapa blanda y Kindle, sin audiolibro. Corazonadas (Ficción) se imprime en 160 páginas, así que la elección no pasa por una versión para escuchar.",
       "evidencias": [
-        "titulo",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Persona normal (Ficción), de Benito Taibo, comparte autor y público juvenil con Corazonadas (Ficción). Ambos pertenecen a narrativa juvenil del mismo autor, pero Persona normal (Ficción) desarrolla una trama distinta y Corazonadas (Ficción) ofrece otro enfoque dentro del catálogo.",
+      "texto": "Persona normal (Ficción) es la referencia más cercana a Corazonadas (Ficción) por autor, Benito Taibo, y por la etiqueta (Ficción). El contraste está en el foco del título: una persona normal frente a las corazonadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408160311"
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e0e4426ea12e694",
+  "fuente_hash": "6814873dff187106",
   "origen": "meta-web"
 }

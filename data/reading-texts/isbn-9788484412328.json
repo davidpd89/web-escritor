@@ -4,34 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance en una novela breve de Cathy Hopkins. No encaja con quien busca narrativa adulta o una historia larga, porque consta de 160 páginas.",
+      "texto": "Prefieres a esa vivora esnob--montena (Chicas) se sitúa en Chicas según el título y lleva la firma de Cathy Hopkins. Montena lo publicó el 2004-05-01 en castellano, con 160 páginas para lectoras y lectores jóvenes.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Montena, presentado como libro de bolsillo. Con 160 páginas de Cathy Hopkins, cabe en mochila o bolso y se puede terminar en pocas sesiones sin cargar un tomo pesado. No hay opción en pantalla, así que quien lee en el móvil tendrá que pasar al papel flexible.",
+      "texto": "160 páginas en libro de bolsillo componen la opción en tapa blanda de Montena. El ISBN 9788484412328 identifica Prefieres a esa vivora esnob--montena (Chicas) en esa presentación en castellano, sin Kindle asociado.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "autores"
+        "isbn13",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 10 citas a ciegas (Ficción) por el interés romántico que sugiere el título afín. Se diferencian en la autoría: este es de Cathy Hopkins y el otro es de Ashley Elston.",
+      "texto": "Amaranta (Jóvenes lectores), de Care Santos, comparte el público joven anunciado en Jóvenes lectores frente a Chicas de este título. Algo tan sencillo como estar contigo: Algo tan sencillo, 3 (Bestseller), de Blue Jeans, se identifica como entrega 3.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408234401"
+        "isbn-9788408194248",
+        "isbn-9788490433690"
       ]
     }
   ],

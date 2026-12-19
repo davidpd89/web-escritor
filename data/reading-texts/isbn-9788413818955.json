@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788413818955",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita jurisprudencia y doctrina actualizada de 2024 en industrial y autor. No es introducción general, sino Actas de derecho industrial y derecho de autor, 44: (2024), de Anxo Tato Plaza, con 528 páginas.",
+      "texto": "El derecho industrial y el derecho de autor constituyen las materias identificadas en Actas de derecho industrial y derecho de autor, 44: (2024). Anxo Tato Plaza firma este volumen de 528 páginas, cuyo título señala el número 44 y el año 2024.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,27 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 528 páginas. El volumen grueso en blanda sirve para consulta anual y subrayado de sentencias.",
+      "texto": "Marcial Pons(derecho) publicó Actas de derecho industrial y derecho de autor, 44: (2024) en tapa blanda, con 528 páginas. La edición está escrita en castellano y lleva el ISBN 9788413818955.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa con Actas de derecho industrial y derecho de autor, de Anxo Tato Plaza, Julio Costas Comesaña, de años anteriores. La edición 44 aporta el año 2024. Con Nuevas tendencias en el Derecho de la Competencia y de la Propiedad Industrial (III) (DERECHO MERCANTIL) comparte área, pero Actas ofrece recopilación sistemática del año.",
+      "texto": "Actas de derecho industrial y derecho de autor comparte denominación principal con Actas de derecho industrial y derecho de autor, 44: (2024), pero este último identifica expresamente el volumen 44 y el año 2024. Ambos incluyen a Anxo Tato Plaza entre sus autores; el primero incorpora también a Julio Costas Comesaña en la autoría indicada por el catálogo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388286506",
-        "isbn-9788413693613"
+        "isbn-9791388286506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c405d6b10bfe002",
-  "origen": "meta-web"
+  "fuente_hash": "4801a82127efb468",
+  "origen": "copilot-web"
 }

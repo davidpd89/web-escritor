@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la novela romántica clásica y en la narrativa de Jane Austen. Pertenece a una colección de clásicos universales, por lo que responde a gustos distintos de quienes buscan exclusivamente historias románticas de ambientación actual.",
+      "texto": "Libsa publica Orgullo y Prejuicio: 2 (Clásicos Universales) en tapa dura y 480 páginas para quien busca romance clásico de Jane Austen. Quien prefiera tapa blanda o lectura digital no verá esas opciones entre los formatos.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "edicion",
+        "numero_paginas",
+        "categorias",
         "autores",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 480 páginas en castellano y ofrece una encuadernación rígida para conservar el volumen. Resulta adecuada para formar una biblioteca de clásicos, regalar el libro o realizar sucesivas relecturas.",
+      "texto": "480 páginas en tapa dura hacen de este Orgullo y Prejuicio de Jane Austen un ejemplar para leer en casa, conservar en la estantería o entregar como regalo sin que se doble la cubierta. Libsa lo sitúa en Clásicos Universales, así que el formato acompaña esa presentación de colección. Al no haber Kindle ni audiolibro entre las opciones, quien lea en trayectos tendrá que cargar el volumen completo y no podrá buscar texto ni subrayar en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma: 16 (Club Victoria) y Emma: Edición especial con cantos tintados (Alianza Clásicos) permiten continuar leyendo narrativa de Jane Austen. Ambas corresponden a otra obra de la autora, centrada en una joven de posición acomodada, y la segunda presenta un acabado editorial con los cantos tintados.",
+      "texto": "Orgullo y prejuicio (Biblioteca Jane Austen) presenta la misma novela de Jane Austen en otra colección. Emma (Biblioteca Jane Austen) cambia de título manteniendo autora y colección indicada.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "titulo",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399290813",
-        "isbn-9791399167603",
-        "isbn-9791370094430"
+        "isbn-9788491057345",
+        "isbn-9788467077834",
+        "isbn-9788408304982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c5576b118f7cb313",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

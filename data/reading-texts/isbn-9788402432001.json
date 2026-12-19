@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y seguidores del humor de Francisco Ibáñez en formato breve; encaja menos con quien prefiere novelas extensas o relatos ajenos al cómic. Reúne 48 páginas en el sello Magos del Humor de Bruguera.",
+      "texto": "Miseria, la bacteria, da nombre al caso de Mortadelo y Filemón firmado por Francisco Ibáñez. El título lo identifica como Magos del Humor 172. Son 48 páginas en castellano editadas por Bruguera.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa dura ofrece 48 páginas compactas, adecuadas para una lectura rápida o para conservar en estantería. Publicada por Bruguera en castellano el 2026-05-19, no cuenta con edición Kindle ni audiolibro en este catálogo.",
+      "texto": "Mortadelo y Filemón. ¡Miseria, la bacteria! (Magos del Humor 172) se edita como Tapa dura · Bruguera. Son 48 páginas en castellano, fechadas el 2026-05-19, sin Kindle ni audiolibro disponibles. Francisco Ibáñez firma este álbum impreso.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría y registro cómico con Mi primer 13, Rue del Percebe: ¡Con más de 60 historietas para partirse de risa!, de Francisco Ibáñez: Mi primer 13, Rue del Percebe: ¡Con más de 60 historietas para partirse de risa!, de Francisco Ibáñez. y con Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166), de Francisco Ibáñez: Mortadelo y Filemón. Se distinguen en la extensión y estructura, con 48 páginas en Mortadelo y Filemón. ¡Miseria, la bacteria! (Magos del Humor 172) frente a recopilaciones de mayor amplitud o tramas de distinto número.",
+      "texto": "Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166) comparte protagonistas y colección Magos del Humor. Aquí el título pone el foco en Miseria, la bacteria, en el n.º 172.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788402431776",
         "isbn-9788402431998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c16bb99b2bce66d5",
-  "origen": "gemini-web"
+  "fuente_hash": "8d4ec64b918cb8f3",
+  "origen": "meta-web"
 }

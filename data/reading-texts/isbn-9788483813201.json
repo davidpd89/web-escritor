@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo nunca visto (Episodios nacionales) encaja con lectores de narrativa contemporánea que prefieren obras de extensión contenida. Sus 168 páginas responden a un hábito de lectura diferente del de quienes buscan novelas extensas o grandes sagas.",
+      "texto": "Pablo Caldera propone narrativa contemporánea en 168 páginas, una extensión breve para leer en pocos días. Quien prefiera novelas muy largas o de género fantástico quedará fuera de esta propuesta.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 168 páginas de la obra en un volumen manejable para llevar durante los desplazamientos. Su extensión permite distribuir la lectura en pocas sesiones sin necesidad de transportar un libro voluminoso.",
+      "texto": "168 páginas de Pablo Caldera en tapa blanda de Lengua de Trapo caben en un bolso pequeño y se terminan en pocos días de lectura seguida. Al ser el único formato disponible, no hay versión para móvil ni para lector electrónico. Quien lo quiera para un viaje corto tendrá que reservarle sitio en papel, aunque sea poco.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las siete vidas de Pasolini incluye a Pablo Caldera entre varios autores, mientras que aquí firma en solitario. Comparten autoría parcial, pero aquel es un libro colectivo y este se presenta con un solo nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399057966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1289692df33e9eca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

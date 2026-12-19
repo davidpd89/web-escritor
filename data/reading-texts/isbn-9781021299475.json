@@ -1,42 +1,43 @@
 {
   "id": "isbn-9781021299475",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novena breve, de 62 páginas, centrada en los corazones que nombra el título. No encaja con quien espera un tratado extenso o una obra narrativa.",
+      "texto": "De devoción católica en castellano, esta obra anónima responde a quienes buscan una práctica litúrgica breve vinculada a Religión y espiritualidad. Sus 62 páginas la sitúan en un formato de rezo puntual frente a tratados doctrinales extensos.",
       "evidencias": [
-        "titulo",
+        "autores",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda, en la edición de Legare Street Press de 62 páginas. Al ser una novena breve, ese formato ligero sirve para llevarla a la oración, dejarla en una mesilla o guardarla con otros libros de devoción sin ocupar el espacio de un volumen de estudio. Quien la vaya a usar a diario tendrá que tratar la cubierta flexible con cuidado para que no se doble en el bolso.",
+      "texto": "Con 62 páginas en tapa blanda, este ejemplar de Legare Street Press es la única opción registrada para Novena A Los Santisimos Corazones De Jesus Y De Maria. La encuadernación rústica mantiene el volumen ligero y compacto para rezos diarios.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo por su orientación católica y su autoría anónima. Se diferencia porque este libro es una novena de 62 páginas, mientras que el otro reúne epístolas atribuidas en su título a varias figuras.",
+      "texto": "Frente a Novena De La Gloriosa Santa Escolastica Virgen De La Orden Del Glorioso Padre Y Patriarca San Benito, ambos textos anónimos se centran en la devoción a figuras concretas del catolicismo. En cambio, Curso Superior De Religion apunta a un marco formativo más amplio que el rezo de una novena.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021293022"
+        "isbn-9781021219138",
+        "isbn-9781021250063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0652709cb454a8b1",
-  "origen": "meta-web"
+  "fuente_hash": "5ae179d82f9bccfb",
+  "origen": "gemini-web"
 }

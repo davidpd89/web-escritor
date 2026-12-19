@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Poesía reunida de Eduardo Acevedo en un tomo largo para leer poemas de un mismo autor de forma continuada. No encaja con quien quiere aprender una técnica o preparar un examen, porque el texto es lírico y de contemplación, no instructivo.",
+      "texto": "Poesía reunida, de Eduardo Acevedo, está orientada a la lectura de poesía en un volumen de 620 páginas. Su título presenta el contenido como poesía recopilada, en lugar de identificar un único poema o un tema concreto, y la extensión permite distinguirlo de poemarios más breves.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda y con 620 páginas, pesa para lectura continuada en casa y resiste marcadores y relecturas parciales. Al estar solo en ese formato, no hay opción Kindle ni audiolibro listada.",
+      "texto": "Poesía reunida cuenta con 620 páginas en tapa blanda, en una edición publicada por Lulu Press, Inc. el 2008-11-03. El volumen está en castellano y presenta la poesía de Eduardo Acevedo reunida bajo un único título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a (B)andadas en que ambos reúnen poemas en castellano con voz personal, aunque uno firma Eduardo Acevedo y otro David Rejas Plazas. Con 100 poemas para matar el tiempo coincide en tono lírico para lectura pausada, pero uno es antología variada y otro reúne la obra de un solo autor.",
+      "texto": "II Antología poética de La alborada. y Poesía reunida comparten la presentación de textos poéticos agrupados en un volumen. La primera se identifica expresamente como una segunda antología, mientras que el libro de Eduardo Acevedo reúne poesía bajo el nombre de un solo autor. CANTOS A LA SOLEDAD Poemario, de Jorge Banda, delimita además un tema que Poesía reunida no incorpora a su título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9781257910861",
+        "isbn-9781716959615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f182a253f9d86fe6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

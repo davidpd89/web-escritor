@@ -1,34 +1,42 @@
 {
   "id": "isbn-9788412643350",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carpintería de PVC: Con ejercicios prácticos resueltos (SIN COLECCION), de Antonio Madrid Vicente, encaja con quien necesita formarse en carpintería de PVC con ejercicios prácticos resueltos. Sus 120 páginas lo hacen un manual directo, así que quien busque una lectura general sin práctica puede quedarse fuera.",
+      "texto": "Carpintería de PVC es el oficio concreto que trabaja Antonio Madrid Vicente. Los ejercicios prácticos resueltos orientan el libro hacia un aprendizaje aplicado de ese trabajo. La edición en castellano es del 13 de diciembre de 2022.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "PVC y carpintería delimitan la materia, acompañada por ejercicios prácticos resueltos. El título añade SIN COLECCION y el texto está en castellano. Antonio Madrid Vicente firma este contenido formativo.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carpintería de PVC: Con ejercicios prácticos resueltos (SIN COLECCION), de Antonio Madrid Vicente, se ofrece en tapa blanda, práctica para consultar en el taller. Sus 120 páginas hacen que el ejemplar resulte ligero y fácil de manejar junto a las herramientas.",
+      "texto": "120 páginas componen la tapa blanda de Antonio Madrid Vicente, Editor. Carpintería de PVC: Con ejercicios prácticos resueltos (SIN COLECCION) se publicó el 13 de diciembre de 2022. No figura en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION), de Antonio Madrid Vicente, Carpintería de PVC: Con ejercicios prácticos resueltos (SIN COLECCION) comparte autor y estructura con ejercicios prácticos resueltos. La diferencia está en el oficio: aquí la carpintería de PVC, con 120 páginas, frente a las aceitunas de mesa.",
+      "texto": "Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION) comparte autor, ejercicios resueltos y marca SIN COLECCION. Cambia la materia, de un producto alimentario a la carpintería de PVC.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fc38e2b77cd6c22",
+  "fuente_hash": "f54f4fd3bfa363dc",
   "origen": "meta-web"
 }

@@ -4,47 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela negra interesados en los asesinatos en serie, las investigaciones policiales y los secretos personales. La presencia de torturas y crímenes de extrema crueldad la aleja de las preferencias de quienes buscan misterios con poca violencia.",
+      "texto": "Ana Arén protagoniza el cierre de una trilogía policial que comienza con No soy un monstruo y continúa con La química del odio. No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos), de Carme Chaparro, presenta crímenes especialmente violentos y una investigación ligada al pasado de la protagonista.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una investigación criminal contrarreloj en la que los asesinatos reproducen formas de violencia procedentes del pasado. El caso también tiene una dimensión personal para Ana Arén, cuyas propias incógnitas vitales terminan vinculadas a la resolución de los crímenes.",
+      "texto": "Los asesinatos de Nina Vidal y María Vives reproducen suplicios históricos asociados a Craso e Hipatia de Alejandría. En No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos), la investigación policial de Ana Arén avanza contra el tiempo mientras los crímenes revelan conexiones con su propia vida.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Penguin Bolsillo contiene 552 páginas en castellano y se presenta en formato de bolsillo. Recoge el cierre de la trilogía de Ana Arén, iniciada con No soy un monstruo y seguida por La química del odio.",
+      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) pertenece a la campaña Ahora por menos. Penguin Bolsillo presenta esta edición limitada en castellano, con 552 páginas y encuadernación de bolsillo. El ISBN 9791388147593 identifica esta versión de la novela de Carme Chaparro.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "edicion",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo permite incorporar el desenlace de la trilogía a una colección física. Sus 552 páginas ofrecen una extensión considerable para quienes prefieren repartir la investigación policial entre varias sesiones de lectura.",
+      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) cuenta con opciones de tapa dura y tapa blanda. La edición concreta de Penguin Bolsillo corresponde a la segunda, con 552 páginas y presentación de bolsillo; la tapa dura figura como otra opción de formato.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Delito: Edición limitada a precio especial (Colección Especial) comparte autoría con esta novela de Carme Chaparro y sitúa varias muertes en el centro de la historia. En Delito, las víctimas caen simultáneamente desde un hotel; en No decepciones a tu padre, los asesinatos reproducen torturas históricas y la investigación conecta con el pasado de Ana Arén.",
+      "texto": "Delito: Edición limitada a precio especial (Colección Especial) comparte con No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) la autoría de Carme Chaparro y el misterio en torno a varias muertes. En Delito, diez personas caen simultáneamente desde un hotel de Madrid; en No decepciones a tu padre, Ana Arén investiga asesinatos que reproducen torturas históricas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -54,6 +60,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66b1ac01273e9265",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5b1427323f50274a",
+  "origen": "copilot-web"
 }

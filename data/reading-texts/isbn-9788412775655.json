@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de relatos de ciencia ficción y narrativas contemporáneas, y que buscan historias cortas con perspectivas especulativas; no se adapta a quien prefiere novelas históricas o de fantasía épica.",
+      "texto": "Exogamia 1.3, de Ramon Caride Ogando, pertenece al ámbito de la ciencia ficción y los relatos. Esa doble clasificación orienta la lectura hacia la ficción especulativa y las formas narrativas breves. La denominación 1.3 forma parte del título, pero no establece por sí sola un orden de lectura dentro de una serie.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al igual que Exogamia 1.3, Abrazando la revolución y Afectófono: Cuentos de ciencia ficción sobre dramas relacionales: 225 (Narrativa) exploran escenarios futuristas y conflictos humanos, pero mientras Exogamia forma parte de una serie centrada en la exogamia, el primero aborda la revolución social y el segundo recopila cuentos autónomos con tono más experimental.",
+      "texto": "Máscara (N.Ed.): Maska (Los Aerolitos), de Stanislaw Lem, sirve como referencia de ciencia ficción para situar Exogamia 1.3. La obra de Ramon Caride Ogando aparece vinculada también a los relatos, mientras que el título afín identifica expresamente la colección Los Aerolitos. La comparación permite distinguir la clasificación narrativa de Exogamia 1.3 de la identificación editorial del otro libro.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412354393",
-        "isbn-9791388263439"
+        "isbn-9791387641481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b68fcdd39177158a",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "origen": "copilot-web"
 }

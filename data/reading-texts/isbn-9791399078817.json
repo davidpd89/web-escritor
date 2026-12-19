@@ -4,26 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de historia interesados en Deadwood y en el salvaje Oeste. Con 464 páginas de Peter Cozzens, no encaja con quien busque una novela ni un repaso breve.",
+      "texto": "Encaja con lectores adultos interesados en la historia del Oeste americano y en el sello especializado de Desperta Ferro Ediciones. Quienes busquen ficción romántica, guías rápidas o manuales ajenos a la historia no encontrarán su terreno.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, el formato de esta edición de Desperta Ferro Ediciones. Para un libro de 464 páginas, esa cubierta facilita llevarlo en la mochila frente a una edición más rígida.",
+      "texto": "La tapa blanda de 464 páginas sirve para estudio o lectura sostenida en mesa y se adapta bien a biblioteca personal. No se ofrece en tapa dura, Kindle ni audiolibro en este catálogo.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c20d356b9b9118dc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

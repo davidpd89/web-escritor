@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan cocina centrada en patés y terrinas, según el título. No encaja con quien quiere un recetario general amplio, porque consta de 64 páginas.",
+      "texto": "Pates y terrinas (Sin coleccion) acota su asunto a patés y terrinas, sin abarcar la cocina en general, y lo firman ORTEGA,S. y ORTEGA,I. La obra salió el 2004-09-01 en castellano, con 64 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para consultar en cocina un libro de 64 páginas. Su brevedad facilita tenerlo a mano mientras se prepara una receta.",
+      "texto": "Planeta Cómic deja Pates y terrinas (Sin coleccion), de ORTEGA,S. y ORTEGA,I., en tapa blanda con 64 páginas. El ISBN 9788467411041 identifica esa edición en castellano de 2004-09-01, sin Kindle ni audiolibro asociados a la misma referencia.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 101 recetas de pasta (SABORES) porque ambos se orientan a recetas concretas. Se diferencian en el plato central: este se centra en patés y terrinas y el otro en pasta.",
+      "texto": "El libro del salmorejo: Historia de un viaje milenario (Gastronomía), de Almudena Villegas Becerril, comparte el foco en un plato concreto, el salmorejo. Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción), de Alma Obregón, se desplaza a recetas dulces.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425342738"
+        "isbn-9788408284635",
+        "isbn-9788492924479"
       ]
     }
   ],

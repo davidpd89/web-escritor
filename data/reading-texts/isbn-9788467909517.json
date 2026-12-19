@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca cómic y novela gráfica en castellano en formato corto. Nom 56 donde la tierra arde, de Giuseppe Galeani, tiene 128 páginas en tapa dura y se incluye en biografías y memorias; quien no quiera cómic de no ficción o prefiera texto sin imágenes no encajará.",
+      "texto": "Giuseppe Galeani firma Nom 56 donde la tierra arde como cómic y novela gráfica. Sus 128 páginas lo colocan en una lectura gráfica extensa, no en un álbum breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es tapa dura de Norma Editorial con 128 páginas. La cubierta rígida protege mejor el dibujo y aguanta relecturas. Funciona bien como ejemplar de colección y regalo.",
+      "texto": "128 páginas en tapa dura componen la edición de Norma Editorial. Salió en castellano el 5 de diciembre de 2012.",
       "evidencias": [
-        "formato_edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 200 de psa, de Javier Marquina, Vicente Benavent, que según su descripción cuenta en primera persona el declive por enfermedad de próstata, Nom 56 donde la tierra arde, de Giuseppe Galeani, aborda materia biográfica en cómic. Uno es testimonio en prosa y el otro es novela gráfica de 128 páginas, con distinto tono y público por el uso de la imagen.",
+      "texto": "Arrugas [Español], de Paco Roca, comparte el terreno gráfico con Nom 56 donde la tierra arde. La diferencia visible está en la autoría y en el título, que aquí incorpora el número 56 y la imagen de la tierra que arde.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467985665"
+        "isbn-9788496815391"
       ]
     }
   ],

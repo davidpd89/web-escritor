@@ -1,28 +1,32 @@
 {
   "id": "isbn-9788494488030",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que necesitan un primer curso de economía con enfoque de manual y 788 páginas. Quien busque una lectura breve de divulgación o ficción encontrará aquí otro tipo de libro.",
+      "texto": "Daron Acemoglu, David Laibson y John A. List firman un primer curso de economía inspirado en el mundo real. Su extensión, 788 páginas, corresponde a un manual de estudio continuado.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, pensada para consultar un manual de 788 páginas sobre la mesa. Es un volumen grueso, menos cómodo para llevar a diario que un libro breve.",
+      "texto": "788 páginas en tapa blanda componen Economía: Un primer curso inspirado en el mundo real (SIN COLECCION), de Antoni Bosch Editor. La presentación en castellano, fechada el 10 de mayo de 2017, lleva el ISBN 9788494488030.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Por qué fracasan los países: Edición limitada a precio especial (Colección Especial) en compartir a Daron Acemoglu entre sus autores. Se diferencia porque este título se presenta como un primer curso, con David Laibson y John A. List también como autores.",
+      "texto": "Por qué fracasan los países: Edición limitada a precio especial (Colección Especial) comparte a Daron Acemoglu, pero plantea una pregunta sobre países. Economía: Un primer curso inspirado en el mundo real (SIN COLECCION) se presenta, en cambio, como curso inicial firmado por tres autores.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf0df40ab9baf30c",
+  "fuente_hash": "1fdf0d8e004cc386",
   "origen": "meta-web"
 }

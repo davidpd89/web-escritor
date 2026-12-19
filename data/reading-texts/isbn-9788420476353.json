@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788420476353",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la madera y la vida en los bosques, como señala el subtítulo. No encaja con quien busque ficción, y sus 192 páginas mantienen un alcance contenido.",
+      "texto": "El libro de la madera: Una vida en los bosques (Literaturas) trata sobre la madera y la vida forestal desde el ámbito del ocio y las aficiones. Lars Mytting firma esta edición de Alfaguara, destinada a lectores adultos interesados en la relación entre los bosques y la madera.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Alfaguara es en tapa blanda y no consta alternativa digital. Con 192 páginas, se lee bien en casa y se puede llevar a una casa de campo o de fin de semana sin un volumen rígido. Al tratar de madera y bosques, el papel encaja con consultarlo por capítulos y volver a pasajes concretos.",
+      "texto": "Alfaguara publica El libro de la madera: Una vida en los bosques (Literaturas) en tapa blanda, con 192 páginas en castellano. Esta edición apareció el 2023-02-28 y pertenece a la colección Literaturas, tal como indica su título.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo se sitúa junto a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, dentro del tiempo libre. Se diferencia de 100 motivos para que te guste el rugby: 38 (Cien x 100), de Fernando Castán, porque aquí el tema es la madera y los bosques.",
+      "texto": "Ciencia de la escalada y otras mentiras: De la teoría a la realidad comparte con El libro de la madera: Una vida en los bosques (Literaturas) el interés por actividades relacionadas con el entorno natural. Gonzalo Riobó Brosse plantea una relación entre teoría y práctica de la escalada; Lars Mytting centra su libro en la madera y los bosques.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418735837",
-        "isbn-9791399267525"
+        "isbn-9788498297270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eed2f20ecfcf366b",
-  "origen": "meta-web"
+  "fuente_hash": "051fd2ddaee31b1b",
+  "origen": "copilot-web"
 }

@@ -4,24 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en una introducción breve a la astrología, en un volumen de 128 páginas. El pequeño libro de Astrología (NUU) no encaja con quien busque ficción ni un estudio académico extenso sobre el tema.",
+      "texto": "Quienes se interesan por la astrología en un formato breve tienen en Judith Hurrell una introducción de 128 páginas. No convendrá a quien busque un tratado técnico exhaustivo o rechazo frontal a los temas esotéricos.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, una presentación cuidada para un libro corto de 128 páginas pensado para consultarse y regalarse. No hay edición en tapa blanda entre los formatos disponibles para llevarlo con menos peso.",
+      "texto": "La tapa dura de NUU concentra 128 páginas en un objeto manejable para consulta puntual o regalo de bolsillo. Sin versión digital ni audio en esta ficha, queda descartado para quienes leen en móvil o escuchan narraciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4974d641a21beabd",
-  "origen": "meta-web"
+  "fuente_hash": "177137c4055d4276",
+  "origen": "gemini-web"
 }

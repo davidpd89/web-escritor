@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca Poesía en castellano de Pedro Vasquez en una lectura corta. Noches De Nostalgia tiene 126 páginas en tapa blanda; no encaja si se espera novela o ensayo histórico.",
+      "texto": "Pedro Vasquez anuncia noches y nostalgia en Noches De Nostalgia, un conjunto de poemas de 126 páginas. Salió en Lulu.com el 24 de junio de 2017, con ISBN 9781387057993. El motivo nocturno del título y esa extensión media son las referencias concretas para situarlo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en Tapa blanda, con 126 páginas. Esa encuadernación de Lulu.com facilita llevarlo y anotar, sin alternativa en tapa dura, Kindle o audiolibro en esta ficha.",
+      "texto": "9781387057993 remite a Noches De Nostalgia, de Pedro Vasquez, como Tapa blanda · Lulu.com. La presentación en castellano está fechada el 24 de junio de 2017 y alcanza 126 páginas. No consta otra variante para ese ISBN.",
       "evidencias": [
+        "isbn13",
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "edicion",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Cuando el amor llega, también de Pedro Vasquez, por compartir autor y registro poético en castellano. Frente a (B)andadas, de David Rejas Plazas, que es otra propuesta poética del catálogo, Noches De Nostalgia mantiene el foco en el mismo autor con 126 páginas en tapa blanda.",
+      "texto": "Cuando el amor llega comparte la firma de Pedro Vasquez con Noches De Nostalgia, pero cambia el momento que anuncia el título. Allí manda la llegada del amor; aquí, unas noches asociadas a la nostalgia, en un conjunto de 126 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
+        "titulo",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781365426162",
-        "isbn-9791388532122"
+        "isbn-9781365426162"
       ]
     }
   ],

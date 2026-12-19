@@ -1,41 +1,48 @@
 {
   "id": "isbn-9781435739703",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto breve, de 104 páginas, sobre kimbanda firmado por Bàbá Osvaldo Osvaldo Omotobàtálá. No encaja con quien busca ficción o un tema religioso distinto del que nombra el título.",
+      "texto": "La kimbanda es el asunto que identifica Reino de kimbanda, de Bàbá Osvaldo Osvaldo Omotobàtálá. El libro pertenece al ámbito de religión y espiritualidad y se orienta temáticamente hacia el conocimiento de esta tradición religiosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reino de kimbanda, de Bàbá Osvaldo Osvaldo Omotobàtálá, se ofrece en tapa blanda. Con 104 páginas, resulta fácil de llevar a sesiones de estudio, consultar por partes y guardar junto a otros textos breves. Al ser fino, no necesita tapa dura para manejarse bien, pero la cubierta flexible se resentirá antes si se transporta suelto.",
+      "texto": "Reino de kimbanda reúne 104 páginas en una edición de tapa blanda publicada por Lulu.com. El volumen está escrito en castellano y se centra, según su título, en la kimbanda dentro del ámbito de la religión y la espiritualidad. La edición, identificada con el ISBN 9781435739703, corresponde a la publicación de 2008 de Bàbá Osvaldo Osvaldo Omotobàtálá.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El merindinlogun en el batuque, también de Bàbá Osvaldo Osvaldo Omotobàtálá, por compartir autoría y ámbito espiritual. Se diferencia en el tema nombrado: aquí es Reino de kimbanda y allí es el batuque.",
+      "texto": "El merindinlogun en el batuque, de Bàbá Osvaldo Osvaldo Omotobàtálá, comparte autor y ámbito espiritual con Reino de kimbanda, pero concentra su título en el merindinlogun y el batuque, mientras que Reino de kimbanda toma la kimbanda como referencia principal. El regreso a la raíz jéjé-nagó, de Bàbá Osvaldo Osvaldo Omobàtálá, introduce otra referencia religiosa y plantea desde su título una vuelta a las raíces jéjé-nagó.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781435737440"
+        "isbn-9781435737440",
+        "isbn-9781435748750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "812e8c110656eb11",
-  "origen": "meta-web"
+  "fuente_hash": "9ace0ebd22f4d5bd",
+  "origen": "copilot-web"
 }

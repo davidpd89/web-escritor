@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781435737440",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien practica o estudia el batuque y quiere un texto específico. El merindinlogun en el batuque figura en religión y espiritualidad. No es ensayo académico general ni novela.",
+      "texto": "El merindinlogun en el batuque, de Bàbá Osvaldo Osvaldo Omotobàtálá, centra su asunto en el merindinlogun dentro del batuque. Su enfoque temático corresponde a lectores interesados en estas prácticas religiosas concretas, dentro del ámbito de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El merindinlogun en el batuque solo consta en Tapa blanda, edición de Lulu.com en castellano. Con 72 páginas, es muy breve y pensado para consulta rápida durante la práctica. Publicado el 16 de febrero de 2008, cabe en cualquier bolso.",
+      "texto": "Las 72 páginas de El merindinlogun en el batuque forman una edición en tapa blanda publicada por Lulu.com. El volumen está en castellano, apareció el 16 de febrero de 2008 y lleva el ISBN 9781435737440.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y tradición con Reino de kimbanda, ambos de Bàbá Osvaldo Osvaldo Omotobàtálá. Se distingue de Caminos de Ifá. Odi y Omolúos por línea religiosa: uno es batuque y el otro es Ifá.",
+      "texto": "Reino de kimbanda, de Bàbá Osvaldo Osvaldo Omotobàtálá, comparte autor y ámbito religioso con El merindinlogun en el batuque, pero identifica la kimbanda como asunto central en lugar del merindinlogun y el batuque. Cultura y religiosidad jeje-nagó, de Bàbá Osvaldo Omotobàtálá, amplía la comparación hacia una tradición religiosa nombrada expresamente en su título, frente al tema más delimitado de El merindinlogun en el batuque.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781435739703",
-        "isbn-9781105074141"
+        "isbn-9781435738218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa371a6e506f12d4",
-  "origen": "meta-web"
+  "fuente_hash": "67cd6a47aa797034",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788491567240",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el arte y en la figura de Joan Hernandez Pijuan. Su orientación artística y autoría colectiva responden a intereses distintos de los de quien busca una novela o una lectura de ficción.",
+      "texto": "Joan Hernandez Pijuan es el destinatario nombrado en Complicitats - A Joan Hernandez Pijuan, clasificado en Arte y diseño. Ajuntament de Barcelona lo publica con Varios autores y fecha editorial 2026-09-18. Ese nombre propio lo separa de un volumen general de arte.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "editorial",
         "autores",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece una publicación artística de 110 páginas fácil de transportar. Su extensión permite consultarla en sesiones breves y conservarla junto a otras publicaciones especializadas en arte.",
+      "texto": "110 páginas en tapa blanda forman Complicitats - A Joan Hernandez Pijuan. Ajuntament de Barcelona lo edita en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS) comparte con este libro la temática artística y la autoría colectiva. Ambas publicaciones se articulan alrededor de figuras diferentes del ámbito artístico, por lo que la elección depende del interés del lector por cada una de ellas.",
+      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS) comparte el terreno artístico con Complicitats - A Joan Hernandez Pijuan. Galerías 04 (Arquitectura) se orienta hacia la arquitectura, frente al nombre propio que centra este volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789509509504"
+        "isbn-9789509509504",
+        "isbn-9791387634704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7953accb8a412e8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4b3cce939299551",
+  "origen": "meta-web"
 }

@@ -1,42 +1,50 @@
 {
   "id": "isbn-9788498747959",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren aprender costura con Alison Smith mediante guía paso a paso, puntos, técnicas, patrones y proyectos. El título distingue proyectos para vestir y para el hogar, así que sirve tanto para ropa como para piezas domésticas en un solo tomo de 352 páginas. No encaja con quien solo busca patrones sueltos sin explicación de técnicas ni puntos.",
+      "texto": "Quienes desean ampliar sus conocimientos de costura doméstica encontrarán en Alison Smith una guía que abarca tanto la confección de ropa como las labores para el hogar. Su planteamiento combina el aprendizaje de procedimientos de costura con su aplicación a proyectos concretos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Puntos, técnicas, patrones y proyectos constituyen los componentes del manual de Alison Smith. Las instrucciones siguen un planteamiento paso a paso que relaciona los procedimientos de costura con la elaboración de piezas textiles.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de Editorial el Drac, con 352 páginas, sin edición digital entre los formatos disponibles. Ese formato ayuda a mantenerlo abierto junto a la máquina de coser mientras se siguen proyectos, patrones y técnicas. A cambio, es un tomo grueso para llevar fuera del espacio de costura.",
+      "texto": "Editorial el Drac publica la versión actualizada del manual de Alison Smith en tapa dura y con 352 páginas. El volumen está escrito en castellano y corresponde a la publicación del 15 de julio de 2025.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Prendas de vestir (Hecho a mano): Guía completa paso a paso para crear tu propia ropa (Manualidades DK), también de Alison Smith. Se diferencia porque El gran libro de la costura. Nueva edición actualizada: Guía paso a paso con proyectos para vestir y para el hogar. Puntos. Técnicas. Patrones. Proyectos incluye también proyectos para el hogar.",
+      "texto": "Prendas de vestir (Hecho a mano): Guía completa paso a paso para crear tu propia ropa (Manualidades DK) comparte la enseñanza progresiva de técnicas de confección, aunque limita sus proyectos a la ropa. Bolsos, accesorios y quilts creativos de patchwork: 44 proyectos con sus patrones también trabaja con patrones textiles, pero se especializa en el patchwork en lugar de ofrecer una guía general de costura.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780241856819"
+        "isbn-9780241856819",
+        "isbn-9788498748123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73dc33738deaab8a",
-  "origen": "meta-web"
+  "fuente_hash": "0ea2087608a867ca",
+  "origen": "chatgpt-web"
 }

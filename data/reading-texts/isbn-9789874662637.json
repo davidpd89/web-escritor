@@ -1,46 +1,45 @@
 {
   "id": "isbn-9789874662637",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien completa la serie de Abu Hamid Muhammad Al-Gazzali en religión y espiritualidad. No encaja con quien empieza por primera vez, porque el título lo identifica como tomo 4 y consta de 520 páginas.",
+      "texto": "Abu Hamid Muhammad Al-Gazzali y la felicidad articulan este cuarto tomo, pensado para quien sigue la serie completa. El título lo identifica como el tomo 4 de La alquimia de la felicidad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda en Editorial Yerrahi, con 520 páginas en castellano. Al ser el tomo 4, el peso pide lectura en casa y reserva de marca para retomar capítulos largos. En tapa blanda se abre con comodidad para consulta continuada de la serie de Abu Hamid Muhammad Al-Gazzali.",
+      "texto": "Abu Hamid Muhammad Al-Gazzali ocupa 520 páginas en este tomo 4 de La alquimia de la felicidad, publicado por Editorial Yerrahi el 17 de octubre de 2019. Va en tapa blanda y castellano, sin otro formato disponible para un volumen de esa extensión.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "idioma",
         "titulo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a La alquimia de la felicidad - tomo 2, del mismo autor, comparte serie y editorial, pero este es el tomo 4. Frente a El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din, coincide en autor y enfoque espiritual, con origen distinto dentro del Ihya.",
+      "texto": "La alquimia de la felicidad - tomo 3 es la entrega inmediatamente anterior del mismo autor y la misma obra. La alquimia de la felicidad - tomo 2 permite retroceder un paso más en esa secuencia.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9786316772060",
-        "isbn-9789874662613",
-        "isbn-9789874662620"
+        "isbn-9789874662620",
+        "isbn-9789874662613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30b4e7e08d30a999",
+  "fuente_hash": "58c6a79695f9379b",
   "origen": "meta-web"
 }

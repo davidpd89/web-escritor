@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a niños que comienzan a leer de forma autónoma y practican el reconocimiento de letras mayúsculas mediante historias de Stitch. Su finalidad de iniciación lectora lo diferencia de los libros destinados a niños que ya dominan la lectura de textos más complejos.",
+      "texto": "Stitch y Ángel protagonizan una historia en letra MAYÚSCULA para quien aprende a leer. Quien busque otro personaje de Disney o una lectura sin ese apoyo tipográfico no lo tiene en estas 48 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 48 páginas y permite que los pequeños manipulen el libro durante sus primeras lecturas. Su extensión facilita repartir la práctica lectora en sesiones breves, tanto en casa como fuera de ella.",
+      "texto": "Con 48 páginas, la tapa blanda se maneja con facilidad durante la práctica lectora y ocupa poco al guardarla. La lectura de Ángel, un nuevo experimento queda en papel, sin opción Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte personajes y público infantil con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos (Disney. Lilo & Stitch), aunque este último reúne varias historias. Frente a Agente Stitch 5. Los roedores de Roswell, centrado en un misterio intergaláctico, la historia de Ángel se distingue por su finalidad expresa de aprendizaje lector mediante mayúsculas.",
+      "texto": "Agente Stitch 4. Doble desafío: Narrativa comparte personaje y autoría de Disney con esta historia de Ángel. Cambia el planteamiento: aquel se presenta como narrativa y este como aprendizaje con letra MAYÚSCULA, identificado en el título como el n.º 6.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387901516",
-        "isbn-9791387901943"
+        "isbn-9791387901493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ec869c4e2a0aefe",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

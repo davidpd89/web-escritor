@@ -1,42 +1,42 @@
 {
   "id": "isbn-9788410778818",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara la promoción interna de Administrativos del Ayuntamiento de Madrid y necesita el Temario 1 en 472 páginas. No encaja con quien oposite a otra administración o busque lectura general sobre política.",
+      "texto": "Administrativos del Ayuntamiento de Madrid y Promoción Interna delimitan este Temario 1 de Adams. El título lo vincula a Temarios 1 y 2 Administrativos de Ayuntamiento de Madrid, promoción interna (OC).",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, de Adams, sus 472 páginas se pueden subrayar, marcar con pestañas y llevar a la academia o al trabajo sin cargar una encuadernación rígida. Para un Temario 1 de promoción interna, ese uso diario sobre papel pesa más que conservarlo intacto en la estantería. Es el formato disponible, sin opción en pantalla para estudiar en el móvil entre trayectos.",
+      "texto": "472 páginas en tapa blanda componen el Temario 1 de Administrativos del Ayuntamiento de Madrid en Adams. En castellano y fechado en 2026-06-03, no ofrece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Temario 1 Escala Auxiliar Administrativa Universidad Carlos III por ser también un temario administrativo de Varios autores. La diferencia es la plaza: Ayuntamiento de Madrid y promoción interna aquí, frente a escala auxiliar universitaria en el otro.",
+      "texto": "Temario 3 Administrativos de la Comunidad de Madrid cambia Ayuntamiento de Madrid por Comunidad de Madrid y Temario 1 por Temario 3. Temario 1 Escala Auxiliar Administrativa Universidad Carlos III mantiene Temario 1, pero apunta a Universidad Carlos III.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410779945",
         "isbn-9788410779402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "164b5d08f2b7ddb3",
+  "fuente_hash": "ac91a4a4cadacd10",
   "origen": "meta-web"
 }

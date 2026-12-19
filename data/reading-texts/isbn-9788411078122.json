@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los clásicos y de la narrativa contemporánea en edición de Tusquets Editores. No encaja con quien busque una novela corta y ligera, porque tiene 368 páginas y se publica en tapa blanda.",
+      "texto": "La edad de la inocencia (Andanzas) encaja con lectores adultos interesados en los clásicos literarios y en la narrativa de Edith Wharton. Sus 368 páginas ofrecen una lectura de extensión media, alejada de quienes buscan relatos breves o literatura infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda es de Tusquets Editores y pertenece a Andanzas, con 368 páginas en castellano. Ese volumen se maneja bien en casa para leer con calma y volver atrás cuando la trama lo pide. En Kindle se lleva el mismo texto entero en el móvil, sin el peso del papel, y resulta más práctico para leer fuera de casa.",
+      "texto": "La edición en tapa blanda reúne 368 páginas en castellano y permite incorporar la obra a una biblioteca de clásicos sin recurrir a una encuadernación rígida. La versión Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de la alegría y Las costumbres nacionales: 123 (Minus) permiten continuar explorando la narrativa de Edith Wharton desde obras independientes. La primera comparte autoría con La edad de la inocencia (Andanzas), mientras que la segunda centra su conflicto en las aspiraciones de ascenso social de una familia enriquecida.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092306",
+        "isbn-9788411782982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cb5f3c3d6e6fd4ce",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791387745332",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que ya conocen a Elvira Sastre o quieren leerla en verso. Tiene 122 páginas, así que no encaja con quien busca una novela extensa ni con quien prefiere narrativa en prosa.",
+      "texto": "122 páginas de poesía de Elvira Sastre componen Baluarte: 1303. Quien busque narrativa larga o ensayo encontrará poemas, no una historia en prosa continuada.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Visor Libros, dentro de Visor de Poesía, así que la decisión es leer Baluarte: 1303 en papel o no leerlo en esta edición. Sus 122 páginas dan un volumen fino y ligero para llevar en el bolso, leer a ratos y subrayar poemas de Elvira Sastre. También funciona como regalo manejable para un lector de poesía, sin el grosor ni el peso de una novela extensa.",
+      "texto": "Elvira Sastre publica Baluarte: 1303 en tapa blanda de Visor Libros, con 122 páginas de poesía. El ejemplar ligero se lleva para leer un poema, marcarlo y releerlo sin el peso de una tapa dura. No hay Kindle entre los formatos disponibles, por lo que la lectura en el móvil queda fuera.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En defensa de la memoria (Sin límites), de Elvira Sastre, comparte autoría con Baluarte: 1303. Frente a las 122 páginas de poesía de Baluarte: 1303, aquel título se mueve entre memorias, ensayo y poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410190849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4051bf78423abe8b",
+  "fuente_hash": "3150fccbc45de64f",
   "origen": "meta-web"
 }

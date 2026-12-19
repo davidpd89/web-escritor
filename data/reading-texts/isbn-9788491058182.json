@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores adultos que quieran abordar un conjunto amplio de Fiódor M. Dostoievski, con 1401 páginas reunidas en un estuche. No es la mejor opción para quien desee empezar por una obra corta o evitar volúmenes de gran extensión.",
+      "texto": "Tres títulos en un estuche, Crimen y castigo, Memorias del subsuelo y El idiota, sirven a quien quiera leer seguido a Fiódor M. Dostoievski. No encaja con quien busque una lectura breve.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el conjunto de 1401 páginas ofrece presencia física de colección, aunque resulta pesado para llevar a diario. Kindle reduce el espacio en mochila o bolso para leer en dispositivo electrónico.",
+      "texto": "1401 páginas con Crimen y castigo, Memorias del subsuelo y El idiota se leen por partes en tapa blanda, en casa. Kindle evita cargar el estuche completo y permite cambiar de título en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El idiota: Ediciones icónicas, comparte autoría de Fiódor M. Dostoievski pero integra más material en un mismo estuche. Con Humillados y ofendidos mantiene el mismo autor, con un encuadre de obra individual frente a este conjunto.",
+      "texto": "Lata Dostoievski: Ediciones icónicas, de Fiódor M. Dostoievski, también reúne clásicos en estuche. Este conjunto suma Memorias del subsuelo y El idiota junto a Crimen y castigo.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788491057314",
         "isbn-9788491058175",
-        "isbn-9788491058564"
+        "isbn-9788491058892",
+        "isbn-9788430628742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37ed7a54a497a567",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

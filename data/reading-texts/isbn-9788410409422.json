@@ -1,32 +1,34 @@
 {
   "id": "isbn-9788410409422",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que buscan adquirir conocimientos básicos sobre el autismo desde una perspectiva científica. Por su planteamiento introductorio, responde mejor a una primera aproximación conceptual que a la búsqueda de contenidos centrados exclusivamente en experiencias personales.",
+      "texto": "Autismo: Fundamentos básicos: 8 (Desarrollos Diferentes) está orientado a lectores adultos que buscan formación introductoria sobre el autismo. Sus 216 páginas y su clasificación como manual permiten situarlo como material de estudio sobre esta materia. No es una elección equivalente a una novela testimonial ni a una narración autobiográfica sobre experiencias personales.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda, con 216 páginas en castellano. El formato impreso facilita una lectura de estudio que permita marcar definiciones, incorporar anotaciones personales y recuperar conceptos durante consultas posteriores.",
+      "texto": "Las 216 páginas de Autismo: Fundamentos básicos: 8 (Desarrollos Diferentes) se ofrecen en tapa blanda. Esta edición de Editorial Sanz y Torres permite estudiar el contenido en papel y regresar a los apartados durante una consulta posterior. Su extensión es más contenida que la de un manual académico de varios cientos de páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial",
-        "titulo"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Métodos y diseños de investigación en contextos socioeducativos comparte la participación de José Quintanal Díaz e Isabel Martínez Sánchez. Mientras aquel volumen se ocupa de la metodología investigadora aplicada a entornos educativos y sociales, este libro concentra su atención en los conocimientos fundamentales sobre el autismo.",
+      "texto": "Métodos y diseños de investigación en contextos socioeducativos es una lectura afín a Autismo: Fundamentos básicos: 8 (Desarrollos Diferentes) por su orientación formativa y por compartir autores: Isabel Martínez Sánchez y José Quintanal Díaz. El primero se centra en métodos de investigación socioeducativa, mientras que el segundo aborda los fundamentos del autismo. La elección depende de si se busca metodología de investigación o formación sobre autismo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788410409446"
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8906e799bfbacab8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "11578129cf51e23b",
+  "origen": "copilot-web"
 }

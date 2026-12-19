@@ -1,43 +1,45 @@
 {
   "id": "isbn-9781105074127",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caminos de Ifá. Oyekun y Omolúos, de Ernesto Valdés Jane, es para quien estudia religión y espiritualidad centrado en Oyekun. Con 296 páginas, no encaja con quien busca ficción o un manual general sin foco en Omolúos.",
+      "texto": "Oyekun identifica Caminos de Ifá. Oyekun y Omolúos entre Odi, Ogunda y Otura en los títulos afines de Ernesto Valdés Jane. Quien busca Oyekun en Caminos de Ifá lo encuentra nombrado en este volumen. Sus 296 páginas ayudan a compararlo con esas entregas cercanas.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caminos de Ifá. Oyekun y Omolúos está en Tapa blanda según los formatos disponibles. La edición en tapa blanda con 296 páginas y publicación del 18 de enero de 2012 es el soporte previsto para este tomo.",
+      "texto": "296 páginas en tapa blanda publicó Lulu.com el 2012-01-18. La edición en castellano de Caminos de Ifá. Oyekun y Omolúos lleva el ISBN 9781105074127. Es el único formato disponible para este título.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "titulo",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminos de Ifá. Oyekun y Omolúos, de Ernesto Valdés Jane, estudia religión y espiritualidad centrado en Oyekun. Frente a Ceremonia, Ritos y Ofrendas a las Posiciones, de Ernesto Valdés Jane, coincide en autor y ámbito religioso y difiere por tratar caminos de Ifá.",
+      "texto": "Ceremonias y Caminos de Eggun comparte autor, Ernesto Valdés Jane, y la palabra Caminos en el título. Frente a Caminos de Ifá. Oyekun y Omolúos, aquel nombra Eggun y antepone Ceremonias.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781105021688"
+        "isbn-9781257990153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bd22de79d06f9f0",
+  "fuente_hash": "6a6f2ef0e7a54452",
   "origen": "meta-web"
 }

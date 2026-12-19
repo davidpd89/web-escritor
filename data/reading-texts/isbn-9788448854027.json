@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan relatos breves para gestionar frustraciones a través de ¡Estoy muy enfadado!: Cuentos para gestionar frustraciones (Emociones, valores y hábitos), de Begoña Ibarrola, Blanca Millán. No encaja con quien busque novela larga para adultos, porque son 96 páginas en tapa dura dentro de infantil.",
+      "texto": "La gestión del enfado y las frustraciones infantiles es el tema de ¡Estoy muy enfadado!: Cuentos para gestionar frustraciones (Emociones, valores y hábitos). Begoña Ibarrola y Blanca Millán presentan esta materia mediante cuentos, dentro de una colección dedicada a las emociones, los valores y los hábitos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 96 páginas, formato resistente al uso repetido y al préstamo entre manos pequeñas. Al ser de Beascoa en tapa dura aguanta mejor abrir y cerrar cuentos cortos que una blanda.",
+      "texto": "¡Estoy muy enfadado!: Cuentos para gestionar frustraciones (Emociones, valores y hábitos) tiene una edición de 96 páginas en tapa dura. Beascoa la publicó en castellano el 13 de febrero de 2020. El volumen reúne cuentos sobre el enfado y la gestión de las frustraciones infantiles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El extraordinario libro de la antigua Roma, de Blanca Millán, comparte autora e intención divulgativa, pero aquel explica civilización occidental y este trabaja emociones con frustraciones. Con El extraordinario libro de los piratas, de Blanca Millán, también de Blanca Millán, coincide el formato infantil ilustrado, aunque cambia el tema de piratas por hábitos y valores.",
+      "texto": "El extraordinario libro de los piratas comparte con ¡Estoy muy enfadado!: Cuentos para gestionar frustraciones (Emociones, valores y hábitos) la participación de Blanca Millán. Sin embargo, el primero anuncia un contenido centrado en los piratas, mientras que el segundo reúne cuentos infantiles sobre el enfado y las frustraciones. La diferencia principal está en el asunto que desarrolla cada libro.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370340735",
         "isbn-9788410845848"
       ]
     }
@@ -40,5 +41,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "261a481cebefc5fc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

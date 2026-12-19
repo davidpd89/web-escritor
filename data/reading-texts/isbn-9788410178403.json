@@ -4,38 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica y narrativa contemporánea de Marta San Miguel Flores. Quien busque un libro ajeno al pasado o una historia contemporánea sin marco histórico puede no encontrar aquí lo que espera.",
+      "texto": "Última escala: 366, de Marta San Miguel Flores, se sitúa entre la novela histórica y la narrativa contemporánea. Sus 232 páginas ofrecen una extensión intermedia para quien busca ficción vinculada a esos ámbitos. Por su orientación editorial, responde menos a quien busca manuales de historia, ensayos documentales o literatura fantástica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 232 páginas, cómoda para llevar y para leer en varias sesiones. Su extensión la hace accesible para quien quiere una novela histórica sin un volumen muy largo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, Última escala, de Marta San Miguel Flores, comparte el interés por el pasado, pero con otra historia y otra autora. Frente a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, se diferencia por ser una novela en prosa y no un relato centrado en náufragos.",
+      "texto": "Última escala: 366 cuenta con 232 páginas en tapa blanda, un formato físico manejable para leer durante desplazamientos o en casa. La edición de Libros del Asteroide está publicada en castellano y reúne toda esa extensión en un único volumen de papel.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788467985542",
-        "isbn-9791387643850"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "912209673304cf69",
-  "origen": "meta-web"
+  "fuente_hash": "6dd26e7f4bbcc462",
+  "origen": "copilot-web"
 }

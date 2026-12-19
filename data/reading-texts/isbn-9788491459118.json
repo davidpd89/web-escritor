@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que se preguntan por los estereotipos de género y quieren una guía breve para cuestionarlos. Sus 32 páginas lo hacen manejable para leer en una sentada o por partes. Quien busque una novela o un ensayo extenso para adultos no encontrará aquí ese formato.",
+      "texto": "Encaja con lectores infantiles que empiezan a reflexionar sobre las expectativas asociadas al género y con familias interesadas en conversar sobre ellas. Su planteamiento de guía breve responde a una finalidad educativa distinta de la lectura de ficción por entretenimiento.",
       "evidencias": [
         "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en la edición de Picarona. Sus 32 páginas hacen que el ejemplar resulte ligero y fácil de manejar para manos pequeñas. La tapa dura aguanta mejor el uso repetido y el préstamo entre lectores.",
+      "texto": "La edición en tapa dura tiene 32 páginas y ofrece una cubierta resistente para las consultas repetidas. Su extensión permite abordar el contenido en sesiones breves de lectura compartida, tanto en casa como en un contexto educativo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3530f04bd5b6e91c",
-  "origen": "meta-web"
+  "fuente_hash": "d2010d3c664bc435",
+  "origen": "chatgpt-web"
 }

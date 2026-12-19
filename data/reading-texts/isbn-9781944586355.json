@@ -1,43 +1,45 @@
 {
   "id": "isbn-9781944586355",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de religión y espiritualidad que buscan un texto de Paul Washer sobre evangelio y conversión. El Llamado Del Evangelio & La Conversion Verdadera tiene 195 páginas y no encaja con quien espera narrativa de ficción o poesía.",
+      "texto": "Paul Washer dedica El Llamado Del Evangelio & La Conversion Verdadera a explicar qué entiende por llamado del Evangelio y por conversión verdadera, los dos conceptos del título. Reformation Heritage Books lo editó en castellano en 2017, dentro de religión y espiritualidad, con 195 páginas. Esa extensión y ese enfoque doctrinal lo sitúan como tratado breve sobre conversión, no como devocionario ni como biografía.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Llamado Del Evangelio & La Conversion Verdadera está en tapa blanda con 195 páginas y también en Kindle. La tapa blanda sirve para anotar y prestar; el Kindle permite llevar las 195 páginas en el móvil y buscar pasajes.",
+      "texto": "195 páginas en tapa blanda o edición en Kindle: esas son las opciones de Reformation Heritage Books para El Llamado Del Evangelio & La Conversion Verdadera. No hay audiolibro entre los formatos de la ficha.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El Poder & El Mensaje del Evangelio (Recuperando El Evangelio), de Paul Washer, comparte autor, lengua y adscripción a religión y espiritualidad, y cambia el foco temático dentro del mismo proyecto. Frente a La Garantía & Las Advertencias Del Evangelio, de Paul Washer, coincide en autor y editorial de referencia, pero este título trata el llamado y la conversión verdadera.",
+      "texto": "El Poder & El Mensaje del Evangelio (Recuperando El Evangelio), de Paul Washer, comparte autor y Evangelio como centro, con el acento en poder y mensaje. Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio: 503 (El Pozo de Siquén), de Dolores Aleixandre, propone lectura orante frente al planteamiento de Paul Washer.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781944586034",
-        "isbn-9781944586737"
+        "isbn-9788429333107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95fc76c9c677770e",
+  "fuente_hash": "f4888d67b63de2b1",
   "origen": "meta-web"
 }

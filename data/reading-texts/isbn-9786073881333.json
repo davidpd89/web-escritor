@@ -1,42 +1,47 @@
 {
   "id": "isbn-9786073881333",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la magia desde una perspectiva espiritual y de fortalecimiento personal. La tierra, el aire, el fuego, el agua y el espíritu constituyen sus referencias temáticas, por lo que responde a una búsqueda distinta de la de quienes desean leer una novela fantástica o estudiar ciencias naturales.",
+      "texto": "Tierra, aire, fuego, agua y espíritu en el subtítulo inglés orientan a quien busca una guía de los cinco elementos. Gabriela Herstik firma 352 páginas en castellano sobre esa materia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cinco elementos dan título a la propuesta de Gabriela Herstik: La magia de los cinco elementos. El subtítulo Bewitching the Elements lo plantea como guía para empoderarse a través de Earth, Air, Fire, Water, and Spirit.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La guía se presenta en tapa blanda, con 352 páginas en castellano. Su formato permite alternar la lectura continuada con consultas sobre los distintos elementos, además de utilizar marcadores y anotaciones para localizar los pasajes de interés personal.",
+      "texto": "352 páginas constan en tapa dura, tapa blanda, Kindle y audiolibro. Penguin Random House Grupo Editorial presenta la tapa blanda en castellano; las demás vías añaden encuadernación rígida, pantalla y audio.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la práctica espiritual con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte. La diferencia reside en el enfoque: Gabriela Herstik vincula el crecimiento personal con los elementos naturales y el espíritu, mientras que Clara Duarte lo sitúa dentro de la devoción cristiana.",
+      "texto": "El principio Zen / The Zen Principle, de Osho, se anuncia desde el Zen en su título bilingüe. La magia de los cinco elementos / Bewitching the Elements: A Guide to Empowering Yourself Through Earth, Air, Fire, Water, and Spirit organiza en cambio su guía en torno a tierra, aire, fuego, agua y espíritu.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9786073874342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcf1501009f2e3bc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "705fac57a85d9280",
+  "origen": "meta-web"
 }

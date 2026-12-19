@@ -1,43 +1,44 @@
 {
   "id": "isbn-9788422023951",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una biblia en castellano para consulta y lectura continuada, con 3024 páginas. Es una edición para tener localizada en casa y volver a pasajes concretos, no para terminarla en un plazo corto. Quien quiera una selección breve, una edición infantil o un libro ligero para llevar a diario encontrará un volumen excesivo.",
+      "texto": "3024 páginas definen La biblia. Escrutad las Escrituras (Al cromo) como una biblia completa en un solo volumen. BAC - Biblioteca de Autores Cristianos la firma con Varios autores en castellano.",
       "evidencias": [
-        "titulo",
-        "idioma",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, pero sus 3024 páginas forman un bloque muy grueso que se maneja mejor apoyado sobre una mesa. La cubierta flexible reduce rigidez, no el volumen, así que transportarlo a menudo resulta incómodo. Encaja para consulta en casa; para llevarlo fuera de forma habitual, el tamaño manda más que el formato.",
+      "texto": "3024 páginas quedan reunidas en tapa blanda en La biblia. Escrutad las Escrituras (Al cromo). BAC - Biblioteca de Autores Cristianos la fecha en 2025-09-24 y no suma tapa dura, Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con El Corán por ser ambos textos religiosos de referencia de Varios autores. La diferencia práctica está en la escala: esta biblia alcanza 3024 páginas y se plantea como volumen de consulta. Frente a Escuchar, cuyo título sugiere un tema único, aquí la decisión es hacerse con el texto bíblico completo en castellano.",
+      "texto": "Nuevo testamento versión oficial confer.episcopal 2ª ed se limita, por su título, al Nuevo testamento, mientras La biblia. Escrutad las Escrituras (Al cromo) abarca la biblia. Evangelio según san Mateo (Comprender la palabra) reduce aún más el foco a san Mateo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491050728",
-        "isbn-9788419797568"
+        "isbn-9788422024361",
+        "isbn-9788422024170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eacfdedf0ee0df5b",
+  "fuente_hash": "996bc6ab6a63b42c",
   "origen": "meta-web"
 }

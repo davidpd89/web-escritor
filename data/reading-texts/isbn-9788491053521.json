@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer a Karl Marx en una antología, no en un solo texto breve, y asumen 928 páginas de lectura por partes. La clasificación en filosofía y en política y actualidad orienta sobre el tipo de textos que reúne el volumen. No encaja con quien busque ficción, una introducción corta o una lectura para terminar en pocos días.",
+      "texto": "Karl Marx es el autor de Llamando a las puertas de la revolución: Antología, un volumen de 928 páginas de Penguin Clásicos. Su carácter de antología y su inclusión en historia y poder y política marcan una lectura extensa de textos reunidos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de bolsillo reúne 928 páginas en papel para consultar y subrayar. En Kindle, esa misma extensión se lleva sin el peso del volumen y se busca por términos en pantalla.",
+      "texto": "Penguin Clásicos lo edita como libro de bolsillo en tapa blanda y también en Kindle. La referencia impresa suma 928 páginas, dato que distingue esta antología de Karl Marx de ediciones más breves.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La lucha de clases en Francia de 1848 a 1850: 65 (Biblioteca Histórica) comparte la autoría única de Karl Marx y acota el tema en el título. Compendio sobre la cuestión nacional: Karl Marx y Friedrich Engels añade a Friedrich Engels.",
+      "texto": "La lucha de clases en Francia de 1848 a 1850: 65 (Biblioteca Histórica), de Karl Marx, acota su tema a Francia y a los años 1848 a 1850 que figuran en el título. Llamando a las puertas de la revolución: Antología, en cambio, se presenta como antología de 928 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9798283023977",
         "isbn-9791387939632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40131bbc9b2422c0",
+  "fuente_hash": "146a81f3b90c4253",
   "origen": "meta-web"
 }

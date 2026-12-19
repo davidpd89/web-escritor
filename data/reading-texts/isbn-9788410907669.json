@@ -4,18 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Yvonne Vega encaja con lectores interesados en la combinación de fantasía, romance y poesía dentro de una lectura de extensión reducida. Sus 126 páginas se ajustan menos a quienes buscan narraciones fantásticas de largo recorrido.",
+      "texto": "Encaja con quien busca romance con fantasía en una extensión breve, 126 páginas de Yvonne Vega. No encaja con quien quiera una novela larga de fantasía ni con quien prefiera romance sin ese componente.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 126 páginas en un volumen de extensión reducida, fácil de transportar. Su presentación en papel permite conservar el ejemplar, señalar pasajes durante la lectura y retomarlos posteriormente.",
+      "texto": "El Eco de un alma desatada. La Brisa que nunca volvió, de Yvonne Vega, se ofrece solo en tapa blanda de Editorial Letra Minúscula, con 126 páginas que caben sin problema en un bolso o una mochila pequeña. Esa brevedad hace que el papel pese poco y que se pueda prestar o regalar sin el coste de espacio de una novela larga. Quien prefiera Kindle no tiene edición digital, aunque por extensión es un libro fácil de llevar encima en físico.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
       ]
@@ -24,5 +27,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "a781dae0646f27c6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

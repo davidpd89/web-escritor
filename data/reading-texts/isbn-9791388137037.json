@@ -4,31 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una narración breve de 128 páginas de Guillaume Dustan encuadrada en narrativa contemporánea. No encaja con quien quiera un manual extenso o una novela histórica larga, porque En mi cuarto (Reservoir Narrativa) se mueve en formato corto y contemporáneo.",
+      "texto": "Narrativa contemporánea de corto aliento define En mi cuarto, de Guillaume Dustan, dirigida a lectores adultos abiertos a ficciones breves y actuales. Quienes prefieran sagas extensas, manuales o divulgación no encontrarán aquí su registro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 25 últimos veranos (Memorias), comparte la etiqueta de narrativa en primera persona desde la editorial, pero se diferencia por el enfoque contemporáneo de 128 páginas de Dustan y no de memorias extensas. Con (A)típicas coincide en pertenecer a narrativa actual en castellano, aunque con autoría y extensión distintas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda reúne las 128 páginas de esta edición de Reservoir Books. Su brevedad favorece leerlo de una sentada o llevarlo encima, sin disponibilidad en formato electrónico ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas"
-      ],
-      "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4eae20af5095130",
-  "origen": "meta-web"
+  "fuente_hash": "17662438c418588c",
+  "origen": "gemini-web"
 }

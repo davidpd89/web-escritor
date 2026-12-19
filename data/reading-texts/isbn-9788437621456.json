@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan misterio en una novela de Antonio Muñoz Molina. No encaja con quien evita ese género o prefiere una lectura muy breve, porque consta de 304 páginas.",
+      "texto": "Beltenebros: 560 (Letras Hispánicas), de Antonio Muñoz Molina, pertenece al ámbito del misterio narrativo. Su inclusión en Letras Hispánicas permite identificar esta edición dentro de una colección literaria, mientras que el título señala el n.º 560 de esa colección.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como ejemplar físico de 304 páginas, cómodo para casa y desplazamientos cortos. En Kindle se lleva en el móvil o en un lector sin cargar el volumen.",
+      "texto": "Beltenebros: 560 (Letras Hispánicas) figura en tapa dura, tapa blanda y Kindle. Ediciones Cátedra publicó el 26 de abril de 2004 una edición de 304 páginas en tapa blanda y castellano, identificada con el n.º 560 de Letras Hispánicas; las otras opciones corresponden a tapa dura y formato digital.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Carlota Fainberg porque ambos son de Antonio Muñoz Molina. Se diferencian en la edición anunciada: este aparece en Letras Hispánicas y el otro se presenta solo con su título.",
+      "texto": "Plenilunio (Biblioteca A. Muñoz Molina) y El invierno en Lisboa (Biblioteca A. Muñoz Molina) son referencias próximas a Beltenebros: 560 (Letras Hispánicas) dentro de la narrativa de Antonio Muñoz Molina. La diferencia identificable está en su presentación editorial: las dos primeras pertenecen a Biblioteca A. Muñoz Molina, mientras que Beltenebros: 560 (Letras Hispánicas) aparece en Letras Hispánicas, de Ediciones Cátedra.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420441610"
+        "isbn-9788432225826",
+        "isbn-9788432225833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ec7e9a6a8636a1c",
-  "origen": "meta-web"
+  "fuente_hash": "789d8fa3ba41603a",
+  "origen": "copilot-web"
 }

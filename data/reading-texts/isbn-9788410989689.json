@@ -1,42 +1,42 @@
 {
   "id": "isbn-9788410989689",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien quiere acercarse a Dior desde el arte y el diseño, con una extensión contenida de 128 páginas. No encaja con quien busque una novela o un manual práctico de confección, porque Dior (Divulgación), de Varios autores, se presenta como obra de divulgación.",
+      "texto": "Dior centra este título de RBA Libros, incluido en arte y diseño, biografías y memorias y economía. La autoría registrada de Dior (Divulgación) es Varios autores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de RBA Libros. Ese formato protege mejor sus 128 páginas si se guarda en una estantería o se regala, a cambio de ser menos flexible para leerlo en desplazamientos.",
+      "texto": "RBA Libros ofrece Dior (Divulgación) en Tapa dura y Kindle. El volumen impreso suma 128 páginas en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Chanel (Divulgación), de Varios autores, y con Prada (Divulgación), de Varios autores, por compartir planteamiento y autoría colectiva. Cambia la casa protagonista: aquí es Dior y en los otros volúmenes son Chanel y Prada.",
+      "texto": "Louis Vuitton (Divulgación) sigue el mismo esquema de título con Divulgación entre paréntesis. Dior (Divulgación) cambia la firma protagonista, Dior frente a Louis Vuitton.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410989672",
-        "isbn-9788410989702"
+        "isbn-9788410989719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71d879809d1d860e",
+  "fuente_hash": "9bb6379b2d88c091",
   "origen": "meta-web"
 }

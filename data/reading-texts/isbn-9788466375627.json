@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788466375627",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee crónicas de viajes y quiere acompañar a Javier Reverte en Alaska y Canadá. No encaja con quien busque una guía práctica de rutas y alojamientos, porque El río de la luz de Javier Reverte es una crónica de 528 páginas sobre Alaska y Canadá.",
+      "texto": "Alaska y Canadá delimitan El río de la luz: Un viaje por Alaska y Canadá (Best Seller | Ficción). Javier Reverte dedica 528 páginas a ese recorrido, la extensión más larga entre los títulos citados de su catálogo afín.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, en libro de bolsillo, con 528 páginas, cómoda para llevar en el equipaje y leer durante un desplazamiento. El formato blando hace llevadero un volumen extenso, aunque conviene cuidarlo si se lee fuera de casa.",
+      "texto": "528 páginas tiene El río de la luz: Un viaje por Alaska y Canadá (Best Seller | Ficción) en Penguin Bolsillo. Penguin Bolsillo lo edita como libro de bolsillo en tapa blanda, en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Confines: Navegando aguas árticas y antárticas (Best Seller | Ficción), de Javier Reverte, este libro recorre Alaska y Canadá, mientras el otro navega por aguas árticas y antárticas. Ambos son crónicas del mismo autor, pero cambian el territorio y el medio: tierra y ríos del norte frente a mares polares.",
+      "texto": "Suite Italiana: Un viaje a Venecia, Trieste y Sicilia (Best Seller | Ficción), de Javier Reverte, ofrece el mismo tipo de viaje de autor con destino italiano. El río de la luz: Un viaje por Alaska y Canadá (Best Seller | Ficción) cambia Venecia, Trieste y Sicilia por Alaska y Canadá.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466390422",
-        "isbn-9788401040146"
+        "isbn-9788466354868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a80bfef891fdecae",
+  "fuente_hash": "0764bfbaa91f8b84",
   "origen": "meta-web"
 }

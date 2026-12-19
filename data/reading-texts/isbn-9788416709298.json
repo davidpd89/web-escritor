@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y ciencia ficción que buscan una edición integral de Alejandro Jodorowsky y MOEBIUS. Quien prefiera una historia breve o sin dibujo encontrará aquí 432 páginas en un solo volumen.",
+      "texto": "Alejandro Jodorowsky y MOEBIUS firman El Incal (Integral), presentado como integral. Quien busca ciencia ficción en cómic y prefiere reunir la obra en un solo volumen reconoce esa condición en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura, adecuada para conservar y releer sus 432 páginas. Es un volumen único, por lo que conviene pensar en espacio en la estantería antes que en llevarlo a diario.",
+      "texto": "Reservoir Books lo edita en tapa dura con 432 páginas. El Incal (Integral) consta en castellano en esa única presentación.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes del Incal comparte autoría de Alejandro Jodorowsky, aunque cambia el dibujante a Zoran Janjetov. Incal final mantiene a Alejandro Jodorowsky y MOEBIUS y suma a José Ladrönn, así que la continuidad de nombres es mayor.",
+      "texto": "Antes del Incal se sitúa antes por su propio título, con Alejandro Jodorowsky y Zoran Janjetov. Incal final anuncia el cierre y suma a José Ladrönn junto a Alejandro Jodorowsky y MOEBIUS.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418052613",
-        "isbn-9788418897559"
+        "isbn-9788418897559",
+        "isbn-9788418052613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "561c3a68c90e2bb7",
+  "fuente_hash": "8d4f58e93d0fea6c",
   "origen": "meta-web"
 }

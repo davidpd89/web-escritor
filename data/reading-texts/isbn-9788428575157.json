@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con bebés que empiezan a tocar y mirar libros, porque Mi primera arca de Noé: Una historia de la Biblia acogedora y suave para bebés (Mis primeros libros) es un libro de tela de 6 páginas. Su relato bíblico lo acerca a familias que quieren una primera historia de la Biblia acogedora y suave. No encaja con quien busque un relato largo o una lectura autónoma para niños mayores.",
+      "texto": "Está destinado a bebés y a familias que desean introducir las historias bíblicas durante la primera infancia. Sus 6 páginas de tela permiten combinar la lectura acompañada con la exploración táctil, frente a los libros religiosos destinados a niños que ya leen de manera autónoma.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa dura, en edición de libro de tela de Editorial San Pablo. Ese formato resiste el uso de manos pequeñas y se limpia con facilidad en la lectura compartida. Sus 6 páginas lo hacen manejable para sesiones cortas con bebés.",
+      "texto": "La edición física es un libro de tela de 6 páginas en castellano, pensado para el contacto directo con el bebé. Aunque figura como tapa dura, su presentación textil permite incorporarlo a momentos de juego y lectura compartida, donde importa tanto la manipulación del objeto como la historia.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Biblia para niños en español: Las historias seleccionadas y más importantes de la Biblia para niños - Relatos coloridos sobre fe, valentía y amor, ideales para leer juntos, de Safari Scribe, este libro ofrece una sola historia bíblica en 6 páginas para bebés. Frente a A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento), de Papa Francisco, comparte el fondo religioso, pero se dirige a una primera etapa anterior. La diferencia está en la edad y en la extensión, no solo en el tema.",
+      "texto": "Comparte la iniciación religiosa infantil con A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento). El libro de Jacob Vium-Olesen se distingue por centrarse en un episodio bíblico concreto y presentarlo mediante páginas de tela destinadas a bebés.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788408204299",
-        "isbn-9788368391039"
+        "isbn-9788408204299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3254691f79f1c70",
-  "origen": "meta-web"
+  "fuente_hash": "628c55f69b086155",
+  "origen": "chatgpt-web"
 }

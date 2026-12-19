@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan fantasía en formato manga de Nintendo. Sus 112 páginas lo hacen breve frente a una novela ilustrada extensa; quien busque solo texto sin viñetas encontrará otro tipo de lectura.",
+      "texto": "Nintendo firma El cuento de estela (Manga), de 112 páginas, para quien lee historias en viñetas y prefiere un tomo manejable. Quien busque solo texto, sin dibujos, o una novela larga tendrá que elegir otro libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un formato que protege bien sus 112 páginas en relecturas y al guardarlo en la estantería. Es la única opción recogida para esta edición de Norma Editorial.",
+      "texto": "El cuento de estela (Manga), de Nintendo, suma 112 páginas en tapa dura de Norma Editorial, una cubierta que aguanta mejor el uso repetido, el préstamo y el paso de manos que una flexible. El tomo se abre bien para seguir las viñetas y se guarda en la estantería sin deformarse tanto. Sin Kindle, quien lea manga en el móvil tendrá que quedarse con este ejemplar físico para seguir el cuento.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Super Mario - Super Mario Galaxy: ¡Mario despega!: Libro oficial de la película, de Nintendo, comparte autoría con El cuento de estela (Manga), pero no se presenta como manga. El Arte de Super Mario Odyssey (VIDEOJUEGOS), de Nintendo, pone el acento en el arte, mientras este título se anuncia como un cuento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419169204",
+        "isbn-9788467942767"
       ]
     }
   ],

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores adultos interesados en el relato vivido de una recuperación, contado por Mallary Tenore Tarpley. No encaja con quien busca una novela de ficción o un manual clínico sobre trastornos de la conducta alimentaria.",
+      "texto": "La recuperación de un trastorno de la conducta alimentaria es el asunto central de Desliz: La vida en medio de la recuperación de un trastorno de la conducta alimentaria (Crecimiento personal). Su enfoque conecta con lectores adultos interesados en la salud mental y los procesos de recuperación. No responde a la búsqueda de una novela de entretenimiento ni debe confundirse con un manual clínico de tratamiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que acompaña la lectura pausada de sus 384 páginas. Esa extensión permite seguir el proceso de recuperación con calma, sin depender de una pantalla.",
+      "texto": "Desliz: La vida en medio de la recuperación de un trastorno de la conducta alimentaria (Crecimiento personal) se presenta en tapa blanda, con 384 páginas. El formato en papel permite avanzar por capítulos y volver a los pasajes relacionados con la recuperación. La edición de Urano reúne el contenido en un volumen físico que puede conservarse para posteriores consultas.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desliz: La vida en medio de la recuperación de un trastorno de la conducta alimentaria (Crecimiento personal) puede ponerse junto a El tiempo de renacer: Hay vida tras la depresión | PLATAFORMA por su atención a la salud mental y la recuperación. Mallary Tenore Tarpley se centra en los trastornos de la conducta alimentaria, mientras que el libro de Aurora Bellés trata la vida después de la depresión. La diferencia principal está en el problema de salud abordado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388080562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ea7c8fc2347bb86",
-  "origen": "meta-web"
+  "fuente_hash": "2c39870e09352b23",
+  "origen": "copilot-web"
 }

@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano de Nicolás Rey y prefiere volúmenes muy breves de 74 páginas. No encaja con quien busca narrativa extensa o una antología de varios autores.",
+      "texto": "Conflicto de Poderes anuncia en el título una tensión entre poderes dentro de la poesía de Nicolás Rey. Lulu.com lo publicó en castellano el 2007-11-17. Esa fecha lo coloca un mes después de Ballotage en las referencias del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 74 páginas en la edición de Lulu.com. Ese formato delgado de Conflicto de Poderes se guarda fácil y permite releer poemas sueltos sin cargar con un tomo grande.",
+      "texto": "74 páginas en tapa blanda componen Conflicto de Poderes. Lulu.com es la editorial indicada para esta edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Ballotage, de Nicolás Rey, comparte autoría de Nicolás Rey y el sello de poesía breve, pero son títulos distintos. Con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en género poético, aunque cambia de autor y de extensión respecto a Conflicto de Poderes.",
+      "texto": "Ballotage, de Nicolás Rey, comparte autor con Conflicto de Poderes y reduce su título a una palabra frente a la tensión explícita de poderes. Algo referente al alma, de Carla Laredo, cambia el foco hacia el alma. La comparación sirve para elegir entre seguir a Nicolás Rey o cambiar de autora y de asunto.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9789870566182",
-        "isbn-9789560116741"
+        "isbn-9791388122132"
       ]
     }
   ],

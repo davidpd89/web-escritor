@@ -1,31 +1,34 @@
 {
   "id": "isbn-9781955182393",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores interesados en el ministerio práctico, la pastoral y la estructura interna de las iglesias cristianas. Carece de interés para quien no comparta afinidad con la vida comunitaria religiosa.",
+      "texto": "Matt Smethurst dedica Los diáconos a cómo sirven y fortalecen a la iglesia quienes ocupan ese papel. Poiema Publicaciones lo incluye en Edificando iglesias sanas, dentro de religión y espiritualidad. La edición en tapa blanda, de 2022-01-09, lleva el ISBN 9781955182393.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "formato_edicion",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Presenta puntos en común sobre la labor pastoral con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones. Por otro lado, frente al carácter íntimo y de meditación personal de 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, la obra de Matt Smethurst se centra en el servicio oficial del diaconado.",
+      "texto": "La membresía de la iglesia: Cómo sabe el mundo quién representa a Jesús (Edificando iglesias sanas) comparte colección, pero pregunta quién representa a Jesús. Los diáconos pregunta cómo sirven y fortalecen a la iglesia.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781955761604",
-        "isbn-9798190512571"
+        "isbn-9781944586607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4f6c7f6a57a5272",
-  "origen": "gemini-api:gemini-flash-latest"
+  "fuente_hash": "0361907b6eedaca0",
+  "origen": "meta-web"
 }

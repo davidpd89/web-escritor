@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788494891946",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o se forma en la elaboración de aceitunas de mesa y busca un manual concreto de 240 páginas de Antonio Madrid Vicente. Su interés está en el proceso productivo que anuncia el título, no en la cocina general. No encaja con quien busca recetas variadas para casa, una novela o una guía breve de alimentación.",
+      "texto": "Elaboración de aceitunas de mesa acota el manual de Antonio Madrid Vicente a un producto muy concreto. Con 240 páginas, sirve a quien trabaje o se forme en esa elaboración específica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,27 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 240 páginas se consultan bien en un puesto de estudio o de trabajo, abriendo el manual por el apartado que toque revisar. La cubierta flexible aligera el transporte frente a una edición rígida y facilita llevarlo entre clase y práctica. Al ser el único formato disponible, conviene si se prefiere papel para anotar y volver a los mismos pasos.",
+      "texto": "Septiembre de 2018 marca la edición de Elaboración de aceitunas de mesa en Antonio Madrid Vicente, Editor. Son 240 páginas en castellano, en tapa blanda, identificadas por el ISBN 9788494891946. Esa presentación impresa es la única recogida.",
       "evidencias": [
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION), de Antonio Madrid Vicente, porque comparten tema y autor. La diferencia visible está en que el otro título anuncia ejercicios prácticos resueltos.",
+      "texto": "Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION) trata el mismo producto, pero se presenta como curso con ejercicios prácticos resueltos. Elaboración de quesos: Con ejercicios prácticos resueltos y con la ayuda de la Inteligencia Artificial cambia las aceitunas por quesos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412447453"
+        "isbn-9788412447453",
+        "isbn-9791399213195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6397ef924349943",
+  "fuente_hash": "b2317b1772164c61",
   "origen": "meta-web"
 }

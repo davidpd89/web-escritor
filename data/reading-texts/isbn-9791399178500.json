@@ -4,24 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía y aventuras con héroes y un oráculo en el título. El título lo identifica como el n.º 1, así que quien prefiera una historia cerrada en un solo volumen debe tener en cuenta ese arranque de serie y sus 206 páginas.",
+      "texto": "Esta obra de Carmen Galvañ Bernabé se dirige a lectores juveniles interesados en la fantasía y las aventuras. Sus 206 páginas permiten abordar una lectura de extensión moderada, aunque encaja menos con quienes prefieren historias realistas o ajenas a los elementos fantásticos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, sin alternativa en tapa blanda ni en Kindle entre los formatos disponibles. Esa encuadernación protege mejor las 206 páginas si se presta o se relee, aunque pesa más para llevarlo a diario en la mochila.",
+      "texto": "La edición en tapa dura ofrece una cubierta rígida que protege las 206 páginas de la novela. Este formato facilita la conservación del ejemplar como parte de una colección, especialmente porque el título lo identifica como el volumen I.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21595cb3645f4204",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

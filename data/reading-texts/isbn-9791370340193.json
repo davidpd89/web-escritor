@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en el fútbol, dentro de Infantil y juvenil. Es un estuche con 24 ejemplares surtidos, por lo que no encaja con quien busca un único cuento o una novela para leer de principio a fin.",
+      "texto": "El fútbol es el tema que identifica Estuche con 24 ejemplares surtidos Fútbol Másters, de Susaeta Ediciones. Su presentación como estuche de ejemplares surtidos lo distingue de un libro infantil individual. No encaja con quien busca una historia única sobre animales o una actividad centrada en colorear.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, como estuche con 24 ejemplares surtidos. La edición suma 92 páginas y está pensada para manejar los ejemplares en papel; no hay Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "El estuche de Estuche con 24 ejemplares surtidos Fútbol Másters reúne 24 ejemplares surtidos, según su título. La edición figura en tapa blanda y registra 92 páginas, por lo que conviene distinguir la extensión indicada del número de ejemplares que anuncia el conjunto. Es una presentación física pensada para quien busca varios ejemplares en un mismo estuche.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca y encuentra los dinosaurios y Estuche con 24 ejemplares surtidos Fútbol Másters pertenecen a la oferta infantil de Susaeta Ediciones, pero responden a intereses distintos. El primero presenta una propuesta de búsqueda entre dinosaurios en un libro de cartón; el segundo se identifica como un estuche de 24 ejemplares surtidos sobre fútbol. La diferencia afecta tanto al tema como a la presentación del producto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370346270",
+        "isbn-9791370343149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f6086514cbca645",
-  "origen": "meta-web"
+  "fuente_hash": "a5cd7109c43e442f",
+  "origen": "copilot-web"
 }

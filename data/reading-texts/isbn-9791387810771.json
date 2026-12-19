@@ -4,37 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un misterio de Sònia Guillén con una historia completa en un solo volumen. No encaja con quien busque un libro infantil o una novela de otro género, porque la editorial lo incluye en misterio.",
+      "texto": "La consteladora se dirige a lectores que buscan una obra de misterio de extensión intermedia, con 320 páginas. Su orientación hacia la intriga responde a preferencias distintas de las de quienes buscan una lectura centrada exclusivamente en el romance o el humor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 320 páginas quedan bien como ejemplar para la estantería y para el regalo. En Kindle se lleva entero en el móvil y permite leerlo en desplazamientos sin cargar con el volumen.",
+      "texto": "La edición en tapa dura de Contraluz reúne 320 páginas y ofrece una encuadernación rígida para conservar el ejemplar o regalarlo. Kindle permite continuar la lectura durante los desplazamientos, ajustar el tamaño de letra y prescindir del peso del volumen físico.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "25 días hasta Navidad, de Per Jacobsen, también se presenta como thriller, pero con un planteamiento de adviento que lo separa del misterio de La consteladora (Contraluz). (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, comparte el terreno de la novela, aunque no se presenta como misterio.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388058615",
-        "isbn-9788427055063"
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81563cbeee1b8997",
-  "origen": "meta-web"
+  "fuente_hash": "553ce571c36982a5",
+  "origen": "chatgpt-web"
 }

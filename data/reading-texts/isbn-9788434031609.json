@@ -1,49 +1,58 @@
 {
   "id": "isbn-9788434031609",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a estudiantes de derecho, profesionales y lectores interesados en consultar el texto constitucional en español y aranés. Su carácter normativo responde a necesidades de consulta jurídica y lingüística, frente a la búsqueda de una introducción divulgativa al funcionamiento de las instituciones.",
+      "texto": "Juristas, estudiantes y hablantes interesados en el texto constitucional en aranés disponen de esta edición bilingüe español-aranés. Varios autores y la Agencia Estatal Boletín Oficial del Estado presentan el marco normativo de la colección La Norma al Día. Resulta útil para cotejar terminología constitucional en ambas lenguas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición es la presentación bilingüe en español y aranés dentro de la colección La Norma al Día. La Agencia Estatal Boletín Oficial del Estado publica el volumen en tapa blanda, con 258 páginas, para la consulta del texto en ambas lenguas.",
+      "texto": "Edición bilingüe español-aranés adscrita a La Norma al Día distingue este ejemplar frente a tiradas monolingües. Publicada en castellano por la Agencia Estatal Boletín Oficial del Estado el 2026-10-01, reúne el texto en un volumen de consulta.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite disponer del texto constitucional bilingüe en un volumen físico de 258 páginas. La encuadernación flexible resulta práctica para llevarlo a clase, realizar consultas puntuales y añadir anotaciones durante el estudio de ambas versiones lingüísticas.",
+      "texto": "Agencia Estatal Boletín Oficial del Estado distribuye Constitución Española. Edición bilingüe español-aranés (La Norma al Día) en tapa blanda de 258 páginas en castellano. El catálogo recoge este único formato desde el 2026-10-01 bajo el ISBN 9788434031609, sin tiradas en tapa dura, Kindle ni audiolibro. El texto bilingüe en aranés y español se concentra así en un ejemplar impreso.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte materia constitucional con Constitucion Español, La.:Version Lectura Facil, aunque esta última presenta una versión orientada a facilitar la comprensión del texto. Constitución cubana de 2019: 166 (Leyes) permite ampliar la consulta a otro ordenamiento constitucional, mientras que esta edición se distingue por combinar español y aranés.",
+      "texto": "Constitucion Español, La.:Version Lectura Facil, de Varios autores parte del mismo texto base, aunque Constitución Española. Edición bilingüe español-aranés (La Norma al Día) incorpora el cotejo en aranés. Agencias Estatales: 640 (Códigos Electrónicos), de Varios autores se centra en organización administrativa frente al texto constitucional.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410167360",
-        "isbn-9788498166668"
+        "isbn-9788434031784",
+        "isbn-9788410167360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b89a5592d21f4846",
-  "origen": "chatgpt-web"
+  "fuente_hash": "15c5a5c7df98b490",
+  "origen": "gemini-web"
 }

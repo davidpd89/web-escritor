@@ -1,48 +1,44 @@
 {
   "id": "isbn-9781409262886",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo puedes hacer 1 million de euro, de Bil Gates, encaja con quien busca Economía y empresa en formato breve y directo. Sus 80 páginas se leen de una sentada; quien necesite un manual extenso de economía encontrará otras propuestas en el catálogo.",
+      "texto": "Bil Gates firma un texto breve sobre hacer 1 million de euro, pensado para quien busca una lectura de economía en 80 páginas. El planteamiento se anuncia desde el título, sin desarrollo extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómo puedes hacer 1 million de euro, de Bil Gates, figura aquí en Tapa blanda, edición de Lulu Press en castellano con 80 páginas. Ese formato de 80 páginas se subraya bien, se guarda en cualquier cajón y se lleva como material de consulta rápida. Al ser tapa blanda no pesa y permite abrir el libro plano para tomar notas.",
+      "texto": "80 páginas en castellano forman la tapa blanda de Lulu Press publicada el 7 de febrero de 2009. Cómo puedes hacer 1 million de euro no tiene Kindle ni audiolibro entre sus formatos disponibles, así que la decisión se reduce a esa edición impresa breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, por tratar Economía y empresa en castellano, pero Cómo puedes hacer 1 million de euro es de Bil Gates y tiene 80 páginas frente a un compendio fiscal. Respecto a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte el área de empresa y se diferencia en autoría y en enfoque temático.",
+      "texto": "40 Formas de Aumentar tu Capital, de Andy Rod, comparte el interés por incrementar el dinero, pero lo ordena en 40 formas frente a la meta de 1 million de euro. Como ser millonario: Una historia verídica. Tú también puedes serlo, de Antonio Prieto, se presenta como historia verídica, un enfoque distinto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9781329875937",
+        "isbn-9788409859313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e71c40051f6ed5c",
+  "fuente_hash": "1734a213f067e6ed",
   "origen": "meta-web"
 }

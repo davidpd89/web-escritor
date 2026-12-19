@@ -1,44 +1,42 @@
 {
   "id": "isbn-9788416411993",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el diseño, la historia del arte y la figura de Charlotte Perriand. Su orientación histórica y ensayística responde a una búsqueda de conocimiento cultural, distinta de la lectura de ficción o del aprendizaje mediante ejercicios técnicos.",
+      "texto": "Charlotte Perriand. La libertad de repensar el mundo pone a Charlotte Perriand en el centro de un volumen de Varios autores publicado por Fund. Joan Miro. Su ubicación entre arte y diseño, ensayo e historia lo orienta a quien busca ese cruce y no una biografía novelada.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 148 páginas en castellano y está publicada por Fund. Joan Miro. La encuadernación rígida facilita conservar el volumen como parte de una biblioteca de arte y diseño, tanto para su lectura completa como para consultas posteriores.",
+      "texto": "148 páginas en tapa dura publica Fund. Joan Miro en castellano. Charlotte Perriand. La libertad de repensar el mundo no consta en tapa blanda ni en digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Chanel (Divulgación) y Banksy: I want to be what you saw in me (MISCELANEAS), publicaciones firmadas igualmente por Varios autores. Las tres obras centran su atención en figuras creativas, aunque este volumen aborda específicamente a Charlotte Perriand desde el diseño, la historia y el ensayo.",
+      "texto": "Dior XXI (Divulgación) comparte el terreno del diseño nombrado en su título, pero se centra en Dior XXI y no en Charlotte Perriand. Cine México (FUERA DE COLECCION) cambia la persona por el cine de México.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789509509504",
-        "isbn-9788410989672"
+        "isbn-9786072647114",
+        "isbn-9788410989757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebdc0b4f8e134d91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0510634ea1c882d5",
+  "origen": "meta-web"
 }

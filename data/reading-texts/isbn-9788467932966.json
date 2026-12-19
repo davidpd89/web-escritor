@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Menudo dia! A jugar de Ackland Nick es un libro de 14 páginas en tapa dura pensado para primeras lecturas. Encaja con quien busca cómic y novela gráfica infantil muy breve; no encaja con quien espera texto largo o narrativa para adultos.",
+      "texto": "Menudo dia! A jugar es una obra infantil de Ackland Nick centrada, desde su título, en el juego. Su extensión de 14 páginas la sitúa entre los libros infantiles muy breves. Norma Editorial también la vincula con el ámbito del cómic y la novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, con 14 páginas de cartón o papel grueso que resiste el uso repetido de manos pequeñas. Al no existir edición en tapa blanda ni Kindle, la tapa dura es la opción para regalo y lectura compartida.",
+      "texto": "Menudo dia! A jugar tiene una edición de 14 páginas en tapa dura publicada por Norma Editorial. El libro de Ackland Nick está escrito en castellano y apareció en mayo de 2019. Esta encuadernación corresponde al volumen infantil identificado con el ISBN 9788467932966.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 juegos divertidos - el fútbol, Menudo dia! A jugar coincide en el público infantil y en la idea de jugar. Uno es un libro de juegos, el otro consta como cómic y novela gráfica de Norma Editorial en tapa dura.",
+      "texto": "En Un tarro de Cristal (SIN COLECCION) comparte con Menudo dia! A jugar su presencia entre las lecturas infantiles del catálogo. La diferencia más visible está en sus motivos centrales: el título de Deborah Marcero remite a un tarro de cristal, mientras que Ackland Nick sitúa el juego en primer plano y presenta una obra de 14 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9789403239484"
+        "isbn-9788467943375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "01cc5b0e516a5d97",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

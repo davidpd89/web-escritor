@@ -1,41 +1,44 @@
 {
   "id": "isbn-9791388464355",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el Certificado de Aptitud de profesor de formación vial SSC_B_1655 de Miguel Ángel Ladrón Jiménez. No encaja con quien busca narrativa general, porque es un manual de Didáctica de la enseñanza práctica de la conducción.",
+      "texto": "Enseñanza práctica de la conducción es la materia de SSC_B_1655. El manual de Miguel Ángel Ladrón Jiménez se inscribe en el Certificado de Aptitud de profesor de formación vial. SSC_C_016_5B.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 316 páginas en la edición de Tutor Formación. Ese formato permite subrayar y llevarlo al aula de prácticas.",
+      "texto": "316 páginas en castellano forman Didáctica de la enseñanza práctica de la conducción, SSC_B_1655. Tutor Formación lo publica en tapa blanda el 2026-10-22 con ISBN 9791388464355. Kindle y audiolibro no figuran para Miguel Ángel Ladrón Jiménez en este título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con Análisis sensorial de productos selectos propios de sumillería y diseño de sus ofertas. HOT_B_1738. (Enoturismo), de Miguel Ángel Ladrón Jiménez. Ambos son manuales de Miguel Ángel Ladrón Jiménez para certificados profesionales.",
+      "texto": "Organización de la formación de personas conductoras. SSC_B_1652. (Certificado de Aptitud de profesor de formación vial. SSC_C_016_5B.) comparte certificado y se ocupa de organizar la formación, no de su enseñanza práctica. Seguridad vial. SSC_B_1657. (Certificado de Aptitud de profesor de formación vial. SSC_C_016_5B.) mantiene el mismo marco con la seguridad vial como tema central.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388464393"
+        "isbn-9791388464348",
+        "isbn-9791388464362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fee64295d86e1768",
+  "fuente_hash": "89a2a192fdb238f4",
   "origen": "meta-web"
 }

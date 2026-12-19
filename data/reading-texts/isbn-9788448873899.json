@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen a Aang y prefieren la aventura en cómic y novela gráfica de Nickelodeon. Quien busque una novela sin dibujos o un primer tomo de la serie encontrará otro tipo de libro.",
+      "texto": "Nickelodeon firma AVATAR. La leyenda de Aang 4 - Humo y sombra (Nickelodeon), cómic de fantasía y aventuras para público infantil. Quien busque una novela solo de texto o desconozca la serie encontrará un volumen numerado, el título lo identifica como el n.º 4.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,24 +13,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 232 páginas aguantan mejor la relectura y el uso infantil en casa. Solo está disponible en ese formato, así que no hay versión Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "232 páginas en tapa dura de Beascoa dan un tomo resistente para releer y guardar junto a otros de la serie. Al no haber otro formato en la ficha, la lectura es en papel y con el peso propio de un cómic extenso.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "AVATAR. La leyenda de Aang 5 - Norte y sur, de Nickelodeon, continúa con Aang, Katara, Sokka y Toph en una nueva aventura, así que funciona como siguiente entrega. Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland, comparte el formato de novela gráfica y la fantasía, pero con otros personajes y otro universo.",
+      "texto": "AVATAR. La leyenda de Aang 5 - Norte y sur continúa la misma serie de Nickelodeon con Aang, Katara, Sokka y Toph en una nueva aventura. Frente a ese volumen siguiente, Humo y sombra queda identificado por el título como el n.º 4.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788448874803",
-        "isbn-9788427223516"
+        "isbn-9788448874803"
       ]
     }
   ],

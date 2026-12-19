@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788408221142",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepare la visita a San Francisco y quiera una guía cercana y manejable. No encaja con quien busque una novela sobre la ciudad, porque es una guía de Alison Bing y Ashley Harrell.",
+      "texto": "San Francisco De cerca 5 (Guías De cerca Lonely Planet) está centrada en San Francisco y pertenece a la colección Guías De cerca Lonely Planet. Alison Bing y Ashley Harrell firman esta guía de viajes. El título la identifica como el n.º 5 y delimita su ámbito geográfico a la ciudad de San Francisco.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 192 páginas. Esa edición resulta práctica para llevarla en la mochila durante el recorrido.",
+      "texto": "San Francisco De cerca 5 (Guías De cerca Lonely Planet) se presenta en tapa blanda, con 192 páginas. Editorial Planeta publica esta guía de Alison Bing y Ashley Harrell en castellano, con fecha editorial de 2020-06-09. El volumen pertenece a la colección Guías De cerca Lonely Planet.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte enfoque con California 4 (Guías de País Lonely Planet), aunque aquí el foco es solo San Francisco y no todo el estado. Frente a Cancún y la Riviera Maya De cerca 2 (Guías De cerca Lonely Planet), cambia de destino y de autoría compartida, pero mantiene el formato de guía cercana.",
+      "texto": "California 4 (Guías de País Lonely Planet) comparte con San Francisco De cerca 5 (Guías De cerca Lonely Planet) su pertenencia a las guías Lonely Planet y la participación de Alison Bing y Ashley Harrell. La primera abarca California como guía de país, mientras que la segunda concentra su ámbito en San Francisco dentro de la colección De cerca. La diferencia principal está en la escala geográfica de cada guía.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408181798",
-        "isbn-9788408214489"
+        "isbn-9788408181798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cdac8ee94965306",
-  "origen": "meta-web"
+  "fuente_hash": "05b35e78f2f745e7",
+  "origen": "copilot-web"
 }

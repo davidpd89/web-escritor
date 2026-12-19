@@ -1,40 +1,43 @@
 {
   "id": "isbn-9788484651376",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quien se interesa por la trucha y por lecturas de ocio y aficiones. No es para quien busque narrativa, porque el título y la clasificación apuntan a un tema concreto de tiempo libre.",
+      "texto": "La trucha. Reina del rio, de Ricardo MARTÍNEZ ARRIAGA, se clasifica en tiempo libre y en ocio y aficiones. Son 125 páginas sobre la trucha nombrada como reina del rio, para quien busque ese tema y no una guía general de pesca.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda de Mira Editores y tiene 125 páginas. La trucha. Reina del rio se puede consultar antes de una salida, llevar en una mochila pequeña o leer en pocas sesiones sin cargar peso. Al ser el único formato disponible, no hay opción digital para consultarlo en el móvil junto al río.",
+      "texto": "Con fecha de 2016-10-10, Mira lo ofrece únicamente en tapa blanda. La trucha. Reina del rio no tiene Kindle ni audiolibro entre las opciones y se imprime en 125 páginas.",
       "evidencias": [
+        "fecha_publicacion",
+        "edicion",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 motivos para que te guste el rugby: 38 (Cien x 100), de Fernando Castán, comparte el aire de afición. La trucha. Reina del rio se concentra en un animal y su entorno, no en un deporte de equipo.",
+      "texto": "Desde el llano del lobo: 30 años de caza, familia y recuerdos comparte con La trucha. Reina del rio el mundo rural y de caza o pesca que anuncian ambos títulos. La diferencia está en el animal y el escenario: el lobo y el llano frente a la trucha y el rio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418735837"
+        "isbn-9791399077421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3812b8f825d9d43",
+  "fuente_hash": "418434f375ec7765",
   "origen": "meta-web"
 }

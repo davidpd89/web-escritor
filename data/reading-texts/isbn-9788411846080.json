@@ -1,41 +1,48 @@
 {
   "id": "isbn-9788411846080",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos que se forman en el uso de ChatGPT y en inteligencia artificial. Quien prefiera una lectura de ocio o sin código formativo encontrará un manual de 200 páginas con una orientación práctica.",
+      "texto": "IFCT0049 (FORMACION) identifica este manual donde ChatGPT comparte título con la inteligencia artificial. Beatriz Coronado García lo desarrolla en 200 páginas en castellano. IC Editorial registra la fecha 2025-03-17.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de IC Editorial consta solo en tapa blanda y suma 200 páginas. El papel ayuda a seguir el contenido sobre ChatGPT con el ordenador al lado, señalando pasos para repetirlos después sin cambiar de ventana. Para consultarlo en desplazamientos habrá que cargar el ejemplar, porque no consta edición en pantalla.",
+      "texto": "IFCT0049 (FORMACION) consta únicamente en tapa blanda, con 200 páginas en castellano de IC Editorial. Es el manual de ChatGPT e inteligencia artificial de Beatriz Coronado García, fechado el 2025-03-17. Su ISBN es 9788411846080 y no figura Kindle registrado.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con (IFCD0099) Inteligencia artificial generativa y mejora de la productividad (CERTIFICADOS DE PROFESIONALIDAD), de Beatriz Coronado García. La semejanza está en la inteligencia artificial; la diferencia, en que este título nombra expresamente ChatGPT.",
+      "texto": "Big data e inteligencia artificial. Fundamentos, tecnologías y aplicaciones reales amplía el foco al big data, mientras aquí ChatGPT da título al manual IFCT0049 (FORMACION). Comparten autora, Beatriz Coronado García, y materia de inteligencia artificial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410360860"
+        "isbn-9791387764111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cf910d1f0985bc4",
+  "fuente_hash": "97a55c6e3d90f928",
   "origen": "meta-web"
 }

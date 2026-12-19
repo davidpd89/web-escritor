@@ -1,43 +1,52 @@
 {
   "id": "isbn-9788412934885",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos atraídos por el arte sonoro y la improvisación libre reunidos en entrevistas y artículos. Quienes prefieran una trama narrativa o un volumen más corto encontrarán aquí otro enfoque.",
+      "texto": "Vol. 1 identifica esta entrega de Un cesto con muchos gatitos sobre Oro Molido. Recoge 25 años de arte sonoro e improvisación libre en entrevistas y artículos de Chema Chacón Sánchez y Rogelio Pereira Conde.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Entrevistas y artículos sirven para revisar arte sonoro e improvisación libre a lo largo de 25 años de Oro Molido. El Vol. 1 ordena ese material como primera entrega identificada en el título. Chema Chacón Sánchez y Rogelio Pereira Conde firman la recopilación.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Libros de la Caverna en castellano. Sus 672 páginas ofrecen un manejo más contenido que la recopilación integral, aunque no contempla lectura en móvil ni escucha.",
+      "texto": "672 páginas en castellano componen el Vol. 1 de Un cesto con muchos gatitos en Libros de la Caverna. Su ISBN es 9788412934885, la encuadernación es tapa blanda y la fecha, 2026-12-09. Chema Chacón Sánchez y Rogelio Pereira Conde no constan aquí en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se vincula directamente con Un cesto con muchos gatitos: 25 años de arte sonoro e improvisación libre en entrevistas y artículos de Oro Molido, de Chema Chacón Sánchez, Rogelio Pereira Conde: Un cesto con muchos gatitos: 25 años de arte sonoro e improvisación libre en entrevistas y artículos de Oro Molido, de Chema Chacón Sánchez, Rogelio Pereira Conde, por tema y autoría. En cambio, 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer: 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer aborda vivencias personales más allá del foco en la improvisación libre.",
+      "texto": "Un cesto con muchos gatitos: 25 años de arte sonoro e improvisación libre en entrevistas y artículos de Oro Molido comparte el mismo recorrido sin la indicación Vol. 1. Arte Sonoro: Ser y sonido en el proceso creativo aborda ser y sonido en la creación, no una recopilación de Oro Molido.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399347005",
-        "isbn-9791370092962"
+        "isbn-9781304798510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05ff50653f970021",
-  "origen": "gemini-web"
+  "fuente_hash": "78adb45d71439752",
+  "origen": "meta-web"
 }

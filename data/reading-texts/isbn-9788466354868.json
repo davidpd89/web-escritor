@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788466354868",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Viajes que siguen a Javier Reverte por Venecia, Trieste y Sicilia. No encaja con quien busca una guía práctica con horarios, porque es relato narrado de lugares, no manual con datos útiles.",
+      "texto": "Venecia, Trieste y Sicilia marcan el recorrido de Suite Italiana: Un viaje a Venecia, Trieste y Sicilia (Best Seller | Ficción). Javier Reverte firma 384 páginas de viaje por esos tres destinos italianos.",
       "evidencias": [
-        "categorias",
-        "autores"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es de Penguin Bolsillo en libro de bolsillo, con 384 páginas que caben en chaqueta o bolso para trayectos largos. Ese formato en Tapa blanda resulta cómodo para llevarlo en desplazamientos.",
+      "texto": "384 páginas forman Suite Italiana: Un viaje a Venecia, Trieste y Sicilia (Best Seller | Ficción) en Penguin Bolsillo. Penguin Bolsillo lo presenta como libro de bolsillo en tapa blanda y en castellano.",
       "evidencias": [
+        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Confines: Navegando aguas árticas y antárticas (Best Seller | Ficción) y con El hombre de las dos patrias: Tras las huellas de Albert Camus (Best Seller | Ficción), ambos de Javier Reverte. Los tres comparten autor y tono de crónica en primera persona, pero uno recorre aguas polares y otro sigue rastro biográfico, mientras este se centra en tres ciudades italianas.",
+      "texto": "El río de la luz: Un viaje por Alaska y Canadá (Best Seller | Ficción), de Javier Reverte, mantiene el viaje narrado por el mismo autor y traslada el escenario a Alaska y Canadá. Suite Italiana se queda en Venecia, Trieste y Sicilia, con un trayecto italiano más concentrado.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466390422",
-        "isbn-9788401040146",
-        "isbn-9788466358927"
+        "isbn-9788466375627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bdc27db74007a79",
+  "fuente_hash": "94fce7905b999e32",
   "origen": "meta-web"
 }

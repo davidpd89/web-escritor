@@ -1,36 +1,37 @@
 {
   "id": "isbn-9789505182589",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en psicoanálisis que siguen a André Green y quieren pasar del pensamiento clínico al paradigma contemporáneo. No encaja con quien busque autoayuda o manual de técnicas breves, porque la obra pertenece a psicología y ensayo y tiene 192 páginas.",
+      "texto": "El pensamiento clínico y su relación con el paradigma contemporáneo constituyen el eje de Del Pensamiento Clínico Al Paradigma Contemporáneo: Conversaciones (PSICOLOGIA Y PSICOANALISIS). André Green presenta esta obra bajo el formato de conversaciones, dentro del ámbito de la psicología y el psicoanálisis.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 192 páginas en castellano de Amorrortu que recogen Del Pensamiento Clínico Al Paradigma Contemporáneo: Conversaciones, de André Green. El blando permite abrir el libro junto a apuntes, subrayar conversaciones y moverlo entre consulta y clase dentro de psicología.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con La clínica psicoanalítica contemporánea (PSICOLOGIA Y PSICOANALISIS), Del Pensamiento Clínico Al Paradigma Contemporáneo: Conversaciones (PSICOLOGIA Y PSICOANALISIS) comparte autor, André Green, y enfoque clínico, pero uno se presenta como conversaciones y el otro como exposición de clínica contemporánea. Cambia la forma expositiva.",
+      "modulo": "que_formato_elegir",
+      "texto": "Las 192 páginas de Del Pensamiento Clínico Al Paradigma Contemporáneo: Conversaciones (PSICOLOGIA Y PSICOANALISIS) corresponden a una edición en tapa blanda de Amorrortu. El volumen de André Green está publicado en castellano y lleva fecha del 28 de septiembre de 2015.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La clínica psicoanalítica contemporánea (PSICOLOGIA Y PSICOANALISIS), de André Green, comparte con Del Pensamiento Clínico Al Paradigma Contemporáneo: Conversaciones (PSICOLOGIA Y PSICOANALISIS) el interés por la clínica y el pensamiento psicoanalítico contemporáneo. La segunda obra identifica expresamente las conversaciones como forma de presentación y centra su título en el paso del pensamiento clínico al paradigma contemporáneo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9789505182800"
@@ -39,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "215036076e9fd4db",
-  "origen": "meta-web"
+  "fuente_hash": "cdf7a6352b6a64a9",
+  "origen": "copilot-web"
 }

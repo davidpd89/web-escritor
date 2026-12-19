@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en historia y economía que quieran un ensayo de 212 páginas sobre el camino negro del wolfram. No encaja con quien busque una novela, porque Wolfram. El camino negro es un trabajo de Rosa Arburua Goienetxe publicado por Publicaciones Universidad de León.",
+      "texto": "Rosa Arburua Goienetxe firma Wolfram. El camino negro, ubicado en historia y economía. Atiende a quien sigue temas históricos con componente económico; no a quien busca narrativa de ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para un libro de 212 páginas que se puede consultar y subrayar. Esa edición de Publicaciones Universidad de León resulta práctica para la lectura continuada en casa o en la biblioteca.",
+      "texto": "Wolfram. El camino negro, de Rosa Arburua Goienetxe, aparece en Tapa blanda con Publicaciones Universidad de León. Sus 212 páginas forman un ejemplar breve, fácil de transportar y de anotar durante la lectura. Para quien lo consulte varias veces, los marcadores físicos y el subrayado quedan siempre visibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1929: La historia de la mayor crisis del capitalismo en el siglo XX, de Andrew Ross Sorkin, comparte historia y economía en el título. Wolfram. El camino negro se distingue por centrarse en el wolfram que nombra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387904548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "418a187450cdd4d6",
+  "fuente_hash": "e6fe78d53421e55c",
   "origen": "meta-web"
 }

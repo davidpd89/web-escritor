@@ -1,38 +1,43 @@
 {
   "id": "isbn-9791387761967",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras de novela romántica que quieren jugar con lo que ya leen y poner a prueba cuánto saben del género. No encaja con quien busque una novela para leer de principio a fin, porque este volumen de 144 páginas se presenta como libro interactivo.",
+      "texto": "Jugar a demostrar cuánto se sabe de novela romántica es el centro de Loca por la novela romántica: Juega y demuestra que eres una verdadera fan (Libro interactivo). Es un libro interactivo de Varios autores, pensado para participar en el juego y no para seguir una historia de romance.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para resolverlo en casa o llevarlo a una reunión con otras lectoras. Sus 144 páginas lo hacen fácil de hojear, volver atrás y retomar el juego sin perder el hilo.",
+      "texto": "144 páginas en tapa blanda componen la propuesta interactiva de Lunwerg Editores sobre novela romántica. Su publicación editorial es 2026-06-10 y el idioma indicado es es. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Atrápame si puedes (Libro interactivo) en que propone jugar siguiendo pistas y resolviendo retos en lugar de limitarse a leer. Se diferencia de él en el tema: aquí el juego gira en torno a la novela romántica, mientras el otro se centra en atrapar al culpable.",
+      "texto": "Frente a Bloc de Crucigramas 12 (\"Desafío\"), también de Varios autores, aquí el juego gira alrededor de la novela romántica. Bloc de Sudokus 12 (\"Desafío\") propone sudokus, mientras este título plantea demostrar que se es una verdadera fan.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388220500"
+        "isbn-9789493361850",
+        "isbn-9789493482067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7f633c29c60d995",
+  "fuente_hash": "0c5afe3a34213c16",
   "origen": "meta-web"
 }

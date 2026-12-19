@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Sofía, de Martín Morúa Delgado, dentro de narrativa contemporánea. No encaja con quien espera un ensayo práctico o literatura infantil, porque su encuadre editorial es otro.",
+      "texto": "Sofía, de Martín Morúa Delgado, es narrativa contemporánea en Lulu.com. El título se reduce a un nombre propio, Sofía, que marca el centro anunciado de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 266 páginas según edición. Ese formato facilita subrayar y llevarlo en mochila, con cuerpo suficiente para lectura continuada.",
+      "texto": "266 páginas tiene Sofía en tapa blanda de Lulu.com. Es el único formato citado para esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Sofía comparte el marco de narrativa contemporánea pero con autoría individual. A diferencia de 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero, aquí el título no indica pertenencia a serie numerada.",
+      "texto": "Amok (Clásicos), de Stefan Zweig, se presenta en Clásicos, frente a Sofía, de Martín Morúa Delgado, sin colección en el título. Afterwork, de Laia Castel, usa un título en inglés que apunta a otro ambiente anunciado.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9788412983401"
+        "isbn-9788467081282",
+        "isbn-9791387833510"
       ]
     }
   ],

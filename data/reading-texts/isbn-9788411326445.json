@@ -1,42 +1,41 @@
 {
   "id": "isbn-9788411326445",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que quieren ocuparse de las plantas de su hogar con una guía práctica de 160 páginas. No es para quien busca ficción ni un manual de jardinería profesional extenso.",
+      "texto": "Guía de plantas para tu hogar se presenta como guía práctica, dentro de Libros de práctica, y centra su tema en las plantas del hogar. Se clasifica en ocio y tiempo libre y ocio y aficiones, con fecha editorial de 2026-03-11.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guía de plantas para tu hogar (Libros de práctica), de Varios autores, solo está en tapa dura de RBA Libros y tiene 160 páginas. Conviene esa edición si se va a consultar en casa junto a las plantas, apoyarla abierta y volver a ella cuando surja una duda de cuidado, porque la cubierta rígida resiste mejor ese uso repetido. No hay Kindle para llevarla en el móvil a comprar una planta ni tapa blanda más ligera, así que su sitio natural es una estantería o una mesa de casa.",
+      "texto": "160 páginas en tapa dura, identificadas con 9788411326445, componen la presentación de RBA Libros. No se registra tapa blanda ni otro soporte, así que esa encuadernación rígida define el ejemplar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría colectiva y carácter práctico con Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, de Varios autores, aunque aquel trata de bordado. También se diferencia de Bloc de Crucigramas 20, de Varios autores, porque Guía de plantas para tu hogar (Libros de práctica) es una guía doméstica y no un pasatiempo.",
+      "texto": "Bloc de sopas desafio 07 (Tiempo de diversion. Desafio) comparte el tiempo libre y la autoría de Varios autores. Guía de plantas para tu hogar (Libros de práctica) se diferencia por ser una guía de plantas, no un bloc de sopas de letras.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498748208",
-        "isbn-9789493361928"
+        "isbn-9789493361423"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db751e65899806d3",
+  "fuente_hash": "eaadf36276f7c9b9",
   "origen": "meta-web"
 }

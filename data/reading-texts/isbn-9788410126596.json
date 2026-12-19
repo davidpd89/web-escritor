@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de aventuras en cómic que prefieren una lectura breve, de 100 páginas. No encaja igual con quien busque una novela larga en prosa o una historia para adultos, porque es una obra gráfica juvenil.",
+      "texto": "Crónicas de yerkh combina la clasificación de cómic y novela gráfica con fantasía, aventuras y orientación juvenil. Sus 100 páginas, firmadas por Pedro F. Medina, Tomeu Pinya y Raül Fernández, encajan con lectores que buscan historias gráficas de esos géneros. No responde a quien prefiere una novela extensa en prosa o una obra realista.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 100 páginas en papel. Ese formato facilita llevarlo y releerlo sin pantalla, pero no hay opción en Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Las 100 páginas de Crónicas de yerkh se presentan en tapa blanda, en una edición de Fandogamia Editorial, C.b. Es un volumen físico de extensión relativamente breve dentro de la narrativa gráfica, que puede guardarse junto a otros cómics o llevarse para leer fuera de casa. El texto está publicado en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sleepers fable comparte a Pedro F. Medina en la autoría, así que sirve para seguir a uno de los creadores de Crónicas de yerkh. Ser fascista está mal - glamurous edition también cuenta con Pedro F. Medina, aunque el título apunta a un tono distinto al de aventuras.",
+      "texto": "Sleepers fable y Crónicas de yerkh comparten la participación de Pedro F. Medina, pero tienen equipos creativos diferentes. En Sleepers fable colaboran Luis NCT y Rubén Solas, mientras que Crónicas de yerkh cuenta con Tomeu Pinya y Raül Fernández. La segunda obra se clasifica como cómic de fantasía y aventuras juveniles, por lo que la comparación permite seguir al mismo autor en proyectos con distintos colaboradores.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788410126565",
-        "isbn-9788410126442"
+        "isbn-9788410126565"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16843eb1142ca20f",
-  "origen": "meta-web"
+  "fuente_hash": "f85dab5fa90d9ad3",
+  "origen": "copilot-web"
 }

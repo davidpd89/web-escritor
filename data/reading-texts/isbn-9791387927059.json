@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic y novela gráfica con componente de humor y busca un volumen breve de Mauro Entrialgo. Sus 80 páginas lo dejan fuera de quien prefiera una historia larga o una novela en prosa.",
+      "texto": "No queda casi (Kili Kili), de Mauro Entrialgo, pertenece al cómic y al humor. Con 80 páginas, responde a quien busca una obra gráfica de extensión contenida y lectura en papel. No encaja con quien busca una novela larga en prosa o un texto de carácter académico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Astiberri Ediciones de No queda casi (Kili Kili), de Mauro Entrialgo, solo se ofrece en tapa dura, así que la decisión es leerlo en papel o no leer esta edición. Sus 80 páginas hacen que el tomo sea breve para transportar y que la cubierta rígida proteja un cómic pensado para abrirse y releerse sin que se doble como una tapa blanda. Para regalarlo o guardarlo en la estantería junto a otros cómics, ese formato da más presencia que un cuadernillo fino de la misma extensión.",
+      "texto": "Las 80 páginas de No queda casi (Kili Kili) se presentan en tapa dura, bajo el sello de Astiberri Ediciones. La encuadernación rígida permite conservar el cómic como volumen de biblioteca y facilita su elección como regalo físico. Es una edición pensada para la lectura y consulta en papel.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lluvias de caracter débil, también de Mauro Entrialgo, comparte con No queda casi (Kili Kili) el humor y el formato de cómic. La principal diferencia editorial es la presentación: No queda casi (Kili Kili) tiene 80 páginas en tapa dura, mientras que Lluvias de caracter débil figura como otra obra del mismo autor. Para quien busca continuidad de autoría, la relación es directa, aunque se trata de títulos independientes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791387995195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f0367feb9ffe3ae5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

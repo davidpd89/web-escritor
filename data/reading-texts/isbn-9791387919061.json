@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que siguen el manga y disfrutan de antologías con varios autores. Quien busque una única historia larga de un solo autor o una novela de texto encontrará otro formato de lectura.",
+      "texto": "Manga en formato de revista, con el título lo identifica como el n.º 05, para lectores juveniles de cómic. No sirve a quien busca una historia cerrada en prosa o un volumen único extenso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para sus 144 páginas. Esa extensión lo hace fácil de llevar y de leer en una o dos sesiones.",
+      "texto": "144 páginas en tapa blanda resultan manejables para leer de una sentada y guardar junto a otros números. Sin edición digital en la lista, no se puede llevar en el móvil.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles"
@@ -21,14 +21,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "As Old as Time nº 01: 1 (Disney Manga) comparte la estructura de entrega numerada y la autoría colectiva, pero se apoya en un universo Disney. Belles Ruelles nº 01 (Manga Josei) también es manga de varios autores, aunque se orienta a otro tono y a otro público dentro del manga.",
+      "texto": "Belles Ruelles nº 01 (Manga Josei) comparte el formato manga numerado, aunque suma nombres propios en la autoría. Este volumen, de Varios autores, se presenta bajo otra cabecera y con numeración distinta.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387920753",
         "isbn-9791387919627"
       ]
     }

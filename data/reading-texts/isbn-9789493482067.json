@@ -1,45 +1,42 @@
 {
   "id": "isbn-9789493482067",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca tiempo libre con sudokus y quiere un bloc de 192 páginas para resolver a lápiz. No encaja con quien espera narrativa, porque es un cuaderno de pasatiempos de Varios autores.",
+      "texto": "Bloc de Sudokus 12 (\"Desafío\"), de Varios autores, es para quien quiere sudokus reunidos en bloc y no crucigramas ni sopas. Megastar Editorial lo incluye en tiempo libre y el título lo distingue con el 12 y la palabra Desafío.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, sus 192 páginas permiten arrancar hojas o apoyar el bloc en mesa, algo que no ofrece el Kindle. Es un formato pensado para escribir números a mano de Megastar Editorial.",
+      "texto": "192 páginas en tapa blanda forman la edición de Megastar Editorial en castellano. Bloc de Sudokus 12 (\"Desafío\") no consta en otro formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bloc de Crucigramas 12 (\"Desafío\") y Bloc de Crucigramas 20, ambos de Varios autores, Bloc de Sudokus 12 (\"Desafío\") comparte autoría múltiple y formato de bloc de Megastar Editorial, pero cambia el tipo de reto de palabras cruzadas a números. Con Atrápame si puedes (Libro interactivo) comparte ocio, aunque uno es deducción con pistas y otro es lógica numérica.",
+      "texto": "Bloc de Sudokus 24 comparte sudokus en bloc con Bloc de Sudokus 12 (\"Desafío\"), pero su título cambia el 12 por el 24 y no lleva Desafío. Bloc de Crucigramas 12 (\"Desafío\") conserva número y Desafío, aunque sustituye los sudokus por crucigramas.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388220500",
         "isbn-9789493361850",
-        "isbn-9789493361928"
+        "isbn-9789493482111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88330e79c3b38550",
+  "fuente_hash": "60c4bb0917a7566f",
   "origen": "meta-web"
 }

@@ -1,43 +1,46 @@
 {
   "id": "isbn-9781105074226",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia el sistema de Ifá y quiere profundizar en Ika y sus Omolúos dentro de la obra de Ernesto Valdés Jane. No encaja con quien busca novela, ensayo general sobre religiones o una introducción breve sin terminología específica.",
+      "texto": "Ika es la palabra central de Caminos de Ifá. Ika y Omolúos, de Ernesto Valdés Jane. Quien revisa Eyiogbe, Irete, Iroso, Iwori y Obara en títulos afines encuentra aquí la entrega reservada a Ika. Tiene 276 páginas, dato útil al compararla con esas otras entregas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, con 276 páginas en castellano y edición de 2012-01-18. El volumen, de Ernesto Valdés Jane, está incluido en religión y espiritualidad y se presta a subrayado y consulta como manual de referencia. Al ser en papel, se deja abierto en mesa de estudio y aguanta notas al margen.",
+      "texto": "276 páginas componen la tapa blanda de Lulu.com fechada el 2012-01-18. Esa edición en castellano de Caminos de Ifá. Ika y Omolúos lleva el ISBN 9781105074226. No aparece en tapa dura ni en formato digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
         "fecha_publicacion",
-        "autores",
-        "categorias"
+        "idioma",
+        "titulo",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie con Caminos de Ifá. Eyiogbe y Omolúos, centrado en otro signo del mismo corpus de Ernesto Valdés Jane. Este volumen trata Ika y Omolúos, mientras el otro se dedica a Eyiogbe.",
+      "texto": "Caminos de Ifá. Eyiogbe y Omolúos comparte con Caminos de Ifá. Ika y Omolúos la firma de Ernesto Valdés Jane y el mismo cierre. Se distinguen por Eyiogbe frente a Ika en el centro del título. Caminos de Ifá. Irete y Omolúos permite una tercera comparación sin salir de esa fórmula.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781105074110",
+        "isbn-9781105074257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccf2dd9fb5d8c8de",
+  "fuente_hash": "6a451ddfd97d5622",
   "origen": "meta-web"
 }

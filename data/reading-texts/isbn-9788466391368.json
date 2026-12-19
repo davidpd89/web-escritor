@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es apropiado para lectores adultos interesados en el desarrollo personal y la mejora profesional, que buscan herramientas para tomar control de su vida y decisiones económicas. No se adapta a quienes prefieren ficción, narrativas de entretenimiento o lecturas dirigidas a menores.",
+      "texto": "Dos títulos de Brian Tracy reunidos en un pack marcan el punto de partida: Si lo crees, lo creas y Toma el control de tu vida. La propuesta de Penguin Bolsillo se sitúa entre autoayuda y economía, para quien busca trabajar creencias y control personal en un mismo volumen.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se asemeja a Acierta (Best Seller | No Ficción), de Brian Tracy, ya que ambos son libros de Brian Tracy centrados en la autoayuda y la gestión empresarial. A diferencia de El arte de ganar/ Victory!, de Brian Tracy, que enfatiza estrategias militares aplicadas a los negocios, Pack El poder de creer combina motivación personal con control de la vida cotidiana.",
+      "texto": "Frente a Si lo crees, lo creas: Elimina tus dudas, cambia tus creencias y suelta el pasado para alcanzar todo tu potencial (Best Seller | No Ficción), este pack añade Toma el control de tu vida como segundo título. También se distingue de Las leyes del poder: Descubre los principios universales para alcanzar todo lo que deseas (Best Seller | No Ficción), centrado según su título en principios para desear, no en reunir dos obras.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466379427",
-        "isbn-9786073874410",
-        "isbn-9791387513276"
+        "isbn-9788466364003",
+        "isbn-9788466389693",
+        "isbn-9788466389709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b69cccc21b337d4e",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "origen": "meta-web"
 }

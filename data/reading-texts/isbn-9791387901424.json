@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que prefieren manipular un libro magnético de Princesas a seguir un cuento largo. El título lo identifica como el n.º 2 y la propuesta se centra en vestir con imanes. No encaja con quien busque una narración para leer antes de dormir.",
+      "texto": "Princesas. Vísteme con imanes 2: Libro magnético, de Disney, está orientado al público infantil que busca combinar escenarios y atuendos mediante piezas magnéticas. Sus 10 páginas en tapa dura priorizan la interacción directa sobre la lectura secuencial.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato adecuado para apoyar el libro y mover los imanes sobre sus 10 páginas. Esa brevedad lo hace manejable para manos pequeñas y para llevarlo de una habitación a otra. No hay opción Kindle en los formatos disponibles.",
+      "texto": "Tapa dura es el único formato disponible en esta edición de Libros Disney, fechada el 2026-10-07 con 10 páginas en castellano. No constan versiones en tapa blanda ni en Kindle, por lo que todo el conjunto depende del soporte impreso magnético.",
       "evidencias": [
-        "formato_edicion",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de 5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney) porque aquí la actividad es vestir con imanes y no leer cuentos. Se parece en el público infantil y en la autoría de Disney. Frente a 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, cambia la lectura de relatos por el juego magnético con Princesas.",
+      "texto": "Con Princesas. Viste a las princesas con imanes: Libro magnético, de Disney, coincide en el planteamiento de vestir princesas con piezas imantadas, como entrega cercana de la misma línea. Frente a Princesas. Superstickers, de Disney, cambia el recurso manipulativo de los imanes por adhesivos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419487803",
-        "isbn-9791387901516"
+        "isbn-9788418335952",
+        "isbn-9791387526955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f2f488db0a52ede",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

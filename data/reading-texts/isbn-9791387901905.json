@@ -4,45 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Aventuras e Infantil y juvenil que quieren El Rey León. Pequeños tesoros Disney de Disney en formato corto. Con 48 páginas y edición en tapa dura de Libros Disney, no encaja con quien busca una novela extensa de cientos de páginas.",
+      "texto": "El Rey León. Pequeños tesoros Disney, de Disney, responde al interés infantil por historias breves y aventuras ligadas a El Rey León. Con 48 páginas en tapa dura, ofrece más extensión de lectura que un libro de cartón de pocas láminas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formato_edicion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 48 páginas de Libros Disney resisten el uso repetido y funciona como regalo pequeño. En Kindle, se lee en el móvil y ocupa poco, útil para llevar los 48 páginas en desplazamientos.",
+      "texto": "Tapa dura y Kindle son las dos opciones registradas para esta edición de Libros Disney, publicada el 2026-10-07 con 48 páginas en castellano. La tapa dura fija el volumen impreso de 48 páginas, mientras que Kindle ofrece la edición electrónica del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Agente Stitch 5. Los roedores de Roswell, comparte sello Disney y 48 páginas en tapa dura, pero uno parte de El Rey León y el otro de Stitch. Con ese enfoque de aventura breve de Libros Disney, la diferencia está en el universo de origen y no en el formato de 48 páginas.",
+      "texto": "Con Vaiana 2. Pequeños tesoros Disney, de Disney, comparte colección y formato de recopilación breve, variando el universo protagonista. Frente a Toy Story 5 (Disney-Pixar. La historia completa): Con actividades educativas en el interior (Aprendo con Disney), de Disney, se diferencia por centrarse en El Rey León en lugar de añadir un enfoque de actividades educativas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901943"
+        "isbn-9791387901929",
+        "isbn-9788419487711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "84110d82d033de0f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

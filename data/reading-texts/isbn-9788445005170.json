@@ -1,40 +1,45 @@
 {
   "id": "isbn-9788445005170",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en videojuegos y en el título que da nombre al libro. Quien busque ficción narrativa o una guía práctica de otro tema encontrará un enfoque distinto.",
+      "texto": "Street Fighter, de Steve Hendershot, se centra en el universo de Street Fighter desde una publicación vinculada al ocio y al diseño. Su clasificación incluye arte y diseño, por lo que el título se sitúa en el ámbito de las obras dedicadas a esta franquicia de entretenimiento.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Street Fighter está en tapa dura, formato pensado para conservar y consultar en casa sus 304 páginas sobre el videojuego del título. El volumen impreso se hojea por apartados y se guarda en estantería junto a otros libros de ocio. No es un formato de bolsillo para llevar a diario, sino un tomo para consulta pausada.",
+      "texto": "Street Fighter tiene una edición de 304 páginas en tapa dura, publicada por Minotauro. El volumen de Steve Hendershot está escrito en castellano y tiene fecha editorial del 2018-06-05, con una encuadernación rígida.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Zelda. La saga más innovadora: II (Videojuegos legendarios), también centrado en un videojuego conocido. Se diferencia en el juego tratado y en la autoría, aquí de Steve Hendershot.",
+      "texto": "Metal Gear Solid: Entre cine y videojuego: VIII (Videojuegos legendarios) comparte con Street Fighter el interés por los videojuegos como objeto de estudio y entretenimiento. La obra de RBA Coleccionables España destaca la relación entre cine y videojuego en Metal Gear Solid; Street Fighter, de Steve Hendershot, toma como referente otra franquicia y está clasificada también en arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411498807"
+        "isbn-9788410571228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f789ab5ea91b9b28",
-  "origen": "meta-web"
+  "fuente_hash": "60cf3b4fbea0b200",
+  "origen": "copilot-web"
 }

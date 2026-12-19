@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren relatos de Ana María Matute en una edición de 144 páginas a cargo de Dolors Madrenas. No encaja con quien espera una novela extensa o solo narrativa para adultos.",
+      "texto": "Dolors Madrenas figura a cargo de esta edición de Los niños tontos: Edición a cargo de Dolors Madrenas: 16, de Ana María Matute. Quien busca esa preparación concreta la distingue así de otras ediciones del mismo título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Austral Editorial mantiene ligero un volumen de 144 páginas, cómodo para subrayar, llevar a clase y leer por piezas. Es la única opción recogida en castellano, sin pantalla ni audio. Para trabajar con marcadores y notas al margen, el papel blando se maneja sin el peso de un tomo rígido.",
+      "texto": "9788423351121 identifica la presentación en tapa blanda de Austral Editorial fechada el 2016-09-06, con 144 páginas en castellano. El título completo, Los niños tontos: Edición a cargo de Dolors Madrenas: 16, distingue este ejemplar de otras ediciones de Ana María Matute. Kindle no aparece entre las alternativas vinculadas a ese ISBN.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "isbn13",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es Los niños tontos, sin el añadido editorial que trae esta edición en el título. Frente a Cuentos de Ana María Matute, aquí el conjunto se identifica con un título concreto y una edición a cargo de Dolors Madrenas.",
+      "texto": "Primera memoria (Contemporánea), de Ana María Matute, permite seguir a la misma autora fuera del formato de relatos de Los niños tontos: Edición a cargo de Dolors Madrenas: 16. Cuentos de Ana María Matute mantiene en cambio la cercanía de las piezas breves.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +34,12 @@
       ],
       "enlaces": [
         "isbn-9788423370047",
-        "isbn-9788437635712"
+        "isbn-9788423343591"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38af065847dfac42",
+  "fuente_hash": "100425ec0814adbc",
   "origen": "meta-web"
 }

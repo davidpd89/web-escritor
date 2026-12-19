@@ -4,25 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic de fantasía de Enrique V. Vegas con un bárbaro como figura central. Son 96 páginas, una lectura contenida frente a novelas largas de fantasía en prosa y menos adecuada para quien prefiera narrativa sin viñetas.",
+      "texto": "El bárbaro encaja con quienes disfrutan de la fantasía en formato de cómic y buscan una lectura de extensión reducida. Sus 96 páginas responden menos a las preferencias de quienes buscan novelas fantásticas extensas desarrolladas exclusivamente mediante texto.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, con 96 páginas. Ese acabado protege mejor un cómic breve si se va a releer, prestar o regalar. A cambio, ocupa y pesa más que una edición flexible del mismo grosor.",
+      "texto": "El bárbaro se presenta en tapa dura con 96 páginas. La cubierta rígida aporta protección durante el almacenamiento y las consultas posteriores, una característica útil para quienes conservan sus cómics en una colección.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Espiderman (Los cabezones de Enrique V. Vegas), del mismo autor y dentro de la misma serie nombrada en el título. Este volumen se diferencia por anunciarse con un bárbaro y clasificarse en fantasía.",
+      "texto": "El bárbaro comparte autoría con Espiderman (Los cabezones de Enrique V. Vegas) y Los cabezones de la galaxias, ambos de Enrique V. Vegas. Los títulos permiten distinguir sus respectivos referentes temáticos: la fantasía bárbara, los superhéroes y las referencias galácticas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +31,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410390584"
+        "isbn-9788410390584",
+        "isbn-9791388074431"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c420d89ca3dedeba",
-  "origen": "meta-web"
+  "fuente_hash": "fa95c22207014cbe",
+  "origen": "chatgpt-web"
 }

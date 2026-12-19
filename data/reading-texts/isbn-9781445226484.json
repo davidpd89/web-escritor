@@ -1,32 +1,37 @@
 {
   "id": "isbn-9781445226484",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara Lengua Castellana y Literatura y necesita Unidad didáctica. Lengua Castellana y Literatura. Primero de E.S.O. Relatos de un viaje al centro del aula de Nerea Saura Parra y no encaja con quien busca novela.",
+      "texto": "Primero de E.S.O. es el nivel educativo al que corresponde Unidad didáctica. Lengua Castellana y Literatura. Primero de E.S.O. Relatos de un viaje al centro del aula. Nerea Saura Parra presenta una unidad didáctica vinculada a Lengua Castellana y Literatura, con los relatos como referencia temática del título. Su carácter formativo la vincula al trabajo educativo de ese curso.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 90 páginas en edición de Lulu.com. Ese formato permite subrayar, fotocopiar actividades y llevarlo al centro, sin depender de dispositivos.",
+      "texto": "Relatos de un viaje al centro del aula forma parte de una edición en tapa blanda de 90 páginas publicada por Lulu.com. La unidad didáctica de Nerea Saura Parra está escrita en castellano y corresponde a una publicación de 2011, identificada mediante el ISBN 9781445226484.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y curso con Unidad didáctica. Lengua Castellana y Literatura. Primero de E.S.O. Próxima parada: la comunicación de Nerea Saura Parra pero se diferencia en que una se centra en relatos de un viaje al centro del aula y la otra en comunicación",
+      "texto": "Unidad didáctica. Lengua Castellana y Literatura. Primero de E.S.O. Próxima parada: la comunicación comparte asignatura, nivel educativo y autora con Relatos de un viaje al centro del aula. La diferencia aparece en el enfoque anunciado por cada título: uno señala la comunicación y el otro los relatos. Ambos pertenecen a la serie de unidades didácticas de Nerea Saura Parra para Primero de E.S.O.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781445226460"
@@ -35,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89752bacc2ae7025",
-  "origen": "meta-web"
+  "fuente_hash": "c323ebe849b5a826",
+  "origen": "copilot-web"
 }

@@ -1,34 +1,38 @@
 {
   "id": "isbn-9788417858599",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ilustración de Ana Jarén y un libro centrado en las amigas, como anuncia Amigas: Ladies celebrating ladies (Ilustración). Son 176 páginas en tapa dura, un formato más de hojear, mirar y regalar que de seguir una trama capítulo a capítulo. No encaja con quien espera una novela seguida o relatos con mucho texto, porque el peso recae en lo visual.",
+      "texto": "Amigas: Ladies celebrating ladies (Ilustración) está orientado a lectores interesados en la representación ilustrada de la amistad entre mujeres. Ana Jarén firma esta obra, cuyo título bilingüe relaciona a las amigas con la celebración de otras mujeres. La editorial también la vincula con la narrativa contemporánea y los relatos.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 176 páginas se hojean y se regalan con más presencia física. En Kindle se lleva en el móvil, aunque la ilustración se aprecia en pantalla pequeña.",
+      "texto": "Amigas: Ladies celebrating ladies (Ilustración) se ofrece en tapa dura y Kindle. La edición impresa de Editorial Planeta contiene 176 páginas en castellano y se publicó en febrero de 2020. Kindle constituye la alternativa electrónica de esta obra ilustrada de Ana Jarén.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Escritoras: Una historia de amistad y creación porque también firma Ana Jarén y también gira en torno a mujeres y amistad. Se diferencia en que aquí manda la ilustración, mientras aquel título anuncia una historia de amistad y creación.",
+      "texto": "Escritoras: Una historia de amistad y creación comparte con Amigas: Ladies celebrating ladies (Ilustración) la participación de Ana Jarén y el interés por las relaciones entre mujeres. Escritoras: Una historia de amistad y creación vincula la amistad con la actividad creativa y cuenta también con Carmen G. de la Cueva, mientras que Amigas: Ladies celebrating ladies (Ilustración) presenta la amistad femenina desde una propuesta de ilustración.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788426424761"
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4929f024be572a44",
-  "origen": "meta-web"
+  "fuente_hash": "0c7b3f2222f82500",
+  "origen": "copilot-web"
 }

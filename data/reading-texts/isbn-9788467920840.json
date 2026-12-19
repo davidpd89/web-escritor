@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de cocina centrado en el chocolate, con vínculo también al cómic y la novela gráfica. No encaja con quien quiere un recetario general sin ese ingrediente como eje.",
+      "texto": "El chocolate es el asunto central de Los secretos del chocolate, una obra que Norma Editorial sitúa entre el cómic y novela gráfica y la cocina. Esa combinación de ámbitos la distingue de un recetario identificado únicamente como libro de cocina, aunque el título no permite determinar qué contenidos culinarios concretos desarrolla.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa dura, en la edición de Norma Editorial de 112 páginas de Los secretos del chocolate. Ese acabado protege un volumen breve para hojear en la cocina, consultar una parte concreta y guardarlo en la estantería sin que ocupe como un recetario grueso.",
+      "texto": "Norma Editorial publicó Los secretos del chocolate en tapa dura, con 112 páginas en castellano. La edición apareció en enero de 2016 y corresponde a una obra catalogada tanto en cocina como en cómic y novela gráfica.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a 101 recetas de pasta (SABORES) en ser un libro de cocina centrado en un producto concreto. Se diferencia porque este se ocupa del chocolate, mientras el otro reúne recetas de pasta.",
+      "texto": "Friends: Central perk. El libro de cocina oficial comparte con Los secretos del chocolate su relación con la gastronomía. El libro de Kara Mickelson se identifica expresamente como una obra de cocina vinculada a Friends, mientras que Los secretos del chocolate se centra en el chocolate y también figura catalogado como cómic y novela gráfica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425342738"
+        "isbn-9788467949087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d5417f497a53245c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

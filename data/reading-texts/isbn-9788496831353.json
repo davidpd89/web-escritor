@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un homenaje a Manuel Sacristán en un volumen de 328 páginas firmado por Lopez y Vazquez. No encaja con quien espera una novela o una biografía narrativa al uso, porque el título lo plantea como legado y homenaje.",
+      "texto": "Manuel Sacristán recibe el homenaje que anuncian Lopez y Vazquez en El legado en un maestro, de 328 páginas. Quien sigue su legado en filosofía y ensayo encuentra un volumen centrado en esa figura, publicado en 2007 por Ediciones de Intervención Cultural.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El legado en un maestro: homenaje a Manuel Sacristán se ofrece en tapa blanda de Ediciones de Intervención Cultural. Con 328 páginas, la cubierta flexible ayuda a abrirlo sobre la mesa, subrayar y volver a pasajes concretos durante el estudio. Si se va a consultar a menudo o a prestar, conviene protegerlo porque ese grosor castiga más el lomo flexible.",
+      "texto": "328 páginas en tapa blanda componen El legado en un maestro: homenaje a Manuel Sacristán, de Lopez y Vazquez. Ediciones de Intervención Cultural lo publicó en castellano el 1 de septiembre de 2007, sin otro formato disponible.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Breve historia de la esperanza, de Mathieu Bélisle, por el tono reflexivo que anuncia ese título. Se diferencia en el centro: este libro es un homenaje a Manuel Sacristán, mientras que el otro se organiza en torno a la esperanza.",
+      "texto": "Los odios y los días: La subversión cultural y politica del cristianismo (Ensayo), de Ignacio Castro Rey, también se presenta como ensayo, pero su asunto es la subversión cultural y politica del cristianismo. El legado en un maestro: homenaje a Manuel Sacristán se organiza alrededor de Manuel Sacristán como maestro homenajeado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399185881"
+        "isbn-9791388054266"
       ]
     }
   ],

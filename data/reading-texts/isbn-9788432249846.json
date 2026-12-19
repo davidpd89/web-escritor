@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Elvira Lindo y quiere un texto de 456 páginas sobre la vida pública y la actualidad, en la línea de su obra para adultos. No encaja con quien busque a Manolito Gafotas, porque aquí la autora escribe fuera de aquel personaje infantil de Carabanchel (Alto).",
+      "texto": "456 páginas de Elvira Lindo en Biblioteca Breve piden un lector adulto de narrativa contemporánea. Quien busque lectura infantil con humor encontrará otro registro y otra extensión.",
       "evidencias": [
-        "autores",
         "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 456 páginas se leen con calma en casa y se prestan bien a subrayar y volver atrás. En Kindle se lleva entero en el móvil para leer en trayectos sin cargar con el volumen de Seix Barral.",
+      "texto": "456 páginas en tapa blanda de Seix Barral dan un volumen grueso para leer en casa y marcar pasajes de Elvira Lindo. Kindle aligera mucho ese peso en tren o viaje y permite llevar Don de gentes (Biblioteca Breve) en el móvil.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Manolito Gafotas (edición especial), de la misma autora, comparte la voz de Elvira Lindo, pero Don de gentes se mueve en la narrativa contemporánea para adultos y no en la infancia del niño de Carabanchel (Alto). Frente a 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido, comparte el interés por el tiempo presente, pero aquí la mirada es la de una sola autora y no una serie de conversaciones.",
+      "texto": "Manolito Gafotas (edición especial), de Elvira Lindo, es infantil y se sitúa en Carabanchel (Alto). Don de gentes (Biblioteca Breve) comparte autora, pero suma 456 páginas y se incluye en narrativa contemporánea.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432251481",
-        "isbn-9788419132697"
+        "isbn-9788432251481"
       ]
     }
   ],

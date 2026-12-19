@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los textos científicos clásicos y en el estudio de la historia de la ciencia. Su naturaleza formativa y sus 240 páginas responden a un interés académico o cultural, alejado de la lectura de ficción y entretenimiento narrativo.",
+      "texto": "Euclides de Alejandría y los libros V-IX marcan una lectura de estudio para quien trabaja historia de la ciencia y matemáticas. Quien busque divulgación ligera o narrativa contemporánea encontrará un texto de otro tipo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura resulta adecuada para conservar este volumen de consulta y utilizarlo durante sesiones de estudio. Sus 240 páginas en castellano permiten trabajar con el texto impreso y regresar a pasajes concretos durante la relectura.",
+      "texto": "240 páginas en tapa dura resisten bien la consulta repetida y el trabajo con notas al lado. Para transportarlo a diario resulta más pesado que un cuaderno, así que rinde en escritorio o biblioteca.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elementos X-XIII, también de Euclides de Alejandría, continúa la secuencia que este volumen abre con V-IX. La diferencia está en los libros incluidos: Elementos V-IX cubre una parte anterior frente a X-XIII.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387896249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df9813582a4e68fb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6c9b598125c82a36",
+  "origen": "meta-web"
 }

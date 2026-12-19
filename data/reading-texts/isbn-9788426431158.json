@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mundo Quino encaja con quien quiera humor y cómic de Quino en 112 páginas, en edición de 2024. Su extensión breve permite una lectura gráfica completa sin afrontar un volumen grueso. Quien busque un ensayo extenso o una novela solo en texto encontrará otra clase de lectura.",
+      "texto": "Mundo Quino nombra a Quino, no solo a Mafalda, y suma 112 páginas en castellano. Lumen lo publicó el 2024-07-11 como cómic en tapa blanda. Esa amplitud de título lo distingue de La vida según Mafalda.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
         "numero_paginas",
-        "fecha_publicacion"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en edición de Lumen, con 112 páginas. Es un volumen físico breve para llevar, prestar o guardar junto a otros títulos de Quino. Si la prioridad es leer en un dispositivo, la lista de formatos recoge solo el ejemplar en papel.",
+      "texto": "Lumen edita Mundo Quino en tapa blanda con 112 páginas. Ese es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La vida según Mafalda y con Lo mejor de Felipe (Los amigos de Mafalda), ambos de Quino. Comparten autoría, pero esos títulos se centran en Mafalda y en Felipe, mientras que Mundo Quino pone el nombre del autor en el propio título. Con 112 páginas, este volumen funciona como entrada breve frente a opciones ligadas a personajes concretos.",
+      "texto": "La vida según Mafalda pone a Mafalda en el título y también firma Quino. Mundo Quino, con 112 páginas, desplaza el foco hacia el mundo de Quino en conjunto. La diferencia principal es ese alcance anunciado, personaje frente a autor.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -33,8 +35,7 @@
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788426428851",
-        "isbn-9788426433824"
+        "isbn-9788426428851"
       ]
     }
   ],

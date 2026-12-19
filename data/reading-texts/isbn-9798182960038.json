@@ -1,41 +1,45 @@
 {
   "id": "isbn-9798182960038",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John y su elefante azul encaja con niños que afrontan el comienzo del colegio o encuentran seguridad en un juguete especial. Su historia aborda el miedo a la separación y la ayuda de otras personas, en lugar de plantear una aventura de acción.",
+      "texto": "John y su elefante azul está orientado al público infantil y presenta desde su título un elemento animal de color poco habitual. Sus 26 páginas lo sitúan entre las lecturas breves de Brian Edlin, frente a las novelas de mayor extensión. No encaja con quien busca ficción adulta o una historia larga.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 26 páginas en tapa blanda, el cuento permite organizar una sesión breve de lectura compartida. Su extensión facilita incorporarlo a la rutina antes de acostarse o utilizarlo en el aula para conversar sobre el comienzo del colegio.",
+      "texto": "Con 26 páginas en tapa blanda, John y su elefante azul ofrece una edición física breve para la lectura infantil. Self Publisher lo publica en castellano, de modo que puede utilizarse como ejemplar de lectura en papel, transportarse con facilidad y guardarse para futuras relecturas sin necesidad de una pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La extraña aventura: Ser diferente te hace ser tú comparte con John y su elefante azul la autoría de Brian Edlin y el tratamiento de la soledad infantil. Mientras el primero aborda el rechazo por parte de otros personajes, el segundo se centra en la inseguridad que provoca perder un objeto de apego al empezar el colegio.",
+      "texto": "John y su nuevo amigo Ash comparte con John y su elefante azul el nombre de John en el título, la autoría de Brian Edlin y el público infantil. El primero presenta a un nuevo amigo llamado Ash, mientras que el segundo destaca un elefante azul. La comparación se apoya en esos elementos, sin dar por hecho que ambos libros formen una serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798182959094"
+        "isbn-9798182960151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba13f2fccf17c2d3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e8351360276ff8ed",
+  "origen": "copilot-web"
 }

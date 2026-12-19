@@ -4,33 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de primeros años que piden dinosaurios y actividades de colorear en formato Arcolores. No encaja con quien busca texto largo o explicación científica extensa, porque tiene 32 páginas y está pensado para uso lúdico corto.",
+      "texto": "Dinosaurios (\"Arcolores\") pone el tema en el título y la serie Arcolores marca la colección de Gato de Hojalata. Son 32 páginas, una extensión corta para una primera lectura sobre dinosaurios. Lo firman Varios autores.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con encuadernación en espiral, útil para abrir en plano y pintar. Con 32 páginas, pesa poco y resiste el uso infantil en mesa, sin versión para lectura en móvil o escucha.",
+      "texto": "Gato de Hojalata lo presenta en encuadernación en espiral, recogido como tapa blanda, con 32 páginas en castellano. La fecha editorial es 2026-11-12 y la referencia numérica es 9786313073894. Esa espiral distingue la edición de un álbum cosido.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se parece a Atrápame si puedes (Libro interactivo) por su planteamiento participativo y de juego, pero cambia la investigación de sospechosos por dinosaurios para colorear. Frente a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), ambos proponen retos breves, aunque este último pide deducción lectora y Dinosaurios (\"Arcolores\") pide destreza manual.",
-      "evidencias": [
-        "titulo",
-        "afines_catalogo",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9788419982919",
-        "isbn-9791388220500"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788494673443",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en el pensamiento espiritual de Alice Bailey y en el concepto esotérico del espejismo. Su enfoque responde a una búsqueda de reflexión espiritual, distinta de la de quienes desean estudiar los espejismos como fenómenos ópticos.",
+      "texto": "Espejismo (Glamour) (Escuela arcana) centra su planteamiento en el concepto de espejismo dentro de la obra espiritual de Alice Bailey. La referencia a Glamour y Escuela arcana permite identificar su enfoque esotérico para lectores adultos interesados en esa línea de pensamiento.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda reúne 348 páginas en un volumen físico destinado a la lectura y la consulta. Permite incorporar marcadores y anotaciones para recuperar conceptos durante sucesivas sesiones de estudio.",
+      "texto": "Las 348 páginas de Espejismo (Glamour) (Escuela arcana) forman un volumen en tapa blanda publicado por Editorial Nous. La edición está en castellano, tiene fecha del 27 de agosto de 2026 y se identifica mediante el ISBN 9788494673443.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Iniciación humana y solar (Escuela arcana) comparte autora y orientación espiritual con este libro, pero sitúa la iniciación en el centro de su planteamiento. Psicología esotérica II: Tratado sobre los siete rayos. Tomo II (Escuela arcana) desplaza el interés hacia la psicología esotérica y el estudio de los rayos.",
+      "texto": "La luz del alma: Paráfrasis de Los Aforismos del Yoga de PATANJALI (ESCUELA ARCANA) comparte con Espejismo (Glamour) (Escuela arcana) la autoría de Alice Bailey y el ámbito de Escuela arcana. La primera obra parte de los aforismos de PATANJALI; Espejismo (Glamour) (Escuela arcana) concentra su asunto en el espejismo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,13 +34,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412776508",
-        "isbn-9788494851728"
+        "isbn-9788494673405"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52a65fb4e370a835",
-  "origen": "chatgpt-web"
+  "fuente_hash": "714a32c4ae1bb929",
+  "origen": "copilot-web"
 }

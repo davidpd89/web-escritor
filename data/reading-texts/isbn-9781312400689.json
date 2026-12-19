@@ -1,38 +1,36 @@
 {
   "id": "isbn-9781312400689",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien trabaja con las cámaras A7 y A7R y busca explicación en castellano de Gary L. Friedman, con 628 páginas en edición de Lulu Press de 2014-07-31. Encaja con quien necesita guía completa en tapa blanda de arte y diseño y no con quien quiere ficción o con quien tiene otro sistema fotográfico.",
+      "texto": "Las cámaras A7 y A7R delimitan el público de Gary L. Friedman en esta guía completa de 628 páginas. Quien tenga uno de esos dos modelos encuentra un manual dedicado a su equipo, en edición en blanco y negro. Quien use otra cámara queda fuera del objeto anunciado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda de Lulu Press con 628 páginas en edición B&N de 2014-07-31. La rústica de La Guía Completa para las Cámaras A7 y A7R (B&N Edición) permite tenerlo abierto junto a la cámara y subrayar ajustes sin forzar el lomo.",
+      "texto": "628 páginas en tapa blanda y en blanco y negro componen La Guía Completa para las Cámaras A7 y A7R (B&N Edición), de Gary L. Friedman. Lulu Press la publicó en castellano el 31 de julio de 2014, con ISBN 9781312400689. Para las A7 y A7R, la opción mostrada es ese impreso extenso, sin versión digital ni en audio.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "titulo",
+        "autores",
+        "editorial",
+        "idioma",
         "fecha_publicacion",
-        "formato_edicion"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Guía Completa para la Cámara SLT Sony Alpha 99 (edición en B&N) comparte autor, Gary L. Friedman, y formato de guía completa, pero cambia de modelo a Alpha 99. La diferencia para el lector es el sistema que usa, no el estilo del manual.",
+      "texto": "La Guía Completa para la Cámara SLT Sony Alpha 99 (edición en B&N) aplica el mismo formato de guía por modelo a una cámara distinta. Aquí el centro son las A7 y A7R, así que no son intercambiables para un mismo equipo.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781304565808"
@@ -41,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16c6baf38827d83e",
+  "fuente_hash": "881ad00c984d782f",
   "origen": "meta-web"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9788408318705",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Syou Ishida continúa una historia japonesa con gatos en 312 páginas; el título lo identifica como el n.º 2. Quien busque empezar desde el principio o una trama sin gatos tendrá que tenerlo en cuenta.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "312 páginas en tapa dura se conservan bien junto al volumen anterior en la estantería. Es el único formato disponible para esta continuación.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Te receto un gato: El bestseller japonés que ha engatusado a lectores en todo el mundo: 1 es el volumen anterior de Syou Ishida. Te receto otro gato: ¡La deliciosa continuación del bestseller japonés que ha engatusado a lectores en todo el mundo!: 2 continúa esa línea, según su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408300502"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f1c6b29b19e71e37",
+  "origen": "meta-web"
+}

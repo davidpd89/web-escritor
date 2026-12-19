@@ -1,40 +1,45 @@
 {
   "id": "isbn-9781304412027",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Salmista, de Guillermo Puppo, encaja con lectores que buscan un libro ubicado en religión y espiritualidad. No encaja con quien espera narrativa contemporánea de ficción, porque su encuadre editorial es otro.",
+      "texto": "Salmista remite a los salmos desde el título de Guillermo Puppo, dentro de religión y espiritualidad. Son 345 páginas publicadas por Lulu.com el 15 de enero de 2011, un volumen extenso para lectores adultos de ese tema.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 345 páginas se manejan como volumen de consulta y lectura seguida en casa. Al haber solo ese formato disponible, es el que se lleva, se subraya y se guarda en estantería.",
+      "texto": "Guillermo Puppo publicó Salmista en Lulu.com en tapa blanda, con 345 páginas en castellano. Ese es el formato citado, sin Kindle ni audiolibro para esta obra de religión y espiritualidad.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, Salmista comparte el fondo de religión y espiritualidad, pero no es una guía de estudio de obras ajenas. Con 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer, coincide en temática de fe y el segundo pone el foco en evangelización.",
+      "texto": "Caminos de Ifá. Irete y Omolúos, de Ernesto Valdés Jane, también pertenece al terreno religioso. Salmista se diferencia por su referencia a los salmos frente a Ifá en aquel título.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781955761604",
-        "isbn-9798988975045"
+        "isbn-9781105074257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7098c19025ea5e7f",
+  "fuente_hash": "b2c3bb7ba053f804",
   "origen": "meta-web"
 }

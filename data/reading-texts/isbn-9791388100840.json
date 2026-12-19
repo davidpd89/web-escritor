@@ -4,33 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren empezar la serie de Yuto Sano desde el tomo inicial. No encaja con quien busque una historia cerrada en un solo volumen, porque abre una serie.",
+      "texto": "El título identifica la entrega de Gokurakugai de Yuto Sano como el n.º 01 de la serie. Se trata de un manga shonen de fantasía clasificado como lectura juvenil. Esta presentación incorpora un llavero como complemento del volumen.",
       "evidencias": [
-        "autores"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción práctica para empezar la colección y comprobar si gusta la serie. Sus 176 páginas lo hacen ligero para leer en casa o llevarlo en la mochila.",
+      "texto": "Las 176 páginas del volumen inicial de Gokurakugai, de Yuto Sano, se presentan en tapa blanda. Planeta Cómic publica esta versión en castellano con el llavero anunciado en el título. La fecha de publicación editorial es 2026-07-01.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Gokurakugai nº 06: 6 (Manga Shonen), de Yuto Sano, este tomo inicial es el punto de entrada y se lee antes para conocer a los personajes desde el principio. Frente a Ace of Spades, de David Rubín, Benja Amorín, este tomo pertenece a otra serie y a otros autores.",
+      "texto": "Gokurakugai nº 06: 6 (Manga Shonen) pertenece a la misma serie de Yuto Sano que el volumen inicial acompañado de un llavero. El título de la primera obra citada la identifica como el n.º 6 y presenta a Alma ante las consecuencias de una batalla que ha dejado inconsciente a Nei. La entrega inicial se distingue por el complemento incluido en su presentación.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388102134",
-        "isbn-9791370520021"
+        "isbn-9791388102134"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f78cba8534d99a50",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

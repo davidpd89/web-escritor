@@ -4,19 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en historia que quieran una lectura de divulgación sobre El califato de Cordoba (Divulgacion histórica), de Eduardo Manzano, en 224 páginas. Quien busque una novela ambientada en esa época no encontrará aquí ficción, sino un texto histórico de extensión contenida. También encaja con quien quiera una primera aproximación al tema antes de pasar a obras más extensas.",
+      "texto": "Eduardo Manzano firma un volumen de 224 páginas en castellano vinculado al ámbito histórico, bajo el título El califato de Cordoba (Divulgacion histórica). Encaja con lectores que buscan un repaso histórico contenido en español y con enfoque divulgativo. No se orienta a ficción ni a obras de consulta exhaustivas de gran volumen.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para consultar y subrayar durante la lectura. Sus 224 páginas lo hacen abordable para quien quiere acercarse al tema sin un tratado extenso.",
+      "texto": "Su única opción en el catálogo es la tapa blanda de Editorial Pinolia, manejable para llevar en mochila o subrayar en sesiones cortas. Al no contar con edición Kindle ni audiolibro, no cubre la lectura en pantalla ni la escucha en desplazamientos. Para regalar, funciona mejor como detalle de lectura contenida que como edición de lujo.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     }
@@ -24,5 +25,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e721d5359cdeddb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

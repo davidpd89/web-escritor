@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan un libro breve, de 120 páginas. Quien espere un thriller al uso puede encontrar otro tipo de propuesta, porque la clasificación editorial la sitúa en narrativa contemporánea.",
+      "texto": "Zorra, un solo sustantivo como título, y 120 páginas definen la propuesta de Gabriela Jáuregui en narrativa contemporánea. Quien necesite una novela extensa o un género muy marcado encontrará aquí brevedad y un título abierto.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible es en tapa dura, adecuada para conservar o regalar un volumen de 120 páginas. Al ser breve, el ejemplar impreso también se transporta sin el peso de una novela larga.",
+      "texto": "Zorra, de Gabriela Jáuregui, se queda en 120 páginas y se ofrece en tapa dura. La brevedad hace viable leerlo de una sentada, mientras la encuadernación rígida lo convierte en un objeto pensado para quedarse en casa o entregarse como regalo. Para llevarlo en un bolso pequeño cada día, el grosor de las tapas ocupa más que su extensión.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En un mundo raro: Antología de voces LGTBIQ+ en español incluye a Gabriela Jáuregui entre varias firmas, frente a la autoría única de Zorra. La antología anuncia muchas voces; este libro concentra la lectura en un solo título y una sola autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412862225"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c006eee429895af4",
+  "fuente_hash": "44d20bf280ce4801",
   "origen": "meta-web"
 }

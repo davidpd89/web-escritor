@@ -1,44 +1,44 @@
 {
   "id": "isbn-9791370623371",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara en castellano Temario parte general auxiliar de cuidadores xunta de Varios autores. Con 418 páginas y encuadre de Editorial MAD en ensayo y formación, es material de estudio. No encaja con quien busque narrativa o lectura de ocio.",
+      "texto": "Auxiliar de cuidadores xunta y parte general centran Temario parte general auxiliar de cuidadores xunta. Quien prepara esa plaza en la xunta encuentra aquí la parte general, de Editorial MAD.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda. Las 418 páginas en tapa blanda de Editorial MAD permiten subrayar y transportar el temario a clase o academia. No consta en el listado en tapa dura, Kindle o audiolibro.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con Administrativo/a temario 1 acceso libre, de Varios autores, comparte autoría de Varios autores y estructura de temario. Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, ambos son obra de Varios autores, uno sobre sistema fiscal y el otro es Temario parte general auxiliar de cuidadores xunta centrado en cuidadores.",
+      "modulo": "que_formato_elegir",
+      "texto": "418 páginas en tapa blanda reúne Temario parte general auxiliar de cuidadores xunta, de Varios autores. Editorial MAD la edita en castellano el 2026-10-21, sin Kindle ni audiolibro registrados. Las 418 páginas corresponden a la parte general, distinta de la parte especifica 2 citada entre sus afines.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Auxiliar cuidador temario parte especifica 2 comunidad auton pasa de parte general a parte especifica 2 y de xunta a comunidad auton. Temario parte especifica subalterno de la xunta comparte xunta, pero prepara subalterno y parte especifica.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791370623234"
+        "isbn-9791370623395",
+        "isbn-9791370623500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "263d701eb48acae8",
+  "fuente_hash": "fbefb707c7fa77af",
   "origen": "meta-web"
 }

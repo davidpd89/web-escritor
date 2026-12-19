@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía y clásicos interesados en Milagros de Nuestra Señora de Gonzalo de Berceo, con vínculo a religión y espiritualidad. No encaja con quien busca narrativa contemporánea en prosa.",
+      "texto": "Gonzalo de Berceo reúne los milagros de Nuestra Señora en Milagros de Nuestra Señora, situado por Penguin Clásicos entre clásicos, poesía y religión y espiritualidad. La clasificación editorial añade narrativa contemporánea y relatos, pero el título y el autor lo anclan en un clásico de milagros.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, en la edición de Penguin Clásicos de 272 páginas de Milagros de Nuestra Señora. Permite llevar el libro de Gonzalo de Berceo en una mochila, leer por partes y volver a poemas concretos con un formato más ligero que un volumen rígido.",
+      "texto": "272 páginas en libro de bolsillo forman Milagros de Nuestra Señora, de Gonzalo de Berceo, en Penguin Clásicos y en castellano. Solo consta tapa blanda entre los formatos disponibles, con fecha editorial de 2016-01-07 en los datos de la edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "edicion",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Cántico espiritual y otras canciones de San Juan de la Cruz: 2 edición: 17 (Poesía) en el terreno de la poesía de asunto religioso. Se diferencia porque este es de Gonzalo de Berceo y se centra en Nuestra Señora, mientras el otro remite a San Juan de la Cruz.",
+      "texto": "Asuntos del cielo, de Miguel Hernández, comparte el cielo como materia poética. Milagros de Nuestra Señora, de Gonzalo de Berceo, se concentra en milagros atribuidos a Nuestra Señora.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387604578"
+        "isbn-9788412680058"
       ]
     }
   ],

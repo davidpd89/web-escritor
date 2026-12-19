@@ -4,33 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Parece que fue ayer encaja con lectores de narrativa contemporánea que busquen una novela extensa de Ana Lena Rivera. No es la opción más directa para quien prefiera manuales prácticos, ensayos breves o historias al margen de la ficción contemporánea.",
+      "texto": "Narrativa contemporánea y familia y crianza sitúan a Ana Lena Rivera ante lectores adultos de historias de vínculos. Sus 496 páginas piden tiempo; quien busque misterio o una lectura corta encontrará otro tipo de propuesta.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 496 páginas ofrecen una encuadernación resistente para una novela de largo recorrido y para regalar. Como es el único formato disponible en el catálogo, no hay alternativa digital ni de audio para llevarla en el móvil o escucharla.",
+      "texto": "Grijalbo lo publica en tapa dura, formato que protege mejor un volumen de 496 páginas pensado para guardar o regalar. No consta otra opción entre los formatos disponibles, así que la elección es el ejemplar físico.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Parece que fue ayer comparte autoría con La casa de huéspedes (Best Seller | Ficción), de Ana Lena Rivera, por lo que mantiene la firma de la misma escritora en el catálogo. A diferencia de Un asesino en tu sombra, de Ana Lena Rivera, cuyo título apunta a un registro distinto, aquí se parte de una ficha vinculada a la narrativa contemporánea.",
+      "texto": "Un asesino en tu sombra, de la misma Ana Lena Rivera, apunta desde el título a una amenaza y al misterio. Parece que fue ayer se clasifica en narrativa contemporánea, con un enfoque distinto al de aquel título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466375375",
         "isbn-9788418185182"
       ]
     }
@@ -38,5 +37,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "f23d07e6b284a429",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

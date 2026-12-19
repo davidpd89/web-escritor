@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía y las aventuras en una saga larga. El título lo identifica como el n.º 1 de El Sendero del Guardabosques, así que sirve para empezar la serie; quien prefiera historias autoconclusivas o fuera de la fantasía no encontrará aquí su lectura.",
+      "texto": "Aventuras y fantasía en clave juvenil definen El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, el título lo identifica como el n.º 1. Quien busque no ficción, ensayo técnico o un tomo autoconclusivo sin continuidad no encontrará aquí lo que espera.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una edición de Harpercollins con 432 páginas. Ese formato resulta manejable para leerlo en casa o llevarlo en la mochila y seguir la serie sin cambiar de edición.",
+      "texto": "Tapa blanda es el único formato disponible para El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL). Sus 432 páginas en edición de Harpercollins ofrecen una lectura física manejable para llevar en mochila o regalar a seguidores de la serie.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto del rey: (El Sendero del Guardabosques, Libro 2) (JUVENIL), de Pedro Urvi, comparte autoría, universo y registro juvenil como continuación directa de la serie. Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, se aproxima por fantasía de iniciación, con otro equipo creativo y mundo.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410646896",
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c9ba68b1df8e3a6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

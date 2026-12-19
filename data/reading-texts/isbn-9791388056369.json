@@ -4,14 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee sagas familiares ambientadas en el pasado, aquí en Irlanda en 1865 tras la Gran Hambruna. Quien busque una trama breve y cerrada en un solo lugar encontrará una novela que recorre siglos y continentes.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Tierra, de Maggie O'Farrell, parte de Tomás y Liam cartografiando la isla para el ejército británico. Desde esa medición, la historia se abre a Phina, Enda, Rose y Eugene, con tesoros enterrados, bosques ancestrales y fantasmas.",
+      "texto": "La Irlanda posterior a la Gran Hambruna en 1865 marca el pulso de Tierra, de Maggie O'Farrell. Interesa a quien busca sagas familiares ligadas al territorio, el desarraigo y la cartografía militar británica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -19,30 +12,40 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 464 páginas en la edición de Libros del Asteroide, manejable para una lectura larga en papel. El Kindle evita el volumen físico si se lee en desplazamientos o se alterna con otros libros.",
+      "modulo": "encaje_documentado",
+      "texto": "Maggie O'Farrell cruza crónica familiar y memoria histórica a partir de Tomás, su hijo Liam, Phina y el resto de sus hijos. El conflicto nace cuando un encargo para cartografiar la isla choca con la identidad del lugar y la colonización.",
       "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda y Kindle son los formatos disponibles para Tierra. Libros del Asteroide edita el título en español con 464 páginas, mientras Kindle ofrece la versión digital equivalente.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1898-El padre ausente, de Alfonso De Sas, este libro sitúa el foco en una familia irlandesa y en la cartografía de la isla en 1865. Frente a 36-39: Malos tiempos: Edición total, de Carlos Giménez, es una novela en prosa de Maggie O'Farrell, no una edición total firmada por otro autor.",
+      "texto": "Con El colmado de La Esperanza (Novela), de Antonio Ceballos, coincide en el peso de un espacio concreto como eje de memoria, aunque aquí el arco abarca siglos y continentes. Frente a El gozo inagotable del amor, de Janette Oke, el drama familiar se entrelaza con la cartografía y la rebeldía en la Irlanda de 1865.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387643850",
-        "isbn-9791387740245"
+        "isbn-9791370206031",
+        "isbn-9791388176340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bcee9c615a3ebf32",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

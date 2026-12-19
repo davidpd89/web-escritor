@@ -1,34 +1,36 @@
 {
   "id": "isbn-9789505182930",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia psicoanálisis y quiere leer a André Green en diálogo con los nombres citados en el título. No encaja con quien busque una introducción general sin base previa, por su enfoque especializado y sus 224 páginas.",
+      "texto": "Bion, Lacan, Winnicott, Laplanche, Aulagnier y Anzieu marcan el ámbito de lectura de Pensar el psicoanálisis: Con Bion, Lacan, Winnicott, Laplanche, Aulagnier, Anzieu, Ro (PSICOLOGIA Y PSICOANALISIS). André Green reúne en el título distintas referencias del pensamiento psicoanalítico, por lo que su interés principal está en el estudio de esas perspectivas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Amorrortu resulta práctica para anotar al margen y volver sobre pasajes de sus 224 páginas. Su tamaño contenido permite llevarlo junto a otros materiales de psicología sin que ocupe como un manual voluminoso. Para estudiar en mesa, la cubierta flexible exige apoyarlo bien si se quiere mantener abierto.",
+      "texto": "Amorrortu publica Pensar el psicoanálisis: Con Bion, Lacan, Winnicott, Laplanche, Aulagnier, Anzieu, Ro (PSICOLOGIA Y PSICOANALISIS) en tapa blanda, con 224 páginas y texto en castellano. La edición está fechada el 21 de mayo de 2018 y lleva el ISBN 9789505182930.",
       "evidencias": [
+        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a La clínica psicoanalítica contemporánea (PSICOLOGIA Y PSICOANALISIS), también de André Green. La diferencia está en el ángulo anunciado: aquí pensar el psicoanálisis con varios autores y allí la clínica contemporánea.",
+      "texto": "La clínica psicoanalítica contemporánea (PSICOLOGIA Y PSICOANALISIS) comparte con Pensar el psicoanálisis: Con Bion, Lacan, Winnicott, Laplanche, Aulagnier, Anzieu, Ro (PSICOLOGIA Y PSICOANALISIS) el interés por el psicoanálisis y la autoría de André Green. La diferencia visible en sus títulos es el enfoque: el primero señala la clínica contemporánea, mientras que el segundo identifica expresamente a Bion, Lacan, Winnicott, Laplanche, Aulagnier y Anzieu.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9789505182800"
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3376d5c06bbd91e",
-  "origen": "meta-web"
+  "fuente_hash": "c70e61f352340173",
+  "origen": "copilot-web"
 }

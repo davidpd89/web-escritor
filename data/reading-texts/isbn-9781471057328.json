@@ -1,31 +1,35 @@
 {
   "id": "isbn-9781471057328",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales o estudiantes que consultan intervencionismo percutáneo y cirugía coronaria entre 70 y 79 años. No encaja con lectores generales que buscan información básica sobre salud.",
+      "texto": "El intervalo de 70 a 79 años delimita el objeto de Intervencionismo percutáneo y cirugía coronaria entre 70 y 79 años, de Eladio Sánchez Domínguez. El libro se sitúa en el estudio de procedimientos coronarios aplicados a ese grupo de edad, dentro del ámbito de la formación médica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y suma 143 páginas centradas en pacientes entre 70 y 79 años, según el título. Ese tamaño facilita llevarlo a sesiones clínicas, clases o consultas junto a otros textos de cirugía coronaria. Para quien lo use como referencia repetida, conviene marcar los apartados que consulte y guardarlo con el resto de material de la especialidad.",
+      "texto": "Las 143 páginas de Intervencionismo percutáneo y cirugía coronaria entre 70 y 79 años corresponden a una edición en tapa blanda de Lulu.com. El volumen se publicó en castellano el 14 de enero de 2012 y mantiene como asunto específico los procedimientos coronarios en ese intervalo de edad.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Intervencionismo percutáneo y cirugía coronaria en mayores de 80 años, de Eladio Sánchez Domínguez, por tema y autoría. Este libro se limita al tramo entre 70 y 79 años que indica su título.",
+      "texto": "Intervencionismo percutáneo y cirugía coronaria en mayores de 80 años, de Eladio Sánchez Domínguez, permite comparar el mismo ámbito médico con un grupo de pacientes de más edad. Intervencionismo percutáneo y cirugía coronaria entre 70 y 79 años delimita su atención a la década anterior, mientras que el título afín se centra en quienes superan los 80 años.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781471057410"
@@ -34,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ab06abdfc09c22f",
-  "origen": "meta-web"
+  "fuente_hash": "3f429b35a5cc555d",
+  "origen": "copilot-web"
 }

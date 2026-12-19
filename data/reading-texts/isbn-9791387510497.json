@@ -1,29 +1,38 @@
 {
   "id": "isbn-9791387510497",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en psicología, familia de origen y terapia familiar y de pareja. Quien busque ficción o un texto dirigido a niños encontrará otro planteamiento en estas 248 páginas de ensayo.",
+      "texto": "La terapia familiar y de pareja es el ámbito de Nuestra familia de origen. Danzando entre terapeutas (Terapia familiar y de pareja). Sus 248 páginas se orientan a lectores adultos interesados en la psicología y las relaciones familiares, no a quienes buscan una novela sobre conflictos domésticos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 248 páginas se prestan a marcar ideas sobre familia de origen y terapia familiar y de pareja y a volver a ellas con notas al margen. En Kindle cabe en el móvil para leer en trayectos y retomar un apartado sin cargar el ejemplar en papel. La tapa blanda encaja mejor si se va a trabajar el texto; Kindle, si prima llevarlo encima.",
+      "texto": "Sus 248 páginas pueden leerse en tapa blanda o en Kindle, según se prefiera un ejemplar físico o la lectura digital. La tapa blanda permite trabajar con el libro en papel, mientras que Kindle facilita llevar el texto en un dispositivo compatible sin transportar el volumen.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) comparte con Nuestra familia de origen. Danzando entre terapeutas (Terapia familiar y de pareja) el interés por la terapia familiar. La obra de Matthew D. Selekman se centra en adolescentes con problemas, mientras que el segundo libro sitúa el foco en la familia de origen y los terapeutas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46cfdb540960c113",
-  "origen": "meta-web"
+  "fuente_hash": "6fb9d0ff15242ad6",
+  "origen": "copilot-web"
 }

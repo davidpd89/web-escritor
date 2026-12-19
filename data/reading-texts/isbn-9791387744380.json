@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan del humor y del fútbol en formato cómic. Los mellizos Escuadra 1. ¡Chutan balones de verdad!, de Sti, tiene 64 páginas, una extensión corta para lectores que empiezan con los cómics. Quien busque una novela larga o un manual de fútbol encontrará aquí una historia dibujada y breve.",
+      "texto": "Resulta accesible para público infantil y juvenil que busca humor en viñetas con Los mellizos Escuadra 1. ¡Chutan balones de verdad!, de Sti. Queda lejos de quienes prefieren ensayo extenso o prosa sin ilustración.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero y fácil de manejar para leer en casa, en el colegio o de viaje. Sus 64 páginas se leen en ratos cortos y el cómic se sigue mejor en papel que en audiolibro. No hay versión Kindle entre los formatos disponibles.",
+      "texto": "Con 64 páginas, la edición en tapa blanda de Kómikids es breve y fácil de transportar en una mochila escolar. No dispone de versión Kindle ni audiolibro, por lo que la lectura depende del ejemplar impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Zipi y Zape. Futbolerías: ¡Las aventuras más futboleras de Zipi y Zape! coincide en el tebeo humorístico de aire infantil, pero cambia de autoría y época editorial. Respecto a Mundiales del Humor (Súper Humor Mortadelo 69), ofrece un volumen más corto y un humor distinto al del clásico de Francisco Ibáñez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788402431585",
+        "isbn-9788402431592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c1089c914ac3035",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

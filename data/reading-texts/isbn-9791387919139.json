@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror en novela gráfica interesados en H. P. Lovecraft con Gou Tanabe, en un volumen de 176 páginas que reúne El Sabueso y otros relatos (Novela gráfica). Quien busque solo texto sin dibujo, o evite el terror, no encaja con esta edición en tapa dura de Planeta Cómic.",
+      "texto": "El Sabueso y otros relatos (Novela gráfica) reúne terror y cómic en 176 páginas, con Gou Tanabe en la autoría. Encaja con quien quiera relatos de terror en formato gráfico. No conviene a quien prefiera solo texto o evite el terror.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, en la edición de Planeta Cómic. Sus 176 páginas se leen en papel, un formato que protege mejor el tomo en casa. No hay opción Kindle en los formatos disponibles para leerlo en el móvil.",
+      "texto": "176 páginas en tapa dura de Planeta Cómic protegen una novela gráfica pensada para mirar con calma. La cubierta rígida ayuda a conservarla junto a otros cómics y a releer relatos sueltos. Es el formato disponible para El Sabueso y otros relatos (Novela gráfica).",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Dagón y otros relatos, de Tomás Hijo, comparte la forma de relatos que anuncian ambos títulos. Este se presenta además como novela gráfica y reúne a Gou Tanabe en la autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445019856"
       ]
     }
   ],

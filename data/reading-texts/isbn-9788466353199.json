@@ -1,40 +1,44 @@
 {
   "id": "isbn-9788466353199",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender macroeconomía sin fórmulas y prefiere la explicación en viñetas. No encaja con quien busca un manual académico denso, porque Grady Klein y Yoram Bauman lo plantean como Introducción a la macroeconomía en viñetas (Best Seller | Ficción).",
+      "texto": "Grady Klein y Yoram Bauman explican macroeconomía en viñetas en una introducción de 240 páginas. Introducción a la macroeconomía en viñetas (Best Seller | Ficción) usa el dibujo como vía de entrada a la macroeconomía. Penguin Bolsillo lo publicó en castellano el 2021-03-11.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda como libro de bolsillo, con 240 páginas que se leen por capítulos cortos y se prestan bien al formato viñeta. Ese tamaño ligero facilita subrayar conceptos y llevarlo a clase o al trabajo.",
+      "texto": "Penguin Bolsillo lo edita como libro de bolsillo en tapa blanda, con 240 páginas. No hay Kindle ni audiolibro para Introducción a la macroeconomía en viñetas (Best Seller | Ficción).",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital y con (ADGD349PO) Programa avanzado en transformación digital. Los tres tratan materia de economía y empresa, pero los dos primeros son manuales formativos para el trabajo, mientras el de Grady Klein y Yoram Bauman usa viñetas y humor para explicar macroeconomía a lector general.",
+      "texto": "Emprende tu propio negocio: Antes de renunciar a tu empleo, aprende todo lo que puedas del mejor (Best Seller | No Ficción), de Brian Tracy, se centra en emprender un negocio. Este título, en cambio, introduce la macroeconomía en viñetas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726",
-        "isbn-9791388334702"
+        "isbn-9788466372855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6ccd0c694e006c2",
+  "fuente_hash": "1ce1af7784641683",
   "origen": "meta-web"
 }

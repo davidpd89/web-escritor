@@ -1,28 +1,30 @@
 {
   "id": "isbn-9788437650647",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la espiritualidad cristiana, la literatura religiosa del Renacimiento y la transmisión histórica de los textos teológicos. Encaja menos con quienes buscan una guía devocional contemporánea de consulta rápida, pues su contenido parte de una reflexión bíblica y presenta una edición crítica.",
+      "texto": "San Juan de Ávila nació en Almodóvar del Campo en 1499 y murió en Montilla en 1569; Audi, filia comenta el salmo 45. Quien estudia la mística renacentista española encuentra aquí la redacción inicial, de 1556, en edición crítica de Ediciones Cátedra.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es una obra de reflexión espiritual y teológica construida a partir del salmo 45. Esta edición recupera críticamente la redacción de 1556, incluida en 1559 entre los libros prohibidos por la Inquisición Española. Su interés reside también en acercarse al pensamiento de San Juan de Ávila anterior a las modificaciones introducidas por la censura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El salmo 45 es el punto de arranque de un texto prohibido por la Inquisición Española en 1559. Esta edición recupera la redacción inicial, distinta de las versiones censuradas que circularon luego, y señala su influencia sobre santa Teresa de Jesús y también sobre san Ignacio de Loyola.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ediciones Cátedra contiene 416 páginas y permite trabajar directamente sobre el texto mediante subrayados y anotaciones durante el estudio. Kindle facilita la consulta electrónica de una obra extensa y permite localizar pasajes mediante las funciones de búsqueda del dispositivo.",
+      "texto": "Ediciones Cátedra incluye Audi, filia (Letras Hispánicas) en Letras Hispánicas, con 416 páginas en tapa blanda. También consta en Kindle, así que frente al volumen impreso existe la versión digital de esta misma edición crítica.",
       "evidencias": [
         "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -30,19 +32,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "\"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley comparte el interés por el pensamiento religioso cristiano. La diferencia reside en el propósito de lectura: el libro de William Jones se presenta como una guía de estudio, mientras que San Juan de Ávila desarrolla una reflexión teológica renacentista cuya primera redacción recupera esta edición crítica.",
+      "texto": "Benedicto XVI. El Papa de la razón (vol. III): El pontificado, la renuncia y el retiro (2005-2022): 3 (Biblioteca Ratzinger), de Pablo Blanco Sarto, trata un pontificado contemporáneo, muy lejos del Renacimiento de San Juan de Ávila. Dioniso y la felicidad en el Más Allá: Imágenes de los vasos del sur de Italia (Estudios clásicos), de Paloma Cabrera Bonet, estudia cerámica itálica clásica, mientras que Audi, filia (Letras Hispánicas) comenta el salmo 45.",
       "evidencias": [
         "afines_catalogo",
         "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781955761604"
+        "isbn-9788428576116",
+        "isbn-9791387789947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c446712314ae18ef",
-  "origen": "chatgpt-web"
+  "fuente_hash": "445132708b7d6365",
+  "origen": "meta-web"
 }

@@ -1,43 +1,40 @@
 {
   "id": "isbn-9791370598921",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la gestión empresarial, la innovación y los cambios que afectan a las organizaciones y la economía. Su planteamiento de carácter académico no corresponde a quien busca una novela, una introducción ligera a la economía o una guía práctica centrada en una sola tarea profesional.",
+      "texto": "Innovación y gestión organizativa y económica frente a desafíos globales marcan el perfil de esta monografía colectiva. Firman Luz María Galán Briseño, Lucio Flores Payan y Miguel Castro Sánchez, entre otros autores, dentro de Monografías Maior -México-.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura académica sobre innovación y gestión ante los cambios organizacionales y económicos. El título sitúa estos asuntos en relación con los desafíos globales, dentro de una obra colectiva firmada por especialistas de distintas autorías.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Transformaciones organizacionales y transformaciones económicas se cruzan con la innovación y con la gestión. El subtítulo sitúa ese cruce frente a los desafíos globales, sin acotarlo a un sector concreto en el título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 368 páginas en castellano. Es un volumen físico de mayor extensión, adecuado para consultar y conservar junto a otros materiales de estudio sobre economía y gestión.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Investigación en ciencias sociales, administrativas y disciplinas relacionadas (Plural -México-) comparte varios autores y el interés por la investigación en ámbitos sociales y administrativos. Frente a ese planteamiento más amplio, Innovación y Gestión para las Transformaciones Organizacionales y Económicas frente a los Desafíos Globales concentra su título en los cambios de las organizaciones y la economía.",
+      "modulo": "que_formato_elegir",
+      "texto": "368 páginas componen Innovación y Gestión para las Transformaciones Organizacionales y Económicas frente a los Desafíos Globales (Monografías Maior -México-), de Editorial Tirant Lo Blanch. Consta en tapa blanda y en castellano, con publicación editorial el 30 de noviembre de 2026. No figura Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Investigación en ciencias sociales, administrativas y disciplinas relacionadas (Plural -México-) comparte autores como Miguel Castro Sánchez y Luz María Galán Briseño, pero se centra en investigación social y administrativa. Aquí el eje declarado es la innovación aplicada a transformaciones organizacionales y económicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791370384487"
@@ -46,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "745ce1dc9bb99cf1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cded586afa0b1caa",
+  "origen": "meta-web"
 }

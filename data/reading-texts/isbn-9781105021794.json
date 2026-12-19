@@ -1,44 +1,47 @@
 {
   "id": "isbn-9781105021794",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ceremonias de Atefá, de Ernesto Valdés Jane, encaja con quien estudia religión y espiritualidad centrada en Atefá. Con 156 páginas en castellano, no es para quien busca ficción narrativa o un manual de cocina.",
+      "texto": "Ceremonias de Atefá pone Atefá en el centro de un libro de Ernesto Valdés Jane. Ernesto Valdés Jane lo inscribe en religión y espiritualidad y lo publicó con Lulu.com. Atefá permite distinguirlo de ceremonias dedicadas a otros nombres en su catálogo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ceremonias de Atefá está disponible en Tapa blanda según los formatos disponibles. La edición en tapa blanda con 156 páginas publicada el 19 de enero de 2012 mantiene el contenido como material de referencia en papel.",
+      "texto": "156 páginas en tapa blanda ofrece Lulu.com para Ceremonias de Atefá en castellano. Lulu.com data esta edición el 2012-01-19, con ISBN 9781105021794. Atefá da nombre a un volumen de extensión media entre los ceremoniales de Ernesto Valdés Jane.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ceremonias de Atefá, de Ernesto Valdés Jane, estudia religión y espiritualidad centrada en Atefá. Frente a Caminos de Ifá. Eyiogbe y Omolúos, de Ernesto Valdés Jane, comparte autor y área de Ifá y se centra en ceremonias de Atefá.",
+      "texto": "Ceremonias de Oduduwa. Tomo I comparte autor, Ernesto Valdés Jane, y la referencia expresa a ceremonias. Ceremonias de Atefá se distingue por Atefá, frente a Oduduwa y a la marca Tomo I de aquel título. Ernesto Valdés Jane mantiene en ambos la adscripción a religión y espiritualidad.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781105021787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a52486a883f1f5a5",
+  "fuente_hash": "4a080fa991f3c170",
   "origen": "meta-web"
 }

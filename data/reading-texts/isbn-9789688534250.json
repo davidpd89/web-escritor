@@ -1,33 +1,40 @@
 {
   "id": "isbn-9789688534250",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de psicología y filosofía interesados en el análisis existencial y la conciencia espiritual del ser humano. No encaja con quien busca ficción o un manual de técnicas rápidas.",
+      "texto": "Viktor E. Frankl aborda el análisis existencial y la conciencia espiritual del ser humano en 240 páginas de psicología y ensayo. No es una novela ni un manual de ejercicios rápidos para quien busque ficción o instrucciones paso a paso.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 240 páginas de Editorial Planeta en castellano permiten subrayar y prestar el texto de Viktor E. Frankl sobre El Análisis Existencial Y La Conciencia Espiritual del Ser Humano. En Kindle, ese mismo contenido se lleva entero en el móvil y se retoma con marcadores y búsqueda, útil para consulta de psicología y filosofía. La edición en tapa blanda es la de 2026-05-26 y el formato digital mantiene el enfoque de ensayo.",
+      "texto": "Para releer y anotar ideas, la tapa blanda de 240 páginas permite subrayar y volver a pasajes concretos. Kindle resulta útil si se quiere consultar el texto en el móvil y buscar términos dentro del libro.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), de Julia Kristeva, comparte el cruce entre pensamiento psicológico y fe. Viktor E. Frankl se diferencia por centrarse en el análisis existencial y la conciencia espiritual del ser humano.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "titulo",
-        "fecha_publicacion",
-        "categorias",
-        "formato_edicion"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425454462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eec041b35292ef45",
+  "fuente_hash": "5851ad6e504749df",
   "origen": "meta-web"
 }

@@ -1,40 +1,41 @@
 {
   "id": "isbn-9791370273323",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AGA_A_0479_04. Preparación de productos químicos fitosanitarios. AGA_C_008_4B de Beatriz Coronado García encaja con quien cursa AGA_C_008_4B y debe manejar fitosanitarios. No encaja con quien busca inteligencia artificial o relatos, porque su enfoque es de Manuales y formación fitosanitaria.",
+      "texto": "Preparación de productos químicos fitosanitarios es la competencia de AGA_A_0479_04, de Beatriz Coronado García. Pertenece a AGA_C_008_4B, dato útil para ubicarlo en ese itinerario formativo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, AGA_A_0479_04. Preparación de productos químicos fitosanitarios. AGA_C_008_4B tiene 74 páginas y cabe en la taquilla del almacén para consulta rápida. En Kindle se lleva en el móvil y permite localizar una dosis sin papel delante.",
+      "texto": "AGA_A_0479_04 se puede leer en Kindle o en papel blando de 74 páginas. IC Editorial fecha esta preparación de productos químicos fitosanitarios el 2026-09-01, dentro de AGA_C_008_4B. No existe audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Big data e inteligencia artificial. Fundamentos, tecnologías y aplicaciones reales comparte autora con este manual, pero cambia de fitosanitario a tecnología. Este título se centra en la preparación de productos dentro de AGA_C_008_4B.",
+      "texto": "AGA_A_0409_03. Determinación de los agentes beneficiosos y los que provocan enfermedades y daños que afectan a las plantas. AGA_C_008_4B comparte serie AGA_C_008_4B y autora. Aquel determina agentes que afectan a las plantas; este prepara productos químicos fitosanitarios.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791387764111"
+        "isbn-9791370273101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f084e610b1b47e37",
+  "fuente_hash": "c9e997371d5b8f7f",
   "origen": "meta-web"
 }

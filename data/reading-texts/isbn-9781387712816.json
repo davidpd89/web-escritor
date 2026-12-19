@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía en castellano que siguen la voz de Lucía Ánagam. No encaja con quien busca novela histórica o misterio, porque la edición de Lulu.com se incluye en poesía y tiene 132 páginas.",
+      "texto": "Lucía Ánagam reúne poesía en Flores de Durazno, un volumen de 132 páginas. Lulu.com publica esta edición en castellano fechada el 2 de abril de 2018. El durazno del título da la imagen concreta del libro.",
       "evidencias": [
-        "categorias",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Flores de Durazno solo está en Tapa blanda. Con 132 páginas de Lulu.com, obra de Lucía Ánagam, es un libro corto que cabe en un bolsillo y se termina en una o dos sentadas; no hay edición Kindle ni audiolibro en los formatos disponibles.",
+      "texto": "132 páginas en tapa blanda componen Flores de Durazno, en castellano. Lulu.com es la editorial recogida para la edición del 2 de abril de 2018. Los formatos recogidos se limitan a esa tapa blanda.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "autores"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con (B)andadas, de David Rejas Plazas, comparte el formato breve de poesía contemporánea en castellano y se diferencia en autoría y voz. Con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en ser poemario y se separa por estructura en cien piezas.",
+      "texto": "Algún día pintaré flores, de Cristina Gómez Ruiz, comparte las flores como imagen del título. Flores de Durazno precisa esa imagen en el durazno, lo firma Lucía Ánagam y suma 132 páginas de poesía. Amorfosis, de Lucía Ramírez Reina, ofrece otra firma con Lucía en el nombre.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9791388255793",
+        "isbn-9791388599415"
       ]
     }
   ],

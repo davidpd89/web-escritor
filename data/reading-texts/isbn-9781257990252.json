@@ -1,44 +1,44 @@
 {
   "id": "isbn-9781257990252",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oluwo Ewé: Maferefún Osain. Tomo III, de Ernesto Valdés Jane, encaja con lectores que siguen la serie Oluwo Ewé sobre Osain. Sus 238 páginas en castellano no son para quien busca narrativa de ficción o una obra fuera de religión y espiritualidad.",
+      "texto": "Tomo III sitúa Oluwo Ewé: Maferefún Osain. Tomo III tras las entregas anteriores que nombra su título. Quien sigue a Ernesto Valdés Jane en esa secuencia llega aquí a la tercera parte.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oluwo Ewé: Maferefún Osain. Tomo III figura solo en Tapa blanda dentro de los formatos disponibles. Esa edición en tapa blanda de 238 páginas publicada el 18 de enero de 2012 conserva el tomo III completo.",
+      "texto": "238 páginas reúne Oluwo Ewé: Maferefún Osain. Tomo III en tapa blanda de Lulu.com, con fecha 2012-01-18. La edición en castellano lleva el ISBN 9781257990252. No consta otro formato para este Tomo III.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oluwo Ewé: Maferefún Osain. Tomo III, de Ernesto Valdés Jane, pertenece a la serie Oluwo Ewé sobre Osain. Frente a Caminos de Ifá. Ika y Omolúos, de Ernesto Valdés Jane, comparte autor y materia de religión y espiritualidad y difiere por serie.",
+      "texto": "Oluwo Ewé: Maferefún Osain. Tomo II es el antecedente inmediato por numeración y comparte autor, Ernesto Valdés Jane. Este volumen avanza al Tomo III manteniendo Oluwo Ewé: Maferefún Osain en el título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781105074226"
+        "isbn-9781257990290",
+        "isbn-9781257992669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c267d1438a5719b3",
+  "fuente_hash": "b7ceef1c1188c9bf",
   "origen": "meta-web"
 }

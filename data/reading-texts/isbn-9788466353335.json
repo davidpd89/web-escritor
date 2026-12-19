@@ -1,44 +1,45 @@
 {
   "id": "isbn-9788466353335",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un libro breve sobre bosques y leña como El libro de la madera: Una vida en los bosques (Best Seller | Ficción), de Lars Mytting. No encaja con quien busca novela histórica larga o fantasía, porque su foco es ocio y tiempo libre y tiene 184 páginas.",
+      "texto": "La madera y la vida en los bosques constituyen el tema de El libro de la madera: Una vida en los bosques (Best Seller | Ficción), de Lars Mytting. Su enfoque temático interesa a lectores adultos que buscan una lectura centrada en la madera y su relación con el entorno forestal, dentro del ámbito del ocio y las aficiones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de la madera: Una vida en los bosques (Best Seller | Ficción), de Lars Mytting, tiene 184 páginas en libro de bolsillo de Penguin Bolsillo en Tapa blanda, ligero para llevar al taller o al monte. En Kindle va entero en el móvil para consultar medidas y trucos sin cargar con el papel.",
+      "texto": "El libro de la madera: Una vida en los bosques (Best Seller | Ficción) cuenta con una edición de bolsillo de Penguin Bolsillo y una versión Kindle. El volumen impreso tiene 184 páginas en castellano y está encuadernado en tapa blanda. Kindle corresponde a la alternativa digital del título de Lars Mytting.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "edicion",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de la madera: Una vida en los bosques (Literaturas), de Lars Mytting es la misma obra de Lars Mytting en otra edición, con idéntico tema y autor, pero distinta colección. Frente a 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION), de Foro De Opinión El Caballo Español, cambia totalmente de afición y de enfoque.",
+      "texto": "Nacidos para correr: La historia de una tribu oculta, un grupo de superatletas y la mayor carrera de la historia (Best Seller | Ficción) comparte con El libro de la madera: Una vida en los bosques (Best Seller | Ficción) la identificación editorial Best Seller | Ficción. Christopher McDougall se centra en una tribu y una carrera, mientras que Lars Mytting sitúa la madera y los bosques en el centro de su libro.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420476353",
-        "isbn-9788493189631"
+        "isbn-9788466391078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00a92c6e4a3dcd1c",
-  "origen": "meta-web"
+  "fuente_hash": "fafbd665014c3297",
+  "origen": "copilot-web"
 }

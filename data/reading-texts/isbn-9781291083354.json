@@ -1,42 +1,45 @@
 {
   "id": "isbn-9781291083354",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Cuidados en el recien nacido sano dentro de Manuales y formación y quiere un manual de 33 páginas para consulta puntual. No encaja con quien busca un tratado de hemodiálisis o de enfermería nefrológica general.",
+      "texto": "El cuidado del recién nacido sano es la materia de Cuidados en el recien nacido sano, de Victor Manuel Ayala Milla. Su clasificación como manual de formación y su extensión de 33 páginas lo sitúan entre las publicaciones breves dedicadas a un aspecto concreto de los cuidados sanitarios.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con edición en tapa blanda y 33 páginas y edicion. El formato impreso corto resulta práctico para tener a mano en formación básica.",
+      "texto": "El volumen de Cuidados en el recien nacido sano reúne 33 páginas en tapa blanda, con edición de Lulu.com. Se publicó en castellano el 19 de septiembre de 2012 y está identificado mediante el ISBN 9781291083354.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor Victor Manuel Ayala Milla con Antropologia y cuidados enfermeros en hemodialisis, de Victor Manuel Ayala Milla, aunque uno se centra en el recién nacido sano y el otro en hemodiálisis. Frente a Compendio de enfermeria nefrologica tomo I:, de Victor Manuel Ayala Milla, este es un apunte independiente y aquel abre una serie por tomos.",
+      "texto": "Cuidados en ulceras por presion parte I es otra publicación de Victor Manuel Ayala Milla dedicada a los cuidados sanitarios, como Cuidados en el recien nacido sano. El primero identifica como materia las úlceras por presión y señala una parte I, mientras que el segundo concentra su título en los cuidados del recién nacido sano.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781291083309",
-        "isbn-9781291062717"
+        "isbn-9781291083378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2fa794570a811cd2",
-  "origen": "meta-web"
+  "fuente_hash": "9fa5397638d0ee4c",
+  "origen": "copilot-web"
 }

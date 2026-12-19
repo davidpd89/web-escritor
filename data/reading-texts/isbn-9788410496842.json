@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna de Gabriel (Literaturas), de William Boyd, reúne narrativa contemporánea, novela histórica y aventuras. Sus 336 páginas encajan con lectores interesados en esos géneros y en novelas de extensión media; resulta menos afín a quienes buscan relatos muy breves o historias centradas exclusivamente en el misterio.",
+      "texto": "La luna de Gabriel (Literaturas), de William Boyd, reúne las referencias de novela histórica y misterio y thriller. Sus 336 páginas se orientan a lectores adultos que buscan ficción vinculada a estos géneros, mientras que quienes prefieren relatos puramente contemporáneos, sin componentes históricos o de intriga, pueden encontrar un enfoque distinto al que buscan.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luna de Gabriel (Literaturas) está disponible en tapa blanda y tiene 336 páginas. La edición en castellano de Alfaguara reúne la novela en un único volumen de papel, una opción para quienes prefieren la lectura física y conservar el ejemplar en su biblioteca.",
+      "texto": "Alfaguara publica La luna de Gabriel (Literaturas) en tapa blanda y castellano, con una extensión de 336 páginas. Esta edición permite leer una novela de longitud intermedia en papel y conservarla en la biblioteca; el formato flexible resulta más cómodo de transportar que una encuadernación rígida equivalente.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El romántico (Literaturas) es la comparación más directa con La luna de Gabriel (Literaturas) por compartir autor, William Boyd. La luna de Gabriel figura entre la novela histórica y el misterio y thriller, mientras que El romántico permite continuar con otra obra del mismo escritor sin presuponer que ambas desarrollen el mismo conflicto o pertenezcan a una serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420476926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db75c0d78619c523",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d56e1009606db0e1",
+  "origen": "copilot-web"
 }

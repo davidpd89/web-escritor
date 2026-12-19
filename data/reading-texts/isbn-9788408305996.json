@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El color de las cosas invisibles (Novela), de Andrea Longarela, encaja con quien busca romance contemporáneo largo de 512 páginas. No encaja con quien quiere fantasía o narrativa breve.",
+      "texto": "El color de las cosas invisibles (Novela) pertenece a la narrativa romántica contemporánea de Andrea Longarela. Su título relaciona el color con aquello que no puede verse, una imagen que distingue esta obra dentro del romance. La novela cuenta con 512 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,27 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en tapa blanda como libro de bolsillo. Con 512 páginas, el bolsillo lo hace más llevadero para una novela extensa.",
+      "texto": "El color de las cosas invisibles (Novela) figura en tapa blanda, Kindle y audiolibro. Booket publica la edición de bolsillo de Andrea Longarela en castellano, con 512 páginas y fecha editorial de 2025-07-09. Las otras opciones corresponden a lectura digital y escucha.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El faro de los amores dormidos (Novela) comparte autora y romance contemporáneo extenso. Con Fuimos un invierno: Historia de Daniela 1 (Romántica) coincide en autora y colección romántica, pero pertenece a otra historia.",
+      "texto": "Cuando despierten las flores: Edición limitada a precio especial (Colección Especial) comparte con El color de las cosas invisibles (Novela) la autoría de Andrea Longarela y el empleo de imágenes figuradas en sus títulos. Cuando despierten las flores utiliza el despertar de las flores como referencia, mientras que El color de las cosas invisibles contrapone el color y lo invisible. Las imágenes que identifican ambas obras son distintas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408287599",
-        "isbn-9788408231660"
+        "isbn-9788408320197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e58dd6f89080c54",
-  "origen": "meta-web"
+  "fuente_hash": "7a7e4c04f83fce22",
+  "origen": "copilot-web"
 }

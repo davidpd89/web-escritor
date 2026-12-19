@@ -4,51 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de fantasía y aventuras que buscan una novela extensa dentro de la serie La Torre Oscura. El título la identifica como el n.º 4, por lo que su posición dentro de la colección la diferencia de una obra independiente; sus 928 páginas tampoco corresponden a una lectura breve.",
+      "texto": "Seguidores de La Torre Oscura que ya avanzan en la serie tienen aquí el título identificado como La Torre Oscura 4. Empezar por este volumen de 928 páginas deja fuera el recorrido previo de la saga.",
       "evidencias": [
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo se distingue por los cantos tintados anunciados en el título y por su presentación en libro de bolsillo. Publicada el 23 de septiembre de 2026, contiene 928 páginas en castellano y conserva la identificación La Torre Oscura 4 en la cubierta editorial.",
+      "texto": "Penguin Bolsillo lo publica el 2026-09-23 como libro de bolsillo con cantos tintados. Son 928 páginas en castellano de Stephen King.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
         "fecha_publicacion",
+        "edicion",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 928 páginas incorpora el acabado de cantos tintados señalado para esta edición, una característica relevante para quien colecciona ejemplares físicos. Kindle permite transportar la novela sin su volumen en papel, mientras que el audiolibro ofrece la alternativa de escucharla.",
+      "texto": "928 páginas pesan menos en Kindle para leer en trayectos, en la cama o fuera de casa durante semanas. La tapa blanda conserva los cantos tintados y el lugar en la serie, mientras el audiolibro permite avanzar escuchando cuando no se puede sostener el volumen.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pistolero (edición cantos tintados) (La Torre Oscura 1) y Canción de Susannah (edición cantos tintados) (La Torre Oscura 6) comparten con Mago y cristal (edición cantos tintados) (La Torre Oscura 4) la autoría de Stephen King y la pertenencia a La Torre Oscura. Sus títulos los identifican respectivamente como los números 1, 6 y 4, lo que permite distinguir su posición dentro de la serie.",
+      "texto": "Antes de Canción de Susannah (edición cantos tintados) (La Torre Oscura 6) (Campaña | Edición con cantos tintados), este título se identifica como La Torre Oscura 4. Ambos son de Stephen King y comparten edición con cantos tintados.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466392358",
-        "isbn-9788466392259"
+        "isbn-9788466392365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5a4ea8ab1e7a931a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

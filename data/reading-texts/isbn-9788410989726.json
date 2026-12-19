@@ -1,49 +1,48 @@
 {
   "id": "isbn-9788410989726",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere ver en imágenes cómo cambian las colecciones de la firma entre tradición y vanguardia a partir del año 2000. No encaja con quien busque una novela o una biografía contada en texto.",
+      "texto": "Los aficionados a la moda y al diseño de prendas encontrarán material visual para estudiar la evolución estética de Chanel desde el año 2000. Su atención a las colecciones y los desfiles responde menos a los intereses de quien busca aprender técnicas de confección.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura visual de 208 páginas sobre la evolución de las colecciones entre tradición y vanguardia. Es un testimonio de la fuerza creativa de la firma a través de imágenes de desfile, no un relato argumental.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre la identidad tradicional de Chanel y las nuevas tendencias creativas constituye el eje del volumen. Las colecciones presentadas en pasarela desde el año 2000 permiten observar esa transformación mediante un enfoque visual centrado en el diseño de moda.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 208 páginas que sostienen bien la reproducción de fotografías y aguantan el uso como libro de consulta visual. El formato favorece el regalo y la relectura por imágenes.",
+      "texto": "El volumen reúne 208 páginas en tapa dura, un formato adecuado para consultar las colecciones de moda y detenerse en sus detalles visuales. La encuadernación rígida favorece su conservación como libro de consulta o de regalo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Chanel (Divulgación), de Varios autores, comparte firma y enfoque visual sobre la casa Chanel. Chanel XXI (Divulgación) acota el marco a las colecciones desde el año 2000 en el siglo XXI, mientras el otro abarca la trayectoria sin ese límite temporal explícito en su título.",
+      "texto": "Chanel (Divulgación) comparte firma de moda y autoría colectiva con Chanel XXI (Divulgación). Este último delimita su interés a las colecciones desde el año 2000, mientras que Dior XXI (Divulgación) permite trasladar el interés por la moda contemporánea a otra firma.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410989672"
+        "isbn-9788410989672",
+        "isbn-9788410989757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c038ff69dc92bbed",
-  "origen": "meta-web"
+  "fuente_hash": "4131e1f691b851dc",
+  "origen": "chatgpt-web"
 }

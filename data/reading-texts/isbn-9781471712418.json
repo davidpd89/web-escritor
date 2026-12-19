@@ -1,33 +1,32 @@
 {
   "id": "isbn-9781471712418",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a estudiantes de laboratorio que necesitan repasar la evaluación física, química y microscópica de la orina en pocas páginas. No encaja con quien busca divulgación general sobre salud o un tratado extenso de fisiología renal.",
+      "texto": "Orina y su evaluación física, química y microscópica son el objeto de este manual de 2012. Sirve a quien estudia ese análisis concreto de laboratorio dentro de manuales y formación. Las tres vertientes del título delimitan su alcance frente a otros análisis.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Evaluación Fõsica, Quõmica Y Microscópica De La Orina se edita en tapa blanda y consta de 80 páginas. Ese formato ligero permite tenerlo a mano en prácticas y subrayar procedimientos.",
+      "texto": "80 páginas tiene la tapa blanda de Lulu.com. No figura Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autora y enfoque práctico con Alteraciones Hepáticas Y Pruebas De Laboratorio, de M TM Catalina Guzm·n Romero. El primero aborda orina, el segundo hígado, ambos como manuales breves de pruebas de laboratorio.",
+      "texto": "Alteraciones Hepáticas Y Pruebas De Laboratorio también es un manual de laboratorio de M TM Catalina Guzm·n Romero, pero se centra en alteraciones hepáticas. Este volumen se limita a la evaluación de la orina.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781471716171"
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd74dc4259fef2e2",
+  "fuente_hash": "841ee82f5609715e",
   "origen": "meta-web"
 }

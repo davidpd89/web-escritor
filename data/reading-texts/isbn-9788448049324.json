@@ -1,42 +1,44 @@
 {
   "id": "isbn-9788448049324",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para personas que desean organizar el año 2027 con un calendario dedicado a los paisajes japoneses. Por su naturaleza, encaja menos con quienes buscan una guía turística, información histórica o una lectura narrativa.",
+      "texto": "Paisajes espectaculares Japon centra Calendario paisajes espectaculares Japon 2027 (Calendarios y agendas) en un país concreto. Ediciones la Cúpula lo clasifica en Ocio y tiempo libre y Ocio y aficiones, con Varios autores. Su fecha editorial es 2026-09-16.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 28 páginas en castellano dedicadas al calendario de 2027, con los paisajes japoneses como temática. Su encuadernación flexible facilita el manejo al consultar fechas y planificar actividades. El formato físico permite tener el calendario a mano durante todo el año sin depender de una pantalla, tanto para uso personal como para regalar a aficionados a los paisajes japoneses.",
+      "texto": "28 páginas en tapa blanda forman Calendario paisajes espectaculares Japon 2027 (Calendarios y agendas). Cupula lo publica en castellano.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Calendario paisajes espectaculares Japon 2027 (Calendarios y agendas) y Bloc de Crucigramas 20 son publicaciones de ocio con autoría colectiva. Sus usos son diferentes: el calendario sirve para consultar fechas y disfrutar de su temática paisajística, mientras que el bloc propone resolver pasatiempos.",
+      "texto": "Calendario el espacio 2027 (Calendarios y agendas) comparte año y serie con Calendario paisajes espectaculares Japon 2027 (Calendarios y agendas). Calendario perritos 2027 (Calendarios y agendas) sustituye los paisajes por perritos en su título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789493361928"
+        "isbn-9788448049348",
+        "isbn-9788448049294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4e1af17230b1aef",
-  "origen": "chatgpt-web"
+  "fuente_hash": "64320fd57057df67",
+  "origen": "meta-web"
 }

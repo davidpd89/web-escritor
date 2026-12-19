@@ -1,32 +1,40 @@
 {
   "id": "isbn-9791370274429",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en control de plagas y necesita distinguir tipos de productos biocidas. No encaja con quien busca ficción o jardinería general, porque SEA_A_1698_01. Diferenciación de los tipos de productos biocidas. SEA_C_001_4B es un manual técnico de 72 páginas de Beatriz Coronado García.",
+      "texto": "SEA_A_1698_01 se dirige al estudio de los tipos de productos biocidas dentro de SEA_C_001_4B. Beatriz Coronado García firma 72 páginas en castellano, publicadas por IC Editorial el 2026-10-05. La unidad se centra en diferenciar esos productos, no en su legislación.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 72 páginas sirven como apunte breve para clase o almacén. En Kindle, SEA_A_1698_01. Diferenciación de los tipos de productos biocidas. SEA_C_001_4B permite llevar la diferenciación de biocidas en el móvil y consultar la ficha en campo.",
+      "texto": "SEA_A_1698_01, sobre tipos de productos biocidas, se ofrece en tapa blanda y Kindle con IC Editorial. La referencia impresa es de 72 páginas en castellano, fechada el 2026-10-05. El ISBN 9791370274429 identifica esta unidad SEA_C_001_4B de Beatriz Coronado García.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con SEA_A_1698_02. Aplicación de la legislación de biocidas e interpretación de la ficha de datos de seguridad. SEA_C_001_4B, de Beatriz Coronado García, comparte serie y autora, pero uno trata tipos de biocidas y otro legislación y ficha de datos.",
+      "texto": "SEA_A_1698_02. Aplicación de la legislación de biocidas e interpretación de la ficha de datos de seguridad. SEA_C_001_4B continúa el mismo bloque, pero pasa de diferenciar productos a aplicar legislación. Los dos comparten código SEA_C_001_4B y autora, Beatriz Coronado García.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370274566"
@@ -35,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1294fd90b2b5c5a5",
+  "fuente_hash": "a17668ffdf2fa4f1",
   "origen": "meta-web"
 }

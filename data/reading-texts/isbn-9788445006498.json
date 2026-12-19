@@ -4,52 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes y adultos que disfrutan de la fantasía de aventuras y de las ediciones ilustradas. Sus 304 páginas ofrecen una lectura de mayor extensión que la habitual en los álbumes infantiles, por lo que responde a quienes buscan una narración desarrollada antes que una experiencia principalmente visual.",
+      "texto": "Los Hijos de Húrin pertenece a la fantasía de Tolkien y cuenta con ilustraciones de Alan Lee. Su contenido se centra en la historia identificada por el título, dentro de Biblioteca Tolkien, y combina la narración literaria con una aportación artística acreditada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición combina el texto literario con las ilustraciones de Alan Lee en un volumen de 304 páginas. Editorial Planeta la publicó el 29 de octubre de 2019 en castellano y con encuadernación en tapa dura, una presentación que facilita la conservación del ejemplar ilustrado.",
+      "texto": "Alan Lee figura como ilustrador de Los Hijos de Húrin, una característica que distingue expresamente esta versión. Editorial Planeta la publicó el 29 de octubre de 2019 y la incorporó a Biblioteca Tolkien.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura permite conservar el volumen ilustrado de 304 páginas con una cubierta rígida que protege su interior. Es una presentación física orientada tanto a la lectura de la obra como a la conservación de las ilustraciones de Alan Lee.",
+      "texto": "Los Hijos de Húrin se presenta en tapa dura, con 304 páginas en castellano. Editorial Planeta identifica esta edición mediante el ISBN 9788445006498, dentro de Biblioteca Tolkien.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte su carácter ilustrado y su autoría literaria con El hobbit (Nueva edición). La diferencia gráfica reside en la participación de Alan Lee en este volumen frente a Chuck Dixon y David Wenzel en el otro título.",
+      "texto": "Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) comparte con Los Hijos de Húrin la autoría de Tolkien y las ilustraciones de Alan Lee. El primero se identifica como una obra de cuentos, mientras que el segundo concentra su contenido en los Hijos de Húrin.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467909227"
+        "isbn-9788445019467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5d5fd575064192ec",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

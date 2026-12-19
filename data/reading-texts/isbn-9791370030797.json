@@ -1,33 +1,35 @@
 {
   "id": "isbn-9791370030797",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mandell, Douglas y Bennett. Enfermedades infecciosas. Principios y practica encaja con lectores que estudian o ejercen en el ámbito de las enfermedades infecciosas. No encaja con quien busca lectura ligera, porque se edita en tapa dura y se encuadra en manuales y formación.",
+      "texto": "El manual de Elsevier está pensado para lectores que estudian las enfermedades infecciosas y necesitan conocer sus principios y su aplicación práctica. La obra, escrita por Martin Blaser, Jeffrey Cohen y Steven Holland, pertenece al ámbito de la formación especializada y cuenta con una edición en castellano.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
+        "autores",
+        "editorial",
         "categorias",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, Mandell, Douglas y Bennett. Enfermedades infecciosas. Principios y practica coincide en formato de manual, pero difiere en autoría y en disciplina científica. Frente a (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, la diferencia es aún mayor, al tratar un campo clínico frente a gestión empresarial.",
+      "texto": "El Control de Las Enfermedades Transmisibles - Práctica Clínica, de Omar A Khan y David L Heymann, comparte con Mandell, Douglas y Bennett. Enfermedades infecciosas. Principios y practica el estudio de las enfermedades transmisibles. El primero destaca la práctica clínica en su título; el segundo anuncia un tratamiento que abarca principios y práctica. Principios de neurociencia: Aplicaciones básicas y clínicas, de Duane E. Haines PhD FAAAS FAAA, aborda otra disciplina médica desde una perspectiva básica y clínica.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726",
-        "isbn-9791388334702"
+        "isbn-9789275125458",
+        "isbn-9788413829647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f1d8c8fa2eacb9c",
-  "origen": "meta-web"
+  "fuente_hash": "d9c2c9c199107f4e",
+  "origen": "copilot-web"
 }

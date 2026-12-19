@@ -1,29 +1,31 @@
 {
   "id": "isbn-9791388017186",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en religión y espiritualidad que buscan un texto de Richard Rolle de 222 páginas. No encaja con quien espera una biografía narrada o una lectura infantil o juvenil.",
+      "texto": "La experiencia espiritual del amor es el eje temático anunciado por El fuego del amor: Incendium Amoris (Llama de amor viva), de Richard Rolle. Sus 222 páginas se orientan a lectores interesados en textos religiosos y en la reflexión sobre la espiritualidad. No es la elección correspondiente a quien busca una novela romántica convencional, pese a la presencia de la palabra amor en el título.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Editorial Cántico y en castellano. Sus 222 páginas quedan en un volumen manejable para subrayar, consultar por partes o llevar fuera de casa.",
+      "texto": "Editorial Cántico publica El fuego del amor: Incendium Amoris (Llama de amor viva) en tapa blanda, con 222 páginas. Esta presentación permite mantener el texto en papel para una lectura continuada o una consulta pausada de sus pasajes. Por extensión, se trata de un volumen manejable dentro de una colección personal de obras religiosas.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f50be0d09c5ac8b1",
-  "origen": "meta-web"
+  "fuente_hash": "9f4be4c9b56539d9",
+  "origen": "copilot-web"
 }

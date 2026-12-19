@@ -4,47 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector de cómic de ciencia ficción que sigue a Enki Bilal y busca una entrega breve de 80 páginas. No encaja con quien busca novela extensa, manual didáctico o lectura para público infantil.",
+      "texto": "Bug. Libro 2 es una obra de ciencia ficción en formato de cómic, firmada por Enki Bilal. El título lo identifica como el n.º 2, una circunstancia relevante para quienes siguen la serie Bug. Su clasificación combina ciencia ficción y narrativa gráfica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 80 páginas de Bug. Libro 2 se protegen mejor para manejo y colección. Al figurar solo Tapa dura entre los soportes, la opción es conservar la edición de Norma Editorial del 2019-10-31.",
+      "texto": "Bug. Libro 2 tiene 80 páginas en tapa dura. Norma Editorial publicó esta edición de Enki Bilal en castellano en octubre de 2019. El volumen corresponde a una obra de ciencia ficción presentada como cómic.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
+        "autores",
+        "idioma",
         "fecha_publicacion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en Ciencia ficción y Cómic y novela gráfica con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) y con Abc warriors vol. 2. Bug. Libro 2 mantiene autoría de Enki Bilal y 80 páginas en tapa dura de Norma Editorial, mientras los otros dos títulos figuran con otros autores en el catálogo.",
+      "texto": "Assassin's creed. Forgotten temple 02: 2 comparte con Bug. Libro 2 su presentación como entrega numerada de una obra gráfica. TABII, SHYATAN y ARC firman el título vinculado a Assassin's creed, mientras que Enki Bilal presenta Bug. Libro 2 dentro de la ciencia ficción. La comparación distingue una obra asociada a Assassin's creed de un cómic identificado como Bug.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788411615327",
-        "isbn-9791388441059"
+        "isbn-9788467975116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f46fa16b7cbe48a6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

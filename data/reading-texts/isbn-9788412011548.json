@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con quien quiere diario y memoria reciente de Bob Pop en 320 páginas en castellano. Quien prefiera ficción pura o un manual técnico quedará fuera, porque el libro se incluye en ensayo y narrativa contemporánea.",
+      "texto": "Días Ajenos: Otoño · Invierno es una obra de Bob Pop organizada, desde su título, alrededor de las estaciones de otoño e invierno. Su clasificación entre el ensayo y la escritura biográfica la sitúa en un ámbito de reflexión personal y literaria. Forma parte de un conjunto de títulos del autor identificados por periodos temporales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 320 páginas en castellano de Somos Libros en edición de tapa blanda; el rústico aligera un volumen largo para lectura prolongada y transporte en bolsa. Publicada el 3 de junio de 2019 sin tapa dura ni digital, se lee en papel y se subraya con comodidad.",
+      "texto": "Días Ajenos: Otoño · Invierno figura en tapa dura y tapa blanda. La edición de Somos Libros descrita para este título es de tapa blanda, contiene 320 páginas en castellano y se publicó en junio de 2019. La alternativa de tapa dura ofrece otra encuadernación para la obra de Bob Pop.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion",
         "fecha_publicacion",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Es pareja de Días Ajenos: Primavera · Verano, del mismo Bob Pop, que continúa el diario con el mismo sello. Frente a Un miércoles de enero (Minor), de Bob Pop, este volumen es más extenso y abarca dos estaciones.",
+      "texto": "Días Ajenos: Primavera · Verano es la comparación más directa con Días Ajenos: Otoño · Invierno, pues ambos títulos pertenecen al mismo conjunto de obras de Bob Pop organizadas mediante estaciones. La diferencia está en el periodo que identifica cada volumen: uno corresponde a primavera y verano, mientras que el otro se centra en otoño e invierno.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788412011562",
-        "isbn-9788417141646"
+        "isbn-9788412011562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08203df5117f0346",
-  "origen": "meta-web"
+  "fuente_hash": "1a1588eccec6765a",
+  "origen": "copilot-web"
 }

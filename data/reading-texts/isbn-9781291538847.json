@@ -4,37 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de misterio y thriller en castellano que siguen a Francisco Angulo Lafuente, con 369 páginas publicadas por Lulu.com el 2013-08-27. Encaja si busca novela de intriga en tapa blanda de extensión media. No encaja si busca poesía breve, porque la editorial la incluye en misterio.",
+      "texto": "Francisco Angulo Lafuente firma una obra incluida en misterio cuyo título numera una compañía con el 12. Quien sigue ese misterio tiene en la compañía numerada el elemento que la identifica desde el título.",
       "evidencias": [
         "autores",
-        "idioma",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
-        "categorias",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 369 páginas. Ese grosor medio permite una novela de intriga sin pasar por pantalla.",
+      "texto": "369 páginas en tapa blanda forman la edición de Lulu.com, sin Kindle ni audiolibro entre los formatos disponibles. La fecha indicada es 2013-08-27.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 días hasta Navidad, este libro comparte el suspense y el interés por el thriller, pero con autoría de Francisco Angulo Lafuente y un planteamiento distinto. Con A ciegas: 51 (Noches Negras) coincide en tono de intriga para lector de misterio, diferenciándose por historia y autor.",
+      "texto": "A ciegas: 51 (Noches Negras), de Josh Malerman, lleva el 51 y la marca Noches Negras en su título. La obra de Francisco Angulo Lafuente se distingue porque el 12 de su título numera una compañía.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427055063",
         "isbn-9791387690458"
       ]
     }

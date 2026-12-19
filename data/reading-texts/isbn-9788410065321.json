@@ -1,32 +1,37 @@
 {
   "id": "isbn-9788410065321",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en arte y en recorrer tres décadas de obra plástica de Antonio Juarez Chicote. No encaja con quien busque una guía práctica breve o una historia de ficción.",
+      "texto": "Tres décadas de obra plástica constituyen el marco de EXPLORACIONES GRÁFICAS: Tres décadas de obra plástica (ARTE), de Antonio Juarez Chicote. Sus 292 páginas se sitúan en el campo del arte y el diseño, con un enfoque temporal explícito sobre la producción plástica.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, con 292 páginas, un formato adecuado para conservar y consultar un volumen de obra plástica. La cubierta rígida protege mejor las páginas en estantería y en mesa.",
+      "texto": "Ediciones Asimetricas,s.l publicó EXPLORACIONES GRÁFICAS: Tres décadas de obra plástica (ARTE) en tapa dura, con 292 páginas en castellano. La edición está fechada el 2025-12-08 y la tapa dura es el formato recogido para este volumen.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Search vs. Re-Search, Teaching art and Architecture/ Educacion en Arte y Arquitectura., de Antonio Juarez Chicote, por compartir autoría y campo artístico. Se diferencia porque este libro reúne tres décadas de obra plástica.",
+      "texto": "Search vs. Re-Search, Teaching art and Architecture/ Educacion en Arte y Arquitectura., de Antonio Juarez Chicote, comparte con EXPLORACIONES GRÁFICAS: Tres décadas de obra plástica (ARTE) su vinculación con el arte. El primero se centra en la educación artística y arquitectónica, mientras el segundo presenta como asunto tres décadas de producción plástica. La diferencia está entre estudiar la enseñanza del arte y abordar una trayectoria de obra plástica.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788494426582"
@@ -35,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac9cbb8dcc343705",
-  "origen": "meta-web"
+  "fuente_hash": "68ae7173e749027f",
+  "origen": "copilot-web"
 }

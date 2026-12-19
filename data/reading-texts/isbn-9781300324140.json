@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781300324140",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una lectura breve de religión y espiritualidad firmada por Elida Pérez, con 101 páginas. No encaja con quien busque un manual exegético extenso, porque Etapas finales del tiempo es una obra corta en tapa blanda.",
+      "texto": "Etapas finales del tiempo anuncia su asunto en el título y lo firma Elida Pérez en 101 páginas. Quien sigue sus títulos de religión y espiritualidad y busca el dedicado a esas etapas finales lo encuentra aquí.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,29 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ficha recoge tapa blanda de Lulu.com, con 101 páginas. Ese formato sirve para lectura lineal y para guardar anotaciones al margen, sin que aparezcan aquí Kindle o audiolibro.",
+      "texto": "101 páginas componen Etapas finales del tiempo, de Elida Pérez, en tapa blanda de Lulu.com de 2012. Es un volumen breve de religión y espiritualidad y el único formato registrado, sin versión digital o en audio entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor en su máxima expresión mantiene la autoría de Elida Pérez y el ámbito de espiritualidad, pero con otro foco temático. Escalera al cielo, también de Elida Pérez, comparte la línea de religión y espiritualidad y difiere en el asunto tratado respecto a Etapas finales del tiempo.",
+      "texto": "Amor en su máxima expresión, de Elida Pérez, pone el amor en el centro frente a las etapas finales del tiempo de este título. Carta a Dios, de Jorge Javier Pérez, adopta la forma de carta y cambia de autor.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781105852510",
-        "isbn-9781304086815"
+        "isbn-9788468598512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a1e647edd077c28",
+  "fuente_hash": "f94fe9199ce5362c",
   "origen": "meta-web"
 }

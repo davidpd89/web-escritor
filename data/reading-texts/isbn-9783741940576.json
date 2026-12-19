@@ -1,44 +1,46 @@
 {
   "id": "isbn-9783741940576",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien mira lofts pequeños desde la arquitectura y quiere un volumen en castellano de Varios autores. El título, Small lofts (ARQUITECTURA), deja claro el tamaño y el asunto antes de abrirlo. Sus 336 páginas no encajan con quien busca ficción, una lectura breve o edificios de gran escala.",
+      "texto": "Small lofts (ARQUITECTURA) acota su tema a lofts pequeños, frente a interiores genéricos. Konemann y Varios autores lo sitúan en arte y diseño, con 336 páginas dedicadas a ese tipo de espacio.",
       "evidencias": [
         "titulo",
+        "editorial",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Konemann en castellano viene en tapa dura y es el único formato disponible, con fecha de publicación del 17 de marzo de 2026. Con 336 páginas, funciona para hojearlo en casa, compararlo sobre la mesa y regalarlo a quien mira vivienda y arquitectura. Para leer en el móvil o escuchar no consta formato en esta ficha.",
+      "texto": "336 páginas en tapa dura, en castellano, forman Small lofts (ARQUITECTURA) de Konemann, fechado en 2026-03-17. Su ISBN 9783741940576 corresponde a esa única presentación, sin tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
-        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "editorial",
         "fecha_publicacion",
-        "numero_paginas"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte terreno con AV casas 2026, de Varios autores, aunque aquí el foco son los lofts pequeños. Frente a Chanel (Divulgación), también de Varios autores, el cambio es claro: arquitectura frente a un nombre propio como eje.",
+      "texto": "Exclusive interiors (ARQUITECTURA) comparte ARQUITECTURA con Small lofts (ARQUITECTURA), aunque habla de interiores y no de lofts pequeños. Wood architecture today (ARQUITECTURA) se diferencia por poner la madera en el título.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399265019",
-        "isbn-9788410989672"
+        "isbn-9783741940552",
+        "isbn-9783741940675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f4567bc3e7bb06e",
+  "fuente_hash": "b4aec381b7cedbfe",
   "origen": "meta-web"
 }

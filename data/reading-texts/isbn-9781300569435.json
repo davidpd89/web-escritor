@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "UGDU y otros relatos, de Rey Andújar, encaja con quien busca relatos en castellano reunidos en un volumen breve de 128 páginas. No encaja con quien espera una novela extensa, porque la edición de Lulu.com en tapa blanda lo incluye en Relatos.",
+      "texto": "UGDU y otros relatos, de Rey Andújar, presenta una propuesta de narrativa breve en lugar de una novela única. Su título identifica una reunión de relatos y su extensión de 128 páginas permite conocer el tamaño del volumen que los contiene.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "UGDU y otros relatos, de Rey Andújar, está en Tapa blanda y en Kindle. La tapa blanda de 128 páginas sirve para subrayar y prestar; el Kindle lo lleva entero en el móvil para trayectos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Lulu.com publicó UGDU y otros relatos en tapa blanda, con 128 páginas en castellano, el 26 de diciembre de 2012. La obra también figura en formato Kindle, como alternativa digital a la edición impresa.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), UGDU y otros relatos, de Rey Andújar, comparte el formato breve pero cambia el registro, ya que uno es humor infantil y el otro son relatos. El lector que busca reírse con chistes cortos encontrará otro tono aquí, más cercano a narrativa contemporánea.",
+      "texto": "43 Relatos cortos e incomodos, de Gerardo Cosp Oliva, comparte con UGDU y otros relatos, de Rey Andújar, la estructura anunciada de una recopilación de narraciones breves. El primero destaca en su título la incomodidad y la cantidad de relatos; el segundo identifica UGDU como parte de un conjunto de textos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427256774"
+        "isbn-9791388391033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "587693dc1b86978e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

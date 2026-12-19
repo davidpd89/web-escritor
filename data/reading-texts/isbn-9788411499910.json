@@ -1,33 +1,32 @@
 {
   "id": "isbn-9788411499910",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para aficionados a los videojuegos interesados en Resident Evil y en el terror interactivo. Sus 152 páginas lo sitúan como libro de colección sobre un videojuego, no como novela de terror.",
+      "texto": "Resident Evil convierte el terror en interactivo según el subtítulo de esta entrega IV. Quien busca ese planteamiento dentro de Videojuegos legendarios encuentra aquí el volumen de Resident Evil.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Resident Evil. El terror se vuelve interactivo: IV (Videojuegos legendarios) se vende en tapa dura, con 152 páginas en castellano y edición de RBA Coleccionables. El título lo identifica como el n.º IV, así que el formato rígido encaja con colocarlo junto a otros volúmenes de Videojuegos legendarios y consultarlo en casa. No figura en tapa blanda, Kindle ni audiolibro, por lo que no es la opción para quien busca leerlo en el móvil o llevarlo ligero de viaje.",
+      "texto": "Resident Evil. El terror se vuelve interactivo: IV (Videojuegos legendarios) se ofrece en tapa dura, sin otro formato disponible. RBA Coleccionables publica sus 152 páginas en castellano, firmadas por RBA Coleccionables España. La fecha de la entrega IV es 2026-03-30.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Forma parte del mismo planteamiento que Silent Hill. La cima del terror psicológico: XII (Videojuegos legendarios), también de RBA Coleccionables España y sobre terror en videojuegos. Resident Evil. El terror se vuelve interactivo: IV (Videojuegos legendarios) se diferencia por el videojuego que trata y por el número que indica su título.",
+      "texto": "Silent Hill. La cima del terror psicológico: XII (Videojuegos legendarios) comparte el terror, pero lo califica de psicológico. Este IV lo presenta como interactivo en Resident Evil, con otra numeración.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4661281b7819b129",
+  "fuente_hash": "22f180e44bbbe544",
   "origen": "meta-web"
 }

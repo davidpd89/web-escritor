@@ -1,44 +1,45 @@
 {
   "id": "isbn-9780557046218",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren leer Evangelio Según San Juan en edición de Nestor Grijalva en castellano y en formato corto. No encaja con quien busque un estudio crítico extenso, pues consta de 80 páginas y la editorial lo sitúa en religión y espiritualidad.",
+      "texto": "El Evangelio según San Juan constituye la referencia religiosa de Evangelio Según San Juan, de Nestor Grijalva. El título delimita su asunto dentro de la tradición cristiana y permite identificarlo como una lectura centrada en este evangelio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Evangelio Según San Juan circula en Tapa blanda, con 80 páginas que caben en una sola sentada y se transportan sin peso. Ese formato es el único listado, así que no hay alternativa en tapa dura, Kindle o audio para esta edición de Lulu.com.",
+      "texto": "Las 80 páginas de Evangelio Según San Juan se presentan en tapa blanda, en una edición de Lulu.com. El volumen de Nestor Grijalva está escrito en castellano y se publicó en 2009. Su contenido se identifica con el Evangelio según San Juan, dentro del ámbito de religión y espiritualidad.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminos de Ifá. Odi y Omolúos, de Ernesto Valdés Jane y Caminos de Ifá. Ogunda y Omolúos, de Ernesto Valdés Jane pertenecen también a religión y espiritualidad, pero desde la tradición de Ifá, con ritos y caminos propios. Evangelio Según San Juan, de Nestor Grijalva, en cambio, se centra en el texto cristiano del Evangelio según San Juan.",
+      "texto": "Tus Finanzas Personales, Según San Mateo, de José Néstor Grijalva Martínez, comparte con Evangelio Según San Juan la referencia explícita a una figura de los evangelios cristianos. El primero relaciona a San Mateo con las finanzas personales; el libro de Nestor Grijalva se centra, por su título, en el Evangelio según San Juan.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781105074141",
-        "isbn-9781105074202"
+        "isbn-9780557045778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b18568aa39a5e75",
-  "origen": "meta-web"
+  "fuente_hash": "c90fd8718ecae26f",
+  "origen": "copilot-web"
 }

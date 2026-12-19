@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia general de las drogas en 668 páginas de Antonio Escohotado, identificada como Tomo I. Es una lectura de fondo, para avanzar por partes y volver a capítulos concretos. No encaja con quien prefiera una síntesis breve, una novela o una guía práctica sobre el tema.",
+      "texto": "Historia general de las drogas. Tomo I: 1 trata las drogas desde una perspectiva histórica, dentro de la obra de Antonio Escohotado. El título lo identifica como el tomo I y su extensión de 668 páginas permite distinguirlo de los trabajos más breves del autor sobre esta misma materia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, más ligera que una tapa dura para un volumen de 668 páginas. Para consulta repetida conviene leerlo apoyado, porque el grosor fuerza el lomo si se sostiene con una mano. Al guardarlo, la cubierta flexible pide espacio para no deformarse entre libros rígidos.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Historia elemental de las drogas, de Antonio Escohotado, por compartir autor y tema central. Se diferencia porque este título se presenta como Tomo I de una historia general y alcanza 668 páginas en tapa blanda. Quien quiera el recorrido amplio tiene aquí la opción extensa; quien busque lo elemental puede contrastarla con ese otro título.",
+      "modulo": "que_formato_elegir",
+      "texto": "Independently Published editó Historia general de las drogas. Tomo I: 1 en tapa blanda, con 668 páginas en castellano. También figura una versión Kindle, por lo que las opciones de lectura son el volumen impreso de esta edición y el formato digital.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia elemental de las drogas comparte con Historia general de las drogas. Tomo I: 1 el estudio histórico de las drogas y la autoría de Antonio Escohotado. La diferencia comprobable está en la extensión: 668 páginas para el tomo I de la historia general, mientras que el título de la obra afín presenta su tratamiento como elemental. Historia general de las drogas. Tomo 2 pertenece a la misma línea de investigación, pero su título señala otro tomo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781792718359"
+        "isbn-9781792718359",
+        "isbn-9798387152580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07cb9c2aa9ea6bbf",
-  "origen": "meta-web"
+  "fuente_hash": "c76c848d992c3705",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el diseño, el ensayo y la dimensión política de la práctica gráfica desde la propuesta de Felipe Ibáñez. No encaja con quien busque un manual de herramientas de diseño ni con quien prefiera una obra de ficción.",
+      "texto": "Felipe Ibáñez orienta GERMINAL: Diseño de Guerrilla hacia lectores atraídos por el diseño, el ensayo y las tensiones políticas. Quien busque una guía puramente técnica o una historia de evasión no encontrará ahí su terreno. Sus 230 páginas invitan a una lectura crítica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 230 páginas que permiten desarrollar el argumento de GERMINAL: Diseño de Guerrilla con calma. Ese formato conviene para la lectura de ensayo y para volver a pasajes concretos sobre diseño y poder.",
+      "texto": "Tapa blanda vertebra GERMINAL: Diseño de Guerrilla en el catálogo de Experimenta. Sus 230 páginas encajan en un uso de estudio visual o regalo de estantería, sin edición Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Rita Hayworth en la España de Franco: estrellas de Hollywood, feminidad y nacionalcatolicismo: 2 (Arte(s)), de Álvaro Álvarez Rodrigo, comparte la mirada sobre cultura y poder, pero cambia el eje del diseño al cine. Con La ciudad de los 15 minutos: Una solución para recuperar nuestro tiempo y nuestro planeta (Pensamiento), de Carlos Moreno, se aproxima por la dimensión urbana y política, con distinta autoría.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430628346",
+        "isbn-9788466939621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9803a3e04962ff1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

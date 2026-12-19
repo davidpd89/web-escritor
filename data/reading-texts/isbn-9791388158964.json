@@ -1,41 +1,46 @@
 {
   "id": "isbn-9791388158964",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad que buscan un manual práctico sobre la función del oriate. No encaja con quien busca narrativa o una introducción general a otras tradiciones.",
+      "texto": "El oriate da nombre a este manual inicial de Federico Garcia Antonio y Antonio Rodríguez Valdés. Quien busque empezar por la primera entrega tiene aquí Manual del oriate I, en religión y espiritualidad.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Ceiba World Music. Sus 150 páginas en tapa blanda facilitan el subrayado y la consulta sobre la mesa. Es el formato previsto para estudio continuado.",
+      "texto": "Con fecha del 7 de diciembre de 2026, Manual del oriate I abre la serie de Federico Garcia Antonio y Antonio Rodríguez Valdés en Ceiba World Music. Son 150 páginas impresas en tapa blanda y castellano, único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Ceremonias de los santos I, de Federico Garcia Antonio, Antonio Rodríguez Valdés, comparte autores y temática, pero Manual del oriate I se centra en el rol del oficiante. Respecto a Manual del oriate II, del mismo equipo, este volumen es el primero y funciona como base, con el mismo enfoque doctrinal.",
+      "texto": "Manual del oriate II sigue a este primer manual con los mismos autores. Ceremonias de los santos I se diferencia porque su título pone el acento en las ceremonias, no en el oriate.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388158902",
-        "isbn-9791388158971"
+        "isbn-9791388158971",
+        "isbn-9791388158902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d383724c757184e5",
+  "fuente_hash": "a9164c5064e5b4bf",
   "origen": "meta-web"
 }

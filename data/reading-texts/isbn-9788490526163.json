@@ -1,39 +1,45 @@
 {
   "id": "isbn-9788490526163",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes de tecnología que trabajan con modelos de inteligencia artificial y necesitan protegerlos frente a amenazas actuales. No encaja con quien busca una introducción divulgativa sin base técnica, porque el enfoque es la protección de ecosistemas con modelos.",
+      "texto": "La protección de sistemas que utilizan inteligencia artificial es la materia de Fundamentos de ciberseguridad en inteligencia artificial, de José Manuel Ortega Candel. Su contenido se dirige a lectores adultos que necesitan comprender controles de seguridad, ataques adversarios y riesgos asociados a LLM, IA generativa y agentes autónomos. Combina fundamentos técnicos con cuestiones operativas, éticas y legales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Fundamentos de ciberseguridad en inteligencia artificial propone una lectura formativa para entender cómo se protegen los sistemas que usan modelos inteligentes. Empieza por las nociones básicas y llega a prácticas avanzadas de ataque simulado y defensa, con atención a los modelos de lenguaje, la generación automática, los agentes que actúan por su cuenta y los protocolos de contexto.",
+      "modulo": "contenido_y_uso",
+      "texto": "Los controles de seguridad y las técnicas de defensa frente a ataques adversarios forman parte del contenido del manual. José Manuel Ortega Candel también trata el red teaming, los grandes modelos de lenguaje (LLM), los agentes autónomos y los protocolos de contexto de modelos (MCP). El recorrido incorpora mantenimiento operativo y consideraciones éticas y legales para analizar la protección de sistemas de inteligencia artificial.",
       "evidencias": [
-        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 330 páginas resultan manejables para consultar los controles de seguridad y las técnicas avanzadas durante el trabajo o el estudio. Es la única presentación recogida para este título de José Manuel Ortega Candel, por lo que no hay que elegir entre otras ediciones.",
+      "texto": "Ediciones Díaz de Santos ofrece Fundamentos de ciberseguridad en inteligencia artificial en tapa blanda, con 330 páginas. El volumen está publicado en castellano y se identifica mediante el ISBN 9788490526163. La fecha editorial indicada es el 24 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo conectado: explorando el internet de las cosas (IoT) (Informática) comparte autor con Fundamentos de ciberseguridad en inteligencia artificial, José Manuel Ortega Candel, y el ámbito tecnológico. Se diferencia en que el primero se centra en la protección de modelos de inteligencia artificial, mientras el título afín explora el internet de las cosas.",
+      "texto": "El mundo conectado: explorando el internet de las cosas (IoT) (Informática) es otra obra técnica de José Manuel Ortega Candel. Ambos títulos se ocupan de tecnologías conectadas o inteligentes, pero delimitan materias distintas: uno explora el internet de las cosas y Fundamentos de ciberseguridad en inteligencia artificial desarrolla la protección de sistemas con IA, incluidos LLM, agentes autónomos y ataques adversarios.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788428376259"
@@ -42,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8022ce3d6b66826",
-  "origen": "meta-web"
+  "fuente_hash": "9eb0f79b559286e9",
+  "origen": "copilot-web"
 }

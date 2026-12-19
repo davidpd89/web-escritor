@@ -4,49 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños que disfrutan buscando personajes y participando activamente durante la lectura. También permite compartir la actividad con un adulto, aunque su planteamiento lúdico encaja menos con quienes buscan un cuento convencional para escuchar de principio a fin.",
+      "texto": "Buscar a Bluey en las páginas encaja con peques curiosos que ya señalan, nombran y aguantan mirar una escena con detalle. Quien prefiera escuchar un cuento sin participar tendrá que mirar y encontrar en cada una de las 32 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad consiste en localizar a Bluey mediante la observación de las páginas. El niño puede realizar la búsqueda de manera autónoma o compartirla con un adulto, señalando sus hallazgos y dedicando a cada página el tiempo que necesite.",
+      "texto": "Recorrer las 32 páginas buscando a Bluey convierte cada apertura en un reto de observación de Pequeños curiosos. Se puede jugar en pareja, turnándose para señalar dónde está y comprobando después si era ese personaje.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 32 páginas en castellano y proporciona una cubierta rígida para proteger el ejemplar durante el uso repetido. Su presentación física facilita compartir las búsquedas y señalar directamente los elementos localizados.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "32 páginas en tapa dura de Beascoa resisten búsquedas repetidas sobre la mesa o el suelo. Es el único formato disponible, con tamaño de álbum para mirar escenas con detalle sin doblar las hojas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Libro juguete - Hospital. Libro de cartón con figuras extraíbles para jugar (Pequeñas manitas) comparte los personajes y el planteamiento participativo de la lectura infantil. La diferencia reside en la actividad: aquel incorpora figuras para montar y representar situaciones, mientras este propone localizar elementos mediante la observación.",
+      "texto": "Bluey. Libro juguete - ¿Dónde están Bluey y Bingo? (edición en español): Busca y encuentra (Pequeños curiosos) añade a Bingo a la búsqueda. Aquí el objetivo nombrado en el título es solo Bluey.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788448870973",
         "isbn-9788448870355",
-        "isbn-9788448870812",
         "isbn-9788448872823",
-        "isbn-9788448874292"
+        "isbn-9788448867775",
+        "isbn-9788448870812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b231887579bdc652",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

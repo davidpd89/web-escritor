@@ -1,37 +1,39 @@
 {
   "id": "isbn-9788425442377",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ideología y maltrato infantil: Estudio histórico-comparativo (Biblioteca de Psicología), de Javier Martín Hernández, encaja con quien estudia psicología y quiere una lectura de ensayo con enfoque histórico. No encaja con quien busca un manual de crianza práctico o ficción sobre infancia.",
+      "texto": "Ideología y maltrato infantil: Estudio histórico-comparativo (Biblioteca de Psicología) examina la relación entre ideología y maltrato infantil desde una perspectiva histórica y comparativa. Javier Martín Hernández firma este estudio de psicología, integrado en la Biblioteca de Psicología de Herder Editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ideología y maltrato infantil: Estudio histórico-comparativo (Biblioteca de Psicología), de Javier Martín Hernández, está en tapa blanda, en la edición de Herder Editorial. Son 240 páginas en castellano, un volumen manejable para estudio con marcas y notas al margen. Al ser tapa blanda, se abre bien sobre la mesa y se transporta sin añadir mucho peso.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "formato_edicion",
-        "edicion",
-        "numero_paginas",
-        "idioma",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), de Raúl Lizana Zamudio, Ideología y maltrato infantil: Estudio histórico-comparativo (Biblioteca de Psicología) se mueve en el mismo fondo editorial pero desde el análisis histórico-comparativo y no desde el testimonio de violencia vicaria.",
+      "modulo": "que_formato_elegir",
+      "texto": "Ideología y maltrato infantil: Estudio histórico-comparativo (Biblioteca de Psicología) cuenta con 240 páginas en tapa blanda. Herder Editorial publicó esta edición en castellano en mayo de 2019. El volumen de Javier Martín Hernández pertenece a la Biblioteca de Psicología.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología) comparte con Ideología y maltrato infantil: Estudio histórico-comparativo (Biblioteca de Psicología) el estudio de la violencia que afecta a menores. Raúl Lizana Zamudio se centra en la violencia vicaria dentro de la pareja, mientras que Javier Martín Hernández plantea una comparación histórica sobre ideología y maltrato infantil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788425455070"
@@ -40,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e77dea2498a4730",
-  "origen": "meta-web"
+  "fuente_hash": "77ef092b4b37afc2",
+  "origen": "copilot-web"
 }

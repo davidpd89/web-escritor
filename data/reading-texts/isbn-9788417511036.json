@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como si nunca hubieran sido (Reservoir Gráfica), de Javier Gallego, Juan Gallego, encaja con quien sigue cómic y novela gráfica con interés por poesía y arte y diseño. No encaja con quien espera una novela larga, pues consta de 72 páginas.",
+      "texto": "Como si nunca hubieran sido (Reservoir Gráfica), de Javier Gallego y Juan Gallego, se sitúa entre la poesía, el arte y la novela gráfica. Su pertenencia a Reservoir Gráfica permite identificar una propuesta vinculada a la expresión visual y literaria, con una extensión de 72 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,27 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura en edición de Penguin Random House, con 72 páginas. El cartoné protege la parte gráfica y funciona mejor para lectura visual y regalo.",
+      "texto": "Las 72 páginas de Como si nunca hubieran sido (Reservoir Gráfica) están encuadernadas en tapa dura. Penguin Random House publicó esta edición en castellano el 15 de noviembre de 2018, bajo el sello de colección Reservoir Gráfica indicado en el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 37, coincide en la brevedad poética dentro de cómic, pero aquel es obra de Alicia Savaxe. Con Campos de Castilla (Literatura ilustrada), comparte la confluencia de poesía e ilustración, aunque este último parte de un clásico de Antonio Machado.",
+      "texto": "Con la mirada: -Poemas-, de Emiliano Martín, comparte con Como si nunca hubieran sido (Reservoir Gráfica) su vinculación con la poesía, pero se identifica expresamente como un libro de poemas. La obra de Javier Gallego y Juan Gallego pertenece además a Reservoir Gráfica y figura entre los títulos de cómic y novela gráfica, lo que introduce una dimensión editorial y visual diferente.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399166828",
-        "isbn-9788419466761"
+        "isbn-9781300042952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f5171665e276632",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

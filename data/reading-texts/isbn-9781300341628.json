@@ -1,43 +1,48 @@
 {
   "id": "isbn-9781300341628",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Administración de La Empresa Constructora, de Jose Adolfo Herrera A, encaja con quien trabaja en obra o estudia gestión y quiere un manual en español de 236 páginas. No encaja con quien busca ficción o un texto de otro ámbito distinto a Manuales y formación y Economía y empresa.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Administración de La Empresa Constructora está en Tapa blanda, con 236 páginas. Ese formato en papel permite tenerlo a mano en despacho o aula y consultarlo por capítulos.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Evaluación de Proyectos de Construcción, de Jose Adolfo Herrera A, Administración de La Empresa Constructora comparte autor y temática de construcción, pero uno se centra en la administración y el otro en la evaluación. Respecto a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, el primero es obra de Jose Adolfo Herrera A sobre empresa constructora y el segundo es obra colectiva de Varios autores.",
+      "texto": "La administración de empresas constructoras es el asunto central de Administración de La Empresa Constructora, de Jose Adolfo Herrera A. Su orientación corresponde a la formación profesional y empresarial relacionada con la construcción, con un desarrollo de 236 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Administración de La Empresa Constructora tiene 236 páginas y se presenta en tapa blanda. Lulu.com publicó esta edición en castellano el 25 de octubre de 2012, con una extensión que permite distinguirla de Evaluación de Proyectos de Construcción, también de Jose Adolfo Herrera A.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "afines_catalogo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Evaluación de Proyectos de Construcción es la comparación más directa para Administración de La Empresa Constructora: ambos títulos de Jose Adolfo Herrera A se ocupan del ámbito constructor. La diferencia está en el objeto de estudio: uno se centra en evaluar proyectos de construcción y el otro en administrar la empresa constructora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781304323217",
-        "isbn-9788434440869"
+        "isbn-9781304323217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16c9a17d65d15dd9",
-  "origen": "meta-web"
+  "fuente_hash": "4cf4ff4639300b01",
+  "origen": "copilot-web"
 }

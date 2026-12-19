@@ -1,45 +1,47 @@
 {
   "id": "isbn-9791370094027",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que conocen Twin Peaks y quieren saber cómo se hizo y por qué influyó en la televisión posterior. No encaja con quien busque la novela de un misterio, porque Scott Meslow reconstruye una producción real con entrevistas.",
+      "texto": "Los seguidores de Twin Peaks interesados en su proceso creativo encontrarán una reconstrucción de la trayectoria de la serie desde 1990 hasta Twin Peaks: The Return. También interesa a lectores que estudian la evolución de la ficción televisiva y su influencia en producciones como True Detective y Severance.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las negociaciones con ABC, las secuencias descartadas y el secretismo durante la producción permiten examinar cómo se construyó Twin Peaks. Scott Meslow adopta un enfoque documental basado en entrevistas a intérpretes y responsables creativos, con especial atención a las discrepancias sobre cuándo resolver el asesinato de Laura Palmer.",
+      "evidencias": [
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de investigación entre bastidores, desde el asesinato de Laura Palmer en 1990 hasta el regreso veinticinco años después. El recorrido incluye conflictos con la cadena, secretismo en los rodajes y escenas eliminadas.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas se leen bien en casa y se pueden prestar a otro seguidor de la serie. En Kindle resulta más cómodo para consultar nombres y episodios en el móvil o llevarlo de viaje.",
+      "texto": "Alianza Editorial ofrece la investigación de Scott Meslow tanto en papel como en Kindle. El volumen impreso tiene 256 páginas y está encuadernado en tapa blanda; Kindle constituye la alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 100 historias breves sobre diseño, de Cristóbal Páez, porque ambos libros explican procesos creativos a partir de casos concretos. Se diferencia en que este sigue una sola serie, Twin Peaks, y el trabajo de David Lynch y Mark Frost entre bastidores.",
+      "texto": "Godzilla. La guía oficial del rey de los monstruos (NO FICCIÓN) comparte con la investigación de Scott Meslow el interés por la trayectoria de un universo audiovisual. Graham Skipper reúne décadas de historia cinematográfica en torno a Godzilla, mientras que Scott Meslow reconstruye las decisiones creativas y los conflictos de producción de Twin Peaks mediante entrevistas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419555601"
+        "isbn-9791259578532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90299dcd5911eefe",
-  "origen": "meta-web"
+  "fuente_hash": "5a919c9680c58564",
+  "origen": "chatgpt-web"
 }

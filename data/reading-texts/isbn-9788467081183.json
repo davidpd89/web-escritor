@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de Pedro Simón de 320 páginas. No encaja con quien espera un manual de economía o un ensayo de historia, aunque la edición se clasifique también junto a esos ámbitos.",
+      "texto": "Peligro de derrumbe (Novela), de Pedro Simón, se encuadra en la narrativa contemporánea y tiene 320 páginas. Su presentación como novela la diferencia de los libros de economía o historia destinados a explicar una materia. Se orienta a lectores adultos que buscan ficción contemporánea, no un manual profesional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en edición de libro de bolsillo de Booket, pensada para llevarla y leerla fuera de casa. Sus 320 páginas hacen que ese formato resulte más manejable que una edición rígida para el uso diario.",
+      "texto": "El formato de Peligro de derrumbe (Novela) es tapa blanda, concretamente una edición de bolsillo de Booket. Sus 320 páginas se presentan en un volumen físico pensado para la lectura en papel y el transporte habitual. Es una opción distinta de la lectura digital o la escucha porque requiere manejar el libro impreso.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "edicion",
         "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La autoría de Pedro Simón conecta Peligro de derrumbe (Novela) con Lo inesperado, otra obra de narrativa contemporánea del mismo escritor. Peligro de derrumbe (Novela) cuenta con 320 páginas y una edición de bolsillo, mientras que Lo inesperado figura entre sus lecturas relacionadas. La comparación permite seguir al autor sin presuponer que ambas novelas comparten personajes o argumento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4728a371c99f1990",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

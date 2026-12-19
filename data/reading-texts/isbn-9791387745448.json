@@ -1,42 +1,31 @@
 {
   "id": "isbn-9791387745448",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen poesía contemporánea y quieren conocer la obra de Yolanda Castaño. La falsa autónoma: 1314 (Visor de Poesía), de Yolanda Castaño, tiene 126 páginas, una extensión contenida para leer con calma. Quien busque una novela o un ensayo encontrará aquí poemas, no narración en prosa.",
+      "texto": "126 páginas de poesía en castellano, firmadas por Yolanda Castaño en Visor Libros, se prestan a leer pocos textos, cerrar La falsa autónoma: 1314 y volver sobre ellos otro día. Quien ya lea poesía y busque un volumen breve tiene aquí esa medida concreta. Quien espere capítulos, personajes y una trama seguida encontrará una lectura por piezas, no una novela.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para la lectura de poemas y para la relectura. Sus 126 páginas lo hacen ligero para llevar y para leer en ratos cortos. No hay versión Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Con 126 páginas, la tapa blanda resulta ligera para llevarla en un bolso y leerla a ratos. Es el único formato recogido para La falsa autónoma: 1314.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el género de la poesía, pero con autoría distinta y con la voz propia de Yolanda Castaño. Frente a (B)andadas, de David Rejas Plazas, también es poesía en español, aunque cada libro responde a una autora o un autor y a un proyecto diferentes.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40f2acf4bc73f18f",
+  "fuente_hash": "288f69998e8fcc60",
   "origen": "meta-web"
 }

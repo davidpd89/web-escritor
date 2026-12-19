@@ -1,32 +1,31 @@
 {
   "id": "isbn-9788434440845",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de fiscalidad y profesionales interesados en la tributación empresarial, los impuestos indirectos y las obligaciones fiscales de los no residentes. Su especialización temática lo aleja de las lecturas introductorias sobre economía doméstica.",
+      "texto": "Impuesto sobre Sociedades, tributación de no residentes e imposición indirecta articulan #Sistema fiscal español II_2026: Impuesto sobre Sociedades. Tributación de no residentes. Imposición indirecta. Otros impuestos (ECONOMIA Y EMPRESA). El título lo identifica como el n.º II_2026 dentro de ECONOMIA Y EMPRESA.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 480 páginas y permite trabajar directamente sobre el ejemplar mediante anotaciones y subrayados. Por su extensión y materia, puede utilizarse como libro de estudio o mantenerse en el escritorio para consultas tributarias.",
+      "texto": "480 páginas en tapa blanda reúnen Impuesto sobre Sociedades, tributación de no residentes e imposición indirecta. Editorial Ariel lo publica el 2026-09-02 dentro de ECONOMIA Y EMPRESA. Es el único formato disponible para este II_2026.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) pertenece al mismo ámbito de estudio tributario, mientras que este volumen aborda expresamente la fiscalidad societaria, los no residentes y los impuestos indirectos. Lecciones de materias jurídicas en el ámbito de la auditoría comparte el enfoque especializado, pero centra su materia en las cuestiones legales relacionadas con la auditoría.",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) precede en numeración a este II_2026 sobre Impuesto sobre Sociedades y no residentes. Lecciones de materias jurídicas en el ámbito de la auditoría se desplaza hacia la auditoría, no hacia la imposición indirecta.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788434440869",
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e16d4309fdc6bd47",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aee6b21a86ba28d7",
+  "origen": "meta-web"
 }

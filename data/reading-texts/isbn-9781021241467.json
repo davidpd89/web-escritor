@@ -1,38 +1,42 @@
 {
   "id": "isbn-9781021241467",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia derecho administrativo y busca un texto vinculado a las lecciones de Teodosio Lares. No encaja con quien necesita normativa administrativa vigente para resolver un trámite actual.",
+      "texto": "El estudio histórico de la enseñanza del derecho administrativo constituye el principal interés de este texto para estudiantes e investigadores jurídicos. Su contenido procede del ámbito docente del Instituto De Oaxaca y recoge conocimientos derivados de las lecciones de Teodosio Lares.",
       "evidencias": [
         "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y tiene 132 páginas. Resulta manejable para leerlo seguido o consultarlo por partes durante el estudio.",
+      "texto": "Las 132 páginas del tratado jurídico se presentan en un volumen impreso con encuadernación flexible. Legare Street Press comercializa esta publicación en castellano exclusivamente en tapa blanda.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Breve Reseña De Los Fenómenos Que Presentan Los Cuerpos En El Estado Esferoidal: Según Las Lecciones Que De Esta Nueva Parte De La Física Ha Dado En ... En El Curso Académico De 1855 Á 1856, también de Anónimo, este libro cambia la física por el derecho administrativo. Coinciden en proceder de lecciones y en presentarse como textos de estudio.",
+      "texto": "Regla De San Agustín Y Constituciones Para Las Hermanas Religiosas De La Visitación... comparte el interés por los textos que documentan principios normativos y organización institucional. El tratado de derecho administrativo tiene una finalidad académica vinculada a la enseñanza jurídica, mientras que las constituciones religiosas se ocupan de la regulación de una comunidad confesional.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021273420"
+        "isbn-9781021232694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dab046c328b37aef",
-  "origen": "meta-web"
+  "fuente_hash": "c0c42f8f5a3c48bd",
+  "origen": "chatgpt-web"
 }

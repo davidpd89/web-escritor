@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ley de Amor: Último Sueño, de Edgar Pavia, encaja con quien busca narrativa contemporánea en castellano y lecturas de extensión media. No encaja con quien busca ensayo, cocina o espiritualidad, porque la editorial la incluye en narrativa contemporánea.",
+      "texto": "Ley de Amor: Último Sueño, de Edgar Pavia, se presenta como una obra de narrativa contemporánea en castellano. Su título sitúa el amor y el último sueño como referencias de la lectura, aunque no permite establecer por sí solo el tipo de relación o conflicto que desarrolla.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 224 páginas en la edición de Lulu Press, Inc. Esa extensión en tapa blanda se lee en pocos días y resulta cómoda para llevar y para anotaciones al margen.",
+      "texto": "Las 224 páginas de Ley de Amor: Último Sueño se presentan en tapa blanda, bajo el sello Lulu Press, Inc. La edición está publicada en castellano y se identifica mediante el ISBN 9781435734982.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Otra Batalla de Torreón, de Edgar Pavia comparte autor y sello, con continuidad de estilo narrativo, pero cambia de escenario y enfoque respecto a Ley de Amor: Último Sueño. (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, también es narrativa contemporánea, con autoría doble y mirada coral frente a la novela de autor único de Edgar Pavia.",
+      "texto": "La Otra Batalla de Torreón comparte con Ley de Amor: Último Sueño la autoría de Edgar Pavia, pero sus títulos apuntan a asuntos diferentes: una batalla localizada en Torreón y una referencia al amor y al sueño, respectivamente. También figura como lectura afín Adolfo: Anécdota Hallada Entre Los Papeles De Un Desconocido..., de Benjamin Constant, cuyo título plantea un relato encontrado, a diferencia de la referencia sentimental de Ley de Amor: Último Sueño.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781304039934",
-        "isbn-9791399148749"
+        "isbn-9781021297266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aea7601732884d3b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

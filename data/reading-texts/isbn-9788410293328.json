@@ -4,56 +4,66 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes desean expresarse con mayor precisión y encontrar palabras adecuadas para comunicar lo que piensan. Su orientación de consulta lingüística responde a una necesidad diferente de la lectura de ficción por entretenimiento.",
+      "texto": "Encontrar las palabras para expresar una idea es la cuestión que plantea La palabra exacta: ¿Alguna vez has querido expresar algo y no has sabido cómo? Edición limitada a precio especial (Colección Especial). Miguel Ángel Velasco aborda esta inquietud en una obra de 352 páginas clasificada como guía de referencia.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, en formato de bolsillo y con 352 páginas. El volumen está editado en castellano y combina una extensión amplia con un formato físico pensado para facilitar su transporte.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "edicion",
+        "autores",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la dificultad de encontrar las palabras adecuadas para expresar aquello que se desea comunicar. Su planteamiento se sitúa en el terreno de la consulta lingüística, con la precisión expresiva como cuestión central.",
-      "evidencias": [
-        "titulo",
         "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo reúne 352 páginas en un volumen fácil de transportar. El soporte impreso permite marcar pasajes y volver a ellos cuando surge una dificultad relacionada con la expresión verbal.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados) la orientación hacia la adquisición de conocimientos. Se diferencia por su atención a la precisión del lenguaje, mientras que aquel título se centra en el conocimiento de hechos y curiosidades históricas.",
+      "texto": "La palabra exacta: ¿Alguna vez has querido expresar algo y no has sabido cómo? Edición limitada a precio especial (Colección Especial) y Diccionario Báisco de Sinónimos, Antónimos y Parónimos: 13 comparten el interés por las palabras y sus relaciones. El libro de Miguel Ángel Velasco parte de la dificultad para expresarse; el de Michel Zoezis identifica en su título tres relaciones léxicas concretas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408324775"
+        "isbn-9788466231275"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Booket publica esta entrega bajo el sello Libro de bolsillo · Booket, con fecha del 2025-01-02 y 352 páginas. Se presenta como Edición limitada a precio especial (Colección Especial) en tapa blanda.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque gira en torno a resolver dudas de expresión en español mediante una obra de referencia breve y manejable. Sus 352 páginas reúnen criterios de consulta alineados con guías y referencia.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El formato disponible es Tapa blanda, pensado para consulta frecuente sobre la mesa o en desplazamientos. Sus 352 páginas en formato de bolsillo resultan fáciles de transportar sin requerir pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "esta_edicion: repite otro bloque",
+    "temas_y_enfoque: repite otro bloque",
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: esta_edicion, que_formato_elegir, temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "e1141c00e819e236",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca relatos breves en castellano firmados por Adolfo Val. No encaja con quien espere novela larga o ensayo, porque Cuentos Made In Chile consta de 88 páginas en formato relato.",
+      "texto": "Cuentos Made In Chile, de Adolfo Val, reúne su propuesta literaria bajo el formato de cuentos y sitúa Chile como referencia explícita del título. Sus 88 páginas delimitan una obra breve dentro del género de relatos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 88 páginas de Lulu Press, Inc. se leen en un rato y se prestan sin preocupación. Al figurar solo ese formato, es la opción directa para tener el texto en papel.",
+      "texto": "Cuentos Made In Chile cuenta con una edición de 88 páginas en tapa blanda, publicada por Lulu Press, Inc. el 17 de febrero de 2011. El volumen está en castellano y se identifica mediante el ISBN 9781458308962.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo aparece junto a 13 Elefantes Rosados, que también propone relatos breves pero con otra autoría. Frente a 24 historias para enamorarte en navidad: Relatos navideños, comparte el formato cuento y se diferencia en que Cuentos Made In Chile no se presenta como antología temática navideña.",
+      "texto": "Cuentos Made In Chile puede ponerse junto a Cuentos completos (CRONICA LATINOAMERICANA) por su vinculación explícita con los cuentos y las referencias latinoamericanas de sus títulos. El libro de Adolfo Val señala Chile y tiene 88 páginas; el de Diego Angelino se presenta como una recopilación de cuentos completos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789801883333",
-        "isbn-9788409929177"
+        "isbn-9791399109221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a09a38b98a7d8a28",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

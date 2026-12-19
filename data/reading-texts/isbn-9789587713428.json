@@ -1,41 +1,42 @@
 {
   "id": "isbn-9789587713428",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales de la ingeniería que requieren dominar los movimientos de trabajo y los tiempos estándar para la mejora de la productividad. No es adecuado para lectores que busquen literatura narrativa o de entretenimiento, ya que su contenido se centra en el estudio técnico de la eficiencia operativa.",
+      "texto": "Movimientos Y Tiempos precisa el campo de Ingeniería de métodos, de Sr. Luis Carlos Palacios Acero. Quien estudia métodos de trabajo medidos en movimientos y tiempos tiene ahí el objeto exacto.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la edición en tapa blanda, publicada por Ecoe Ediciones en 2016. Sus 374 páginas permiten una consulta ágil de la información técnica sin incurrir en la incomplicidad de un tomo de gran formato.",
+      "texto": "Ingeniería de métodos: Movimientos Y Tiempos, de Sr. Luis Carlos Palacios Acero, salió el 2016-01-01 en Ecoe Ediciones. Son 374 páginas en tapa blanda, en castellano. Sin edición digital recogida, el manual se compra en ese impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
+        "autores",
         "fecha_publicacion",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con «(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital» el carácter de manual de formación centrado en la optimización de procesos empresariales. A diferencia de este, el texto de Sr. Luis Carlos Palacios Acero se centra en la medición física de la actividad laboral mediante movimientos y tiempos, mientras que el otro aborda las competencias digitales y humanas.",
+      "texto": "Organización y gestión de la producción en fabricación mecánica. Aprovisionamiento, métodos y tiempos, planificación y mantenimiento industrial comparte métodos y tiempos con Ingeniería de métodos: Movimientos Y Tiempos. Aquel título abarca además aprovisionamiento, planificación y mantenimiento; este se centra en movimientos y tiempos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9791388608193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7d25ceedbec6cf6",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "c3703162e5f839bb",
+  "origen": "meta-web"
 }

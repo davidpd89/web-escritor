@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia del fútbol sevillano a través del Real Betis Balompié y acepta 512 páginas de lectura y consulta. Alberto del Campo Tejedor pone el foco en los orígenes, útil para quien quiere detalle y no solo una síntesis. No encaja con quien espera un resumen corto o una historia sin centro en ese club.",
+      "texto": "Los orígenes del Real Betis Balompié dentro del fútbol sevillano son el centro de Historia del Real Betis Balompié: Los orígenes del fútbol sevillano. Alberto del Campo Tejedor dedica esta obra al pasado de un club concreto, con una extensión de 512 páginas que permite identificar un tratamiento amplio de su historia.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa blanda de El Paseo Editorial, con fecha de 18 de mayo de 2026 y 512 páginas. Es adecuada para leer en casa, consultar los orígenes del fútbol sevillano y volver a pasajes concretos. Para llevarla a diario pesa, y con consultas frecuentes la tapa blanda se desgasta antes.",
+      "texto": "Las 512 páginas de Historia del Real Betis Balompié: Los orígenes del fútbol sevillano se presentan en tapa blanda. El Paseo Editorial publicó esta edición en castellano el 2026-05-18, con el ISBN 9788419188878. La encuadernación corresponde al estudio histórico firmado por Alberto del Campo Tejedor.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del Sevilla Fútbol Club: Los orígenes del fútbol sevillano es la comparación más directa con Historia del Real Betis Balompié: Los orígenes del fútbol sevillano. Ambas obras están firmadas por Alberto del Campo Tejedor y estudian los comienzos del fútbol sevillano, pero cada una centra su investigación en un club diferente. La comparación permite abordar ese pasado desde las trayectorias particulares del Sevilla Fútbol Club y el Real Betis Balompié.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419188885"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: repite otro bloque",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "b70575399dc9c308",
-  "origen": "meta-web"
+  "fuente_hash": "436852df0fc38aae",
+  "origen": "copilot-web"
 }

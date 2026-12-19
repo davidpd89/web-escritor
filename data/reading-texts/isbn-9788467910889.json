@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que busquen Las tribulaciones de Virginia de Jacques Lob. No es para quien busque novela solo en texto, sino una obra de 136 páginas en tapa dura.",
+      "texto": "Virginia da nombre a este cómic de Jacques Lob publicado por Norma Editorial. Sus 136 páginas lo sitúan como una lectura gráfica breve dentro de la ficha de Las tribulaciones de Virginia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa dura en los formatos disponibles. El formato en tapa dura protege el dibujo y hace que el volumen quede bien en estantería.",
+      "texto": "Norma Editorial lo ofrece en tapa dura, con 136 páginas. No figuran tapa blanda, Kindle ni audiolibro entre los formatos de Las tribulaciones de Virginia.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte catálogo de cómic y novela gráfica con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja. Las tribulaciones de Virginia es obra de Jacques Lob con personajes en conflicto personal, mientras aquella narra náufragos con otro escenario.",
+      "texto": "Fire Force 15 comparte el terreno del cómic, aunque su título lo identifica como el n.º 15 de una serie. Las tribulaciones de Virginia, de Jacques Lob, no lleva numeración de serie en el título.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788467985542"
+        "isbn-9788467937268"
       ]
     }
   ],

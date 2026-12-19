@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere iniciarse en cerveza y consulta la Enciclopedia Práctica De La Cerveza: Elaboración y Variedades: 5 (Cocktails & Drinks) de Nuria Penalva Comendador. No encaja con quien busca recetario de platos, porque el foco son elaboración y variedades de cerveza.",
+      "texto": "La elaboración de cerveza y sus variedades son los asuntos de Enciclopedia Práctica De La Cerveza: Elaboración y Variedades: 5 (Cocktails & Drinks). Nuria Penalva Comendador presenta una obra de consulta sobre esta bebida dentro de Cocktails & Drinks. El título la identifica con el número 5 de la colección.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,31 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Enciclopedia Práctica De La Cerveza: Elaboración y Variedades: 5 (Cocktails & Drinks) de Nuria Penalva Comendador está solo en Tapa dura, con 128 páginas según la edición de Libsa. El cartoné aguanta bien la consulta junto a botellas y apuntes, y se abre plano para seguir pasos de elaboración. Para cocina y barra es más duradero que una rústica fina.",
+      "texto": "Enciclopedia Práctica De La Cerveza: Elaboración y Variedades: 5 (Cocktails & Drinks) tiene 128 páginas en tapa dura. Libsa publicó esta edición en castellano el 2019-02-01, con el ISBN 9788466239202. La encuadernación corresponde al volumen identificado como 5 de Cocktails & Drinks.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas mundial del café: Exploración, análisis y disfrute del café, del grano a la elaboración (GASTRONOMIA), de James Hoffmann comparte enfoque de guía práctica de bebida, pero sobre café en lugar de cerveza. Diccionario de cocina, de Alejandro Dumas también es de cocina, aunque aborda léxico culinario general y no una monografía de cerveza.",
+      "texto": "Atlas mundial del café: Exploración, análisis y disfrute del café, del grano a la elaboración (GASTRONOMIA), de James Hoffmann, comparte con Enciclopedia Práctica De La Cerveza: Elaboración y Variedades: 5 (Cocktails & Drinks) el interés por una bebida y sus procesos de elaboración. El atlas sigue el café desde el grano, mientras que Nuria Penalva Comendador organiza su propuesta alrededor de la fabricación de cerveza y sus variedades.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387934064",
-        "isbn-9788419043559",
-        "isbn-9791399188585"
+        "isbn-9788419043559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0785b804305b2935",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,43 +1,43 @@
 {
   "id": "isbn-9789870400325",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poder y política que buscan un volumen de 288 páginas titulado La Democracia En America Latina. No encaja con quien busca relatos breves o ficción, porque el libro se encuadra en poder y política y no en narrativa contemporánea.",
+      "texto": "La democracia en America Latina es el asunto que firman United Nations Development Program y Pnud en 288 páginas. Alfaguara lo sitúa en poder y política, así que la decisión pasa por buscar ese tema y esa autoría institucional.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La Democracia En America Latina suma 288 páginas en una edición manejable de Alfaguara para subrayar y llevar. Al haber solo ese formato, es el que sirve tanto para lectura en mesa como para préstamo.",
+      "texto": "Alfaguara publica La Democracia En America Latina en tapa blanda. La edición en castellano consta de 288 páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte foco en poder y política con \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, que trata otro contexto geopolítico. Se diferencia de 99 fraudes: Así nos engañan, de Rubén Sánchez, porque La Democracia En America Latina es un título de 2005 centrado en democracia y el otro aborda engaños cotidianos.",
+      "texto": "América Latina y las luchas sociales, de Julio Antonio Mella, comparte territorio y desplaza el foco hacia las luchas sociales. La idea de América Latina: La herida colonial y la opción decolonial (Contrapunto), de Walter Mignolo, plantea el tema desde la herida colonial.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "fecha_publicacion",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9782315023707",
-        "isbn-9788409929818"
+        "isbn-9781921438172",
+        "isbn-9788425453625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7b145378f6f30d2",
+  "fuente_hash": "a786cf181dfc0176",
   "origen": "meta-web"
 }

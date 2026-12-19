@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía en castellano centrada en el amor, firmada por Margarita Méndez Cuevas. No encaja con quien quiere narrativa extensa, porque Un Regalo de Amor Para Tí es un libro de 94 páginas incluido en poesía.",
+      "texto": "Margarita Méndez Cuevas titula Un Regalo de Amor Para Tí un libro de poesía de 94 páginas. El amor aparece como destinatario y motivo desde la portada, sin una trama novelada. Lulu Press, Inc. lo publicó en castellano en 2009.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda de Lulu Press, Inc., con 94 páginas. Ese soporte permite tener el poemario a mano y leerlo por partes sin depender de dispositivo.",
+      "texto": "94 páginas en tapa blanda forman la versión de Lulu Press, Inc. de Un Regalo de Amor Para Tí. Kindle y audiolibro no figuran entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, comparte el núcleo temático amoroso y el formato de poesía breve. Respecto a (B)andadas, de David Rejas Plazas, coincide en género pero cambia de autor y de propuesta.",
+      "texto": "Poemas a mujeres, de Jaime Moreda Santamaría, comparte el verso y un destinatario amoroso sugerido en el título. CANTOS A LA SOLEDAD Poemario, de Jorge Banda, desplaza ese centro hacia la soledad.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781716131264",
-        "isbn-9791388532122"
+        "isbn-9781257910861",
+        "isbn-9781312293434"
       ]
     }
   ],

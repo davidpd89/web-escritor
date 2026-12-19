@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de 272 páginas de María Negroni. Quien busque un ensayo extenso o una novela histórica larga puede no encontrar aquí lo que busca, ya que el libro se mantiene en una extensión media.",
+      "texto": "El sueño de Úrsula, de María Negroni, se sitúa en la narrativa contemporánea para lectores adultos. Con 272 páginas, ofrece una extensión intermedia frente a las novelas de mayor volumen. Su clasificación editorial también incorpora el ensayo y la novela histórica, por lo que encaja menos con quien busca una obra identificada exclusivamente como thriller o fantasía.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Random House en castellano. Sus 272 páginas se leen con comodidad en casa y se transportan sin dificultad.",
+      "texto": "El sueño de Úrsula se presenta en tapa blanda, con 272 páginas y edición en castellano de Random House. Es una opción física para leer, conservar o prestar el volumen, sin depender de un dispositivo electrónico. Su extensión permite valorar el tamaño de la lectura antes de escogerlo.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dd8d648e1d040c0",
-  "origen": "meta-web"
+  "fuente_hash": "13034e55ffa5d011",
+  "origen": "copilot-web"
 }

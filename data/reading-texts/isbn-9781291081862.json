@@ -1,42 +1,44 @@
 {
   "id": "isbn-9781291081862",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita la primera parte sobre lactancia materna de Victor Manuel Ayala Milla en su itinerario de enfermería. No es para lectores que busquen ficción o manuales de otra área, porque son 33 páginas de enfoque profesional.",
+      "texto": "La lactancia materna desde el ámbito de la enfermería es el tema de Enfermeria y Lactancia materna parte I, de Victor Manuel Ayala Milla. Su orientación formativa y sus 33 páginas delimitan una publicación breve centrada en esa materia; el título la identifica como parte I.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Edición en tapa blanda con 33 páginas en castellano, pensada como apunte breve de consulta. El catálogo solo recoge esa presentación, por lo que no hay alternativa en tapa dura o digital para este título.",
+      "texto": "Las 33 páginas de Enfermeria y Lactancia materna parte I se presentan en tapa blanda, en una edición de Lulu.com. El volumen está publicado en castellano y lleva el ISBN 9781291081862.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "formatos_disponibles"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su continuación es Enfermeria y Lactancia materna parte II y comparte serie con Antropologia y cuidados enfermeros en hemodialisis, ambas de Victor Manuel Ayala Milla. Misma autoría y misma colección, cambia el foco temático dentro de enfermería.",
+      "texto": "Enfermeria y Lactancia materna parte II comparte con Enfermeria y Lactancia materna parte I el autor, Victor Manuel Ayala Milla, y la materia de lactancia materna vinculada a la enfermería. La diferencia identificable es su división en partes: el título de este volumen indica parte I y el del otro, parte II, sin establecer por sí mismo una secuencia obligatoria de lectura.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781291083309"
+        "isbn-9781291081923"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d309e9567d3e1df",
-  "origen": "meta-web"
+  "fuente_hash": "af8fe8b8cf2f471c",
+  "origen": "copilot-web"
 }

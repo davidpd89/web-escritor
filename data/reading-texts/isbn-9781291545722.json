@@ -1,33 +1,41 @@
 {
   "id": "isbn-9781291545722",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Gran hermano catorze y busca una lectura vinculada al tiempo libre de Francisco Muñoz. No encaja con quien espera una novela al uso, porque la editorial lo incluye en Ocio y tiempo libre y Ocio y aficiones.",
+      "texto": "Gran hermano catorze se sitúa en el ámbito del tiempo libre y las aficiones. Francisco Muñoz firma este volumen de 636 páginas, publicado por Lulu.com en 2013, cuya clasificación editorial lo vincula al ocio.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, que es el formato de esta edición de Lulu.com. Con 636 páginas, es un volumen extenso para subrayar y guardar en estantería y que se lleva mejor en mochila que en mano.",
+      "texto": "Gran hermano catorze tiene una edición de 636 páginas en tapa blanda, publicada por Lulu.com. El volumen está escrito en castellano y pertenece al ámbito del ocio y las aficiones. La edición publicada el 2013-09-03 se identifica mediante el ISBN 9781291545722, que permite distinguirla de otros títulos de Francisco Muñoz.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "categorias",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Gran hermano doze y con Gran hermano doze más uno, dos títulos. Los tres comparten autoría de Francisco Muñoz y la materia en torno a Gran hermano catorze, y cada uno corresponde a una entrega distinta del mismo seguimiento.",
+      "texto": "Gran hermano doze y Gran hermano catorze comparten autor, Francisco Muñoz, y una denominación que distingue ambos títulos mediante sus números. Gran hermano doze más uno ofrece otra referencia del mismo autor dentro del catálogo; las denominaciones permiten distinguir las obras, pero no establecen por sí solas un orden de lectura.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781291523775",
@@ -37,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6993192133958961",
-  "origen": "meta-web"
+  "fuente_hash": "b5be5228a69dab56",
+  "origen": "copilot-web"
 }

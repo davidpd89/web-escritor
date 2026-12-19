@@ -4,44 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la dimensión espiritual de la música y en las convicciones religiosas de sus compositores. Encaja menos con quienes buscan una biografía cronológica de Bach o una explicación técnica de sus composiciones.",
+      "texto": "Atrae a lectores que buscan una mirada espiritual sobre Bach alejada de la biografía académica o de la estampa austera del cantor de Leipzig. Loic Bonisoli construye un acercamiento íntimo al esposo, padre y creyente, apoyado en pausas musicales y estampas breves.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Loic Bonisoli examina la relación entre la fe cristiana, la creación musical y la experiencia familiar de Bach. Aborda también cuestiones como el sufrimiento, la muerte y la belleza desde una perspectiva espiritual, intercalando referencias musicales y narraciones sobre los lugares vinculados al compositor.",
-      "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de BAC reúne 160 páginas en un volumen manejable. Su extensión permite repartir la lectura en sesiones breves y detenerse en las referencias musicales que acompañan las reflexiones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación de Bach con Dios, el amor, la muerte y la vida cotidiana vertebra el volumen, trescientos años después de su llegada a Leipzig. En lugar de recorrer su catálogo como cronología exhaustiva, el texto enlaza pasajes musicales con los lugares que habitó.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Biblia contada para escepticos, la (Especial) comparte el interés por cuestiones vinculadas al cristianismo, aunque parte del texto bíblico y se dirige expresamente a lectores escépticos. Bach, el hombre de Leipzig aborda la espiritualidad cristiana a través de la experiencia personal y musical del compositor.",
+      "modulo": "que_formato_elegir",
+      "texto": "BAC edita Bach, el hombre de Leipzig en tapa blanda con 160 páginas en castellano, bajo el ISBN 9788422024576 y la etiqueta Tapa blanda · BAC. Es un volumen breve de una sola encuadernación, sin alternativa en tapa dura ni versión digital en el catálogo. La fecha de publicación registrada es 2026-11-16.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Dios está de vuelta: La búsqueda de sentido en tiempos de crisis. (Fuera de Colección), de Miquel Seguró, planteada como reflexión sobre el presente, Bach, el hombre de Leipzig ancla su meditación en la figura histórica del músico. Respecto a El poder de las ideas: Palabras de FE y sabiduria, de Jonathan Sacks, prioriza la evocación espacial y musical sobre el comentario doctrinal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326793"
+        "isbn-9788425455315",
+        "isbn-9788419426574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "26966d78dd6668c8",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

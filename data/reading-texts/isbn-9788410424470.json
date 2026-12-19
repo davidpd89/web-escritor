@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen temas de economía, ensayo y poder y política, con China en el centro del título. Con 288 páginas, no es una lectura breve ni un libro de ficción sobre el futuro.",
+      "texto": "Dan Wang pone China y la carrera por el futuro en el centro de un ensayo de 288 páginas sobre economía y política. Quien prefiera ficción o evite los temas de poder y economía encontrará poco que le retenga.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se prestan a subrayar y a leer en casa o en transporte sin un volumen rígido. En Kindle se lleva entero en el móvil o en un lector, útil si se consulta por capítulos.",
+      "texto": "288 páginas en tapa blanda se prestan a subrayar y a volver sobre capítulos concretos con el libro abierto. En Kindle, A toda máquina: China y la gran carrera por el futuro se lleva en el móvil y facilita buscar un término al momento.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global, este ensayo también trata la economía global, pero desde China. Frente a Escapar del capitalismo: Una intervención (Ensayo), Dan Wang anuncia una carrera por el futuro y no una salida del sistema.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410424647",
+        "isbn-9791399229981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b3563582eed00dd",
+  "fuente_hash": "9413e159c3ca62c0",
   "origen": "meta-web"
 }

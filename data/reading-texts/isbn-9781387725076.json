@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una lectura corta en castellano con La peineta calada, de Cirilo Villaverde, de 162 páginas. No encaja con quien necesita un manual práctico extenso o un texto en otro idioma, porque su edición es breve y en español.",
+      "texto": "La peineta calada, de Cirilo Villaverde, se publica en Lulu Press como narrativa contemporánea. La peineta del título da el objeto concreto que nombra la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda, con 162 páginas, resulta manejable para anotar; el Kindle permite llevar ese mismo texto en el móvil y ajustar tipografía.",
+      "texto": "162 páginas constan para La peineta calada en Lulu Press. Hay tapa blanda y Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide en autoría coral contemporánea frente a firma individual clásica de Villaverde. Respecto a 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero, La peineta calada no se presenta como entrega numerada de una colección.",
+      "texto": "Alborada: Novela Original, de José Quilis, se anuncia como novela original en el subtítulo. La peineta calada, de Cirilo Villaverde, no lleva ese subtítulo y nombra en cambio una peineta calada.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9788412983401"
+        "isbn-9781021259585"
       ]
     }
   ],

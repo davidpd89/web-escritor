@@ -1,41 +1,51 @@
 {
   "id": "isbn-9788409945993",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores adultos atraídos por la economía y la empresa que busquen un texto directo sobre montar un negocio. Quienes esperen un tratado académico formal, ficción literaria o un manual fiscal detallado encontrarán otro registro.",
+      "texto": "Òscar López Aguilera presenta en el subtítulo una guía sin filtros para montar un negocio. Emprender es una mierda (pero te puede hacer feliz) usa ese lenguaje directo para hablar de emprender y de felicidad posible.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Montar un negocio sin morir en el intento es la cuestión práctica que anuncia Òscar López Aguilera. Felicidad posible y filtros ausentes dan el enfoque, distinto de un manual de gestión al uso.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 232 páginas editada por Òscar López Aguilera ofrece un formato ligero para subrayar o llevar en la mochila. Al tratarse de un único soporte físico en castellano, prioriza la lectura directa en papel frente a la consulta en dispositivos.",
+      "texto": "232 páginas en tapa blanda, con Òscar López Aguilera también como editorial, contienen su guía sin filtros para montar un negocio. Emprender es una mierda (pero te puede hacer feliz) no consta en Kindle ni en audiolibro, solo en ese impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "autores",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el marco general de los negocios, pero se aleja de la aridez técnica tributaria. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, difiere en el tono directo y en la firma individual de Òscar López Aguilera.",
+      "texto": "De la idea al negocio: Los principales pasos y factores a tener en cuenta para emprender ordena pasos y factores, mientras Òscar López Aguilera subraya guía sin filtros. Decidiendo en qué emprender plantea elegir forma de vida antes que negocio, un paso previo a montar el de este título.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9786316719065",
+        "isbn-9789564242439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa567503d0e177db",
-  "origen": "gemini-web"
+  "fuente_hash": "2d20c546b399555c",
+  "origen": "meta-web"
 }

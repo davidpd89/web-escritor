@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dolor que fortalece (Best Seller | No Ficción), de Bernardo Stamateas, encaja con quien busca un libro de 208 páginas sobre cómo atravesar el dolor en clave de autoayuda. No encaja con quien espera una novela dramática, porque la edición de Penguin Bolsillo en libro de bolsillo lo incluye en Desarrollo personal.",
+      "texto": "Dolor que fortalece (Best Seller | No Ficción) relaciona el dolor con el fortalecimiento personal, tal como anuncia su título. Bernardo Stamateas desarrolla esta temática dentro de una obra de autoayuda de 208 páginas, publicada por Penguin Bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dolor que fortalece (Best Seller | No Ficción), de Bernardo Stamateas, está en Tapa blanda, Kindle y Audiolibro. La tapa blanda de 208 páginas es breve y directa; el Kindle la lleva en el móvil y el audiolibro deja escucharla en momentos de pausa.",
+      "texto": "Con 208 páginas, Dolor que fortalece (Best Seller | No Ficción) cuenta con una edición de bolsillo en tapa blanda publicada por Penguin Bolsillo. El título también aparece en Kindle y audiolibro, de modo que sus formatos abarcan papel, lectura digital y audio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Gente Tóxica, Dolor que fortalece (Best Seller | No Ficción), de Bernardo Stamateas, comparte autor y colección Best Seller | No Ficción, pero uno se centra en los otros y el otro en el dolor propio como experiencia que fortalece. Cambia el foco del exterior al interior.",
+      "texto": "Emociones tóxicas (Best Seller | Ficción) y Dolor que fortalece (Best Seller | No Ficción) comparten el interés por las experiencias emocionales y la autoría de Bernardo Stamateas. El primero identifica las emociones tóxicas como asunto central; el segundo relaciona específicamente el dolor con el fortalecimiento personal.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498727357"
+        "isbn-9788490705872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c569c7bf7d15079",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

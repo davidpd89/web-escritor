@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manos de primavera: Antología poética (No ficción ilustrados), de Federico García Lorca, Aitor Saraiba, encaja con quien quiere una antología poética ilustrada en castellano para iniciarse en Lorca. No encaja con quien busca novela o biografía extensa, porque reúne poemas seleccionados.",
+      "texto": "Manos de primavera: Antología poética (No ficción ilustrados) reúne poesía de Federico García Lorca en una propuesta ilustrada con participación de Aitor Saraiba. Su clasificación juvenil y su formato de antología permiten acercarse a una selección de poemas, en lugar de recorrer la producción completa del autor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, con 128 páginas, de Montena, protege ilustraciones y aguanta el paso por manos jóvenes. El formato compacto facilita la lectura por poemas sueltos y la consulta visual.",
+      "texto": "Montena publica Manos de primavera: Antología poética (No ficción ilustrados) en tapa dura, con 128 páginas en castellano. Esta edición ilustrada de Federico García Lorca y Aitor Saraiba se publicó en abril de 2019. El volumen pertenece a la colección No ficción ilustrados.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS), de Federico García Lorca, ambos son antologías breves de Lorca en edición ilustrada. Manos de primavera incluye coautoría de Aitor Saraiba y consta como No ficción ilustrados con 128 páginas, lo que marca selección y aparato visual propios.",
+      "texto": "Poesía completa (Obras Completas) y Manos de primavera: Antología poética (No ficción ilustrados) permiten leer poesía de Federico García Lorca, pero ofrecen recorridos diferentes. La primera se presenta como recopilación completa de su obra poética, mientras que la segunda es una antología ilustrada en la que también participa Aitor Saraiba.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388306570"
+        "isbn-9791388236099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b0a70ead88a121f4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

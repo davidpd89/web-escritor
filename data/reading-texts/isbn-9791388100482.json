@@ -4,20 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen la ciencia ficción de mechas y conocen a Yoshikazu Yasuhiko. No encaja con quien busca narrativa sin imágenes o fuera del universo Gundam.",
+      "texto": "Encaja con lectores adultos de manga y ciencia ficción que ya siguen esta serie de Yoshikazu Yasuhiko. El título lo identifica como nº 04 y añade Manga Seinen, así que no es el comienzo para quien entre ahora. No encaja con quien busque manga juvenil ligero o un tomo autoconclusivo.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda reúne 488 páginas en un solo tomo, útil para leer de tirón y conservar en estantería. El título lo identifica como el n.º 4, así que conviene tener cerca los anteriores.",
+      "texto": "La edición es en tapa blanda, con 488 páginas. Es un tomo extenso, pensado para leer en papel y conservar junto a la serie.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación directa es Gundam the Origin nº 05: 5 (Manga Seinen), de Yoshikazu Yasuhiko, porque continúa la misma serie y la misma autoría. La diferencia práctica es el orden de lectura que marca el número de cada título. Quien dude entre ambos debe elegir el que siga al último tomo leído.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388101984"
       ]
     }
   ],

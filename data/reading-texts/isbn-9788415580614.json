@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de aventuras que quieren una novela de 256 páginas ambientada en una academia secreta, como anuncia La isla Fénix (Secret Academy 1). Es para quien sigue a Isaac Palmiola y acepta empezar una serie identificada con el n.º 1 en el título. Quien busque misterio infantil muy breve, ensayo o una historia autoconclusiva corta no encaja igual.",
+      "texto": "La isla Fénix (Secret Academy 1) pertenece a la narrativa infantil de aventuras de Isaac Palmiola. El título lo identifica como el n.º 1 de Secret Academy, por lo que constituye la entrega numerada con la que se presenta esta serie. La isla Fénix aparece como referencia central de la aventura.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sirve para llevarlo en la mochila, prestarlo y leer sin pantalla; en Kindle se lee en el móvil o la tableta sin cargar las 256 páginas. El papel conviene si se va a compartir entre hermanos o en clase. El digital conviene en viajes o si ya se lee habitualmente en dispositivo.",
+      "texto": "La isla Fénix (Secret Academy 1) figura en tapa blanda y Kindle. La edición impresa de Montena tiene 256 páginas en castellano y se publicó en marzo de 2014. Kindle ofrece la alternativa electrónica de esta obra de Isaac Palmiola.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Detectives de barrio 1 - ¿Quién es el loro Culo?, también de Isaac Palmiola. Se diferencia en el planteamiento: La isla Fénix (Secret Academy 1) se sitúa en una academia, frente al barrio del otro título.",
+      "texto": "Detectives de barrio 1 - ¿Quién es el loro Culo? comparte con La isla Fénix (Secret Academy 1) la autoría de Isaac Palmiola y su orientación hacia las aventuras infantiles. Detectives de barrio 1 - ¿Quién es el loro Culo? plantea un misterio relacionado con un loro, mientras que La isla Fénix (Secret Academy 1) sitúa una isla en el centro de su propuesta. Ambos títulos se identifican con el número 1 de sus respectivas series.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791387809508"
@@ -35,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f951f1014f2b8cec",
-  "origen": "meta-web"
+  "fuente_hash": "08bd4f519bbfe798",
+  "origen": "copilot-web"
 }

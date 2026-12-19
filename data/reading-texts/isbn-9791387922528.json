@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de clásicos que quieren una obra breve de Fiódor Dostoievski, de 96 páginas, en la edición de Nórdica Libros. Es una opción para una sesión larga o para alternarla con lecturas más extensas. Quien busque una novela larga actual, lectura infantil o un libro de muchas páginas encontrará otra extensión y otro tono.",
+      "texto": "Una historia desagradable, de Fiódor Dostoievski, ocupa 96 páginas en la edición de Nórdica Libros, una narración breve para quien quiere acercarse al autor sin afrontar una novela larga. Quien busque una obra extensa, con muchos capítulos para semanas de lectura, encontrará aquí una extensión corta y cerrada en pocas sesiones.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Nórdica Libros ofrece Una historia desagradable en tapa blanda y en Kindle, con 96 páginas que en papel forman un volumen ligero para llevar, prestar o releer. En Kindle cabe en el móvil para leer fuera de casa y guardar notas sin cargar el ejemplar, mientras la tapa blanda sirve mejor si se quiere tenerlo en la estantería.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Noches blancas (Clásicos), de Fiódor Dostoievski, por la misma autoría y la brevedad de ambas propuestas. Una historia desagradable (NORDICA CLASICOS) tiene 96 páginas y se presenta en la colección que indica su título. Frente a El jugador: Edición con prólogo y notas, de Fiódor Dostoievski, aquí no se anuncia prólogo ni notas en el título.",
+      "texto": "El eterno marido (Clasicos), de Fiódor Dostoievski, comparte autor y cambia el conflicto anunciado por el título. Noches blancas (Clásicos), también de Fiódor Dostoievski, ofrece otra narración breve con un título nocturno.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410908703",
+        "isbn-9791399119725",
         "isbn-9788412804638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aae74200e5432361",
+  "fuente_hash": "f6f4d93bd992d473",
   "origen": "meta-web"
 }

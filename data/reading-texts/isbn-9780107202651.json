@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que siguen a Metzenthin Melanie y buscan una lectura de 440 páginas ambientada en el pasado. No encaja con quien busca misterio actual o cómic, porque Prueba del destino (Novela histórica) está editada como novela histórica en tapa blanda.",
+      "texto": "Prueba del destino (Novela histórica), de Metzenthin Melanie, encaja con lectores adultos de novela histórica que buscan una historia extensa y con marco de época. Sus 440 páginas piden varias sesiones y gusto por quedarse en un mismo mundo narrativo. No encaja con quien prefiera narrativa actual, libros breves o una lectura de una tarde.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,22 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda. Con 440 páginas, la edición de Ediciones Maeva permite lectura continua sin el peso de tapa dura y deja marcar páginas con facilidad.",
+      "texto": "Solo consta en tapa blanda, flexible para manejar 440 páginas sin el peso añadido de una tapa dura. Esa ventaja se paga al regalar o conservar: las esquinas y el lomo sufren antes si se presta o se lleva a diario. Para lectura en casa y por capítulos resulta práctica; para colección, menos resistente.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 1898-El padre ausente, de Alfonso De Sas, por mirar también hacia un tiempo pasado desde el título. Se diferencia porque Prueba del destino (Novela histórica), de Metzenthin Melanie, se presenta expresamente como novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387643850"
       ]
     }
   ],

@@ -1,51 +1,64 @@
 {
   "id": "isbn-9781021235541",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores interesados en el estudio bíblico y la tradición interpretativa católica. Su carácter anotado responde a una lectura religiosa de consulta, distinta de la que busca quien prefiere una introducción infantil a los textos bíblicos.",
+      "texto": "Felipe Scio De San Miguel y Phelipe Scio De San Miguel firman esta entrega que el título identifica como el n.º 2 de la traducción anotada de la Vulgata. Resulta adecuada para lectores centrados en exégesis católica y fuentes históricas de 600 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó esta edición en castellano en 2023, con 600 páginas y encuadernación en tapa blanda. El título identifica el volumen 2 de una traducción bíblica que incorpora anotaciones vinculadas a la tradición católica.",
+      "texto": "Legare Street Press editó este Volume 2 el 2023-07-18 en castellano con el ISBN 9781021235541. Mantiene 600 páginas en tapa blanda bajo la firma conjunta de Felipe Scio De San Miguel y Phelipe Scio De San Miguel.",
       "evidencias": [
         "editorial",
+        "titulo",
         "fecha_publicacion",
+        "isbn13",
         "numero_paginas",
         "formato_edicion",
         "idioma",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Anotaciones conforme a los Santos Padres y expositores católicos articulan el texto bíblico en este volumen. La editorial vincula la obra con la religión, la espiritualidad y la historia.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 600 páginas de este volumen en castellano. Por su extensión y carácter anotado, admite una lectura de consulta por sesiones, con posibilidad de señalar pasajes sobre el propio ejemplar.",
+      "texto": "Tapa blanda define la edición disponible de La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 2. Comprende 600 páginas en el catálogo de Legare Street Press.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 3 comparte el proyecto de traducción y anotación bíblica de esta obra. La diferencia entre ambos títulos reside en el volumen que identifican.",
+      "texto": "La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 3, de Felipe Scio De San Miguel conserva el mismo aparato anotado, pero modifica la extensión respecto a este volumen. Con La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 1, de Anónimo comparte el orden de la serie y varía la atribución en el catálogo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021173331"
+        "isbn-9781021173331",
+        "isbn-9781021174758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88ddd4ff11a90231",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c4d51f2e4952144e",
+  "origen": "gemini-web"
 }

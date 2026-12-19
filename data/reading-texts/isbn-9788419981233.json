@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la narrativa gráfica y en las obras que reúnen relatos. Sus 224 páginas ofrecen una extensión superior a la de un relato gráfico individual, por lo que encaja menos con quienes buscan una única historia breve o prefieren la narrativa exclusivamente en prosa.",
+      "texto": "Bianca Bagnarelli firma cómic y relatos en 224 páginas, para quien lee historias breves en viñetas. Quien busque una novela única en prosa o lectura infantil encontrará otro formato.",
       "evidencias": [
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 224 páginas de narrativa gráfica en un ejemplar físico. Permite consultar las ilustraciones directamente sobre el papel, regresar a las viñetas anteriores y conservar el volumen para futuras lecturas.",
+      "texto": "Animales domésticos, de Bianca Bagnarelli, reúne 224 páginas en tapa blanda de Salamandra, un cómic de relatos pensado para leerse en papel a tamaño completo. Ese formato permite pasar de una historia a otra, volver atrás y apreciar la página entera sin ampliar viñetas en una pantalla. Sin versión digital, no encaja con quien lea novela gráfica solo en tableta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de que te Extingas, de Takashi Ushiroyato, comparte estantería de cómic adulto en el catálogo. Animales domésticos, de Bianca Bagnarelli, se presenta además como relatos, rasgo que lo separa de un título único de autoría distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388487354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe999f225b40af00",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8bdbf71557e7f1e0",
+  "origen": "meta-web"
 }

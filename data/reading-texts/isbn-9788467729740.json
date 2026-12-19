@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que busca fantasía en una edición breve de Susaeta - Blancanieves, con Adaptación de Olga M Yuste. Sus 48 páginas dejan fuera a quien busque una novela larga o una lectura para adultos.",
+      "texto": "Susaeta - Blancanieves es una adaptación infantil de un cuento clásico de fantasía. Adaptación de Olga M Yuste presenta esta versión de Blancanieves en un volumen de 48 páginas, dentro de una propuesta destinada al público infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es tapa dura, un formato físico para conservar y regalar. Con 48 páginas resulta manejable para leer en casa y volver a abrirlo sin cargar con un volumen extenso.",
+      "texto": "Susaeta - Blancanieves figura en tapa dura, tapa blanda y audiolibro. La edición impresa descrita por Susaeta Ediciones tiene 48 páginas en tapa dura y está publicada en castellano. La tapa blanda ofrece otra encuadernación, mientras que el audiolibro permite acceder a la adaptación mediante audio.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La Bella y la Bestia porque ambos títulos comparten Adaptación de Olga M Yuste. La diferencia visible está en el cuento elegido, Blancanieves frente a La Bella y la Bestia, dentro de una propuesta infantil de fantasía.",
+      "texto": "La Bella y la Bestia comparte con Susaeta - Blancanieves su carácter de adaptación de un cuento de fantasía y la firma de Adaptación de Olga M Yuste. La diferencia está en la historia identificada por cada título: La Bella y la Bestia se centra en sus personajes titulares, mientras que Susaeta - Blancanieves presenta el cuento de Blancanieves.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788467729733"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d05e8ded3b4298f1",
-  "origen": "meta-web"
+  "fuente_hash": "9d98d2eb81dfcca0",
+  "origen": "copilot-web"
 }

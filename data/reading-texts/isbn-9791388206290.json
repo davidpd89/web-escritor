@@ -4,15 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las historias de misterio que incorporan elementos de ciencia ficción. La combinación de ambos géneros lo distancia de las novelas de intriga estrictamente realistas y de las lecturas centradas exclusivamente en la especulación científica.",
+      "texto": "Encaja con quien lee misterio y quiere una novela breve de 174 páginas de Enrique Roberto Urrutia. Baile de máscaras también se acerca a la narrativa contemporánea y a la ciencia ficción, así que no es solo intriga clásica. No encaja con quien prefiera narrativa sin misterio o una novela extensa de desarrollo lento.",
       "evidencias": [
         "categorias",
+        "numero_paginas",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Avant Editorial contiene 174 páginas en castellano. Su extensión permite abordar la narración en pocas sesiones y llevar el ejemplar durante los desplazamientos sin cargar con un volumen demasiado grueso.",
+      "texto": "Avant Editorial lo edita en tapa blanda, con 174 páginas en castellano. Su extensión reducida hace que el volumen sea fácil de transportar y de terminar en pocos días. En papel encaja con lectura en trayectos, donde una tapa dura aportaría peso sin ventaja clara.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
@@ -23,6 +26,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec9b724d4755d29a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bbd5979140290b9e",
+  "origen": "meta-web"
 }

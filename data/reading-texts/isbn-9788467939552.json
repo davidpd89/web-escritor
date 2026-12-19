@@ -1,44 +1,46 @@
 {
   "id": "isbn-9788467939552",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una introducción a Japón desde la mirada geek en tapa blanda. No encaja con quien busca una guía de rutas detalladas con mapas de ciudad, porque Un Geek en Japón (Edición De bolsillo) (LIBROS TECNICOS) de Héctor García (Kirai) se incluye en viajes y ocio y tiempo libre con enfoque cultural.",
+      "texto": "Un Geek en Japón (Edición De bolsillo) (LIBROS TECNICOS) se centra en Japón desde una perspectiva relacionada con los viajes y el ocio. Héctor García (Kirai) firma esta obra, cuyo título incorpora la cultura geek como elemento distintivo de su aproximación al país.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Un Geek en Japón (Edición De bolsillo) (LIBROS TECNICOS) con 344 páginas es ligero para llevar y leer por capítulos. Es el formato que aparece, editado por Norma Editorial en castellano.",
+      "texto": "Un Geek en Japón (Edición De bolsillo) (LIBROS TECNICOS) se presenta en tapa blanda, con 344 páginas en castellano. Norma Editorial publicó esta edición de bolsillo de Héctor García (Kirai) en septiembre de 2019. El volumen pertenece a la línea LIBROS TECNICOS.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
-        "idioma"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ikigai del dinero: Los secretos para crear riqueza con propósito (Best Seller | No Ficción) comparte autor, Héctor García (Kirai), pero trata dinero con propósito, no cultura japonesa cotidiana. El método Ikigai (edición especial limitada Verano): Despierta tu verdadera pasión y cumple tus propósitos vitales (Campaña | Ahora por menos) también es de Héctor García (Kirai), centrado en ikigai.",
+      "texto": "En el Japón sagrado: Un año de viaje entre templos, santuarios, mitos, espíritus y otras criaturas mágicas (La muchacha de dos cabezas) comparte con Un Geek en Japón (Edición De bolsillo) (LIBROS TECNICOS) su interés por Japón como destino y entorno cultural. Michiko Barbieri centra su obra en templos, santuarios y tradiciones espirituales, mientras que Héctor García (Kirai) presenta una aproximación vinculada a la cultura geek.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466392747",
-        "isbn-9788466392228"
+        "isbn-9791387597122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1370650a98521ebd",
-  "origen": "meta-web"
+  "fuente_hash": "c0dd4bb0d40da3f4",
+  "origen": "copilot-web"
 }

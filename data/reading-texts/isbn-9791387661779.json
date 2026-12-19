@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan cómic y novela gráfica en formato breve, con 60 páginas de Rocío Conches, Manuel Chamarro y Rafael Jiménez. No encaja con quien busca una lectura extensa, porque Lazarillo de tormes (Cómic) consta de 60 páginas.",
+      "texto": "60 páginas en cómic, con humor y público juvenil, presentan Lazarillo de tormes en viñetas. Quien prefiera una novela larga solo en texto o una lectura sin dibujo no encajará con este formato breve.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege las páginas ilustradas de sus 60 páginas. Conviene para leerlo en casa y conservarlo, más que para llevarlo doblado en el bolsillo.",
+      "texto": "Solo 60 páginas en tapa dura de Serendipia Editorial protegen un cómic juvenil que se hojeará deprisa y más de una vez. La cubierta rígida ayuda si circula entre lectores jóvenes o va y viene en la mochila. Es el único formato disponible, sin versión para leer las viñetas en pantalla.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La roldana, de Rafael Jiménez, Angel Espinosa, que retrata a una escultora de cámara, Lazarillo de tormes (Cómic), de Rocío Conches, Manuel Chamarro y Rafael Jiménez, adapta un clásico en 60 páginas. Frente a Operación París: La historia jamás contada de Hipercor, el atentado que conmocionó a España (NO FICCIÓN NARRATIVA), de Rafael Jiménez, comparte autoría, pero con un tema histórico reciente y otro formato narrativo.",
+      "texto": "La roldana comparte a Rafael Jiménez entre sus autores y también mira a una figura del pasado. La diferencia está en la protagonista que nombra cada título y en el tono de humor asociado a este cómic.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399295269",
-        "isbn-9788411005814"
+        "isbn-9791399295269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac9beb1856865812",
+  "fuente_hash": "d63a442bafd74cc5",
   "origen": "meta-web"
 }

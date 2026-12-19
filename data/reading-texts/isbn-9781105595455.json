@@ -4,38 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poesía breve en castellano en formato muy corto. Trama Tensa, de Horacio Centanino, con 52 páginas, encaja con lectores que prefieren poemarios concisos. No encaja con quien quiere novela o un estudio largo.",
+      "texto": "Horacio Centanino firma Trama Tensa, un libro de poesía de 52 páginas. Quien busca un poemario breve en castellano encuentra aquí esa medida, sin estructura de novela ni de ensayo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trama Tensa, de Horacio Centanino, solo en Tapa blanda, edición de Lulu Press, Inc. en castellano con 52 páginas. La tapa blanda mantiene el tomo ligero y fácil de hojear. Con 52 páginas, ocupa poco en estantería y se revisa en una sentada.",
+      "texto": "52 páginas en tapa blanda componen la edición de Lulu Press, Inc. Trama Tensa no aparece recogido en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, ambos son poemarios en castellano en tapa blanda, con distinta autoría. Frente a (B)andadas, de David Rejas Plazas, coincide en género poesía y brevedad, diferenciándose por voz autoral. Sirve para contrastar estilos poéticos cortos.",
+      "texto": "Cancionero Boricua, de Osvaldo Torres Santiago, se acerca a Trama Tensa por el terreno poético sugerido en ambos títulos. Frente a ese cancionero, el libro de Horacio Centanino se presenta con un título centrado en una trama tensa.",
       "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781716131264",
-        "isbn-9791388532122"
+        "isbn-9781105626098"
       ]
     }
   ],

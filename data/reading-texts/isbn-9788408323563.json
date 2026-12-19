@@ -4,50 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y novela juvenil que siguen historias en formato de bolsillo. No encaja con quien busca ensayo o narrativa sin foco amoroso, porque la editorial la sitúa en romance y juvenil.",
+      "texto": "Con 576 páginas en formato de bolsillo, Acelerando en rojo: Edición limitada a precio especial (Colección Especial) responde a quienes buscan romance juvenil de extensión amplia. La propuesta de Iryna Zubkova. ir_zu se apoya en la etiqueta de edición limitada dentro de Booket.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es libro de bolsillo de Booket y se presenta como Edición limitada a precio especial (Colección Especial). Consta de 576 páginas y su publicación editorial es 2026-07-01.",
+      "texto": "Booket publica esta entrega el 2026-07-01 como libro de bolsillo en castellano, identificándola como edición limitada a precio especial dentro de Colección Especial. Consta de 576 páginas y figura con el ISBN 9788408323563.",
       "evidencias": [
-        "edicion",
-        "formato_edicion",
         "editorial",
-        "numero_paginas",
         "fecha_publicacion",
-        "titulo"
+        "edicion",
+        "idioma",
+        "titulo",
+        "numero_paginas",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 576 páginas en formato bolsillo resultan manejables para llevar y releer. Es el único formato listado para este título, pensado para lectura continuada fuera de casa.",
+      "texto": "Tapa blanda es el único formato disponible para Acelerando en rojo: Edición limitada a precio especial (Colección Especial), en su presentación de libro de bolsillo de Booket. Sus 576 páginas concentran la tirada en una encuadernación flexible.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con 10 citas a ciegas (Ficción) comparte el público juvenil y el eje romántico, aunque Acelerando en rojo mantiene su propio universo narrativo. Frente a 24 historias para enamorarte en navidad: Relatos navideños, que agrupa relatos, este título de Iryna Zubkova ir_zu se desarrolla como novela larga en formato bolsillo.",
+      "texto": "Respecto a Aquello que dejamos atrás: Edición limitada a precio especial (Colección Especial), de María Vaquero, comparte el sello de Colección Especial y el precio promocional, pero cambia la firma y el recorrido propio de Iryna Zubkova. ir_zu. Frente a Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial), de Nerea Llanes, no arrastra la numeración de serie que sí lleva ese título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9788409929177"
+        "isbn-9788408326984",
+        "isbn-9788408325635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5014f893508a4d4e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

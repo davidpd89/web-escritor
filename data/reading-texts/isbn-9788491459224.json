@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del humor en formato cómic y de las historias con perros. La editorial lo incluye en cómic y novela gráfica, infantil, así que no encaja con quien busque una novela de texto corrido.",
+      "texto": "Rayo, leche y loquillo: Problemas caninos, de Paige Braddock, es cómic infantil con humor y 104 páginas. Sirve para quien ya lee historietas largas y sigue una pandilla canina, no para quien busque un álbum de pocas páginas para leer en minutos. Su extensión lo acerca más a una novela gráfica infantil que a un cuento ilustrado breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Picarona, en castellano, de Rayo, leche y loquillo: Problemas caninos (Picarona), de Paige Braddock. Sus 104 páginas y la cubierta rígida aguantan bien la relectura, el préstamo entre hermanos y el uso en la mochila. Como no hay Kindle ni audiolibro, quien quiera leer en pantalla o escuchar tendrá que elegir otro título.",
+      "texto": "104 páginas de cómic en tapa dura de Picarona aguantan relecturas infantiles y transporte en mochila mejor que una cubierta flexible. Paige Braddock se ofrece solo en ese formato, así que no hay opción de lectura en pantalla. Para regalo, la tapa dura también protege las esquinas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "categorias",
         "formatos_disponibles",
-        "formato_edicion",
-        "categorias"
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición), de Anouk Ricard, también es cómic de pandilla. Rayo, leche y loquillo: Problemas caninos se distingue por sus protagonistas caninos, según el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388154355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3a7e10ef5acdc27",
+  "fuente_hash": "2b544600848bcffa",
   "origen": "meta-web"
 }

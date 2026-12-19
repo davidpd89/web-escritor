@@ -1,45 +1,45 @@
 {
   "id": "isbn-9789874662606",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien inicia la lectura de La alquimia de la felicidad de Abu Hamid Muhammad Al-Gazzali. No encaja con quien busca un ensayo corto aislado, porque el título lo identifica como tomo 1 y consta de 412 páginas.",
+      "texto": "La alquimia de la felicidad -tomo 1 se identifica como el primer tomo de la obra de Abu Hamid Muhammad Al-Gazzali. Su temática pertenece a la religión y la espiritualidad, por lo que se dirige a lectores adultos interesados en abordar la felicidad desde ese ámbito.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda en Editorial Yerrahi, con 412 páginas en castellano. Como tomo 1 de La alquimia de la felicidad, inaugura la serie y permite decidir si continuar con los siguientes. El formato blando facilita llevarlo y subrayar sin miedo a estropear una edición de lujo.",
+      "texto": "Las 412 páginas de La alquimia de la felicidad -tomo 1 están reunidas en una edición de tapa blanda. Editorial Yerrahi publica este primer tomo en castellano, con ISBN 9789874662606.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
         "idioma",
-        "titulo"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con La alquimia de la felicidad - tomo 2, del mismo Abu Hamid Muhammad Al-Gazzali, comparte colección y autor, pero este es el tomo 1. Frente a El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din, mantiene autor y materia de religión y espiritualidad, cambiando de serie a una traducción del Ihya.",
+      "texto": "La alquimia de la felicidad - tomo 2 pertenece a la misma obra de Abu Hamid Muhammad Al-Gazzali y mantiene la referencia a la felicidad. La diferencia es el tomo identificado en cada título: La alquimia de la felicidad -tomo 1 señala el primero, mientras que La alquimia de la felicidad - tomo 2 señala el segundo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786316772145",
         "isbn-9789874662613",
-        "isbn-9789874662620"
+        "isbn-9789874662620",
+        "isbn-9789874662637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73f2b154bc806b63",
-  "origen": "meta-web"
+  "fuente_hash": "75e57c6f8573e9cc",
+  "origen": "copilot-web"
 }

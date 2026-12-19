@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788478086535",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la obra de Alice Bailey y busca un título distinto de sus tratados sobre rayos. No encaja con quien busca filosofía académica general, porque se sitúa en religión y espiritualidad.",
+      "texto": "De belen al calvario (2009), de Alice Bailey, toma como referencia en su título un recorrido asociado a la tradición cristiana. Su clasificación en religión y espiritualidad lo sitúa entre las lecturas para adultos interesados en esta temática dentro de la obra de Alice Bailey.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Sirio es en tapa blanda y en castellano, adecuada para leer con calma y marcar pasajes. Con 432 páginas, resulta más propio del escritorio o la mesilla que de llevarlo encima cada día. La cubierta flexible aligera el conjunto, aunque conviene no forzarlo al abrirlo del todo.",
+      "texto": "Las 432 páginas de De belen al calvario (2009) corresponden a una edición en tapa blanda de Editorial Sirio. El volumen está publicado en castellano y lleva como fecha editorial 2009-05-06, coincidente en el año con el que figura en el título.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Espejismo (Glamour) (Escuela arcana), también de Alice Bailey, por la misma autoría y línea espiritual. Se diferencia de Iniciación humana y solar (Escuela arcana) en el asunto anunciado por cada título.",
+      "texto": "Tratado sobre 7 rayos 4 -curacion esoterica- (2006) y De belen al calvario (2009) pertenecen a la producción de Alice Bailey sobre espiritualidad. El primero identifica la curación esotérica como asunto central y lleva el número 4 en el título; el segundo remite a un recorrido de significado religioso. La diferencia está en el tema declarado por cada obra.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788494673443",
-        "isbn-9788412776508"
+        "isbn-9788478084784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5017dad0bb3ef0b",
-  "origen": "meta-web"
+  "fuente_hash": "a9def7bc36efbfef",
+  "origen": "copilot-web"
 }

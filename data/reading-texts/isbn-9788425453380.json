@@ -1,41 +1,48 @@
 {
   "id": "isbn-9788425453380",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en Boris Cyrulnik una reflexión sobre el amor desde la psicología, publicada como PSICOLOGIA. No es novela ni manual de arte, sino ensayo breve de no ficción.",
+      "texto": "El amor que nos cura (PSICOLOGIA) coloca el amor como eje en la obra de Boris Cyrulnik, clasificada en psicología. Quien siga al autor de Psicoterapia de Dios encontrará aquí un título centrado en el vínculo afectivo, en 224 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda con 224 páginas, formato que permite lectura seguida y subrayado. La edición de Herder Editorial de 2025 se ajusta a la consulta tranquila.",
+      "texto": "224 páginas reúne El amor que nos cura (PSICOLOGIA), de Boris Cyrulnik, publicado por Herder Editorial el 2025-10-23. Va en tapa blanda y castellano, sin otro formato entre los disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autor con El Amor Que Nos Cura, de hecho es la misma obra con distinta presentación editorial. Frente a De cuerpo y alma: Neuronas y afectos: la conquista del bienestar, mantiene el vínculo afectivo pero con menos énfasis en la división cuerpo y alma.",
+      "texto": "Psicoterapia de Dios: La fe como resiliencia (fuera de colección) comparte autor, pero sustituye el amor por la fe. Morirse de vergüenza: El miedo a la mirada del otro (Best Seller | No Ficción) se centra en la vergüenza y la mirada ajena.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788425454639",
-        "isbn-9788497840859"
+        "isbn-9788425455056",
+        "isbn-9788499898704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4b5a37eee9dd334",
+  "fuente_hash": "6aa97eb6d0250d7b",
   "origen": "meta-web"
 }

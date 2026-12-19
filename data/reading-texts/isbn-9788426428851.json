@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y humor que quieran 168 páginas de Quino en torno a Mafalda. Quien busque una novela en prosa o una historia larga continuada encontrará un formato distinto.",
+      "texto": "Mafalda protagoniza La vida según Mafalda, de Quino, en un volumen de 168 páginas. Su extensión supera la de los tomos temáticos breves de La pequeña filosofía de Mafalda.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita hojear y llevar un volumen de 168 páginas sin rigidez. Es práctica para lectura por ratos y para dejarlo a mano en casa.",
+      "texto": "La vida según Mafalda se identifica como Tapa blanda · Lumen, con 168 páginas y fecha 2024-09-26. No hay Kindle ni audiolibro entre los formatos disponibles, solo ese impreso en castellano. Su referencia es 9788426428851.",
       "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Un aire de familia (La pequeña filosofía de Mafalda), de Quino, por compartir autor y personaje en el título. Lo mejor de Felipe (Los amigos de Mafalda), de Quino, desplaza el foco hacia Felipe según su nombre.",
+      "texto": "Un aire de familia (La pequeña filosofía de Mafalda) es un tomo temático de Quino, más acotado por su título. La vida según Mafalda, con 168 páginas, plantea un recorrido más amplio por Mafalda.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788426432995",
-        "isbn-9788426433824"
+        "isbn-9788426432995"
       ]
     }
   ],

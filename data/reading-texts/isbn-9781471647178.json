@@ -1,44 +1,47 @@
 {
   "id": "isbn-9781471647178",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere repasar los puntos de debate en cirugía coronaria. Controversias en cirugia coronaria, de Eladio Sánchez Domínguez, figura en manuales y formación, así que no encaja si se busca novela o guía de paciente.",
+      "texto": "Controversias en cirugia coronaria, de Eladio Sánchez Domínguez, se centra en cuestiones debatidas de la cirugía coronaria. Su enfoque temático corresponde a la formación especializada en el ámbito quirúrgico. Las 56 páginas de la edición de Lulu.com delimitan un volumen dedicado a esa materia concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Controversias en cirugia coronaria, de Eladio Sánchez Domínguez, está en Tapa blanda de Lulu.com, en castellano y con 56 páginas. Folleto técnico que se lee en una hora y se guarda junto a otros títulos del autor; al ser de 56 páginas, cabe en bata y sirve para repaso rápido antes de sesión.",
+      "texto": "Controversias en cirugia coronaria se presenta en una edición de tapa blanda de 56 páginas. Lulu.com publicó este volumen de Eladio Sánchez Domínguez el 27 de marzo de 2012, en castellano. La extensión corresponde a esta edición impresa sobre cirugía coronaria.",
       "evidencias": [
         "titulo",
         "autores",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Controversias en cirugia valvular, ambos son de Eladio Sánchez Domínguez y de la misma serie de controversias, pero este trata coronaria y aquel valvular. Comparado con Afectación cerebral en cirugía cardiaca, comparten autor, aunque uno es debate quirúrgico y el otro afectación neurológica.",
+      "texto": "Controversias en cirugia coronaria se relaciona directamente con Controversias en cirugia valvular, también de Eladio Sánchez Domínguez. Los dos títulos plantean controversias quirúrgicas, pero uno se ocupa de la cirugía coronaria y el otro de la valvular. Intervencionismo percutáneo y cirugía coronaria en mujeres, del mismo autor, acota además el estudio coronario a una población concreta.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781471084546",
-        "isbn-9781471647192"
+        "isbn-9781471647192",
+        "isbn-9781471058585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a438e47533904c77",
-  "origen": "meta-web"
+  "fuente_hash": "d9d230bc455f43b7",
+  "origen": "copilot-web"
 }

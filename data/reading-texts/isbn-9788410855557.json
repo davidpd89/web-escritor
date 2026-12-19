@@ -1,33 +1,35 @@
 {
   "id": "isbn-9788410855557",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con juristas y profesionales del seguro que trabajan con riesgo, interés y siniestro y necesitan un tratado de fondo. Sus 1960 páginas lo hacen obra de consulta para ir por temas. No encaja con quien busque una introducción breve ni una lectura de divulgación.",
+      "texto": "Riesgo, interés y siniestro son los tres conceptos que Abel B. Veiga Copo reúne en este Gran tratado. Quien trabaja el derecho de seguros desde esos conceptos tiene aquí su delimitación exacta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en edición de Civitas. Sus 1960 páginas piden un ejemplar resistente para consulta repetida en despacho o biblioteca. Conviene elegirlo si se quiere el tratado completo en papel para trabajar con él a largo plazo.",
+      "texto": "1960 páginas en tapa dura componen Riesgo, interés y siniestro (Gran tratado), de Abel B. Veiga Copo. Civitas lo sitúa el 2026-02-28, en castellano. No consta Kindle, así que el Gran tratado se presenta solo en ese volumen en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y materia con Contrato de seguro: concepto, caracteres y elemento subjetivo (Gran tratado), de Abel B. Veiga Copo, pero este libro se centra en riesgo, interés y siniestro. El afín aborda el concepto y los caracteres del contrato de seguro, un plano más general. Quien estudie el siniestro encontrará aquí el desarrollo específico.",
+      "texto": "Contrato de seguro: concepto, caracteres y elemento subjetivo (Gran tratado) comparte la etiqueta Gran tratado y el terreno del seguro. Riesgo, interés y siniestro (Gran tratado) se diferencia por los tres conceptos que enumera su título.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410856776"
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "728b1e0370002b17",
+  "fuente_hash": "c5d79ee64b718254",
   "origen": "meta-web"
 }

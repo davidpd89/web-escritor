@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras de Tea Stilton y de las historias de amistad en grupo. No encaja con quien busque una novela larga o una lectura para adultos, porque este volumen tiene 128 páginas y pertenece a la colección Vida en Ratford.",
+      "texto": "Encaja con lectores infantiles interesados en las aventuras y las historias relacionadas con la amistad. Sus 128 páginas permiten abordar una lectura relativamente breve, frente a las novelas de aventuras más extensas que buscan lectores acostumbrados a libros de mayor volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas resultan fáciles de llevar al colegio, a una excursión o de viaje. En Kindle se lee entero en el móvil o en el lector sin cargar con el libro físico.",
+      "texto": "Con 128 páginas, la edición en tapa blanda es un volumen ligero para llevar al colegio o leer en casa. Kindle ofrece la posibilidad de modificar el tamaño de letra y transportar el libro junto con otras lecturas digitales.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -22,20 +22,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y serie con El ladrón de la isla azul: Tea Stilton 50, así que quien siga a Tea Stilton encontrará el mismo grupo y el mismo tipo de aventura. Frente a El verano de los sueños: 57 (Tea Stilton), este volumen se sitúa en otro número de la colección, el 53, y propone otra aventura dentro de Vida en Ratford.",
+      "texto": "Comparte autora y público infantil con El secreto de los unicornios: Especial Unicornios 2 (Tea Stilton). Esta otra aventura gira alrededor de una amenaza contra animales fantásticos, mientras que La carrera de la amistad: Vida en Ratford 53 (Tea Stilton) sitúa la amistad en el centro de su título.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408275930",
-        "isbn-9788408317913"
+        "isbn-9788408323969"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5781e2822dc3aca3",
-  "origen": "meta-web"
+  "fuente_hash": "ee3f5597ce25e937",
+  "origen": "chatgpt-web"
 }

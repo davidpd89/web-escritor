@@ -1,45 +1,43 @@
 {
   "id": "isbn-9788498161243",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien quiere leer Constitución de México: 25 (Leyes), de Varios autores, sin intermediarios. Conecta con lectores centrados en derecho y en historia constitucional mexicana; no encaja con quien busque relato novelado o divulgación general.",
+      "texto": "Constitución de México: 25 (Leyes) ofrece el texto constitucional mexicano dentro de la colección Leyes de Linkgua Ediciones. Sus 124 páginas lo sitúan como un volumen de consulta breve, fechado el 2005-01-01. Quien compara constituciones por país tiene aquí la pieza numerada como 25.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Constitución de México: 25 (Leyes), de Varios autores, aparece solo en Tapa blanda, de Linkgua Ediciones. Sus 124 páginas en tapa blanda pesan poco y facilitan el transporte diario y el subrayado con rotulador. Para quien necesita el texto completo a mano en clase o despacho, evita pantalla y batería.",
+      "texto": "124 páginas en tapa blanda forman Constitución de México: 25 (Leyes) en Linkgua Ediciones. La edición en castellano es de 2005-01-01 y se mantiene dentro de Leyes. Sin tapa dura ni Kindle disponibles, solo cabe elegir ese impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Constitución cubana de 2019: 166 (Leyes), ambos son textos de Varios autores editados por Linkgua Ediciones en la colección Leyes, con distinto país y fecha. Frente a Constituciones fundacionales del Perú: 49 (Leyes), comparte el carácter de norma fundamental histórica, cambiando el foco de México a Perú.",
+      "texto": "Constitución cubana de 2019: 166 (Leyes) comparte colección y tipo de texto, con 2019 como referencia en el título. Constitución de México: 25 (Leyes) ocupa otro número de Leyes y nombra otro país en su título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788498161427",
         "isbn-9788498166668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc9e4bc36ffbe26a",
+  "fuente_hash": "e834db2b92417eb4",
   "origen": "meta-web"
 }

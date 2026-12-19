@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la Historia de la sanidad militar de Euzkadi entre octubre de 1936 y agosto de 1937 a través de José Luis Arenillas Ojinaga. No encaja con quien busca ficción bélica o un manual sanitario de uso práctico.",
+      "texto": "Encaja con quien busca historia centrada en la sanidad militar de Euzkadi entre octubre de 1936 y agosto de 1937, seguida a través de José Luis Arenillas Ojinaga. Con 426 páginas, pide interés por ese periodo y ese ámbito concreto; no encaja con quien busque una visión general sin ese foco personal y sanitario.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda entre los formatos disponibles. Con 426 páginas en tapa blanda, es manejable para lectura seguida y para anotar. Al ser la única opción recogida, la elección queda resuelta por disponibilidad.",
+      "texto": "Solo consta en tapa blanda, así que la elección es esa edición en papel de 426 páginas. Es el formato a valorar si se quiere consultar y subrayar en papel; no hay alternativa en Kindle para llevarla en el móvil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525), también centrado en un perfil y una actividad concretos. La diferencia está en el objeto: aquí es la sanidad militar de Euzkadi en 1936 y 1937, allí la actividad diplomática de embajadores entre 1350 y 1525.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc96d1f81fd45c4d",
+  "fuente_hash": "2dc747856b86614d",
   "origen": "meta-web"
 }

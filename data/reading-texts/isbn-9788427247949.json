@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El año que me comí la Gran Manzana (Ficción crossover), de Ceci Wallace, encaja con lectores juveniles que buscan romance y narrativa contemporánea en 352 páginas. No encaja con quien busca un ensayo o una lectura para adultos, porque la editorial lo incluye en romance y novela juvenil.",
+      "texto": "El año que me comí la Gran Manzana (Ficción crossover) encaja con lectores jóvenes que disfrutan de las historias románticas contemporáneas. Se orienta menos hacia quienes buscan aventuras fantásticas o novelas centradas exclusivamente en la investigación criminal.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El año que me comí la Gran Manzana (Ficción crossover), de Ceci Wallace, sale en tapa blanda de Molino y en Kindle. La tapa blanda, con 352 páginas, sirve para la lectura seguida en casa y para regalar la edición en castellano. El Kindle guarda el mismo texto en el móvil y lo deja a mano en viajes o en trayectos.",
+      "texto": "Con 352 páginas, la edición en tapa blanda ofrece una lectura en papel que puede repartirse entre varias sesiones. Kindle permite llevar la obra completa en un dispositivo electrónico y adaptar el tamaño de letra a las preferencias del lector.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El año que me comí la Gran Manzana (Ficción crossover) puede compararse con Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano) por su orientación romántica. El título de Ceci Wallace alude a un año, mientras que el de Tatiana C.R. sitúa el amor en un contexto estival e incluye una numeración.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409928682"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "634131a232f90266",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -1,43 +1,44 @@
 {
   "id": "isbn-9788410853621",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca derecho sobre seguros de responsabilidad Civil en un estudio y comentario de 1600 páginas. No encaja con quien busque una introducción breve o lectura general, por esa extensión.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Seguros de responsabilidad Civil (Estudios y Comentario), de Abel B. Veiga Copo, consta en tapa dura y en Kindle, con 1600 páginas en la edición de Civitas. La tapa dura deja la obra de derecho como tomo de despacho para consultar y citar; el Kindle hace transportables esas 1600 páginas y permite buscar un término sin hojear. Para estudiar a diario fuera del despacho, la diferencia práctica está en el peso y en la búsqueda interna.",
+      "texto": "Seguros de responsabilidad Civil centra el estudio de Abel B. Veiga Copo dentro de Estudios y Comentario. Quien busca ese tipo concreto de seguro en derecho encuentra el tema nombrado sin rodeos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Riesgo, interés y siniestro (Gran tratado), de Abel B. Veiga Copo, por compartir autoría y materia de seguros. Se diferencia en que este título se centra en los seguros de responsabilidad Civil.",
+      "modulo": "que_formato_elegir",
+      "texto": "1600 páginas hacen que tapa dura o Kindle sea la decisión central en Seguros de responsabilidad Civil (Estudios y Comentario), de Abel B. Veiga Copo. Civitas lo fecha el 2025-10-28, en castellano. El papel es tapa dura; la alternativa digital es Kindle.",
       "evidencias": [
-        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marco jurídico de la actividad empresarial (Tratados y Manuales de Derecho) abarca la actividad empresarial en general. Seguros de responsabilidad Civil (Estudios y Comentario) estrecha el foco a un seguro concreto, aunque ambos llevan la firma de Abel B. Veiga Copo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410855557"
+        "isbn-9788413460055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39519be0983b1a92",
+  "fuente_hash": "f2d365097ae43daf",
   "origen": "meta-web"
 }

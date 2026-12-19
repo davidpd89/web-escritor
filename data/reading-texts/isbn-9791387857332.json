@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en publicaciones históricas de extensión reducida. Sus 48 páginas permiten una lectura breve, frente a quienes buscan estudios históricos de varios cientos de páginas.",
+      "texto": "La sierra en llamas es el título histórico de Varios autores en Galland Books Editorial, con solo 48 páginas en castellano. Esa brevedad lo diferencia de monografías extensas de historia y lo acerca a un volumen corto y concentrado.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Galland Books Editorial consta de 48 páginas en castellano, una extensión que permite completar la lectura en pocas sesiones. El formato resulta manejable para transportarlo junto con otros volúmenes de historia o consultarlo mientras se leen publicaciones relacionadas. El ejemplar físico también permite marcar pasajes y conservar referencias para consultas posteriores.",
+      "texto": "48 páginas en tapa blanda componen La sierra en llamas en Galland Books Editorial, en castellano y con fecha 2027-01-20. Esa tapa blanda es el único formato disponible, sin tapa dura ni edición digital.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la temática histórica y la autoría colectiva con 100 fotografías que remueven la conciencia. Este último título aborda la historia contemporánea mediante una selección fotográfica, mientras que La sierra en llamas constituye una publicación histórica de 48 páginas.",
+      "texto": "Daneses en la waffen SS identifica un colectivo concreto en su título y comparte Galland Books Editorial en el catálogo. La sierra en llamas, con 48 páginas, se presenta en cambio con una imagen de sierra ardiendo sin nombrar protagonistas en la portada.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791387857325"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "53d86da2bf08b408",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

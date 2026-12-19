@@ -1,53 +1,49 @@
 {
   "id": "isbn-9791399011043",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Arte y diseño interesados en proyectos expositivos y en autoras como Elena Aitzkoa, Sahatsa Jauregi o Mar Reykjavik. No encaja con quien busca novela o guía práctica extensa, porque es un volumen de 125 páginas editado por Fundación Botín.",
+      "texto": "Elena Aitzkoa, Sahatsa Jauregi, Mar Reykjavik, Naomi Rincón-Gallardo, Inmaculada Salinas y Lorenzo Sandoval dan nombre a Itinerarios XXXI. Bárbara Rodríguez Muñoz y Laura Vallés Vílchez figuran también entre las autoras y autores del volumen.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Itinerarios XXXI: Elena Aitzkoa, Sahatsa Jauregi, Mar Reykjavik, Naomi Rincón-Gallardo, Inmaculada Salinas, Lorenzo Sandoval propone una lectura de arte contemporáneo ligada a una muestra colectiva. La obra presenta a seis artistas y se firma por Bárbara Rodríguez Muñoz y Laura Vallés Vílchez junto a los propios creadores.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda · Fundación Botín, las 125 páginas de Itinerarios XXXI funcionan como catálogo de mano para sala y archivo. El formato ligero permite llevarlo a la exposición y repasar las seis propuestas de Elena Aitzkoa, Sahatsa Jauregi, Mar Reykjavik, Naomi Rincón-Gallardo, Inmaculada Salinas y Lorenzo Sandoval sin ocupar sitio.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Elena Aitzkoa, Sahatsa Jauregi, Mar Reykjavik, Naomi Rincón-Gallardo, Inmaculada Salinas y Lorenzo Sandoval encabezan Itinerarios XXXI. Bárbara Rodríguez Muñoz y Laura Vallés Vílchez completan la autoría de un volumen de arte y diseño de Fundación Botín. Las 125 páginas se reparten en torno a esos seis nombres del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "125 páginas en tapa blanda forman la edición de Fundación Botín. Es el único formato disponible, sin Kindle ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, que recorre anécdotas de diseño, este Itinerarios XXXI se centra en seis prácticas artísticas concretas de Fundación Botín. 100 fotografías que remueven la conciencia, de Varios autores, comparte el interés visual, pero aquí la autoría es múltiple y vinculada a Elena Aitzkoa, Sahatsa Jauregi y demás artistas del título.",
+      "texto": "Kbr. Flama 2026 (Sin coleccion), de Sara Bravo, Elena Bulet i Llopis, Luca Gaetano Pira y Meghan Mathews, también reúne varios nombres en un volumen. Itinerarios XXXI se centra en Elena Aitzkoa, Sahatsa Jauregi, Mar Reykjavik, Naomi Rincón-Gallardo, Inmaculada Salinas y Lorenzo Sandoval.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9788498449419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c9fd66810b97b6e",
+  "fuente_hash": "8a5fc76700a30996",
   "origen": "meta-web"
 }

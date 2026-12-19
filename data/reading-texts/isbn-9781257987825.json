@@ -1,45 +1,49 @@
 {
   "id": "isbn-9781257987825",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia religión y espiritualidad y quiere un texto centrado en Shangó. No encaja con quien busca relato histórico, porque Ceremonias y Caminos de Shangó, de Ernesto Valdés Jane, consta de 70 páginas y se incluye en religión y espiritualidad.",
+      "texto": "Shangó centra Ceremonias y Caminos de Shangó, de Ernesto Valdés Jane, clasificado solo en Religión y espiritualidad. Lulu.com lo publicó en castellano el 22 de noviembre de 2011. El ISBN 9781257987825 identifica el volumen de Shangó frente a otros ceremonias y caminos del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa blanda, edición Tapa blanda · Lulu.com, con 70 páginas en castellano. El formato permite tenerlo abierto durante la consulta y guardarlo junto a otros títulos de Ernesto Valdés Jane. Con esa extensión cabe en mochila y se revisa en ratos cortos.",
+      "texto": "70 páginas tiene Ceremonias y Caminos de Shangó en tapa blanda de Lulu.com. No constan Kindle ni audiolibro para esta edición de Ernesto Valdés Jane. Publicada el 22 de noviembre de 2011 en castellano, lleva ISBN 9781257987825.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y editorial con Caminos de Ifá. Eyiogbe y Omolúos, de Ernesto Valdés Jane, pero Ceremonias y Caminos de Shangó centra el contenido en Shangó. Con 70 páginas resulta más breve que un compendio general de Ifá.",
+      "texto": "Ceremonias y Caminos de Oyá, de Ernesto Valdés Jane, comparte la fórmula ceremonias y caminos y cambia Shangó por Oyá. Ceremonias y Caminos de Yewá hace lo propio con Yewá. Elegir entre ellos depende del nombre propio buscado, según los títulos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781257990245",
+        "isbn-9781105061776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "392258e6a2540afd",
+  "fuente_hash": "677ba9ea43b3c725",
   "origen": "meta-web"
 }

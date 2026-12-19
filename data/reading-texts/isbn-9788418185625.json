@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que siguen a Camilla Läckberg y a una mujer con dos rostros y un pasado del que escapar. Quien evite el thriller o busque una lectura breve tiene aquí 360 páginas.",
+      "texto": "Una mujer con dos rostros y un pasado del que escapar sostiene Alas de plata de Camilla Läckberg. El misterio se desarrolla en 360 páginas, sin número de serie en el título.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 360 páginas para leer en papel; en Kindle se lleva en el móvil o en un lector. El audiolibro sirve para escucharlo mientras se hace otra cosa.",
+      "texto": "360 páginas componen Alas de plata en la edición en tapa blanda de Embolsillo. Kindle y audiolibro aparecen también entre sus formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La princesa de hielo (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg), de la misma autora y ligada a esa serie en el título. También se acerca a El mentalista: 1 (Crimen y misterio), aunque ese título suma a Henrik Fexeus.",
+      "texto": "La princesa de hielo (Los crímenes de Fjällbacka): 1 se identifica como inicio de Los crímenes de Fjällbacka, a diferencia de Alas de plata y su mujer con dos rostros. Crimen en directo (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) mantiene esa serie en el título.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408268284",
-        "isbn-9788408323600"
+        "isbn-9788408325550",
+        "isbn-9788408323624"
       ]
     }
   ],

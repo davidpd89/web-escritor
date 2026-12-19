@@ -1,42 +1,45 @@
 {
   "id": "isbn-9791388464348",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el Certificado de Aptitud de profesor de formación vial SSC_C_016_5B y necesita el módulo Organización de la formación de personas conductoras. SSC_B_1652. de Miguel Ángel Ladrón Jiménez. No encaja con quien busca conducción general o lectura de autoayuda, porque es un manual de Tutor Formación encuadrado en Manuales y formación.",
+      "texto": "Personas conductoras y cómo organizar su formación definen SSC_B_1652, dentro del Certificado de Aptitud de profesor de formación vial. SSC_C_016_5B. Miguel Ángel Ladrón Jiménez lo firma como manual de Tutor Formación, centrado en la organización y no en la enseñanza práctica al volante.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda de Tutor Formación, con 378 páginas para subrayar y llevar a clase. Ese formato sirve para estudiar el certificado y consultarlo en el aula, sin versión Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "378 páginas suma Organización de la formación de personas conductoras, SSC_B_1652, en Tutor Formación. La edición en castellano es en tapa blanda, del 2026-10-19, con ISBN 9791388464348. Solo consta ese impreso de Miguel Ángel Ladrón Jiménez, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Análisis sensorial de productos selectos propios de sumillería y diseño de sus ofertas. HOT_B_1738. (Enoturismo) y el enfoque de manual para un certificado profesional. Este título trata organización de la formación de conductoras y el otro cata de sumillería, con público y tema distintos.",
+      "texto": "Didáctica de la enseñanza práctica de la conducción. SSC_B_1655. (Certificado de Aptitud de profesor de formación vial. SSC_C_016_5B.) pasa de la organización a cómo se enseña a conducir en la práctica. Seguridad vial. SSC_B_1657. (Certificado de Aptitud de profesor de formación vial. SSC_C_016_5B.) comparte certificado, con un objeto temático más específico.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388464393"
+        "isbn-9791388464355",
+        "isbn-9791388464362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6eb6b90294feb79c",
+  "fuente_hash": "50d2e378cc72e56b",
   "origen": "meta-web"
 }

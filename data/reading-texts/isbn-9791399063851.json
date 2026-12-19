@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791399063851",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "A mi manera, de Marta Modrego Alarcón, suma 320 páginas vinculadas a la autoayuda. Quien busque una novela o una biografía documentada de otra persona parte de una expectativa distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "320 páginas en tapa blanda permiten subrayar y volver a pasajes sin el peso de un tomo rígido. Editorial Milmadres ofrece solo ese formato.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1 de 700. Mi historia, de Rocío Ortega López, anuncia una historia personal en el título. A mi manera, de Marta Modrego Alarcón, se presenta desde la autoayuda, con otro planteamiento de partida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "df6d3c2d1e0dcd61",
+  "origen": "meta-web"
+}

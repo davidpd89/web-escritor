@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Alberte Momán Noval interesados en ciencia ficción en castellano. No encaja con quien busque poesía intimista, porque este título pertenece a una trilogía con legado extraterrestre.",
+      "texto": "El legado extraterrestre es el eje temático anunciado por Triloxía Vattene! O legado extraterrestre (SIN COLECCION), de Alberte Momán Noval. El título identifica la obra como una trilogía y la sitúa en el terreno de la ciencia ficción, con una extensión de 266 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Editorial Círculo Rojo, con 266 páginas en castellano. Es un volumen intermedio que se sostiene cómodo en mano para sesiones largas de ciencia ficción, sin el bulto de una edición rígida y fácil de guardar en mochila.",
+      "texto": "Grupo Editorial Círculo Rojo publica Triloxía Vattene! O legado extraterrestre (SIN COLECCION) en tapa blanda, con 266 páginas. La edición está en castellano y corresponde a una publicación de 2015. El volumen presenta el legado extraterrestre como tema central de su título.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
         "idioma",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Bondage, del mismo Alberte Momán Noval, mantiene autor y editorial independiente pero cambia de tema dentro de su obra. Con Caníbal, también de Alberte Momán Noval, comparte sello de ciencia ficción y relatos del catálogo, con enfoque distinto al espacial de esta trilogía.",
+      "texto": "Caníbal y Lapamán permiten explorar otras obras de Alberte Momán Noval dentro del mismo catálogo. La diferencia identificable está en el planteamiento anunciado: Triloxía Vattene! O legado extraterrestre (SIN COLECCION) presenta un legado extraterrestre y se identifica como trilogía, mientras que Caníbal y Lapamán figuran con títulos individuales que no anuncian ese marco.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781326920104",
-        "isbn-9788409370634"
+        "isbn-9788409370634",
+        "isbn-9781326896416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e7d3f8e2937e1d6",
-  "origen": "meta-web"
+  "fuente_hash": "bcd981abe8127f9f",
+  "origen": "copilot-web"
 }

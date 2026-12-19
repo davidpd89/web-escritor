@@ -1,28 +1,31 @@
 {
   "id": "isbn-9780557045778",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren mirar sus finanzas personales desde la referencia a San Mateo que anuncia el título. José Néstor Grijalva Martínez lo desarrolla en 106 páginas, lejos de un manual financiero extenso.",
+      "texto": "Las finanzas personales interpretadas desde la referencia a San Mateo son el eje de Tus Finanzas Personales, Según San Mateo. José Néstor Grijalva Martínez vincula en el título una cuestión económica cotidiana con una figura del cristianismo, situando la obra en el cruce entre economía personal y religión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, formato ligero para un libro de 106 páginas de lectura y anotación. Permite llevarlo a sesiones de estudio y volver a apartados concretos sin cargar un volumen grueso.",
+      "texto": "Tus Finanzas Personales, Según San Mateo cuenta con 106 páginas en tapa blanda. La edición de Lulu.com está publicada en castellano y recoge la obra de José Néstor Grijalva Martínez.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Sanar el alma financiera: Un camino de restauración para administrar con libertad, de Diana M. Campos, por unir finanzas y dimensión espiritual. Se diferencia por la referencia expresa a San Mateo en Tus Finanzas Personales, Según San Mateo, de José Néstor Grijalva Martínez.",
+      "texto": "Sanar el alma financiera: Un camino de restauración para administrar con libertad, de Diana M. Campos, también relaciona la administración del dinero con una dimensión espiritual. La diferencia está en el enfoque anunciado: Diana M. Campos habla de restauración y libertad al administrar, mientras que José Néstor Grijalva Martínez toma a San Mateo como referencia para las finanzas personales.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc6235c1e73bbfe9",
-  "origen": "meta-web"
+  "fuente_hash": "1f46e99f8f4a37db",
+  "origen": "copilot-web"
 }

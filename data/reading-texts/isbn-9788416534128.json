@@ -1,39 +1,41 @@
 {
   "id": "isbn-9788416534128",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien necesita principios básicos de drenaje biliar percutáneo en un texto corto. No encaja con lectura generalista: son 49 páginas técnicas de Daniel J Carbonell Ruiz y Maria del Carmen Martínez Bonil.",
+      "texto": "Daniel J Carbonell Ruiz y Maria del Carmen Martínez Bonil se centran en los principios básicos del drenaje biliar percutaneo. Sus 49 páginas lo presentan como manual breve y técnico, útil para decidir si se busca una introducción acotada a esa técnica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es tapa blanda, así que no hay versión digital para consultar en el móvil. Con 49 páginas sobre principios básicos, se lleva a clase o a consulta sin cargar un manual grueso. Encaja como material de trabajo que se abre, se subraya y se guarda junto a otros textos técnicos.",
+      "texto": "49 páginas en tapa blanda componen Drenaje biliar percutaneo: Principios básicos en castellano. La brevedad del manual de Daniel J Carbonell Ruiz y Maria del Carmen Martínez Bonil queda en esa única edición impresa, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital por su carácter formativo, pero aquel se orienta a gestión y este a una técnica clínica. La diferencia principal está en el ámbito profesional de cada uno.",
+      "texto": "Cuidados de enfermería en pacientes críticos con shock hipovolémico comparte el terreno clínico hospitalario. Este manual se acota al drenaje biliar percutaneo y sus principios básicos.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9791388402883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a70ddc9e03b4cc25",
+  "fuente_hash": "ed5282fe23074871",
   "origen": "meta-web"
 }

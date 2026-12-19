@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue el misterio y quiere una edición de bolsillo de 288 páginas de ¿Quién mató a Cristián Kustermann?: 1 (Best Seller | Ficción), de Roberto Ampuero. Encaja con lector de thriller contemporáneo en castellano. No encaja con quien busca cómic o narrativa infantil.",
+      "texto": "La investigación sobre quién mató a Cristián Kustermann constituye el enigma central de ¿Quién mató a Cristián Kustermann?: 1 (Best Seller | Ficción), de Roberto Ampuero. El título lo identifica como el n.º 1, un dato relevante para quien busca comenzar por la entrega así numerada de esta ficción de misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, libro de bolsillo de Penguin Bolsillo con 288 páginas, fácil de llevar y de guardar. En Kindle, el mismo texto en castellano para llevarlo entero en el móvil y continuar la lectura sin peso.",
+      "texto": "¿Quién mató a Cristián Kustermann?: 1 (Best Seller | Ficción) puede elegirse en tapa blanda o Kindle. La edición impresa de Penguin Bolsillo tiene 288 páginas y se presenta como libro de bolsillo en castellano. Publicada el 2019-03-04, corresponde al ISBN 9788466349796.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Entre la pluma y la política / Between the Pen and Politics, de Roberto Ampuero, comparte autor Roberto Ampuero y lengua, cambia el foco de misterio a política. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, mismo formato de novela en castellano, distinta trama y autoría.",
+      "texto": "Aguas oscuras (Kate Linville & Caleb Hale 5) (Best Seller | Ficción), de Charlotte Link, comparte con la obra de Roberto Ampuero el ámbito del misterio y la pertenencia a Best Seller | Ficción. La diferencia está en la identificación de sus historias: Aguas oscuras nombra a Kate Linville y Caleb Hale, mientras que ¿Quién mató a Cristián Kustermann?: 1 (Best Seller | Ficción) plantea directamente una muerte cuya autoría debe esclarecerse.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "idioma",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073877015",
-        "isbn-9791388058615"
+        "isbn-9788466388023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5051710c6777222c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

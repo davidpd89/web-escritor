@@ -1,28 +1,31 @@
 {
   "id": "isbn-9788467082395",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una obra narrativa centrada en el misterio y disponen de tiempo para una lectura de 344 páginas. Se aleja de los intereses de quienes prefieren relatos breves o lecturas de carácter exclusivamente informativo.",
+      "texto": "El misterio es el eje de El sótano, de Roberto Leal, una novela de 344 páginas publicada por Editorial Espasa. Su clasificación orienta la lectura hacia el público adulto que busca ficción de intriga; encaja menos con quien prefiera una historia romántica o una obra centrada en la divulgación.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 344 páginas y permite utilizar marcapáginas físicos durante la lectura. Kindle ofrece la posibilidad de ajustar el tamaño de letra y continuar desde distintos dispositivos. El audiolibro permite seguir la narración durante desplazamientos o actividades que impiden leer en papel.",
+      "texto": "El sótano ofrece tres formas de lectura o escucha: tapa blanda, Kindle y audiolibro. Sus 344 páginas pueden leerse en papel mediante la edición de Editorial Espasa, llevarse en un dispositivo digital o sustituirse por la narración en audio para quienes prefieran escuchar la historia durante sus desplazamientos.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64f3970dd8241f10",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8cbd1cbe531ab81a",
+  "origen": "copilot-web"
 }

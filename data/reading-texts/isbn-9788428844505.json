@@ -1,18 +1,19 @@
 {
   "id": "isbn-9788428844505",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a fieles que desean seguir la eucaristía dominical y a personas encargadas de preparar celebraciones litúrgicas. Encaja menos con quienes buscan una introducción general al cristianismo o una lectura espiritual independiente del calendario religioso.",
+      "texto": "Ciclo Litúrgico B marca el alcance de este misal de Joan María Canals para domingos y fiestas de 2027. Responde a quienes participen en la eucaristía o preparen celebraciones litúrgicas, no a quien busque un ensayo histórico sobre el cristianismo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura religiosa de consulta periódica, vinculada a las celebraciones del año litúrgico 2027. Su contenido corresponde principalmente al Ciclo Litúrgico B y está concebido tanto para el seguimiento individual de la eucaristía como para la preparación colectiva de las celebraciones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Textos litúrgicos para los domingos y días festivos del año 2027 organizan el volumen. El enfoque es estrictamente celebrativo y de consulta práctica para la asamblea y los equipos de liturgia.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -20,29 +21,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de PPC Editorial contiene 688 páginas destinadas a la consulta durante el año litúrgico. El soporte físico permite colocar marcadores en las celebraciones próximas y preparar con antelación los domingos y las festividades correspondientes.",
+      "texto": "Tapa blanda es el formato disponible para Misal 2027: Domingos y fiestas (Fuera de Colección), de Joan María Canals. El volumen alcanza las 688 páginas en castellano, editado por PPC Editorial con ISBN 9788428844505 y fecha del 2026-11-24. Sin edición digital ni audiolibro listados, responde a una consulta impresa de extensión amplia.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito de la práctica cristiana con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas. Clara Duarte plantea una práctica devocional de duración delimitada, mientras que Joan María Canals organiza la lectura alrededor de las celebraciones litúrgicas dominicales y festivas.",
+      "texto": "Palabra de Dios y año litúrgico. Las lecturas bíblicas en la Eucaristía: 167 (Dossiers CPL), de Rodolfo Puigdollers Noblom comparte el marco celebrativo, pero funciona como dossier sobre lecturas y no como misal dominical de 2027. Discursos del papa León XIV: Visita a España (6-12 de junio de 2026): 29 (Fuera de colección), de María Teresa Cid Vázquez reúne intervenciones puntuales en vez del calendario litúrgico completo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9788419672797",
+        "isbn-9788491657675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8692c0222a974f02",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0983deabfb786c77",
+  "origen": "gemini-web"
 }

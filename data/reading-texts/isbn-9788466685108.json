@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela que buscan una obra de 320 páginas como La sonata sin nombre (Grandes novelas), de Beatriz O'Shea. Quien prefiera no ficción o relatos muy breves encontrará aquí una novela de extensión media.",
+      "texto": "Beatriz O'Shea mezcla romance, novela histórica y misterio en La sonata sin nombre (Grandes novelas), de 320 páginas. Quien busque solo romance actual o solo un thriller sin componente histórico puede no encajar.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Puede elegirse en Tapa blanda o en Kindle. La Tapa blanda sirve para leer y prestar el ejemplar físico de 320 páginas; Kindle permite llevar La sonata sin nombre (Grandes novelas) en el móvil o en un lector electrónico.",
+      "texto": "320 páginas que combinan romance, novela histórica y misterio piden decidir entre sostener La sonata sin nombre (Grandes novelas) en Tapa blanda o llevarlo en Kindle. El papel de Ediciones B facilita hojear hacia atrás para situarse en la trama; Kindle reduce el peso en viajes y permite leer en el móvil sin cargar el volumen.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Noche oscura sobre Berlin (Grandes novelas), de Campon Montaña, comparte la etiqueta Grandes novelas con La sonata sin nombre (Grandes novelas), aunque cambia la autoría frente a Beatriz O'Shea. Cada tarde a las ocho, de Víctor M. del Pozo, se diferencia por su título y su firma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412957297",
+        "isbn-9780107202637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bba8f18546fd7f76",
+  "fuente_hash": "2468e506dc6fc30f",
   "origen": "meta-web"
 }

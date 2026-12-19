@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "August: 360 (Libros del Asteroide), de Christa Wolf, se orienta a lectores de narrativa contemporánea que prefieren libros de pocas páginas. Su extensión de 72 páginas permite una lectura breve y encaja menos con quienes buscan novelas largas o relatos de aventuras.",
+      "texto": "Las 72 páginas de August: 360, de Christa Wolf, ofrecen una extensión breve dentro de la narrativa contemporánea. Encaja con lectores adultos que prefieren obras cortas y quieren acercarse a la autora sin afrontar un volumen extenso. No responde a la búsqueda de una novela larga ni de una lectura centrada en géneros como la fantasía o el romance.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "August: 360 (Libros del Asteroide) se publica en tapa blanda, con 72 páginas en castellano. Esta edición de Libros del Asteroide ofrece un volumen físico de extensión breve, adecuado para llevar en el bolso o reservar un espacio reducido en la estantería.",
+      "texto": "August: 360 se presenta en tapa blanda y reúne 72 páginas. Su extensión permite transportar el ejemplar con facilidad y leerlo en pocas sesiones. La edición en castellano de Libros del Asteroide ofrece una opción física compacta para quienes prefieren leer en papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casandra es la comparación más directa para August: 360 porque ambas obras están firmadas por Christa Wolf. Los dos títulos permiten explorar la narrativa de una misma autora, aunque August: 360 se distingue por su extensión de 72 páginas. La elección puede partir del interés por la autoría compartida o por una lectura especialmente breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412782783"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e0972f9f587853c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8eb49507d3eafefb",
+  "origen": "copilot-web"
 }

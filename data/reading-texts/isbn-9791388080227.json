@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y narrativa contemporánea que prefieren una novela breve de 168 páginas. No encaja con quien busca un ensayo de autoayuda, aunque la editorial la incluye en autoayuda, porque A prueba de hervor, de Alma Sampedro, es ante todo romance.",
+      "texto": "Alma Sampedro firma una propuesta de romance y narrativa contemporánea en 168 páginas. Quien busque una lectura breve de ese tono tiene aquí esa extensión; quien prefiera misterio o fantasía quedará fuera.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 168 páginas se leen con comodidad en casa o fuera y se prestan al regalo. En Kindle se lleva entera en el móvil, con el mismo texto de A prueba de hervor, de Alma Sampedro.",
+      "texto": "168 páginas se manejan bien en tapa blanda para llevar en el bolso. En Kindle, el mismo texto se lee en el móvil sin cargar el ejemplar.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 citas y un café (ACTUAL), de Laura Alonso, A prueba de hervor comparte el terreno del romance. La diferencia visible está en la autoría y en que aquel título anuncia citas y un café, mientras este se presenta con el título de Alma Sampedro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb458d08582a29c4",
+  "fuente_hash": "1e91aec38022b89d",
   "origen": "meta-web"
 }

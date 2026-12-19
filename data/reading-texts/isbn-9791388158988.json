@@ -1,45 +1,46 @@
 {
   "id": "isbn-9791388158988",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual del oriate III, de Federico Garcia Antonio, Antonio Rodríguez Valdés, encaja con quien quiere profundizar en Religión y espiritualidad y seguir la serie del oriate. Sus 120 páginas en castellano lo hacen abordable como manual de consulta. No encaja con quien busca narrativa o un enfoque ajeno a esta tradición.",
+      "texto": "Manual del oriate III, de Federico Garcia Antonio y Antonio Rodríguez Valdés, continúa la serie del oriate. El título lo identifica como el III, tras Manual del oriate I y Manual del oriate II del catálogo afín.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De momento solo está en Tapa blanda. Las 120 páginas de la edición de Ceiba World Music se llevan bien en mochila y dejan subrayar. La encuadernación blanda facilita tenerlo a mano durante ceremonias.",
+      "texto": "120 páginas en tapa blanda publica Ceiba World Music para Manual del oriate III, de Federico Garcia Antonio y Antonio Rodríguez Valdés. La edición en castellano, del 2026-12-07, es el único formato disponible para esta tercera entrega.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Manual del oriate II, del mismo equipo, este volumen continúa la secuencia que el título lo identifica como el n.º III, con igual editorial y número de páginas más contenido. Con Historia de los santos africanos comparte autores y sello, pero aquel se centra en el relato de los santos y este en el oficio del oriate.",
+      "texto": "Manual del oriate II es el paso anterior de la misma serie de Federico Garcia Antonio y Antonio Rodríguez Valdés, antes de este III. Manual del palero cambia el foco del oriate al palero, con los mismos autores.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388158957",
-        "isbn-9791388158971"
+        "isbn-9791388158964",
+        "isbn-9791388158971",
+        "isbn-9791388158995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe3226a11d7292df",
+  "fuente_hash": "72653c89414ed496",
   "origen": "meta-web"
 }

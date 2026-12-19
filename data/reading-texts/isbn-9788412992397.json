@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que se acercan a J. A. Bayona a través de la historia del niño que quería volar, contada por Toni Ulled Nadal en 68 páginas. No encaja con quien busca una biografía extensa para adultos ni una novela de aventuras sin una persona real como centro.",
+      "texto": "La infancia de una figura vinculada al cine es el punto de partida de J. A. Bayona: el niño que quería volar (LIBRE ALBEDRIO), de Toni Ulled Nadal. Sus 68 páginas y su clasificación infantil orientan la lectura hacia quienes buscan acercarse a personajes del ámbito artístico. Por su enfoque biográfico, se aleja de los libros centrados en aventuras ficticias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, así que las 68 páginas quedan en un ejemplar resistente para leerlo varias veces y guardarlo en la estantería. Al no figurar en Kindle ni en audiolibro, la lectura es en papel y con el libro en las manos.",
+      "texto": "Sus 68 páginas se presentan en tapa dura, el formato disponible de J. A. Bayona: el niño que quería volar (LIBRE ALBEDRIO). Esta encuadernación permite conservar el volumen en una biblioteca infantil y utilizarlo como regalo físico. Es una edición en castellano publicada por Https://www.editoriallibrealbedrio.com.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elvis Presley. El Rey del Rock & Roll comparte con J. A. Bayona: el niño que quería volar (LIBRE ALBEDRIO) el interés por figuras reconocibles del ámbito artístico. La diferencia está en el protagonista: el primero se centra en un músico y el segundo presenta una figura relacionada con el cine desde una perspectiva infantil. También cambia la autoría, con Antonio Puente Mayor frente a Toni Ulled Nadal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417936549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ed7c82615653d911",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

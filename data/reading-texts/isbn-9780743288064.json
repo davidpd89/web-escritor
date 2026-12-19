@@ -1,41 +1,40 @@
 {
   "id": "isbn-9780743288064",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan reparar su crédito, como anuncia el título. No encaja con quien busque teoría económica general, porque Rev. Luis Cortes Jr. lo plantea como guía práctica en 144 páginas.",
+      "texto": "Rev. Luis Cortes Jr. plantea reparar el crédito ahora, con el título en inglés How to Fix Your Credit entre paréntesis. Quien busca un texto breve de economía personal centrado en el crédito encuentra aquí ese objetivo declarado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda para Repare su crédito ahora (How to Fix Your Credit), adecuada para consultar pasos, anotar datos propios y volver a apartados concretos de Rev. Luis Cortes Jr. en sus 144 páginas. No hay formato en pantalla ni en audio, así que la guía se usa en el ejemplar impreso.",
+      "texto": "144 páginas en tapa blanda componen la presentación de Atria en castellano. Repare su crédito ahora (How to Fix Your Credit) consta solo con esa encuadernación.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, por el ámbito económico que indica el título. Se diferencia en que este libro se centra en el crédito personal y aquel en el sistema fiscal.",
+      "texto": "Negocios online y comercio electrónico-COMT027PO, de Beatriz Álvarez Moreno, comparte el terreno económico y práctico. Cambia el problema tratado, negocios online y comercio electrónico frente a reparar el crédito.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869"
+        "isbn-9791388586019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0113a5dfca9746ff",
+  "fuente_hash": "eb8e215ced6fd422",
   "origen": "meta-web"
 }

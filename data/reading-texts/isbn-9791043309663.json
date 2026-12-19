@@ -4,53 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sintonía del corazón a medianoche, 9 está dirigido a lectores juveniles interesados en el romance, los sentimientos adolescentes y las relaciones dentro de un grupo de amigos. Su conflicto gira alrededor de la amistad y de los sentimientos que surgen durante una representación teatral.",
+      "texto": "El título lo identifica como el 9 de Sintonía del corazón a medianoche, así que presupone los tomos anteriores. El club de radioaficionados prepara una lectura teatral y Shinobu ocupa el papel protagonista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El volumen utiliza una representación teatral organizada por el club de radioaficionados para desarrollar un conflicto sentimental. Shinobu interpreta el papel protagonista y sus sentimientos hacia Yamabuki crecen mientras se acerca una escena decisiva, que enfrenta los vínculos de amistad con las emociones personales.",
+      "texto": "El club de radioaficionados se entusiasma con una lectura teatral en la que Shinobu lleva el papel protagonista. Conforme se acerca la escena del beso, sus sentimientos crecen y el ambiente del club se tensa. Las chicas deben responder si pesa más su amistad o lo que sienten por Yamabuki.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura contiene las 192 páginas de esta entrega de Sintonía del corazón a medianoche, 9. Es el formato disponible para leer el cómic en papel y conservarlo junto a otros volúmenes de la serie.",
+      "texto": "Pika Ediciones edita Sintonía del corazón a medianoche, 9 en tapa dura, con 192 páginas en castellano. Es el único formato para este tomo de Masakuni Igarashi centrado en Shinobu y Yamabuki.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sintonía del corazón a medianoche, 8 es la comparación directa: comparte autoría, personajes y continuidad de la misma serie. A Business Proposal nº 08: 8 (Manhwa) también aborda relaciones sentimentales en formato de cómic, pero pertenece a otra obra y cuenta con una autoría diferente.",
+      "texto": "Sintonía del corazón a medianoche, 8 es el tomo inmediatamente anterior a este 9. La diferencia está en el avance hacia la escena del beso y en el dilema de las chicas respecto a Yamabuki.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791043309656",
-        "isbn-9791387781552"
+        "isbn-9791043309656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be1684e44403e14b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

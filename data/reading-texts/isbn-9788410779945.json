@@ -1,42 +1,44 @@
 {
   "id": "isbn-9788410779945",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien prepara oposiciones y necesita el temario de administrativos de la Comunidad de Madrid. No encaja con quien busca narrativa o ensayo divulgativo, porque Temario 3 Administrativos de la Comunidad de Madrid figura en Manuales y formación y consta de 634 páginas.",
+      "texto": "Opositar a Administrativos de la Comunidad de Madrid es el uso que nombra este temario número 3. Lo firman Varios autores y figura en Manuales y formación. Su publicación editorial es 2026-09-25.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 634 páginas para estudio continuado. El contenido de Temario 3 Administrativos de la Comunidad de Madrid admite subrayado y traslado diario entre casa y academia.",
+      "texto": "634 páginas en tapa blanda forman este volumen de Adams para la Comunidad de Madrid. Corresponde al temario 3 de Administrativos. Su publicación editorial es 2026-09-25 y el idioma indicado es es.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en finalidad de estudio con Temario 1 Escala Auxiliar Administrativa Universidad Carlos III, de Varios autores, que también aborda temario administrativo. Frente a Aplicaciones informáticas de tratamiento de textos: 1 (CERTIFICADOS DE PROFESIONALIDAD), de Varios autores, uno es temario jurídico-administrativo y el otro es contenido ofimático, aunque ambos figuran como manuales de Varios autores.",
+      "texto": "Temario 1 Escala Auxiliar Administrativa Universidad Carlos III apunta a la Universidad Carlos III, frente a la Comunidad de Madrid de este Temario 3. Cuestionarios Subalternos de la Xunta de Galicia cambia temario por cuestionarios y administrativos por Subalternos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788416745173",
-        "isbn-9788410779402"
+        "isbn-9788410779402",
+        "isbn-9788410776623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f7c92b3fb0bf244",
+  "fuente_hash": "2343a46e43198188",
   "origen": "meta-web"
 }

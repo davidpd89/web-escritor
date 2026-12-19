@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de los libros ilustrados breves, porque Fiera: Lo más salvaje es ser fiel a quien eres (Serres), de Annabel Tempest, tiene 32 páginas. Quien busque una lectura larga o una novela infantil puede preferir otro título, ya que este es un álbum corto.",
+      "texto": "Fiera: Lo más salvaje es ser fiel a quien eres (Serres), de Annabel Tempest, se orienta al público infantil y plantea desde su título la fidelidad a la propia identidad. Sus 32 páginas corresponden a una lectura breve, dentro de una clasificación que también incluye poesía y autoayuda. Encaja menos con quien busca una novela extensa de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 32 páginas aguantan mejor la lectura repetida y el uso en casa o en el aula. En Kindle, el mismo álbum se lleva entero en el móvil o la tableta, sin cargar con el volumen en papel.",
+      "texto": "Sus 32 páginas están disponibles en tapa dura y Kindle. La tapa dura de Fiera: Lo más salvaje es ser fiel a quien eres (Serres) permite conservar un ejemplar físico para compartir o regalar; Kindle ofrece una alternativa digital para leerlo en dispositivos compatibles. La edición física corresponde a Molino.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ebc69c2486fbc9b8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

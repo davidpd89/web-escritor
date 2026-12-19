@@ -1,39 +1,42 @@
 {
   "id": "isbn-9789493361423",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de las sopas de letras y quiere un bloc de 192 páginas para ratos sueltos. No encaja con quien busque crucigramas o una historia seguida, porque aquí el reto es buscar palabras.",
+      "texto": "Bloc de sopas desafio 07 se inscribe en Tiempo de diversion y en Desafio, con el 07 marcando su lugar dentro de esa línea de pasatiempos. Megastar lo fechó editorialmente el 2025-03-20 y lo clasifica en ocio y tiempo libre y ocio y aficiones.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita abrir el bloc y escribir sobre sus 192 páginas en casa o de viaje. Es el formato disponible, pensado para usarse y completarse más que para conservarse intacto.",
+      "texto": "192 páginas en tapa blanda, identificadas con 9789493361423, componen este bloc de sopas. Al no constar otra presentación, todo el contenido del desafio 07 queda reunido en ese único bloc encuadernado así.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es con Bloc de Crucigramas 20, también un bloc de pasatiempos de Varios autores. La diferencia es el tipo de juego: sopas de letras aquí, crucigramas en el otro título.",
+      "texto": "Bloc de Crucigramas 12 (\"Desafío\") comparte el formato de bloc de pasatiempos Desafío y la autoría de Varios autores. Bloc de sopas desafio 07 (Tiempo de diversion. Desafio) cambia los crucigramas por sopas de letras.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789493361928"
+        "isbn-9789493361850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42dd4ca9098e24f4",
+  "fuente_hash": "6d3a5a1313fa04b7",
   "origen": "meta-web"
 }

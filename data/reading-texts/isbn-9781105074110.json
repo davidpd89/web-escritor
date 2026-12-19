@@ -1,43 +1,45 @@
 {
   "id": "isbn-9781105074110",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caminos de Ifá. Eyiogbe y Omolúos, de Ernesto Valdés Jane, encaja con quien necesita un estudio extenso de religión y espiritualidad sobre Eyiogbe. Sus 702 páginas lo hacen poco adecuado para quien busca una lectura ligera o una novela.",
+      "texto": "Eyiogbe protagoniza el título Caminos de Ifá. Eyiogbe y Omolúos, firmado por Ernesto Valdés Jane. Quien busca ese término concreto dentro de Caminos de Ifá lo localiza en esta entrega.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caminos de Ifá. Eyiogbe y Omolúos figura en Tapa blanda en los formatos disponibles. Esa edición en tapa blanda con 702 páginas publicada el 18 de enero de 2012 exige un ejemplar físico resistente para ese volumen.",
+      "texto": "702 páginas componen la tapa blanda de Lulu.com para Caminos de Ifá. Eyiogbe y Omolúos, publicada el 2012-01-18. Esa edición en castellano lleva el ISBN 9781105074110. Es el único formato disponible y, por extensión, un volumen especialmente grueso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminos de Ifá. Eyiogbe y Omolúos, de Ernesto Valdés Jane, es un estudio extenso de religión y espiritualidad sobre Eyiogbe. Frente a Caminos de Ifá. Ika y Omolúos, de Ernesto Valdés Jane, comparte autor y serie y cambia el signo.",
+      "texto": "Caminos de Ifá. Obara y Omolúos comparte fórmula y autor, Ernesto Valdés Jane, con Caminos de Ifá. Eyiogbe y Omolúos. El contraste nominal es Obara frente a Eyiogbe. Caminos de Ifá. Ika y Omolúos ofrece otra comparación con Ika en el centro, mientras este volumen suma 702 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781105074226"
+        "isbn-9781105074226",
+        "isbn-9781105074189"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e8d823a6d262f72",
+  "fuente_hash": "8d03fe4bc269c878",
   "origen": "meta-web"
 }

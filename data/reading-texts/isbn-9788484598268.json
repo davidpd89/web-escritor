@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tigre Juan y el curandero de su honra (Literatura), de Ramón Pérez de Ayala, encaja con lectores adultos interesados en la narrativa literaria española. Quien busque un libro de misterio o un libro de otro género no encontrará aquí ese tipo de relato.",
+      "texto": "Ramón Pérez de Ayala firma una obra de 264 páginas para quien busca narrativa contemporánea en castellano. Quien prefiera fantasía, misterio o una lectura infantil encontrará aquí otro tipo de propuesta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para leer sus 264 páginas en casa o fuera. La edición de Ediciones Nobel en castellano se guarda bien junto a otros títulos de literatura.",
+      "texto": "264 páginas en tapa blanda facilitan llevarlo en un bolso y leerlo fuera de casa. Al no figurar otro formato, la elección queda entre esa edición impresa y esperar una alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Troteras y danzaderas. comparte autoría de Ramón Pérez de Ayala, aunque suma también a Andrés Amorós. Frente a ese título, Tigre Juan y el curandero de su honra (Literatura) aparece firmado solo por Ramón Pérez de Ayala.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788470391477"
       ]
     }
   ],

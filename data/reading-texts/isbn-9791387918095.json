@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el manga de Makoto Yukimura y quiere continuar Vinland Saga nº 29 (Manga Seinen) en una entrega de 288 páginas. No encaja con quien empieza la historia desde cero, porque el título lo identifica como el n.º 29.",
+      "texto": "Vinland Saga nº 29 (Manga Seinen), de Makoto Yukimura, se orienta a lectores de manga interesados en aventuras y ambientaciones históricas. Su identificación como seinen apunta a un público adulto, mientras que su numeración lo hace menos adecuado para quien busca una historia independiente con la que iniciarse sin entregas anteriores.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Planeta Cómic, con 288 páginas, adecuada para leer la entrega y guardarla junto a los volúmenes anteriores. Al no figurar Kindle ni audiolibro entre los formatos disponibles, la lectura se hace en papel.",
+      "texto": "Vinland Saga nº 29 (Manga Seinen) cuenta con 288 páginas en tapa blanda, publicadas por Planeta Cómic. El formato físico permite recorrer las páginas del manga sin pantalla y conservar el volumen junto a otros de la colección. La edición está en castellano.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El guerrero del antifaz: Edición 80º aniversario vol. 03 comparte con Vinland Saga nº 29 (Manga Seinen) el interés por las aventuras narradas en viñetas. La diferencia está en la tradición editorial y la autoría: el primero pertenece a Manuel Gago y el segundo es un manga de Makoto Yukimura. Ambos títulos identifican entregas numeradas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388074141"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1f8530f07ec9a14f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

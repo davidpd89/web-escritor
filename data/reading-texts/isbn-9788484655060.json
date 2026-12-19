@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un libro de cocina de 204 páginas de Dolores Oriol Vallés y Ana Lagranja Fabra, editado por Mira Editores, para usarlo preparando comida y no solo para hojearlo. El subtítulo, Cuando alguien especial prepara la comida, orienta hacia cocinar para otros y compartir mesa. No encaja con quien quiera solo lectura de ocio sin cocinar ni con quien busque un recetario centrado en un único ingrediente.",
+      "texto": "Cocinar con alegría: Cuando alguien especial prepara la comida se centra en la preparación de alimentos desde una perspectiva vinculada a quien cocina. Dolores Oriol Vallés y Ana Lagranja Fabra firman esta publicación de cocina y tiempo libre, con 204 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en espiral facilita mantener abierto un libro de cocina de 204 páginas mientras se prepara comida. Conviene protegerlo de salpicaduras si se usa junto a los fogones.",
+      "texto": "Cocinar con alegría: Cuando alguien especial prepara la comida tiene 204 páginas y una encuadernación en espiral, aunque el formato disponible figura como tapa blanda. Mira Editores, S.a. publicó esta edición en castellano en 2016.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 101 platos de pescado y marisco (SABORES), de Jeni Wright, por el terreno de la cocina. Se diferencia de 101 recetas de pasta (SABORES) porque su título no se limita a un ingrediente o plato concreto.",
+      "texto": "La cocina de maría pilar: Recetas tradicionales de comida casera comparte con Cocinar con alegría: Cuando alguien especial prepara la comida su vinculación con la preparación de alimentos. La primera identifica expresamente las recetas tradicionales y la comida casera como eje, mientras que el título de Dolores Oriol Vallés y Ana Lagranja Fabra pone el acento en la persona que prepara la comida.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788425342295",
-        "isbn-9788425342738"
+        "isbn-9791388183027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "10d857c56d2308f9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

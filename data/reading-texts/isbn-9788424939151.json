@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca filosofía de Aristóteles en un volumen de 240 páginas que reúne dos títulos en la portada, editado por Gredos. No encaja con quien quiera un solo texto breve, tapa blanda o una lectura de narrativa.",
+      "texto": "Poética. Magna Moralia: 017 reúne textos filosóficos de Aristóteles relacionados con la poética y la reflexión moral. El volumen permite abordar ambas materias dentro de una misma edición de Gredos. El título lo identifica con el número 017.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
         "titulo",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Gredos deja las 240 páginas en un ejemplar impreso resistente para guardar, consultar y volver a pasajes concretos. No consta Kindle ni audiolibro, así que quien lea en pantalla tendrá que usar el papel.",
+      "texto": "Poética. Magna Moralia: 017 figura en tapa dura y Kindle. La edición impresa de Gredos contiene 240 páginas en castellano y se publicó en enero de 2020. Kindle ofrece la alternativa electrónica de este volumen de Aristóteles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Física porque ambos son de Aristóteles y comparten terreno filosófico. Se diferencia porque este volumen reúne Poética. Magna Moralia: 017 en el título y suma 240 páginas, frente a un solo asunto en el afín.",
+      "texto": "Sobre la amistad: 125 comparte con Poética. Magna Moralia: 017 la autoría de Aristóteles y el interés por cuestiones filosóficas relacionadas con la conducta humana. Sobre la amistad: 125 delimita su asunto a la amistad, mientras que Poética. Magna Moralia: 017 reúne la poética y la reflexión moral en un mismo volumen.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387896652"
+        "isbn-9788419958457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bca57b473aa49dd5",
-  "origen": "meta-web"
+  "fuente_hash": "0fd161de7798721b",
+  "origen": "copilot-web"
 }

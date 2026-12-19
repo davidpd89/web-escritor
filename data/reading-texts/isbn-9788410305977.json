@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que sigan Wind Breaker y busquen aventuras en formato cómic. El título lo identifica como el volumen 15, así que conviene llevar la serie al día. No encaja con quien quiera empezar la serie por este tomo.",
+      "texto": "Wind Breaker 15 (Shônen), de Satoru Nii, es un tomo juvenil de aventuras en cómic de 192 páginas para quien ya sigue la serie y quiere continuar la historia. El título lo identifica como el n.º 15, así que quien empiece desde cero se encontrará con personajes y conflictos ya en marcha. Quien busque una novela sin dibujos o una historia cerrada en un solo volumen encontrará otro planteamiento.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 192 páginas que se leen en una sesión y se guardan junto a los demás tomos. El formato en papel conserva el dibujo y el orden de lectura de Satoru Nii. Para quien coleccione la serie, el tomo físico mantiene la continuidad en la estantería.",
+      "texto": "192 páginas en tapa blanda forman el único formato disponible para este tomo de Satoru Nii. En papel se siguen las escenas dibujadas a doble página y se puede volver a una pelea o a un gesto sin ampliar la imagen. Quien coleccione la serie podrá colocarlo junto a los tomos anteriores en la estantería.",
       "evidencias": [
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Wind Breaker 16 (Shônen), de Satoru Nii, es la entrega siguiente y comparte autor y serie. Wind Breaker 15 (Shônen) se sitúa justo antes, con la batalla contra los exalumnos del Fûrin como referencia del tomo posterior.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419819635",
+        "isbn-9791387962043"
       ]
     }
   ],

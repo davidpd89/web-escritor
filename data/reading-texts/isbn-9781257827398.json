@@ -1,46 +1,45 @@
 {
   "id": "isbn-9781257827398",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de la planificación de la mercadotecnia para la pequeña y mediana empresa. Planificar- Actuar y controlar, de Pedro N. González, encaja con lectores de economía y empresa que buscan un manual breve sobre mercadotecnia. No encaja con quien busque ficción o historia narrativa, por sus 90 páginas y su enfoque práctico.",
+      "texto": "La planificación de la mercadotecnia para pequeñas y medianas empresas es el asunto central de El arte de la planificación de la mercadotecnia para la pequeña y mediana empresa. Planificar- Actuar y controlar. Pedro N. González identifica en el propio título tres acciones: planificar, actuar y controlar. Su enfoque declarado pertenece al ámbito de economía y empresa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El arte de la planificación de la mercadotecnia para la pequeña y mediana empresa. Planificar- Actuar y controlar, de Pedro N González, está en tapa blanda con 90 páginas, editado por Lulu.com en castellano. Es un manual de economía y empresa muy corto, pensado para consulta directa en el despacho. La blanda permite tenerlo a mano y anotar sin añadir peso.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 90 páginas de El arte de la planificación de la mercadotecnia para la pequeña y mediana empresa. Planificar- Actuar y controlar se presentan en tapa blanda. Lulu.com publicó el volumen en castellano el 11 de junio de 2011. Es una edición impresa de extensión breve dentro de la producción de Pedro N. González.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La Planificacion Estrategica para la mediana y pequeña empresa es del mismo autor, Pedro N. González, y aborda la estrategia empresarial, complementaria a la mercadotecnia de este título. Las empresas cooperativas y el Arte Empresarial, de Pedro N. González, Sadi Orsini Luiggi, se centra en el modelo cooperativo, con un enfoque más centrado en la forma jurídica que este manual.",
+      "texto": "La Planificacion Estrategica para la mediana y pequeña empresa, de Pedro N. González, comparte con El arte de la planificación de la mercadotecnia para la pequeña y mediana empresa. Planificar- Actuar y controlar el interés por la planificación empresarial en negocios pequeños y medianos. La diferencia está en el alcance anunciado: el primero trata la planificación estratégica, mientras que el segundo se concentra en la mercadotecnia y explicita las fases de planificar, actuar y controlar.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781291307795",
-        "isbn-9781257835348"
+        "isbn-9781291307795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b586f67ea19ae7e1",
-  "origen": "meta-web"
+  "fuente_hash": "e91a42ae02cab7a3",
+  "origen": "copilot-web"
 }

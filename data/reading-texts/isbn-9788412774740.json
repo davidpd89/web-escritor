@@ -1,43 +1,50 @@
 {
   "id": "isbn-9788412774740",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia y tecnología de la carne y los productos cárnicos: Con ejercicios prácticos resueltos, de Antonio Madrid Vicente, encaja con quien necesita una referencia amplia sobre carne y productos cárnicos con ejercicios prácticos resueltos. Sus 610 páginas piden consulta frecuente, así que quien busque un manual corto puede quedarse fuera.",
+      "texto": "Antonio Madrid Vicente firma un manual sobre ciencia y tecnología de la carne y los productos cárnicos. Su enfoque formativo se apoya en ejercicios prácticos resueltos, como anuncia el subtítulo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ciencia y tecnología de la carne y los productos cárnicos: Con ejercicios prácticos resueltos, de Antonio Madrid Vicente, se ofrece en tapa blanda, manejable para la consulta en mesa de trabajo. Sus 610 páginas hacen que convenga tenerlo siempre a mano para los ejercicios.",
+      "modulo": "contenido_y_uso",
+      "texto": "Carne y productos cárnicos son la materia central, tratada desde la ciencia y la tecnología. Los ejercicios prácticos resueltos forman parte expresa del contenido y permiten trabajar sobre casos ya solucionados.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "610 páginas en tapa blanda componen la edición de Antonio Madrid Vicente, Editor. Tapa blanda es el único formato que consta para Ciencia y tecnología de la carne y los productos cárnicos: Con ejercicios prácticos resueltos.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Carnes, embutidos y jamones de España (ANTONIO MADRID VICENTE), de Antonio Madrid Vicente, Ciencia y tecnología de la carne y los productos cárnicos: Con ejercicios prácticos resueltos comparte autor y tema de la carne. La diferencia está en el alcance: aquí ciencia y tecnología con ejercicios prácticos resueltos y 610 páginas, frente a un recorrido por carnes, embutidos y jamones.",
+      "texto": "Elaboración artesanal de quesos: Con ejercicios prácticos resueltos (SIN COLECCION) comparte autor y ejercicios resueltos, pero cambia la carne por los quesos. Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION) traslada ese mismo planteamiento formativo a las aceitunas de mesa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788494285035"
+        "isbn-9788412447453",
+        "isbn-9788412643329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "233e908743c9cbbf",
+  "fuente_hash": "0fa5abe1a0a25350",
   "origen": "meta-web"
 }

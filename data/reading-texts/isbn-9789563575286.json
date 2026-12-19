@@ -1,41 +1,42 @@
 {
   "id": "isbn-9789563575286",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la actualidad chilena y quiere la selección del Premio periodismo de excelencia 2024 en 330 páginas. No encaja con quien busque ficción, porque es recopilación periodística de Ediciones Universidad Alberto Hurtado.",
+      "texto": "Premio periodismo de excelencia 2024 marca el contenido de El mejor periodismo chileno 2024, una recopilación de Varios autores. Quien siga el periodismo chileno encuentra aquí la selección asociada a ese premio y a ese año.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 330 páginas, permite subrayar crónicas y llevarlo a clase. Ese formato es el habitual de Ediciones Universidad Alberto Hurtado y facilita archivar la colección anual.",
+      "texto": "330 páginas en tapa blanda forman El mejor periodismo chileno 2024: Premio periodismo de excelencia 2024. Ediciones Universidad Alberto Hurtado lo fecha en 2025-04-01, en castellano, y no ofrece otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cartografía social de Chile 2025, ambos son de Varios autores sobre Chile, pero este es periodismo premiado de 2024 y aquel es cartografía social. Comparado con Centroamérica: Un futuro en disputa (REALIDADES), uno se centra en Chile y el otro en Centroamérica.",
+      "texto": "Cartografía social de Chile 2025 comparte el foco chileno y la autoría de Varios autores, aunque su título remite a 2025 y a una cartografía social. Aquí el eje es el Premio periodismo de excelencia 2024, no un retrato social fechado en 2025.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789563575385",
-        "isbn-9786072647442"
+        "isbn-9789563575385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d0dcfe59a6c76cf",
+  "fuente_hash": "cd9c97a6671d3871",
   "origen": "meta-web"
 }

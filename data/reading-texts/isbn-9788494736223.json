@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía en castellano que quieren una lectura breve de 138 páginas sobre infancias y calles. No encaja con quien busca novela larga o manual, porque Guía urbana de infancias, calles y espectros de Albert Tugues es una edición en tapa blanda de poesía.",
+      "texto": "Albert Tugues recorre infancias, calles y espectros en Guía urbana de infancias, calles y espectros. Quien lee poesía de ámbito urbano encuentra esos tres elementos unidos en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guía urbana de infancias, calles y espectros de Albert Tugues solo consta en Tapa blanda, la edición de In-verso Ediciones de Poesía de 138 páginas. Ese volumen breve en castellano cabe en cualquier bolso, se hojea para releer un poema y no busca la resistencia de la tapa dura. Al no estar en Kindle ni en audiolibro, la lectura es en papel.",
+      "texto": "138 páginas en tapa blanda componen la edición de In-verso Ediciones de Poesía de Guía urbana de infancias, calles y espectros, de Albert Tugues. Está en castellano, con fecha 2018-02-18, y se ofrece solo en ese formato impreso. No consta en tapa dura, Kindle ni audiolibro para recorrer esas infancias, calles y espectros.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima a (B)andadas, de David Rejas Plazas, por moverse en poesía breve en castellano. Se separa de 100 poemas para matar el tiempo, de Manuel Vivanco, que propone una antología numerada y no una guía urbana de infancias, calles y espectros.",
+      "texto": "Madrid, línea 6: 549, de Pilar Bravo de Lallana, ancla su título en Madrid y en una línea concreta. Guía urbana de infancias, calles y espectros, de Albert Tugues, habla de calles sin nombrar una ciudad en la portada.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9791388007293"
       ]
     }
   ],

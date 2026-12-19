@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historias de amor entre dos jóvenes con mundos muy distintos: Theo estudia filosofía y Francés va camino de la fama en una serie. Quien busque una comedia romántica ligera o un romance de época encontrará otro tono, marcado por la ambición y la fragilidad.",
+      "texto": "Distancia de fuga cuenta una relación amorosa marcada por la diferencia entre la vida académica de Theo y la carrera artística de Francés. Cristina Araújo Gámir sitúa el comienzo en una villa del norte de Italia y sigue las consecuencias de la fama sobre el vínculo entre ambos. La historia abarca también los años posteriores al primer encuentro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto romántico de Distancia de fuga surge cuando Francés alcanza la fama como protagonista de una serie y Theo intenta avanzar en su tesis de filosofía. La distancia entre sus entornos profesionales y sociales introduce tensiones relacionadas con la ambición, la vulnerabilidad y los excesos. La relación se desarrolla a través de encuentros, separaciones y recuerdos que perduran durante años.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una novela de relación a lo largo de años, con un verano en el norte de Italia como punto de partida. El conflicto crece cuando el éxito de Francés choca con la tesis y el entorno universitario de Theo.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en libro de bolsillo reúne 496 páginas en un volumen manejable para leer a ratos. Kindle reduce el peso en viajes y el audiolibro permite seguir la historia de Theo y Francés mientras se camina o se conduce.",
+      "texto": "Maxi-tusquets ofrece Distancia de fuga en una edición de bolsillo de 496 páginas, identificada como tapa blanda. También aparecen Kindle y audiolibro entre sus formatos disponibles. La edición física corresponde al sello Maxi-tusquets, mientras que las otras opciones permiten acceder a la novela en formato digital o sonoro.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 25 citas y un café (ACTUAL), de Laura Alonso, por el componente romántico, pero Distancia de fuga se concentra en una sola pareja y en el contraste fama y universidad. Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, aquí hay una novela extensa, no relatos.",
+      "texto": "La última canción de amor (Best Seller | Ficción) comparte con Distancia de fuga la presencia de la fama musical o audiovisual en una historia vinculada al amor. La novela de Lucinda Riley incorpora una estrella del rock desaparecida y un misterio mantenido durante dos décadas; Cristina Araújo Gámir se concentra en la relación de Theo y Francés, afectada por el éxito televisivo de ella.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177",
-        "isbn-9791399120578"
+        "isbn-9788466391191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6f94e1133bdc0556",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía por placer y quiere un volumen con recorrido, de 176 páginas de Jose Gabriel Cruz Ferrer, publicado el 2012-03-03. No encaja con quien busque una historia seguida con personajes, porque Lo que cabe en un vaso de agua se presenta como poesía. Tampoco es la opción de quien prefiera un cuaderno breve de pocos poemas.",
+      "texto": "Jose Gabriel Cruz Ferrer firma Lo que cabe en un vaso de agua como poesía, publicada el 2012-03-03 en castellano. La medida doméstica del vaso de agua da título a un poemario de 176 páginas, extenso para el género. Quien busque un libro de poemas con recorrido largo tiene aquí esa extensión.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores",
         "fecha_publicacion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo que cabe en un vaso de agua consta en Tapa blanda, en la edición de Lulu.com de 176 páginas. En papel se puede abrir por cualquier poema, marcar páginas y volver a ellas sin buscar en una pantalla. Es el único formato, así que la lectura será siempre en el ejemplar físico.",
+      "texto": "9781329661806 identifica el ejemplar en tapa blanda de Lulu.com, de 176 páginas. Lo que cabe en un vaso de agua se presenta en esa única encuadernación recogida. La alternativa en Kindle no figura asociada a este ISBN.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede leerse junto a 100 poemas para matar el tiempo, de Manuel Vivanco, otro título poético del catálogo. La diferencia está en la autoría y en que aquel anuncia 100 poemas en el título.",
+      "texto": "Algo más frágil: 238 (Otros títulos), de Teresa Garbí, se acerca a Lo que cabe en un vaso de agua por una imagen de fragilidad comparable a la del vaso. 21 de Marzo, de Natalia Andreea Iurian, fija en cambio una fecha como título.",
       "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9791388519314",
+        "isbn-9791387939656"
       ]
     }
   ],

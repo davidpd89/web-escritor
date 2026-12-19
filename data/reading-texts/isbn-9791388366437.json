@@ -4,36 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memento Sostenibilidad. NEIS simplificadas (revisión 2026) encaja con perfiles vinculados al ámbito jurídico y de sostenibilidad que necesiten revisar normas y criterios técnicos. No resulta adecuado para quien busque una historia de ficción ni una introducción informal sin base normativa.",
+      "texto": "NEIS simplificadas y revisión 2026 precisan el alcance de Memento Sostenibilidad, de Lefebvre, frente a un memento general de sostenibilidad. La clasificación editorial lo sitúa en ciencia y derecho, con 375 páginas. La publicación indicada es el 7 de enero de 2027.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, sus 375 páginas permiten un manejo de consulta relativamente ágil en mesa o carpeta de trabajo. No ofrece edición Kindle ni audiolibro en el catálogo, por lo que su uso se apoya en la consulta impresa.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Casos Prácticos Auditoría. Un enfoque metodológico y práctico 3ª Edición, de Lefebvre, comparte la firma de Lefebvre y el interés técnico, pero Memento Sostenibilidad. NEIS simplificadas (revisión 2026) se centra en la revisión de 2026 sobre sostenibilidad. Con Formularios Prácticos Social 2027, de Lefebvre, coincide en el sello editorial, aunque difiere en el objeto específico de consulta.",
+      "modulo": "que_formato_elegir",
+      "texto": "375 páginas tiene Memento Sostenibilidad. NEIS simplificadas (revisión 2026), de Lefebvre, en tapa blanda y en castellano. Es el único formato indicado para esta revisión, sin Kindle ni audiolibro. La fecha editorial es el 7 de enero de 2027.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memento Social 2027 comparte la serie Memento, pero su título remite a lo social y a 2027. Memento Sostenibilidad. NEIS simplificadas (revisión 2026) se acota a sostenibilidad y a esa revisión.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388366390",
-        "isbn-9791388366253"
+        "isbn-9791388366499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3e1dbb8c37a5677c",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los clásicos literarios y en conocer la narrativa de Herman Melville mediante una lectura breve. Sus 112 páginas encajan menos con quienes buscan una novela extensa para acompañar varias semanas de lectura.",
+      "texto": "El paraíso de los solteros y el Tártaro de las doncellas (Clásicos de la literatura), de Herman Melville, reúne relatos en 112 páginas. Encaja con quien lee piezas breves de autores clásicos y prefiere terminar un texto en una sentada. Quien busque una novela larga, actual y con una sola trama continuada no encontrará ese recorrido.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,28 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite incorporar este clásico de 112 páginas a una colección de literatura en papel. Su extensión reducida facilita repartir la lectura en pocas sesiones, mientras que las cubiertas rígidas favorecen la conservación del ejemplar.",
+      "texto": "112 páginas en tapa dura de RBA Libros forman un volumen corto, firme para regalar y fácil de guardar junto a otros clásicos. Al ser el único formato disponible, la lectura queda en papel y no en móvil. Para llevarlo encima pesa más que un bolsillo fino, aunque su extensión sea breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El otro Melville (Colección Clásicos de la Naturaleza) permite continuar la lectura del mismo autor desde una colección dedicada a la naturaleza. Los nuevos Bartleby: Crónica de un cansancio colectivo comparte la presencia de Herman Melville, pero incorpora también la autoría de Daniel Gascón y aborda el cansancio colectivo.",
+      "texto": "El otro Melville (Colección Clásicos de la Naturaleza) comparte autor, Herman Melville, y condición de clásico. La diferencia visible está en la colección que nombra cada título y en los temas que anuncian.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399115901",
-        "isbn-9791399075762"
+        "isbn-9791399115901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50a16835c51e8406",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6c21107a4a2597d2",
+  "origen": "meta-web"
 }

@@ -1,44 +1,46 @@
 {
   "id": "isbn-9788466212625",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien quiere atlas visual de Los 100 Lugares más Bellos del Mundo de Carmen Fernandez, 224 páginas de viajes. No es para quien busca novela o guía con rutas detalladas paso a paso.",
+      "texto": "Los 100 Lugares más Bellos del Mundo (Los 100...más Bellos) selecciona lugares del mundo bajo el criterio de belleza anunciado en el título. Carmen Fernandez firma este volumen de Viajes publicado por Libsa. Los 100...más Bellos identifica la serie a la que pertenece esta selección de lugares.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa dura de Libsa, con 224 páginas que sostienen bien las fotografías a gran formato. Al no haber blanda ni digital listada, es volumen para mesa y regalo, no para llevar en el móvil.",
+      "texto": "224 páginas en tapa dura publica Libsa para Los 100 Lugares más Bellos del Mundo (Los 100...más Bellos) en castellano. Libsa data esta edición el 2011-04-11, con ISBN 9788466212625. Carmen Fernandez queda en tapa dura dentro de Viajes.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede contrastar con 33 islas: Un periplo mediterráneo. De Marettimo a Venecia. Ambos son de viajes, uno sobre cien lugares bellos del mundo de Carmen Fernandez, el otro sobre un periplo mediterráneo por islas.",
+      "texto": "Las 100 Islas más Bellas del Mundo (Los 100...más Bellos) comparte la fórmula de selección y la serie Los 100...más Bellos. Los 100 Lugares más Bellos del Mundo (Los 100...más Bellos) abarca lugares, mientras aquel título se limita a islas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387873127",
-        "isbn-9791387873103"
+        "isbn-9788466219129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9160545ee2398873",
+  "fuente_hash": "57ab88a77d5488e9",
   "origen": "meta-web"
 }

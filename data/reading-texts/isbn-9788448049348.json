@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788448049348",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Calendario el espacio 2027, de Varios autores, encaja con quien quiere organizar el año 2027 alrededor del espacio y colgar un calendario a la vista. No encaja con quien busca una lectura larga o un libro de consulta, porque tiene 28 páginas y su uso es práctico y anual.",
+      "texto": "Espacio y 2027 definen Calendario el espacio 2027 (Calendarios y agendas), clasificado en Ocio y tiempo libre y Ocio y aficiones. Ediciones la Cúpula lo publica con Varios autores y fecha editorial 2026-09-16. Dentro de Calendarios y agendas, su tema lo separa de gatitos, perritos o cachorritos.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para colgar en la pared o apoyar en el escritorio durante todo 2027. Sus 28 páginas lo hacen manejable para pasar las hojas mes a mes sin ocupar mucho espacio.",
+      "texto": "28 páginas en tapa blanda componen Calendario el espacio 2027 (Calendarios y agendas). Cupula lo edita en castellano según su ficha de edición.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores, Calendario el espacio 2027, de Varios autores, comparte el carácter de ocio y el uso repetido, pero uno organiza el año y el otro propone retos. Frente a Atrápame si puedes (Libro interactivo), de Varios autores, el calendario pide una consulta breve y regular, mientras el otro pide seguir pistas para resolver un caso.",
+      "texto": "Calendario gatitos 2027 (Calendarios y agendas) comparte año y serie con Calendario el espacio 2027 (Calendarios y agendas). Calendario paisajes espectaculares Japon 2027 (Calendarios y agendas) cambia el espacio por paisajes de Japon.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388220500",
-        "isbn-9789493361850"
+        "isbn-9788448049300",
+        "isbn-9788448049324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b03c7ed93ee940ec",
+  "fuente_hash": "124bc3a28c21b067",
   "origen": "meta-web"
 }

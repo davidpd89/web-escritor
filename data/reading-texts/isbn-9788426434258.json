@@ -4,33 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen el humor gráfico de Maitena y quieren una obra extensa de 448 páginas en cómic. No encaja con quien busque una novela de texto ni con quien prefiera relatos sin humor.",
+      "texto": "448 páginas de Maitena forman Todas las superadas, humor y cómic para lectoras y lectores adultos. Se lee por viñetas sueltas y permite volver a una página sin retomar una trama larga. Quien busque narrativa juvenil o prosa seguida encontrará otro tipo de libro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Lumen, en castellano, dentro de Lumen Gráfica. Con 448 páginas de humor gráfico de Maitena, el cartoné aguanta la relectura y el peso de un volumen extenso mejor que una edición flexible. Es la elección adecuada para conservarlo en la estantería y regalarlo; quien prefiera leer en el móvil tendrá que buscar otro título.",
+      "texto": "Todas las superadas llega en tapa dura con 448 páginas, formato adecuado para regalar y para releer en casa. La cubierta rígida protege un tomo grueso de humor gráfico. Para mochila diaria resulta más aparatoso que un libro flexible.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "edicion",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "titulo",
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todas las mujeres alteradas, de Maitena, comparte autora y humor con Todas las superadas, y pone a las mujeres en el título. Las mujeres de mi vida, de Maitena, repite autora y centro femenino con otro enunciado. La elección entre ellos se hace por título y por completar la serie de volúmenes de Maitena.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426431387",
+        "isbn-9788426434005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a22a172d5d8782ec",
+  "fuente_hash": "159b9f6faba4e872",
   "origen": "meta-web"
 }

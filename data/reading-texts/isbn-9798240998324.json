@@ -4,27 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en John Lennon y en la literatura biográfica vinculada al ámbito artístico. Encaja menos con quienes buscan ficción o manuales sobre técnicas de creación artística.",
+      "texto": "John Lennon es la figura que centra Mi Amigo John Lennon, de Henry Ballate, un libro situado entre las biografías, las memorias y el ámbito artístico. Sus 118 páginas lo distinguen de las biografías extensas. Está orientado a lectores adultos interesados en figuras culturales y relatos personales, no a quienes buscan una novela de ficción o un manual de aprendizaje musical.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi Amigo John Lennon se presenta en una edición en tapa blanda de Art Sôlido, con 118 páginas en castellano. Su extensión reducida facilita repartir la lectura en pocas sesiones y llevar el ejemplar durante los desplazamientos. El formato físico también permite conservarlo como parte de una colección de biografías y libros dedicados al ámbito artístico.",
+      "texto": "Mi Amigo John Lennon se presenta en tapa blanda, con 118 páginas y edición de Art Sôlido. Es un volumen físico de extensión breve que puede transportarse sin el peso de una biografía larga y conservarse en una biblioteca personal. Su formato permite consultar directamente los pasajes que interesen al lector.",
       "evidencias": [
         "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0ddbbb7187702e13",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,44 +1,47 @@
 {
   "id": "isbn-9780557510078",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad en castellano de la mano de Nicomedes Zuloaga. No encaja con quien quiere narrativa contemporánea o cómic, porque pertenece a religión y espiritualidad según su catalogación.",
+      "texto": "Nicomedes Zuloaga firma Alquimia espiritual, clasificado en Religión y espiritualidad y publicado en castellano por Lulu Press, Inc. el 15 de julio de 2010. El título une alquimia y espiritual sin subtítulo, colección ni tomo que acote otra cosa. Su ISBN 9780557510078 permite distinguir esta edición de otros títulos con alquimia en el nombre.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 254 páginas sirven para subrayar y guardar en casa. En Kindle se lleva entero en el móvil para lectura fuera de casa, con los dos formatos recogidos.",
+      "texto": "254 páginas tiene Alquimia espiritual en tapa blanda de Lulu Press, Inc., y también consta en Kindle. No consta audiolibro entre sus formatos. Entre el impreso identificado con ISBN 9780557510078 y el Kindle, la diferencia registrada es solo el soporte, porque la ficha de edición es Tapa blanda · Lulu Press, Inc.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se mueve en el mismo ámbito que 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer, con foco en religión y espiritualidad. A diferencia de 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, Alquimia espiritual, de Nicomedes Zuloaga, no se presenta como devocional con tarjetas, sino como título de Lulu Press, Inc. de 254 páginas.",
+      "texto": "La alquimia de proteccion espiritual, de Cyndarion y Galitica, comparte alquimia y espiritual en el título, con protección añadida. Combate Espiritual, de Lorenzo Scupoli, cambia alquimia por combate.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798988975045",
-        "isbn-9798190512571"
+        "isbn-9781021169815",
+        "isbn-9780557708727"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbcfd719b368cbbd",
+  "fuente_hash": "a2aec97782fb87e5",
   "origen": "meta-web"
 }

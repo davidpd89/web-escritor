@@ -1,31 +1,36 @@
 {
   "id": "isbn-9788410360808",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que quieren relacionar inteligencia artificial y comercio desde un manual formativo. No es una opción para quien busque narrativa ni para quien no trabaje o se forme en actividades comerciales.",
+      "texto": "Comercio es el ámbito al que se aplica la Inteligencia Artificial en este título de Beatriz Coronado García. Son 184 páginas en castellano publicadas por Ra-ma S.a. Editorial y Publicaciones. La fecha editorial es 2025-01-10.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, con 184 páginas, una extensión contenida para un manual sobre inteligencia artificial aplicada al comercio. En papel resulta fácil dejar marcas en los apartados que se quieran trasladar a una tienda o a un negocio y revisarlos sin abrir otro dispositivo. Quien prefiera leer en pantalla tendrá que asumir que esa opción no consta.",
+      "texto": "184 páginas en tapa blanda edita Ra-ma S.a. Editorial y Publicaciones. No aparece Kindle ni tapa dura entre los formatos disponibles. Es la edición en castellano fechada el 2025-01-10.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Curso Práctico de Comercio en Internet: Estrategias para optimizar recursos y maximizar beneficios, de Beatriz Coronado García. Comparten el ámbito comercial, pero este libro se organiza alrededor de la inteligencia artificial aplicada.",
+      "texto": "Curso Práctico de Comercio en Internet: Estrategias para optimizar recursos y maximizar beneficios se centra en comercio en Internet y estrategias de recursos. Este otro título, en cambio, pone la Inteligencia Artificial aplicada al comercio en primer plano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387642006"
@@ -34,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9b12f54589031af",
+  "fuente_hash": "78aef354cc1da967",
   "origen": "meta-web"
 }

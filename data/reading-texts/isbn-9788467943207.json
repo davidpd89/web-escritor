@@ -1,32 +1,36 @@
 {
   "id": "isbn-9788467943207",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Eli Cymet y Tyler Moldenhauer y busca arte y diseño de Cuphead, con interés por cómic y novela gráfica y proceso creativo. No encaja con quien busca novela, historia o manual práctico.",
+      "texto": "El arte de Cuphead es el asunto central de El Arte De Cuphead, firmado por Eli Cymet y Tyler Moldenhauer. La obra pertenece al ámbito del arte y el diseño, y sus 264 páginas la distinguen de una guía breve de iniciación al dibujo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura de Norma Editorial, las 264 páginas lucen mejor el material gráfico y aguantan la consulta visual repetida. En Kindle permite llevar el archivo en el móvil y ampliar detalles, aunque pierde tamaño de impresión.",
+      "texto": "El Arte De Cuphead figura en tapa dura y Kindle. La edición impresa de Norma Editorial tiene 264 páginas y se publicó en castellano el 2020-12-11; Kindle constituye la alternativa digital del mismo título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Es base directa de El arte de cuphead IN the delicious last course: 1, que amplía el mismo proyecto a su expansión, con distinto recorte temporal. Frente a otros títulos de arte y diseño del catálogo, este se centra en animación de los años treinta y en el videojuego, no en fotografía o en oficios tradicionales.",
+      "texto": "El arte de cuphead IN the delicious last course: 1 es la referencia más próxima a El Arte De Cuphead: ambos libros están firmados por Eli Cymet y Tyler Moldenhauer y se ocupan del universo visual de Cuphead. El segundo título delimita su contenido a The Delicious Last Course y a su proceso de creación, mientras que El Arte De Cuphead presenta el arte de Cuphead sin esa delimitación en el título.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0016b2b2db1903b",
-  "origen": "meta-web"
+  "fuente_hash": "128041c5b3fdf730",
+  "origen": "copilot-web"
 }

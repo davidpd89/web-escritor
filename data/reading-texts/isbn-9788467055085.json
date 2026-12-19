@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de biografías y memorias e historia interesados en Isabel la Católica. Con 672 páginas de Manuel Fernández Álvarez en edición de Editorial Planeta, ofrece recorrido extenso. No encaja con quien busque ficción breve o manual práctico.",
+      "texto": "La vida de Isabel la Católica es el objeto de estudio de Isabel la Católica (Contemporánea), de Manuel Fernández Álvarez. La obra combina el enfoque biográfico con la historia y desarrolla su asunto en 672 páginas, una extensión propia de un tratamiento amplio de la figura histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en tapa blanda, con 672 páginas en castellano. Ese formato aligera el peso para una lectura prolongada por capítulos. Es la opción recogida para esta edición.",
+      "texto": "Isabel la Católica (Contemporánea) cuenta con 672 páginas encuadernadas en tapa blanda. Editorial Planeta publicó esta edición en castellano el 2019-02-05, con el ISBN 9788467055085. El volumen pertenece a la presentación editorial identificada como Contemporánea.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "idioma",
-        "formato_edicion"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Adolfo Suárez: La opción más difícil (Biografías) comparte el género de biografías y memorias, pero trata una figura contemporánea, mientras que Isabel la Católica (Contemporánea) se centra en una reina medieval. Frente a 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), que es una obra infantil de retratos breves, esta es una biografía extensa para lector adulto.",
+      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, comparte con Isabel la Católica (Contemporánea) el interés por reconstruir una trayectoria personal dentro de la historia. James Shapiro delimita su estudio a un año concreto, mientras que el título de Manuel Fernández Álvarez identifica a Isabel la Católica como sujeto biográfico sin restringirlo a un periodo anual.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427215023",
-        "isbn-9788430628537"
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ed126a4aa3f1272a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

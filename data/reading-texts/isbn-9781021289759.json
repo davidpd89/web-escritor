@@ -1,50 +1,62 @@
 {
   "id": "isbn-9781021289759",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de lectores que desean estudiar el Apocalipsis desde perspectivas históricas, doctrinales y morales. Su carácter de texto bíblico comentado lo distingue tanto de una novela sobre el fin del mundo como de una introducción general a la religión.",
+      "texto": "Lectores de teología e historia del cristianismo hallan en esta obra el Apocalipsis traducido del latín con notas de Antonio Pereira de Figueiredo. La edición de Josef Palacio Y Viana reúne 286 páginas orientadas al comentario doctrinal y moral. Encaja con quien busca cotejar el texto bíblico con glosas históricas y dogmáticas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Publicada por Legare Street Press en 2023, esta edición en castellano tiene 286 páginas y encuadernación en tapa blanda. Reúne una traducción del texto bíblico basada en la Vulgata y anotaciones de carácter histórico, doctrinal y moral.",
+      "texto": "Publicada por Legare Street Press el 2023-07-18, esta edición en castellano reúne 286 páginas en tapa blanda. Incorpora las anotaciones históricas, dogmáticas y morales asociadas a D. Antonio Pereira de Figueiredo bajo la firma de Josef Palacio Y Viana. Su referencia ISBN 9781021289759 la sitúa en el fondo de obras históricas reeditadas.",
       "evidencias": [
         "editorial",
         "fecha_publicacion",
-        "idioma",
         "numero_paginas",
-        "formato_edicion",
+        "idioma",
+        "autores",
+        "isbn13",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El comentario del Apocalipsis se articula aquí mediante tres ejes explícitos en el título: histórico, dogmático y moral. Parte de la versión de la Vulgata trasladada al castellano y prioriza el análisis doctrinal frente a la narración libre. La descripción editorial también lo asocia con historia y religión y espiritualidad.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 286 páginas para leer el texto bíblico y consultar sus anotaciones en papel. Permite señalar pasajes, incorporar apuntes manuscritos y volver a los comentarios durante sucesivas lecturas.",
+      "texto": "Únicamente la tapa blanda figura entre los formatos disponibles para este volumen de 286 páginas. La ficha de Legare Street Press no contempla edición en tapa dura, e-book ni audiolibro. Quien necesite esta traducción anotada trabajará sobre el pliego impreso en rústica.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley el interés por el estudio de cuestiones religiosas y doctrinales. La diferencia reside en el objeto de lectura: esta obra comenta un texto bíblico concreto, mientras que la otra sirve de guía para estudiar las obras de un autor.",
+      "texto": "El Libro Del Profeta Isaías, Tr. Según El Texto De Van Der Hooght Por L. De Usóz I Rio se aproxima por tratar literatura profética bíblica, pero cambia la base textual y el aparato crítico. En cambio, Conducta De Confesores En El Tribunal De La Penitencia: Según Las Instrucciones De San Cárlos Borromeo Y La Doctrina De San Francisco De Sales ... desplaza el foco hacia la práctica pastoral.",
       "evidencias": [
-        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781955761604"
+        "isbn-9781021220387",
+        "isbn-9781021238436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cb1eb2222ec06f7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "597dfbcd32b89cc2",
+  "origen": "gemini-web"
 }

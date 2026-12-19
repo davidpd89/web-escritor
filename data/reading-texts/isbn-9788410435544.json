@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al fútbol interesados en su relación con la libertad y la política. Se aleja de las preferencias de quienes buscan exclusivamente contenidos sobre técnica deportiva o entrenamiento.",
+      "texto": "Ramon Usall une fútbol y libertad en un ensayo de 248 páginas para quien lee deporte con mirada política. No encaja con quien solo busque resultados, crónicas de partidos o ficción deportiva.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Altamarea Ediciones publica Fútbol por la libertad: 54 (Ensayo) en tapa blanda, con 248 páginas en castellano. El formato impreso permite subrayar argumentos, incorporar anotaciones en los márgenes y señalar pasajes sobre la relación entre el fútbol y la libertad. Puede utilizarse tanto para una lectura continuada como para recuperar fragmentos durante debates o consultas posteriores.",
+      "texto": "Ramon Usall une fútbol y libertad en 248 páginas de ensayo, solo en tapa blanda según los formatos disponibles. El papel resulta cómodo para leer en casa, subrayar argumentos y prestar el libro a otro aficionado para comentarlo después. Al no figurar Kindle, no se puede llevar en el móvil ni buscar un nombre dentro del texto con un toque.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balón de Estado: Geopolítica, propaganda y diplomacia deportiva en la historia de los Mundiales comparte el cruce entre fútbol y política, centrado en los Mundiales según su título. Fútbol por la libertad: 54 (Ensayo) pone la libertad como eje.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370674731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1653dbba3e8b0afb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

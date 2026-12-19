@@ -1,40 +1,52 @@
 {
   "id": "isbn-9786076393420",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la responsabilidad individual dentro de las organizaciones y su relación con la obtención de resultados. Su enfoque empresarial se aleja de las lecturas centradas exclusivamente en cuestiones fiscales o financieras.",
+      "texto": "Roger Connors y Tom Smith plantean resultados personales y organizacionales a través de accountability. Quien busque aplicar ese principio en una organización tiene el enfoque declarado en el subtítulo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Accountability es el concepto central de El Principio de Oz, vinculado a resultados personales y organizacionales. El título en inglés, The Oz Principle: Getting Results Through Individual and Organizational Accountability, repite esa doble escala.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 312 páginas en castellano. Su encuadernación permite utilizar el ejemplar físico como material de consulta profesional, incorporar anotaciones y señalar los pasajes que interese revisar.",
+      "texto": "Roger Connors y Tom Smith exponen El Principio de Oz: Logrando Resultados Personales Y Organizacionales a Través de Accountability en 312 páginas de Editorial Planeta, fechado el 26 de enero de 2027. Es un libro de economía y empresa en tapa blanda y castellano, sin versión en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "formato_edicion",
         "idioma",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la gestión empresarial con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. Roger Connors y Tom Smith centran su propuesta en la responsabilidad y los resultados, frente al tratamiento del talento y la transformación tecnológica del otro título.",
+      "texto": "Cuaderno de campo del Project Manager comparte el terreno organizativo, pero se presenta como cuaderno de campo. El algoritmo es el mercado desplaza el foco desde accountability hacia el mercado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9791388243769",
+        "isbn-9791388390418"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "068ecdccfb9329d9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6cc21348253e3741",
+  "origen": "meta-web"
 }

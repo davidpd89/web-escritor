@@ -4,33 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan manga de ciencia ficción en un volumen de 144 páginas. No encaja con quien prefiere narrativa sin dibujos, porque el título lo identifica como manga.",
+      "texto": "Star Wars. The High Republic: El filo del equilibrio nº 01 (manga): 1 (Star Wars: Manga) se identifica en el título como n.º 01. Planeta Cómic lo incluye en cómic y novela gráfica y ciencia ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Planeta Cómic, ligera para transportar un manga de 144 páginas y leerlo en desplazamientos. La cubierta flexible ayuda a abrir el tomo y a colocarlo en la estantería junto a otros volúmenes de la misma línea. No consta en pantalla, así que la lectura es en papel.",
+      "texto": "144 páginas suma el volumen en Tapa blanda de Planeta Cómic, fechado el 2022-11-30. No consta Kindle ni Tapa dura entre sus formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "titulo",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Star Wars Clásicos Marvel USA nº 03: 3 (Star Wars: Cómics Tomo Marvel) porque ambos pertenecen al mismo universo gráfico. Se diferencian en la línea anunciada: este se presenta como manga y el otro como tomo de cómics.",
+      "texto": "Star Wars Darth Vader nº 08: 8 (Star Wars: Cómics Tomo Marvel), de Greg Pak y Varios autores, lleva Cómics Tomo Marvel en el título. El volumen de The High Republic, en cambio, se identifica como manga y como n.º 01.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388101489"
+        "isbn-9788411613095"
       ]
     }
   ],

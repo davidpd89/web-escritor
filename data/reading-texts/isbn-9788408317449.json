@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y lectores que disfrutan de relatos breves de fantasía y aventuras firmados por Antoine de Saint-Exupéry. Queda menos indicada para quien busque una novela extensa o una edición de bolsillo ligera. Cuenta con 128 páginas en castellano.",
+      "texto": "El principito: Incluye las acuarelas del autor, de Antoine de Saint-Exupéry, pertenece a la fantasía infantil y juvenil y conserva su condición de clásico literario. Esta edición incorpora las acuarelas del autor, por lo que la experiencia de lectura combina el relato fantástico con sus ilustraciones.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa dura, una opción resistente para estantería, consulta repetida o regalo en sus 128 páginas. No incluye versión en tapa blanda ni Kindle dentro de los formatos disponibles en la ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y relato con El Principito (edición de lujo con cantos pintados): Con las acuarelas del autor (Biblioteca Saint-Exupéry) y con Mi primer Principito (Castellano - A PARTIR DE 6 AÑOS - ÁLBUMES - Álbumes ilustrados). Frente a esas opciones, esta edición de Austral Editorial reúne 128 páginas con las acuarelas del autor.",
+      "texto": "Austral Editorial publica El principito: Incluye las acuarelas del autor en tapa dura, con 128 páginas en castellano. Esta edición de Antoine de Saint-Exupéry incorpora sus acuarelas y tiene fecha de publicación del 2026-03-25, con una presentación impresa de encuadernación rígida.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi primer Principito (Castellano - A PARTIR DE 6 AÑOS - ÁLBUMES - Álbumes ilustrados) comparte con El principito: Incluye las acuarelas del autor la obra de Antoine de Saint-Exupéry, pero identifica expresamente una edad a partir de los 6 años y su pertenencia a los álbumes ilustrados. El Principito (Pop-up Edition) / The Little Prince: Con ilustraciones desplegables y el texto íntegro de la obra (Biblioteca Saint-Exupéry) incorpora elementos desplegables, mientras que la edición de Austral Editorial incluye las acuarelas del autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491429050",
         "isbn-9788418797453",
+        "isbn-9788412901177",
+        "isbn-9788498386707",
         "isbn-9788469607923"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3624b4a2bd137615",
-  "origen": "gemini-web"
+  "fuente_hash": "cea886c7b9ffb080",
+  "origen": "copilot-web"
 }

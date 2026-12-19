@@ -4,60 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia del siglo XX que buscan una obra centrada en la guerra civil. Su planteamiento histórico lo diferencia de las novelas ambientadas durante el conflicto y de los relatos protagonizados por personajes ficticios.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición limitada en formato de bolsillo dentro de la Colección Especial. El volumen contiene 448 páginas en castellano y corresponde a la publicación de julio de 2026.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Juan Eslava Galán aborda la guerra civil desde la escritura histórica y ensayística. El asunto central es un conflicto del siglo XX, presentado mediante una obra de no ficción cuyo título anticipa una perspectiva deliberadamente incómoda.",
+      "texto": "Guerra civil es el tema histórico que trata Juan Eslava Galán en 448 páginas. Conviene a quien quiere historia contada por ese autor; quien busque una novela sobre ese periodo encontrará otro tipo de libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda facilita el transporte de un volumen histórico de 448 páginas. Es un formato pensado para la lectura física que permite alternar sesiones en casa con desplazamientos sin recurrir a una encuadernación rígida.",
-      "evidencias": [
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La Guerra Fría contada para escépticos comparte autor y periodo histórico con esta obra. Juan Eslava Galán aborda en aquella un conflicto internacional del siglo XX con un tratamiento alejado de la solemnidad, mientras aquí concentra la atención en la guerra civil.",
+      "modulo": "esta_edicion",
+      "texto": "Booket presenta edición limitada a precio especial en libro de bolsillo, dentro de Colección Especial, con 448 páginas. La fecha editorial es 2026-07-01 y el autor es Juan Eslava Galán.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La guerra civil ocupa las 448 páginas de Juan Eslava Galán, contada como historia y no como novela. El propio título avisa de un enfoque que no va a gustar a nadie, declaración útil antes de comprarlo.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "448 páginas en tapa blanda de bolsillo se transportan mejor que un volumen grande de historia y caben en mochila para leer fuera de casa. Booket lo presenta como edición limitada a precio especial, en Colección Especial, dato a valorar si se busca esa presentación concreta. Quien lo quiera en pantalla deberá asumir ese papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de Roma contada para escépticos comparte autor, Juan Eslava Galán, y un título que anuncia historia contada para escépticos. Cambia el periodo y el asunto: Roma frente a la guerra civil que ocupa las 448 páginas de este volumen. Quien ya leyó aquel encontrará aquí al mismo autor aplicado a otro momento histórico.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408326380"
+        "isbn-9788408319849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "66bdd727b01bd845",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

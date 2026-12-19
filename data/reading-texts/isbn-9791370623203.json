@@ -1,40 +1,45 @@
 {
   "id": "isbn-9791370623203",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas que necesitan estudiar contenidos relacionados con el puesto de auxiliar administrativo. Su finalidad formativa responde a una necesidad profesional concreta, distinta de la lectura divulgativa sobre administración.",
+      "texto": "Auxiliar administrativo/a es el puesto de Temario auxiliar administrativo/a, sin número de volumen en el título. Editorial MAD lo presenta como temario de partida frente a sus volúmenes numerados.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 222 páginas en tapa blanda permiten trabajar con el temario sobre papel durante las sesiones de estudio. Esta presentación facilita subrayar conceptos, incorporar notas y localizar contenidos durante los repasos.",
+      "texto": "222 páginas en tapa blanda reúne Temario auxiliar administrativo/a, de Varios autores, en la edición de Editorial MAD en castellano. Su fecha es 2026-10-21 y no hay Kindle ni audiolibro registrados. Frente a vol2 y volm 3, esta entrega sin numeración suma 222 páginas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Administrativo/a temario 1 acceso libre y Administrativo/a seguridad social 2027 temario especifico 1 comparten la finalidad de preparación administrativa. La diferencia está en el puesto o ámbito al que se dirige cada temario: acceso libre, seguridad social o funciones de auxiliar administrativo.",
+      "texto": "Temario auxiliar administrativo/a, vol2 continúa con numeración el mismo puesto, y Temario auxiliar administrativo/a, volm 3 sigue esa serie. Administrativo/a temario 1 acceso libre cambia auxiliar por administrativo/a y añade acceso libre.",
       "evidencias": [
         "titulo",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370623111",
+        "isbn-9791370623173",
+        "isbn-9791370623180",
         "isbn-9791370623234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec661cb68ac1dcc2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0bd840d9b62ed0a3",
+  "origen": "meta-web"
 }

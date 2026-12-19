@@ -1,29 +1,30 @@
 {
   "id": "isbn-9788413819273",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce en Derecho y necesita un análisis de técnicas especiales de investigación frente a criminalidad organizada transnacional. No encaja con quien busca divulgación breve o lectura de iniciación, por sus 468 páginas y su enfoque técnico de la editorial Marcial Pons Ediciones Jurídicas y Sociales.",
+      "texto": "Estanislao Escalante Barreto estudia técnicas especiales de investigación frente a la criminalidad organizada transnacional en 468 páginas. Su lector busca derecho procesal especializado, no divulgación general ni novela negra.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 468 páginas permiten subrayado, notas al margen y consulta continuada en despacho o biblioteca. Al figurar solo Tapa blanda, no hay edición en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "468 páginas jurídicas en tapa blanda funcionan como volumen de estudio y consulta sobre la mesa. Marcial Pons Ediciones Jurídicas y Sociales ofrece solo ese formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02ee0e66960302c6",
+  "fuente_hash": "bf4edeb403a52df9",
   "origen": "meta-web"
 }

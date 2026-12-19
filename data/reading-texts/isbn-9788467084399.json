@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estas memorias encajan con lectores interesados en la vida privada de Isabel Preysler, sus relaciones personales y su experiencia de los cambios sociales en España. El enfoque autobiográfico resulta menos adecuado para quienes buscan una investigación histórica general o una biografía escrita desde una perspectiva externa.",
+      "texto": "La trayectoria personal de Isabel Preysler constituye el centro de Mi verdadera historia: Edición limitada a precio especial (Colección Especial). Sus memorias recorren la infancia en Filipinas, las relaciones amorosas y su presencia en distintas etapas de la sociedad española. El relato está contado desde la perspectiva de la propia protagonista.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -13,19 +14,20 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket presenta estas memorias en una edición limitada de la Colección Especial, encuadernada en tapa dura y con 336 páginas. El volumen está publicado en castellano y corresponde a la edición del 11 de noviembre de 2026.",
+      "texto": "Booket presenta Mi verdadera historia: Edición limitada a precio especial (Colección Especial) como una edición limitada a precio especial. Su publicación está fechada el 11 de noviembre de 2026. El libro de Isabel Preysler contiene 336 páginas en castellano y se identifica mediante el ISBN 9788467084399.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "formato_edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "isbn13"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Isabel Preysler aborda su infancia en Filipinas, las relaciones sentimentales que marcaron su trayectoria y la defensa de su independencia personal. El enfoque autobiográfico combina recuerdos íntimos con su experiencia de la sociedad española y su propia interpretación de los acontecimientos que rodearon su vida pública.",
+      "texto": "Isabel Preysler reconstruye su vida para ofrecer su propia versión de acontecimientos y cuestionar las ideas que han circulado sobre ella. El recorrido comienza en Filipinas y continúa con sus relaciones sentimentales y su participación en la vida social española. La independencia personal y la libertad individual articulan su interpretación de los episodios biográficos.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -33,28 +35,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 336 páginas con cubiertas rígidas, destinada a la lectura convencional, la conservación o el regalo. El audiolibro permite seguir el relato autobiográfico mediante la escucha durante desplazamientos o actividades cotidianas.",
+      "texto": "Mi verdadera historia: Edición limitada a precio especial (Colección Especial) puede encontrarse en tapa dura y audiolibro. El volumen físico de Booket tiene 336 páginas y recoge las memorias de Isabel Preysler. El audiolibro ofrece una modalidad de escucha del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alfredo Kraus: El hombre que cantaba por amor: 13 (Nuestro ilustres canarios), de Santiago Gil, comparte con las memorias de Isabel Preysler el interés por la trayectoria de una figura pública. La diferencia reside en el enfoque: la biografía del tenor se centra en una personalidad vinculada a la música, mientras Isabel Preysler cuenta su propia experiencia familiar, sentimental y social.",
+      "texto": "La vida mejor: El Bola, la fama, el cine y todo lo demás (Imago Mundi) es otra lectura biográfica del catálogo, vinculada a la trayectoria pública de Juan José Ballesta. Mi verdadera historia: Edición limitada a precio especial (Colección Especial) se diferencia por ser una autobiografía de Isabel Preysler que parte de su infancia en Filipinas y revisa sus relaciones personales y su experiencia en la sociedad española.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788494723797"
+        "isbn-9788423365845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "900f10381ce83de5",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

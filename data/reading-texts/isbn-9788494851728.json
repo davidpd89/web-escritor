@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788494851728",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen Psicología esotérica II: Tratado sobre los siete rayos. Tomo II (Escuela arcana) de Alice Bailey y la línea de Escuela arcana. No encaja con quien busca psicología académica o una introducción breve, al tratarse de un tomo extenso de Religión y espiritualidad.",
+      "texto": "Psicología esotérica II: Tratado sobre los siete rayos. Tomo II (Escuela arcana) identifica en su título el tomo II del tratado de Alice Bailey. Su contenido se sitúa en la psicología esotérica y el estudio de los siete rayos, dentro de la temática espiritual dirigida a lectores adultos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda y Kindle, con 880 páginas en edición de Editorial Nous. La tapa blanda sostiene mejor un volumen de este tamaño para lectura pausada; en Kindle se transporta entero en el móvil y permite búsquedas internas del tratado.",
+      "texto": "Editorial Nous presenta Psicología esotérica II: Tratado sobre los siete rayos. Tomo II (Escuela arcana) en tapa blanda y Kindle. La edición impresa reúne 880 páginas en castellano y lleva fecha del 26 de agosto de 2026. Ambas opciones corresponden al tomo II identificado en el título.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Espejismo (Glamour) (Escuela arcana) y Tratado sobre fuego cósmico (Escuela arcana), ambos de Alice Bailey, comparte autora, colección Escuela arcana y temática de religión y espiritualidad. Se diferencia por ser el Tomo II de Tratado sobre los siete rayos, centrado en psicología esotérica, mientras los otros abordan espejismo o fuego cósmico.",
+      "texto": "Tratado sobre 7 rayos 4 -curacion esoterica- (2006) comparte con Psicología esotérica II: Tratado sobre los siete rayos. Tomo II (Escuela arcana) el tratamiento de los rayos en la obra de Alice Bailey. El primero identifica en su título la curación esotérica y el número 4; el segundo señala la psicología esotérica y el tomo II.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788494673443",
-        "isbn-9788412957303"
+        "isbn-9788478084784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91cd2683a3dcbec4",
-  "origen": "meta-web"
+  "fuente_hash": "f6ffc8ec91fec92b",
+  "origen": "copilot-web"
 }

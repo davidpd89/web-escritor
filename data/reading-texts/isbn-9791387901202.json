@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un busca y encuentra de Princesas Disney para jugar en casa en ratos cortos. Con 48 páginas y edición en tapa dura de Libros Disney, es ocio infantil de observación, no una historia con trama larga; quien quiera narrativa seguida no lo encontrará aquí.",
+      "texto": "Buscar a las princesas en jardines secretos es la actividad central que anuncia este libro infantil de Disney. Su pertenencia a la colección ¿Dónde está? lo sitúa entre las propuestas de búsqueda visual, con 48 páginas dedicadas al universo de las princesas. El interés principal está en localizar personajes, no en seguir una narración extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 48 páginas pensadas para abrir, buscar y volver a mirar. Ese cartoné aguanta el uso repetido y funciona bien como regalo que se manipula mucho y se deja a mano.",
+      "texto": "Princesas. ¿Dónde están las Princesas? Jardines secretos (¿Dónde está?) se publica en tapa dura, con 48 páginas en castellano. Libros Disney presenta esta edición como parte de la colección ¿Dónde está?, centrada en la búsqueda de princesas en jardines secretos. Su fecha de publicación es el 2026-09-09.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte mecanismo de busca y encuentra con Disney. ¿Dónde está? Especial Navidad que también propone localizar personajes, pero cambia los jardines secretos por el escenario navideño.",
+      "texto": "Toy Story. ¿Dónde están los juguetes? (¿Dónde está?) comparte con Jardines secretos la búsqueda de elementos dentro de la colección ¿Dónde está?, pero utiliza los juguetes de Toy Story en lugar de las princesas. Zootrópolis. ¿Dónde están Judy y Nick? (¿Dónde está?) mantiene el planteamiento de localizar personajes, aunque centra la búsqueda en Judy y Nick dentro del universo de Zootrópolis.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387902254"
+        "isbn-9791387901578",
+        "isbn-9791387901455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "da395416f3bb2e63",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

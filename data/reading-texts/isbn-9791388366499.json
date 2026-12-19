@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memento Social 2027 está orientado a profesionales, estudiantes o lectores que necesiten consultar material jurídico de Derecho en su trabajo diario. Queda lejos de quienes busquen narrativa, divulgación ligera o lecturas de ocio sin vocación de consulta.",
+      "texto": "Memento Social 2027, de Lefebvre, es el volumen social de 2027 dentro de la serie Memento y está clasificado en derecho. Su extensión, 2212 páginas, lo sitúa como obra de consulta amplia frente a títulos breves de la misma serie. La publicación editorial indicada es el 11 de marzo de 2027.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato disponible para Memento Social 2027, un volumen de 2212 páginas concebido como obra de consulta de escritorio. Su extensión hace que resulte más cómodo tenerlo fijo en el despacho que moverlo a diario o leerlo en el móvil.",
+      "texto": "2212 páginas componen Memento Social 2027, de Lefebvre, en tapa blanda y en castellano. Es el único formato que figura para este volumen social, sin Kindle ni audiolibro indicados. La fecha editorial es el 11 de marzo de 2027.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Formularios Prácticos Social 2027, de Lefebvre, comparte editorial y el terreno laboral, aunque Memento Social 2027 funciona como repertorio general de 2212 páginas frente a un enfoque de formularios. Respecto a Formularios Prácticos Concursales 2027, de Lefebvre, mantiene la misma firma pero se centra en el ámbito social en lugar del concursal.",
+      "texto": "Memento Fiscal 2027 comparte serie y año con Memento Social 2027, cambiando lo social por lo fiscal en el título. Formularios Prácticos Social 2027 mantiene lo social, pero anuncia formularios en vez de memento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388366154",
+        "isbn-9791388366475",
         "isbn-9791388366253"
       ]
     }
@@ -37,5 +40,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c20fd7fdc75f97f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

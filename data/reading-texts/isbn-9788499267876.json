@@ -1,39 +1,43 @@
 {
   "id": "isbn-9788499267876",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca respuestas breves sobre cáncer de mama en general, no con quien espera una novela o una guía extensa. Son 12 páginas de Laura Torrecillas Torres y Cynthia Villarreal Garza, en castellano.",
+      "texto": "Laura Torrecillas Torres y Cynthia Villarreal Garza responden 100 Preguntas clave en...: Cáncer de Mama. Generalidades. Permanyer lo presenta como manual breve sobre generalidades del cáncer de mama.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, así que la elección es esa edición física de 12 páginas. Por su brevedad se consulta y se guarda como un cuadernillo rígido, sin opción digital en esta ficha.",
+      "texto": "12 páginas en tapa dura publica Permanyer para las 100 Preguntas clave sobre cáncer de mama de Laura Torrecillas Torres y Cynthia Villarreal Garza. Es un fascículo muy breve en castellano y no consta en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), también de consulta profesional, este título trata un tema sanitario y no tributario. Se parece en el uso puntual, pero cambia por completo la materia y la autoría.",
+      "texto": "50 Preguntas clave en: Tratamiento del asma: integrando la vía aérea pequeña usa el mismo formato de preguntas clave. Aquí son 100 preguntas sobre cáncer de mama, frente a 50 sobre asma.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869"
+        "isbn-9791388501005",
+        "isbn-9791388501197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2eeb174fcf7f074d",
+  "fuente_hash": "6b0e018660bfb5c8",
   "origen": "meta-web"
 }

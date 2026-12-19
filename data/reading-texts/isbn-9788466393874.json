@@ -1,40 +1,39 @@
 {
   "id": "isbn-9788466393874",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en mejorar sus conocimientos financieros y compartirlos con su familia. Su orientación hacia la gestión del dinero y el crecimiento de los ingresos encaja menos con quienes buscan formación sobre economía académica.",
+      "texto": "Aprender en familia las lecciones de Padre Rico, Padre Pobre es el punto de partida de Robert T. Kiyosaki. El lector buscado quiere aplicar finanzas e ingresos junto a sus seres queridos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura práctica sobre educación financiera aplicada al entorno familiar. Robert T. Kiyosaki traslada sus planteamientos sobre administración del dinero y generación de ingresos a un contexto de aprendizaje compartido entre familiares.",
-      "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 232 páginas de la edición de bolsillo en tapa blanda permiten subrayar conceptos y consultar pasajes durante conversaciones familiares sobre dinero. Kindle facilita la lectura desde dispositivos electrónicos y el audiolibro permite escuchar el contenido durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El coeficiente financiero de la familia articula el manual según su subtítulo. Dominar las finanzas y multiplicar los ingresos aparecen como ejes declarados.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Penguin Bolsillo reúne 232 páginas en libro de bolsillo. Hay también Kindle y audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y temática financiera con Padre rico, padre pobre para jóvenes (edición especial limitada Verano) (Campaña | Ahora por menos). La diferencia reside en el destinatario: aquella obra se orienta al público joven, mientras que esta plantea el aprendizaje económico como una actividad familiar.",
+      "texto": "Padre rico, padre pobre para jóvenes (edición especial limitada Verano) (Campaña | Ahora por menos) apunta por su título a jóvenes. Familia rica, familia lista traslada ese aprendizaje al conjunto familiar.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -45,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01e5709feeaad7e1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1ad5db5e5818f370",
+  "origen": "meta-web"
 }

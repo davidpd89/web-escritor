@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en fantasía, aventuras y ciencia ficción, en una novela de 192 páginas de Álvaro Colomer. Su extensión permite una historia completa sin llegar a un volumen muy largo. No encaja con quien busca narrativa realista para adultos ni con quien prefiere relatos cortos independientes.",
+      "texto": "Álvaro Colomer titula Ahora llega el silencio una novela de 192 páginas publicada por Montena. El silencio anunciado en el título y esa extensión contenida la sitúan para lectores jóvenes que buscan una historia breve firmada por Álvaro Colomer.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es un volumen ligero de 192 páginas de Álvaro Colomer, adecuado para leer en papel una novela juvenil de fantasía, aventuras y ciencia ficción en sesiones seguidas. En Kindle se transporta en el móvil sin cargar el ejemplar, una ventaja si se lee fuera de casa o se alterna con otros libros. El papel conviene para prestar, guardar o releer con el objeto físico; la pantalla conviene para llevarlo siempre disponible. Por su extensión contenida, la tapa blanda no resulta pesada para uso diario.",
+      "texto": "Montena lo publica en tapa blanda con 192 páginas y en Kindle. La elección queda entre esa encuadernación impresa y la lectura digital, sin audiolibro registrado.",
       "evidencias": [
-        "autores",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Aunque caminen por el valle de la muerte, de Álvaro Colomer, por compartir autor y público juvenil. Se diferencia de Los bosques de Upsala (Hispánica), también de Álvaro Colomer, por su orientación juvenil.",
+      "texto": "Aunque caminen por el valle de la muerte, de Álvaro Colomer, comparte autor con Ahora llega el silencio. Los bosques de Upsala (Hispánica) también es de Álvaro Colomer, pero su título traslada el foco a Upsala y a la colección Hispánica.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1593d0134af21828",
+  "fuente_hash": "f5f0a7e9d5353c2e",
   "origen": "meta-web"
 }

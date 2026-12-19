@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de Michela Murgia, con fondo histórico. No encaja con quien quiere ensayo o autoayuda, porque La acabadora (Best Seller | Ficción) es ficción.",
+      "texto": "La acabadora (Best Seller | Ficción), de Michela Murgia, pertenece a la narrativa contemporánea y está publicada en castellano. Sus 192 páginas sitúan la obra entre las novelas de extensión breve, con una lectura de ficción concentrada en un volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda por Penguin Bolsillo, con 192 páginas. Ese tamaño cabe en el abrigo y se lee sin esfuerzo en trayectos cortos.",
+      "texto": "Penguin Bolsillo publica La acabadora (Best Seller | Ficción) en tapa blanda, dentro de su formato de libro de bolsillo. El volumen tiene 192 páginas y corresponde a la edición publicada el 21 de febrero de 2013.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (A)típicas, ambos se listan como narrativa actual. La acabadora (Best Seller | Ficción), de Michela Murgia, es obra de 192 páginas de autoría individual, mientras (A)típicas es de autoría compartida.",
+      "texto": "Ay, William (Best Seller | Ficción), de Elizabeth Strout, es una referencia cercana a La acabadora (Best Seller | Ficción) por su pertenencia a la narrativa de ficción. La diferencia identificable está en la autoría: Elizabeth Strout firma el primero y Michela Murgia el segundo, publicado por Penguin Bolsillo con 192 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
+        "categorias",
+        "editorial",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9788466364133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "98238c96313761ec",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781105021763",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ceremonias y Caminos de Oddé, de Ernesto Valdés Jane, encaja con quien sigue su línea sobre religión y espiritualidad y quiere un texto centrado en Oddé. Quien busque ficción o un ensayo generalista ajeno a ese ámbito no encontrará aquí su lectura.",
+      "texto": "Oddé da título a este trabajo de Ernesto Valdés Jane sobre ceremonias y caminos. Su clasificación en religión y espiritualidad lo coloca junto a otros volúmenes organizados por un nombre propio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 58 páginas en edición de Lulu.com de 2011-12-02. Ese formato de tapa blanda facilita la consulta rápida y el subrayado en papel para un manual breve.",
+      "texto": "58 páginas ocupa Ceremonias y Caminos de Oddé en tapa blanda. Lulu.com publica la edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Caminos de Ifá. Ika y Omolúos, del mismo Ernesto Valdés Jane, Ceremonias y Caminos de Oddé acota el tema a Oddé en 58 páginas. Con Caminos de Ifá. Irete y Omolúos comparte autor y asunto de Ifá, pero cambia el signo tratado.",
+      "texto": "Oddé da un título de ceremonias y caminos, mientras Ceremonias del Kuanaldo prescinde de caminos y nombra el Kuanaldo. También se separa de Ceremonias de Oduduwa. Tomo I, que añade la marca de tomo y centra el nombre en Oduduwa. Ernesto Valdés Jane firma los tres títulos citados.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074226",
-        "isbn-9781105074257"
+        "isbn-9781105021787",
+        "isbn-9781105061837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c623d99cc61bcbc7",
+  "fuente_hash": "d993ea0b72d111b0",
   "origen": "meta-web"
 }

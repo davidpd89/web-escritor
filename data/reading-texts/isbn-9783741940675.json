@@ -1,43 +1,45 @@
 {
   "id": "isbn-9783741940675",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la arquitectura en madera de hoy, en un volumen de Varios autores. No es la opción de quien busca una novela ni de quien quiere un libro centrado en un solo arquitecto.",
+      "texto": "Wood architecture today (ARQUITECTURA) anuncia arquitectura en madera y actualidad ya en el título. Varios autores y Konemann lo ubican en arte y diseño, con 336 páginas centradas en ese material.",
       "evidencias": [
         "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa dura, publicado por Konemann en castellano el 17 de marzo de 2026, con Varios autores. Sus 336 páginas apuntan a hojearlo y consultarlo en casa, sobre una mesa, más que a llevarlo en trayectos. No consta tapa blanda, Kindle ni audiolibro en esta ficha.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "336 páginas en tapa dura componen Wood architecture today (ARQUITECTURA), editado por Konemann en castellano. Fechado en 2026-03-17, no suma tapa blanda ni Kindle a los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a AV casas 2026, de Varios autores, por el terreno de la arquitectura y la vivienda. Se separa de Banksy: I want to be what you saw in me (MISCELANEAS), también de Varios autores, porque aquí el asunto es la arquitectura en madera.",
+      "texto": "Small lofts (ARQUITECTURA) se centra en lofts pequeños, mientras Wood architecture today (ARQUITECTURA) pone el acento en la madera. Exclusive interiors (ARQUITECTURA) comparte la serie, pero su título apunta a interiores.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399265019",
-        "isbn-9789509509504"
+        "isbn-9783741940552",
+        "isbn-9783741940576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7472bebaa97a5327",
+  "fuente_hash": "4051f6c683845658",
   "origen": "meta-web"
 }

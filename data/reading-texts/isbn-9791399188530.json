@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves y clásicos, con el color y Venecia como centro del título de Camillo Boito. Sus 148 páginas permiten leer un texto, detenerse y retomarlo otro día sin seguir una trama larga. No encaja con quien busca una novela extensa, literatura infantil o una historia única desarrollada durante cientos de páginas.",
+      "texto": "Venecia y el color constituyen las referencias explícitas de El color en Venecia, de Camillo Boito. La obra aparece vinculada a los clásicos y los relatos, con una extensión de 148 páginas que permite identificarla como una lectura breve dentro de ese ámbito literario.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, ligera para llevar sus 148 páginas y leer un relato cada vez en casa o en un trayecto. En papel se marca el final de cada texto y se vuelve a El color en Venecia sin abrir una aplicación. Quien prefiera Kindle o audiolibro no los encontrará entre los formatos disponibles.",
+      "texto": "El color en Venecia tiene 148 páginas en tapa blanda, según la edición de Gadir Editorial, S.l. publicada el 20 de agosto de 2014. El volumen está en castellano y se identifica con el ISBN 9791399188530.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, por reunir historias breves. El color en Venecia, de Camillo Boito, se diferencia porque su título centra el color y Venecia, sin anunciar un tema navideño.",
+      "texto": "Antología del cuento grotesco: 1 (Clásica), de Varios autores, permite comparar El color en Venecia con otra propuesta vinculada al relato y la literatura clásica. La antología anuncia una selección de cuentos de varios autores centrada en lo grotesco; el libro de Camillo Boito reúne su referencia temática en el color y Venecia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9788467026191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d253299556c59df",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,45 +1,47 @@
 {
   "id": "isbn-9780557107766",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apunta a lectores de religión y espiritualidad que siguen a Marilya PC Marilya Pc y buscan mensajes de 219 páginas en castellano. No encaja con quien busca historia militar o cómic infantil, porque el libro de Lulu.com está catalogado en religión y espiritualidad.",
+      "texto": "Marilya PC Marilya Pc firma Mensajes Desde El Ahora, 219 páginas de religión y espiritualidad en castellano. Lulu.com lo publicó en 2011, con los mensajes y el ahora como términos del título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias",
         "editorial",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda de Lulu.com con 219 páginas en castellano. La rústica permite llevarlo y releer fragmentos con facilidad.",
+      "texto": "219 páginas forman el ejemplar en tapa blanda de Lulu.com para Mensajes Desde El Ahora, identificado con ISBN 9780557107766. Su fecha editorial es el 7 de noviembre de 2011 y no figura tapa dura, Kindle ni audiolibro entre las opciones de Marilya PC Marilya Pc.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "formato_edicion"
+        "titulo",
+        "isbn13",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte ámbito con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, también devocional cristiano. Frente a Estas doctrinas enseño: Guía de estudio para las Obras de Wesley, de William Jones, Mensajes Desde El Ahora propone un enfoque más directo desde el ahora.",
+      "texto": "ARTÍCULOS Y MENSAJES que inspiran y edifican, de Giovanni Belgrave, comparte la palabra mensajes con Mensajes Desde El Ahora. Giovanni Belgrave añade artículos que inspiran y edifican; Marilya PC Marilya Pc sitúa sus mensajes desde el ahora.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9781387335800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43a015464b7adbed",
+  "fuente_hash": "d72d516463b343cb",
   "origen": "meta-web"
 }

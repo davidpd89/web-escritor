@@ -1,40 +1,41 @@
 {
   "id": "isbn-9788410572546",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Zelda: Ocarina of Time. El Zelda más legendario: XX (Videojuegos legendarios) como objeto de análisis dentro de la colección Videojuegos legendarios. No encaja con quien busque una guía de juego para jugar o una novela, porque la editorial lo incluye en arte y diseño.",
+      "texto": "Zelda: Ocarina of Time da título a esta entrega XX de Videojuegos legendarios. Interesa a quien busca un volumen monográfico sobre ese juego concreto, distinto de un repaso amplio de Zelda.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que acompaña a sus 152 páginas como volumen de colección para conservar y consultar. Quien prefiera leer en el móvil o escuchar el contenido no tiene aquí otra opción de formato.",
+      "texto": "Zelda: Ocarina of Time. El Zelda más legendario: XX (Videojuegos legendarios) tiene una sola opción entre los formatos disponibles: tapa dura. RBA Coleccionables España firma la edición de RBA Coleccionables en castellano, con 152 páginas. La fecha de publicación es 2026-06-25, así que la decisión se reduce a aceptar esa tapa dura de la entrega XX.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y autoría con Zelda. La saga más innovadora: II (Videojuegos legendarios), pero este volumen se centra en Ocarina of Time mientras el otro aborda la saga en conjunto. Frente a Dark Souls. La fantasía oscura más exigente: XVIII (Videojuegos legendarios), también de RBA Coleccionables España, cambia de juego y de universo analizado dentro de la misma colección.",
+      "texto": "Zelda. La saga más innovadora: II (Videojuegos legendarios) amplía el foco a la saga, mientras este volumen XX se concentra en Ocarina of Time. Ambos pertenecen a Videojuegos legendarios, pero uno ordena por serie y el otro por juego.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410571310",
         "isbn-9788411498807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77b10776fdd8f8be",
+  "fuente_hash": "af2ac50adf1849ec",
   "origen": "meta-web"
 }

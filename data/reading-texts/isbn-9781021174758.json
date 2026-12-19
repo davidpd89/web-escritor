@@ -1,50 +1,66 @@
 {
   "id": "isbn-9781021174758",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el estudio bíblico, las traducciones religiosas y la interpretación católica de los textos sagrados. Se aleja de las lecturas destinadas al entretenimiento narrativo o a la divulgación religiosa infantil.",
+      "texto": "Volumen 1 de la traducción anotada de la Vulgata latina al español, pensado para quien busca exégesis vinculada a los Santos Padres y expositores católicos. La autoría figura como Anónimo y encaja en la consulta textual de tradición bíblica.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó en 2023 esta edición de 430 páginas en castellano. El título la identifica como el primer volumen de una traducción bíblica acompañada de anotaciones basadas en la tradición interpretativa católica.",
+      "texto": "Edición en tapa blanda de Legare Street Press con 430 páginas, fechada el 18 de julio de 2023 e identificada con el ISBN 9781021174758. Conserva la ortografía histórica del título en castellano.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Exégesis vinculada a los Santos Padres y expositores católicos acompaña la traducción al español del primer volumen de la Vulgata latina. El enfoque prioriza el respaldo doctrinal y el comentario anotado frente a una lectura continuada sin glosas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen físico de 430 páginas para consultar tanto el texto bíblico como sus anotaciones. Su uso permite combinar la lectura continuada con sesiones de estudio centradas en fragmentos concretos.",
+      "texto": "Edición en tapa blanda de 430 páginas en castellano es la única presentación catalogada para La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 1. Publicada por Legare Street Press el 18 de julio de 2023 bajo el ISBN 9781021174758, carece de versiones en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Curso Superior De Religion el interés por la materia religiosa y la autoría anónima. Este volumen se centra en la traducción bíblica comentada, frente al planteamiento formativo que identifica al otro título.",
+      "texto": "Los Libros Sagrados De Los Psalmos, De Los Proverbios, Del Ecclesiastes, Y De La Prophecia De La Prophecia De Isaias: Traducidos Al Español De La Vulgata Latina, de Anónimo, acota el trabajo a libros poéticos y proféticos concretos en lugar del primer volumen anotado. Por su parte, La Leyenda De Oro Para Cada Dia Del Año: Vidas De Todos Los Santos Que Venera La Iglesia..., de Anónimo, organiza el material por calendario hagiográfico y no por comentario bíblico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781021250063"
+        "isbn-9781021303790",
+        "isbn-9781021245984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba04601dbee9fd46",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d30be531801315e",
+  "origen": "gemini-web"
 }

@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nunca mientas (Best Seller | Ficción) encaja con quienes disfrutan del misterio dentro de la narrativa contemporánea. Resulta menos afín a lectores que prefieren historias costumbristas en las que el suspense no tiene protagonismo.",
+      "texto": "Nunca mientas (Best Seller | Ficción) reúne misterio y aventuras en 320 páginas de Freida McFadden. Su edición de Penguin Bolsillo en castellano apunta a lectores adultos que consumen thriller en formato manejable. No encaja con quien pide ensayo, literatura infantil o una novela romántica como centro.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo reúne 320 páginas en un volumen pensado para transportar y leer fuera de casa. La versión Kindle permite continuar la lectura desde el móvil o un lector electrónico sin llevar el ejemplar físico.",
+      "texto": "Penguin Bolsillo lo ofrece en tapa blanda, formato cómodo para leer fuera de casa. Kindle elimina el peso de las 320 páginas y sirve para retomar en el móvil.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El novio (edición limitada) (Campaña | Ahora por menos) y El secreto de la asistenta (La asistenta 2) (Best Seller | Ficción) comparten autoría con este libro. El primero aborda la obsesión amorosa, mientras que el segundo continúa una historia de suspense anterior.",
+      "texto": "El recluso (Best Seller | Ficción) también es de Freida McFadden, así que la comparación es de autora y género. Nunca mientas (Best Seller | Ficción) suma 320 páginas frente a ese otro título del catálogo.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788466391634",
-        "isbn-9788466379540"
+        "isbn-9788466389747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2ff159bebf539e43",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

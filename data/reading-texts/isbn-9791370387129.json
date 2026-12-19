@@ -1,49 +1,50 @@
 {
   "id": "isbn-9791370387129",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el poder político y en las cuestiones relacionadas con la participación y la representación. Su orientación temática corresponde al análisis político, por lo que no se presenta como una novela ni como un relato de ficción.",
+      "texto": "Voces y votos (Plural -Colombia-) reúne a Juan Carlos Escobar Escobar, Felipe Botero Jaramillo y Saira Daniela Mora Prieto entre sus autores. Tirant Humanidades lo sitúa en Plural -Colombia- y en poder y política.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Voces y votos propone una lectura vinculada al ámbito del poder y la política. Su planteamiento editorial se sitúa en el terreno de las cuestiones políticas y de actualidad, con un enfoque centrado en las relaciones entre sociedad y poder.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Votos es la palabra que orienta Voces y votos (Plural -Colombia-) hacia la política. La autoría colectiva, con nombres como Julián Andrés Guativa Torres y Yelitza del Carmen Manjarres Fernández, marca su planteamiento coral.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 314 páginas. El volumen físico permite organizar la lectura en distintas sesiones y conservar el libro para consultas posteriores; no se ofrecen versiones Kindle ni audiolibro.",
+      "texto": "314 páginas tiene Voces y votos (Plural -Colombia-) en tapa blanda de Tirant Humanidades. La edición en castellano lleva fecha editorial de 27 de noviembre de 2026 y también consta en Kindle. Esas dos presentaciones figuran en formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la sombra del Estado, de Luis de la Corte Ibáñez, comparte el interés por las relaciones entre poder y política. La diferencia está en su foco: ese título aborda el espionaje, las operaciones encubiertas y la desinformación, mientras que Voces y votos se presenta dentro del ámbito más general del poder político.",
+      "texto": "Habitar barrios multiculturales. Participación, relaciones vecinales y convivencia (Plural) se orienta a participación y convivencia en barrios. Voces y votos (Plural -Colombia-) desplaza el interés hacia los votos dentro de Plural -Colombia-.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434441057"
+        "isbn-9791370385903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "986e0450e814f21f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "588bc6ae968279a1",
+  "origen": "meta-web"
 }

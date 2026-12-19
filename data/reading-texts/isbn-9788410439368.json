@@ -4,39 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan narrativa contemporánea en castellano, como la que propone Fíona Scarlett en Espero que seas feliz (Plata). Quien busque novela histórica o relato de género encontrará otra propuesta en el catálogo.",
+      "texto": "Narrativa contemporánea de 256 páginas, Espero que seas feliz, de Fíona Scarlett, encaja con quien busca una lectura breve y actual en castellano; no es la opción más directa para quien persiga fantasía o ciencia ficción. Su extensión facilita terminarla en pocos días.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas forman un volumen manejable para leer en casa o llevar en el bolso. En Kindle, el texto de Fíona Scarlett se lleva entero en el móvil sin cargar con el papel.",
+      "texto": "Entre tapa blanda y Kindle, la primera conviene para subrayar, prestar o regalar un libro de 256 páginas en papel. El formato Kindle resulta más cómodo para viajar ligero o leer en el móvil sin sumar volumen.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Espero que seas feliz (Plata) comparte la narrativa contemporánea y se diferencia en la autoría individual de Fíona Scarlett. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, coincide en el tono contemporáneo y se separa porque este último se presenta como memorias.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c2467356b701138",
-  "origen": "meta-web"
+  "fuente_hash": "12ae8faee0c92e0b",
+  "origen": "gemini-web"
 }

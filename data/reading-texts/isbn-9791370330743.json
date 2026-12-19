@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo que se interesan por la idea de libertad que plantea el título de Sofia Gonzalez Gomez. Sus 160 páginas no encajan con quien busca una novela ni un tratado extenso.",
+      "texto": "Sofia Gonzalez Gomez firma Deseo de ser libres, un ensayo de 160 páginas vinculado a historia y política y actualidad. Quien busque una novela o una lectura infantil no encontrará aquí ese planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Comares en tapa blanda reúne las 160 páginas de Deseo de ser libres en un volumen manejable para leer de una sentada o por partes. Al ser un ensayo de Sofia Gonzalez Gomez, el papel facilita subrayar, doblar una esquina y volver a un pasaje sin depender de una pantalla. Esa misma ligereza lo hace cómodo para llevar en un bolso o mochila, aunque la cubierta flexible protege menos que una tapa dura si se va a prestar o guardar mucho tiempo.",
+      "texto": "Sofia Gonzalez Gomez publica Deseo de ser libres en Editorial Comares, en tapa blanda y con 160 páginas. Es un ensayo breve para llevar a una clase, una reunión o un viaje corto y anotar al margen sin cargar un tomo pesado. Si se prefiere pantalla, escucha o una encuadernación rígida para la estantería, esas vías no aparecen disponibles.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bases conceptuales y evolución histórica del pensamiento panibérico acota su tema al pensamiento panibérico, frente al título más abierto de Deseo de ser libres. Cuatro fronteras: Una reinterpretación de la geopolítica europea desplaza el foco hacia la geopolítica europea.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411024730",
+        "isbn-9788417951665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eebe0cee226b52a2",
+  "fuente_hash": "b38eb1108d975e9e",
   "origen": "meta-web"
 }

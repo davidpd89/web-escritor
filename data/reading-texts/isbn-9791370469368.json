@@ -1,28 +1,29 @@
 {
   "id": "isbn-9791370469368",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las historias ilustradas y de un protagonista que aún no ha visto un bosque. No encaja con quien busque un cómic largo o de aventuras adultas, porque esta obra tiene 62 páginas. El formato de cómic y novela gráfica invita a leerla con calma, página a página.",
+      "texto": "Encaja con lectores infantiles de cómic que siguen a un príncipe que nunca vio un bosque. Sus 62 páginas lo hacen breve y manejable para quien empieza a leer historias en viñetas. No encaja con quien busque una novela juvenil extensa o una lectura solo de texto.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 62 páginas de El príncipe que nunca vio un bosque se leen en una sola sentada y se guardan sin ocupar mucho sitio. El formato en papel favorece mirar las ilustraciones con detalle y volver atrás para releer una viñeta. Al ser una edición breve, resulta práctica para llevar a clase o de viaje.",
+      "texto": "Grupo Editorial Círculo Rojo lo edita en tapa blanda, con 62 páginas en castellano. Es un volumen corto y ligero para manos infantiles, para llevar en la mochila o leer antes de dormir. La cubierta flexible facilita hojearlo sin que resulte rígido.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1b3e0beffc33824",
+  "fuente_hash": "6de5d08f55ad92ae",
   "origen": "meta-web"
 }

@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se hace saber, de Ángel Del Río López, se clasifica en historia y ocio y tiempo libre. Quien busca historia para tiempo libre encaja; quien espera fútbol, Juegos Olímpicos o un Rayo centenario tiene títulos más específicos.",
+      "texto": "Se hace saber, de Ángel Del Río López, se sitúa en el ámbito de la historia y el tiempo libre. Su clasificación temática apunta a lectores interesados en contenidos históricos, mientras que sus 375 páginas permiten distinguirlo de una publicación histórica breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ángel Del Río López aparece en Ediciones la Libreria con 375 páginas en tapa blanda. Es una extensión para leer por tramos en casa, con marcas en las partes de historia que se quieran repasar o comentar. Los formatos disponibles se quedan en papel, sin opción para llevarlo en el móvil.",
+      "texto": "Se hace saber se publica en tapa blanda, con 375 páginas en castellano. Ediciones la Libreria firma esta edición, publicada el 19 de enero de 2026, cuya encuadernación corresponde al formato impreso recogido para este título.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viejos oficios de Madrid, de Ángel Del Río López, comparte autor y mira a oficios antiguos, con sereno y chuzo en su presentación. 100 oficios para el recuerdo (volumen 2): Un viaje por la España rural en busca de las labores del pasado (Vintage y nostalgia), de Eugenio Monesma, también trata oficios, pero desde la España rural.",
+      "texto": "Viejos oficios de Madrid comparte con Se hace saber la autoría de Ángel Del Río López y el interés por la historia. El primero se centra en ocupaciones desaparecidas y evoca figuras como el sereno; Se hace saber figura como una obra histórica de 375 páginas, sin esa delimitación temática en su descripción editorial.",
       "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498736274",
-        "isbn-9791388220289"
+        "isbn-9788498736274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "46dbcdf0d355378e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

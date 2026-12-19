@@ -1,32 +1,35 @@
 {
   "id": "isbn-9781409242864",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una iniciación al futbol en un volumen de 170 páginas de Carmen Colodron Villar. Quien prefiera una propuesta centrada en actividades para educación primaria encontrará ese planteamiento en otros títulos de la autora.",
+      "texto": "Carmen Colodron Villar firma Iniciación al futbol, una iniciación a ese deporte. Quien busca un material de iniciación al futbol, sin etapa escolar declarada en el título, tiene aquí esa opción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Iniciación al futbol se ofrece en Tapa blanda, en la edición de Lulu Press de 170 páginas. Al ser el único formato, la decisión es leerlo en papel, con un volumen manejable para llevarlo a una sesión y consultarlo sobre la marcha. Quien prefiera leer en pantalla no tiene aquí una alternativa digital.",
+      "texto": "Iniciación al futbol, de Carmen Colodron Villar, apareció el 30 de octubre de 2008 en Lulu Press con 170 páginas en tapa blanda. El ISBN 9781409242864 identifica esa edición en castellano. Con 170 páginas, es un volumen extenso para una iniciación deportiva.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Iniciación al fútbol-sala. Propuesta de actividades para el 2º ciclo de educación primaria. Área de educación física, también de Carmen Colodron Villar. La diferencia está en el deporte y en que aquel título anuncia actividades para el 2º ciclo de educación primaria.",
+      "texto": "Iniciación al fútbol-sala. Propuesta de actividades para el 2º ciclo de educación primaria. Área de educación física también es una iniciación, pero al fútbol-sala y para 2º ciclo de educación primaria. Iniciación al futbol se refiere al futbol sin esa delimitación escolar en el título.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781409252443"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efde19752d46edaa",
+  "fuente_hash": "ee1800ec0eae85fa",
   "origen": "meta-web"
 }

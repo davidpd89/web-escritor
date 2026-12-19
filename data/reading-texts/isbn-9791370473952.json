@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores adultos interesados en el bienestar infantil tras la pandemia desde una óptica analítica o jurídica. No está pensado para niños ni para quienes buscan un relato de ficción.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los condicionantes del bienestar infantil. Una perspectiva para después de la pandemia, obra de Iván Rodríguez Pascual y Naiara Berasategi Sancho, examina los factores que inciden en el bienestar de la infancia tras la pandemia. Editado por Editorial Dykinson en 156 páginas, plantea el asunto desde el ensayo y el derecho.",
+      "texto": "Bienestar infantil después de la pandemia es el asunto de Iván Rodríguez Pascual y Naiara Berasategi Sancho. Editorial Dykinson lo publica en 156 páginas para un lector de ensayo y derecho.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,31 +14,40 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La obra se ofrece únicamente en tapa blanda, en castellano y con 156 páginas bajo el sello de Editorial Dykinson. Su tamaño contenido facilita la lectura en mano y el transporte diario para estudio o consulta.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Condicionantes del bienestar infantil se examinan desde una perspectiva para después de la pandemia. El título sitúa el enfoque en factores que condicionan ese bienestar, no en un caso único.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Bienestar infantil tras la pandemia en un solo impreso blando de 156 páginas de Editorial Dykinson. Iván Rodríguez Pascual y Naiara Berasategi Sancho firman la edición en castellano, ISBN 9791370473952, fechada el 2026-12-04. Kindle y audiolibro no aparecen entre los formatos disponibles.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima en tono crítico y social a Contra el castigo (Biblioteca Ciudadana), de Gemma Ubasart, y a Deconstruyendo el problema de la vivienda: Mitos, realidades y políticas para solucionarlo, de Josep María Raya. Mientras el libro de Iván Rodríguez Pascual y Naiara Berasategi Sancho analiza los condicionantes del bienestar infantil tras la pandemia, el de Josep María Raya se enfoca en el acceso a la vivienda en España.",
+      "texto": "Indigencia moral. Ética para una sociedad tardía: 1 (Ética, Bioética y Derecho) comparte terreno ensayístico y jurídico. Aquel plantea ética para una sociedad tardía; este se centra en condicionantes del bienestar infantil tras la pandemia.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387639747",
-        "isbn-9788423441556"
+        "isbn-9791370470456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f07a15cc7f85332",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

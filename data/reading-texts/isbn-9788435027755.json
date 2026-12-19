@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un relato de Waterloo articulado en cuatro jornadas y tres ejércitos, firmado por Bernard Cornwell. Con 480 páginas en tapa blanda, requiere tiempo de lectura continuada y atención al detalle militar. No encaja con quien prefiere ficción histórica breve o una introducción de pocas páginas.",
+      "texto": "La batalla de Waterloo es el centro de este ensayo histórico de Bernard Cornwell, dirigido a lectores interesados en reconstruir acontecimientos militares. El título delimita el análisis a cuatro días, tres ejércitos y tres batallas, una estructura centrada en el desarrollo del enfrentamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la campaña de Waterloo como sucesión de jornadas, ejércitos y choques. Lo firma Bernard Cornwell. El subtítulo lo presenta como ensayo histórico centrado en ese cruce de fuerzas y en su desarrollo por días.",
+      "texto": "Cuatro días, tres ejércitos y tres batallas organizan el enfoque histórico de Waterloo: La historia de cuatro días, tres ejércitos y tres batallas (Ensayo histórico). Bernard Cornwell aborda el acontecimiento desde una perspectiva militar, con el enfrentamiento de Waterloo como eje y una delimitación temporal explícita.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Existe en Tapa blanda con 480 páginas. El acabado blando aligera un tomo extenso y permite subrayar y abrirlo con comodidad. Para consultas con mapas, resulta manejable en mesa y en traslado.",
+      "texto": "Las 480 páginas de Waterloo: La historia de cuatro días, tres ejércitos y tres batallas (Ensayo histórico) se presentan en tapa blanda. La edición en castellano corresponde a Editora y Distribuidora Hispano Americana, S.a., con fecha de publicación del 14 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El sitio de Calais: 3 (Narrativas Históricas), de Bernard Cornwell comparte autor y enfoque de historia militar, pero aquel narra la guerra en Francia y este se centra en Waterloo. Frente a La presa de Sharpe: Batalla de Copenhague 1807 (Narrativas Históricas), de Bernard Cornwell, también de Bernard Cornwell, la diferencia es que aquel es ficción histórica de la serie Sharpe y este se presenta como Ensayo histórico de cuatro días y tres ejércitos.",
+      "texto": "La presa de Sharpe: Batalla de Copenhague 1807 (Narrativas Históricas) también sitúa un enfrentamiento militar en el centro de su título. La diferencia está en el planteamiento: Bernard Cornwell presenta Waterloo: La historia de cuatro días, tres ejércitos y tres batallas (Ensayo histórico) como un ensayo histórico delimitado por cuatro días y tres ejércitos, mientras que el título afín pertenece a Narrativas Históricas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788435065658",
         "isbn-9788435063715"
       ]
     }
@@ -47,5 +49,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "a352c7b644d9f318",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

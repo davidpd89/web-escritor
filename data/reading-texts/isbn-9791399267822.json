@@ -1,43 +1,45 @@
 {
   "id": "isbn-9791399267822",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y lectores interesados en el cultivo ecológico de la vid y la elaboración de vino desde una perspectiva técnica. Su ámbito temático es diferente del de las guías gastronómicas centradas en degustaciones y maridajes.",
+      "texto": "Viticultura y enología ecológicas une viña y vino con el calificativo ecológicas en el manual de Antonio Madrid Vicente. Son 250 páginas para quien se forme en ese ámbito concreto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 250 páginas en tapa blanda y castellano permiten utilizar el volumen como material de estudio y consulta sobre viticultura y enología. El soporte impreso facilita incorporar anotaciones y señalar contenidos para revisarlos durante la formación.",
+      "texto": "Septiembre de 2026 es la fecha recogida para Viticultura y enología ecológicas en Antonio Madrid Vicente, Editor. La edición en castellano suma 250 páginas en tapa blanda, con ISBN 9791399267822. Esa referencia impresa es la única presentación indicada.",
       "evidencias": [
+        "fecha_publicacion",
         "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Bioquímica de los alimentos (ALIMENTACION) y Bromatología (GENERAL), ambos de Antonio Madrid Vicente. Los tres títulos se relacionan con el estudio técnico de los productos alimentarios, aunque Viticultura y enología ecológicas delimita su materia al cultivo de la vid y la producción vinícola ecológica.",
+      "texto": "Granjas lecheras e industrias lácteas ecológicas comparte autor y el calificativo ecológicas, pero cambia viña y vino por granjas lecheras. Bromatología (GENERAL) se mantiene en los alimentos en general, sin viticultura ni enología en el título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412374889",
+        "isbn-9791399267846",
         "isbn-9788412309300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f472ab55e365197",
-  "origen": "chatgpt-web"
+  "fuente_hash": "28c6ebb3c50b0b6b",
+  "origen": "meta-web"
 }

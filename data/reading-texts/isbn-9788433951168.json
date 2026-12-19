@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres cuentos se dirige a lectores adultos interesados en recuerdos de infancia, vínculos familiares y narraciones breves de tono melancólico. Sus celebraciones y escenas domésticas se contemplan desde la memoria; no responde a quien busca aventuras infantiles o una novela de trama continuada.",
+      "texto": "La mirada infantil de Buddy articula Tres cuentos, una reunión de recuerdos familiares ambientados en el sur estadounidense. Truman Capote aborda las celebraciones navideñas y de Acción de Gracias desde una perspectiva que combina los detalles cotidianos de la infancia con la memoria de la pérdida.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El libro reúne tres relatos sobre la infancia de Buddy y las reuniones familiares asociadas a distintas festividades. Truman Capote construye la narración desde los recuerdos y Fede Yankelevich aporta ilustraciones que acompañan objetos, ambientes y gestos vinculados al pasado.",
+      "texto": "Buddy observa las reuniones de su familia desde una perspectiva infantil que adquiere otro significado al convertirse en recuerdo. Truman Capote construye Tres cuentos alrededor de las fiestas navideñas y de Acción de Gracias, donde los pequeños acontecimientos domésticos revelan vínculos afectivos, ausencias y pérdidas. La evocación del pasado determina el tono melancólico de los relatos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,29 +23,33 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Editorial Anagrama es la incorporación de ilustraciones de Fede Yankelevich a los tres relatos de Truman Capote. El volumen tiene 112 páginas en castellano y encuadernación en tapa dura, con imágenes centradas en los objetos y detalles cotidianos asociados a la memoria infantil.",
+      "texto": "Las ilustraciones de Fede Yankelevich acompañan los relatos de Truman Capote y representan objetos, texturas y gestos asociados a los recuerdos de Buddy. Editorial Anagrama publica esta edición en castellano en 2026, con encuadernación en tapa dura e ISBN 9788433951168.",
       "evidencias": [
-        "editorial",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
         "idioma",
-        "edicion",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "formato_edicion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 112 páginas y las ilustraciones en un ejemplar físico apropiado para conservar o regalar. Kindle permite leer los tres relatos en formato digital y transportarlos juntos en un dispositivo, aunque la experiencia visual de las ilustraciones depende de la pantalla utilizada.",
+      "texto": "Tres cuentos tiene una edición de tapa dura de 112 páginas y figura también en formato Kindle. El volumen impreso de Editorial Anagrama reúne los relatos de Truman Capote con las ilustraciones de Fede Yankelevich, que forman parte de la presentación visual de los recuerdos familiares.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial",
-        "edicion"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte con Tres cuentos el formato de narraciones breves y el marco festivo, aunque su título anuncia historias amorosas frente a los recuerdos familiares de Truman Capote. Ambos se diferencian también por su extensión estructural: una colección anuncia 24 historias y la otra reúne tres.",
+      "texto": "Cuentos de invierno (Narrativa) comparte con Tres cuentos la estructura de tres relatos y la presencia de vínculos familiares en situaciones difíciles. Ingvild H. Rishøi presenta, entre otras experiencias, los problemas económicos de una madre observada por su hija; Truman Capote reconstruye las celebraciones de la infancia de Buddy mediante recuerdos familiares e ilustraciones de Fede Yankelevich.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -53,12 +57,12 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9791388019982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "afd4005d6d7f1960",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

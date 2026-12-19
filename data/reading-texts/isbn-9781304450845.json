@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Novela histórica y Aventuras y quiera una historia de Manuel Baldivieso Rossi con trasfondo de misterio. No encaja con quien busque ensayo o manual, porque El Hijo del Cura es narrativa.",
+      "texto": "El Hijo del Cura figura como una obra de misterio en la descripción editorial de Lulu.com. Manuel Baldivieso Rossi firma este título de 318 páginas, asociado también a novela histórica y aventuras, dos vertientes que amplían su clasificación temática.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, edición de Lulu.com en castellano con 318 páginas. Para El Hijo del Cura, de Manuel Baldivieso Rossi, el papel facilita marcar personajes y retomar capítulos en una lectura de varias tardes.",
+      "texto": "El Hijo del Cura se presenta en tapa blanda, con 318 páginas y texto en castellano. Lulu.com publicó esta edición el 2013-10-07, identificada con el ISBN 9781304450845. El volumen de Manuel Baldivieso Rossi figura entre las novelas históricas y de aventuras, mientras que su descripción editorial lo sitúa en misterio.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
         "idioma",
-        "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Al otro lado de la niebla (Novela), ambos proponen Novela histórica con componente de aventura. El Hijo del Cura, de Manuel Baldivieso Rossi, sitúa su trama en torno a un hijo de cura, mientras Al otro lado de la niebla se ambienta en la prehistoria según su descripción.",
+      "texto": "El enigma del retrato y El Hijo del Cura permiten comparar dos títulos vinculados, respectivamente, por la idea de un enigma y por su clasificación editorial como misterio. Desterrados de castilla: Aventura, traición y venganza en las Indias ofrece otro punto de comparación: su título identifica las Indias y la traición como elementos de la obra, mientras que El Hijo del Cura se presenta editorialmente como misterio.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423370849"
+        "isbn-9788410907478",
+        "isbn-9788409953790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63162a27898fa08f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

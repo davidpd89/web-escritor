@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que quieran un texto breve de Thomas Bernhard, de 120 páginas. Quien busque una novela extensa o una lectura infantil tendrá menos encaje.",
+      "texto": "Andar, de Thomas Bernhard, pertenece a la narrativa contemporánea y tiene 120 páginas. La extensión breve y su publicación independiente por Editorial Contraseña permiten identificarlo como una lectura de ficción concentrada en un solo volumen, dentro de la producción del autor.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Andar, de Thomas Bernhard, está disponible solo en tapa blanda en la edición de Editorial Contraseña, con 120 páginas. Es un volumen fino que se puede llevar en un bolsillo amplio o en el bolso para una lectura concentrada y para releer pasajes marcando páginas. La contrapartida es la protección: si se presta o se guarda entre libros más grandes, la cubierta flexible se doblará antes que una rígida.",
+      "texto": "Editorial Contraseña ofrece Andar en una edición de tapa blanda de 120 páginas. El libro está publicado en castellano y su fecha editorial es el 30 de abril de 2025, datos que permiten distinguir esta edición de otras publicaciones de Thomas Bernhard.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con El imitador de voces / Teatro (Literaturas), también de Thomas Bernhard, aunque aquel título anuncia teatro. Frente a 25 últimos veranos (Memorias), Andar se presenta con un título de una sola palabra.",
+      "texto": "El imitador de voces / Teatro (Literaturas), de Thomas Bernhard, permite comparar Andar con otra publicación del mismo autor. Andar pertenece a la narrativa contemporánea y tiene 120 páginas, mientras que El imitador de voces / Teatro (Literaturas) reúne relatos y teatro. La diferencia está en la clasificación literaria y en la presentación de Andar como volumen independiente de Editorial Contraseña.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788420413198",
-        "isbn-9791388136023"
+        "isbn-9788420413198"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a8148bfa078befa5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

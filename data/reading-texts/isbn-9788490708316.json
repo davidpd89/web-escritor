@@ -1,47 +1,48 @@
 {
   "id": "isbn-9788490708316",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca no ficción sobre guías espirituales, con Los milagros existen de Brian Weiss y Amy E. Weiss. Libro de 400 páginas incluido en Religión y espiritualidad; no encaja con quien busque novela o manual práctico sin componente espiritual.",
+      "texto": "Los milagros existen (Best Seller | No Ficción) se sitúa en el ámbito de la espiritualidad y aborda una temática vinculada a las creencias sobre los milagros. Brian Weiss y Amy E. Weiss firman esta obra, que Penguin Bolsillo también relaciona con la psicología y la autoayuda. Su enfoque corresponde a la no ficción espiritual.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Como libro de bolsillo de 400 páginas de Penguin Bolsillo, resulta más llevadero para lectura continuada que una edición en tapa dura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
+        "sinopsis_editorial",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Penguin Bolsillo publica Los milagros existen (Best Seller | No Ficción) en formato de bolsillo con encuadernación de tapa blanda. Esta edición en castellano tiene 400 páginas y apareció en abril de 2019. El volumen pertenece a la línea Best Seller | No Ficción.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "formato_edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los mensajes de los sabios: Nuestros guías espirituales están aquí. Solo hay que escucharlos (Best Seller | No Ficción), de Brian Weiss mantiene autor y temática de guías espirituales, con continuidad directa. Muchas vidas, muchos maestros (Best Seller | No Ficción), de Brian Weiss comparte autor y enfoque de no ficción, pero se centra en regresión y vidas pasadas.",
+      "texto": "Los mensajes de los sabios: Nuestros guías espirituales están aquí. Solo hay que escucharlos (Best Seller | No Ficción) comparte con Los milagros existen (Best Seller | No Ficción) el interés por las experiencias y creencias espirituales. Brian Weiss firma ambas obras, aunque la segunda cuenta también con Amy E. Weiss. La primera centra su título en los guías espirituales y la segunda en los milagros.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788490708323",
-        "isbn-9788490707180",
-        "isbn-9791388038495",
-        "isbn-9788413146065",
-        "isbn-9788416076208"
+        "isbn-9788490708323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e1d2caa4b17475e",
-  "origen": "meta-web"
+  "fuente_hash": "1958b6d62db2c92a",
+  "origen": "copilot-web"
 }

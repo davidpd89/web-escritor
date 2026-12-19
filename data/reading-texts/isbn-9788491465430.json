@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de cómic y novela gráfica de humor que quieren el arranque de Charles M. Schulz. Snoopy y Carlitos 1950-1952 nº 01/25: 1 reúne 368 páginas de tiras originales, así que encaja menos con quien busca novela histórica o relato de fantasía.",
+      "texto": "Snoopy y Carlitos 1950-1952 nº 01/25: 1 (Cómics Clásicos) corresponde al periodo 1950-1952 y el título lo identifica como el n.º 1 de una colección de 25. Charles M. Schulz firma este volumen de cómic y humor, dirigido a quienes desean comenzar la colección por el periodo inicial indicado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura, con 368 páginas de Editorial Planeta. La tapa dura protege la relectura y la conservación de la colección Cómics Clásicos, y aguanta el uso en estantería.",
+      "texto": "Las 368 páginas de Snoopy y Carlitos 1950-1952 nº 01/25: 1 (Cómics Clásicos) se presentan en tapa dura. Editorial Planeta publicó esta edición en castellano el 2018-10-30, dentro de la colección Cómics Clásicos.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con How to be a Grrrrrl (Cómics Clásicos) y con Snoopy y Carlitos 1957-1958 nº 04/25: 4 (Cómics Clásicos), ambos de Charles M. Schulz. Este volumen, Snoopy y Carlitos 1950-1952 nº 01/25: 1, recoge el tramo inicial 1950-1952 en 368 páginas de Editorial Planeta, mientras los otros corresponden a etapas posteriores de la tira.",
+      "texto": "Snoopy y Carlitos 1957-1958 nº 04/25: 4 (Cómics Clásicos) comparte con Snoopy y Carlitos 1950-1952 nº 01/25: 1 (Cómics Clásicos) los personajes, el autor Charles M. Schulz y la colección. La diferencia está en el periodo recogido: el primero identifica 1957-1958 y el n.º 4, mientras que el segundo corresponde a 1950-1952 y lleva el n.º 1.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491737414",
         "isbn-9788491465461"
       ]
     }
@@ -42,5 +40,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "736d635b7a32f602",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,45 +1,42 @@
 {
   "id": "isbn-9789493361850",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bloc de Crucigramas 12 (\"Desafío\") está dirigido a quienes disfrutan resolviendo crucigramas en papel. Sus 192 páginas ofrecen una publicación extensa dentro de los pasatiempos, aunque el título no permite establecer una dificultad concreta. No está orientado a quienes buscan una historia de ficción ni a lectores interesados exclusivamente en juegos visuales.",
+      "texto": "Crucigramas, y no sudokus, definen Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores. Megastar Editorial lo incluye en tiempo libre; el 12 y Desafío del título lo separan de otros blocs de la misma editorial.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bloc de Crucigramas 12 (\"Desafío\") está disponible en tapa blanda y reúne 192 páginas. Este formato facilita llevar el bloc y resolver los pasatiempos directamente sobre papel, sin depender de una pantalla. La edición de Megastar Editorial está publicada en castellano, un dato relevante para una actividad basada en palabras.",
+      "texto": "Megastar Editorial publica 192 páginas en tapa blanda y en castellano. Bloc de Crucigramas 12 (\"Desafío\") consta únicamente en esa edición.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloc de Crucigramas 12 (\"Desafío\") comparte tipo de pasatiempo y autoría con Bloc de Crucigramas 20, ambos de Varios autores. Los dos contienen 192 páginas y se presentan como blocs de crucigramas, pero sus títulos identifican números distintos. La comparación permite elegir entre dos entregas de la misma clase de actividad sin atribuirles diferencias de dificultad que sus descripciones no establecen.",
+      "texto": "Bloc de Crucigramas 20 comparte crucigramas en bloc, pero su título lleva 20 frente al 12 de este volumen. Bloc de Sudokus 12 (\"Desafío\") conserva 12 y Desafío cambiando a sudokus.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789493361928"
+        "isbn-9789493361928",
+        "isbn-9789493482067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bea116cd9083135",
-  "origen": "copilot-web"
+  "fuente_hash": "841dff0a1bb40fde",
+  "origen": "meta-web"
 }

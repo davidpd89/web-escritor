@@ -3,35 +3,27 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, por lo que la elección es entre este formato y no tener el libro en otro soporte. La edición es Tapa blanda · Satori Ediciones C.b., en castellano, con fecha de publicación 2026-06-15. Sus 288 páginas reúnen en un solo volumen El alma poética sin límites: Poesía y ensayos (CLASICOS SATORI), de Kôtarô Takamura, sin dividir la poesía y los ensayos en dos libros.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Cuando en las mañanas y el verde musgo, yo.: Entro por la ventana (DIALOGOS), de Friederike Mayröcker, comparte el trabajo con la imagen poética, pero la autora alemana se apoya en el collage entre vigilia y sueño. Frente a Desde que te vi morir (Hispánica), de Javier Marías, coincide en la presencia de la reflexión, mientras que el libro de Kôtarô Takamura une poesía y ensayo en un mismo volumen.",
+      "modulo": "para_quien",
+      "texto": "Kôtarô Takamura reúne poesía y ensayos en 288 páginas para quien alterna el poema con la reflexión breve. Quien busque una trama continuada o solo versos sin prosa encontrará una mezcla distinta.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788409927623",
-        "isbn-9788420477695"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Kôtarô Takamura reúne poesía y ensayos en 288 páginas en tapa blanda, único formato disponible. El papel ayuda a abrir por una pieza suelta, releer un poema y pasar después a un ensayo sin seguir un orden estricto. Para quien acostumbre a leer poesía en el móvil, aquí la lectura queda ligada al ejemplar físico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "972920c77de46c90",
+  "fuente_hash": "4a4f86c901ec3eb5",
   "origen": "meta-web"
 }

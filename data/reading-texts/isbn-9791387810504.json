@@ -1,41 +1,29 @@
 {
   "id": "isbn-9791387810504",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que buscan una novela extensa de Laura K. Roma. No encaja con quien prefiere lecturas breves o historias sin eje amoroso, porque Lo que nunca fue nuestro (Contraluz) tiene 440 páginas.",
+      "texto": "Dirigido a quienes buscan romance en castellano con un desarrollo extenso de la mano de Laura K. Roma y Contraluz. No encaja con lectores que prefieran ensayo histórico, manuales prácticos o relatos breves.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 440 páginas de Laura K. Roma se leen mejor apoyadas en casa o en un sillón, con el libro físico de Contraluz a mano para avanzar por capítulos. En Kindle, esa extensión larga se transporta en el móvil o el lector electrónico y permite seguir la historia en desplazamientos sin cargar el volumen.",
+      "texto": "Sus 440 páginas en tapa blanda ofrecen una opción física clásica para estantería o regalo, mientras que Kindle permite llevar toda la novela en el móvil o lector digital. No dispone de tapa dura ni audiolibro en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 25 citas y un café (ACTUAL), de Laura Alonso, porque ambos títulos se mueven en el terreno de las relaciones. Se diferencia en el planteamiento que anuncia cada título: Lo que nunca fue nuestro (Contraluz) apunta a algo que no llegó a ser, mientras el otro se organiza en torno a citas y un café.",
-      "evidencias": [
-        "titulo",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791399120578"
+        "formatos_disponibles",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12ccea83bcf3edfe",
-  "origen": "meta-web"
+  "fuente_hash": "1ab57198d9f6180d",
+  "origen": "gemini-web"
 }

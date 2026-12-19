@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea de James Salter y prefieren una novela de extensión contenida. No encaja con quien busque una lectura infantil o juvenil, porque la editorial la sitúa en narrativa contemporánea.",
+      "texto": "Cassada encaja con lectores que buscan narrativa contemporánea con elementos de aventuras en una obra de 224 páginas. Se aleja de los intereses de quienes prefieren lecturas especializadas en historia, divulgación o conocimientos prácticos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas se leen en pocos días y se transportan sin peso. Esa extensión contenida funciona bien para llevar el libro en el bolso y retomarlo en trayectos cortos.",
+      "texto": "La edición en tapa blanda de Salamandra reúne 224 páginas en castellano. Su encuadernación flexible permite llevar el libro durante los desplazamientos cotidianos y conservar un ejemplar físico sin recurrir a una edición de mayor extensión.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a07ad379a63645ce",
-  "origen": "meta-web"
+  "fuente_hash": "8b5dbbf169a7cb0f",
+  "origen": "chatgpt-web"
 }

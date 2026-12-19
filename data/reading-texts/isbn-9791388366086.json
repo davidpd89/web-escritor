@@ -1,38 +1,41 @@
 {
   "id": "isbn-9791388366086",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a las necesidades de profesionales que preparan documentación jurídica para sociedades limitadas y necesitan adaptar modelos a operaciones concretas. Su orientación especializada resulta distinta de la que busca un lector interesado únicamente en conceptos básicos de emprendimiento.",
+      "texto": "Especialistas en sociedades limitadas encuentran modelos para constitución, capital y disolución. Notario, registrador y experto figuran entre los profesionales citados por Lefebvre-El Derecho.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Cada operación de una sociedad limitada se acompaña de sus modelos: escrituras, informes, certificaciones y actas, ordenados según el trámite. Suma además modelos de Sociedad Civil y acceso a software actualizado para completar cada documento.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una consulta profesional basada en documentos jurídicos vinculados a los distintos trámites de una sociedad limitada. Combina formularios con orientaciones doctrinales y jurisprudenciales e incorpora un apartado dedicado específicamente a modelos de Sociedad Civil.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Las 1400 páginas de la edición en tapa blanda permiten revisar los documentos y sus explicaciones desde el despacho. El programa informático incluido facilita el trabajo posterior con los formularios, que pueden modificarse, imprimirse o conservarse en el ordenador.",
+      "texto": "Papel en tapa blanda, 1400 páginas y software actualizado integran Formularios Prácticos Sociedades Limitadas 2027. El programa permite ver notas en cada campo, adaptar el formulario e imprimirlo o archivarlo. Lefebvre-El Derecho lo identifica con el ISBN 9791388366086.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Formularios Prácticos Sociedades Anónimas 2027, de Lefebvre-El Derecho, comparte la finalidad de proporcionar documentación para operaciones mercantiles. Ambos títulos se distinguen por el tipo de sociedad al que atienden, y el dedicado a sociedades limitadas incorpora además modelos de Sociedad Civil.",
+      "texto": "Formularios Prácticos Sociedades Anónimas 2027 comparte documentos por operación y notas doctrinales y jurisprudenciales. Este tomo se limita a sociedades limitadas e incluye modelos de Sociedad Civil.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
         "sinopsis_editorial"
       ],
@@ -43,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bc67680f7da4ff3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "876518528cad249d",
+  "origen": "meta-web"
 }

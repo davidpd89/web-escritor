@@ -4,35 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes buscan recetas de batidos con enfoque depurativo para incorporar a su rutina diaria. No encaja con lectores que prefieren elaboraciones complejas de horno o guisos, ya que su contenido se centra exclusivamente en zumos y smoothies.",
+      "texto": "Zumos depurativos y smoothies ocupan Smoothies: ¡Los mejores zumos depurativos! (VIVIR MEJOR), de Irina Pawassar, incluido en tiempo libre y cocina. Sus 48 páginas lo dejan como recetario corto y temático, centrado en zumos y no en cocina general.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura. Esta edición de 48 páginas es compacta, lo que facilita su manejo en la cocina sin ensuciarse las manos, aunque carece de la portadilla flexible de las tapas blandas.",
+      "texto": "Ilustrados Grijalbo/lumen edita Smoothies: ¡Los mejores zumos depurativos! (VIVIR MEJOR), de Irina Pawassar, en tapa dura y en castellano. Son 48 páginas dentro de VIVIR MEJOR y no constan Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el formato de recetario con «10. El libro del 10.º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs)», de Varios autores, pero se diferencia al centrarse solo en bebidas frías frente a la variedad de platos de cocina general. También se diferencia de «101 platos de pescado y marisco (SABORES)», de Jeni Wright, al no incluir ninguna receta salada con base acuática.",
+      "texto": "Superfoods: Recetas y alimentos del futuro para vivir mejor hoy amplía el foco a recetas y alimentos del futuro. Smoothies: ¡Los mejores zumos depurativos! (VIVIR MEJOR) se concentra en smoothies y zumos depurativos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425342295"
+        "isbn-9788408149507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f2e1dc818585ac8",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "meta-web"
 }

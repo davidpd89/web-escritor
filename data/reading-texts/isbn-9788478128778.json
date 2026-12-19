@@ -1,39 +1,48 @@
 {
   "id": "isbn-9788478128778",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la arquitectura contemporánea de Madrid y en el diseño de su entorno construido. Su enfoque arquitectónico responde a una curiosidad distinta de la de quien busca una novela ambientada en la ciudad.",
+      "texto": "Madrid en el siglo XXI, desde su arquitectura, convoca a quien consulta la ciudad contemporánea. David Delgado Baudet y otros cinco autores firman el volumen.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Arquitectura de Madrid. Siglo XXI limita el asunto a la arquitectura madrileña de este siglo. Ayuntamiento de Madrid figura como editorial del volumen.",
+      "evidencias": [
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 400 páginas dedicadas a la arquitectura madrileña contemporánea. Por su extensión, el ejemplar físico permite repartir la lectura en distintas sesiones, señalar pasajes de interés y conservarlo como material de consulta sobre la ciudad.",
+      "texto": "Ayuntamiento de Madrid edita 400 páginas en tapa blanda en castellano. No constan otros formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por manifestaciones de la cultura visual contemporánea. El libro de arquitectura delimita su atención al entorno construido de Madrid, mientras la obra fotográfica reúne imágenes vinculadas a la historia contemporánea.",
+      "texto": "Madrid siglo 21: Arquitectura Urbanismo Paisaje suma urbanismo y paisaje a la arquitectura madrileña. Arquitectura de Madrid. Siglo XXI se anuncia centrado en arquitectura y reúne a David Delgado Baudet con cinco coautores en 400 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9788449602122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51f644d552c3ead4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e586ca010dcf48f7",
+  "origen": "meta-web"
 }

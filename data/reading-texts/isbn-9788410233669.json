@@ -1,41 +1,42 @@
 {
   "id": "isbn-9788410233669",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere la obra de Adam Smith en edición de Plutón Ediciones dentro de Obras Cumbres. No encaja si busca poesía contemporánea, porque consta de 512 páginas y la editorial la incluye en economía.",
+      "texto": "La riqueza de las naciones (Obras Cumbres) permite acercarse al pensamiento económico de Adam Smith mediante un volumen de 512 páginas. Pertenece a la colección Obras Cumbres de Plutón Ediciones y está publicado en castellano. Su extensión es un dato relevante para quien compara distintas ediciones de esta obra.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 512 páginas en edición de Plutón Ediciones. Ese volumen extenso funciona bien en papel para lectura pausada y consulta.",
+      "texto": "Plutón Ediciones publica La riqueza de las naciones (Obras Cumbres) en tapa blanda, con 512 páginas. El volumen pertenece a Obras Cumbres y salió el 18 de noviembre de 2024. La encuadernación indicada para esta edición es la rústica, correspondiente al formato de tapa blanda.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con La riqueza de las naciones (Ampliada), La riqueza de las naciones (Obras Cumbres) mantiene autor Adam Smith y materia económica, dentro de la colección Obras Cumbres. Con La mano invisible (Serie Great Ideas) comparte autor y base del pensamiento clásico, aunque aquella es una selección breve para otro formato.",
+      "texto": "La riqueza de las naciones: Libros I-II-III y selección de los Libros IV y V (El libro de bolsillo - Ciencias sociales) es otra edición de la obra de Adam Smith. Aquella identifica una selección concreta de los cinco libros y pertenece a El libro de bolsillo - Ciencias sociales; la edición de Plutón Ediciones se presenta dentro de Obras Cumbres y tiene 512 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788430601011",
-        "isbn-9798656057806",
-        "isbn-9791387952884",
         "isbn-9798174107830",
         "isbn-9788420650968"
       ]
@@ -43,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6ac0431c28513ff",
-  "origen": "meta-web"
+  "fuente_hash": "05ac411f664f1586",
+  "origen": "copilot-web"
 }

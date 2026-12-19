@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren relatos que inspiraron películas, firmados por Agatha Christie, Dorothy M. Johnson, Daphne Du Maurier, Fiódor M. Dostoievski y James Joyce. No encaja con quien busca una sola voz autoral, porque aquí conviven cinco autores en 312 páginas y la edición se incluye en novela juvenil.",
+      "texto": "Encaja con lectores juveniles de relatos interesados en historias que inspiraron grandes películas. No encaja con quien busque una sola novela continua, porque reúne varias autorías en 312 páginas.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Los pájaros y otras historias de cine: Relatos que inspiraron grandes películas: 48 (Colección Escolar) consta en tapa blanda, pensada para mochila y uso escolar. Sus 312 páginas se leen por relatos sueltos, sin cargar un volumen rígido ni seguir una sola trama continua. Para trabajo en clase permite marcar un texto concreto y volver a él sin manipular una edición pesada.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda en castellano, con 312 páginas según la edición de Ediciones Siruela. Ese volumen compacto facilita llevarlo a clase o en mochila y leer un relato suelto sin cargar mucho peso.",
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Dublineses, de James Joyce, porque James Joyce también figura entre las autorías de este volumen. Se diferencia de El enigmático míster Quin, de Agatha Christie, centrado en relatos de Agatha Christie frente a una antología de varias firmas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408309475",
+        "isbn-9788408331520"
       ]
     }
   ],

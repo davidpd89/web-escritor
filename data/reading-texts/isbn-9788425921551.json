@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788425921551",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien trabaja con la Obra jurídica completa de Eduardo García de Enterría y necesita reunir en un solo corpus su producción jurídica. No es para quien busca una introducción breve al derecho, por sus 7000 páginas y su encuadre en Derecho.",
+      "texto": "Obra jurídica completa reúne bajo un mismo título la producción jurídica de Eduardo García de Enterría. Con 7000 páginas, su extensión corresponde a una recopilación amplia, dirigida al estudio de la obra del autor y no a una materia jurídica concreta anunciada como asignatura.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,36 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 7000 páginas aguantan el manejo diario en despacho y la conservación en estantería. Es el único formato disponible para esta obra de Eduardo García de Enterría, pensado para consulta continua y archivo a largo plazo.",
+      "texto": "Obra jurídica completa, de Eduardo García de Enterría, se publica en tapa dura bajo el sello Centro de Estudios Politicos y Constitucionales. El volumen reúne 7000 páginas en castellano y su fecha de publicación corresponde a octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eduardo Garcia de enterria. Obra juridica completa coincide en autor y en materia, con el mismo planteamiento de recopilación integral. Abogacía Internacional: Nuevos horizontes de una profesión global también trata derecho, pero desde la práctica internacional actual y no como obra completa de Eduardo García de Enterría.",
+      "texto": "Eduardo García de Enterría. Obra jurídica completa (Estudios y Comentarios) comparte autor, extensión de 7000 páginas y encuadernación en tapa dura con Obra jurídica completa. La diferencia editorial es concreta: Civitas publica la primera dentro de Estudios y Comentarios, mientras que Centro de Estudios Politicos y Constitucionales publica la segunda.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410859715",
-        "isbn-9791388078644"
+        "isbn-9788410859708"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7b7108c723b42cb",
-  "origen": "meta-web"
+  "fuente_hash": "707310a389938513",
+  "origen": "copilot-web"
 }

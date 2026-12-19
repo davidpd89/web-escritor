@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la novela gráfica como medio y quiere conocer varias voces en un mismo volumen de Varios autores. Al ser el número 2, funciona como una entrega de revista para descubrir autores y estilos. No encaja con quien busca una única historia cerrada con un solo protagonista.",
+      "texto": "Revista novela gráfica 2 encaja con lectores interesados en publicaciones de cómic y novela gráfica firmadas por Varios autores. Su condición de revista la diferencia de una novela convencional en prosa, por lo que no responde a quien busca exclusivamente narrativa escrita sin componente gráfico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Novela Gráfica. Sus 256 páginas se leen bien en casa, pasando de una pieza a otra sin prisa. Para coleccionar la revista, la tapa blanda se guarda junto a otros números con facilidad.",
+      "texto": "Las 256 páginas de Revista novela gráfica 2 están disponibles en tapa blanda, dentro de la edición publicada por Novela Gráfica. Este formato físico permite recorrer sus páginas y volver a ellas sin depender de un dispositivo electrónico, una diferencia práctica para quien consulta publicaciones gráficas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el formato colectivo con Creepy nº 09/29: 9 (Terror), de Varios autores, que también reúne piezas de distintos autores en un número. Revista novela gráfica 2 se presenta como revista de novela gráfica en general, mientras Creepy se centra en el terror. Quien disfrute de las antologías encontrará aquí variedad de registros en lugar de un solo género.",
+      "texto": "As Old as Time nº 01: 1 (Disney Manga) y Revista novela gráfica 2 pertenecen al ámbito de la narrativa gráfica y comparten la firma de Varios autores. El primero se identifica expresamente como manga vinculado a Disney, mientras que el segundo se presenta como revista de novela gráfica, sin esa identificación temática.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788411406116"
+        "isbn-9791387920753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "722fb27197b63696",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

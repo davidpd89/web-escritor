@@ -3,32 +3,42 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible es la tapa dura de Hachette, en castellano. Con 128 páginas, resiste bien el uso repetido y las lecturas en voz alta en casa. El formato rígido también ayuda a que el libro aguante en la mochila del colegio.",
+      "modulo": "para_quien",
+      "texto": "Las bromas y las aventuras infantiles definen La biblioteca rosa. Stitch, 9. Con bromas y a lo loco, de Théo Duval. Sus 128 páginas encajan con lectores que buscan historias de humor y personajes recurrentes; no es una lectura orientada a quienes prefieren relatos realistas para adultos.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 128 páginas se presentan en tapa dura, el formato de La biblioteca rosa. Stitch, 9. Con bromas y a lo loco publicado por Hachette. Esta encuadernación permite conservar el volumen en una colección infantil y utilizarlo como libro físico de regalo, aunque ocupa más espacio que una edición digital.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y los normandos. Edición especial, de René Goscinny, comparte con este volumen de Théo Duval el humor y las aventuras. La diferencia está en la autoría y en los personajes: aquí el protagonista es Stitch, no los galos de Astérix.",
+      "texto": "La Biblioteca Rosa. Una casa de locos, 13. ¡Otra vez albóndigas!, de Théo Duval, comparte con La biblioteca rosa. Stitch, 9. Con bromas y a lo loco la autoría, el humor y la orientación infantil. La diferencia está en los personajes y el planteamiento anunciado: uno gira alrededor de una casa de locos y las albóndigas, mientras que el otro se centra en Stitch y sus bromas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788469646472"
+        "isbn-9788410301443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2158bf16ed810d7d",
-  "origen": "meta-web"
+  "fuente_hash": "6d1194e2c6feda22",
+  "origen": "copilot-web"
 }

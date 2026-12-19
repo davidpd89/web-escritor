@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una biografía de una ingeniera española que compatibiliza maternidad y trabajo tras un diagnóstico médico. Lo improbable no es imposible: La historia de una madre que llegó a la Luna (Biografías y memorias), de María Jesús Puerta Angulo, no encaja con quien espera ficción o un manual sobre inteligencia artificial para empresas.",
+      "texto": "El testimonio real de una ingeniera española frente al cáncer de mama y a un reto de la NASA sitúa a Lo improbable no es imposible: La historia de una madre que llegó a la Luna (Biografías y memorias) en el terreno de las memorias breves. Sus 176 páginas se dirigen a quienes buscan relatos de superación técnica y familiar.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "María Jesús Puerta Angulo relata cómo su diagnóstico impulsó un modelo de inteligencia artificial para detección precoz y su participación en una convocatoria sobre reciclaje lunar. El enfoque combina experiencia clínica, ingeniería aplicada y motivación dirigida a sus hijos.",
+      "evidencias": [
         "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata el cáncer de mama desde la vivencia como paciente y la respuesta con un modelo de inteligencia artificial para detección precoz inspirado en esa experiencia. Aborda la creación de dos proyectos con el mismo nombre y la participación en una convocatoria para reciclar material lunar, con la maternidad y el trabajo de ingeniería como ejes.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas se transportan bien y funcionan para préstamo, con los proyectos llamados Esperanza a mano para subrayar. En Kindle, entre los formatos disponibles, permite llevar el texto completo en el móvil y retomar la lectura entre consultas.",
+      "texto": "Grijalbo edita Lo improbable no es imposible: La historia de una madre que llegó a la Luna (Biografías y memorias) en tapa blanda, con 176 páginas, y además está disponible en Kindle. Quienes busquen lectura breve en papel tienen el ejemplar de 176 páginas, y quienes prioricen el lector electrónico cuentan con la versión digital.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1 de 700. Mi historia, de Rocío Ortega López, que también parte de una vivencia personal contada en primera persona, este libro centra el relato en el cruce entre maternidad, ingeniería y proyectos con nombre Esperanza. Con Saben que lo sé todo: Mi vida en Françafrique, de Robert Bourgi, Frédéric Lejeal, comparte el enfoque de memorias, pero aquí el eje es científico y familiar, no político.",
+      "texto": "Frente a La arboleda perdida: Memorias completas (Contemporáneos), centrada en la trayectoria literaria del siglo XX y la generación del 27, este volumen condensa un episodio vital reciente ligado a la ciencia y la enfermedad. Respecto a Sacando pecho; una manera de entender la política (Memorias y biografías), desplaza el eje desde la vida pública e institucional hacia el testimonio doméstico y tecnológico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388202933"
+        "isbn-9791387811754",
+        "isbn-9791370205652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "11883b4e3c4ac466",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

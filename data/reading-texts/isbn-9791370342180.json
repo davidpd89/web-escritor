@@ -4,35 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la Historia a través de 33 niñas protagonistas. Carmen Blázquez Gil e Isabel Ortiz Vera firman 128 páginas, un extensión que no corresponde a un álbum breve ni a quien busca ficción fantástica.",
+      "texto": "Las 33 niñas protagonistas de la Historia (Cambiando el mundo) sitúan el interés del libro en las figuras femeninas y su presencia en la historia. Sus 128 páginas, de Carmen Blázquez Gil e Isabel Ortiz Vera, corresponden a una obra infantil de contenido histórico. No está orientada a quien busca ficción fantástica ni una novela de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, práctica para conservar y regalar un libro de 128 páginas. No hay tapa blanda, Kindle ni audiolibro entre los formatos disponibles para esta edición.",
+      "texto": "33 niñas protagonistas de la Historia (Cambiando el mundo) se publica en tapa dura, con 128 páginas, bajo el sello Susaeta Ediciones. La encuadernación rígida resulta práctica para conservar el libro, consultarlo repetidamente o entregarlo como regalo. Su contenido histórico infantil puede leerse directamente en el ejemplar impreso.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte planteamiento con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert, porque ambos reúnen mujeres vinculadas a cambios o a la Historia. La diferencia está en el foco y la cifra del título: aquí son 33 niñas protagonistas de la Historia (Cambiando el mundo).",
+      "texto": "100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert, comparte con 33 niñas protagonistas de la Historia (Cambiando el mundo) el interés por figuras femeninas y su relación con la historia. La diferencia principal está en el enfoque anunciado: el primero reúne 100 mujeres, mientras que el segundo se centra en 33 niñas. También cambian las autoras: Sandra Elmert frente a Carmen Blázquez Gil e Isabel Ortiz Vera.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427215023"
+        "isbn-9788427215023",
+        "isbn-9788466239097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd825b172f57aa2b",
-  "origen": "meta-web"
+  "fuente_hash": "bb9d77de2530839d",
+  "origen": "copilot-web"
 }

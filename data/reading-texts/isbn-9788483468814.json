@@ -4,45 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ars Magica (Best Seller | Ficción), de Nerea Riesgo, encaja con quien busca Novela histórica con presencia de aventuras, fantasía, narrativa contemporánea y novela juvenil según la editorial. Sus 448 páginas piden tiempo de lectura continuada; quien no quiera novela histórica en libro de bolsillo tiene otras opciones en el catálogo.",
+      "texto": "Ars Magica (Best Seller | Ficción), de Nerea Riesgo, reúne las referencias de aventura, fantasía y novela histórica presentes en su identificación editorial. Su clasificación principal es la novela histórica, aunque la editorial también la relaciona con la narrativa contemporánea y juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura en Tapa blanda, como libro de bolsillo de Penguin Bolsillo con 448 páginas. Ese formato pesa poco, se lleva en mochila y aguanta bien como ejemplar de lectura diaria y de regalo.",
+      "texto": "Ars Magica (Best Seller | Ficción) se presenta en un libro de bolsillo de 448 páginas con encuadernación de tapa blanda. Penguin Bolsillo publica esta edición en castellano de la novela de Nerea Riesgo.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, porque ambos trabajan un fondo histórico con supervivencia y conflicto, aunque Ars Magica (Best Seller | Ficción) es novela en prosa de Nerea Riesgo y el otro es cómic europeo de dos autores. Frente a 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, coincide en publicarse en castellano como libro de autor único y se distingue en voz autoral y en el periodo que retrata.",
+      "texto": "Una dama en juego (Best Seller | Ficción), de Carla Montero, comparte con Ars Magica (Best Seller | Ficción) su pertenencia a la colección Best Seller | Ficción. Para distinguirlas, Ars Magica cuenta con una identificación editorial que incluye aventuras y fantasía junto a la novela histórica; el título de Carla Montero no permite atribuirle esa misma combinación.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "idioma",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788467985542",
-        "isbn-9798951264879"
+        "isbn-9788499089119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bfc898625cf2b1cd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

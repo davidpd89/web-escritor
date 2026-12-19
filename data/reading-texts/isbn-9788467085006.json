@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El honor de los espías encaja con lectores interesados en el espionaje, las relaciones internacionales y los conflictos políticos contemporáneos. Se aleja de las preferencias de quienes buscan una novela policiaca centrada en resolver un asesinato.",
+      "texto": "Europa y Rusia en nuestros días centran el interés de quien sigue conflictos actuales entre servicios de Inteligencia. Pablo Zarrabeitia plantea esa guerra secreta como eje de El honor de los espías, sin trasladarla a otra época.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de espionaje contemporáneo que sitúa su conflicto en las operaciones encubiertas entre Europa y Rusia. La actividad de los servicios de inteligencia constituye el eje de una ficción vinculada a las tensiones geopolíticas actuales.",
+      "texto": "Novela negra es la etiqueta editorial para esta historia de espionaje contemporáneo. El conflicto no gira en torno a un caso policial cerrado, sino a una confrontación entre Europa y Rusia.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -21,30 +21,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas contiene 424 páginas. Su encuadernación flexible permite alternar la lectura en casa con los desplazamientos y conservar el ejemplar en una biblioteca personal.",
+      "texto": "424 páginas tiene la rústica con solapas de Editorial Espasa. Kindle figura como alternativa a esa tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El honor de los espías comparte con Hielo el género del thriller, aunque sus conflictos se desarrollan en ámbitos distintos: el espionaje internacional frente al entorno rural. El asesinato de Roger Ackroyd (Edición especial con cantos tintados) pertenece, en cambio, a la tradición de la investigación detectivesca.",
+      "texto": "Hielo, de José Camacho, comparte el clima de thriller, aunque se sitúa en un ámbito rural español con atmósfera de noir nórdico. El honor de los espías se desplaza en cambio a la guerra secreta entre Europa y Rusia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083934",
         "isbn-9788467084542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da468e6aae216e23",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a8506c88e050391c",
+  "origen": "meta-web"
 }

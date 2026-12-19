@@ -4,18 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer a Sherlock Holmes en una selección amplia de Arthur Conan Doyle. No encaja con quien busque una única novela corta, porque esta edición consta de 5000 páginas.",
+      "texto": "UNIVERSO y el número 12 identifican esta selección de Sherlock Holmes firmada por Arthur Conan Doyle. Olmak Trade cita 5000 páginas y fecha el 2026-10-31, una extensión que conviene comprobar antes de elegirla frente a un caso suelto.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 5000 páginas piden un lugar fijo de lectura y no se prestan a llevar el volumen entero en la mano. Sirve como ejemplar de consulta y relectura en casa para quien quiere tener reunido lo mejor de Sherlock Holmes.",
+      "texto": "2026-10-31 es la fecha citada por Olmak Trade para sus 5000 páginas en tapa blanda. No aparece Kindle, audiolibro ni tapa dura como alternativa para Lo mejor de Sherlock Holmes: 12 (UNIVERSO).",
       "evidencias": [
+        "fecha_publicacion",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
         "titulo"
@@ -23,16 +26,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A Study in Scarlet: 1 (Universales), de Arthur Conan Doyle, este volumen ofrece una selección amplia en lugar de una sola entrega. Frente a El sabueso de los Baskerville (Clásicos de la literatura), de Arthur Conan Doyle, comparte autor y personaje, pero aquí el lector encuentra varios casos reunidos y no una única investigación.",
+      "texto": "Los mejores casos de Sherlock Holmes (CLÁSICOS - Clásicos a Medida) usa una fórmula parecida de selección, pero en CLÁSICOS - Clásicos a Medida. Colección Sherlock Holmes: El valle del terror (The Sherlock Holmes collection) nombra un caso concreto, El valle del terror.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370198619",
-        "isbn-9791370310059"
+        "isbn-9788469885598",
+        "isbn-9788413935225"
       ]
     }
   ],

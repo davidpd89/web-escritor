@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de clásicos y aventuras interesados en Viajes de Gulliver, de Jonathan Swift. Sus 416 páginas lo sitúan como una lectura extensa; quien busque fantasía breve o una historia actual encontrará un planteamiento distinto.",
+      "texto": "Viajes de Gulliver encaja con lectores adultos interesados en los clásicos de aventuras y en la fantasía literaria. La combinación de ambos géneros permite distinguirlo de una novela de aventuras realistas. Quien busque una historia contemporánea o una lectura breve debe tener en cuenta que esta edición de Jonathan Swift alcanza las 416 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,28 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, una presentación resistente para conservar y regalar sus 416 páginas. Es una edición pensada para estantería y relectura, más que para llevarla a diario en un bolsillo.",
+      "texto": "Las 416 páginas de Viajes de Gulliver se presentan en tapa dura, en una edición de Austral Editorial publicada en castellano. Es una opción física para conservar en la biblioteca o regalar a quien coleccione clásicos. El volumen permite consultar y releer el texto sin depender de un dispositivo electrónico.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es Los Viajes De Gulliver/ Gulliver's Journey (Clasicos Para La Juventud / Youth Classics), también de Jonathan Swift, pero orientada por su título a la juventud. Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte aventura y magia, aunque es una serie actual para otro público.",
+      "texto": "Los Viajes De Gulliver/ Gulliver's Journey (Clasicos Para La Juventud / Youth Classics) es la comparación más directa con Viajes de Gulliver: ambos títulos corresponden a Jonathan Swift. La diferencia visible está en su presentación: el primero se identifica como un clásico para la juventud, mientras que Viajes de Gulliver pertenece a una edición de Austral Editorial en tapa dura de 416 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9789871129485",
-        "isbn-9791387972936"
+        "isbn-9789871129485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8583e2aec2fb55d2",
-  "origen": "meta-web"
+  "fuente_hash": "5a0cbc6dbf0c9793",
+  "origen": "copilot-web"
 }

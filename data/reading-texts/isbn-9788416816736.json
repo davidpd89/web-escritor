@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan humor en formato de cómic y conocen Pokémon Go!, como indica el título de Jose Fonollosa. No encaja con quien busca una novela sin dibujos ni con quien no le interesa esa parodia.",
+      "texto": "Pokémon Go! es el objeto de la parodia que anuncia Go!: ¡La parodia más descarada de Pokémon Go!, de Jose Fonollosa. Es un cómic juvenil de humor de 72 páginas publicado por Editorial Planeta.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, un formato resistente para sus 72 páginas y para hojearlo varias veces. También funciona bien como regalo por esa cubierta rígida.",
+      "texto": "Editorial Planeta lo presenta en tapa dura y con 72 páginas. Los formatos disponibles se limitan a esa tapa dura, sin Kindle ni audiolibro registrados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Fornait (Biblioteca Planeta), también de Jose Fonollosa, por compartir autoría. Se diferencia de A calzón quitado (La Volátil), de Agustina Guerrero, porque cambia la autoría y el asunto parodiado.",
+      "texto": "Fornait (Biblioteca Planeta), de Jose Fonollosa, comparte autor con Go!: ¡La parodia más descarada de Pokémon Go! pero pertenece a Biblioteca Planeta. Gintama nº 09/26: 9 (Manga Shonen), de Hideaki Sorachi, se diferencia por autor y por la colección Manga Shonen.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491733621",
-        "isbn-9788426403377"
+        "isbn-9791387919177"
       ]
     }
   ],

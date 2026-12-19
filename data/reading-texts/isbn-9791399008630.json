@@ -3,30 +3,28 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, en La biblioteca de Carfax. Sus 224 páginas hacen un volumen fácil de llevar para leer de una sentada larga, con la fragilidad propia de una cubierta flexible.",
+      "modulo": "para_quien",
+      "texto": "Naomi A. Hintze firma Pesadilla bajo la lluvia, terror en 224 páginas editado por La biblioteca de Carfax. Sirve a quien busca una novela de terror de extensión media; quien evite el género o quiera misterio policial sin terror encontrará aquí otra cosa.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede poner junto a A ciegas: 51 (Noches Negras), de Josh Malerman, dentro de lecturas de miedo para adultos. Se diferencia por la autoría de Naomi A. Hintze y por situar la pesadilla bajo la lluvia ya en el título.",
+      "modulo": "que_formato_elegir",
+      "texto": "224 páginas de terror constan solo en tapa blanda. El ejemplar se sostiene con facilidad para una sesión larga y se guarda sin ocupar mucho; sin Kindle entre los formatos, no hay opción de leerlo en pantalla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9791387690458"
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "997675c4646e5c4e",
+  "fuente_hash": "fbfd405b7e833a13",
   "origen": "meta-web"
 }

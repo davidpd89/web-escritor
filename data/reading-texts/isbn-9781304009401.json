@@ -1,32 +1,33 @@
 {
   "id": "isbn-9781304009401",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en economía y empresa y quiere entender cómo el sistema de transporte público afecta a los negocios. No encaja con quien busca ficción o una introducción general sin enfoque técnico.",
+      "texto": "Dr.Ing.José Antonio Valles Romero cuantifica el impacto económico en los negocios originado por el sistema público al que alude su título. Su lector es quien necesita medir ese efecto sobre negocios concretos, con un planteamiento de determinación económica y no una visión general.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 230 páginas en edición de Lulu Press. Ese formato facilita subrayar y llevarlo a clase o a reuniones.",
+      "texto": "Lulu Press lo edita únicamente en tapa blanda, con 230 páginas. La fecha de esta edición en castellano es 2013-05-08.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Manual de Prácticas Logística y Cadena de Suministro, de Dr.Ing.José Antonio Valles Romero, comparte autor y ámbito de empresa y operaciones. Este libro se centra en el impacto económico del transporte público, mientras el otro se centra en prácticas de logística.",
+      "texto": "Manual de Prácticas Logística y Cadena de Suministro, también de Dr.Ing.José Antonio Valles Romero, se orienta a prácticas de logística y cadena de suministro. Este otro título se diferencia porque cuantifica un impacto económico en los negocios.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781329779280"
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e34bb68294eccc7",
+  "fuente_hash": "418c505263f12e14",
   "origen": "meta-web"
 }
