@@ -168,11 +168,28 @@ jobs:
         previos) y cada job reconstruía. La clave es la huella de git (día + FUENTES versionadas), igual en todo job,
         y la marca .local/ va en la caché para que un asegurar() posterior (arbol_publicado) no reconstruya."""
         texto = (ROOT / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
-        self.assertIn('key: generados-v3-${{ steps.huella.outputs.huella }}', texto)
+        self.assertIn('key: generados-v4-${{ steps.huella.outputs.huella }}', texto)
         self.assertIn('python3 scripts/materializar_generados.py --huella', texto)
         # restore, restore2 (tras esperar al productor, ADR 0003 fase 1c) y save
         self.assertEqual(texto.count('          ' + mat.HUELLA.as_posix() + chr(10)), 3)
         self.assertNotIn("hashFiles('data/**'", texto)
+
+    def test_la_cache_lleva_las_carpetas_de_salida_de_la_cadena(self):
+        """19/12: el radar escribe en convocatorias-escritores/ y depende del día; la caché no la llevaba y tras
+        medianoche cada job restauraba el pagefind de hoy junto al HTML del commit (pagefind/ is stale en toda PR).
+        Toda carpeta --out/--output de la cadena (salvo la raíz) va en las tres listas de rutas, y las tres son iguales."""
+        import re
+        texto = (ROOT / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
+        listas = [b for b in re.findall(r'path: \|\n((?:          \S.*\n)+)', texto) if 'pagefind' in b and 'recomendaciones' in b]
+        self.assertEqual(len(listas), 3)
+        self.assertEqual(len(set(listas)), 1, 'restore, restore2 y save deben guardar lo mismo')
+        rutas = {linea.strip() for linea in listas[0].splitlines()}
+        for builder in mat.BUILDERS:
+            for flag in ('--out', '--output'):
+                if flag in builder:
+                    salida = builder[builder.index(flag) + 1]
+                    if salida != '.':
+                        self.assertIn(salida, rutas, f'{builder[0]} escribe en {salida}/ y la caché no lo lleva')
 
     def test_fuentes_son_el_cierre_de_imports_de_los_builders(self):
         import ast
