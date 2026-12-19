@@ -381,8 +381,8 @@ class LimiteSolicitudesTest(MismoChatTest):
             with self.assertRaises(copilot_web.SinCupo) as segundo:
                 send('lote', 9264, 5, self.un_turno)
         self.assertEqual(primero.exception.segundos, 5 * 60)
-        self.assertEqual(segundo.exception.segundos, 10 * 60)
-        self.assertEqual([c.args[0] for c in self.control.pause.call_args_list], [300, 600])
+        self.assertEqual(segundo.exception.segundos, copilot_web.TRAMO_PAUSA_S)
+        self.assertEqual([c.args[0] for c in self.control.pause.call_args_list], [300, 900])
 
     def test_old_notice_in_the_same_chat_does_not_pause_again(self):
         nav = Navegador()
@@ -391,9 +391,17 @@ class LimiteSolicitudesTest(MismoChatTest):
             send('lote', 9264, 5, self.un_turno)
         self.control.pause.assert_not_called()
 
-    def test_every_wait_stays_under_the_supervisor_hang_window(self):
-        self.assertLess(max(copilot_web.LIMITE_ESPERAS_S), 15 * 60)
+    def test_waits_grow_and_stop_at_the_longest(self):
         self.assertEqual(copilot_web.espera_limite(99), max(copilot_web.LIMITE_ESPERAS_S))
+        self.assertEqual(list(copilot_web.LIMITE_ESPERAS_S), sorted(copilot_web.LIMITE_ESPERAS_S))
+
+    def test_a_long_pause_is_served_in_slices_under_the_supervisor_hang_window(self):
+        control = mock.Mock()
+        control.remaining.return_value = 3600
+        with self.assertRaises(copilot_web.SinCupo) as ctx:
+            copilot_web.comprobar_pausa(control, sleep=lambda _s: None)
+        self.assertLessEqual(ctx.exception.segundos, copilot_web.TRAMO_PAUSA_S)
+        self.assertLess(copilot_web.TRAMO_PAUSA_S, 15 * 60)
 
     def test_notice_text_is_recognised(self):
         self.assertTrue(copilot_web.LIMITE.search('No podemos responder temporalmente a este volumen de solicitudes.'))
