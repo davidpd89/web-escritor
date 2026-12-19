@@ -822,12 +822,9 @@
   function scheduleHomeEditorialFallback() {
     setTimeout(() => {
       if (root.dataset.homeEditorialV3 === 'true') return;
-      const style = document.createElement('style');
-      style.textContent = 'html.v1[data-lrb-home="true"]:not([data-home-editorial-v3="true"]) .river-grid,'
-        + 'html.v1[data-lrb-home="true"]:not([data-home-editorial-v3="true"]) .promo-band,'
-        + 'html.v1[data-lrb-home="true"]:not([data-home-editorial-v3="true"]) #faq,'
-        + 'html.v1[data-lrb-home="true"]:not([data-home-editorial-v3="true"]) #newsletter{visibility:visible}';
-      document.head.append(style);
+      // Un atributo, no un <style> inyectado: la regla que lo usa va en el <style>
+      // inline de la página (con su hash en el CSP), así funciona sin 'unsafe-inline'.
+      root.dataset.homeFallback = 'true';
     }, 5000);
   }
 

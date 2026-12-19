@@ -942,6 +942,10 @@ STANDALONE_CSP_RE = re.compile(
 # el CSS o el JS inline de la pagina no deje el CSP desactualizado (el
 # navegador bloquearia el bloque y la pagina perderia estilos o scripts).
 STANDALONE_CSP_PAGES = ("offline.html", "video-ios-test/index.html")
+# Paginas del shell sin estilos inline en atributos (style="...") ni JS que los
+# inyecte: su style-src lleva los hashes de sus <style> en vez de 'unsafe-inline'.
+# Ir anadiendo paginas aqui a medida que se limpian (deuda de style-src).
+STRICT_STYLE_PAGES = ("david-porto-diaz/index.html",)
 
 
 def inline_style_hashes(text: str) -> list[str]:
@@ -991,6 +995,11 @@ def apply_public_csp(text: str, rel_path: str) -> str:
     marker_pattern = re.compile(re.escape(CSP_START) + r"[\s\S]*?" + re.escape(CSP_END))
 
     policy = PUBLIC_CSP
+    if rel_path.replace("\\", "/") in STRICT_STYLE_PAGES:
+        style_hashes = " ".join(f"'{h}'" for h in inline_style_hashes(text))
+        policy = policy.replace(
+            "style-src 'self' 'unsafe-inline';", f"style-src 'self' {style_hashes};".replace(" ;", ";")
+        )
     hashes = inline_script_hashes(text)
     if hashes:
         hash_list = " ".join(f"'{h}'" for h in hashes)

@@ -114,7 +114,10 @@ const finding = (id, status, title, detail, evidence='') => ({
 
 export function auditBookPageHtml(html, options={}) {
   const source = String(html || '');
-  const visible = clean(source);
+  // El menú del sitio vive en <dialog> (cerrado al cargar): no es contenido de la
+  // ficha. Sin quitarlo, un enlace del menú como «Guía de lectura de …» cuenta como
+  // material de club en todas las fichas.
+  const visible = clean(source.replace(/<dialog\b[\s\S]*?<\/dialog>/gi, ' '));
   const links = getLinks(source);
   const images = getImages(source);
   const { blocks: jsonLd, invalidCount: invalidJsonLdCount } = collectJsonLd(source);
