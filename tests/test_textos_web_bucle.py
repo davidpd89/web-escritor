@@ -238,6 +238,12 @@ class WebLauncherTests(unittest.TestCase):
         result, _ = self.run_with_waits(lambda **kw: 7)
         self.assertEqual(result, 7)
 
+    def test_copilot_hang_window_covers_one_capped_turn(self):
+        import copilot_web  # cada turno de Copilot cabe holgado en la ventana sin avance de su carril
+        ventana = bucle.SIN_AVANCE_POR_PROVEEDOR['copilot-web']
+        self.assertLess(ventana, bucle.SIN_AVANCE_S)
+        self.assertGreaterEqual(ventana, 2 * copilot_web.TURNO_MAX_S)
+
 
 if __name__ == '__main__':
     unittest.main()

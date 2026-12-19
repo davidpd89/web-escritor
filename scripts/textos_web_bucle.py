@@ -82,6 +82,9 @@ def cerrar_edge_huerfano(args):
 
 
 SIN_AVANCE_S = 30 * 60  # un turno dura como mucho 20 min y cada turno escribe una línea al acabar
+# Copilot acota cada turno a 6 min (copilot_web.TURNO_MAX_S): 15 min sin escribir ya es un cuelgue (19/12: tres
+# cuelgues de 30 min en una tarde dejaban el carril parado media hora cada vez).
+SIN_AVANCE_POR_PROVEEDOR = {'copilot-web': 15 * 60}
 
 
 def tamano_salida(stream=None):
@@ -163,7 +166,8 @@ def tanda(args, vivo=None):
             print(f'Edge propio conservado en {args.puerto} (misma sesión y chat)', flush=True)
         child = lanzar_hijo(args)
         # El plazo del bucle solo se comprueba entre lotes: también acotar un driver/fetch bloqueado.
-        code = esperar_hijo(child, args.horas * 3600 + 420)
+        code = esperar_hijo(child, args.horas * 3600 + 420,
+                            sin_avance_s=SIN_AVANCE_POR_PROVEEDOR.get(args.proveedor, SIN_AVANCE_S))
         return code
     finally:
         try:
