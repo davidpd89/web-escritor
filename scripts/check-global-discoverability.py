@@ -268,6 +268,17 @@ def main() -> int:
             errors.append(f"Explore territory is not public: {item_id}")
         territory_urls.append(item["url"])
 
+    # El cajón de Explorar abre con los caminos de la portada (escritor,
+    # lector, autor) cuando el registro los declara; los territorios siguen
+    # existiendo como destinos dentro de esos caminos.
+    caminos = navigation.get("caminos") or []
+    if caminos:
+        drawer_urls = [str(item.get("url") or "") for item in caminos]
+        if not all(drawer_urls):
+            errors.append("navigation caminos without url")
+    else:
+        drawer_urls = territory_urls
+
     works_hub = by_id.get("works-hub")
     required_work_urls: list[str] = []
     if not works_hub:
@@ -349,11 +360,11 @@ def main() -> int:
         if explore_match:
             actual_explore = [normalize_local_href(href) for href in explore_row_hrefs_in(explore_match.group(1))]
             actual_explore = [href for href in actual_explore if href]
-            actual_territories = actual_explore[: len(territory_urls)]
-            if actual_territories != territory_urls:
+            actual_territories = actual_explore[: len(drawer_urls)]
+            if actual_territories != drawer_urls:
                 errors.append(
                     f"{path}: Explore top-level territories drift {actual_territories}; "
-                    f"expected {territory_urls}"
+                    f"expected {drawer_urls}"
                 )
             promoted_works = sorted(set(required_work_urls) & set(actual_territories))
             if promoted_works:

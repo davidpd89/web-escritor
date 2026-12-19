@@ -258,7 +258,7 @@ def render(config: dict) -> str:
   <link rel="stylesheet" href="/assets/v1-fonts.css?v=3" />
   <link rel="stylesheet" href="/assets/v1-tokens.css?v=3" />
   <link rel="stylesheet" href="/assets/v1-base.css?v=3" />
-  <link rel="stylesheet" href="/assets/v1-shell.css?v=21" />
+  <link rel="stylesheet" href="/assets/v1-shell.css?v=22" />
   <link rel="stylesheet" href="/assets/v1-components.css?v=3" />
   <link rel="stylesheet" href="/assets/v1-community.css?v=4" />
   <script type="application/ld+json">
@@ -303,7 +303,7 @@ def render(config: dict) -> str:
     </section>
   </main>
   <footer class="site-footer"></footer>
-  <script src="/assets/v1-shell.js?v=53" defer></script>
+  <script src="/assets/v1-shell.js?v=54" defer></script>
 </body>
 </html>
 """

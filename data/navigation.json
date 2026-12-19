@@ -214,8 +214,6 @@
   ],
   "exploreShortcuts": [],
   "exploreUtilities": [
-    "start-here",
-    "site-map",
     "site-social-stats",
     "community",
     "support-project"
@@ -438,5 +436,289 @@
         "targetId": "lectores-beta-enviar-manuscrito"
       }
     ]
-  }
+  },
+  "caminos": [
+    {
+      "id": "writer",
+      "label": "Soy escritor",
+      "resumen": "Herramientas gratuitas para escribir, revisar y publicar.",
+      "url": "/herramientas/",
+      "todo": {
+        "label": "Todas las herramientas",
+        "url": "/herramientas/"
+      },
+      "grupos": [
+        {
+          "titulo": "Escribe tu historia",
+          "enlaces": [
+            {
+              "label": "Mapa de personajes",
+              "url": "/herramientas/personajes/"
+            },
+            {
+              "label": "Comprobador de nombres",
+              "url": "/herramientas/nombres-personajes/"
+            },
+            {
+              "label": "Distribución de POV",
+              "url": "/herramientas/distribucion-pov/"
+            },
+            {
+              "label": "Preguntas para entrevistar a un familiar",
+              "url": "/herramientas/entrevista-familiar/"
+            },
+            {
+              "label": "Ficha de un objeto heredado",
+              "url": "/recursos/ficha-historia-objeto-heredado/"
+            }
+          ]
+        },
+        {
+          "titulo": "Revisa tu texto",
+          "enlaces": [
+            {
+              "label": "Analizador de capítulos",
+              "url": "/herramientas/manuscrito/"
+            },
+            {
+              "label": "Medidor de diálogo",
+              "url": "/herramientas/dialogo/"
+            },
+            {
+              "label": "Convenciones de diálogo",
+              "url": "/herramientas/dialogo-convenciones/"
+            },
+            {
+              "label": "Detector de repeticiones",
+              "url": "/herramientas/repeticiones/"
+            },
+            {
+              "label": "Legibilidad",
+              "url": "/herramientas/legibilidad/"
+            },
+            {
+              "label": "Variedad léxica",
+              "url": "/herramientas/variedad-lexica/"
+            },
+            {
+              "label": "Tiempo de lectura en voz alta",
+              "url": "/herramientas/tiempo-lectura-voz-alta/"
+            },
+            {
+              "label": "Contador de palabras",
+              "url": "/herramientas/contador-palabras/"
+            },
+            {
+              "label": "Limpiador de manuscritos",
+              "url": "/herramientas/limpiador-manuscritos/"
+            }
+          ]
+        },
+        {
+          "titulo": "Publica tu libro",
+          "enlaces": [
+            {
+              "label": "Concursos y convocatorias",
+              "url": "/convocatorias-escritores/"
+            },
+            {
+              "label": "Editoriales que aceptan manuscritos",
+              "url": "/editoriales/"
+            },
+            {
+              "label": "Enviar mi manuscrito a lectores beta",
+              "url": "/lectores-beta/enviar-manuscrito/"
+            },
+            {
+              "label": "Preparar la ficha del libro",
+              "url": "/herramientas/metadatos-libro/"
+            },
+            {
+              "label": "Auditor de página de libro",
+              "url": "/herramientas/auditor-pagina-libro/"
+            }
+          ]
+        },
+        {
+          "titulo": "Date a conocer",
+          "enlaces": [
+            {
+              "label": "Kit de prensa",
+              "url": "/herramientas/kit-prensa-escritores/"
+            },
+            {
+              "label": "Datos para buscadores (JSON-LD)",
+              "url": "/herramientas/json-ld-escritores/"
+            },
+            {
+              "label": "Evento y calendario",
+              "url": "/herramientas/eventos-ics/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reader",
+      "label": "Busco libros para leer",
+      "resumen": "Catálogo, novedades, géneros y lectura en compañía.",
+      "url": "/recomendaciones/",
+      "todo": {
+        "label": "Ver todo el catálogo",
+        "url": "/recomendaciones/"
+      },
+      "grupos": [
+        {
+          "titulo": "Encuentra tu libro",
+          "enlaces": [
+            {
+              "label": "Catálogo de libros",
+              "url": "/recomendaciones/"
+            },
+            {
+              "label": "Novedades y próximos",
+              "url": "/recomendaciones/#estado=proximos"
+            },
+            {
+              "label": "Géneros",
+              "url": "/recomendaciones/generos/"
+            },
+            {
+              "label": "Autores",
+              "url": "/recomendaciones/autores/"
+            },
+            {
+              "label": "Editoriales",
+              "url": "/recomendaciones/editoriales/"
+            },
+            {
+              "label": "Atlas literario",
+              "url": "/atlas-literario/"
+            }
+          ]
+        },
+        {
+          "titulo": "Lee en compañía",
+          "enlaces": [
+            {
+              "label": "¿Qué tipo de lector eres?",
+              "url": "/herramientas/que-tipo-de-lector-eres/"
+            },
+            {
+              "label": "Quiero ser lector beta",
+              "url": "/lectores-beta/"
+            },
+            {
+              "label": "Clubes de lectura",
+              "url": "/clubes-de-lectura/preparar-sesion/"
+            },
+            {
+              "label": "Comunidad lectora",
+              "url": "/comunidad/"
+            },
+            {
+              "label": "Tarjeta «Estoy leyendo»",
+              "url": "/herramientas/tarjeta-estoy-leyendo/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "label": "David Porto Díaz",
+      "resumen": "Sus novelas, fragmentos gratis, eventos y prensa.",
+      "url": "/david-porto-diaz/",
+      "todo": {
+        "label": "Conocer a David",
+        "url": "/david-porto-diaz/"
+      },
+      "grupos": [
+        {
+          "titulo": "Sus libros",
+          "enlaces": [
+            {
+              "label": "Las manecillas del recuerdo",
+              "url": "/las-manecillas-del-recuerdo/"
+            },
+            {
+              "label": "Samuel entre mundos",
+              "url": "/libros/samuel-entre-mundos/"
+            },
+            {
+              "label": "La memoria de las tierras del norte",
+              "url": "/libros/#memoria-tierras-norte"
+            },
+            {
+              "label": "Todas las obras",
+              "url": "/libros/"
+            }
+          ]
+        },
+        {
+          "titulo": "Lee gratis",
+          "enlaces": [
+            {
+              "label": "Capítulo 1 de Samuel entre mundos",
+              "url": "/fragmento/"
+            },
+            {
+              "label": "Fragmentos de Las manecillas",
+              "url": "/las-manecillas-del-recuerdo/fragmentos/"
+            },
+            {
+              "label": "«Al otro lado», microrrelato",
+              "url": "/al-otro-lado/"
+            },
+            {
+              "label": "Guía de lectura de Samuel",
+              "url": "/clubes-de-lectura/samuel-entre-mundos/"
+            }
+          ]
+        },
+        {
+          "titulo": "Selecciones de David",
+          "enlaces": [
+            {
+              "label": "Portal fantasy en español",
+              "url": "/recomendaciones/portal-fantasy-espanol/"
+            },
+            {
+              "label": "Magia con coste",
+              "url": "/recomendaciones/magia-con-coste/"
+            }
+          ]
+        },
+        {
+          "titulo": "El autor",
+          "enlaces": [
+            {
+              "label": "Sobre David",
+              "url": "/autor"
+            },
+            {
+              "label": "Premios y reconocimientos",
+              "url": "/premios"
+            },
+            {
+              "label": "Eventos y firmas",
+              "url": "/eventos"
+            },
+            {
+              "label": "Ferias del libro",
+              "url": "/ferias"
+            },
+            {
+              "label": "Prensa y materiales",
+              "url": "/prensa"
+            },
+            {
+              "label": "Cuaderno",
+              "url": "/cuaderno/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

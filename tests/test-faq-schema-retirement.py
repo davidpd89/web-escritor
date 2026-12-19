@@ -57,8 +57,9 @@ PAGES = {
         "min_details": 4,
         "required_types": {"Article", "BreadcrumbList"},
     },
-    "Home": {
-        "path": ROOT / "index.html",
+    # La portada antigua (con su FAQ visible) pasó a /david-porto-diaz/ al estrenar la portada por caminos (#2552).
+    "David Porto Díaz": {
+        "path": ROOT / "david-porto-diaz/index.html",
         "human_marker": 'id="faq"',
         "heading": "Preguntas frecuentes",
         "min_details": 8,
