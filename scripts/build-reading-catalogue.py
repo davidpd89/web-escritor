@@ -4649,12 +4649,18 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     cards = all_cards[offset:offset + size]
     first = page_number == 1
     filters = render_hub_filters(data, rows, hub_facet_counts(rows), spec) if first else ''
-    sort = ('<label>Ordenar por<select name="orden" data-filter="orden" form="catalogue-search-form" disabled>' + ''.join(f'<option value="{v}">{esc(t)}</option>' for v, t in spec['sorts'](rows)) + '</select></label>') if first else ''
-    show = ('<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Con libros publicados</option><option value="proximos" id="estado=proximos">Con próximos lanzamientos</option><option value="todos">Todos</option></select></label>') if first else ''
-    upcoming = f'<div class="catalogue-shortcuts"><a class="catalogue-upcoming-link" href="#estado=proximos" data-catalogue-upcoming>Ver {nounn} con próximos lanzamientos →</a></div>' if first and any(r['upcoming'] for r in rows) else ''
+    # P10-12: los índices se manejan y se ven como el catálogo: mismo control de orden y mismas vistas (barra de enlaces
+    # con un select oculto que las sigue). Cambian las opciones, no el manejo. La pestaña «Próximamente» sustituye al
+    # enlace «Ver … con próximos lanzamientos», que el JS ya ocultaba cuando hay barra de vistas.
+    sort = ('<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled>' + ''.join(f'<option value="{v}">{esc(t)}</option>' for v, t in spec['sorts'](rows)) + '</select></label>') if first else ''
+    show = ('<select hidden aria-label="Vista de ' + nounn + '" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Con libros publicados</option><option value="publicados">Solo con libros publicados</option><option value="proximos" id="estado=proximos">Con próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>') if first else ''
+    views = ('<nav class="catalogue-views" aria-label="Vistas de ' + nounn + '" data-catalogue-views>'
+             '<a href="#" data-catalogue-view="publicados" aria-current="true" title="Con libros ya publicados">Ya publicados</a>'
+             + ('<a href="#estado=proximos" data-catalogue-view="proximos" title="Con próximos lanzamientos">Próximamente</a>' if any(r['upcoming'] for r in rows) else '')
+             + '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>') if first else ''
     static_count = hub_static_count(rows, noun1, nounn, first, offset, len(visible))
     catalogue = ('<section class="catalogue-section" id="catalogo" aria-label="Buscar ' + nounn + '"><div class="' + ('catalogue-layout' if first else 'catalogue-static-layout') + '">' + filters
-                 + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>' + spec['h2'] + '</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + upcoming
+                 + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>' + spec['h2'] + '</h2>' + views + '<div class="catalogue-results-controls">' + show + sort + '</div>'
                  + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if first else '') + '</div>'
                  + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if first else '') + '</div><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count, base)
                  + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if rows else '') + '><h2>No hay ' + nounn + ' con estos filtros</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
