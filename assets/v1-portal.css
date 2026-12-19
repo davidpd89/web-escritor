@@ -1,0 +1,297 @@
+/* Portada por caminos: tres tarjetas (escritor / lectura / autor) y un menú de
+   tres bloques que repite esos caminos con todas sus páginas. Paleta de la home
+   LRB: azul #1d4f96, dorado #b8860b, marino #10294f, rótulo Yellowtail. */
+html.v1 .portal{
+  box-sizing:border-box;
+  width:min(100%,var(--layout-wide));
+  margin:0 auto;
+  padding:clamp(1.25rem,3vw,2.25rem) var(--page-gutter) clamp(2rem,4vw,3.25rem);
+}
+/* Mismo rótulo que «Obra actual» (.yale-home-issue__kicker en v1-home.css). */
+html.v1 main .portal h2.portal__eyebrow{
+  position:relative;
+  width:fit-content;
+  margin:0 auto .5rem;
+  font-family:'Yellowtail',var(--font-ui),cursive;
+  font-weight:400;
+  letter-spacing:0;
+  text-transform:none;
+  font-size:clamp(1.6rem,1.2rem + 1.3vw,2.1rem);
+  line-height:1.1;
+  color:#b8860b;
+}
+html.v1 main .portal h2.portal__eyebrow::before{
+  content:"";
+  position:absolute;
+  left:-3%;
+  right:-3%;
+  bottom:.06em;
+  height:.55em;
+  background:url(/assets/highlight-8-blue-rect.png) center/100% 100% no-repeat;
+  opacity:.8;
+  z-index:-1;
+  pointer-events:none;
+}
+html.v1 .portal__guia{
+  max-width:34rem;
+  margin:0 auto clamp(1rem,2.2vw,1.6rem);
+  text-align:center;
+  font-family:var(--font-reading,'Newsreader',serif);
+  font-style:italic;
+  font-size:clamp(1rem,.95rem + .25vw,1.12rem);
+  line-height:1.45;
+  color:#4a5560;
+}
+html.v1 .portal__grid{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(.9rem,2vw,1.6rem);
+}
+html.v1 .portal-tile{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  isolation:isolate;
+  color:#fff;
+  background:#10294f;
+  box-shadow:0 1px 0 rgba(0,0,0,.04),0 10px 30px -18px rgba(15,42,82,.55);
+  outline:1.5px solid transparent;
+  outline-offset:4px;
+  transition:box-shadow .35s var(--ease-standard,ease),outline-color .2s ease,transform .35s var(--ease-standard,ease);
+}
+html.v1 .portal-tile__foto{position:relative;display:block;aspect-ratio:5/4;overflow:hidden}
+html.v1 .portal-tile__foto img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+html.v1 .portal-tile__foto::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(180deg,rgba(16,41,79,0),#10294f)}
+html.v1 .portal-tile__num{
+  position:absolute;
+  z-index:1;
+  top:clamp(.8rem,1.5vw,1.1rem);
+  left:clamp(1rem,2vw,1.4rem);
+  font-family:'Instrument Serif',Georgia,serif;
+  font-size:clamp(1.6rem,1.2rem + 1vw,2.2rem);
+  line-height:1;
+  color:#fff;
+  text-shadow:0 1px 12px rgba(10,28,56,.65);
+}
+html.v1 .portal-tile__seguir{
+  position:absolute;
+  z-index:1;
+  top:clamp(.85rem,1.6vw,1.2rem);
+  right:clamp(.85rem,1.6vw,1.2rem);
+  padding:.3rem .6rem;
+  font-family:var(--font-ui);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:#10294f;
+  background:#e0b54a;
+}
+html.v1 .portal-tile__seguir[hidden]{display:none}
+html.v1 .portal-tile__body{
+  flex:1;
+  margin-top:-1.4rem;
+  position:relative;
+  padding:0 clamp(1rem,2vw,1.5rem) clamp(1.1rem,2vw,1.5rem);
+  display:flex;
+  flex-direction:column;
+  gap:.55rem;
+}
+html.v1 .portal-tile__rule{
+  display:block;
+  width:2.6rem;
+  height:5px;
+  background:linear-gradient(#e0b54a,#e0b54a) top/100% 1.5px no-repeat,linear-gradient(#fff,#fff) bottom/100% 1.5px no-repeat;
+}
+html.v1 .portal-tile__link{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:.75rem;
+  color:#fff;
+  text-decoration:none;
+}
+/* Toda la tarjeta lleva al camino; los atajos quedan por encima. */
+html.v1 .portal-tile__link::after{content:"";position:absolute;inset:0;z-index:0}
+html.v1 .portal-tile__link:focus-visible{outline:none}
+html.v1 .portal-tile__title{
+  font-family:var(--font-ui);
+  font-weight:800;
+  font-size:clamp(1.3rem,.9rem + .9vw,1.7rem);
+  line-height:1.08;
+  text-wrap:balance;
+  letter-spacing:-.01em;
+}
+html.v1 .portal-tile__arrow{
+  flex:none;
+  width:2.4rem;
+  height:2.4rem;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:rgba(255,255,255,.94);
+  color:#1d4f96;
+  transition:transform .3s var(--ease-standard,ease),background .2s ease;
+}
+html.v1 .portal-tile__arrow svg{width:16px;height:16px}
+html.v1 .portal-tile__promesa{
+  margin:0;
+  font-family:var(--font-reading,'Newsreader',serif);
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+  line-height:1.4;
+  color:rgba(255,255,255,.88);
+}
+html.v1 .portal-tile__body .portal-tile__atajos{margin-top:auto;padding-top:.35rem}
+html.v1 .portal-tile__atajos{
+  position:relative;
+  z-index:1;
+  list-style:none;
+  margin:.2rem 0 0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem;
+}
+html.v1 .portal-tile__atajos a{
+  display:inline-flex;
+  align-items:center;
+  min-height:32px;
+  padding:.2rem .7rem;
+  font-family:var(--font-ui);
+  font-size:.78rem;
+  font-weight:600;
+  color:#fff;
+  text-decoration:none;
+  border:1px solid rgba(255,255,255,.55);
+  background:rgba(10,28,56,.35);
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+html.v1 .portal-tile__atajos a:hover,
+html.v1 .portal-tile__atajos a:focus-visible{background:#fff;color:#1d4f96;border-color:#fff}
+html.v1 .portal-tile:hover{transform:translateY(-3px)}
+html.v1 .portal-tile:hover,html.v1 .portal-tile:focus-within,html.v1 .portal-tile.is-camino{outline-color:#b8860b;box-shadow:0 18px 40px -20px rgba(15,42,82,.7)}
+html.v1 .portal-tile:hover .portal-tile__arrow,html.v1 .portal-tile__link:focus-visible .portal-tile__arrow{transform:translateX(3px);background:#e0b54a}
+
+html.v1 .portal__ayuda{margin:clamp(1rem,2vw,1.4rem) 0 0;text-align:center}
+html.v1 .portal__ayuda a{
+  font-family:var(--font-ui);
+  font-size:var(--text-sm,.9rem);
+  font-weight:600;
+  color:#1d4f96;
+  text-decoration:underline;
+  text-decoration-color:rgba(184,134,11,.6);
+  text-underline-offset:.25em;
+}
+
+@media (max-width:760px){
+  html.v1 .portal__grid{grid-template-columns:1fr;gap:.85rem}
+  html.v1 .portal-tile__foto{aspect-ratio:16/9}
+  html.v1 .portal-tile__promesa{font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html.v1 .portal-tile,html.v1 .portal-tile__foto img,html.v1 .portal-tile__arrow{transition:none}
+  html.v1 .portal-tile:hover,html.v1 .portal-tile:hover .portal-tile__foto img{transform:none}
+}
+
+/* Menú de caminos: tres bloques en lugar de los seis territorios. */
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list{justify-content:center;gap:clamp(1.5rem,4vw,3.5rem)}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list>li>a{font-size:.8rem;letter-spacing:.08em}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item.is-camino>a{color:#1d4f96;box-shadow:inset 0 -2px 0 #b8860b}
+/* Los tres paneles miden lo mismo y salen centrados bajo el menú (no bajo
+   cada entrada): el <li> es estático y la lista es la referencia. */
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list{position:relative}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item{position:static}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item>.masthead-nav__submenu--panel,
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item:nth-child(n)>.masthead-nav__submenu--panel{
+  left:50%;
+  right:auto;
+  width:min(960px,94vw);
+  max-width:none;
+  box-sizing:border-box;
+  display:grid;
+  grid-auto-flow:row;
+  grid-template-rows:none;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  column-gap:1.2rem;
+  row-gap:.4rem;
+  max-height:calc(100vh - 9rem);
+  overflow:auto;
+  padding:.8rem 1rem 1rem;
+  transform:translate(-50%,-2px);
+}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item:hover>.masthead-nav__submenu--panel,
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item:focus-within>.masthead-nav__submenu--panel,
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item.is-open>.masthead-nav__submenu--panel{transform:translate(-50%,0)}
+/* Mismo ancho en los tres paneles: columnas fijas, no auto-fit (con dos
+   grupos dejaba media caja vacía; a 975px partía los cuatro en dos filas). */
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item:nth-child(n)>.masthead-nav__submenu--panel{grid-template-columns:repeat(4,minmax(0,1fr))}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item:nth-child(n)>.masthead-nav__submenu--panel:not(:has(>.masthead-nav__grupo~.masthead-nav__grupo~.masthead-nav__grupo)){grid-template-columns:repeat(2,minmax(0,1fr));width:min(500px,94vw)}
+@media(min-width:761px) and (max-width:1099px){
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item:nth-child(n)>.masthead-nav__submenu--panel{width:96vw;column-gap:.9rem}
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item:nth-child(n)>.masthead-nav__submenu--panel:not(:has(>.masthead-nav__grupo~.masthead-nav__grupo~.masthead-nav__grupo)){width:min(500px,96vw)}
+}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__todo{
+  grid-column:1/-1;
+  grid-row:1;
+  margin-bottom:.4rem;
+  border-bottom:1px solid var(--color-border,#ddd)!important;
+  font-family:var(--font-ui)!important;
+  font-weight:800!important;
+  color:#1d4f96!important;
+}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__todo::after{content:" →";color:#b8860b;margin-left:.3em}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__grupo{grid-row:auto;display:grid;align-content:start;min-width:0}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__grupo-titulo{
+  padding:.35rem .72rem .25rem;
+  font-family:var(--font-ui);
+  font-size:.68rem;
+  font-weight:800;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:#b8860b;
+}
+html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__grupo a{min-height:32px;color:#3d4650!important;font-weight:400!important}
+/* El menú de caminos son tres entradas: cabe en cualquier ancho, también
+   en tablet (641-899), donde la barra de territorios antigua se ocultaba. */
+@media(max-width:899px){
+  html.v1[data-lrb-home="true"] .masthead-nav.masthead-nav--caminos{display:block}
+}
+@media(max-width:640px){
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.1rem;padding:.15rem var(--page-gutter) .35rem}
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list li{border:0}
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list a{display:inline-flex;width:auto;min-height:36px;font-size:.7rem}
+}
+@media(max-width:760px){
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__list{position:relative}
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item{position:static}
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item>.masthead-nav__submenu--panel,
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item:nth-child(n)>.masthead-nav__submenu--panel{
+    left:.5rem;right:.5rem;width:auto;max-width:none;max-height:70vh;overflow:auto;
+    grid-auto-flow:row;grid-template-rows:none;grid-template-columns:1fr;transform:none}
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__item:nth-child(n)>.masthead-nav__submenu--panel:not(:has(>.masthead-nav__grupo~.masthead-nav__grupo~.masthead-nav__grupo)){grid-template-columns:1fr;width:auto}
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__todo,
+  html.v1[data-lrb-home="true"] .masthead-nav--caminos .masthead-nav__grupo{grid-row:auto}
+}
+/* Visita guiada de la portada (v1-portal.js). */
+.guia{position:fixed;inset:0;z-index:10050}
+.guia__foco{position:fixed;border-radius:14px;box-shadow:0 0 0 3px #e0b54a,0 0 0 100vmax rgba(16,41,79,.62);transition:top .3s ease,left .3s ease,width .3s ease,height .3s ease;pointer-events:none}
+.guia__caja{position:fixed;padding:1rem 1.1rem .9rem;border-radius:14px;background:#fff;color:#171412;box-shadow:0 18px 44px rgba(16,41,79,.35);font-family:var(--font-ui);box-sizing:border-box}
+.guia__paso{margin:0 0 .2rem;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#8a6508}
+.guia__titulo{margin:0 0 .35rem;font-family:var(--font-display,serif);font-size:1.35rem;line-height:1.15;color:#10294f}
+.guia__texto{margin:0 0 .85rem;font-size:.95rem;line-height:1.45;color:#3d4650}
+.guia__botones{display:flex;align-items:center;gap:.5rem}
+.guia__botones button{min-height:40px;padding:.45rem .95rem;border-radius:999px;font:700 .86rem/1 var(--font-ui);cursor:pointer}
+.guia__cerrar{margin-right:auto;border:0;background:none;color:#5b6470;text-decoration:underline}
+.guia__atras{border:1px solid #c9d3df;background:#fff;color:#10294f}
+.guia__sigue{border:0;background:#1d4f96;color:#fff}
+.guia__botones button:focus-visible{outline:3px solid #e0b54a;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.guia__foco{transition:none}}

@@ -97,7 +97,7 @@ FOOTER_RE = re.compile(r"<footer class=\"site-footer\"[\s\S]*?</footer>", re.I)
 HEADER_RE = re.compile(r"<header class=\"site-header[^\"]*\"[\s\S]*?</header>", re.I)
 DIALOG_RE = re.compile(r"<dialog class=\"explore-dialog\"[\s\S]*?</dialog>", re.I)
 # Barra de territorios de la home: solo `index.html` la lleva.
-MASTHEAD_NAV_RE = re.compile(r"<nav class=\"masthead-nav\"[\s\S]*?</nav>")
+MASTHEAD_NAV_RE = re.compile(r"<nav class=\"masthead-nav[^\"]*\"[\s\S]*?</nav>")
 CANONICAL_RE = re.compile(r"<link\s+[^>]*rel=\"canonical\"[^>]*href=\"([^\"]+)\"", re.I)
 CHARSET_RE = re.compile(r"<meta\s+charset=[\"'][^\"']+[\"']\s*/?>", re.I)
 EXISTING_CSP_RE = re.compile(r'<meta\s+http-equiv=["\']Content-Security-Policy["\']', re.I)
@@ -273,11 +273,14 @@ FOOTER_SOCIAL_ICONS = [(name, url, icon(svg)) for name, url, svg in FOOTER_SOCIA
 
 _ICON_0 = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16"/></svg>')
 _ICON_1 = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><path d="M3.5 10.5 12 3.7l8.5 6.8"/><path d="M5.5 9.2V20h13V9.2"/><path d="M9.5 20v-6h5v6"/></svg>')
-_ICON_2 = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><path d="M3 6.5 9 4l6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg>')
 _ICON_3 = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.35-4.35"/></svg>')
 _ICON_4 = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><path d="M4 6.5h16v11H4z"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>')
 _ICON_5 = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14"><path d="M6 9l6 6 6-6"/></svg>')
 _ICON_6 = icon('<svg aria-hidden="true" viewBox="0 0 16 16" focusable="false"><path d="m4 6 4 4 4-4"/></svg>')
+_ICON_REDES = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.9l7.6-3.8M8.2 13.1l7.6 3.8"/></svg>')
+_ICON_CONTACTO = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M4 6.5h16v11H4z"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>')
+_ICON_COMUNIDAD = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.5" cy="9.5" r="2.4"/><path d="M15.5 14.2c2.6-.3 4.5 1.3 5 4.3"/></svg>')
+_ICON_APOYAR = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>')
 _ICON_7 = icon('<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M5 5l14 14M19 5L5 19"/></svg>')
 
 
@@ -514,9 +517,6 @@ def render_header(nav: dict, by_id: dict[str, Entry], current_path: str) -> str:
         '      <a class="header-home" href="/" aria-label="Volver a inicio" title="Inicio">\n'
         '        ' + _ICON_1 + '\n'
         '      </a>\n'
-        '      <a class="header-sitemap" href="/mapa-del-sitio/" aria-label="Mapa del sitio" title="Mapa del sitio">\n'
-        '        ' + _ICON_2 + '\n'
-        '      </a>\n'
         '      <button class="header-search" type="button" data-assistant-search-open aria-label="Abrir asistente">\n'
         '        ' + _ICON_3 + '\n'
         '        <span>Asistente</span>\n'
@@ -586,90 +586,136 @@ def menu_children(nav: dict, by_id: dict[str, Entry], menu_id: str) -> list[tupl
     return out
 
 
-def render_explore_territories(nav: dict, by_id: dict[str, Entry]) -> str:
-    rows_source = explore_rows_source(nav)
-    children_by_parent = {
-        item["id"]: menu_children(nav, by_id, item["id"])
-        for item in rows_source
-    }
+CAMINO_POR_FAMILIA = {
+    "tools-hub": "writer",
+    "recommendations-hub": "reader",
+    "works-hub": "author",
+    "notebook-hub": "author",
+}
+COMUNIDAD_UNETE = (
+    ("Telegram", "https://t.me/addlist/lja92v39DGE4YmM0", "Únete al Telegram"),
+    ("Discord", "https://discord.gg/3DNkNcyQsX", "Únete al Discord"),
+)
 
+
+def caminos(nav: dict) -> list[dict]:
+    return nav.get("caminos", [])
+
+
+def render_camino_grupos(camino: dict, enlace_cls: str = "") -> list[tuple[str, list[tuple[str, str]]]]:
+    return [
+        (grupo["titulo"], [(e["url"], e["label"]) for e in grupo["enlaces"]])
+        for grupo in camino["grupos"]
+    ]
+
+
+def render_explore_territories(nav: dict, by_id: dict[str, Entry]) -> str:
+    """Filas del menú lateral: los tres caminos de la portada (Soy escritor,
+    Busco libros para leer, David Porto Díaz), cada uno con sus grupos. Misma
+    fuente que la barra de la portada (nav["caminos"]) para que no diverjan."""
     markup: list[str] = []
-    for index, item in enumerate(rows_source, 1):
-        entry = by_id[item["id"]]
-        copy = PREVIEW_COPY.get(item["id"], entry.label)
-        children = children_by_parent.get(item["id"], [])
-        expand_button = ""
-        children_markup = ""
-        if children:
-            panel_id = f"explore-children-{item['id']}"
-            expand_button = (
-                f'\n            <button type="button" class="explore-row__toggle" aria-expanded="false" '
-                f'aria-controls="{panel_id}" aria-label="Mostrar más de {entry.short_label}">'
-                '' + _ICON_5 + '</button>'
-            )
-            child_links = "".join(
-                f'<a href="{href}">{label}</a>' for href, label in children
-            )
-            children_markup = f'\n            <div class="explore-children" id="{panel_id}" hidden>{child_links}</div>'
+    for index, camino in enumerate(caminos(nav), 1):
+        panel_id = f"explore-children-{camino['id']}"
+        grupos = "".join(
+            '<div class="explore-grupo">'
+            f'<p class="explore-grupo__titulo">{titulo}</p>'
+            + "".join(f'<a href="{href}">{label}</a>' for href, label in enlaces)
+            + '</div>'
+            for titulo, enlaces in render_camino_grupos(camino)
+        )
+        todo = f'<a class="explore-children__todo" href="{camino["todo"]["url"]}">{camino["todo"]["label"]}</a>'
         markup.append(
-            f'          <div class="explore-item">\n'
-            f'            <a class="explore-row" href="{entry.url}" data-preview="{item["id"]}">\n'
+            f'          <div class="explore-item explore-item--camino" data-camino="{camino["id"]}">\n'
+            f'            <a class="explore-row" href="{camino["url"]}" data-preview="camino-{camino["id"]}">\n'
             f'              <span class="explore-row__index">{index}</span>\n'
-            f'              <span class="explore-row__body"><strong>{entry.short_label}</strong><small>{copy}</small></span>\n'
-            f'            </a>{expand_button}{children_markup}\n'
+            f'              <span class="explore-row__body"><strong>{camino["label"]}</strong><small>{camino["resumen"]}</small></span>\n'
+            f'            </a>\n'
+            f'            <button type="button" class="explore-row__toggle" aria-expanded="false" '
+            f'aria-controls="{panel_id}" aria-label="Mostrar todo lo de {camino["label"]}">'
+            + _ICON_5 + '</button>\n'
+            f'            <div class="explore-children explore-children--caminos" id="{panel_id}" hidden>{todo}{grupos}</div>\n'
             f'          </div>'
         )
     return "\n".join(markup)
 
 
 def render_explore_utilities(nav: dict, by_id: dict[str, Entry]) -> str:
-    """Accesos de utilidad al pie de Explorar (mapa, redes, contacto, apoyo).
+    """Accesos al pie del menú lateral, como botones con icono: redes,
+    contacto, comunidad y apoyo (solo si hay canal de cobro), más los botones
+    para unirse a Telegram y Discord.
 
     En móvil la cabecera oculta RRSS y Contacto por espacio (v1-shell-lrb-v2.css,
-    <640px) y el comentario de esa hoja dice que «el menú es dueño de la
-    navegación global»: sin esta fila, en un teléfono no había forma de llegar
-    a Redes sociales ni a Contacto desde ningún menú, solo bajando al pie."""
-    contact = '<a href="/prensa#contacto">Contacto</a>'
+    <640px): sin esta fila, en un teléfono no había forma de llegar a Redes
+    sociales ni a Contacto desde ningún menú, solo bajando al pie. «Empieza
+    aquí» y «Mapa del sitio» ya no van aquí: la portada es la guía y el mapa
+    sigue enlazado desde el pie."""
+    iconos = {
+        "site-social-stats": ("Redes sociales", _ICON_REDES),
+        "community": ("Comunidad", _ICON_COMUNIDAD),
+        "support-project": ("Apoyar el proyecto", _ICON_APOYAR),
+    }
+    contact = (
+        # Sin JS lleva a prensa; con JS abre el mismo selector que el sobre
+        # de la cabecera (Gmail, Outlook, app, copiar): email-reveal.js.
+        '<a class="explore-util" href="/prensa#contacto" data-email-reveal '
+        'data-email-keep-markup aria-label="Contacto">'
+        f'{_ICON_CONTACTO}<span>Contacto</span></a>'
+    )
     links: list[str] = []
     for item_id in nav.get("exploreUtilities", []):
         if item_id == "support-project" and not support_active():
             continue
+        if item_id not in iconos:
+            continue
         entry = by_id[item_id]
-        links.append(f'<a href="{entry.url}">{entry.short_label}</a>')
+        label, svg = iconos[item_id]
+        links.append(f'<a class="explore-util" href="{entry.url}">{svg}<span>{label}</span></a>')
         # Contacto no es una ruta del registro: va justo después de Redes.
         if item_id == "site-social-stats":
             links.append(contact)
     if contact not in links:
         links.append(contact)
-    if not links:
-        return ""
+    social_svg = {name: svg for name, _url, svg in FOOTER_SOCIAL_ICONS}
+    unete = "".join(
+        f'<a class="explore-unete__btn explore-unete__btn--{name.lower()}" href="{url}" '
+        f'target="_blank" rel="noopener noreferrer">{social_svg[name]}<span>{texto}</span></a>'
+        for name, url, texto in COMUNIDAD_UNETE
+    )
     return (
-        '    <nav class="explore-utilities" aria-label="Más accesos">'
+        '    <nav class="explore-utilities explore-utilities--iconos" aria-label="Más accesos">'
         + "".join(links)
         + '</nav>\n'
+        '    <div class="explore-unete" aria-label="Únete a la comunidad">' + unete + '</div>\n'
     )
 
 
 def render_masthead_nav(nav: dict, by_id: dict[str, Entry]) -> str:
-    """Barra de territorios de la home (`.masthead-nav`), generada desde la misma
-    lista que Explorar para que ambos menús no puedan divergir."""
+    """Barra de la portada (`.masthead-nav--caminos`): los tres caminos con su
+    panel por grupos, desde la misma lista que el menú lateral."""
     items: list[str] = []
-    for item in explore_rows_source(nav):
-        entry = by_id[item["id"]]
-        children = menu_children(nav, by_id, item["id"])
-        panel = f"masthead-submenu-{item['id']}"
-        links = "\n".join(f'                <a href="{href}">{label}</a>' for href, label in children)
+    for camino in caminos(nav):
+        cid = camino["id"]
+        label = camino["label"]
+        panel = f"masthead-submenu-{cid}"
+        grupos = "\n".join(
+            '                <div class="masthead-nav__grupo">\n'
+            f'                  <span class="masthead-nav__grupo-titulo">{titulo}</span>\n'
+            + "\n".join(f'                  <a href="{href}">{texto}</a>' for href, texto in enlaces)
+            + '\n                </div>'
+            for titulo, enlaces in render_camino_grupos(camino)
+        )
         items.append(
             '            <li class="masthead-nav__item">\n'
-            f'              <a href="{entry.url}" data-territory="{item["id"]}">{entry.short_label}</a>\n'
-            f'              <button type="button" class="masthead-nav__submenu-trigger" aria-label="Ver opciones de {entry.short_label}" aria-expanded="false" aria-controls="{panel}">' + _ICON_6 + '</button>\n'
-            f'              <div class="masthead-nav__submenu" id="{panel}" aria-label="Opciones de {entry.short_label}">\n'
-            f'{links}\n'
+            f'              <a href="{camino["url"]}" data-territory="{cid}" data-camino="{cid}">{label}</a>\n'
+            f'              <button type="button" class="masthead-nav__submenu-trigger" aria-label="Ver opciones de {label}" aria-expanded="false" aria-controls="{panel}">' + _ICON_6 + '</button>\n'
+            f'              <div class="masthead-nav__submenu masthead-nav__submenu--panel" id="{panel}" aria-label="Opciones de {label}">\n'
+            f'                <a class="masthead-nav__todo" href="{camino["todo"]["url"]}">{camino["todo"]["label"]}</a>\n'
+            f'{grupos}\n'
             '              </div>\n'
             '            </li>'
         )
     return (
-        '<nav class="masthead-nav" aria-label="Territorios de la web">\n'
+        '<nav class="masthead-nav masthead-nav--caminos" aria-label="Caminos de la web">\n'
         '          <ul class="masthead-nav__list">\n'
         + "\n".join(items) + '\n'
         '          </ul>\n'
@@ -678,21 +724,19 @@ def render_masthead_nav(nav: dict, by_id: dict[str, Entry]) -> str:
 
 
 def render_explore(nav: dict, by_id: dict[str, Entry], current_path: str, allow_newsletter: bool = True) -> str:
-    rows = render_explore_rows(nav, by_id)
     current_entry = next((entry for entry in by_id.values() if entry.url == current_path), None)
     # El preview por defecto describe el territorio en el que ya está el
     # lector: primero se intenta la propia página (si es uno de los destinos
     # del Explorar), luego la familia de su cabecera (así un artículo del
     # Cuaderno abre Explorar con "Cuaderno", no con la última fila de la
     # lista), y solo si ninguna de las dos aplica se usa la primera fila.
-    if current_entry and current_entry.item_id in PREVIEW_COPY:
-        default_key = current_entry.item_id
-    elif current_entry and current_entry.nav_family in PREVIEW_COPY:
-        default_key = current_entry.nav_family
-    else:
-        default_key = rows[0][3] if rows else "works-hub"
-    default_label = by_id[default_key].short_label if default_key in by_id else "Explorar"
-    default_copy = PREVIEW_ASIDE_COPY.get(default_key, PREVIEW_COPY.get(default_key, "Destinos clave de la web."))
+    camino_by_id = {c["id"]: c for c in caminos(nav)}
+    family = current_entry.nav_family if current_entry else None
+    default_camino = camino_by_id.get(CAMINO_POR_FAMILIA.get(family or "", ""))
+    if default_camino is None and camino_by_id:
+        default_camino = next(iter(camino_by_id.values()))
+    default_label = default_camino["label"] if default_camino else "Explorar"
+    default_copy = default_camino["resumen"] if default_camino else "Destinos clave de la web."
 
     territories_markup = render_explore_territories(nav, by_id)
 
@@ -714,7 +758,7 @@ def render_explore(nav: dict, by_id: dict[str, Entry], current_path: str, allow_
         '  <div class="explore-dialog__shell">\n'
         '    <div class="explore-dialog__head">\n'
         '      <div>\n'
-        '        <p class="eyebrow">Índice general</p>\n'
+        '        <p class="eyebrow">Elige tu camino</p>\n'
         '        <h2 id="explore-title">Explorar</h2>\n'
         '      </div>\n'
         '      <button class="icon-button" type="button" aria-label="Cerrar Explorar" data-explore-close>\n'
