@@ -880,5 +880,51 @@ class RegenerarEnActionsTest(unittest.TestCase):
         self.assertNotIn("run('scripts/check-reading-data.py'", cuerpo)
 
 
+class WornOpeningsTest(unittest.TestCase):
+    """18/12: «la edición en» abría el 47 % de los bloques de formato de GPT pese a la regla genérica de variar."""
+
+    def setUp(self):
+        self.saved = dict(texts.WORN)
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+        self.addCleanup(texts.WORN.update, self.saved)
+
+    def write(self, n, texto, modulo='que_formato_elegir', start=0):
+        for i in range(start, start + n):
+            (self.tmp / f'isbn-{i:013d}.json').write_text(json.dumps(
+                {'id': f'isbn-{i:013d}', 'bloques': [{'modulo': modulo, 'texto': texto.format(i=i)}]}), encoding='utf-8')
+
+    def test_openings_over_the_share_are_banned_per_module_and_rare_ones_are_not(self):
+        self.write(30, 'La edición en tapa blanda {i} trae mapa.')
+        self.write(40, 'Libro {i} con dato propio sobre el formato.', start=30)
+        self.write(10, 'Encaja con lectores de {i}.', modulo='para_quien', start=100)  # menos de WORN_MIN_BLOCKS
+        worn = texts.worn_openings(self.tmp)
+        self.assertEqual(worn, {'que_formato_elegir': ['la edición en']})
+
+    def test_the_prompt_carries_the_list_only_when_the_loop_turns_it_on(self):
+        self.write(60, 'La edición en tapa blanda {i}.')
+        texts.WORN.update({'dir': None, 'at': 0.0, 'openings': {}})
+        self.assertEqual(texts.worn_section(), '')
+        texts.WORN.update({'dir': self.tmp, 'at': 0.0})
+        section = texts.worn_section(now=10**9)
+        self.assertIn('- que_formato_elegir: «la edición en»', section)
+        self.write(600, 'Otro comienzo distinto {i}.', start=100)  # 60 de 660 < WORN_SHARE
+        self.assertEqual(texts.worn_section(now=10**9 + 60), section)  # caché: no relee en cada lote
+        self.assertNotIn('la edición en', texts.worn_section(now=10**9 + texts.WORN_TTL))
+
+    def test_each_ai_gets_its_own_worn_openings(self):
+        for i in range(100):
+            origen, texto = ('meta-web', 'Encaja con lectores {i}.') if i < 60 else ('gemini-web', 'Dato propio {i} del libro.')
+            (self.tmp / f'isbn-{i:013d}.json').write_text(json.dumps({'id': str(i), 'origen': origen, 'bloques': [
+                {'modulo': 'para_quien', 'texto': texto.format(i=i)}]}), encoding='utf-8')
+        self.assertEqual(texts.worn_openings(self.tmp, 'meta-web'), {'para_quien': ['encaja con lectores']})
+        self.assertEqual(texts.worn_openings(self.tmp, 'gemini-web'), {})
+
+    def test_unreadable_files_and_missing_output_do_not_break_the_prompt(self):
+        (self.tmp / 'isbn-roto.json').write_text('{no es json', encoding='utf-8')
+        self.assertEqual(texts.worn_openings(self.tmp), {})
+        self.assertEqual(texts.worn_openings(self.tmp / 'no-existe'), {})
+
+
 if __name__ == '__main__':
     unittest.main()
