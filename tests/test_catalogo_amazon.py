@@ -1091,6 +1091,57 @@ class SemillasFechas(unittest.TestCase):
             self.assertEqual(prov.calls, [('getitems', [ca.isbn10(dated)])])
 
 
+class MasVendidos(unittest.TestCase):
+    """P10-5 (19/12): Top semanal de todostuslibros → foto en el estado y ausentes del catálogo a la cola."""
+
+    @staticmethod
+    def page(rows, week='Del 07/12/2026 al 14/12/2026'):
+        cards = ''.join(f'<li class="book-col" id="book_{i}"\n data-gtm-titulo="{t}"\n data-gtm-isbn="{i[:3]}-{i[3:5]}-{i[5:12]}-{i[12]}"'
+                        f'\n data-gtm-precio="23.90"\n data-gtm-editorial="X"\n data-gtm-index="{n}"\n></li>' for n, (i, t) in enumerate(rows, 1))
+        return f'<p>Los libros más vendidos de la semana. ({week}) </p><ul class="books">{cards}</ul>'
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        old = ca.WORK
+        self.addCleanup(setattr, ca, 'WORK', old)
+        ca.WORK = Path(tmp.name)
+
+    def test_foto_de_la_semana_y_ausentes_con_el_escalon_mas_alto(self):
+        b = [isbn('978840832%03d' % n) for n in range(3)]
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            return self.page([(b[0], 'La hora antes del alba'), (b[1], 'Ya publicado &amp; leído'), (b[2], 'Otro')])
+        ca.write_json(ca.seeds_path(), {'cola': {b[2]: {'primera': '2026-12-01', 'intentos': 1, 'siguiente': '2026-12-20'}}})
+        out = ca.semillas_mas_vendidos(get, '2026-12-19', {b[1]})
+        self.assertEqual(asked, [ca.TTL_BEST_URL])
+        self.assertEqual((out['semana'], out['puestos'], out['en_catalogo'], out['nuevas'], out['subidas']), ('2026-12-07', 3, 1, 1, 1))
+        fotos = ca.read_json(ca.best_sellers_path())
+        puestos = fotos['semanas']['2026-12-07']['puestos']
+        self.assertEqual([(p['posicion'], p['isbn13']) for p in puestos], [(1, b[0]), (2, b[1]), (3, b[2])])
+        self.assertEqual(puestos[1]['titulo'], 'Ya publicado & leído')
+        queue = ca.read_json(ca.seeds_path())['cola']
+        self.assertNotIn(b[1], queue)
+        self.assertEqual(queue[b[0]]['fuente'], 'todostuslibros-mas-vendidos')
+        self.assertEqual(queue[b[2]]['intentos'], 1)  # la fila que ya esperaba conserva sus reintentos
+        # Sin fecha, los más vendidos van delante de las semillas de autores de novedades (escalón 0).
+        queue['autor'] = {'primera': '2026-12-19', 'escalon': 0}
+        self.assertEqual(ca.seed_order(queue, ['autor', b[0]], '2026-12-19'), [b[0], 'autor'])
+        # Una petición al día como mucho.
+        asked.clear()
+        self.assertTrue(ca.semillas_mas_vendidos(get, '2026-12-19', set())['ya_leida_hoy'])
+        self.assertEqual(asked, [])
+
+    def test_pagina_sin_tarjetas_no_inventa_ni_borra_fotos(self):
+        b = isbn('978840832100')
+        ca.semillas_mas_vendidos(lambda url: self.page([(b, 'A')]), '2026-12-18', set())
+        out = ca.semillas_mas_vendidos(lambda url: '<html>mantenimiento</html>', '2026-12-19', set())
+        self.assertIn('error', out)
+        self.assertEqual(list(ca.read_json(ca.best_sellers_path())['semanas']), ['2026-12-07'])
+
+
 class Enlaces(unittest.TestCase):
     def test_linkless_catalogue_book_is_queued_by_isbn10_and_its_item_kept_for_aplicar(self):
         linkless, linked = '9788408326861', isbn('978849999999')
@@ -1283,7 +1334,7 @@ class Pendientes(unittest.TestCase):
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 ca.WORK = Path(tmp)
-                ca.config = lambda: ('tag-21', {'semillas_sitemaps': 0, 'semillas_fechas': {'peticiones': 0}, 'max_altas': 2})
+                ca.config = lambda: ('tag-21', {'semillas_sitemaps': 0, 'semillas_fechas': {'peticiones': 0}, 'semillas_mas_vendidos': False, 'max_altas': 2})
                 ca.provider = lambda tag: None
 
                 def fake_retry(prov, tag, day, out, budget):
