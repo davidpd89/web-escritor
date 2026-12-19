@@ -483,6 +483,14 @@ class QuarantineTest(unittest.TestCase):
         self.assertEqual(books[3]['titulo'], 'Las versiones de Frances Burney')  # plural y nombre propio
         self.assertEqual(q.repair_title_accents(books, ROOT, '2026-11-08'), 0)  # idempotente
 
+    def test_publisher_and_edition_without_accents_are_repaired(self):
+        # run 50297179798 (19/12): «Historia Ficcion» en editorial y edicion tumbó check-copy-tildes en Precios Amazon.
+        books = [{'titulo': 'Un libro', 'editorial': 'Historia Ficcion', 'edicion': 'Tapa blanda · Historia Ficcion'}]
+        self.assertEqual(q.repair_title_accents(books, ROOT, '2026-12-19'), 2)
+        self.assertEqual(books[0]['editorial'], 'Historia Ficción')
+        self.assertEqual(books[0]['edicion'], 'Tapa blanda · Historia Ficción')
+        self.assertEqual(q.repair_title_accents(books, ROOT, '2026-12-19'), 0)
+
     def test_shouted_title_is_repaired_as_the_page_shows_it(self):
         """isbn-9791399183504 (21/11): «(NOVELA HISTORICA Y AVENTURAS)» en mayúsculas se tomaba por un apellido seguido
         de mayúscula y no se reparaba; la página lo publica sin gritos como «historica» y la carga apartaba el libro."""
