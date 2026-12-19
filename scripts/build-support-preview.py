@@ -32,7 +32,7 @@ def render_preview_source() -> str:
   <meta name="theme-color" content="#F4EFE7" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="stylesheet" href="/assets/v1-fonts.css?v=3" />
-  <link rel="stylesheet" href="/assets/v1-tokens.css?v=3" />
+  <link rel="stylesheet" href="/assets/v1-tokens.css?v=4" />
   <link rel="stylesheet" href="/assets/v1-base.css?v=3" />
   <link rel="stylesheet" href="/assets/v1-shell.css?v=22" />
   <link rel="stylesheet" href="/assets/v1-components.css?v=3" />
