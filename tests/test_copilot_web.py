@@ -190,5 +190,177 @@ class CuentaSinRepetirTest(unittest.TestCase):
             copilot_web.iniciar_sesion(Pagina(), 100000, clock=lambda: reloj[0])
         self.assertEqual(len(clics), 3)  # a los 1, 46 y 91 s, no uno por segundo
 
+
+class PingIdTest(unittest.TestCase):
+    """19/12: el PingID que David mete tarde tiene que servir: misma pestaña, aviso una vez y espera larga."""
+
+    def test_verification_host_is_detected_outside_microsoft(self):
+        self.assertTrue(copilot_web.en_verificacion('https://authenticator.pingone.eu/x'))
+        self.assertTrue(copilot_web.en_verificacion('https://sso.empresa.example/idp'))
+        self.assertFalse(copilot_web.en_verificacion('https://copilot.cloud.microsoft/home'))
+        self.assertFalse(copilot_web.en_verificacion('https://' + copilot_web.LOGIN + '/authorize'))
+        self.assertFalse(copilot_web.en_verificacion('about:blank'))
+
+    def test_waits_past_the_old_four_minutes_and_warns_once(self):
+        reloj = [0.0]
+        avisos = []
+
+        class Pagina:
+            @property
+            def url(self):
+                return ('https://copilot.cloud.microsoft/home' if reloj[0] >= 600
+                        else 'https://authenticator.pingone.eu/verify')
+
+            def wait_for_timeout(self, ms):
+                reloj[0] += ms / 1000
+
+            def locator(self, sel):
+                n = 1 if sel == copilot_web.EDITOR and reloj[0] >= 600 else 0
+                return SimpleNamespace(count=lambda: n, filter=lambda **_k: SimpleNamespace(count=lambda: 0))
+
+        with mock.patch('builtins.print') as salida:
+            self.assertTrue(copilot_web.iniciar_sesion(Pagina(), 240000, clock=lambda: reloj[0],
+                                                       aviso=lambda: avisos.append(reloj[0])))
+        self.assertEqual(len(avisos), 1)
+        latidos = [c for c in salida.call_args_list if 'sigue esperando' in str(c)]
+        self.assertGreaterEqual(len(latidos), 2)  # el lanzador no lo da por colgado
+
+    def test_gives_up_after_the_verification_window(self):
+        reloj = [0.0]
+
+        class Pagina:
+            url = 'https://authenticator.pingone.eu/verify'
+
+            def wait_for_timeout(self, ms):
+                reloj[0] += ms / 1000
+
+            def locator(self, _sel):
+                return SimpleNamespace(count=lambda: 0)
+
+        with mock.patch('builtins.print'), self.assertRaises(copilot_web.SinSesion):
+            copilot_web.iniciar_sesion(Pagina(), 240000, clock=lambda: reloj[0], aviso=lambda: None)
+        self.assertLess(reloj[0], copilot_web.PINGID_ESPERA_S + 60)
+
+    def test_warning_uses_the_requested_title(self):
+        with mock.patch('meta_web.avisar_login', return_value=True) as avisar:
+            self.assertTrue(copilot_web.avisar_pingid(9264))
+        self.assertEqual(avisar.call_args.kwargs['titulo'], 'PING ID pc personal')
+        self.assertIn('9264', avisar.call_args.kwargs['texto'])
+
+
+class PaginaChat:
+    def __init__(self, url='about:blank'):
+        self.url, self.cerrada, self.gotos = url, False, []
+
+    def is_closed(self):
+        return self.cerrada
+
+    def goto(self, url, **_k):
+        self.gotos.append(url)
+        self.url = url
+
+    def locator(self, _sel):
+        n = 0 if copilot_web.en_verificacion(self.url) or self.url == 'about:blank' else 1
+        return SimpleNamespace(count=lambda: n, first=SimpleNamespace(wait_for=lambda **_k: None))
+
+    def set_default_timeout(self, _ms):
+        pass
+
+    def on(self, *_a):
+        pass
+
+
+class Navegador:
+    def __init__(self, paginas=()):
+        self.nuevas = []
+        self.paginas = list(paginas)
+        self.contexts = [SimpleNamespace(pages=self.paginas, new_page=self._nueva)]
+
+    def _nueva(self):
+        p = PaginaChat()
+        self.nuevas.append(p)
+        self.paginas.append(p)
+        return p
+
+    def is_connected(self):
+        return True
+
+
+class MismoChatTest(unittest.TestCase):
+    """19/12 (David): varios lotes en el mismo chat; chat nuevo solo al llenarse o tras un error."""
+
+    def montar(self, navegador, esperar=None):
+        import contextlib
+        control = mock.MagicMock()
+        control.remaining.return_value = 0
+        control.worker.return_value = contextlib.nullcontext()
+        pw = mock.MagicMock()
+        fake = SimpleNamespace(sync_playwright=lambda: SimpleNamespace(start=lambda: pw))
+        self.preparados = []
+        pila = contextlib.ExitStack()
+        self.addCleanup(pila.close)
+        pila.enter_context(mock.patch.dict(sys.modules, {'playwright.sync_api': fake}))
+        pila.enter_context(mock.patch.object(copilot_web, 'Control', return_value=control))
+        pila.enter_context(mock.patch.object(copilot_web, 'control_dir', return_value=Path('.')))
+        pila.enter_context(mock.patch.object(copilot_web, 'conectar', return_value=navegador))
+        pila.enter_context(mock.patch.object(copilot_web, 'en_chat', return_value=True))
+        pila.enter_context(mock.patch.object(copilot_web, 'preparar', lambda p: self.preparados.append(p)))
+        pila.enter_context(mock.patch.object(copilot_web, 'respuesta', return_value={'n': 0}))
+        pila.enter_context(mock.patch.object(copilot_web, 'mandar'))
+        pila.enter_context(mock.patch.object(copilot_web, 'esperar', esperar or (lambda *a, **k: 'ok')))
+        return copilot_web.make_send(9264, aviso=lambda: None)
+
+    @staticmethod
+    def un_turno(_answer, _turn):
+        return None
+
+    def test_consecutive_batches_share_tab_and_chat(self):
+        nav = Navegador()
+        send = self.montar(nav)
+        for _ in range(4):
+            send('lote', 9264, 5, self.un_turno)
+        self.assertEqual(len(nav.nuevas), 1)
+        self.assertEqual(len(nav.nuevas[0].gotos), 1)
+        self.assertEqual(len(self.preparados), 1)
+
+    def test_new_chat_when_the_turn_budget_runs_out(self):
+        nav = Navegador()
+        send = self.montar(nav)
+        with mock.patch.object(copilot_web, 'MAX_TURNOS_CHAT', 6):
+            for _ in range(3):
+                send('lote', 9264, 5, lambda a, t: 'corrige' if t < 2 else None)  # 2 turnos por lote
+        self.assertEqual(len(nav.nuevas), 1)  # misma pestaña
+        self.assertEqual(len(self.preparados), 2)  # 2 + 4 > 6 al tercer lote
+
+    def test_failed_batch_starts_a_new_chat_in_the_same_tab(self):
+        nav = Navegador()
+        fallos = [RuntimeError('lleno'), 'ok', 'ok']
+        def esperar(*_a, **_k):
+            r = fallos.pop(0)
+            if isinstance(r, Exception):
+                raise r
+            return r
+        send = self.montar(nav, esperar)
+        with self.assertRaises(RuntimeError):
+            send('lote', 9264, 5, self.un_turno)
+        send('lote', 9264, 5, self.un_turno)
+        send('lote', 9264, 5, self.un_turno)
+        self.assertEqual(len(nav.nuevas), 1)
+        self.assertEqual(len(self.preparados), 2)
+
+    def test_pending_pingid_tab_is_adopted_without_navigating(self):
+        pagina = PaginaChat('https://authenticator.pingone.eu/verify')
+        nav = Navegador([pagina])
+        send = self.montar(nav)
+
+        def iniciar(page, *_a, **_k):
+            page.url = 'https://copilot.cloud.microsoft/home'  # David mete el PingID
+            return True
+        with mock.patch.object(copilot_web, 'en_chat', return_value=False), \
+             mock.patch.object(copilot_web, 'iniciar_sesion', iniciar):
+            send('lote', 9264, 5, self.un_turno)
+        self.assertEqual(nav.nuevas, [])
+        self.assertEqual(pagina.gotos, [])
+
 if __name__ == '__main__':
     unittest.main()

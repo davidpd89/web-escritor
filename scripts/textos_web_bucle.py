@@ -1,4 +1,5 @@
-"""Lanzador de un carril web propio: estado, perfil y puerto explícitos; Edge se cierra entre tandas.
+"""Lanzador de un carril web propio: estado, perfil y puerto explícitos; Edge se cierra entre tandas (salvo
+Copilot, que lo conserva para no perder la sesión ni el chat: MANTENER_EDGE).
 
 No adopta navegadores abiertos ni cambia el checkout. --una-tanda permite una ejecución acotada.
 Sin esa opción mantiene el carril activo; las reservas de --out lo coordinan con otros trabajadores.
@@ -118,27 +119,52 @@ def esperar_hijo(child, plazo_s, sin_avance_s=SIN_AVANCE_S, medir=tamano_salida,
             return 125
 
 
-def tanda(args):
-    """El puerto debe estar libre. Solo se cierran los procesos del perfil propio lanzado aquí."""
-    if meta_web.puerto_abierto(args.puerto) and not cerrar_edge_huerfano(args):
+# 19/12 (David): Copilot pierde la sesión del chat con cada Edge nuevo y vuelve a pedir el PingID; su Edge se conserva
+# entre tandas (la pestaña con el chat sigue abierta y el hijo siguiente la adopta). Se cierra si el hijo se colgó
+# (125), si la tanda falla o si Edge deja de responder.
+MANTENER_EDGE = {'copilot-web'}
+
+
+def edge_vivo(browser, puerto):
+    try:
+        return browser is not None and browser.poll() is None and meta_web.edge_responde(puerto, timeout=2)
+    except Exception:  # proceso o CDP en mal estado: se trata como muerto
+        return False
+
+
+def tanda(args, vivo=None):
+    """El puerto debe estar libre (salvo el Edge propio que se conserva en vivo). Solo se cierran los procesos del
+    perfil propio lanzado aquí."""
+    vivo = {} if vivo is None else vivo
+    mantener = args.proveedor in MANTENER_EDGE
+    browser = vivo.pop('browser', None)
+    if browser is not None and not (mantener and edge_vivo(browser, args.puerto)):
+        cerrar_edge(browser, args)
+        browser = None
+    if browser is None and meta_web.puerto_abierto(args.puerto) and not cerrar_edge_huerfano(args):
         raise RuntimeError(f'Puerto {args.puerto} ocupado; no se adopta ni se cierra')
-    browser = child = None
+    child = None
+    code = None
     previous = os.environ.get('META_EDGE_PROFILE')
     os.environ['META_EDGE_PROFILE'] = str(args.perfil)
     try:
-        startup = subprocess.STARTUPINFO()
-        startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
-        browser = subprocess.Popen([meta_web.EDGE, *meta_web.edge_args(args.puerto), 'about:blank'],
-            startupinfo=startup, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        for _ in range(40):
-            if meta_web.edge_responde(args.puerto, timeout=1):
-                break
-            time.sleep(1)
+        if browser is None:
+            startup = subprocess.STARTUPINFO()
+            startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+            browser = subprocess.Popen([meta_web.EDGE, *meta_web.edge_args(args.puerto), 'about:blank'],
+                startupinfo=startup, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            for _ in range(40):
+                if meta_web.edge_responde(args.puerto, timeout=1):
+                    break
+                time.sleep(1)
+            else:
+                raise RuntimeError('Edge propio no responde')
         else:
-            raise RuntimeError('Edge propio no responde')
+            print(f'Edge propio conservado en {args.puerto} (misma sesión y chat)', flush=True)
         child = lanzar_hijo(args)
         # El plazo del bucle solo se comprueba entre lotes: también acotar un driver/fetch bloqueado.
-        return esperar_hijo(child, args.horas * 3600 + 420)
+        code = esperar_hijo(child, args.horas * 3600 + 420)
+        return code
     finally:
         try:
             try:
@@ -146,18 +172,32 @@ def tanda(args):
                     subprocess.run(['taskkill', '/PID', str(child.pid), '/T', '/F'], capture_output=True, timeout=30)
                     child.wait(timeout=30)
             finally:
-                if browser is not None:
-                    try:
-                        subprocess.run(['taskkill', '/PID', str(browser.pid), '/T', '/F'], capture_output=True,
-                                       timeout=30)
-                        browser.wait(timeout=30)
-                    finally:
-                        meta_web.matar_perfil(args.puerto)
+                if mantener and code is not None and code != 125 and edge_vivo(browser, args.puerto):
+                    vivo['browser'] = browser
+                elif browser is not None:
+                    cerrar_edge(browser, args)
         finally:
             if previous is None:
                 os.environ.pop('META_EDGE_PROFILE', None)
             else:
                 os.environ['META_EDGE_PROFILE'] = previous
+
+
+def cerrar_edge(browser, args):
+    """Cierra el árbol del Edge propio y lo que quede de su perfil."""
+    previous = os.environ.get('META_EDGE_PROFILE')
+    os.environ['META_EDGE_PROFILE'] = str(args.perfil)
+    try:
+        try:
+            subprocess.run(['taskkill', '/PID', str(browser.pid), '/T', '/F'], capture_output=True, timeout=30)
+            browser.wait(timeout=30)
+        finally:
+            meta_web.matar_perfil(args.puerto)
+    finally:
+        if previous is None:
+            os.environ.pop('META_EDGE_PROFILE', None)
+        else:
+            os.environ['META_EDGE_PROFILE'] = previous
 
 
 def main(argv=None):
@@ -184,16 +224,22 @@ def main(argv=None):
     # La lease pertenece al lanzador, separada de las leases de lotes del driver.
     try:
         with file_lock(str(args.estado) + '.launcher.lock', blocking=False):
-            while True:
-                print(f'--- {time.strftime("%Y-%m-%d %H:%M:%S")} {args.proveedor} {args.puerto}', flush=True)
-                try:
-                    code = tanda(args)
-                except Exception as exc:  # sin mensajes de sesión ni datos de página en el log del supervisor
-                    print(f'Tanda interrumpida: {type(exc).__name__}', flush=True)
-                    code = 1
-                if args.una_tanda:
-                    return code
-                time.sleep(60 if code else 5)
+            vivo = {}
+            try:
+                while True:
+                    print(f'--- {time.strftime("%Y-%m-%d %H:%M:%S")} {args.proveedor} {args.puerto}', flush=True)
+                    try:
+                        code = tanda(args, None if args.una_tanda else vivo)
+                    except Exception as exc:  # sin mensajes de sesión ni datos de página en el log del supervisor
+                        print(f'Tanda interrumpida: {type(exc).__name__}', flush=True)
+                        code = 1
+                    if args.una_tanda:
+                        return code
+                    # Fin de plazo (124) con Edge conservado: se sigue al momento, sin perder la sesión.
+                    time.sleep(5 if code in (0, 124) else 60)
+            finally:
+                if vivo.get('browser') is not None:
+                    cerrar_edge(vivo.pop('browser'), args)
     except BlockingIOError:
         print('Ya existe un lanzador para este estado', flush=True)
         return 1

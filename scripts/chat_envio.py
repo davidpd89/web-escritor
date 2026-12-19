@@ -184,7 +184,11 @@ ACCION_MS = 60000
 def abrir_pagina(pw, puerto, timeout_ms, control, dominios):
     """Pestaña nueva en el Edge del puerto; un 429 del propio servicio (no de terceros) pausa el proveedor."""
     browser = conectar(pw, puerto, timeout_ms, dominios)
-    page = browser.contexts[0].new_page()
+    return vigilar_pagina(browser.contexts[0].new_page(), timeout_ms, control, dominios)
+
+
+def vigilar_pagina(page, timeout_ms, control, dominios):
+    """Plazo de acción y pausa por 429 en una pestaña (nueva o adoptada)."""
     # El plazo del turno es para esperar la respuesta (bucle propio); un clic o una espera de elemento
     # que no llega es un fallo que se reintenta, no 20 minutos de carril parado.
     page.set_default_timeout(min(timeout_ms, ACCION_MS))
