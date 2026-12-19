@@ -73,6 +73,13 @@ def revisados(catalogo):
     return {b['id'] for b in catalogo['libros'] if b.get('precios_amazon_revision') == HOY}
 
 
+def tocados(catalogo):
+    """Libros cuya revisión de precios cambió. market_refresh fecha con el reloj real (no con NOW): contar «== HOY»
+    hacía fallar el test cualquier día distinto del 18/12/2026 (main-contratos rojo desde las 00:00Z del 19/12)."""
+    originales = {b['id']: b['precios_amazon_revision'] for b in libros(len(catalogo['libros']))}
+    return {b['id'] for b in catalogo['libros'] if b.get('precios_amazon_revision') != originales.get(b['id'])}
+
+
 class RefreshOffersConPlazo(unittest.TestCase):
     def test_plazo_vencido_a_mitad_devuelve_lo_hecho_sin_lanzar(self):
         reloj = Reloj(60)
@@ -154,7 +161,7 @@ class MarketRefreshGuardaLoParcial(unittest.TestCase):
              patch.object(refresh, 'write_if_changed'), \
              patch.object(refresh.catalogue_store, 'load', return_value=catalogo), \
              patch.object(refresh.catalogue_store, 'save',
-                          side_effect=lambda ruta, datos: guardados.append(len(revisados(datos))) or True):
+                          side_effect=lambda ruta, datos: guardados.append(len(tocados(datos))) or True):
             cambiado = refresh.market_refresh(config)
         return cambiado, guardados, proveedor, catalogo
 
