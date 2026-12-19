@@ -225,9 +225,13 @@ class ReadingTextsTest(unittest.TestCase):
         """P10-13 (19/12): «transportar», «mochila», «encaja menos con»… valen para cualquier libro. El texto nuevo que las
         usa se rechaza con su motivo; lo ya guardado sigue pasando valid_blocks (retirarlo dejaba 807 libros sin texto)."""
         for frase in ('En Kindle se lee sin transportar el volumen de 600 páginas.', 'Cabe en una mochila y se regala bien.',
-                      'Encaja menos con quien busca una historia realista.', 'No responde a quien busque un manual técnico.'):
+                      'Encaja menos con quien busca una historia realista.', 'No responde a quien busque un manual técnico.',
+                      'La cubierta rígida protege el volumen.', 'Sin añadir peso a la mochila.',
+                      'Responde a intereses distintos de los de quien busca ficción.', 'Una lectura alejada de las preferencias de quienes buscan relatos breves.',
+                      'Un ejemplar para la biblioteca personal.'):
             self.assertTrue(texts.INTERCAMBIABLE.search(frase), frase)
-        for frase in ('La edición de Suma de Letras tiene 352 páginas.', 'El transportista protagoniza el primer capítulo.'):
+        for frase in ('La edición de Suma de Letras tiene 352 páginas.', 'El transportista protagoniza el primer capítulo.',
+                      'Narra los desplazamientos forzados de 1939.', 'Para quienes buscan entender la Transición.'):
             self.assertFalse(texts.INTERCAMBIABLE.search(frase), frase)
         src = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
         valid = src[src.index('def valid_blocks'):src.index('def title_forms')]
