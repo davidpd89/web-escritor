@@ -119,7 +119,7 @@ class ProcesosTest(unittest.TestCase):
 
     def test_los_tests_no_heredan_el_almacen_vivo_ni_credenciales(self):
         vivo = {'READING_COVERS_STORE_DIR': '/x', 'READING_COVERS_STORE_URL': 'https://x', 'GH_TOKEN': 't',
-                'REPARADOR_APP_PRIVATE_KEY': 'k', 'AMAZON_CREATORS_CLIENT_SECRET': 's', 'GOOGLE_BOOKS_API_KEY': 'g',
+                'REPARADOR_APP_PRIVATE_KEY': 'k', 'AMAZON_CREATORS_CLIENT_SECRET': 's', 'GOOGLE_BOOKS_API_KEY': 'g', 'PUBLICAR_HASTA': '1',
                 'PATH_EXTRA': 'queda'}
         with unittest.mock.patch.dict(puerta.os.environ, vivo):
             env = puerta.entorno_de_prueba(OTRA='1')
