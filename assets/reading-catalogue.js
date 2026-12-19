@@ -306,7 +306,42 @@ const readingOffers = (() => {
   };
   const form = root.querySelector('[data-catalogue-filters]');
   let cards, hasDiscounts;
-  const searchOf = card => card.search ?? (card.search = normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.isbn || card.isbn || ''}`));
+  const searchOf = card => card.search ?? (card.search = normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.publisher || ''} ${card.dataset.isbn || card.isbn || ''}`));
+  // Relevancia (19/12, David): «alana» debe traer primero a la autora Alana, no títulos con «catalana».
+  // Palabra exacta > inicio de palabra; el autor pesa más que el título y este más que la editorial.
+  const wordsOf = s => normalize(s || '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const fieldWords = card => card.fieldWords ?? (card.fieldWords = [wordsOf(card.dataset.author), wordsOf(card.dataset.title), wordsOf(card.dataset.publisher)]);
+  const FIELD_WEIGHT = [3, 2, 1];
+  const relevance = (card, terms, raw = []) => {
+    let score = 0;
+    const fieldsOfCard = fieldWords(card);
+    for (const [term, flat] of terms) {
+      let best = 0;
+      fieldsOfCard.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
+      score += best;
+    }
+    // Desempate: la palabra escrita tal cual (con su ñ o su tilde) en el autor o el título va antes que la que solo casa al plegar acentos.
+    if (raw && `${card.dataset.author || ''} ${card.dataset.title || ''}`.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).some(w => raw.includes(w) && w.length >= 3)) score += 1;
+    return score;
+  };
+  // Erratas: solo si la búsqueda exacta no encuentra nada, una palabra vale con 1 cambio (2 desde 7 letras).
+  const nearWord = (a, b, max) => {
+    if (Math.abs(a.length - b.length) > max) return false;
+    let prev = Array.from({length: b.length + 1}, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i]; let low = i;
+      for (let j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (cur[j] < low) low = cur[j]; }
+      if (low > max) return false;
+      prev = cur;
+    }
+    return prev[b.length] <= max;
+  };
+  const fuzzyTerm = (card, term) => {
+    const max = term.length >= 7 ? 2 : term.length >= 4 ? 1 : 0;
+    if (!max) return searchOf(card).includes(term);
+    return searchOf(card).includes(term) || fieldWords(card).some(words => words.some(w => nearWord(term, w, max) || (w.length > term.length && nearWord(term, w.slice(0, term.length), max))));
+  };
+  let fuzzyQuery = null;
   const indexCards = list => {
     cards = list;
     cards.forEach((card, i) => { card.order = i; });
@@ -314,6 +349,39 @@ const readingOffers = (() => {
   };
   indexCards([...root.querySelectorAll('[data-catalogue-book]')].map(cardFromElement));
   const fields = form ? [...form.elements].filter(f => f.dataset.filter) : [];
+  const sortField = fields.find(f => f.dataset.filter === 'orden');
+  // Resalta lo buscado en título, autor y editorial como un Ctrl+F (<mark> ya trae el amarillo del navegador).
+  const HIT_SELECTOR = 'h3, .catalogue-author, .catalogue-byline';
+  const foldChar = ch => { const n = normalize(ch); return n.length === 1 ? n : ch.toLocaleLowerCase('es'); };
+  const markHits = (els, terms) => {
+    const words = [...new Set(terms.map(([term]) => term).filter(t => t.length >= 2))];
+    for (const el of els) {
+      for (const old of el.querySelectorAll('mark.catalogue-hit')) old.replaceWith(old.textContent);
+      if (!words.length) continue;
+      for (const target of el.querySelectorAll(HIT_SELECTOR)) {
+        target.normalize();
+        const walker = document.createTreeWalker(target, NodeFilter.SHOW_TEXT), nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        for (const node of nodes) {
+          const text = node.nodeValue, flat = [...text].map(foldChar).join('');
+          if (flat.length !== text.length) continue;
+          const ranges = [];
+          for (const w of words) for (let at = flat.indexOf(w); at >= 0; at = flat.indexOf(w, at + w.length)) ranges.push([at, at + w.length]);
+          if (!ranges.length) continue;
+          ranges.sort((a, b) => a[0] - b[0]);
+          const out = document.createDocumentFragment(); let pos = 0;
+          for (const [start, end] of ranges) {
+            if (start < pos) continue;
+            if (start > pos) out.append(text.slice(pos, start));
+            const mark = document.createElement('mark'); mark.className = 'catalogue-hit'; mark.textContent = text.slice(start, end); out.append(mark);
+            pos = end;
+          }
+          if (pos < text.length) out.append(text.slice(pos));
+          node.replaceWith(out);
+        }
+      }
+    }
+  };
 
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
   const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
@@ -501,7 +569,10 @@ const readingOffers = (() => {
   const lowerOf = card => boundsOf(card).lower;
   const rangeOf = card => { const pages = Number(card.dataset.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
 
-  const baseMatch = (card, v) => queryOf(v).every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat))) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  const textMatch = (card, v) => v.q && v.q === fuzzyQuery
+    ? queryOf(v).every(([term, flat]) => fuzzyTerm(card, term) || (flat && compactOf(card).includes(flat)))
+    : queryOf(v).every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat)));
+  const baseMatch = (card, v) => textMatch(card, v) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
@@ -584,9 +655,9 @@ const readingOffers = (() => {
       const chosen = own.filter(b => b.checked).length;
 
       const list = group.querySelector('.catalogue-facet__options'), labels = own.map(b => b.closest('label'));
-      labels.forEach((label, i) => { if (label.dataset.order == null) label.dataset.order = i; });
-      const rank = label => label.querySelector('input').checked ? 0 : label.classList.contains('is-empty') ? 2 : 1;
-      const ordered = [...labels].sort((a, b) => rank(a) - rank(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.count - a.dataset.count) || a.dataset.order - b.dataset.order);
+      // Orden estable: el de la primera pintura. Reordenar por el recuento vivo o subir la marcada hacía saltar las casillas bajo el cursor.
+      labels.forEach((label, i) => { if (label.dataset.order == null) label.dataset.order = i; if (label.dataset.base == null) label.dataset.base = label.dataset.count || 0; });
+      const ordered = [...labels].sort((a, b) => (FIXED_ORDER.includes(k) ? 0 : b.dataset.base - a.dataset.base) || a.dataset.order - b.dataset.order);
       if (ordered.some((label, i) => list.children[i] !== label)) {
         // Mover un nodo en el DOM le quita el foco: con el teclado, marcar una casilla (que sube a «elegidas») dejaba el foco en <body>.
         const focused = list.contains(document.activeElement) ? document.activeElement : null;
@@ -642,7 +713,14 @@ const readingOffers = (() => {
       }
     };
 
-    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
+    if (fuzzyQuery !== v.q) fuzzyQuery = null;
+    let hits = cards.filter(card => matches(card, v));
+    if (!hits.length && v.q && fuzzyQuery !== v.q && queryOf(v).some(([term]) => term.length >= 4)) { fuzzyQuery = v.q; hits = cards.filter(card => matches(card, v)); if (!hits.length) fuzzyQuery = null; }
+    // Con texto buscado y el orden por defecto, primero lo más pertinente; el orden elegido a mano se respeta.
+    const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
+    const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];
+    const score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords)])) : null;
+    const grid = root.querySelector('.catalogue-grid'), found = hits.sort((a, b) => (score ? score.get(b) - score.get(a) : 0) || compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
 
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
@@ -667,7 +745,8 @@ const readingOffers = (() => {
     // Con tarjetas sin HTML, la paginación espera a que se pinten.
     const paint = ++paintJob;
     // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
-    if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
+    const highlight = () => { if (grid) markHits(page.map(elementOf), terms); };
+    if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { highlight(); renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { highlight(); paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
@@ -680,7 +759,7 @@ const readingOffers = (() => {
       }
       const daily = root.querySelector('[data-catalogue-daily]'); if (daily) daily.hidden = effectiveView(v) !== 'novedades';
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && fieldValue(f) && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
-      root.querySelector('[data-catalogue-count]').textContent = noun(visible); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
+      root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (visible && fuzzyQuery && fuzzyQuery === v.q ? ' parecidos (sin coincidencia exacta)' : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
       renderActive(v); renderRelax(v, visible);
       if (save) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
@@ -1026,7 +1105,14 @@ const readingOffers = (() => {
     const partialDate = f => f.type === 'date' && f.value !== '' && Number(f.value.slice(0, 4)) < 1000;
     const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || dateLimits.low || '1000-01-01'; from.max = to.value || dateLimits.high || '2100-12-31'; from.min = dateLimits.low || '1000-01-01'; to.max = dateLimits.high || '2100-12-31'; };
     syncDates = () => linkDates(false);
-    fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => { if (partialDate(f)) return; linkDates(document.activeElement !== f); currentPage = 1; apply(); }));
+    // El texto espera a que se deje de teclear (~180 ms): filtrar en cada letra repintaba la rejilla varias veces por palabra.
+    let typing = 0;
+    fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => {
+      if (partialDate(f)) return;
+      const run = () => { typing = 0; linkDates(document.activeElement !== f); currentPage = 1; apply(); };
+      clearTimeout(typing);
+      if (f.dataset.filter === 'q' && f.value) typing = setTimeout(run, 180); else run();
+    }));
     [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
     boxes.forEach(b => b.addEventListener('change', () => {
       if (b.dataset.facet === 'formato') { const legacy = fields.find(f=>f.dataset.filter === 'precio_formato'); if (legacy) legacy.value = ''; }

@@ -2487,7 +2487,7 @@ def catalogue_pager(number, pages, base='/recomendaciones/'):
 
 
 # Atributos vacíos que el JS trata igual que ausentes: no se escriben ni en la tarjeta ni en el índice.
-CARD_OPTIONAL_ATTRS = ('data-isbn', 'data-published', 'data-published-month', 'data-year', 'data-pages', 'data-format-prices', 'data-format-discounts')
+CARD_OPTIONAL_ATTRS = ('data-isbn', 'data-publisher', 'data-published', 'data-published-month', 'data-year', 'data-pages', 'data-format-prices', 'data-format-discounts')
 
 
 def card_attr_pairs(b, cats, anchor):
@@ -2499,7 +2499,7 @@ def card_attr_pairs(b, cats, anchor):
     year = '' if published or b.get('fecha_publicacion_parcial') else b.get('anio_publicacion', '')
     pairs = [('data-group', book_group(cats, b)), ('data-book-id', b['id']),
              ('data-categories', ' '.join(c['id'] for c in facet_categories(cats))), ('data-title', b['titulo']),
-             ('data-author', ', '.join(b['autores'])), ('data-isbn', b.get('isbn13', '')), ('data-formats', formats),
+             ('data-author', ', '.join(b['autores'])), ('data-publisher', b.get('editorial') or ''), ('data-isbn', b.get('isbn13', '')), ('data-formats', formats),
              ('data-published', published)]
     if portada_provisional.es_provisional(b):
         pairs.append(('data-no-cover', None))
@@ -2547,7 +2547,7 @@ def render_hub_pages(data, books, template, ctx=None):
 
 
 CATALOGUE_INDEX_PATH = 'recomendaciones/indice-catalogo.json'
-CATALOGUE_INDEX_COLS = ('book-id', 'group', 'categories', 'title', 'author', 'isbn', 'formats', 'published', 'no-cover',
+CATALOGUE_INDEX_COLS = ('book-id', 'group', 'categories', 'title', 'author', 'publisher', 'isbn', 'formats', 'published', 'no-cover',
                         'published-month', 'year', 'pages', 'format-prices', 'format-discounts', 'genero')
 
 
