@@ -379,6 +379,74 @@ def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1
     return state['fechas']
 
 
+# P10-5 (19/12): «presencia en listas» de todostuslibros. /mas_vendidos (permitido por robots) da el Top ~99 semanal de
+# las librerías CEGAL con ISBN en cada tarjeta y la semana en el texto («Del 07/12/2026 al 14/12/2026»). Se guarda una
+# foto por semana en el estado de la carga (rama catalogo-estado, fuera de las fichas) para un bloque futuro de «mayor
+# presencia en las listas», y lo que aún no está en el catálogo entra a la cola con el escalón más alto de las semillas
+# sin fecha: un libro que vende hoy en España es lo primero que debe tener ficha después de las novedades con fecha.
+TTL_BEST_URL = TTL_HOST + '/mas_vendidos'
+TTL_BEST_WEEK = re.compile(r'Del (\d{2})/(\d{2})/(\d{4}) al (\d{2})/(\d{2})/(\d{4})')
+TTL_BEST_CARD = re.compile(r'data-gtm-titulo="([^"]*)"\s+data-gtm-isbn="([\d-]+)"(?:[^>]*?data-gtm-index="(\d+)")?', re.S)
+ESCALON_MAS_VENDIDOS = -1   # antes que 0 (autor de novedades) en seed_order
+BEST_WEEKS_KEPT = 104       # dos años de fotos semanales (~8 KB cada una)
+
+
+def best_sellers_path():
+    return WORK / 'mas-vendidos.json'
+
+
+def parse_mas_vendidos(document):
+    """(semana 'AAAA-MM-DD' o None, [(posición, isbn13, título)]) del HTML de /mas_vendidos."""
+    import html as html_lib
+    week = TTL_BEST_WEEK.search(document or '')
+    start = dia_valido(f'{week.group(3)}-{week.group(2)}-{week.group(1)}') if week else None
+    rows, seen = [], set()
+    for n, (title, raw, index) in enumerate(TTL_BEST_CARD.findall(document or ''), 1):
+        isbn = isbn13(raw.replace('-', ''))
+        if not isbn or isbn in seen:
+            continue
+        seen.add(isbn)
+        rows.append((int(index) if index else n, isbn, html_lib.unescape(title).strip()))
+    return start, rows
+
+
+def semillas_mas_vendidos(get, day, known):
+    """Lee /mas_vendidos una vez al día (una petición): foto de su semana en mas-vendidos.json y los ausentes del catálogo a la cola."""
+    fotos = read_json(best_sellers_path(), {})
+    weeks = fotos.setdefault('semanas', {})
+    if fotos.get('ultimo_dia') == day:
+        return {'ya_leida_hoy': True, 'semanas': len(weeks)}
+    start, rows = parse_mas_vendidos(get(TTL_BEST_URL))
+    fotos['ultimo_dia'] = day
+    if not rows:  # la página cambió de forma: no se inventa nada y se avisa en el informe
+        write_json(best_sellers_path(), fotos)
+        return {'error': 'sin tarjetas en /mas_vendidos', 'semanas': len(weeks)}
+    week = start or day
+    new_week = week not in weeks
+    weeks[week] = {'leida': day, 'fuente': TTL_BEST_URL,
+                   'puestos': [{'posicion': p, 'isbn13': i, 'titulo': t} for p, i, t in rows]}
+    for old in sorted(weeks)[:-BEST_WEEKS_KEPT]:
+        del weeks[old]
+    write_json(best_sellers_path(), fotos)
+    state = read_json(seeds_path(), {})
+    queue = state.setdefault('cola', {})
+    discarded = discarded_isbns()
+    added = raised = 0
+    for _, isbn, _ in rows:
+        if isbn in known or isbn in discarded:
+            continue
+        row = queue.get(isbn)
+        if row is None:
+            row = queue[isbn] = {'primera': day, 'intentos': 0, 'siguiente': day, 'fuente': 'todostuslibros-mas-vendidos'}
+            added += 1
+        elif row.get('escalon', 9) > ESCALON_MAS_VENDIDOS:
+            raised += 1
+        row['escalon'] = ESCALON_MAS_VENDIDOS
+    write_json(seeds_path(), state)
+    return {'semana': week, 'semana_nueva': new_week, 'puestos': len(rows),
+            'en_catalogo': sum(1 for _, i, _ in rows if i in known), 'nuevas': added, 'subidas': raised}
+
+
 def dia_valido(value):
     """El día AAAA-MM-DD de `value` si existe en el calendario; si no, None. Una fecha con la forma buena y el día
     imposible (2026-11-31, 2027-02-29) pasaba la expresión regular y tumbaba después con ValueError todo el lote que
@@ -2141,6 +2209,11 @@ def main(argv=None):
                                                             dated.get('adelante', FRESH_AHEAD), dated.get('atras', FRESH_BACK))
             except (OSError, ValueError) as exc:  # sin listados hoy: la cola de días anteriores sigue valiendo
                 report['semillas_fechas'] = {'error': str(exc)[:120]}
+        if cfg.get('semillas_mas_vendidos', True):  # P10-5: Top semanal de librerías, foto + ausentes a la cola
+            try:
+                report['semillas_mas_vendidos'] = semillas_mas_vendidos(http_get, args.dia, known)
+            except (OSError, ValueError) as exc:  # sin la lista hoy: la foto de la semana sigue valiendo
+                report['semillas_mas_vendidos'] = {'error': str(exc)[:120]}
         added = 0
         if backlog < 3 * limit and cfg.get('semillas_sitemaps', 2):
             try:
