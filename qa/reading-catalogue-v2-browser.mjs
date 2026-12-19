@@ -51,11 +51,14 @@ try {
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
     assert.equal(await page.locator('.catalogue-pagination [aria-current="page"]').innerText(),'2');
     await openFilters(page);
-    const ms=await page.evaluate(() => {
+    // Se mide hasta que la rejilla muestra el resultado (las ráfagas de teclas esperan 180 ms, #2556).
+    const ms=await page.evaluate(() => new Promise(resolve => {
       const start=performance.now(), field=document.querySelector('[data-filter="q"]');
       field.value='Prueba técnica 099'; field.dispatchEvent(new Event('input',{bubbles:true}));
-      return performance.now()-start;
-    });
+      const done=() => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length===1 && !document.querySelector('[data-reading-catalogue]').dataset.cataloguePainting;
+      const tick=() => done()||performance.now()-start>3000 ? resolve(performance.now()-start) : requestAnimationFrame(tick);
+      tick();
+    }));
     assert(ms<500,`filter ${count} books took ${ms}ms`);
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(),1);
     assert.match(await page.locator('[data-catalogue-book]:visible h3').textContent(),/099/);

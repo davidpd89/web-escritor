@@ -1105,13 +1105,19 @@ const readingOffers = (() => {
     const partialDate = f => f.type === 'date' && f.value !== '' && Number(f.value.slice(0, 4)) < 1000;
     const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || dateLimits.low || '1000-01-01'; from.max = to.value || dateLimits.high || '2100-12-31'; from.min = dateLimits.low || '1000-01-01'; to.max = dateLimits.high || '2100-12-31'; };
     syncDates = () => linkDates(false);
-    // El texto espera a que se deje de teclear (~180 ms): filtrar en cada letra repintaba la rejilla varias veces por palabra.
-    let typing = 0;
+    // Texto: la primera pulsación filtra al momento; dentro de una ráfaga (<180 ms entre letras) se espera a que se deje
+    // de teclear. Filtrar en cada letra repintaba la rejilla varias veces por palabra.
+    let typing = 0, lastTyped = -Infinity;
     fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => {
       if (partialDate(f)) return;
       const run = () => { typing = 0; linkDates(document.activeElement !== f); currentPage = 1; apply(); };
       clearTimeout(typing);
-      if (f.dataset.filter === 'q' && f.value) typing = setTimeout(run, 180); else run();
+      if (f.dataset.filter === 'q' && f.value) {
+        const now = performance.now(), burst = now - lastTyped < 180;
+        lastTyped = now;
+        if (burst) { typing = setTimeout(run, 180); return; }
+      }
+      run();
     }));
     [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
     boxes.forEach(b => b.addEventListener('change', () => {
