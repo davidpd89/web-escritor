@@ -491,6 +491,16 @@ class QuarantineTest(unittest.TestCase):
         self.assertEqual(books[0]['edicion'], 'Tapa blanda · Historia Ficción')
         self.assertEqual(q.repair_title_accents(books, ROOT, '2026-12-19'), 0)
 
+    def test_unrepairable_published_book_is_flagged_before_building(self):
+        # run 50427799769 (19/12): isbn-9781329655430 (título vacío) gastaba una vuelta de contratos antes de apartarse.
+        vacio = {'id': 'isbn-1', 'estado': 'publicado', 'titulo': 'A', 'autores': ['Ana Pérez']}
+        intacto = dict(vacio, id='isbn-2')
+        borrador = dict(vacio, id='isbn-3', estado='borrador')
+        limpio = dict(vacio, id='isbn-4', titulo='Un título legible')
+        flagged = q.preflagged([vacio, intacto, borrador, limpio], {'libros': [intacto]})
+        self.assertEqual(list(flagged), ['isbn-1'])
+        self.assertIn('titulo_vacio', flagged['isbn-1'])
+
     def test_shouted_title_is_repaired_as_the_page_shows_it(self):
         """isbn-9791399183504 (21/11): «(NOVELA HISTORICA Y AVENTURAS)» en mayúsculas se tomaba por un apellido seguido
         de mayúscula y no se reparaba; la página lo publica sin gritos como «historica» y la carga apartaba el libro."""
