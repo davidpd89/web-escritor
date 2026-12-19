@@ -301,8 +301,12 @@ ETIQUETA_EDICION = re.compile(
     r'|(?:edici[oó]n )?(?:en )?tapa (?:blanda|dura)|bolsillo|r[uú]stica)\s?\)'
     # «Spanish Edition» suelta, fuera de su paréntesis propio (19/12, 7 fichas): «Labyrinths Borne: Spanish Edition»,
     # «Atlas de mitos (Myth Atlas - Spanish Edition)», «The Pairing (Menú para dos) Spanish Edition: Algunas cosas…».
-    # En inglés nunca es parte de un título en español; «Edición en español» sin paréntesis sí se respeta.
-    r'|\s*[-–,:]?\s*\bspanish edition\b', re.I)
+    # En inglés nunca es parte de un título en español.
+    r'|\s*[-–,:]?\s*\bspanish edition\b'
+    # «Edición/versión en español» sin paréntesis, tras un separador y cerrando el título o antes de «(»/«:» (19/12,
+    # 3 fichas): «Red Room (Novela gráfica) - Edición en Español», «…(Autoayuda y superación), versión en español»,
+    # «School Bus Graveyard 1: Edición en español (Random Cómics)». Sin separador o seguida de texto se respeta.
+    r'|\s*[-–,:]\s*(?:edici[oó]n|versi[oó]n) en (?:español|castellano)(?=\s*(?:$|\(|:))', re.I)
 
 
 def etiqueta_de_edicion(titulo):

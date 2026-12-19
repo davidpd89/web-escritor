@@ -40,6 +40,12 @@ ALLOWED_DIRECT: dict[str, set[str]] = {
         "'Yellowtail',var(--font-ui),cursive",
         "'Yellowtail','Samuel Yellowtail Fallback',cursive",
     },
+    # Portada por caminos (#2552): firma manuscrita de la intro y el enlace
+    # «Ver todo» del menu, que debe ganar al !important del shell.
+    "v1-portal.css": {
+        "'Yellowtail',var(--font-ui),cursive",
+        "var(--font-ui)!important",
+    },
     "v1-samuel.css": {
         "'Yellowtail',var(--font-ui),cursive",
     },
