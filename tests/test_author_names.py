@@ -46,9 +46,10 @@ class ClaveDeAutor(unittest.TestCase):
 
     def test_colectivos_y_entidades_sin_ficha(self):
         for n in ('Varios autores', 'AA.VV.', 'Anónimo', '', 'Departamento de Documentación Iberley', 'Lefebvre',
-                  'Euroinnova Editorial S.L.'):
+                  'Euroinnova Editorial S.L.', 'Playformación SL', 'Enrique Rubio Polo Sl', 'Fleurus Éditions',
+                  'Éditions Larousse', 'Edizioni EL'):
             self.assertFalse(names.may_have_card(n), n)
-        for n in ('Quino', 'Eduardo Mendoza', 'Gabriel García Márquez'):
+        for n in ('Quino', 'Eduardo Mendoza', 'Gabriel García Márquez', 'Mário de Sá-Carneiro', 'Slavoj Žižek'):
             self.assertTrue(names.may_have_card(n), n)
 
     def test_grafia_preferida_es_determinista(self):
