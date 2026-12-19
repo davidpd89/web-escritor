@@ -183,6 +183,7 @@ def tidy_title(title, proper=None):
     names = getattr(proper, 'names', set())
     title = fix_mojibake(title).lstrip(' .,;:')  # un punto delante no es parte del título: la tarjeta lo recorta
     title = OPEN_TAIL.sub('', SELLER_NOTE.sub('', SELLER_MARKS.sub('', title)).rstrip()).rstrip() or title
+    title = sin_etiqueta_de_edicion(title)
     entero = is_shouting(title)
     if entero or grita_al_inicio(title):
         words = []
@@ -266,6 +267,31 @@ def sin_editorial_en_titulo(titulo, editorial):
     while editorial_al_final(titulo, editorial):
         titulo = GRUPO_FINAL.sub('', titulo)
     return re.sub(r'\s*:\s*(?=\()', ' ', titulo).strip()
+
+
+# Etiqueta de idioma o de formato que la tienda pega al título (19/12/2026, 84 fichas publicadas): «Supernova (Spanish
+# Edition)», «Games (edición en español): Tu próxima adicción», «Ocio con dignidad (Bolsillo)», «El inversor inteligente
+# (Edición tapa dura)». No es del título: el catálogo entero está en español y el formato va en los botones de compra;
+# en medio del título además la ficha no la recorta (display_title solo quita grupos finales) y la búsqueda del Kindle
+# o del audiolibro no casa. Las variantes de edición que sí distinguen un libro («edición limitada», «edición
+# ilustrada», «cantos tintados») se respetan. Un detector, dos usos: tidy_title al entrar y el reparador de entrada.
+ETIQUETA_EDICION = re.compile(
+    r'\s*\((?:edici[oó]n en (?:español|castellano)|(?:spanish|español) edition|versi[oó]n (?:en )?(?:español|castellano)'
+    r'|(?:edici[oó]n )?(?:en )?tapa (?:blanda|dura)|bolsillo|r[uú]stica)\s?\)', re.I)
+
+
+def etiqueta_de_edicion(titulo):
+    """La etiqueta de idioma o formato («(Spanish Edition)», «(Tapa dura)») que lleva el título, o None."""
+    hallado = ETIQUETA_EDICION.search(titulo) if isinstance(titulo, str) else None
+    return hallado.group(0).strip() if hallado else None
+
+
+def sin_etiqueta_de_edicion(titulo):
+    """El título sin las etiquetas de idioma o formato; si quedara vacío, el original."""
+    if not isinstance(titulo, str):
+        return titulo
+    limpio = re.sub(r' {2,}', ' ', ETIQUETA_EDICION.sub('', titulo)).strip()
+    return limpio if limpio.strip(' :.') else titulo
 
 
 # Valores vacíos o errores de hoja de cálculo que la fuente vuelca como texto (15/12/2026, 5 fichas publicadas):

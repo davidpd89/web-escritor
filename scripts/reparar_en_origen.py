@@ -39,7 +39,8 @@ import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, sin_basura_de_fuente,  # noqa: E402
-                            sin_editorial_en_titulo, tidy_title, titulo_legible)
+                            sin_editorial_en_titulo, sin_etiqueta_de_edicion, etiqueta_de_edicion, tidy_title,
+                            titulo_legible)
 
 REGISTRO = 'data/reading-reglas-por-reparar.json'
 
@@ -113,6 +114,16 @@ def detecta_editorial_en_titulo(book):
 
 def repara_editorial_en_titulo(book, ctx):
     return cambiar_titulo(book, sin_editorial_en_titulo(_titulo(book), book.get('editorial')))
+
+
+# --- etiqueta de idioma o formato pegada al título («(Spanish Edition)», «(Tapa dura)»), 19/12/2026 ---------------
+def detecta_etiqueta_edicion(book):
+    etiqueta = etiqueta_de_edicion(_titulo(book))
+    return f'etiqueta de idioma o formato en el título: «{etiqueta}»' if etiqueta else None
+
+
+def repara_etiqueta_edicion(book, ctx):
+    return cambiar_titulo(book, sin_etiqueta_de_edicion(_titulo(book)))
 
 
 # --- basura de la fuente en título o autor («: null», «#¡REF!», «Bach NULL») -----------------------------------------
@@ -463,6 +474,7 @@ REGLAS = {
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'basura_fuente': Regla('basura_fuente', detecta_basura_fuente, repara_basura_fuente),
     'texto_nulo': Regla('texto_nulo', detecta_texto_nulo, repara_texto_nulo),
+    'etiqueta_edicion': Regla('etiqueta_edicion', detecta_etiqueta_edicion, repara_etiqueta_edicion),
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
@@ -501,6 +513,7 @@ CONTRATOS = {
     'test_reading_editorial_shouting': 'gritos',
     'test_ficha_lector_exploratorio.CatalogoRealTest': 'texto_nulo',
     'test_reading_title_editorial.EditorialEnElTitulo.test_tras_reparar_ningun_libro_del_catalogo_conserva_su_editorial_en_el_titulo': 'editorial_en_titulo',
+    'test_reading_title_edition_label.EtiquetaDeEdicion.test_tras_reparar_ningun_titulo_publicado_lleva_etiqueta_de_idioma_o_formato': 'etiqueta_edicion',
     'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',
     'test_reading_text_encoding': 'mojibake',
     'test_reading_sinopsis_cortada': 'sinopsis_cortada',
