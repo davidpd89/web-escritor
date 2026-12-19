@@ -10,6 +10,10 @@ carga nocturna primero), y da UNA acción para ella:
   ceder       la cabeza lleva más que el plazo de la CI (p90) sin avanzar: cede el turno a la siguiente que pueda
               avanzar y lo deja escrito; recupera el turno en cuanto cambia su SHA o su estado (no toca la PR)
 
+Huérfanas (19/12, #2516): PR de datos del bot (automation/reading-*) abiertas más de una hora sin auto-merge ni
+etiqueta. Nadie las iba a fusionar: en verde se les pone el auto-merge, en rojo se regeneran una vez por cabeza y,
+si siguen en rojo, se avisa con un comentario una vez por cabeza.
+
 Candidatas: PR no borrador con la etiqueta `ready-to-merge`. En modo sombra cuentan también las que tienen el
 auto-merge nativo puesto, para comparar la decisión del controlador con lo que hace GitHub mientras conviven.
 
@@ -93,6 +97,47 @@ def decidir_pr(pr: dict, requeridos: set[str]) -> dict:
     if estado != 'CLEAN':
         return {'accion': 'esperar', 'pr': n, 'motivo': f'verde pero mergeStateStatus={estado}'}
     return {'accion': 'fusionar', 'pr': n, 'motivo': 'verde, al día y CLEAN', 'sha': cabeza}
+
+
+PREFIJO_BOT = 'automation/reading-'
+REGENERAR = 'regenerar-pr.yml'
+HUERFANA_TRAS = dt.timedelta(minutes=60)
+MARCA_AVISO = '<!-- huerfana-aviso:{sha} -->'
+
+
+def es_huerfana(pr: dict, ahora: dt.datetime) -> bool:
+    """PR de datos del bot abierta que nadie va a fusionar (19/12, #2516: la regeneración cayó, el auto-merge no se
+    puso y la PR esperó horas a que alguien se acordara). Sin auto-merge, sin etiqueta y con más de una hora."""
+    if pr.get('isDraft') or (pr.get('state') or 'OPEN') != 'OPEN' or pr.get('autoMergeRequest'):
+        return False
+    if not (pr.get('headRefName') or '').startswith(PREFIJO_BOT):
+        return False
+    if {ETIQUETA, EXCLUIDA} & {l.get('name') for l in pr.get('labels') or []}:
+        return False
+    creada = _fecha(pr.get('createdAt'))
+    return creada is not None and ahora - creada >= HUERFANA_TRAS
+
+
+def decidir_huerfana(pr: dict, requeridos: set[str], regeneraciones: list[dict], avisada: bool) -> dict:
+    """Acción para una PR huérfana. `regeneraciones`: ejecuciones de regenerar-pr.yml para ella, recientes primero;
+    `pr['commitFecha']`: fecha del commit de la cabeza. En verde se le pone el auto-merge (lo mismo que hace quien
+    la abre al terminar bien); en rojo se regenera una vez por cabeza; si ni así, se avisa una vez por cabeza."""
+    n = pr['number']
+    if any((r.get('status') or '').lower() != 'completed' for r in regeneraciones):
+        return {'accion': 'esperar', 'pr': n, 'motivo': 'huérfana: regeneración en curso'}
+    checks = estado_checks(pr.get('statusCheckRollup') or [], requeridos)
+    if checks == 'verde':
+        return {'accion': 'adoptar', 'pr': n, 'motivo': 'huérfana en verde: auto-merge', 'sha': pr.get('headRefOid')}
+    if checks.startswith('pendiente'):
+        return {'accion': 'esperar', 'pr': n, 'motivo': f'huérfana: {checks}'}
+    cabeza = _fecha(pr.get('commitFecha'))
+    ultima = _fecha(regeneraciones[0].get('createdAt')) if regeneraciones else None
+    if ultima is None or (cabeza is not None and ultima < cabeza):
+        return {'accion': 'regenerar', 'pr': n, 'motivo': f'huérfana en rojo ({checks}): regenerar'}
+    if avisada:
+        return {'accion': 'esperar', 'pr': n, 'motivo': f'huérfana en rojo tras regenerar, ya avisada ({checks})'}
+    return {'accion': 'avisar', 'pr': n, 'sha': pr.get('headRefOid'),
+            'motivo': f'huérfana en rojo tras regenerar ({checks}): necesita a alguien'}
 
 
 def diferencia_ruleset(real: dict, esperado: dict) -> str:
@@ -221,6 +266,25 @@ def leer_prs() -> list[dict]:
     return prs
 
 
+def acciones_huerfanas(prs: list[dict], requeridos: set[str], ahora: dt.datetime) -> list[dict]:
+    """Lee lo que falta (fecha de la cabeza, regeneraciones, aviso previo) solo para las huérfanas y decide."""
+    huerfanas = [p for p in prs if es_huerfana(p, ahora)]
+    if not huerfanas:
+        return []
+    runs = gh_listas.ultimas(lambda *a: cola.gh(*a).stdout, 'run', 'list', '--repo', REPO, '-w', REGENERAR, '-e',
+                             'workflow_dispatch', '--json', 'displayTitle,status,conclusion,createdAt', n=40)
+    acciones = []
+    for pr in huerfanas:
+        n, sha = pr['number'], pr.get('headRefOid') or ''
+        pr['commitFecha'] = cola.gh('api', f'repos/{REPO}/commits/{sha}', '-q', '.commit.committer.date',
+                                    check=False).stdout.strip() or None
+        regens = [r for r in runs if r.get('displayTitle') == f'Regenerar PR #{n}']
+        cuerpos = cola.gh('api', f'repos/{REPO}/issues/{n}/comments', '--paginate', '-q', '.[].body',
+                          check=False).stdout
+        acciones.append(decidir_huerfana(pr, requeridos, regens, MARCA_AVISO.format(sha=sha) in cuerpos))
+    return acciones
+
+
 def leer_esperado() -> dict:
     d = json.loads(ESPERADO.read_text(encoding='utf-8'))
     return {'checks': set(d['required_status_checks']), 'strict': d['strict_required_status_checks_policy']}
@@ -245,6 +309,18 @@ def ejecutar(a: dict) -> str:
     if a['accion'] == 'fusionar':
         r = cola.gh('pr', 'merge', n, '--repo', REPO, '--squash', '--match-head-commit', a['sha'], check=False)
         return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
+    if a['accion'] == 'adoptar':
+        r = cola.gh('pr', 'merge', n, '--repo', REPO, '--auto', '--squash', '--match-head-commit', a['sha'],
+                    check=False)
+        return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
+    if a['accion'] == 'regenerar':
+        r = cola.gh('workflow', 'run', REGENERAR, '--repo', REPO, '--ref', 'main', '-f', f'pr={n}', check=False)
+        return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
+    if a['accion'] == 'avisar':
+        r = cola.gh('pr', 'comment', n, '--repo', REPO, '--body',
+                    f'Controlador de fusión: PR de datos sin auto-merge y en rojo aun después de regenerarla '
+                    f'({a["motivo"]}). Necesita revisión. {MARCA_AVISO.format(sha=a["sha"])}', check=False)
+        return 'ok' if r.returncode == 0 else f'falló: {r.stderr.strip()[:200]}'
     if a['accion'] == 'apartar' and a.get('origen') == 'etiqueta':
         cola.gh('pr', 'edit', n, '--repo', REPO, '--remove-label', ETIQUETA, check=False)
         r = cola.gh('pr', 'comment', n, '--repo', REPO, '--body',
@@ -260,7 +336,10 @@ def main() -> int:
     args = p.parse_args()
     sombra = not (args.real or os.environ.get('MERGE_CONTROLLER_MODO', 'sombra') == 'real')
     try:
-        acciones = decidir(leer_prs(), leer_ruleset(), leer_esperado(), sombra)
+        prs, ruleset = leer_prs(), leer_ruleset()
+        acciones = decidir(prs, ruleset, leer_esperado(), sombra)
+        if acciones[0]['accion'] != 'detenido':
+            acciones += acciones_huerfanas(prs, ruleset['checks'], dt.datetime.now(dt.timezone.utc))
     except (RuntimeError, ValueError, KeyError) as err:  # la API falló: nunca se decide con datos a medias
         acciones = [{'accion': 'error', 'motivo': str(err)[:300]}]
     ahora = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
