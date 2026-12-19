@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que ya siguen la fantasía y las aventuras de Pedro Urvi. El título lo identifica como el n.º 2 de El Sendero del Guardabosques, por lo que funciona como continuación; quien no haya leído el primer volumen empezará la historia a medias.",
+      "texto": "Continuidad fantástica para lectores juveniles marca El secreto del rey: (El Sendero del Guardabosques, Libro 2) (JUVENIL), de Pedro Urvi, el título lo identifica como el n.º 2. No resulta adecuado para quien desconoce el arranque de la saga ni para quienes prefieren divulgación o ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 448 páginas se llevan con facilidad y mantienen la misma edición que el primer volumen; en Kindle se lleva entero en el móvil. La tapa blanda conviene para seguir la serie sin cambiar de formato, mientras el Kindle ayuda a leer fuera de casa.",
+      "texto": "Tapa blanda y Kindle permiten elegir entre papel y pantalla en El secreto del rey: (El Sendero del Guardabosques, Libro 2) (JUVENIL). La edición de Harpercollins reúne 448 páginas en rústica para biblioteca personal, mientras que Kindle facilita cargar la entrega en el móvil durante viajes.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, es el precedente inmediato con el mismo autor y tono de aventura juvenil. La Reina Druida (El Sendero del Guardabosques, Libro 16) (JUVENIL), también de Pedro Urvi, mantiene el mismo ciclo pero corresponde a una etapa muy posterior de la serie.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410646889",
+        "isbn-9788410643642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b54da7e0aa9cd74d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

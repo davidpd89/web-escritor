@@ -1,41 +1,31 @@
 {
   "id": "isbn-9791387641672",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que prefieren una extensión contenida. Fonseca (IMPEDIMENTA), de Jessica Francis Keane, tiene 246 páginas; encaja menos con quien busque narrativa juvenil o una novela muy extensa.",
+      "texto": "Jessica Francis Keane firma Fonseca, novela histórica de 246 páginas. Quien busque ficción situada en el pasado tiene una extensión media; quien prefiera ambientación actual encontrará otro tipo de novela.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 246 páginas resultan cómodas para leer y transportar en papel. En Kindle, la misma obra se lleva en el móvil o en un lector electrónico y ocupa menos espacio en equipaje.",
+      "texto": "Fonseca, de Jessica Francis Keane, tiene 246 páginas y está disponible en tapa blanda y Kindle. Kindle conviene para leer esta novela histórica en desplazamientos o de noche sin cargar el ejemplar. La tapa blanda encaja mejor si se piensa prestar, regalar o guardar el libro junto a otras novelas históricas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 1898-El padre ausente, de Alfonso De Sas, cuyo título incorpora una fecha concreta. Fonseca (IMPEDIMENTA) se presenta con un título breve y es obra de Jessica Francis Keane, con 246 páginas.",
-      "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
-      ],
-      "enlaces": [
-        "isbn-9791387643850"
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc55152b19506eb1",
+  "fuente_hash": "452367f1e3d87930",
   "origen": "meta-web"
 }

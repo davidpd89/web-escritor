@@ -1,42 +1,40 @@
 {
   "id": "isbn-9788433877789",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia arte y diseño y quiere seguir itinerarios entre la Argentina y España entre 1880 y 1930. No encaja con quien busca narrativa de ficción o una guía práctica de creación artística.",
+      "texto": "Entre la Argentina y España, entre 1880 y 1930, se mueven los Itinerarios artísticos entre la Argentina y España (1880-1930). Interesa a quien estudia ese tránsito artístico en ese periodo concreto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 180 páginas se leen en una tarde y sirven para consultar imágenes y referencias. La edición de Editorial Universidad de Granada facilita llevarlo a clase o a sala de estudio.",
+      "texto": "180 páginas en tapa blanda publica Editorial Universidad de Granada en castellano. Es el único formato registrado para Itinerarios artísticos entre la Argentina y España (1880-1930).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 fotografías que remueven la conciencia, Itinerarios artísticos entre la Argentina y España (1880-1930) no recopila imágenes sueltas, sino un recorrido histórico entre dos países entre 1880 y 1930. Comparte con Banksy: I want to be what you saw in me (MISCELANEAS) el foco en arte y diseño, pero aquí la autoría es de Varios autores y el arco temporal es académico.",
+      "texto": "Redes transnacionales en la cultura arquitectónica: Italia-España 1976-2006 (ARQUITECTURA) también cruza dos países, pero trata arquitectura entre Italia y España en 1976-2006. Banksy: I want to be what you saw in me (MISCELANEAS) se centra en Banksy, no en itinerarios de 1880-1930.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
+        "isbn-9791387634674",
         "isbn-9789509509504"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76ec43e81fc50ebf",
+  "fuente_hash": "c38a87d09af8ac8d",
   "origen": "meta-web"
 }

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sobre Emerson y Thoreau en el marco de Concord 1845. Sus 200 páginas y su planteamiento de paseo con ambos nombres lo alejan de quien busca ficción o una biografía al uso.",
+      "texto": "Concord 1845: Un paseo con Emerson y Thoreau: 61 (Historia y pensamiento) se orienta a lectores adultos interesados en la historia del pensamiento y la filosofía. Diego Cobo plantea desde el título un acercamiento a Emerson y Thoreau. Su clasificación como ensayo lo distingue de una novela histórica convencional o de una guía práctica de filosofía.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Concord 1845: Un paseo con Emerson y Thoreau: 61 (Historia y pensamiento), de Diego Cobo, se ofrece en tapa blanda en la edición de Punto de Vista Editores. Sus 200 páginas en papel facilitan subrayar nombres y pasajes, poner marcadores y retomar el recorrido por Emerson y Thoreau sin perder el punto. Quien prefiera pantalla tendrá que valorar que esta edición es impresa.",
+      "texto": "Con 200 páginas y encuadernación en tapa blanda, Concord 1845: Un paseo con Emerson y Thoreau: 61 (Historia y pensamiento) ofrece una edición física de extensión moderada. Punto de Vista Editores publica el volumen en castellano. Su tamaño de lectura permite llevarlo en desplazamientos y consultar pasajes durante el estudio de sus temas filosóficos.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, ofrece un punto de comparación con Concord 1845: Un paseo con Emerson y Thoreau: 61 (Historia y pensamiento). Ambos títulos permiten acercarse a figuras vinculadas con distintas formas de pensar. Diego Cobo identifica a Emerson y Thoreau y un contexto histórico concreto; María Belmonte anuncia un recorrido por inconformistas y rebeldes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2094c141827bed30",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

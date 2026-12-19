@@ -1,42 +1,43 @@
 {
   "id": "isbn-9781105157288",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en educación y le interesa Ciudad Juárez desde un enfoque multiagente. Una mirada multiagente a la educación en Ciudad Juárez, de Nemesio Castillo, Javier Armendáriz, Alberto Ochoa, son 100 páginas en la órbita de Manuales y formación. No encaja con quien busque una novela o una introducción general a la pedagogía.",
+      "texto": "Ciudad Juárez centra Una mirada multiagente a la educación en Ciudad Juárez,, firmada por Nemesio Castillo, Javier Armendáriz y Alberto Ochoa. Son 100 páginas en castellano sobre educación en esa ciudad, publicadas por Lulu Press, Inc.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Lulu Press, Inc.. Sus 100 páginas en tapa blanda se subrayan y transportan sin funda adicional. La encuadernación blanda facilita llevarlo a clase o a reuniones.",
+      "texto": "100 páginas tiene el tomo en tapa blanda de Lulu Press, Inc. fechado el 25 de octubre de 2011. No consta Kindle ni audiolibro para Una mirada multiagente a la educación en Ciudad Juárez,.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El desarrollo económico y social en Ciudad Juárez, que comparte autor Nemesio Castillo y foco en Ciudad Juárez, este título se centra en educación con mirada multiagente. Frente a Poesía de la frontera: Juárez, El Paso Texas, amor y otras pasiones, de Javier Armendáriz, que comparte autoría y territorio, aquí no hay poesía sino análisis formativo. Ambos afines ayudan a decidir si se quiere contexto socioeconómico, lírica fronteriza o educación.",
+      "texto": "El desarrollo económico y social en Ciudad Juárez, de Nemesio Castillo, comparte ciudad y uno de los autores con Una mirada multiagente a la educación en Ciudad Juárez,. Aquel título se centra en desarrollo económico y social; este pone la educación y la mirada multiagente en primer plano.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781300486701",
-        "isbn-9781105925436"
+        "isbn-9781300486701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b201b90175afd2b2",
+  "fuente_hash": "b79de801e6378598",
   "origen": "meta-web"
 }

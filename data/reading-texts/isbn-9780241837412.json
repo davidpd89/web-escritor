@@ -1,46 +1,42 @@
 {
   "id": "isbn-9780241837412",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una guía visual de 160 páginas sobre Edimburgo firmada por DK y publicada por DK. No encaja con quien busca narrativa o ensayo, porque la editorial la incluye en viajes y su contenido es de Guías Visuales TOP 10.",
+      "texto": "Edimburgo es el destino central de esta guía de DK, dirigida a quienes quieren conocer los lugares destacados de la ciudad. Su pertenencia a Guías Visuales TOP 10 indica una organización basada en selecciones de diez elementos, con un enfoque específico en Edimburgo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 160 páginas, se hojea con facilidad sobre la marcha y ocupa poco en la maleta. Es el formato disponible para la edición de DK en castellano.",
+      "texto": "Las 160 páginas de Edimburgo (Guías Visuales TOP 10) se presentan en una edición de tapa blanda publicada por DK. El volumen está escrito en castellano y mantiene el formato de guía de viaje de la colección.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual), de DK, comparte autoría de DK y el formato de enciclopedia visual, aunque aquel trata historia y no una ciudad. Con Antigua Roma (Civilizaciones antiguas para niños), de DK, la diferencia es de público y tema, manteniendo el sello DK.",
+      "texto": "China (Guías Visuales): Inspírate, planifica, descubre, explora (Guías de viaje) comparte con esta obra de DK su función de guía de viaje. La diferencia está en el alcance: Edimburgo (Guías Visuales TOP 10) concentra sus 160 páginas en una ciudad y utiliza el planteamiento TOP 10, mientras que China (Guías Visuales) abarca un país.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9780241837610",
-        "isbn-9780241839362"
+        "isbn-9780241820001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b800f042fb73f428",
-  "origen": "meta-web"
+  "fuente_hash": "c59332e60b0a8353",
+  "origen": "copilot-web"
 }

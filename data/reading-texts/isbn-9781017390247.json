@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el pensamiento crítico y la discusión de creencias establecidas mediante textos eruditos. Encaja menos con quienes buscan una narración de ficción o una introducción breve a la filosofía.",
+      "texto": "Benito Jerónimo Feijoo firma Cartas Erudítas, Y Curiosas, un volumen de 478 páginas de Legare Street Press. Su título anuncia que continúa el designio del Teatro Critico Universal.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El cuestionamiento de las opiniones comúnmente aceptadas constituye el eje de la obra. Benito Jerónimo Feijoo desarrolla esta labor mediante cartas que prolongan el propósito crítico de su Teatro Critico Universal, sometiendo distintas creencias a discusión.",
+      "texto": "Impugnar o reducir a dudosas varias opiniones comunes es el propósito que declara el título completo de Cartas Erudítas, Y Curiosas. Ese enfoque se vincula expresamente con el Teatro Critico Universal de Benito Jerónimo Feijoo.",
       "evidencias": [
         "titulo",
         "autores"
@@ -21,21 +22,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 478 páginas en un volumen físico destinado a la lectura prolongada. Su soporte permite incorporar anotaciones y señalar argumentos para recuperarlos durante el estudio de las cartas.",
+      "texto": "Legare Street Press mantiene dos encuadernaciones para Cartas Erudítas, Y Curiosas: tapa dura y tapa blanda. La referencia fechada el 27 de octubre de 2022 con ISBN 9781017390247 es la de tapa blanda, de 478 páginas en castellano, frente a la alternativa rígida del mismo sello.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mantiene una relación intelectual directa con Colección Feijoo. Teatro crítico universal: Tomo III, también de Benito Jerónimo Feijoo. Ambos títulos comparten autor y propósito crítico, aunque el presente volumen desarrolla sus reflexiones mediante cartas y el otro pertenece a la colección de ensayos que estas continúan.",
+      "texto": "Colección Feijoo. Teatro crítico universal: Tomo III, de Benito Jerónimo Feijoo, pertenece a la serie Teatro crítico universal. Cartas Erudítas, Y Curiosas se presenta en cambio como continuación de ese designio, en forma de cartas según su título.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781978071186",
@@ -46,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb4f8f7f50ac8779",
-  "origen": "chatgpt-web"
+  "fuente_hash": "55472ade03c4423b",
+  "origen": "meta-web"
 }

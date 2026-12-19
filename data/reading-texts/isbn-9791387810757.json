@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la fantasía de Nerea Riesco en una novela larga. Sus 544 páginas piden una lectura con tiempo y seguimiento de la trama. No encaja con quien busque una novela corta ni una primera toma de contacto breve con la autora.",
+      "texto": "Morgana, de Nerea Riesco, se clasifica en fantasía y ocupa 544 páginas en la edición de Contraluz en castellano. Ese tamaño encaja con quien quiere una lectura larga de género fantástico y acepta dedicarle varias sesiones. Quien busque una novela breve, realista o de no ficción encontrará aquí una extensión y una clasificación distintas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 544 páginas aguantan mejor la relectura y el regalo. En Kindle se lleva entero en el móvil sin cargar con el volumen. Quien lea en casa y quiera una edición resistente tiene en la tapa dura la opción más adecuada.",
+      "texto": "544 páginas aguantan mejor la relectura y el regalo en tapa dura. En Kindle, Morgana se lleva entero en el móvil sin cargar el volumen físico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El elefante de marfil (Novela histórica), de Nerea Riesco, comparte autora y ambición narrativa, pero se sitúa en la novela histórica en lugar de la fantasía. Quien venga de ese libro encontrará aquí la misma extensión larga con un imaginario distinto.",
+      "texto": "El elefante de marfil (Novela histórica) comparte autora, Nerea Riesco, con Morgana, así que la comparación sirve para quien ya conoce su firma. Frente a la marca histórica de ese título, Morgana se clasifica en fantasía y suma 544 páginas en tapa dura y Kindle. La decisión entre ambos pasa por el género buscado ahora, no por la extensión, porque Morgana ya exige una lectura larga.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788425374593"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62c27d9b8b79a0e4",
+  "fuente_hash": "f32f8cd6bced127c",
   "origen": "meta-web"
 }

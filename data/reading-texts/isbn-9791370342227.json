@@ -4,17 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para niños a los que les llama la atención el cuerpo y sus cosas ¡puaj!, en un libro muy breve de 16 páginas. No encaja con quien busca una historia larga o un volumen de consulta extenso, porque Emma Dodson concentra el tema en pocas páginas.",
+      "texto": "Las cosas ¡puaj! del cuerpo está pensado para infancia que descubra la divulgación científica a través de temas corporales llamativos y una lectura muy breve de 16 páginas. Queda lejos de quienes busquen tramas largas, profundidad enciclopédica o lectura autónoma avanzada. Tampoco ofrece alternativa en tapa blanda ni formato electrónico para quien lea en pantalla.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, adecuada para hojear un libro infantil de 16 páginas y guardarlo o regalarlo. No figura en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Publicado el 12 de marzo de 2026 por Susaeta Ediciones, Las cosas ¡puaj! del cuerpo llega únicamente en tapa dura con 16 páginas. Esa cubierta rígida protege mejor un cuaderno tan corto frente al uso repetido en manos pequeñas y facilita leerlo en el regazo. No hay opción en bolsillo ni audiolibro para aligerar el equipaje.",
       "evidencias": [
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
       ]
@@ -22,6 +26,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94939a1c9eabfd9f",
-  "origen": "meta-web"
+  "fuente_hash": "d49d5d86983ff0c2",
+  "origen": "gemini-web"
 }

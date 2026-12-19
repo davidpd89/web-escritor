@@ -1,42 +1,44 @@
 {
   "id": "isbn-9788466217989",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "China: El Reino del Dragón (Arte Milenario) [Idioma Inglés], de Marco Moretti, encaja con quien busca arte y diseño y viajes sobre China en un volumen ilustrado. No encaja con quien busca una novela o una guía de itinerarios a pie, porque su enfoque es artístico y patrimonial.",
+      "texto": "Reino del Dragón y Arte Milenario enmarcan este volumen sobre China de Marco Moretti, publicado por Libsa el 20 de febrero de 2008. La editorial lo incluye en arte y diseño y viajes. El título añade [Idioma Inglés], dato clave frente a la indicación de edición en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa dura, con 300 páginas en la edición de Libsa. La tapa dura sostiene mejor el peso del papel ilustrado y la consulta repetida, y mantiene el libro abierto sobre mesa.",
+      "texto": "Libsa ofrece China: El Reino del Dragón (Arte Milenario) [Idioma Inglés] en tapa dura de 300 páginas. El ISBN 9788466217989 identifica esta edición fechada el 20 de febrero de 2008. Tapa blanda, Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lisboa - Guía National Geographic Itinerarios a Pie: Con mapa extraible (NATIONAL GEOGRAPHIC WALKING GUIDES), de Marco Moretti comparte autor y vocación de viaje, pero es una guía urbana con mapa extraíble frente al recorrido por arte milenario de China. Itálica (Arte y patrimonio), de Rosa García Perea coincide en arte y patrimonio, con foco en un yacimiento concreto, mientras que China: El Reino del Dragón aborda un país entero.",
+      "texto": "Las 100 Islas más Bellas del Mundo (Los 100...más Bellos), de Carla Nieto Martinez, organiza su comparación en 100 islas. China: El Reino del Dragón (Arte Milenario) [Idioma Inglés] se concentra en China y en Arte Milenario.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788854062245",
-        "isbn-9791370205577"
+        "isbn-9788466219129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba79d768fd86c6fa",
+  "fuente_hash": "7c7d3769e582548d",
   "origen": "meta-web"
 }

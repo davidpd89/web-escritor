@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fuiste mi verano: Historia de Daniela 2 (Romántica), de Andrea Longarela, encaja con quien sigue romance contemporáneo en serie. No encaja con quien busca novela histórica o thriller.",
+      "texto": "Fuiste mi verano: Historia de Daniela 2 (Romántica) pertenece a la narrativa romántica de Andrea Longarela. El título lo identifica como el n.º 2 de Historia de Daniela, por lo que su numeración resulta relevante para seguir esta serie. La referencia al verano distingue esta entrega dentro de la historia de Daniela.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda como libro de bolsillo, con 432 páginas. El bolsillo lo hace cómodo para llevar y continuar la serie.",
+      "texto": "Fuiste mi verano: Historia de Daniela 2 (Romántica) cuenta con tapa blanda y Kindle. Editorial Planeta publica la edición de bolsillo en castellano, con 432 páginas y fecha editorial de 2020-07-14. Kindle constituye la alternativa digital de esta obra de Andrea Longarela.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Fuimos un invierno: Historia de Daniela 1 (Romántica), es la segunda parte de la misma historia de Daniela. Con April, Adam y la trayectoria de los planetas (Ficción), comparte autora y romance, pero sin ser parte de la serie.",
+      "texto": "Fuimos un invierno: Historia de Daniela 1 (Romántica) es la comparación más directa para Fuiste mi verano: Historia de Daniela 2 (Romántica). Ambos títulos pertenecen a Historia de Daniela y están firmados por Andrea Longarela; el primero se identifica con el n.º 1 y el segundo con el n.º 2. Las referencias al invierno y al verano diferencian sus denominaciones dentro de la misma serie romántica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408201298",
         "isbn-9788408231660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77b62780752f7a41",
-  "origen": "meta-web"
+  "fuente_hash": "51096411c9fdb1d0",
+  "origen": "copilot-web"
 }

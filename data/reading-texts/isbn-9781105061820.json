@@ -1,38 +1,44 @@
 {
   "id": "isbn-9781105061820",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan el detalle de Ceremonias preliminares de Untefá para preparar esa fase ritual. Pertenece a religión y espiritualidad y presupone familiaridad con el procedimiento. No encaja con quien espera novela o introducción divulgativa sin base previa.",
+      "texto": "Untefá cierra el título Ceremonias preliminares de Untefá, firmado por Ernesto Valdés Jane. Quien busca las ceremonias preliminares asociadas a Untefá encuentra aquí ese enunciado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y consta de 52 páginas. Esa brevedad lo hace manejable como guía de trabajo durante la preparación. Cabe en una carpeta de consulta y se completa en una sesión.",
+      "texto": "52 páginas en tapa blanda forman la edición de Lulu Press fechada el 2012-01-19. Ceremonias preliminares de Untefá lleva el ISBN 9781105061820 en castellano. Es el único formato disponible para este título breve.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Caminos de Ifá. Eyiogbe y Omolúos y Caminos de Ifá. Ika y Omolúos, este volumen no aborda corpus general ni signos. Se diferencia por centrarse únicamente en las ceremonias preliminares de Untefá.",
+      "texto": "Ceremonias de Eshu Ashikuelú comparte el arranque Ceremonias y la autoría de Ernesto Valdés Jane con Ceremonias preliminares de Untefá. La diferencia está en Eshu Ashikuelú frente a preliminares de Untefá. Ceremonias del Kuanaldo ofrece otra comparación con Kuanaldo como término distintivo.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9781105074110",
-        "isbn-9781105074226"
+        "isbn-9781105068058",
+        "isbn-9781105061837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6f2ac47f8b113c8",
+  "fuente_hash": "e3a9df0b78f7b3b9",
   "origen": "meta-web"
 }

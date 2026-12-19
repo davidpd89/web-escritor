@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica dispuestos a una lectura muy larga de Antonio Muñoz Molina. Sus 960 páginas lo alejan de quien busque una novela breve para pocos días.",
+      "texto": "La noche de los tiempos (Biblioteca A. Muñoz Molina) exige asumir 960 páginas de Antonio Muñoz Molina en Booket. Quien busca una lectura extensa de Antonio Muñoz Molina dentro de Biblioteca A. Muñoz Molina encuentra aquí ese volumen.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es un libro de bolsillo de 960 páginas, grueso para llevar a diario; en Kindle se transporta entero en el móvil. Para leer fuera de casa, la pantalla reduce el peso.",
+      "texto": "Booket fechó el 2017-09-05 esta salida de La noche de los tiempos (Biblioteca A. Muñoz Molina) como libro de bolsillo de 960 páginas, con ISBN 9788432232862. Los formatos registrados son tapa blanda y Kindle, sin tapa dura ni audiolibro, así que la decisión es entre ese bolsillo extenso en castellano y la pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "isbn13",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Beltenebros: 560 (Letras Hispánicas), también novela de Antonio Muñoz Molina. Frente a Córdoba de los omeyas (Biblioteca A. Muñoz Molina), este título es narrativa histórica y no un volumen de historia.",
+      "texto": "Córdoba de los omeyas (Biblioteca A. Muñoz Molina), de Antonio Muñoz Molina, comparte colección con La noche de los tiempos (Biblioteca A. Muñoz Molina). Se diferencian en el foco del título: Córdoba y los omeyas frente a la noche de los tiempos.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788437621456",
         "isbn-9788432232091"
       ]
     }

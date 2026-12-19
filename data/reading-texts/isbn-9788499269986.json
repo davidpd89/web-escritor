@@ -1,39 +1,42 @@
 {
   "id": "isbn-9788499269986",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales que siguen el debate entre evidencia y experiencia en torno a una insulina glargina biosimilar. No es lectura divulgativa general: son 16 páginas de Marisa Torres Lacruz sobre diabetes mellitus tipo 1.",
+      "texto": "Marisa Torres Lacruz contrapone evidencia y experiencia ante la nueva insulina glargina biosimilar en diabetes mellitus tipo 1. Sus 16 páginas en Permanyer lo acotan a ese tratamiento y a ese tipo de paciente, no a la diabetes en general.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, pese a tener 16 páginas sobre insulina glargina biosimilar. Esa rigidez lo acerca a material profesional que se conserva en una estantería o carpeta de consulta. No es formato de bolsillo ni hay versión digital para revisarlo en el móvil entre pacientes.",
+      "texto": "16 páginas en tapa dura publica Permanyer para el texto de Marisa Torres Lacruz sobre insulina glargina biosimilar. Es una edición breve en castellano y no aparece en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (ADGD352PO) Transformación digital de la empresa, comparte el perfil formativo y especializado. Se diferencia en que este trata un tratamiento concreto y aquel, cambios en la empresa.",
+      "texto": "Enfermería pediátrica en diabetes mellitus tipo 1: educación y autocontrol comparte la diabetes mellitus tipo 1. Aquel se orienta a enfermería pediátrica, mientras este trata la insulina glargina biosimilar.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388334429"
+        "isbn-9791388402227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "966abcd3cdcddbcf",
+  "fuente_hash": "3dd000e9bd216d0d",
   "origen": "meta-web"
 }

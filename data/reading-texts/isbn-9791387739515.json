@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que siguen a Joe Abercrombie y aceptan una lectura larga, con 800 páginas. Quien prefiera novelas breves o relatos contemporáneos encontrará aquí otra escala de lectura.",
+      "texto": "Los diablos (Fantasía) encaja con lectores de fantasía y aventuras que buscan una narración extensa de Joe Abercrombie. Sus 800 páginas pueden resultar menos adecuadas para quienes prefieren historias breves o buscan narrativa exclusivamente realista.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Los diablos (Fantasía) aguanta mejor la relectura y el regalo con sus 800 páginas. Al ser el único formato disponible, la elección se centra en esta edición de Tubolsillo.",
+      "texto": "La tapa dura de Tubolsillo favorece la conservación de un volumen de 800 páginas destinado a permanecer en la biblioteca personal. Por su extensión y encuadernación, resulta más apropiado para leer en casa que para llevar a diario en desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de que los cuelguen (Runas) y Tierras Rojas (Runas) permiten explorar otros títulos de Joe Abercrombie. Los tres comparten autoría, mientras que Los diablos (Fantasía) se presenta en una edición de Tubolsillo de 800 páginas, un dato relevante para quien busca una lectura de largo recorrido.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370094218",
+        "isbn-9791370092634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f1e72571b3921917",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

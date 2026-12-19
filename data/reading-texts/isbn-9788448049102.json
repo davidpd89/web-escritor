@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de autoayuda con enfoque en arte y diseño, de Jesús Nieto Quintana. No encaja con quien busca una novela o un libro de ficción, porque Que la fuerza te acompañe (Salud y bienestar) se sitúa en desarrollo personal.",
+      "texto": "Que la fuerza te acompañe (Salud y bienestar), de Jesús Nieto Quintana, se sitúa en el ámbito del desarrollo personal y el bienestar. Sus 256 páginas encajan con lectores adultos interesados en ese terreno y en su relación editorial con el arte y el diseño. No es la elección más directa para quien busque ficción de aventuras o un manual técnico especializado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Libros Cúpula, con 256 páginas en castellano, facilita consultar y releer pasajes de Que la fuerza te acompañe (Salud y bienestar), de Jesús Nieto Quintana. En Kindle, el mismo texto se lleva entero en el móvil y permite retomar la lectura en cualquier momento sin cargar con el libro.",
+      "texto": "Que la fuerza te acompañe (Salud y bienestar) se publica en tapa blanda y también puede leerse en Kindle. La edición de Libros Cúpula reúne 256 páginas en castellano, una extensión que permite consultar el volumen físico por apartados; Kindle facilita transportarlo sin añadir peso. La elección depende de si se prefiere el papel o la lectura digital.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "edicion",
         "numero_paginas",
-        "formato_edicion",
         "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de casa. Rituales de bienestar / Inside the Home: Rituals of Well-Being, de Laura Casas, comparte con Que la fuerza te acompañe (Salud y bienestar) el interés por el bienestar. El primero delimita su propuesta al entorno doméstico y los rituales; el libro de Jesús Nieto Quintana se presenta dentro del desarrollo personal y también está vinculado al arte y el diseño. Son aproximaciones distintas por su ámbito declarado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786287832657"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ad28afdd82938c89",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

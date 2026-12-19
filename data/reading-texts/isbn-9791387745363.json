@@ -4,41 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un poemario breve en castellano y quiere leer a Daniel Fernández en La vida por delante: 1306 (Visor de Poesía). Sus 66 páginas permiten una lectura seguida en poco tiempo o volver a poemas sueltos sin comprometerse con un volumen largo. No encaja con quien espera una novela, una trama continuada o un libro extenso de narrativa.",
+      "texto": "Encaja con lectores de poesía en castellano que buscan un volumen de extensión reducida. Sus 66 páginas permiten incorporarlo a una rutina de lectura breve, frente a quienes prefieren una novela con una trama continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de Visor Libros, publicada el 8 de abril de 2026. Con 66 páginas es un ejemplar ligero para llevar en un bolso, leer fuera de casa y releer marcando páginas. Quien prefiera leer en pantalla tendrá que valorar que esta ficha solo recoge ese formato en papel.",
+      "texto": "La edición en tapa blanda reúne 66 páginas de poesía en castellano. Su extensión facilita llevar el ejemplar consigo, alternar la lectura con otros libros y volver sobre determinados textos sin recurrir a un dispositivo electrónico.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con 100 poemas para matar el tiempo, de Manuel Vivanco, también centrado en poemas breves según su título. Frente a (B)andadas, de David Rejas Plazas, este volumen se distingue por firmar Daniel Fernández y reunir 66 páginas.",
-      "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "numero_paginas"
-      ],
-      "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "categorias",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c6c22c7139145e0",
-  "origen": "meta-web"
+  "fuente_hash": "9e23ce0632114f5f",
+  "origen": "chatgpt-web"
 }

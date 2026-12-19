@@ -4,53 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que busca una propuesta breve y visual con firma de Hervé Tullet. Quienes esperen una novela larga o un ensayo extenso no encontrarán aquí su formato habitual, dado que la edición reúne 36 páginas en castellano.",
+      "texto": "Libro sonoro (Hervé Tullet) pertenece a la literatura infantil y se presenta como un libro de cartón. Hervé Tullet firma esta obra de 36 páginas, publicada por Editorial Kókinos, cuyo título sitúa el sonido como elemento central de la propuesta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El propio título apunta a una exploración centrada en el sonido y la escucha compartida en voz alta. Con 36 páginas en libro de cartón de Editorial Kókinos, permite pasar hojas con rapidez y volver sobre las escenas sin que el soporte ceda.",
+      "texto": "El sonido es el punto de partida de Libro sonoro (Hervé Tullet), que se presenta en un volumen de cartón de 36 páginas. Su formato permite recorrer las páginas como un libro infantil físico, mientras que el título identifica el componente sonoro alrededor del que gira la obra.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es tapa dura, coherente con la edición de cartón de Editorial Kókinos. Sus 36 páginas resisten mejor el manoseo diario y el regalo que una rústica ligera, aunque no contempla lectura en el móvil ni audio.",
+      "texto": "El cartón es el material de la edición de Libro sonoro (Hervé Tullet) publicada por Editorial Kókinos. El volumen tiene 36 páginas, está identificado como tapa dura y corresponde al ISBN 9791387686529.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "edicion",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa: 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein, Michael Espinosa., Libro sonoro (Hervé Tullet) se apoya en una sola pieza de 36 páginas en lugar de un repertorio de relatos. También se aparta de 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta: 1.100 preguntas, respuestas y curiosidades, de F. por su enfoque sonoro de Editorial Kókinos frente al formato de consulta.",
+      "texto": "Magimagen, de Lucie Albon, y Libro sonoro (Hervé Tullet), de Hervé Tullet, son títulos del catálogo infantil que anuncian propuestas distintas desde sus nombres. El primero remite a la imagen y el segundo al sonido; además, Libro sonoro (Hervé Tullet) se presenta en una edición de cartón de 36 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "edicion",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791370342135",
-        "isbn-9791370343132"
+        "isbn-9791387686260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "994c8520aea1e27f",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

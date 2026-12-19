@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la literatura española del siglo XX que buscan una biografía extensa de Manuel Machado junto a una antología de su obra. No está pensado para quien prefiere una introducción breve, dado que reúne 546 páginas de trayectoria vital y textos seleccionados.",
+      "texto": "La trayectoria de Manuel Machado, desde su nacimiento en Sevilla en 1874 hasta su muerte en Madrid en 1947, constituye el eje de esta biografía de Víctor Olmos. El libro permite estudiar conjuntamente su poesía, su teatro y su actividad periodística, además de seguir la evolución de sus ideas religiosas y su colaboración literaria con Antonio Machado.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Publicada por Editorial Renacimiento dentro de la colección Biblioteca de la Memoria, el título lo identifica como el n.º 24. Víctor Olmos firma esta primera biografía completa de Manuel Machado, que incluye poemas, diálogos y monólogos en verso, críticas teatrales y artículos periodísticos.",
+      "texto": "El volumen 24 de Biblioteca de la Memoria reúne una biografía de Manuel Machado y una antología de sus escritos. Editorial Renacimiento publica esta obra de Víctor Olmos con 546 páginas en castellano y fecha editorial del 23 de noviembre de 2026. Su contenido abarca poemas, textos teatrales, críticas y artículos periodísticos.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Víctor Olmos repasa las distintas etapas vitales de Manuel Machado, desde su lírica bohemia y andaluza hasta la colaboración escénica con su hermano Antonio y su posterior giro religioso. El estudio integra además su labor como dramaturgo, periodista, crítico teatral, traductor, responsable del Museo Municipal de Madrid y académico de la lengua.",
+      "texto": "La relación entre la creación literaria y la vida pública de Manuel Machado articula el trabajo de Víctor Olmos. Examina su etapa poética bohemia, las coplas de inspiración andaluza, las comedias escritas con Antonio Machado y su acercamiento posterior al catolicismo. También incorpora su actividad en la Real Academia Española y el Museo Municipal de Madrid.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -31,29 +34,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción listada para esta edición de 546 páginas de Editorial Renacimiento. Este formato permite manejar un volumen extenso con menor peso que una encuadernación rígida, resultando práctico para la lectura prolongada y la consulta de su antología.",
+      "texto": "Vida y obra de Manuel Machado: Tengo el alma de nardo del árabe español: 24 (Biblioteca de la Memoria) se comercializa en tapa blanda. Esta presentación de Editorial Renacimiento tiene 546 páginas, está escrita en castellano y lleva el ISBN 9791388381447.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, que reúne distintos perfiles de carácter rebelde, el volumen de Víctor Olmos se centra en una única figura: Manuel Machado. También se distingue de Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, porque aborda la vida y obra de un poeta español desde la biografía y la antología crítica.",
+      "texto": "El oficio de entender. Siete filólogos enfrentados al siglo XX alemán: 26 (Biblioteca de la Memoria), de David Martínez Perucha, comparte con el libro de Víctor Olmos el interés por las figuras intelectuales y su contexto histórico. Mientras el primero examina los problemas de la filología alemana tras la Primera Guerra Mundial, Vida y obra de Manuel Machado reconstruye una trayectoria individual mediante biografía y antología literaria.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387964719",
-        "isbn-9788410415836"
+        "isbn-9791388381515"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37e6cb1fbf3cf61c",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

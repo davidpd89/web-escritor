@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que leen con acompañamiento, por su extensión breve y su inclusión en la oferta infantil de la editorial. No encaja con quien busque una lectura larga o un texto extenso, porque tiene 40 páginas.",
+      "texto": "40 páginas y público infantil definen Palestina a pesar de todo (Serie General Universitaria), firmado por Marcos Úbeda, Ricard Tàpera, Arnau Giménez y Helga Ambak. Quien busque un ensayo extenso para adultos encontrará un formato breve.",
       "evidencias": [
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege sus 40 páginas en la lectura compartida y en la estantería. Esa encuadernación aguanta mejor el uso repetido que una edición en rústica.",
+      "texto": "Palestina a pesar de todo (Serie General Universitaria) tiene 40 páginas en tapa dura de Bellaterra Edicions, un formato rígido para lectura compartida con público infantil. Aguanta mejor el paso de mano en mano en casa o en clase que una cubierta flexible. Es el único formato disponible, así que la decisión se reduce a ese ejemplar en papel.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) comparte el destino infantil y el carácter informativo. Frente a ese repaso amplio de momentos, Palestina a pesar de todo (Serie General Universitaria) se centra en un único tema en 40 páginas.",
+      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, también acerca la historia a lectores infantiles. Palestina a pesar de todo (Serie General Universitaria) se concentra en un solo tema, no en una lista de momentos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788427218062"
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3d42e7c74b4ee45",
+  "fuente_hash": "fe92aa6830d804f5",
   "origen": "meta-web"
 }

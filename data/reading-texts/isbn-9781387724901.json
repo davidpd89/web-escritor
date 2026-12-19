@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra breve de 112 páginas de Alfonso Hernández Catá. Quien prefiera novelas extensas encontrará aquí una extensión reducida.",
+      "texto": "El ángel de Sodoma, de Alfonso Hernández Catá, pertenece a la narrativa contemporánea y tiene 112 páginas. Es una obra de ficción en castellano publicada por Lulu.com en 2018, con una extensión que permite identificarla frente a novelas más largas del mismo ámbito narrativo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El ángel de Sodoma queda como ejemplar físico breve, de 112 páginas, fácil de llevar y de prestar. En Kindle, la narrativa de Alfonso Hernández Catá se lee en el móvil o en un lector y no ocupa espacio en el equipaje. Para una lectura corta, la diferencia principal es conservar el objeto o priorizar la comodidad en desplazamientos.",
+      "texto": "El ángel de Sodoma cuenta con tapa blanda y Kindle entre sus formatos disponibles. La edición impresa de Lulu.com reúne 112 páginas y lleva el ISBN 9781387724901; Kindle es la alternativa digital para acceder a esta obra de Alfonso Hernández Catá.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "autores",
-        "categorias"
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, cambia la autoría frente a Alfonso Hernández Catá. 4 Pecados capitales, de Manuel Amores Torrijos, es otra alternativa del catálogo con un título de planteamiento distinto.",
+      "texto": "El ángel de Sodoma puede compararse con Amok (Clásicos), de Stefan Zweig, como otra obra narrativa de extensión concentrada. La diferencia identificable está en su presentación editorial: Alfonso Hernández Catá figura en una edición de Lulu.com de 112 páginas, mientras que Amok (Clásicos) se identifica expresamente con una colección de clásicos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388477720"
+        "isbn-9791387833510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c0d25d81a88bffc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

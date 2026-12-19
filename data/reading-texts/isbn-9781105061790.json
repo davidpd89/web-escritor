@@ -1,47 +1,44 @@
 {
   "id": "isbn-9781105061790",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Ceremonias y Caminos de Inle de Ernesto Valdés Jane y quiere religión y espiritualidad breve. Con 64 páginas, encaja menos con quien espera novela extensa o ensayo general.",
+      "texto": "Inle es el nombre que organiza Ceremonias y Caminos de Inle, de Ernesto Valdés Jane, dentro de religión y espiritualidad y tiempo libre. El título anuncia a la vez ceremonias y caminos. Esa doble mención lo distingue de los volúmenes del catálogo titulados solo con ceremonias.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 64 páginas de Ceremonias y Caminos de Inle de Ernesto Valdés Jane permiten consulta rápida y anotaciones en la edición de Lulu.com de 11 de enero de 2012. Al estar solo en ese formato entre los formatos disponibles, en castellano y en religión y espiritualidad, sirve como folleto de referencia para Inle más que como lectura corrida.",
+      "texto": "64 páginas forman Ceremonias y Caminos de Inle en tapa blanda. Lulu.com publica esta edición en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Caminos de Ifá. Odi y Omolúos, de Ernesto Valdés Jane, comparte autor y religión y espiritualidad, cambiando de Inle a Ifá. Frente a Caminos de Ifá. Ogunda y Omolúos mantiene editorial y formato, con distinto camino.",
+      "texto": "Inle preside un título de ceremonias y caminos, mientras Caminos de Ifá. Odi y Omolúos desplaza el foco a Caminos de Ifá y empareja Odi con Omolúos. Ceremonias y Caminos de Obatalá mantiene la fórmula de este libro, pero cambia Inle por Obatalá. Ernesto Valdés Jane es el autor común.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781105074141",
-        "isbn-9781105074202"
+        "isbn-9781257987870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5129b3d3351ed8ab",
+  "fuente_hash": "e9feecb4f0c49037",
   "origen": "meta-web"
 }

@@ -1,41 +1,40 @@
 {
   "id": "isbn-9791388158933",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el oráculo de Ifa y en los refranes asociados a esta tradición espiritual. Su temática específica encaja menos con quienes buscan una lectura general sobre distintas religiones o un repertorio de refranes populares sin vinculación religiosa.",
+      "texto": "El oráculo de Ifa y sus refranes I se dirige por su propio título a quien quiere consultar ese oráculo y sus refranes. Federico Garcia Antonio y Antonio Rodríguez Valdés firman este volumen inicial, clasificado en religión y espiritualidad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta el contenido en un volumen de 150 páginas en castellano. Su extensión permite combinar una lectura completa con posteriores consultas de los refranes, utilizando marcadores o anotaciones en el ejemplar físico.",
+      "texto": "150 páginas en tapa blanda forman la edición de Ceiba World Music en castellano. No consta otro formato entre los disponibles, de modo que la elección se reduce a ese volumen impreso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El oráculo de Ifa y sus refranes II comparte temática y autoría con El oráculo de Ifa y sus refranes I. Ambos títulos se distinguen de Ceremonias de los santos I, también de los mismos autores, por centrar su atención en el oráculo y los refranes frente a las prácticas ceremoniales.",
+      "texto": "El oráculo de Ifa y sus refranes II continúa la misma materia y los mismos autores, como segunda parte frente a este primer volumen. Ceremonias de los santos I se aparta del oráculo para centrarse en las ceremonias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388158902",
-        "isbn-9791388158940"
+        "isbn-9791388158940",
+        "isbn-9791388158902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "719b972be148e206",
-  "origen": "chatgpt-web"
+  "fuente_hash": "22858dcb4831872c",
+  "origen": "meta-web"
 }

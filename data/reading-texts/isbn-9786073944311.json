@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a aficionados a la cocina que también disfrutan de las novelas de Jane Austen y de su contexto histórico. Encaja menos con quienes buscan una biografía de la escritora o un estudio exclusivamente literario de sus obras.",
+      "texto": "Las recetas inspiradas en Orgullo Y Prejuicio y otras obras de Jane Austen son el principal atractivo del libro de Autumn Rosewood. Su enfoque combina cocina y referencias literarias, por lo que se dirige a lectores adultos interesados en preparar platos relacionados con el universo de Jane Austen. El contenido pertenece al ámbito culinario y no al análisis de sus novelas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El recetario de Autumn Rosewood reúne propuestas culinarias inspiradas en Orgullo Y Prejuicio y otras obras de Jane Austen. Sus 136 páginas permiten explorar la relación entre literatura y gastronomía mediante la preparación de recetas.",
+      "texto": "La Cocina de Jane Austen reúne recetas inspiradas en Orgullo Y Prejuicio y otras obras de la autora. Autumn Rosewood plantea un recetario de 136 páginas que utiliza esas referencias literarias como punto de partida para su contenido culinario. Su finalidad es ofrecer preparaciones relacionadas con las obras mencionadas en el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,29 +22,34 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, con 136 páginas, permite mantener el recetario abierto sobre una superficie de trabajo y conservarlo junto a otros libros de cocina. Kindle facilita la consulta de las recetas desde una tableta o un teléfono móvil.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 Recetas de tus Pelis Favoritas: 1 (Recetas Animadas), de María Mañeru Cámara, la idea de cocinar a partir de referencias culturales. Autumn Rosewood toma como punto de partida la literatura de Jane Austen, mientras que el otro recetario se inspira en el cine.",
+      "texto": "Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción), de Alma Obregón, comparte con el recetario de Autumn Rosewood su orientación hacia la preparación de recetas. La diferencia está en el criterio temático: Alma Obregón se centra en la repostería, mientras que Autumn Rosewood organiza su propuesta alrededor de Orgullo Y Prejuicio y otras obras de Jane Austen. Ambos pertenecen al ámbito de la cocina, pero sus títulos anuncian enfoques distintos.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466244671"
+        "isbn-9788408284635"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Combina disponibilidad en rústica y edición digital Kindle para elegir soporte. La tirada impresa alcanza 136 páginas en español con fecha del 26 de enero de 2027.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: copia 8 palabras seguidas de la sinopsis",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "1e7d2792446187f6",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

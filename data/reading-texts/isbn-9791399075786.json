@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cómo gobernar un mundo con inteligencias no humanas y en repensar el contrato social. Quien busque una novela o consejos prácticos paso a paso encontrará en cambio una reflexión de José Ignacio Latorre en 240 páginas.",
+      "texto": "Encaja con lectores atraídos por el ensayo, la filosofía y la política en torno a gobernar un mundo con inteligencias no humanas, y no con quien busque entretenimiento ligero. José Ignacio Latorre firma Un nuevo contrato social: Gobernar un mundo con inteligencias no humanas con 240 páginas en Editorial Rosamerón. Su extensión permite una lectura concentrada en pocas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee y se subraya con comodidad durante sus 240 páginas, también para prestarlo. En Kindle se lleva entero en el móvil y permite consultar pasajes sobre inteligencias no humanas sin cargar el ejemplar.",
+      "texto": "Tapa blanda y Kindle permiten elegir entre el papel de Editorial Rosamerón y la lectura digital para las 240 páginas de Un nuevo contrato social: Gobernar un mundo con inteligencias no humanas. El formato impreso resulta cómodo para subrayar argumentos, y Kindle facilita la movilidad sin sumar peso. No hay opciones de tapa dura ni audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga en el plano político y conceptual con Cómo funciona la propaganda: 16 (meta·polis), de Jason Stanley, y con Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot. Mientras esos títulos abordan la propaganda o el pensamiento posfundacional, José Ignacio Latorre sitúa el debate en el gobierno junto a inteligencias no humanas.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454059",
+        "isbn-9791399152142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ed8fc6ced810aebe",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

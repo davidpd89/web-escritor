@@ -4,35 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos y clásicos que disfrutan antologías breves de Varios autores, con 300 páginas para leer por cuentos sueltos. No encaja con quien busca una novela única de un solo autor o evita el tono grotesco.",
+      "texto": "Cuentos grotescos reunidos por Varios autores en Antología del cuento grotesco: 1 (Clásica) orientan la elección hacia quien busca relatos breves de tono extraño. Quien prefiera una novela continuada o un solo autor encontrará aquí una antología, no una historia única.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 300 páginas en edición de Austral Editorial. Ese volumen en papel de Antología del cuento grotesco: 1 (Clásica) permite marcar cuentos y retomarlo por partes.",
+      "texto": "300 páginas en Tapa blanda hacen manejable esta antología para leer relatos sueltos y llevarla encima. Al constar solo ese formato, la decisión se reduce a si ese volumen impreso encaja con el uso previsto.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Antes de los dieciocho. Antología de cuentos (Contemporánea), de Varios autores, comparte formato de antología de Varios autores, pero cambia la temática del grotesco por relatos contemporáneos. Con Cuentos victorianos de fantasmas para Navidad (Clásica), de Varios autores, coincide en recopilar clásicos, aunque este último reúne trece cuentos victorianos frente al enfoque grotesco.",
+      "texto": "Antes de los dieciocho. Antología de cuentos (Contemporánea) comparte con Antología del cuento grotesco: 1 (Clásica) la forma de antología de cuentos de Varios autores. La diferencia visible está en el rótulo: contemporánea frente a clásica y grotesco.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408309819",
-        "isbn-9788445022955"
+        "isbn-9788408309819"
       ]
     }
   ],

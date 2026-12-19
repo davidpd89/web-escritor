@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro de William Shakespeare en 112 páginas y en castellano. No encaja con quien quiera una novela larga o lectura infantil, porque El sueño de una noche de verano figura entre clásicos y teatro.",
+      "texto": "El sueño de una noche de verano se edita en 112 páginas, en castellano, con William Shakespeare como autor. Austral Editorial fecha esta presentación el 2026-01-21, un volumen breve para quien busca esa obra teatral suelta.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "idioma",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Austral Editorial en castellano, con 112 páginas de William Shakespeare. Ese grosor se lee en pocas sesiones y se guarda o se lleva sin ocupar apenas sitio. Quien prefiera pantalla tendrá que buscar otra edición, porque aquí la lectura es en papel.",
+      "texto": "112 páginas en tapa blanda forman El sueño de una noche de verano en Austral Editorial. La edición en castellano está fechada el 2026-01-21 y no consta Kindle ni tapa dura.",
       "evidencias": [
-        "autores",
+        "numero_paginas",
+        "edicion",
+        "titulo",
         "editorial",
         "idioma",
-        "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El sueño de una noche de verano: Edición con prólogo y notas, de William Shakespeare y Adela Cifuentes Ordóñez. Coincide el título principal, pero aquella edición añade prólogo y notas y suma otra autoría en la ficha.",
+      "texto": "Hamlet, de William Shakespeare, comparte autor y forma teatral, pero su título nombra a Hamlet frente al sueño de una noche de verano de esta obra. Ambas se ofrecen como piezas sueltas de Shakespeare.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410908109"
+        "isbn-9788491057987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0303a24b9b62f732",
+  "fuente_hash": "f39f9646dcca9f1d",
   "origen": "meta-web"
 }

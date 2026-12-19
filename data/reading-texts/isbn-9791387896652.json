@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Aristóteles y en un texto filosófico extenso de 504 páginas en castellano. Pide lectura pausada de estudio, con vueltas sobre pasajes y notas al margen. No encaja con quien busca física moderna con fórmulas, ejercicios o un manual escolar actual.",
+      "texto": "Física, de Aristóteles, pertenece al ámbito de la filosofía y toma la física como materia de estudio. La edición de Gredos reúne 504 páginas, una extensión propia de una lectura centrada en el desarrollo del pensamiento del autor sobre esta disciplina.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege un volumen de 504 páginas pensado para estudio continuado. Kindle reduce el peso y ayuda a localizar términos en pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Física se presenta en tapa dura en la edición de Gredos, con 504 páginas en castellano y fecha de publicación del 20 de enero de 2027. Kindle figura como segunda opción de formato, junto al volumen impreso.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Metafísica, aunque cada título anuncia un campo distinto de reflexión. Frente a Poética (El libro de bolsillo - Clásicos de Grecia y Roma), aquí no manda la poética sino la física aristotélica del título.",
+      "texto": "Metafísica y Física permiten comparar dos materias distintas del pensamiento de Aristóteles: la metafísica y la física. Acerca del alma: 027 incorpora el estudio del alma a esa comparación, mientras Física mantiene como asunto central la disciplina indicada en su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788420678801",
+        "isbn-9788424939397",
         "isbn-9791387896294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a491f4e6aed86ea0",
-  "origen": "meta-web"
+  "fuente_hash": "3657a814a5ba202c",
+  "origen": "copilot-web"
 }

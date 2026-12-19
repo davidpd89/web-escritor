@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 14 años que se acercan a El buscon (Serie roja(+14)), de Francisco de Quevedo, en edición escolar. No encaja con quien busca narrativa actual, porque es un clásico de 232 páginas.",
+      "texto": "A partir de los 14 años, El buscon (Serie roja(+14)), de Francisco de Quevedo, se presenta como una lectura juvenil de un clásico literario. La colección Serie roja(+14) identifica expresamente esa orientación por edad, mientras que la clasificación editorial lo sitúa entre los clásicos y la narrativa juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El buscon (Serie roja(+14)) se lleva a clase, se subraya y se trabaja sobre sus 232 páginas de Francisco de Quevedo. En Kindle se consulta en el móvil para repasar un pasaje, y el audiolibro ayuda a seguir el texto escuchando por partes sin cargar el ejemplar de Santillana Educación.",
+      "texto": "El buscon (Serie roja(+14)) figura en tapa dura, tapa blanda, Kindle y audiolibro. Santillana Educación publicó una edición en castellano de 232 páginas en tapa blanda, fechada el 2006-04-25; las demás opciones permiten escoger otra encuadernación, lectura digital o formato sonoro.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "editorial",
         "numero_paginas",
-        "autores",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Poema al pedo, de Francisco de Quevedo, por compartir autor, aunque aquel título anuncia un poema. Se diferencia de 1+1 Clásicos POP, de Varios autores, con autoría múltiple frente a la firma única de este libro.",
+      "texto": "Poema al pedo comparte con El buscon (Serie roja(+14)) la autoría de Francisco de Quevedo, pero cambia la forma literaria: el primero se identifica como poema y el segundo como narración clásica. La Tribuna (Clásicos), de Emilia Pardo Bazán, también pertenece al ámbito de los clásicos narrativos, aunque El buscon (Serie roja(+14)) se presenta específicamente en una colección juvenil con edad indicada.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418488764",
-        "isbn-9791387788476"
+        "isbn-9791399094633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45f2e8f1cd6850b5",
-  "origen": "meta-web"
+  "fuente_hash": "bb077a4f139e74e4",
+  "origen": "copilot-web"
 }

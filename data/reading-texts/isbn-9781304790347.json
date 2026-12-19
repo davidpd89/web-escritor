@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía y aventuras en 146 páginas. Quien busque una novela adulta o un ensayo no encaja con esta propuesta de Zack Quintero.",
+      "texto": "El Caballero Tempestad y la Joya Géminis, de Zack Quintero, pertenece a la fantasía juvenil de aventuras. El título sitúa al Caballero Tempestad y la Joya Géminis como elementos centrales de la propuesta, mientras que sus 146 páginas delimitan una narración de extensión breve dentro de este ámbito.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, suficiente para una lectura corta de 146 páginas que cabe en la mochila. El papel facilita prestarlo o dejarlo en la biblioteca de aula sin preocuparse por un dispositivo. No consta opción en Kindle ni en audiolibro para leerlo en el móvil o escucharlo.",
+      "texto": "El Caballero Tempestad y la Joya Géminis tiene 146 páginas en tapa blanda. Lulu Press publicó esta edición en castellano, con fecha editorial de 2014-01-09. Es el formato recogido para la obra de Zack Quintero.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Acero y magia 1 - El aprendiz de Argéntea, otro título de fantasía juvenil con un protagonista en formación. Se diferencia en la autoría y la extensión: este es de Zack Quintero y tiene 146 páginas.",
+      "texto": "Jano y el talismán del trueno (MR Narrativa) permite comparar dos títulos construidos alrededor de un personaje y un objeto singular: el talismán del trueno en uno y la Joya Géminis en El Caballero Tempestad y la Joya Géminis. Los Rivales y el secreto del mago introduce otro elemento fantástico, el secreto de un mago, frente al caballero y la joya que identifica el título de Zack Quintero.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387517175"
+        "isbn-9781291709568",
+        "isbn-9788427054868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "773737c1a6643397",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

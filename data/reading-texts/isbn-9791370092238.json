@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los relatos de misterio protagonizados por el padre Brown, de G. K. Chesterton, y con quien busca clásicos breves para leer por entregas. No encaja con quien prefiera una novela larga de misterio con una sola trama continuada.",
+      "texto": "Encaja con quien busca misterio en relatos y quiere leer a G. K. Chesterton con el padre Brown como referencia del título. Sus 344 páginas no encajan igual con quien prefiera una sola novela larga o busque ensayo del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 344 páginas en la relectura y en la estantería. Quien lo lea en casa o lo regale tiene en esa edición la única opción de este libro.",
+      "texto": "Solo consta en tapa dura, formato que protege mejor un volumen de 344 páginas pensado para conservar y regalar. No consta en Kindle, así que no es la opción para quien lea sobre todo en el móvil.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La Época Victoriana en la literatura, también de G. K. Chesterton, por compartir autoría. La diferencia es clara para elegir: este se presenta con el padre Brown en el título, mientras el otro anuncia un tema, la época victoriana en la literatura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387687168"
       ]
     }
   ],

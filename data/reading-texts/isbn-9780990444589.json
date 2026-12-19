@@ -1,39 +1,42 @@
 {
   "id": "isbn-9780990444589",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales del teatro que quieren conocer la dirección teatral en México y Perú según Gustavo Geirola. No encaja con quien busque una obra de ficción o un manual técnico de iluminación, porque el libro se encuadra en arte y diseño.",
+      "texto": "Arte y oficio del director teatral en América Latina: México y Perú, de Gustavo Geirola, se clasifica en arte y diseño y se publicó el 2015-08-07. Sus 372 páginas se centran en el director teatral en México y Perú, dentro de América Latina.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda, con 372 páginas que permiten un estudio detenido con marcas y notas. El formato blando facilita llevarlo a ensayos, clases y archivos sin añadir volumen rígido.",
+      "texto": "372 páginas reúne Argus-a Artes y Humanidades en tapa blanda. No aparece versión digital entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Charla entre teatristas (2): Teatro, Performance, Praxis teatral, Arte y oficio del director teatral en América Latina: México y Perú comparte autor y ámbito teatral, pero uno es estudio monográfico de dos países y el otro es conversación coral entre varios teatristas. Cambia el enfoque y la autoría colectiva.",
+      "texto": "Los discursos lacanianos y las dramaturgias, de Gustavo Geirola, comparte autor y dramaturgias, pero pone el acento en discursos lacanianos. Arte y oficio del director teatral en América Latina: México y Perú pone el acento en el director teatral y en México y Perú.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781300773917"
+        "isbn-9781944508456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "555a095813c887cd",
+  "fuente_hash": "827f09d7821360dc",
   "origen": "meta-web"
 }

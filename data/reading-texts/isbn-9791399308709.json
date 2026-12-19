@@ -4,11 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren alternar textos de distintos escritores y organizar su lectura en sesiones independientes. Su estructura de antología colectiva responde menos a quienes buscan seguir una única historia extensa desarrollada por un mismo autor.",
+      "texto": "Trece escritores reúnen sus relatos en Diversos: Antología de relatos - Primer Premio de Relatos Fundación Las Fuentes: 1. Entre sus participantes figuran Javier Vázquez Losada, Sofía Corrales Funes, Carlos F. Grigsby y Mònica Roig Tió, cuyas obras comparten este volumen colectivo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 246 páginas de Diversos: Antología de relatos - Primer Premio de Relatos Fundación Las Fuentes: 1 están reunidas en una edición de tapa blanda de Editorial Graviola. Es un volumen impreso de autoría colectiva, con trece participantes y publicado en noviembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lóbrego 2 - Horror: Antología de Horror comparte con Diversos: Antología de relatos - Primer Premio de Relatos Fundación Las Fuentes: 1 la estructura de una recopilación de relatos de varios autores. La diferencia está en la temática de horror que identifica expresamente el volumen de Lóbrego, mientras Diversos se presenta como una antología vinculada a un premio de relatos sin limitarse a ese género.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399139150"
       ]
     },
     {
@@ -20,34 +46,12 @@
         "numero_paginas",
         "categorias"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Graviola publica esta antología en tapa blanda, con 246 páginas en castellano. La edición física permite alternar relatos, señalar los textos de mayor interés y conservar reunidas las aportaciones de los distintos escritores.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte la estructura de recopilación de narrativa breve, pero concentra sus historias en el ámbito navideño y pertenece a Patricia Bonet. La antología de Editorial Graviola reúne aportaciones de distintos escritores en el marco de un certamen literario.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial"
-      ],
-      "enlaces": [
-        "isbn-9788409929177"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: habla de las fuentes en vez de informar: las fuentes",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "fuente_hash": "88508d5ac6f0a52e",
   "origen": "chatgpt-web"

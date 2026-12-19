@@ -1,40 +1,45 @@
 {
   "id": "isbn-9786072647114",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cine México (FUERA DE COLECCION) encaja con lectores interesados en el cine mexicano desde una perspectiva artística y ensayística. Su extensión de 464 páginas responde menos a quienes buscan una introducción breve al tema o una lectura de ficción.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para un volumen de 464 páginas. Por su extensión y formato, se presta a la conservación en una biblioteca personal, la consulta doméstica y el regalo, antes que al transporte cotidiano.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "100 fotografías que remueven la conciencia comparte con Cine México (FUERA DE COLECCION) el interés por las manifestaciones artísticas visuales. Ambas obras tienen autoría colectiva, pero la primera se centra en fotografías de relevancia histórica y la segunda aborda el ámbito cinematográfico mexicano.",
+      "texto": "Cine México (FUERA DE COLECCION) reúne a Varios autores en torno al cine mexicano, clasificado en arte y diseño y también como ensayo. Sexto Piso lo fecha el 2026-06-29. Su lugar fuera de colección lo distingue de un volumen seriado de la editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "464 páginas en tapa dura forman Cine México (FUERA DE COLECCION). Sexto Piso lo edita en castellano en esa presentación.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Charlotte Perriand. La libertad de repensar el mundo comparte el ámbito del arte con Cine México (FUERA DE COLECCION). Dior XXI (Divulgación) se orienta por su título hacia Dior, frente al cine de México de este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9788416411993",
+        "isbn-9788410989757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dd6250046f12eee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ce3c702f6bc50882",
+  "origen": "meta-web"
 }

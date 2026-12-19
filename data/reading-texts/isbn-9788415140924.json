@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan cartas amenazadoras y un mensaje inquietante, en la novela de Camilla Läckberg. No encaja con quien evita el crimen y la tensión o prefiere una lectura breve.",
+      "texto": "Las amenazas escritas y un mensaje de color rojo sangre marcan el tipo de misterio que plantea La Sombra De La Sirena: Un ramo de lirios blancos, unas cartas amenazadoras, un siniestro mensaje de color rojo sangre. La novela de Camilla Läckberg se centra en señales inquietantes y amenazas, con un conflicto propio del suspense criminal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Puede leerse en tapa blanda, en Kindle o en audiolibro, con 480 páginas en papel. Kindle aligera una novela larga, el audiolibro permite escucharla y el papel facilita volver atrás.",
+      "texto": "Embolsillo publica esta edición de 480 páginas en tapa blanda. La Sombra De La Sirena: Un ramo de lirios blancos, unas cartas amenazadoras, un siniestro mensaje de color rojo sangre. también figura en Kindle y audiolibro, dos formatos que permiten optar por lectura digital o narración sonora en lugar del volumen impreso.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Crimen en directo (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg), de Camilla Läckberg, por autora y ambiente de crimen. Este destaca en su título las cartas y el mensaje, mientras que aquel anuncia un crimen en directo.",
+      "texto": "Crimen en directo (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) comparte con La Sombra De La Sirena: Un ramo de lirios blancos, unas cartas amenazadoras, un siniestro mensaje de color rojo sangre. el terreno del crimen, aunque este último destaca las amenazas escritas y el mensaje sangriento. Alas de plata: Una mujer con dos rostros y un pasado del que escapar plantea, en cambio, un conflicto ligado a la identidad y al pasado.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788418185625",
         "isbn-9788408323624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "129780a9d95eb59b",
-  "origen": "meta-web"
+  "fuente_hash": "a833ce6d7a9531aa",
+  "origen": "copilot-web"
 }

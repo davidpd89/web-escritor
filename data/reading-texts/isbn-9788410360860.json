@@ -1,38 +1,42 @@
 {
   "id": "isbn-9788410360860",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se forma en inteligencia artificial generativa y mejora de la productividad dentro de certificados de profesionalidad. No es una lectura divulgativa general: el título incluye el código IFCD0099 y son 190 páginas.",
+      "texto": "Inteligencia artificial generativa y mejora de la productividad se vinculan aquí a CERTIFICADOS DE PROFESIONALIDAD. El código IFCD0099 identifica el manual de Beatriz Coronado García, de 190 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, único formato, con 190 páginas. Sirve para estudiar con el manual en papel y subrayar durante la formación.",
+      "texto": "190 páginas en tapa blanda tiene IFCD0099 en Ra-ma S.a. Editorial y Publicaciones. No consta Kindle ni tapa dura entre los formatos disponibles. Es la edición en castellano de inteligencia artificial generativa y productividad, fechada el 2024-12-09.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a ChatGPT e inteligencia artificial. IFCT0049 (FORMACION), también de Beatriz Coronado García, por el tema y el marco formativo. Se diferencia porque este título une inteligencia artificial generativa y mejora de la productividad.",
+      "texto": "Herramientas IA para impulsar tu productividad (BIG DATA, DATA SCIENCE E I.A.) también une herramientas y productividad, con mención a BIG DATA y DATA SCIENCE. Este título IFCD0099 se presenta, en cambio, bajo CERTIFICADOS DE PROFESIONALIDAD.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788411846080"
+        "isbn-9788410360457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c98dd49aef3193db",
+  "fuente_hash": "f7330eb45b4de1b5",
   "origen": "meta-web"
 }

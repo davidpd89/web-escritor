@@ -1,31 +1,32 @@
 {
   "id": "isbn-9791388286896",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a estudiantes y profesionales del derecho que necesitan una guía operativa sobre el sistema fiscal español. No encaja con lectores que busquen ficción o divulgación general, dado su enfoque técnico en normativa legal.",
+      "texto": "El sistema fiscal español es la materia de estudio de Manual práctico de sistema fiscal español, de Francisco Estrada Millan. Su planteamiento como manual práctico y su clasificación en derecho y formación lo sitúan en el ámbito del aprendizaje jurídico y tributario, con atención específica a la fiscalidad española.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte su carácter de texto jurídico con «Acción social de responsabilidad contra los administradores de una sociedad. Paso a paso: Conoce cómo reclamar la reparación del daño causado al ... administradores de las sociedades de capital», publicado por Departamento de Documentación Iberley. A diferencia de ese título centrado en la responsabilidad de los gestores, el manual de Francisco Estrada Millan se dedica a la estructura impositiva del estado.",
+      "texto": "Derecho de contratos: Aproximación teórico-práctica al sistema español vigente (Manual Universitario) comparte con Manual práctico de sistema fiscal español el enfoque formativo sobre el ordenamiento jurídico español. La diferencia principal es la materia: Xabier Basozabal Arrue y Beatriz Gregoraci abordan los contratos, mientras que Francisco Estrada Millan centra su manual en el sistema fiscal español.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370651923"
+        "isbn-9788410856530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4de2bf24b270086",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "3d6bae4389f306cc",
+  "origen": "copilot-web"
 }

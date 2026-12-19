@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de Pilar Eyre en edición de bolsillo. Con 352 páginas, no es una lectura breve ni un libro infantil o juvenil.",
+      "texto": "Se ajusta a lectores de narrativa contemporánea interesados en cuestiones relacionadas con la familia. Quienes buscan un manual práctico sobre crianza encontrarán una obra de ficción en lugar de una guía de consulta.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 352 páginas en formato de bolsillo, práctico para llevar y guardar. En Kindle se lee en el móvil o en lector electrónico, y en Audiolibro se escucha sin depender del papel.",
+      "texto": "La tapa blanda reúne 352 páginas en una edición de bolsillo pensada para facilitar el transporte. Kindle permite adaptar el tamaño de letra a la pantalla, mientras que el audiolibro ofrece la posibilidad de seguir la novela durante desplazamientos o tareas cotidianas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Señoras bien (Novela) comparte autora con Pasión imperial: La vida secreta de la emperatriz Eugenia de Montijo, la española que sedujo a Napoleón III y conquistó Francia (NOVELA HISTÓRICA). La diferencia está en el enfoque: la primera pertenece a la narrativa contemporánea vinculada al ámbito familiar, mientras que la segunda se centra en una figura histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410942622"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be19fa762252fd9f",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

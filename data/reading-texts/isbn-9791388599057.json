@@ -4,47 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue sagas de fantasía épica con continente en guerra y quiere saber de Sera de Saccra como Paladean del Agua. No encaja con quien busca novela histórica o realista, porque Ímer ha caído, hay mazmorras, hambre y un poder oscuro que despierta.",
+      "texto": "Sera de Saccra vuelve al desierto de Lutt sin recordar que es la Paladean del Agua desaparecida. El título lo identifica como el II, así que la caída de Ímer y la derrota de la Aleanza se leen como continuación de una guerra previa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Defibbes II: Collapsus propone una novela de fantasía de 632 páginas donde la alianza ha caído y el continente vive bajo hambre y terror. Sigue a Sera de Saccra, que vuelve sin memoria desde el desierto y resulta ser la Paladean del Agua, mientras busca a Marco y afronta un poder más oscuro.",
+      "texto": "Nych domina Ímer con hambre y terror mientras varios héroes siguen presos en mazmorras. Aventura, romance y misterio se cruzan cuando Sera vuelve a ver a Marco y busca qué ocurrió en su desaparición.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 632 páginas permiten seguir el viaje largo, las batallas y la memoria recuperada sin interrupciones. Al ser el único de los formatos disponibles de Aliar 2015 Ediciones, S.l., sirve para lectura en casa y para conservar en estantería.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a A returner's Magic should BE special 06: 6, de WOOKJAKGA, USONAN, coincide en saga larga de fantasía, pero Defibbes II: Collapsus es novela en prosa de A. Rapicano sin formato manga. Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, ambos son aventuras fantásticas, aunque uno es middle grade y este es épica con guerra y redención.",
+      "modulo": "que_formato_elegir",
+      "texto": "Defibbes II: Collapsus alcanza 632 páginas en la edición en castellano de Aliar 2015 Ediciones. A. Rapicano consta solo en tapa blanda entre los formatos recogidos, sin Kindle ni audiolibro para seguir a Sera de Saccra.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
         "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amastrii. Las aventuras de maven trigo de oro parte también de un mundo devorado por la oscuridad. Aquí el conflicto se concreta en Ímer devastado, la memoria fragmentada de Sera y la culpa por perder la guerra.",
+      "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467981827",
-        "isbn-9791387972936"
+        "isbn-9791387700256"
       ]
     }
   ],

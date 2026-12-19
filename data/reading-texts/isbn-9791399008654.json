@@ -1,21 +1,24 @@
 {
   "id": "isbn-9791399008654",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de terror que buscan una novela breve de Kaaron Warren, con 176 páginas. Quien evite el terror o prefiera novelas largas y de desarrollo pausado puede no encajar con esta propuesta.",
+      "texto": "Lectores habituales de terror que buscan una lectura condensada encajan con Sky, de Kaaron Warren, editado en castellano por La biblioteca de Carfax en 176 páginas. Quien prefiera sagas extensas, manuales técnicos o ensayos académicos no encontrará aquí su enfoque.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda, una opción ligera para leer sus 176 páginas de una sentada o en trayectos cortos. Al ser la única edición disponible en La biblioteca de Carfax, la decisión pasa por esa presentación en papel.",
+      "texto": "Edición en tapa blanda de 176 páginas es lo que ofrece Sky en este catálogo, editado por La biblioteca de Carfax. Su brevedad facilita llevarlo en mochila o bolso, sin constar formatos electrónicos ni de audio.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
@@ -24,6 +27,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf33311652d07e70",
-  "origen": "meta-web"
+  "fuente_hash": "fed60d226f9c1c28",
+  "origen": "gemini-web"
 }

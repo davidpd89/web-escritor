@@ -4,45 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca Terror de Stephen King con desarrollo largo, porque El misterio de Salem's Lot (Best Seller | Ficción) suma 608 páginas. No encaja con quien quiere lecturas breves o fuera del terror, ya que exige continuidad en un solo volumen de libro de bolsillo.",
+      "texto": "El misterio de Salem's Lot (Best Seller | Ficción) encaja con lectores adultos que buscan terror de Stephen King y prefieren novelas extensas. Sus 608 páginas exigen más tiempo de lectura que una narración breve. No responde a quien busca una novela romántica, una lectura infantil o un libro de pocas páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda conserva las 608 páginas en formato libro de bolsillo de Penguin Bolsillo, útil para relectura. En Kindle, de los formatos disponibles, lleva esas mismas 608 páginas en el móvil sin añadir peso.",
+      "texto": "Las 608 páginas de El misterio de Salem's Lot (Best Seller | Ficción) pueden leerse en tapa blanda o en Kindle. La edición física de Penguin Bolsillo permite conservar el volumen en papel, mientras que Kindle facilita llevar el texto completo en un dispositivo electrónico sin cargar con el libro. La elección depende de si se prefiere pasar páginas físicas o leer en pantalla.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Carrie (edición serie), de Stephen King coincide en autoría, Stephen King, y en Terror, pero condensa la historia en menos páginas que El misterio de Salem's Lot (Best Seller | Ficción). Casa Negra (El Talismán 2) (Éxitos), de Stephen King, Peter Straub introduce coautoría con Peter Straub y se apoya en un universo compartido, distinto del foco cerrado de Salem's Lot.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas"
-      ],
-      "enlaces": [
-        "isbn-9788466396806",
-        "isbn-9788401040290",
-        "isbn-9788401034541"
+        "edicion",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8d00896416140267",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

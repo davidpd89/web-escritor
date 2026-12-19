@@ -1,42 +1,43 @@
 {
   "id": "isbn-9791387526634",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que quieren guardar recuerdos de los primeros años de su bebé en un libro de Disney. No encaja con quien busca un cuento para leer a un niño, porque su función es conservar recuerdos familiares en 40 páginas.",
+      "texto": "Registrar los primeros años de un bebé es la finalidad de Disney. Mis primeros años: Libro de recuerdos de tu bebé (Varios). La publicación de Disney se plantea como un libro de recuerdos familiares, con 40 páginas destinadas a esa etapa de la vida del bebé.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda con encuadernación en espiral, práctica para abrirlo y completarlo sobre una mesa. Sus 40 páginas forman un álbum breve de recuerdos, más pensado para conservar que para transportar a diario.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Disney con Disney. ¿Dónde está? Especial Navidad y con Stitch. Destroza este libro. Frente a esos títulos de búsqueda y actividad, Disney. Mis primeros años: Libro de recuerdos de tu bebé (Varios) se orienta a guardar recuerdos familiares.",
+      "modulo": "que_formato_elegir",
+      "texto": "Disney. Mis primeros años se presenta en una edición de Libros Disney con encuadernación en espiral y 40 páginas. El formato comercial indicado es tapa blanda, y el contenido está concebido como un libro de recuerdos de los primeros años del bebé. La publicación está en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Stitch. Destroza este libro, de Disney, comparte con Disney. Mis primeros años su planteamiento de libro vinculado a una actividad, más allá de la lectura de una historia. La diferencia está en la finalidad: Destroza este libro propone intervenir sobre el propio volumen, mientras que Mis primeros años está dedicado a conservar recuerdos del bebé.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387902254",
         "isbn-9791387901561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a0b7c5d600647d0",
-  "origen": "meta-web"
+  "fuente_hash": "783df07077c50307",
+  "origen": "copilot-web"
 }

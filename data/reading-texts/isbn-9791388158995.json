@@ -1,49 +1,46 @@
 {
   "id": "isbn-9791388158995",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual del palero, de Federico Garcia Antonio, Antonio Rodríguez Valdés, interesa a quien estudia Religión y espiritualidad y quiere un manual centrado en esa figura. Con 150 páginas en castellano ofrece una extensión contenida para consulta. No encaja si se busca una novela o una visión ajena a esta práctica religiosa.",
+      "texto": "Federico Garcia Antonio y Antonio Rodríguez Valdés firman Manual del palero, dentro de sus manuales de Ceiba World Music. Se distingue de la serie del oriate por centrarse en el palero, según el propio título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura únicamente en Tapa blanda. La edición de Ceiba World Music, de 150 páginas, se deja subrayar y transportar sin abultar. La tapa blanda resulta práctica para tenerlo abierto durante el estudio.",
+      "texto": "150 páginas en tapa blanda tiene Manual del palero, de Federico Garcia Antonio y Antonio Rodríguez Valdés, en Ceiba World Music. La edición en castellano, del 2026-12-07, es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Manual del oriate II, de Federico Garcia Antonio, Antonio Rodríguez Valdés, Manual del palero comparte editorial, idioma y 150 páginas en tapa blanda, pero cambia de oficio. Con Historia de los santos africanos coincide en autores y en estar incluido en Religión y espiritualidad, aunque uno es manual de palero y el otro es recorrido por santos.",
+      "texto": "Manual del oriate I abre la serie del oriate de los mismos autores, frente al palero de este manual. El oráculo de Ifa y sus refranes I se ocupa de Ifa y sus refranes, otro asunto dentro del mismo conjunto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388158957",
-        "isbn-9791388158971"
+        "isbn-9791388158964",
+        "isbn-9791388158933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d37a4c1ff3f20f13",
+  "fuente_hash": "4d2172e1f3ed038f",
   "origen": "meta-web"
 }

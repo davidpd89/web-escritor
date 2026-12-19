@@ -4,26 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve de 92 páginas de Susana Ballesteros. No encaja con quien busque una novela o un relato largo, porque Me declaro mía (Valparaíso Poesía) pertenece a poesía.",
+      "texto": "Me declaro mía encaja con lectores de poesía que buscan un volumen breve para leer de manera pausada o repartir entre distintas sesiones. Sus 92 páginas ofrecen una alternativa a la lectura de novelas extensas, aunque no responde a quien busca una trama narrativa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la elección es esa edición de Valparaíso Ediciones. Sus 92 páginas lo hacen fácil de llevar y de leer en sesiones cortas.",
+      "texto": "La edición en tapa blanda reúne 92 páginas en un volumen ligero para transportar. Su extensión permite reservar espacio para la poesía entre otras lecturas y volver a determinados pasajes sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de57bccc538eba35",
-  "origen": "meta-web"
+  "fuente_hash": "e3a7c99f823e0928",
+  "origen": "chatgpt-web"
 }

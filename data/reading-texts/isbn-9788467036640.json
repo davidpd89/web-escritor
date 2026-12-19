@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer a Aristóteles sobre política en 304 páginas, en la edición de Austral Editorial en castellano. La extensión permite una lectura seguida de estudio sin llegar a un tomo de consulta enorme. No encaja con quien busca actualidad política inmediata, partidos actuales o una novela histórica.",
+      "texto": "Política (Clásica), de Aristóteles, pertenece al ámbito de la filosofía y del pensamiento político. Sus 304 páginas en castellano ofrecen una edición de la obra dentro de la colección Clásica de Austral Editorial. El interés del libro está en el tratamiento filosófico de la política, no en el seguimiento de acontecimientos políticos actuales.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda viene bien para subrayar y llevar sus 304 páginas a clase. Kindle ayuda a buscar términos y a leer en el móvil o en un lector.",
+      "texto": "Austral Editorial ofrece Política (Clásica), de Aristóteles, en tapa blanda y Kindle. La edición impresa tiene 304 páginas en castellano y su fecha de publicación es el 2011-04-01. Ambos formatos corresponden al título de la colección Clásica, dedicado al pensamiento filosófico y político de Aristóteles.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Política. Aristóteles: 036, del mismo autor y con el mismo asunto anunciado. Se diferencia de Metafísica, también de Aristóteles, porque aquí el centro es la política y no la metafísica.",
+      "texto": "Política. Aristóteles: 036 es otra entrada del catálogo dedicada a Política, mientras que Retórica (Colección Eterna - Aniversario 15 Años) recoge una obra distinta de Aristóteles. La comparación separa el estudio de la política del ámbito de la retórica y permite distinguir dos títulos del mismo autor con materias diferentes.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788424939489",
-        "isbn-9791387896652",
-        "isbn-9791387896294"
+        "isbn-9791387692537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "35571a34c0f5544c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

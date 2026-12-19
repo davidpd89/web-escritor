@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788420419794",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de literatura de viajes y de Julio Llamazares, con un recorrido portugués como eje anunciado. Quien busque ficción sin desplazamiento encontrará aquí un libro clasificado en viajes.",
+      "texto": "Trás-os-Montes es el territorio que identifica Trás-os-Montes: Un viaje portugués (Hispánica), de Julio Llamazares. La obra combina literatura de viajes y narrativa contemporánea, con una ambientación portuguesa explícita en el título y un enfoque centrado en ese espacio geográfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, con 328 páginas de literatura de viajes de Julio Llamazares. La cubierta flexible se dobla mejor en una bolsa y permite subrayar o doblar una esquina durante el trayecto. Quien lo quiera para regalar o conservar impecable debe contar con un acabado menos rígido.",
+      "texto": "Alfaguara publicó Trás-os-Montes: Un viaje portugués (Hispánica) en tapa blanda, con 328 páginas en castellano. La edición de Julio Llamazares está fechada el 2018-10-10 y pertenece al formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las rosas del sur, del mismo Julio Llamazares, comparte el interés viajero pero cambia el territorio anunciado en el título. La lluvia amarilla también es suya, aunque su título no anuncia un viaje como este.",
+      "texto": "El viaje de mi padre (Hispánica) y Trás-os-Montes: Un viaje portugués (Hispánica) comparten autor, Julio Llamazares, y una referencia explícita al viaje. La diferencia está en el punto de partida anunciado por sus títulos: el primero vincula el recorrido a la figura del padre, mientras que el segundo identifica Trás-os-Montes como territorio portugués.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420432366",
-        "isbn-9788432249709"
+        "isbn-9788420479279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af1bbf737bebaff2",
-  "origen": "meta-web"
+  "fuente_hash": "ee1e79f8bf5667d5",
+  "origen": "copilot-web"
 }

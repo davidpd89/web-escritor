@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere empezar el canon por el principio con Estudio en escarlata (Biblioteca Sherlock Holmes), de Arthur Conan Doyle. No es para quien busca antología de relatos variados, porque este título es una sola novela de 192 páginas.",
+      "texto": "Booket incluye Estudio en escarlata (Biblioteca Sherlock Holmes) en Biblioteca Sherlock Holmes. Arthur Conan Doyle firma esta entrega de 192 páginas para quien sigue esa colección.",
       "evidencias": [
         "titulo",
+        "editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Kindle y audiolibro, con 192 páginas. La tapa blanda de bolsillo cabe en abrigo; el Kindle guarda esas 192 páginas para leer en transporte; el audiolibro permite seguir la investigación sin leer.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Respecto a A Study in Scarlet: 1 (Universales), de Arthur Conan Doyle, es la misma historia fundacional contada con otra edición. Frente a Estudio en escarlata, de Arthur Conan Doyle, comparte título y autor, con presentación distinta dentro de Biblioteca Sherlock Holmes.",
+      "modulo": "que_formato_elegir",
+      "texto": "192 páginas forman el libro de bolsillo de Booket. Consta además en Kindle y audiolibro, sin tapa dura citada.",
       "evidencias": [
-        "afines_catalogo",
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estudio en escarlata y otras historias (Sherlock Holmes, el canon) añade otras historias a ese título inicial. Las aventuras de Sherlock Holmes (Clásicos ilustrados) se presenta como volumen ilustrado, distinto del libro de bolsillo de Booket.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9791370198619",
-        "isbn-9791387722555"
+        "isbn-9788415618829",
+        "isbn-9791399159660"
       ]
     }
   ],

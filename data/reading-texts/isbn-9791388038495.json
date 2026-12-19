@@ -1,51 +1,52 @@
 {
   "id": "isbn-9791388038495",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la reencarnación, la espiritualidad y las interpretaciones metafísicas de las experiencias humanas. Encaja menos con quienes buscan un manual de psicoterapia centrado exclusivamente en procedimientos clínicos.",
+      "texto": "El interés por la reencarnación y las posibles conexiones entre psicoterapia y metafísica define el perfil adulto de esta lectura. Brian Weiss desarrolla estas cuestiones desde su experiencia profesional como psiquiatra y su interpretación de las sesiones de hipnosis con una paciente.",
       "evidencias": [
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura espiritual construida alrededor de una experiencia profesional de Brian Weiss con una paciente sometida a hipnosis. El interés del relato reside en cómo el autor interpreta los recuerdos atribuidos a existencias anteriores y su relación con el sufrimiento emocional.",
-      "evidencias": [
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial incorpora cantos tintados y una encuadernación en tapa dura. Publicada por Vergara en castellano, reúne 224 páginas y presenta un acabado ornamental que distingue físicamente el ejemplar.",
+      "texto": "Los cantos tintados distinguen la presentación especial que Vergara publica en castellano en 2026. El acabado decorativo se aplica a los bordes de las páginas del relato autobiográfico en el que Brian Weiss explica cómo su experiencia con Catherine modificó su concepción de la psicoterapia.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "idioma",
-        "numero_paginas"
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las sesiones de Catherine constituyen el punto de partida para explorar la relación que Brian Weiss establece entre los traumas psicológicos y las supuestas existencias anteriores. El relato incorpora también los mensajes que la paciente atribuye a los Maestros, interpretados desde una perspectiva espiritual.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con cantos tintados responde tanto a un uso de lectura como de colección o regalo. Sus 224 páginas permiten disponer de un volumen de extensión moderada con una encuadernación resistente para sucesivas consultas.",
+      "texto": "Vergara presenta este relato de Brian Weiss en un volumen de 224 páginas con encuadernación en tapa dura. Es el formato comercial correspondiente a la edición especial con cantos tintados.",
       "evidencias": [
+        "editorial",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los mensajes de los sabios: Nuestros guías espirituales están aquí. Solo hay que escucharlos (Best Seller | No Ficción) comparte autor y temática espiritual. Mientras ese título centra su atención en los guías espirituales, esta obra aborda también la hipnosis y los recuerdos que la paciente atribuye a vidas anteriores.",
+      "texto": "Los mensajes de los sabios: Nuestros guías espirituales están aquí. Solo hay que escucharlos (Best Seller | No Ficción) comparte el interés por la comunicación con entidades espirituales. La diferencia está en el punto de partida: esta obra desarrolla esa cuestión mediante las experiencias atribuidas a Catherine durante sus sesiones de hipnosis.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -55,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f22bbef0007f1b1",
+  "fuente_hash": "b69b6b011ebd17c7",
   "origen": "chatgpt-web"
 }

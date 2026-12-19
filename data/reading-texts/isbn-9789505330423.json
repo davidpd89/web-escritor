@@ -1,41 +1,46 @@
 {
   "id": "isbn-9789505330423",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas interesadas en la cultura visual y el juego gráfico en torno a la figura de Cortázar, y no con quienes busquen un tratado extenso o una biografía cronológica. Cortázar fotolúdico reúne piezas de Varios autores con vocación de objeto breve. Quienes esperen un desarrollo narrativo largo no lo encontrarán en esta propuesta.",
+      "texto": "Cortázar y lo fotolúdico definen esta propuesta de Varios autores en Asunto Impreso, incluida por la editorial en arte y diseño. Sus 64 páginas en castellano la hacen una pieza breve centrada en ese cruce entre nombre propio y juego fotográfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 64 páginas editadas por Asunto Impreso. Su brevedad lo hace manejable para hojear en ratos libres o regalar como detalle visual compacto. No hay versión digital ni de audio en este catálogo.",
+      "texto": "64 páginas en tapa blanda forman Cortázar fotolúdico en Asunto Impreso, en castellano y con fecha 2026-12-07. Los formatos disponibles se limitan a esa tapa blanda, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guarda afinidad de objeto y ocio visual con Mi diario de lecturas: Un rincón para rememorar tus historias favoritas, de Varios autores. Ambos se sitúan cerca del consumo cultural ligero y del registro personal de lecturas. Se diferencian en que Cortázar fotolúdico gira en torno a un enfoque fotográfico y lúdico vinculado a Cortázar, mientras que la obra afín funciona como cuaderno para anotar historias.",
+      "texto": "Mimos y meriendas. Cozy coloring (Varios) se orienta a colorear. Cortázar fotolúdico gira en torno a Cortázar y la fotografía lúdica, mientras All Black Cuaderno (LIBRETAS ARTÖSTICAS) se presenta como cuaderno.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402431530"
+        "isbn-9788408306955",
+        "isbn-9789879871119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "227bc2e04f8498ac",
-  "origen": "gemini-web"
+  "fuente_hash": "1d26f80dc91be159",
+  "origen": "meta-web"
 }

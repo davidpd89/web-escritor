@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance universitario con convivencia forzada y un protagonista de hockey marcado por pesadillas. Quien prefiera relaciones ligeras sin secretos ni autodestrucción encontrará aquí un conflicto más oscuro, centrado en Charles Preston Carmichael.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Cicatrices ocultas, de Andi Jaxon, propone un romance de proximidad obligada entre compañeros de cuarto que pasan de la hostilidad pública a la cercanía. El eje no es el deporte, sino el secreto que él oculta y el intento de sostenerlo tras volver roto de un fin de semana.",
+      "texto": "El choque entre compañeros de cuarto en el hockey universitario vertebra Cicatrices ocultas, de Andi Jaxon. La historia gira en torno a Charles Preston Carmichael, las burlas públicas y las pesadillas que afloran tras un fin de semana.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,33 +12,44 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cicatrices ocultas, de Andi Jaxon, consta solo en tapa blanda en la edición de Titania, con 416 páginas. Ese grosor se lleva en una bolsa para leer fuera de casa y se dobla mejor que una cubierta rígida al leer en el sofá o en la cama. Para regalarlo o prestarlo, el ejemplar en papel permite entregarlo en mano y guardarlo después en la estantería junto a otros títulos de romance.",
+      "modulo": "encaje_documentado",
+      "texto": "Andi Jaxon articula una novela romántica universitaria con conflicto de convivencia y secretos personales. El giro del relato pasa del enfrentamiento deportivo a intentar sostener a alguien al borde de la autodestrucción.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Titania ofrece Cicatrices ocultas únicamente en tapa blanda, sin edición en tapa dura ni versión digital en el catálogo. Son 416 páginas en castellano vinculadas al ISBN 9788410391604, con fecha de publicación editorial 2027-02-02. La editorial encuadra el volumen en romance y lo firma Andi Jaxon.",
+      "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, este título se centra en la convivencia con un compañero de cuarto y en sus pesadillas. Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, no es una colección de relatos, sino una sola relación sostenida durante 416 páginas.",
+      "texto": "Junto a Hoy no es mi día (Matchstories), de Lucía Carballido, comparte la convivencia forzada y el roce constante, pero cambia el bar por el entorno universitario del hockey. Frente a Corazón de una bridgerton, de Julia Quinn, prescinde de la época de regencia para centrarse en un conflicto contemporáneo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9788409929177"
+        "isbn-9788427055858",
+        "isbn-9788410391772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "300dbf534c9533d8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

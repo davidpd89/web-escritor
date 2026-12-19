@@ -1,44 +1,45 @@
 {
   "id": "isbn-9788491656555",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que necesitan material litúrgico vinculado al año indicado en el título. Sus 40 páginas lo hacen poco adecuado para quien busca un estudio religioso extenso.",
+      "texto": "Material liturgico para el Jubileo 2025 (Otras publicaciones) reúne material litúrgico vinculado al Jubileo 2025. Sus 40 páginas lo sitúan como un cuadernillo breve de Varios autores, publicado por CPL Editorial Centre Pastoral Liturgica.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, adecuada para un material litúrgico de 40 páginas que se consulta por partes. Su brevedad permite llevarlo a una celebración, guardarlo en una carpeta o repartirlo sin el peso de un libro. No es un formato pensado para estudio prolongado, sino para uso práctico y puntual.",
+      "texto": "40 páginas en tapa blanda resumen Material liturgico para el Jubileo 2025 (Otras publicaciones), de CPL Editorial Centre Pastoral Liturgica. La fecha 2024-12-01 y el castellano completan una edición breve, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte ámbito religioso con El camino de la corresponsabilidad y con Escuchar, también de Varios autores. La diferencia está en el uso: este es material litúrgico para el año indicado en el título y tiene 40 páginas. Frente a El Corán, no es un texto sagrado para leer de corrido, sino un material breve de celebración.",
+      "texto": "Frente a Al paso de leon xiv, también de Varios autores, este título se centra en material litúrgico para el Jubileo 2025. El camino de la corresponsabilidad comparte autoría colectiva, pero su título apunta a la corresponsabilidad y no a un jubileo concreto.",
       "evidencias": [
-        "categorias",
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419797513",
-        "isbn-9788491050728",
-        "isbn-9788419797568"
+        "isbn-9788419797506",
+        "isbn-9788419797513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfda2a2711f27f81",
+  "fuente_hash": "08b82a4c96942892",
   "origen": "meta-web"
 }

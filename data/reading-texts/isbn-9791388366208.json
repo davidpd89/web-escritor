@@ -1,40 +1,41 @@
 {
   "id": "isbn-9791388366208",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que necesitan consultar materia procesal civil y procesal penal en un mismo pack de 3250 páginas. No encaja con quien busca una lectura narrativa o una introducción breve, por su extensión y su carácter jurídico.",
+      "texto": "Procesal Civil 2027 y Procesal Penal 2027 se reúnen en Pack Memento Procesal Civil 2027+ Memento Procesal Penal 2027, de Lefebvre. Reúne en un mismo pack las dos materias procesales que nombra el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, formato que facilita llevar y consultar un conjunto de 3250 páginas por partes en el trabajo diario. No figura otra edición entre los formatos disponibles para este pack.",
+      "texto": "3250 páginas suma Pack Memento Procesal Civil 2027+ Memento Procesal Penal 2027 en tapa blanda, en castellano. Lefebvre lo publica con fecha editorial de 2026-11-28. No consta Kindle ni audiolibro entre los formatos disponibles para reunir Civil y Penal.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Lefebvre con Formularios Prácticos Concursales 2027 y con Formularios Prácticos Social 2027. Se diferencia de ambos en el objeto: este pack reúne Procesal Civil 2027 y Procesal Penal 2027, mientras que aquellos se centran en formularios concursales y sociales.",
+      "texto": "Pack Memento Procesal Civil 2027 + Memento Procesal Penal 2027 + Memento Procesal Contencioso Administrativo 2027 añade una tercera materia procesal a las dos de este pack. Frente a esa ampliación, Pack Memento Procesal Civil 2027+ Memento Procesal Penal 2027 se limita a Civil y Penal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388366154",
-        "isbn-9791388366253"
+        "isbn-9791388366215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f99069723df414a1",
+  "fuente_hash": "84ce58efa9bd9ed7",
   "origen": "meta-web"
 }

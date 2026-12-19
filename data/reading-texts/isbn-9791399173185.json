@@ -4,59 +4,66 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de memorias de artistas y de vida en la naturaleza, centradas en Tove Jansson y Tuulikki Pietilä. Quien busque una biografía completa o una novela con trama seguida encontrará aquí un libro breve de 96 páginas sobre veranos en una isla.",
+      "texto": "La convivencia entre dos artistas en una isla del golfo de Finlandia es el centro de Notas desde una isla: 62 (Tour de force). Encaja con lectores adultos interesados en las memorias personales, la creación artística y la relación con el paisaje. No responde a quien busque una novela de aventuras o una biografía que recorra toda la vida de Tove Jansson.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Minúscula es en tapa blanda y en castellano, con 96 páginas. El título lo identifica como el n.º 62 de Tour de force y su fecha de publicación es 2026-12-02.",
+      "texto": "Editorial Minúscula publica Notas desde una isla: 62 (Tour de force) en castellano, con 96 páginas y encuadernación en tapa blanda. El volumen combina los recuerdos escritos por Tove Jansson con las aguadas y aguatintas de Tuulikki Pietilä. Su contenido reúne memoria personal y obra gráfica en un mismo libro.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda veintiséis veranos en Klovharun, en el golfo de Finlandia, dedicados a pintar y escribir. El enfoque combina la prosa de Tove Jansson con aguadas y aguatintas de Tuulikki Pietilä, como testimonio de su colaboración.",
+      "texto": "La vida compartida en una isla, el aislamiento voluntario y la creación artística articulan Notas desde una isla: 62 (Tour de force). Tove Jansson recuerda los veranos dedicados a escribir y pintar junto a Tuulikki Pietilä. El enfoque es autobiográfico y combina la experiencia cotidiana con una representación visual del entorno marino.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para un volumen de 96 páginas. Resulta manejable para leer en casa o llevar de viaje, y también para regalar a quien ya conoce a Tove Jansson.",
+      "texto": "Las 96 páginas de Notas desde una isla: 62 (Tour de force) se presentan en tapa blanda. Este formato permite manejar un volumen breve que reúne textos autobiográficos y reproducciones de obras gráficas. La edición de Editorial Minúscula está publicada en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con MUMIN 7 - La colección completa de cómics de Lars Jansson por la presencia de Tove Jansson, aunque aquel es un cómic y este un libro de memorias ilustrado. Frente a 10 lecciones en mi vida: Lo que de verdad importa, comparte el repaso a una trayectoria, pero aquí el centro es la isla de Klovharun y el trabajo con Tuulikki Pietilä.",
+      "texto": "MUMIN 7 - La colección completa de cómics de Lars Jansson comparte con Notas desde una isla: 62 (Tour de force) la presencia de Tove Jansson y la relación entre escritura y expresión gráfica. La diferencia está en el contenido: el primero reúne cómics, mientras que el segundo recoge recuerdos autobiográficos acompañados de aguadas y aguatintas. Uno se centra en la historieta y el otro en la experiencia personal de dos artistas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419981240",
-        "isbn-9791370092962"
+        "isbn-9788419981240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b4f4d8e6d5861634",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

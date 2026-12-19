@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de familia y crianza que buscan Un Mensaje de Ps Carla Vivanco. Quien no esté interesado en un libro de 182 páginas en ese ámbito no encaja tanto con esta propuesta.",
+      "texto": "Un Mensaje, de Ps Carla Vivanco, pertenece al ámbito de familia y crianza. Esta clasificación sitúa la obra entre las lecturas relacionadas con cuestiones familiares, mientras que su extensión de 182 páginas permite identificarla como un libro de desarrollo relativamente breve dentro de esta materia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,30 +14,37 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda con 182 páginas de Pehoe Ediciones, formato útil para tenerlo a mano en casa y anotar. Al estar disponible solo en esa edición, la lectura se realiza en papel.",
+      "texto": "Las 182 páginas de Un Mensaje, de Ps Carla Vivanco, se presentan en tapa blanda, dentro de la colección editorial de Pehoe Ediciones dedicada a familia y crianza. Esta edición en castellano se publicó el 2018-12-01 y corresponde al ISBN 9789563983869. Su extensión permite identificar el volumen concreto y distinguirlo de otras publicaciones de la misma temática.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "formato_edicion",
+        "editorial",
+        "categorias",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en familia y crianza con 100 actividades Montessori (Educación), de Sylvie D´Esclaibes, Noémie D´Esclaibes, aunque aquel propone actividades y este es Un Mensaje de Ps Carla Vivanco. Frente a 100 propuestas sensoriales más allá de las pantallas: Para niños de 3-6 años (Parenting), de Judit González Martín, el primero se centra en propuestas para 3-6 años y este mantiene el marco general de familia y crianza.",
+      "texto": "Autismo: Día a día (Guías para padres y madres), de María Bárzana Prieto, comparte con Un Mensaje su pertenencia al ámbito familiar, pero delimita su contenido al autismo y se presenta como una guía para padres y madres. El trauma que no se ve: Cómo acompañar a adolescentes y jóvenes con historias de trauma temprano, de Rosa María Fernández García, concreta otro asunto dentro del acompañamiento familiar, mientras que Un Mensaje mantiene un título de alcance más general.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418956225",
-        "isbn-9791387775490"
+        "isbn-9788436851878",
+        "isbn-9791399068450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5627e4d580324761",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

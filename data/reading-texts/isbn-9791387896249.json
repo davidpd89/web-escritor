@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos o de estudio interesados en Euclides de Alejandría y en la ciencia clásica. Sus 384 páginas y el tramo X-XIII lo hacen poco adecuado para quien empieza desde cero o busca una introducción breve.",
+      "texto": "Los libros X-XIII de Euclides de Alejandría piden lector de estudio, con interés por la ciencia y su historia. Quien llegue buscando una novela o una introducción sin base previa puede quedarse a mitad de camino.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, en la edición de Gredos. Para un volumen de 384 páginas de consulta y estudio, la tapa dura protege mejor el ejemplar en la estantería y en el uso repetido sobre una mesa.",
+      "texto": "384 páginas en tapa dura dan un tomo sólido para consultar, comparar pasajes y conservar en estantería. Llevarlo encima cada día cansa más que un volumen flexible, así que encaja en uso de mesa.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elementos V-IX comparte autor, Euclides de Alejandría, y forma la parte previa de la misma obra. Elementos X-XIII se diferencia por recoger los libros posteriores, de X a XIII, en 384 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387896232"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4b58514bad6942a",
+  "fuente_hash": "eb7ba1eba2ea2c3d",
   "origen": "meta-web"
 }

@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y relatos que buscan Historias con aroma a cafe, de Tetsuya Toyoda, en un volumen de 210 páginas. Quien prefiera una novela larga en prosa o una serie continuada por volúmenes numerados encontrará otro tipo de estructura.",
+      "texto": "Historias con aroma a cafe pertenece al cómic y la novela gráfica, con presencia también en relatos. Las 210 páginas de Tetsuya Toyoda responden a quien busca narrativa gráfica en lugar de una novela escrita exclusivamente en prosa; no es la elección correspondiente a quien quiere un manual sobre café o una obra de consulta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historias con aroma a cafe, de Tetsuya Toyoda, solo está en tapa blanda, en la edición bunko de Editorial Ivrea de 210 páginas. El formato bunko da un tomo manejable para llevarlo en el bolso y leer relatos de cómic en trayectos cortos sin cargar un volumen grande. Quien prefiera tapa dura para la estantería o Kindle para el móvil no tiene esas opciones entre los formatos disponibles.",
+      "texto": "El formato bunko en tapa blanda es la edición de Historias con aroma a cafe publicada por Editorial Ivrea. Sus 210 páginas reúnen la obra en un volumen físico, una opción para quien prefiere leer cómics impresos y conservarlos en su biblioteca. La edición se ofrece en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "edicion",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b82b691b1e3f7047",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,45 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una propuesta de ocio en castellano firmada por Varios autores y centrada en el impresionismo. No encaja con quien quiere novela, poesía o un ensayo histórico.",
+      "texto": "Usar un cuaderno identificado por el impresionismo es la propuesta de Cuaderno impresionismo, firmado por Varios autores. Boncahier lo incluye en Ocio y tiempo libre y Ocio y aficiones, con publicación editorial 2026-10-01. Tiene 144 páginas en tapa blanda e idioma es. Su ISBN es 9791387947002.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuaderno impresionismo está en Tapa blanda, con 144 páginas en tapa blanda de Boncahier editado el 2026-10-01. Con autoría de Varios autores y texto en castellano, el formato rústico permite abrirlo plano y trabajar sobre mesa.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
+        "categorias",
         "fecha_publicacion",
-        "autores",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con Bloc de Crucigramas 20, de Varios autores, y con Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores, por ser títulos de tiempo libre del mismo tipo de autoría colectiva. Cuaderno impresionismo se distingue por su tema artístico y por sus 144 páginas frente a los bloc de pasatiempos.",
+      "texto": "Cuaderno cubismo comparte la forma Cuaderno, pero cambia impresionismo por cubismo. Cuaderno surrealismo también es un cuaderno y se distingue por surrealismo frente a impresionismo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789493361850",
-        "isbn-9789493361928"
+        "isbn-9788417350994",
+        "isbn-9788417350970"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "144 páginas en tapa blanda componen Cuaderno impresionismo, publicado por Boncahier con fecha 2026-10-01. Está clasificado en Ocio y tiempo libre y Ocio y aficiones. No consta tapa dura ni formato digital.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "032c9b252d5b81b1",
   "origen": "meta-web"

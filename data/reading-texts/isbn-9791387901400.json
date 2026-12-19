@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que quiere seguir a Lilo y Stitch mientras manipula un accesorio. El libro trae proyector de diapositivas y 20 imágenes, y las escenas pasan por un concurso de perros, una jornada escolar de mascotas y una prueba de surf. No es para quien busque solo texto seguido sin proyectar nada.",
+      "texto": "Stitch. Cine en casa: Cuento y proyector sigue a Lilo y Stitch en 30 páginas infantiles con imágenes para proyectar. Quien prefiera solo texto, sin proyector, usará una parte del conjunto.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo hay Tapa dura, de Libros Disney, con 30 páginas. Ese formato acompaña el uso del proyector y las 20 imágenes durante la lectura compartida. En pantalla se perdería la parte de proyectar a medida que se avanza por el cuento.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte personajes y autoría Disney con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, pero este añade proyector y 20 imágenes frente a un recopilatorio de cuentos. También se separa de Agente Stitch 5. Los roedores de Roswell, centrado en un misterio intergaláctico con Stitch y sus amigos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Stitch. Cine en casa: Cuento y proyector reúne 30 páginas, proyector de diapositivas y 20 imágenes, así que la tapa dura protege un conjunto que se manipula durante la lectura. Conviene tenerlo en casa, con espacio para proyectar, más que tratarlo como cuento ligero para llevar sin el accesorio.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "7 cuentos de Lilo & Stitch: Recopilatorio de cuentos reúne relatos de Lilo & Stitch para leer. Stitch. Cine en casa: Cuento y proyector comparte personajes y autoría de Disney, pero suma la proyección de imágenes.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387901516",
-        "isbn-9791387901943"
+        "isbn-9791387901516"
       ]
     }
   ],

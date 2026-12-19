@@ -4,47 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Combustión encaja con lectores de teatro interesados en desapariciones, obsesiones personales y búsquedas de respuestas. Se distancia de quienes prefieren textos dramáticos centrados en conflictos cotidianos sin elementos insólitos.",
+      "texto": "Samu, de 25 años, falta desde el 2017 tras obsesionarse con arder de forma instantánea. Sara Garcia Pereda pone la búsqueda en manos de dos amigos cercanos. Un pasaporte hallado en Livingston, en Escocia, orienta ese desplazamiento posterior.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra plantea un misterio mediante el texto dramático. La aparición de un documento personal tiempo después de una desaparición convierte la búsqueda del ausente en el eje del conflicto.",
+      "texto": "Livingston, en Escocia, es la ciudad donde reaparece el pasaporte de Samu años después de su desaparición. Combustión convierte ese hallazgo en motor del viaje de sus dos mejores amigos. La obsesión previa de Samu con arder instantáneamente queda como antecedente del caso.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta el texto teatral en 118 páginas. El soporte físico permite realizar anotaciones durante la lectura y volver a determinados pasajes para su análisis dramático.",
+      "texto": "118 páginas en tapa blanda forman la presentación de Ediciones Antígona, fechada el 2026-11-19. Combustión, de Sara Garcia Pereda, se ofrece en castellano en ese formato. La extensión corresponde a la búsqueda de Samu tras el hallazgo en Livingston.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Combustión comparte el género dramático con Adolescentes. Antología de obras breves teatrales, aunque presenta una historia centrada en una desaparición. La antología reúne piezas breves de distintos autores, frente a la autoría individual de Sara Garcia Pereda.",
+      "texto": "1936: 278 (Teatro) sitúa su título en 1936, mientras Combustión parte de una desaparición del 2017 y un pasaporte en Livingston. Ambas son piezas teatrales, pero esta se organiza como búsqueda de Samu por dos amigos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417481896"
+        "isbn-9788410060739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b2b4005c314c29e8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788408314707",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Un templo secreto da título a esta aventura infantil de fantasía de Academia Unicornio, con 96 páginas. Quien prefiera cuentos sin secretos ni escenarios mágicos no tiene aquí su lectura.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Planeta Junior lo ofrece en tapa blanda y Kindle, con 96 páginas en la edición impresa. El papel sirve para leer en casa; Kindle reduce el equipaje en desplazamientos.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. La venganza de Morticela: Narrativa 3 comparte serie con Academia Unicornio. El templo secreto: Narrativa 1. El título lo identifica como Narrativa 3 frente a Narrativa 1, y cambia el templo secreto por Morticela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408323846"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7d0b3a7fae7dbba7",
+  "origen": "meta-web"
+}

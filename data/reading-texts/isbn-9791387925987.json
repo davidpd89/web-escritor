@@ -1,41 +1,45 @@
 {
   "id": "isbn-9791387925987",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita consultar el contrato de trabajo para 2027-2028 y trabaja con obras de Lefebvre-El Derecho dentro de Derecho. No encaja con quien busca narrativa o divulgación general, porque Memento Contrato de Trabajo 2027-2028 aborda la materia jurídica en formato de consulta.",
+      "texto": "Contrato de Trabajo 2027-2028 centra este Memento de Lefebvre-El Derecho. Quien busca una obra jurídica en castellano sobre ese contrato y ese periodo, dentro de la línea Memento, tiene aquí 1156 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda y tiene 1156 páginas. Ese bloque sirve para tenerlo abierto sobre la mesa y consultar capítulos sueltos; por su extensión pesa y ocupa, no es una lectura de bolsillo para llevar en el móvil.",
+      "texto": "1156 páginas en tapa blanda forman Memento Contrato de Trabajo 2027-2028, la única opción listada entre sus formatos disponibles. Lefebvre-El Derecho lo publica en castellano, con ISBN 9791387925987 y fecha indicada 2026-09-29. Esa extensión corresponde al Memento dedicado al contrato de trabajo para el periodo 2027-2028 nombrado en el título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Código Civil Comentado 13ª EDICIÓN: Colección Tribunal Supremo, de Lefebvre-El Derecho, que también es de Lefebvre-El Derecho y se mueve en derecho codificado, mientras Memento Contrato de Trabajo 2027-2028 se centra en contrato de trabajo. Frente a Claves Prácticas Herencias sin fronteras. Jurisprudencia europea sobre el Reglamento de Sucesiones, de Lefebvre-El Derecho, comparte editorial práctica pero cambia de rama, de laboral a sucesiones europeas.",
+      "texto": "Memento Inspección de Trabajo 2027-2028 comparte periodo, línea Memento y terreno laboral nombrado en el título. Este tomo se centra en el contrato de trabajo, mientras el otro se nombra por la inspección, y suma 1156 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388366277",
-        "isbn-9791388366000"
+        "isbn-9791387925970"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58867e370a91c46d",
+  "fuente_hash": "38298cb1a48448a7",
   "origen": "meta-web"
 }

@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas que cocinan en casa y buscan preparaciones para reuniones familiares o comidas con invitados. Su finalidad es culinaria y doméstica, frente a los libros centrados en la teoría gastronómica o la nutrición.",
+      "texto": "Josera Castillo reúne recetas para compartir con familia e invitados, como indica el título En Casa Con Joséra. Quien cocine en casa para otros encontrará esa orientación doméstica desde la portada.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "Josera Castillo reúne 80 recetas destinadas a comidas compartidas en el ámbito doméstico. Las 224 páginas del volumen pueden consultarse al seleccionar preparaciones para una reunión, organizar un menú o planificar una comida familiar.",
-      "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El recetario se presenta en tapa blanda y tiene 224 páginas. El formato físico permite consultar las preparaciones junto a la zona de trabajo, señalar las recetas utilizadas y añadir anotaciones sobre cantidades o ingredientes.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
+      "modulo": "contenido_y_uso",
+      "texto": "80 recetas para familia e invitados dan contenido a En Casa Con Joséra, de Josera Castillo, en 224 páginas. El título en inglés, At Home with Joséra: 80 Recipes to Share with Your Family and Guests, confirma ese uso doméstico y compartido, aunque la edición es en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "224 páginas componen el volumen impreso de Josera Castillo. La encuadernación es en tapa blanda, el idioma es castellano y no figura alternativa digital entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "autores",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte su finalidad culinaria con 101 platos de pescado y marisco (SABORES) y 101 recetas de pasta (SABORES), ambos de Jeni Wright. Estos recetarios se especializan en determinados alimentos, mientras que Josera Castillo organiza su propuesta alrededor de las comidas compartidas con familiares e invitados.",
+      "texto": "Superfoods: Recetas y alimentos del futuro para vivir mejor hoy también ofrece recetas, pero pone el acento en los alimentos del futuro. Planeta pizza: Recetas, técnicas y trucos para hacer las mejores pizzas en casa se concentra solo en pizzas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788425342295",
-        "isbn-9788425342738"
+        "isbn-9788408149507",
+        "isbn-9791387775230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dad18ced9bf4a961",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antes de los dieciocho. Antología de cuentos (Contemporánea), de Varios autores, encaja con lectores de Relatos y Clásicos que buscan cuentos cortos en castellano. No encaja con quien quiere novela única, porque es antología de 256 páginas.",
+      "texto": "Antes de los dieciocho. Antología de cuentos (Contemporánea) reúne relatos de Varios autores y se sitúa en el terreno de los cuentos y los clásicos. Su estructura de antología encaja con quien prefiere leer narraciones independientes; resulta menos adecuada para quien busca una novela con una única trama continuada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 256 páginas, permite leer cuento a cuento y transportar fácil. La edición de Austral Editorial es la única disponible en esta ficha.",
+      "texto": "Con 256 páginas y edición en tapa blanda de Austral Editorial, Antes de los dieciocho. Antología de cuentos (Contemporánea) permite alternar la lectura de distintos cuentos dentro de un mismo volumen. Su extensión facilita organizar sesiones de lectura separadas sin depender de la continuidad propia de una novela.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Antología del cuento grotesco: 1 (Clásica), ambos son antologías de cuentos de Varios autores y suman 256 páginas en tapa blanda según esta ficha. Con Cuentos victorianos de fantasmas para Navidad (Clásica) comparte estructura de recopilación breve, mientras Antes de los dieciocho. Antología de cuentos (Contemporánea) se enmarca en contemporánea.",
+      "texto": "Antología del cuento grotesco: 1 (Clásica) comparte con Antes de los dieciocho. Antología de cuentos (Contemporánea) la reunión de cuentos de Varios autores. La primera identifica expresamente lo grotesco como eje de su selección, mientras que la segunda se presenta como una antología de cuentos vinculada a los clásicos, sin delimitarse por ese mismo registro.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467026191",
-        "isbn-9788445022955"
+        "isbn-9788467026191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d9993c7332637bc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

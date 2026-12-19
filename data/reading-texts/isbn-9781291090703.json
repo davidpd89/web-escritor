@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance de María de los Angeles Espinosa y acepta una lectura de 312 páginas en castellano. Un verso al viento es una edición de 2012, dato útil si se busca una obra reciente o, al contrario, una anterior. No encaja con quien prefiera otro género, una historia muy breve o una novedad editorial.",
+      "texto": "Un verso al viento, de María de los Angeles Espinosa, figura como una obra de romance en castellano. Sus 312 páginas corresponden a una publicación de Lulu Press fechada el 24 de septiembre de 2012; el título introduce una referencia poética dentro de esa clasificación.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "fecha_publicacion"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Lulu Press, así que la decisión es leerlo en papel o buscar otro título en digital. Con 312 páginas, el ejemplar sirve para leer en casa y llevarlo en una bolsa sin cargar un volumen de tapa dura. Para regalar, conviene tener en cuenta que no hay edición en tapa dura entre los formatos disponibles.",
+      "texto": "Un verso al viento, de María de los Angeles Espinosa, tiene una edición de 312 páginas en tapa blanda, publicada por Lulu Press. Es el único formato recogido para esta obra de romance, por lo que la elección se concreta en ese volumen impreso. Está editado en castellano, lleva el ISBN 9781291090703 y su fecha de publicación es el 24 de septiembre de 2012.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
+        "categorias",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 25 citas y un café (ACTUAL), de Laura Alonso, por el interés amoroso que anuncia su título. Frente a ese planteamiento de citas, Un verso al viento se presenta como una obra única de María de los Angeles Espinosa.",
+      "texto": "Un verso al viento comparte la clasificación romántica con Mi historia eres tu, de Kari Connor. Los títulos apuntan a enfoques distintos: el de María de los Angeles Espinosa utiliza una referencia al verso y al viento, mientras que el de Kari Connor formula una declaración personal dirigida a otra persona. Esa diferencia permite distinguir sus planteamientos nominales sin atribuirles conflictos concretos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399120578"
+        "isbn-9781312540880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "667953862428a152",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

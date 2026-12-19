@@ -1,40 +1,55 @@
 {
   "id": "isbn-9788431341688",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga color, percepción y experiencia desde historia, arte y diseño. No encaja con quien busca ficción narrativa o cómic. Es una lectura de consulta, no una historia con personajes.",
+      "texto": "Museo Universidad de Navarra firma un volumen sobre color, percepción y experiencia, en Fuera de colección. Quien busque arte y diseño desde cómo se percibe el color, y no desde una época o un artista, encuentra aquí su eje.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Museo Universidad de Navarra pone color, percepción y experiencia en el subtítulo de En vivo y en directo. El cruce es entre cómo se percibe el color y cómo se vive esa percepción, dentro de Fuera de colección. Arte y diseño e historia aparecen como marcos editoriales de ese planteamiento.",
+      "evidencias": [
+        "autores",
+        "titulo",
         "sinopsis_editorial",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 172 páginas. Ese formato facilita la lectura seguida y el subrayado para trabajo o estudio.",
+      "texto": "Ediciones Universidad de Navarra, S.a. publica 172 páginas en tapa blanda, fechadas el 2026-12-10, dentro de Fuera de colección. Museo Universidad de Navarra firma un volumen sobre color, percepción y experiencia con esa extensión. En castellano, el impreso en tapa blanda es la presentación registrada.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 fotografías que remueven la conciencia, que reúne imágenes históricas comentadas, En vivo y en directo. Color, percepción y experiencia (Fuera de colección) se centra en la teoría del color y la experiencia visual. Con 100 historias breves sobre diseño comparte el enfoque en arte y diseño, pero aquí el objeto es la percepción del color en vivo, no anécdotas de objetos.",
+      "texto": "Museo de memorias inconstantes (Arte) comparte el ámbito del museo, con la memoria frente al color y la percepción. Cartografías de la educación artística desplaza el arte hacia la educación, mientras Museo Universidad de Navarra se centra en la experiencia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9788431341619",
+        "isbn-9789563573374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97a5d10388db8097",
+  "fuente_hash": "3531aff99622b286",
   "origen": "meta-web"
 }

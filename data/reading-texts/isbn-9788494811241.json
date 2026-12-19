@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca apuntes personales de Carl Schmitt entre 1947 y 1951, con anotaciones hasta 1958. No encaja con quien espera un tratado cerrado, porque el título presenta el material como apuntes y anotaciones.",
+      "texto": "Los apuntes personales de Carl Schmitt correspondientes a 1947-1951 y las anotaciones fechadas hasta 1958 constituyen el contenido de Glossarium. Apuntes desde 1947 a 1951: Anotaciones desde 1947 hasta 1958: 21. Su carácter de recopilación de escritos personales interesa a quienes estudian el pensamiento de Carl Schmitt a través de sus anotaciones, dentro de los ámbitos de la filosofía y el derecho.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa blanda de El Paseo Editorial, publicada el 11 de febrero de 2019, con 512 páginas. Al reunir apuntes de 1947 a 1951 y anotaciones hasta 1958, conviene leerla en mesa y volver a fechas concretas. Para llevarla a diario resulta voluminosa frente a un volumen breve de consulta rápida.",
+      "texto": "Las 512 páginas de Glossarium. Apuntes desde 1947 a 1951: Anotaciones desde 1947 hasta 1958: 21 están encuadernadas en tapa blanda. El Paseo Editorial publicó esta edición en castellano el 2019-02-11, con el ISBN 9788494811241. El volumen lleva la identificación 21 en su título.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Legalidad y legitimidad (Sin coleccion), también de Carl Schmitt, por compartir autoría. Frente a ese título, este se distingue por reunir apuntes fechados entre 1947 y 1951.",
+      "texto": "Legalidad y legitimidad (Sin coleccion) comparte con Glossarium. Apuntes desde 1947 a 1951: Anotaciones desde 1947 hasta 1958: 21 el interés por el pensamiento jurídico y político de Carl Schmitt. La diferencia está en la organización anunciada por sus títulos: Legalidad y legitimidad delimita un problema conceptual, mientras que Glossarium reúne apuntes y anotaciones asociados a fechas concretas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788498361216"
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3ad6cc4aacc6d87",
-  "origen": "meta-web"
+  "fuente_hash": "840723bc1a28b0e3",
+  "origen": "copilot-web"
 }

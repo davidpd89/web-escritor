@@ -4,59 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía romántica interesados en los cuentos de hadas que esconden engaños y amenazas. Al cerrar una trilogía, resulta menos adecuada para quien busca una historia independiente sin acontecimientos previos que condicionen las relaciones entre sus personajes.",
+      "texto": "Evangeline Fox, un príncipe y un castillo legendario sitúan el cierre de una trilogía de fantasía. Quien empiece por aquí sin los libros anteriores se perderá el precio pagado por ese cuento de hadas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina fantasía de inspiración principesca con un conflicto sentimental marcado por los secretos y la manipulación. La relación matrimonial de Evangeline Fox y la amenaza contra Jacks convierten la confianza y el desconocimiento del pasado en elementos centrales del conflicto.",
+      "texto": "Evangeline Fox ya vive en un castillo legendario y está casada con un príncipe, pero desconoce el precio pagado. Jacks, el Príncipe de Corazones, debe morir antes de que ella recuerde lo perdido. Sangre, corazones robados y amor verdadero puesto a prueba cierran la trilogía.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La presencia de ilustraciones y la encuadernación rígida distinguen esta edición especial publicada por Puck en noviembre de 2026. Sus 336 páginas en castellano recogen el cierre de Érase una vez un corazón roto, trilogía escrita por Stephanie Garber.",
+      "texto": "Puck publica una edición especial ilustrada en tapa dura de 336 páginas. El título incluye edición especial ilustrada y la referencia #Fantasy.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar la edición especial ilustrada como objeto físico de colección o regalo. Kindle facilita llevar la novela en un dispositivo compatible y ajustar el tamaño de letra, sin cargar con el volumen impreso de 336 páginas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "A una traición de perdernos (SIREN FANTASY) ofrece otro título de fantasía cuyo planteamiento titular relaciona los vínculos personales con la traición. La diferencia es que la novela de Stephanie Garber cierra una trilogía y sitúa su conflicto amoroso dentro de un matrimonio condicionado por secretos.",
+      "modulo": "que_formato_elegir",
+      "texto": "336 páginas ilustradas se aprecian en tapa dura como ejemplar para guardar. Kindle permite seguir a Stephanie Garber en pantalla sin el peso del libro.",
       "evidencias": [
         "autores",
-        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La alquimia de los secretos comparte autora, Stephanie Garber, y arranca en una clase de Folclore. La maldición del amor verdadero -edición especial ilustrada (#Fantasy) cierra en cambio una trilogía ya empezada.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387864293"
+        "isbn-9791388001390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "183d37dd4c48a325",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

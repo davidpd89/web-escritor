@@ -1,44 +1,47 @@
 {
   "id": "isbn-9788498163865",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca crónicas viajeras sobre España escritas por Pedro Antonio de Alarcón y disfruta de la observación costumbrista incluida en Viajes Por España. No encaja con quien quiera guía práctica actual de destinos, porque el libro está catalogado en viajes y no como manual de uso turístico.",
+      "texto": "Viajes Por España nombra España como territorio y lleva la firma de Pedro Antonio de Alarcón. Linkgua Ediciones lo publicó el 2005-01-01 en castellano, con 188 páginas de recorrido por ese territorio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Viajes Por España de Pedro Antonio de Alarcón suma 188 páginas, un tamaño que aguanta bien la lectura reposada en casa y en mochila. En Kindle, esa misma edición de Linkgua Ediciones en castellano va completa en el móvil y facilita buscar un pasaje durante el viaje.",
+      "texto": "188 páginas en tapa blanda componen la opción impresa de Linkgua Ediciones, con ISBN 9788498163865. Kindle es la otra vía para Viajes Por España, publicado en castellano el 2005-01-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "isbn13",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a La Alpujarra: 10 (Viajes), de Pedro Antonio de Alarcón, por autoría de Pedro Antonio de Alarcón y por mirada viajera sobre territorio español. Se diferencia de 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA), de Xavier Carmaniu Mainadé, que es listado contemporáneo de planes y no relato del autor.",
+      "texto": "La Alpujarra: 10 (Viajes) comparte autor, Pedro Antonio de Alarcón, y acota el territorio a La Alpujarra en el título. Cartas desde Estambul: 3 (Meridianos), de Lady Mary Wortley Montagu, se presenta como cartas desde Estambul.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores"
       ],
       "enlaces": [
         "isbn-9788498163889",
-        "isbn-9791388015724"
+        "isbn-9791399142549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67d2a73d0f379018",
+  "fuente_hash": "0f45ff3896241f00",
   "origen": "meta-web"
 }

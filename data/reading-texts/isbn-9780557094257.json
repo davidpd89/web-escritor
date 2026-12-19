@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Tres Perlas Caribeñas, de Cecilia Calderon, y quiere poesía breve en castellano. No encaja con quien espera novela larga o guía de viajes, porque son 54 páginas encuadradas en poesía.",
+      "texto": "Tres Perlas Caribeñas es poesía de Cecilia Calderon organizada en torno a la imagen de tres perlas caribeñas. Sus 54 páginas lo convierten en un poemario breve, de lectura concentrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 54 páginas en formato tapa blanda. Ese volumen tan ligero cabe en bolsillo y se lee en ratos cortos, sin necesidad de atril ni de edición rígida.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte género con 100 poemas para matar el tiempo, de Manuel Vivanco, ambos encuadrados en poesía, con autoría distinta. Frente a (B)andadas, de David Rejas Plazas, también en poesía, Tres Perlas Caribeñas mantiene la firma de Cecilia Calderon y su referencia caribeña del título, con 54 páginas.",
-      "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Lulu Press publicó en castellano el 22 de agosto de 2009 la edición en tapa blanda, con 54 páginas. Tres Perlas Caribeñas, de Cecilia Calderon, no suma Kindle ni audiolibro a ese único impreso.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del amor y las lejanías pone amor y lejanías en el título, frente a las perlas caribeñas de Tres Perlas Caribeñas. El Poeta y Su Luna introduce al poeta y la luna como motivos nominales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9781304328601",
+        "isbn-9781329436107"
       ]
     }
   ],

@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de novela histórica dispuestos a una lectura larga, de 512 páginas, de Mayte Uceda. Quien busque una novela breve o ambientada solo en el presente encontrará otra extensión y otro marco.",
+      "texto": "Mayte Uceda firma esta novela histórica de Editorial Planeta en Autores Españoles e Iberoamericanos. Sus 512 páginas la sitúan entre lecturas adultas extensas de narrativa histórica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege un volumen de 512 páginas y funciona bien para regalar o conservar. El Kindle aligera el peso y permite llevarlo en el móvil en trayectos largos.",
+      "texto": "Editorial Planeta la publica en tapa dura con 512 páginas y también en Kindle. No figuran tapa blanda ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los amores paralelos (Novela), también de Mayte Uceda, comparte autoría y se sitúa en Oviedo según su presentación. 1898-El padre ausente, de Alfonso De Sas, anuncia un año concreto en el título con otra firma.",
+      "texto": "Los amores paralelos (Novela), de Mayte Uceda, presenta a Estefanía y Selina en Oviedo. El maestro de azúcar (Autores Españoles e Iberoamericanos) comparte autora y colección editorial, con 512 páginas en tapa dura.",
       "evidencias": [
+        "titulo",
         "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408331858",
-        "isbn-9791387643850"
+        "isbn-9788408331858"
       ]
     }
   ],

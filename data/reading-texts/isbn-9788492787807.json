@@ -1,44 +1,52 @@
 {
   "id": "isbn-9788492787807",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a quien busca un cruce entre reflexión económica y espiritualidad a partir de Francisco y Clara. Quienes esperen un manual técnico de finanzas o una novela no encontrarán aquí ese enfoque. Joaquín Arriola Palomares firma esta entrega identificada como el número 29.",
+      "texto": "Joaquín Arriola Palomares propone en Cambiar la vida, transformar el mundo la economía de Francisco y Clara. Se dirige en su planteamiento a quien une economía con verdad, libertad y justicia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Joaquín Arriola Palomares plantea la economía de Francisco y Clara como propuesta de verdad, libertad y justicia, uniendo cambiar la vida y transformar el mundo. En solo 50 páginas, el enfoque es de propuesta breve, no de tratado económico extenso.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición grapada de 50 páginas resulta compacta para una lectura directa, anotación rápida o reparto en grupos. Como el catálogo solo recoge tapa blanda, no cubre necesidades de encuadernación dura ni lectura digital o sonora.",
+      "texto": "50 páginas en grapado, registrado en formatos disponibles como tapa blanda, publica Ediciones Hoac para Cambiar la vida, transformar el mundo, de Joaquín Arriola Palomares. La fecha es 2026-11-30 y no consta Kindle ni audiolibro.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Negocios Para La Gloria de Dios: Enseñanzas bíblicas acerca de la ética en los negocios, de Wayne A. Grudem, comparte el cruce entre economía y ética religiosa, aunque parte de las referencias de Francisco y Clara. Con Firmeza En Tiempos Turbulentos. El Arte De Dirigirse a sí mismo y dirigir A Los demás: 0 (Caminos), de Bodo Janssen, Anselm Grün, coincide en el interés por la orientación vital, pero con otro enfoque autoral.",
+      "texto": "El Negocios Para La Gloria de Dios: Enseñanzas bíblicas acerca de la ética en los negocios plantea la ética empresarial desde enseñanzas bíblicas. Joaquín Arriola Palomares parte de Francisco y Clara para hablar de verdad, libertad y justicia.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9780829758573",
-        "isbn-9788433030702"
+        "isbn-9780829758573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "655ee33067959f5d",
-  "origen": "gemini-web"
+  "fuente_hash": "0a09269fb53e1568",
+  "origen": "meta-web"
 }

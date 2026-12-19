@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio de Arturo del Burgo y una novela de 416 páginas para seguir una intriga en castellano. Quien no lee misterio quedará fuera de lo que propone No mientas (KING).",
+      "texto": "Arturo del Burgo firma No mientas (KING), un misterio de 416 páginas para leer con tiempo. Encaja con quien siga novelas de tensión y acepte una extensión media-larga antes del desenlace. Quien prefiera romance, relatos breves o una lectura muy corta no encontrará aquí ese planteamiento.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 416 páginas que resultan manejables para leer en casa o fuera de ella. Esa edición de Newton Compton Editores es la opción para quien quiere el libro en papel.",
+      "texto": "No mientas (KING), de Arturo del Burgo, suma 416 páginas de misterio en tapa blanda de Newton Compton Editores. Ese único formato pide ratos largos en casa, con la ventaja de marcar capítulos y retroceder a una escena para revisar pistas. No hay Kindle ni audiolibro para avanzar en trayectos o escuchar mientras se hace otra cosa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "categorias",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Malditos, de Arturo del Burgo, comparte autoría con No mientas (KING). Quien ya leyó aquel título encuentra aquí otra novela del mismo autor, con otro nombre y otro caso por delante.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467081428"
       ]
     }
   ],

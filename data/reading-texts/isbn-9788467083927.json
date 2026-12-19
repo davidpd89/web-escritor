@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cuentos de terror de Edgar Allan Poe que quieran una recopilación amplia, de 384 páginas. Quien busque una lectura muy breve o una novela única encontrará una extensión y una estructura distintas.",
+      "texto": "384 páginas de cuentos de Edgar Allan Poe forman una colección amplia para leer relatos de terror por separado. Cuentos de terror no se presenta como una novela ni como un único caso continuado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
+        "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos de terror, de Edgar Allan Poe, está disponible solo en tapa blanda en la edición de Austral Editorial. Son 384 páginas en castellano, una recopilación amplia que en papel se puede leer por cuentos y marcar con separadores. No figura una edición digital para reducir el volumen en viajes largos.",
+      "texto": "Cuentos de terror, de Edgar Allan Poe, consta únicamente en tapa blanda con Austral Editorial y suma 384 páginas en castellano. Al no figurar Kindle ni audiolibro, la decisión se reduce a aceptar ese volumen impreso, fechado el 2026-10-07, o buscar otra recopilación del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a La máscara de la muerte roja y otros cuentos góticos en la autoría de Edgar Allan Poe y en los cuentos de terror. Se diferencia de La máscara de la muerte roja y otros relatos, que incorpora ilustraciones de Ismael Pinteño Visuara.",
+      "texto": "Narraciones extraordinarias ofrece otra recopilación de Edgar Allan Poe con un título menos centrado en el terror. La máscara de la muerte roja y otros cuentos góticos destaca un relato concreto en su título, frente al planteamiento general de Cuentos de terror.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788414073575",
         "isbn-9788491057659",
-        "isbn-9788445023273"
+        "isbn-9788441444805",
+        "isbn-9788414073575"
       ]
     }
   ],

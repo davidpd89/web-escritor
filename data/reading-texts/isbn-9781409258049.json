@@ -1,44 +1,44 @@
 {
   "id": "isbn-9781409258049",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Manuales y formación sobre el automóvil y quiere una introducción de 62 páginas. No encaja con quien busque una novela o un ensayo general, porque Sistemas de dirección en el automóvil, de Isaac Paz Cabado, está incluido por la editorial en ciencia.",
+      "texto": "Isaac Paz Cabado se ocupa de los sistemas de dirección en el automóvil en un manual catalogado en Manuales y formación. Sus 62 páginas acotan el tema a ese sistema, sin abarcar el automóvil completo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 62 páginas en tapa blanda de Lulu Press. Ese formato permite consultar esquemas en papel y llevarlo al taller, sin versión Kindle ni audiolibro.",
+      "texto": "Sistemas de dirección en el automóvil suma 62 páginas en tapa blanda de Lulu Press, publicado el 17 de enero de 2009. Isaac Paz Cabado se presenta en castellano en esa única edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte carácter de manual con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, ambos se presentan como material de formación técnica. Se diferencia de (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, que trata habilidades y transformación digital en empresa, mientras Sistemas de dirección en el automóvil trata sistemas de dirección en el automóvil.",
+      "texto": "Aerodinámica para Pilotos, de Osvaldo Verdugo Casanova, se dirige por su título a pilotos y a la aerodinámica. Sistemas de dirección en el automóvil, de Isaac Paz Cabado, se queda en la dirección del automóvil.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9780557459766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ad205ae472a58cc",
+  "fuente_hash": "c4e67061e20ddf15",
   "origen": "meta-web"
 }

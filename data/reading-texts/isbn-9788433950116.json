@@ -1,28 +1,30 @@
 {
   "id": "isbn-9788433950116",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía en castellano que prefieren dedicar tiempo a la lectura pausada de textos poéticos. Sus 72 páginas permiten alternar sesiones breves con relecturas, mientras que su género encaja menos con quienes buscan una novela de argumento continuado.",
+      "texto": "Laura Chivite publica poesía en 72 páginas, un formato breve para leer poemas sin compromiso de novela. Quien espere trama continuada o ensayo argumentativo encontrará otro tipo de lectura.",
       "evidencias": [
+        "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 72 páginas que facilita volver a pasajes concretos y realizar anotaciones durante la lectura poética. Kindle permite llevar el libro en un dispositivo compatible y consultar el texto en distintos momentos del día sin transportar el ejemplar impreso.",
+      "texto": "72 páginas de poesía de Laura Chivite se leen de forma fragmentaria, y ahí Kindle permite abrir Superé a los soldados en el móvil durante una espera breve sin llevar el ejemplar encima. La tapa blanda resulta mejor para abrir al azar, doblar una esquina, anotar al margen y volver a un poema concreto con las manos. Para regalo o estantería, el papel deja constancia física de un libro tan breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "autores",
+        "titulo",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df1b97d5e76e512e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4147404b21aeff4b",
+  "origen": "meta-web"
 }

@@ -1,18 +1,10 @@
 {
   "id": "isbn-9791388137754",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en empresas emergentes, inversión y escándalos corporativos, en especial el caso de Theranos y Elizabeth Holmes. No encaja con quien busque una novela ni un manual práctico para crear una empresa, porque reconstruye hechos reales y sus consecuencias para pacientes e inversores.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una investigación periodística sobre Theranos: una promesa de análisis con una gota de sangre, resultados erróneos y presión sobre quienes dudaban. John Carreyrou parte de su trabajo en el Wall Street Journal y lo amplía con entrevistas a más de 150 personas vinculadas a la empresa.",
+      "texto": "El fraude empresarial de Theranos interesa a lectores de periodismo de investigación que buscan comprender cómo se sostiene una innovación tecnológica fraudulenta. John Carreyrou reconstruye el caso mediante entrevistas con más de 150 personas, entre ellas antiguos trabajadores de la compañía.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -20,19 +12,24 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Reservoir Books, en tapa blanda y en castellano, tiene 416 páginas y fecha de publicación del 2026-12-10. Se distingue por un nuevo epílogo que actualiza la historia hasta el juicio, la condena y la posterior entrada en la cárcel.",
+      "texto": "El nuevo epílogo distingue esta publicación de Reservoir Books de las versiones anteriores. Amplía la investigación original con el desenlace judicial de Elizabeth Holmes, su condena y su posterior encarcelamiento.",
       "evidencias": [
         "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La financiación de Theranos permite examinar cómo una empresa alcanzó una valoración superior a los 9.000 millones de dólares pese a los fallos de su tecnología. La investigación relaciona las presiones contra empleados y periodistas con las consecuencias médicas de unos análisis clínicos incorrectos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 416 páginas se leen y se prestan como un libro físico convencional, cómodo para consultar el epílogo y volver a pasajes concretos. En Kindle, el mismo texto se lleva en el móvil o en un lector electrónico sin cargar con el volumen impreso.",
+      "texto": "Reservoir Books publica en tapa blanda una versión de 416 páginas que amplía la investigación periodística sobre Theranos con un epílogo dedicado al desenlace judicial de Elizabeth Holmes. También existe una versión Kindle. Al escoger entre ambos formatos, resulta relevante comprobar que la versión digital incorpora igualmente esa actualización sobre la condena y el encarcelamiento.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -40,20 +37,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con DISEÑO, INNOVACIÓN Y EMPRESA: La arquitectura del éxito empresarial, también centrado en el mundo de la empresa, aunque aquel se orienta al éxito empresarial y este reconstruye el caso Theranos. Frente a Antes de Invertir en Marketing Digital… ¡Haz esto!, de César Araico, Mala sangre: Secretos y mentiras en una startup de Silicon Valley no ofrece instrucciones de marketing, sino una investigación sobre secretos y mentiras en una startup.",
+      "texto": "DISEÑO, INNOVACIÓN Y EMPRESA: La arquitectura del éxito empresarial comparte el interés por la relación entre innovación y actividad económica. John Carreyrou examina esa relación desde un caso de fracaso tecnológico y fraude corporativo, mientras que el otro título centra su atención en el éxito empresarial.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370467999",
         "isbn-9788419555571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1745948c85047d87",
-  "origen": "meta-web"
+  "fuente_hash": "e6d7ac78c56045be",
+  "origen": "chatgpt-web"
 }

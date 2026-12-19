@@ -1,45 +1,32 @@
 {
   "id": "isbn-9788414066010",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los bichos, tema que da título a Los bichos (Ideaka) de Delphine Huguet. No encaja con quien busca ficción narrativa, porque es un libro infantil temático de 75 páginas.",
+      "texto": "Los bichos, de Delphine Huguet, trata un asunto del entorno natural desde una publicación clasificada como infantil. Sus 75 páginas encajan con el interés por los pequeños animales, mientras que quien busque una guía científica especializada encontrará aquí una orientación editorial distinta.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los bichos (Ideaka), de Delphine Huguet, se ofrece en tapa dura de Ideaka Edelvives, con 75 páginas. Esa cubierta rígida protege mejor las esquinas si un lector infantil lo abre a diario para consultar los bichos, lo lleva en la mochila o lo deja en una estantería baja. También se mantiene mejor como regalo que una edición flexible, porque la tapa no se dobla al guardarlo entre otros libros.",
+      "texto": "Con 75 páginas y cubierta de tapa dura, Los bichos ofrece una edición física en castellano de Ideaka Edelvives. La encuadernación rígida permite conservar el volumen para consultas repetidas y prescinde de pantallas durante la lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se acerca a 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta, por el planteamiento infantil de curiosidades para consultar. Se aleja de 100 juegos divertidos- princesas y unicornios, de BALLON, porque Los bichos (Ideaka) se centra en los bichos y no en juegos de princesas y unicornios.",
-      "evidencias": [
+        "formatos_disponibles",
         "titulo",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370342135",
-        "isbn-9789403239484",
-        "isbn-9789403239460"
+        "idioma",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27bd253ae79f5135",
-  "origen": "meta-web"
+  "fuente_hash": "b0157a260383ded3",
+  "origen": "copilot-web"
 }

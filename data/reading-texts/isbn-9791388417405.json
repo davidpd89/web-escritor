@@ -4,33 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfrute resolviendo enigmas por eliminación en un ambiente navideño con un asesinato. No encaja con quien busque una novela al uso, porque el avance depende de descartar sospechosos con doce pistas.",
+      "texto": "Los aficionados a resolver enigmas mediante pistas y descartes encontrarán un asesinato navideño con más de 40.000 posibles culpables. Las doce pistas obligan a identificar al responsable entre numerosos sospechosos disfrazados de Papá Noel. No encaja con quien busca una novela de misterio centrada en la narración, ya que su propuesta consiste en participar activamente en la investigación.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone encontrar a un asesino vestido de Papá Noel entre más de 40.000 nombres. Las pistas permiten eliminar inocentes hasta desenmascarar al culpable en plena celebración navideña.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar pistas y nombres durante el juego. Sus 192 páginas permiten llevarlo encima y retomarlo por sesiones cortas.",
+      "texto": "Sus 192 páginas se presentan en tapa blanda, un formato físico que permite consultar las pistas y volver sobre los sospechosos durante la resolución del asesinato. La edición de Montena reúne en un volumen el juego de eliminación ambientado en Navidad. Es una opción para quien prefiera trabajar los enigmas sobre papel y revisar las pistas mientras descarta posibles culpables.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Detectograms: El loro que sabía demasiado: Más de 45 enigmas para resolver el misterio (Varios), de Tim Collins, por la autoría y los enigmas. Se diferencia porque aquí el caso se centra en un asesinato navideño y en descartar sospechosos.",
+      "texto": "Detectograms: El loro que sabía demasiado: Más de 45 enigmas para resolver el misterio (Varios) comparte con este libro la autoría de Tim Collins y la resolución de enigmas. La diferencia está en la estructura anunciada: aquel reúne más de 45 enigmas, mientras que Querido Papá Noel: quiero un asesinato: Libro de enigmas por eliminación. 40.000 sospechosos. Un crimen. ¿Serás capaz de encontrar al asesino de la Navidad? concentra la investigación en un crimen navideño con doce pistas y miles de sospechosos.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,5 +39,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "27cc36e7a1652006",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

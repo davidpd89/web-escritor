@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que disfrutan de álbumes breves y con quien busca un libro de 24 páginas para leer en voz alta. No Sé Dibujar, de Andrés Pi Andreu, se incluye en Infantil y juvenil y en narrativa contemporánea, novela juvenil, así que no encaja con quien espere un manual de técnicas de dibujo extenso.",
+      "texto": "No Sé Dibujar, de Andrés Pi Andreu, pertenece a la literatura infantil y juvenil y plantea desde su título una dificultad relacionada con el dibujo. Su extensión de 24 páginas y su publicación por Reycraft Books identifican una obra breve centrada en esa cuestión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No Sé Dibujar se edita en Tapa blanda y tiene 24 páginas, medida habitual para pasar páginas con niños y guardar en mochila escolar. Ese formato ligero facilita la lectura compartida y el transporte sin añadir peso.",
+      "texto": "No Sé Dibujar figura en tapa dura y tapa blanda, con una edición impresa de Reycraft Books de 24 páginas. La versión identificada corresponde a tapa blanda, está escrita en castellano y tiene fecha editorial del 2027-01-05.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Lo que sabe Alejandro (Nandibú), de Andrés Pi Andreu comparte autor y el sello de historia corta para público joven, aunque cada título plantea un protagonista y situación distintos. Frente a ¿Debemos comer carne? (Yo Opino), de Andrés Pi Andreu, No Sé Dibujar mantiene la autoría y la brevedad, pero se sitúa en narrativa y no en el formato de debate de Yo Opino.",
+      "texto": "¿Jugar en línea o al aire libre? (Yo Opino) comparte con No Sé Dibujar la autoría de Andrés Pi Andreu y el planteamiento de una cuestión cercana a las actividades infantiles. La primera presenta una elección entre el juego digital y el juego al aire libre; No Sé Dibujar sitúa el conflicto anunciado en la capacidad para dibujar, sin formularlo como una elección entre actividades.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788497438674",
-        "isbn-9781543333503"
+        "isbn-9781543333510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1725e6b824715772",
-  "origen": "meta-web"
+  "fuente_hash": "552f491d649345bd",
+  "origen": "copilot-web"
 }

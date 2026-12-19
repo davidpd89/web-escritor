@@ -1,39 +1,46 @@
 {
   "id": "isbn-9788497991858",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes que trabajan la disciplina positiva en el aula. Con 52 páginas, el libro de Varios autores se centra en ese contexto escolar y no en la vida familiar. Quien busque teoría general sin aplicación en clase encontrará poco que trasladar a su día a día.",
+      "texto": "Docentes es el colectivo nombrado en Disciplina positiva para docentes, de Varios autores y Ediciones Medici. Sus 52 páginas concentran esa disciplina positiva en el ámbito de la docencia, no en el familiar. Quien trabaja en el aula encuentra el enfoque dirigido a su papel docente, con fecha 2026-10-20.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita tenerlo a mano en el centro y consultarlo entre clases. Con 52 páginas, se lee en una sesión y se repasa por apartados. Es un formato práctico para llevarlo en la cartera sin que ocupe mucho.",
+      "texto": "Medici edita en castellano 52 páginas en tapa blanda, con fecha 2026-10-20. Disciplina positiva para docentes, de Varios autores, no consta en Kindle ni audiolibro. Es un volumen breve de 52 páginas centrado en docentes.",
       "evidencias": [
+        "edicion",
+        "idioma",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mindfulness en la actividad física y el deporte., de Varios autores, comparte el enfoque aplicado y la atención a la práctica. Disciplina positiva para docentes se dirige al aula y a la convivencia escolar, mientras el otro se centra en el cuerpo y el deporte. Quien trabaje con grupos en clase encontrará aquí el marco más cercano.",
+      "texto": "Disciplina positiva en la familia comparte el enfoque de disciplina positiva, pero lo traslada de los docentes a la familia. Empoderar a las personas en las organizaciones cambia el escenario a las organizaciones.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491446309"
+        "isbn-9788497991865",
+        "isbn-9788497991872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8aa44da0f56e36e6",
+  "fuente_hash": "dce5c1e6b53adb42",
   "origen": "meta-web"
 }

@@ -1,40 +1,43 @@
 {
   "id": "isbn-9788408210092",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien organiza un viaje largo por Perú y necesita una guía de país completa. No es una lectura de sobremesa sobre un solo destino, porque consta de 584 páginas y la editorial la incluye en viajes.",
+      "texto": "Perú 7 (Guías de País Lonely Planet) está dedicada a Perú y pertenece a la colección Guías de País Lonely Planet. Carolyn McCarthy, Brendan Sainsbury, Alex Egerton, Mark Johanson, Phillip Tang y Luke Waterson firman esta guía de viajes. El título la identifica como la edición número 7.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 584 páginas ofrecen mapas y capítulos para planificar ruta y llevar en la mochila. En Kindle el mismo contenido se consulta en el móvil y permite buscar nombres de localidades y parques sin pasar páginas.",
+      "texto": "Perú 7 (Guías de País Lonely Planet) figura en tapa blanda y Kindle. La edición impresa de Editorial Planeta tiene 584 páginas en castellano y se publicó en octubre de 2019. Kindle ofrece la alternativa electrónica de esta guía dedicada a Perú.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Argentina y Uruguay 7 (Guías de País Lonely Planet) comparte colección Guías de País Lonely Planet y autores como Carolyn McCarthy, aunque cambia de país y de extensión. Frente a Colombia 5 (Guías de País Lonely Planet), ambos son guías de país sudamericano de Lonely Planet, pero Perú 7 (Guías de País Lonely Planet) cubre territorio andino con 584 páginas.",
+      "texto": "Lo mejor de Perú 4 (Guías Lo mejor de País Lonely Planet) comparte destino con Perú 7 (Guías de País Lonely Planet) y cuenta también con Brendan Sainsbury, Alex Egerton, Carolyn McCarthy, Phillip Tang y Luke Waterson. La diferencia está en el enfoque editorial: Lo mejor de Perú 4 pertenece a la colección Guías Lo mejor de País Lonely Planet, mientras que Perú 7 forma parte de las Guías de País Lonely Planet.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408193678",
-        "isbn-9788408264729"
+        "isbn-9788408214472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7b43abb8d6148e8",
-  "origen": "meta-web"
+  "fuente_hash": "d7c55768af43d1f9",
+  "origen": "copilot-web"
 }

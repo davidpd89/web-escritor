@@ -1,42 +1,45 @@
 {
   "id": "isbn-9789509509511",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una libreta anotador con motivo tehuelche, en 108 páginas para escribir a mano. No encaja con quien quiera leer un texto sobre arte y diseño en vez de usarla.",
+      "texto": "Tehuelche. Aónikenk: Libreta. Anotador (MISCELANEAS) se presenta como libreta y anotador, no como relato. La Marca Editora lo incluye en arte y diseño, con Varios autores como autoría registrada.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, de La Marca Editora, la libreta anotador de 108 páginas se apoya mejor para escribir fuera de una mesa, en el regazo o de pie. La cubierta rígida también protege las hojas en la mochila y mantiene la forma si se usa a diario para notas sueltas. Es el formato disponible, sin tapa blanda más flexible ni versión digital para anotar en pantalla.",
+      "texto": "108 páginas en Tapa dura forman Tehuelche. Aónikenk: Libreta. Anotador (MISCELANEAS), publicado por La Marca Editora. Es el único formato registrado: no constan Kindle, Tapa blanda ni audiolibro para esta libreta anotador. La edición se consigna como Tapa dura · La Marca Editora, en castellano. Lleva ISBN 9789509509511 y fecha editorial 2026-09-28.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "editorial",
         "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con All Black Cuaderno (LIBRETAS ARTÖSTICAS) por ser también un cuaderno para usar. Se diferencia de Mi diario de lecturas: Un rincón para rememorar tus historias favoritas, orientado a registrar lecturas.",
+      "texto": "All Black Cuaderno (LIBRETAS ARTÖSTICAS) comparte la condición de cuaderno con Tehuelche. Aónikenk: Libreta. Anotador (MISCELANEAS). La diferencia visible está en el nombre Tehuelche. Aónikenk frente a All Black en el título afín.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789879871119",
-        "isbn-9788402431530"
+        "isbn-9789879871119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a75e82118c4a5246",
+  "fuente_hash": "3a7166e4c2a8d4a7",
   "origen": "meta-web"
 }

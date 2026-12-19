@@ -4,48 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al cómic de terror interesados en recopilaciones de publicaciones y personajes recurrentes. Su temática apocalíptica lo distancia de las preferencias de quienes buscan historietas costumbristas o desean evitar contenidos inquietantes.",
+      "texto": "El título lo identifica como el n.º 21/27 de Eerie nº 21/27, un tomo de 264 páginas de terror y cómic centrado en personajes como Torre, Darklon y Hunter. Encaja con seguidores de archivo que buscan la celebración del número 100 de la cabecera.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Eerie nº 21/27 reúne material de terror en formato de cómic y forma parte de una colección de archivos. El volumen recupera personajes como Torre, Darklon y Hunter e incorpora contenido conmemorativo relacionado con la publicación del número 100.",
+      "texto": "Historias de terror vinculadas al Apocalipsis articulan este tomo de archivo publicado por Planeta Cómic. Reúne episodios con personajes como Torre, Darklon y Hunter, incluida la entrega vinculada al número 100 de Eerie, en 264 páginas.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece 264 páginas en cartoné sin sobrecubierta, con cubiertas rígidas que protegen el volumen durante su almacenamiento. Kindle permite acceder a la recopilación sin ocupar espacio físico, aunque el tamaño de la pantalla condiciona la visualización de las viñetas.",
+      "texto": "Tapa dura sin s/cub. (cartoné) y Kindle son las dos opciones disponibles para Eerie nº 21/27, con ISBN 9788411406529 en castellano. El tomo impreso de Planeta Cómic reúne 264 páginas con fecha del 2027-01-27, adecuado si buscas el volumen recopilatorio con encuadernación cartoné. Kindle ofrece la alternativa digital de la misma entrega de terror y cómic sin pasar por el lomo impreso.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "edicion",
-        "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 11/29 comparte con este volumen el formato de recopilación de historietas de terror. Creepy nº 23/29 (Terror) pertenece igualmente a una colección numerada, pero ambos títulos forman parte de una serie distinta de la que reúne las apariciones de Torre, Darklon y Hunter.",
+      "texto": "Eerie nº 20/27 (Terror), de Varios autores comparte la numeración correlativa y el tono de terror de archivo, pero precede al tomo que recoge la celebración del número 100. También se relaciona con Eerie nº 17/27 (Terror), de Varios autores por el mismo formato antológico de la serie.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411406130",
-        "isbn-9788411406253"
+        "isbn-9791387921873",
+        "isbn-9788411406512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f10bd1f0964bab46",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

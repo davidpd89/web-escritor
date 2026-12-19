@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura breve, de 124 páginas, con fantasía y humor en torno a Toni Palazzo, de Paco Hernández. No encaja con quien espera unas memorias reales o una novela larga y seria.",
+      "texto": "Las memorias de Toni Palazzo, de Paco Hernández, se sitúa entre el humor y la fantasía. El título plantea unas memorias atribuidas a Toni Palazzo, aunque su clasificación literaria la vincula con esos dos géneros. Es un volumen breve de 124 páginas publicado por Lulu Press.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lleva bien por sus 124 páginas y se presta o regala como objeto. En Kindle se lee en el móvil o en un lector sin ocupar espacio.",
+      "texto": "Las memorias de Toni Palazzo cuenta con dos formatos: tapa blanda y Kindle. La edición impresa de Lulu Press tiene 124 páginas y está publicada en castellano desde el 27 de marzo de 2008. Kindle constituye la alternativa digital al volumen de tapa blanda de Paco Hernández.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Adversaria del villano, de Hannah Nicole Maehrer, por el aire fantástico que sugiere ese título. Se diferencia en autoría y planteamiento: este libro es de Paco Hernández y se titula Las memorias de Toni Palazzo.",
+      "texto": "Morder El Bordillo: 13 (Midian), de Alfredo Álamo Marzo, aparece entre las lecturas relacionadas con Las memorias de Toni Palazzo. La comparación debe distinguir sus planteamientos identificables: Paco Hernández presenta unas memorias atribuidas a Toni Palazzo, mientras que el título de Alfredo Álamo Marzo pertenece a Midian y lleva el número 13.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388108327"
+        "isbn-9788412261325"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b92bc5efccb533bb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

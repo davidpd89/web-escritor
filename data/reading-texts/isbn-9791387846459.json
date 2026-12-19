@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la literatura biográfica y memorialística de Benjamín Prado. Su propuesta se ajusta menos a quienes buscan una obra de ficción o un poemario del mismo autor.",
+      "texto": "Benjamín Prado se pregunta Qué estoy haciendo aquí (Hispánica) en un libro de biografías y memorias. Quien busque una novela de sus casos o poesía encontrará aquí un registro personal.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Alfaguara contiene 352 páginas en castellano. Su encuadernación flexible permite compaginar la lectura en casa con los desplazamientos y facilita las anotaciones directamente sobre el papel.",
+      "texto": "Alfaguara publica Qué estoy haciendo aquí (Hispánica), de Benjamín Prado, en tapa blanda con 352 páginas. Es un volumen amplio para lectura seguida en casa, todavía manejable para llevarlo en una bolsa grande. Como es la única presentación disponible, quien lo quiera regalar o conservar tendrá que optar por esa edición flexible.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Plata en los ojos: Una historia de la Generación del 27 comparte autor, Benjamín Prado, pero se centra en una generación nombrada en el subtítulo. Los dos reyes (Los casos de Juan Urbano 6) (Hispánica) anuncia un caso con personaje propio, frente al tono de memorias de Qué estoy haciendo aquí (Hispánica).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467084160",
+        "isbn-9788420456294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69859948428f4bad",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

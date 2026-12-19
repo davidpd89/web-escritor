@@ -4,27 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la mitología de Grecia y en consultar un atlas extenso de Pedro Olalla. Sus 680 páginas lo alejan de quien busca una introducción breve o una novela.",
+      "texto": "Pedro Olalla firma Atlas mitológico de Grecia: 4, con 680 páginas entre historia y guías y referencia. Quien busque una novela breve o una lectura infantil no encontrará aquí ese uso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, un formato pensado para conservar y consultar en casa un volumen de 680 páginas. Para llevarlo a diario o leer en el móvil no hay otra opción en esta ficha.",
+      "texto": "Atlas mitológico de Grecia: 4 viene en tapa dura, adecuada para consultar y conservar un volumen de 680 páginas. No hay tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual), de DK, por el interés en Grecia y su historia. Se diferencia de Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA), de Blanca Azcárate Luxán, M.ª Victoria Azcárate Luxán, José Sánchez Sánchez, porque el de Pedro Olalla se centra en la mitología griega.",
+      "texto": "Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual) comparte el interés por Grecia con Atlas mitológico de Grecia: 4. Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA) amplía el marco a lo histórico y geográfico, sin limitarse a lo mitológico.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3d27e23a416e2cb",
+  "fuente_hash": "226c962b4d6788c9",
   "origen": "meta-web"
 }

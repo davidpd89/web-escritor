@@ -1,32 +1,42 @@
 {
   "id": "isbn-9781304158277",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Juan Bautista Pérez y busca Teologia predictiva, texto encuadrado en religión y espiritualidad. No encaja con quien quiera lectura ligera de ficción o novela breve.",
+      "texto": "Juan Bautista Pérez desarrolla aquí una teología predictiva en 483 páginas. Lulu.com lo clasifica en religión y espiritualidad, en castellano, con fecha de 2013. Teologia predictiva lleva el isbn 9781304158277.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "483 páginas forman el volumen en tapa blanda de Lulu.com, fechado en 2013-06-22. Teologia predictiva no figura en tapa dura, Kindle ni audiolibro. Su isbn es 9781304158277 y la edición es en castellano. Juan Bautista Pérez firma este único formato de religión y espiritualidad.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma",
         "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda en los formatos disponibles. La edición en castellano en tapa blanda da margen para anotaciones y estudio continuado.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Mismo autor que El Libro de los Salmos y las Profecias de los Tiempos del Fin. Teologia predictiva expone la teología predictiva, mientras El Libro de los Salmos y las Profecias de los Tiempos del Fin se centra en salmos y profecías.",
+      "texto": "El Libro de los Salmos y las Profecias de los Tiempos del Fin es del mismo Juan Bautista Pérez. Teologia predictiva concentra su propuesta en el adjetivo predictiva, sin mencionar los Salmos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781300834984"
@@ -35,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e80834fa917c1ed",
+  "fuente_hash": "19246745e9279f3a",
   "origen": "meta-web"
 }

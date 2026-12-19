@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la fantasía vinculada a la narrativa contemporánea. Resulta menos afín a quienes prefieren una ficción estrictamente realista o buscan lecturas ajenas a los elementos fantásticos.",
+      "texto": "Encaja con lectores adultos de fantasía y narrativa contemporánea que siguen a Matt Haig. No encaja con quien busque realismo sin elemento fantástico, y la novela tiene 336 páginas.",
       "evidencias": [
-        "categorias"
+        "categorias",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 336 páginas para conservar en la biblioteca personal o regalar. Kindle permite llevar la obra en un dispositivo electrónico sin ocupar espacio físico. El audiolibro facilita continuar la lectura durante desplazamientos o actividades cotidianas.",
+      "texto": "En tapa dura, sus 336 páginas aguantan mejor la relectura y el regalo. En Kindle se lleva entero en el móvil y en Audiolibro se puede escuchar sin leer en pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con La vida imposible (Novela contemporánea), de Matt Haig, por compartir autoría. También se acerca a La Biblioteca de la Medianoche: La novela gráfica, de Matt Haig, aunque ese título se presenta como novela gráfica y El Tren de la Medianoche como novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387596521",
+        "isbn-9791387739324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "230d5605f996ac5a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c9c74c489e6e449b",
+  "origen": "meta-web"
 }

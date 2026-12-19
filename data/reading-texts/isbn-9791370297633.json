@@ -1,47 +1,48 @@
 {
   "id": "isbn-9791370297633",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en las relaciones entre salud mental, psiquiatría y experiencia religiosa. Su planteamiento se distancia de las lecturas exclusivamente devocionales al introducir cuestiones relacionadas con la interpretación psiquiátrica de las creencias.",
+      "texto": "Quien trabaja acompañando a fieles con problemas de salud mental encuentra aquí la tercera entrega de Mädy Fuerbringer Bermeo y J. A. Pedro Sánchez Priego. El título lo identifica como el n.º III, así que conviene situarlo tras los volúmenes anteriores de psiquiatría pastoral.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una aproximación a la psiquiatría desde su relación con el ámbito pastoral. El planteamiento introductorio recurre a Thomas Istvan Szasz, conocido por cuestionar las bases éticas y científicas de la disciplina, para situar el debate entre experiencia religiosa e interpretación clínica.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Szasz sirve de punto de partida para cuestionar bases morales y científicas atribuidas a la psiquiatría. El desarrollo posterior cruza atención psicológica y labor pastoral cuando el malestar afecta a personas creyentes.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 386 páginas y facilita el subrayado durante una lectura de estudio. La edición Kindle permite consultar términos mediante el buscador del lector electrónico y ajustar el tamaño de letra durante sesiones prolongadas.",
+      "texto": "Letrame lo publica en tapa blanda con 386 páginas. También consta en Kindle, sin audiolibro entre los formatos disponibles para esta entrega.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) comparte el interés por las relaciones entre la vida psíquica y la religión. La diferencia reside en la perspectiva disciplinar: aquel título parte del psicoanálisis, mientras que este volumen se sitúa en el terreno de la psiquiatría pastoral.",
+      "texto": "Aproximación a la psiquiatría pastoral II: ¿Involución moral? comparte autores y el cruce entre psiquiatría general y práctica pastoral. Este volumen III se sitúa después en la serie, mientras Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) desplaza el eje hacia psicoanálisis y fe con Julia Kristeva.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791370126926",
         "isbn-9788425454462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "067c7cf6eeb49113",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ae56c30903314ce6",
+  "origen": "meta-web"
 }

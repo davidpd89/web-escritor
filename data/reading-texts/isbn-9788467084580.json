@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque una novela de personajes sobre estar solo por elección, estar solo sin quererlo y necesitar compañía. No encaja con quien prefiera una trama coral extensa, porque Mesa para uno, de Rafa Russo, sigue sobre todo a Iñaki en 208 páginas.",
+      "texto": "Iñaki acompaña a otras personas durante el final de sus vidas, mientras mantiene una existencia marcada por el aislamiento. Mesa para uno, de Rafa Russo, se centra en la soledad elegida, la soledad involuntaria y la necesidad de compañía, con un conflicto emocional propio de la narrativa adulta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mesa para uno, de Rafa Russo, propone una lectura de personajes sobre acompañar a otros en el tramo final de la vida. Iñaki lleva una existencia solitaria y hermética y, sin pretenderlo, aprende a volver a vivir.",
+      "texto": "La experiencia de acompañar a personas que van a morir transforma la relación de Iñaki con su propia vida. Rafa Russo articula Mesa para uno alrededor de esa contradicción: un hombre que permanece aislado encuentra en el contacto con la muerte una posibilidad de recuperar sus vínculos con los demás.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,29 +23,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas se prestan a una lectura seguida y a llevarlo en el bolso o la mochila. En Kindle, el mismo texto se lleva entero en el móvil y permite retomar la historia en cualquier momento.",
+      "texto": "Mesa para uno tiene 208 páginas en la edición de rústica con solapas publicada por Editorial Espasa. También figura en Kindle, de modo que la elección se plantea entre esa presentación impresa y la versión digital de la novela de Rafa Russo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Mesa para uno, de Rafa Russo, se centra en un solo protagonista masculino y en el acompañamiento ante la muerte. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, es una novela y no un relato de memoria, aunque ambas miran a la vida desde la madurez.",
+      "texto": "Cinco maneras de volver a casa, de Maiko Seo, comparte con Mesa para uno la atención a los vínculos que modifican una vida. La primera incorpora familias elegidas y relaciones no tradicionales desde un tono divertido e irreverente; Rafa Russo sitúa el conflicto de Iñaki en el acompañamiento al final de la vida y en la diferencia entre estar solo y sentirse solo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9791388220210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a7981496dfab1b5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

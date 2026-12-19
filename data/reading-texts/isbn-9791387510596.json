@@ -1,27 +1,31 @@
 {
   "id": "isbn-9791387510596",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes que preparan sus clases y quieren decidir qué deben aprender sus estudiantes y cómo ordenar los contenidos. No encaja con quien busque una obra de ficción o un libro de divulgación general sin aplicación en el aula.",
+      "texto": "La selección de contenidos educativos es el centro de ¿Qué quiero que aprendan mis estudiantes? Una visión didáctica de los contenidos, de Rafael Porlan. Sus 68 páginas se orientan a adultos interesados en la enseñanza, la planificación didáctica y la formación docente. No responde a la búsqueda de una novela ni de materiales de entretenimiento para estudiantes.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para un texto breve de 68 páginas que se puede releer antes de programar. Se lleva bien en la cartera y se consulta con rapidez entre clases.",
+      "texto": "Con 68 páginas y una edición en tapa blanda de Educación, ¿Qué quiero que aprendan mis estudiantes? Una visión didáctica de los contenidos ofrece una lectura física de extensión breve. El formato permite llevar el volumen a sesiones de formación o tenerlo a mano durante la preparación de contenidos docentes. Su tamaño en páginas también facilita volver a consultar cuestiones concretas.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ed8fb85c90a8780",
-  "origen": "meta-web"
+  "fuente_hash": "4fb478dc78eecc05",
+  "origen": "copilot-web"
 }

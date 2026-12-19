@@ -1,31 +1,42 @@
 {
   "id": "isbn-9791387639761",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el poder y la política que buscan un texto breve, de 184 páginas, de Jodi Dean. No encaja con quien busca ficción o una introducción infantil al tema, porque El horizonte comunista (Serie General Universitaria) pertenece a esa línea de pensamiento político.",
+      "texto": "Jodi Dean escribe sobre política y filosofía en 184 páginas, con el horizonte comunista como eje del título. Quien busque ficción o un manual práctico sin debate teórico no encontrará eso aquí.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Bellaterra Edicions en castellano. Con 184 páginas, se lleva en una bolsa y se lee en varias sesiones sin ser un volumen pesado. Al pertenecer a la Serie General Universitaria, el formato en papel facilita volver a pasajes concretos durante la lectura.",
+      "texto": "184 páginas de Jodi Dean en tapa blanda de Bellaterra Edicions se subrayan y se llevan bien a una clase o a un grupo de lectura. El volumen es fino para un libro de política y filosofía, así que no exige cargar un tomo pesado. Es el único formato disponible, sin lectura en pantalla para anotar en digital.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot, comparte el terreno del pensamiento político. Difieren en autoría y en el concepto que cada título pone en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425454059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f39be01989df661",
+  "fuente_hash": "c60318086081479b",
   "origen": "meta-web"
 }

@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo filosófico que quieren pensar los rituales y el presente en solo 128 páginas. Es una lectura breve para quien ya conoce a Byung-Chul Han o quiere probar su estilo sin un tratado largo. Quien busque historia narrativa, ficción o consejos prácticos no encaja con este planteamiento.",
+      "texto": "La desaparición de los rituales: Una topología del presente: 0 examina el lugar de los rituales en el mundo contemporáneo desde una perspectiva filosófica. Byung-Chul Han plantea esta cuestión como un ensayo sobre el presente. Sus 128 páginas delimitan la extensión de esta reflexión.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es cómodo para anotar, subrayar y prestar; en Kindle se lee en el móvil sin cargar el volumen y se lleva junto a otros títulos. Sus 128 páginas hacen breve cualquiera de las dos opciones y permiten terminarlo en pocas sesiones. La decisión es entre papel para marcar o pantalla para transportar.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con En el enjambre (fuera de colección), también de Byung-Chul Han y en un formato breve de ensayo. Se diferencia en la cuestión que pone en primer plano cada título: aquí la desaparición de los rituales y allí el enjambre como imagen. Quien dude puede elegir según le interese más el ritual o la vida en red que sugiere el otro título.",
+      "modulo": "que_formato_elegir",
+      "texto": "Herder Editorial publica La desaparición de los rituales: Una topología del presente: 0 en tapa blanda, con 128 páginas. También figura una versión Kindle del ensayo de Byung-Chul Han. La edición impresa está en castellano y lleva fecha editorial de 2020-04-13.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
         "autores",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aroma del tiempo,El: Un ensayo filosófico sobre el arte de demorarse: 0 comparte con La desaparición de los rituales: Una topología del presente: 0 el interés de Byung-Chul Han por aspectos de la experiencia contemporánea. El primero se ocupa del tiempo y del arte de demorarse, mientras que el segundo centra su reflexión en la desaparición de los rituales. Ambos plantean cuestiones filosóficas desde asuntos cotidianos diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425451256"
+        "isbn-9788425433924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "307accfd752a7084",
-  "origen": "meta-web"
+  "fuente_hash": "c9d9ba5e376c4d71",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,47 @@
 {
   "id": "isbn-9798656057806",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a Adam Smith en 386 páginas, una extensión menor que otras ediciones extensas de la misma obra. No encaja con quien busca ficción ni con quien necesita el texto repartido por libros en el título.",
+      "texto": "La riqueza de las naciones (Ampliada) se dirige al lector interesado en la obra económica de Adam Smith. La edición de Independently Published reúne 386 páginas en castellano y lleva la indicación Ampliada en el título, aunque esa denominación por sí sola no permite determinar qué contenido se ha añadido.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja mejor para estudiar y anotar sus 386 páginas. En Kindle resulta más cómodo para llevarlo y buscar pasajes en pantalla.",
+      "texto": "Independently Published ofrece La riqueza de las naciones (Ampliada) en tapa blanda y Kindle. La edición impresa tiene 386 páginas y se publicó el 22 de junio de 2020. Ambos formatos corresponden al título identificado como Ampliada, sin que esa palabra permita atribuirle capítulos adicionales concretos.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es La riqueza de las naciones: Libros I-II-III y selección de los Libros IV y V (El libro de bolsillo - Ciencias sociales), que detalla su contenido en el título. Esta versión se presenta como ampliada y comparte autor con La teoría de los sentimientos morales (Anotada y ampliada), de asunto distinto.",
+      "texto": "La riqueza de las naciones: Libros I-II-III y selección de los Libros IV y V (El libro de bolsillo - Ciencias sociales) comparte con La riqueza de las naciones (Ampliada) la autoría de Adam Smith y la materia económica. La primera identifica expresamente su selección de libros; la segunda utiliza la denominación Ampliada, sin detallar en su título esa distribución.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9798174107830",
-        "isbn-9788420650968",
-        "isbn-9798665795041"
+        "isbn-9788420650968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5709100fbe039a80",
-  "origen": "meta-web"
+  "fuente_hash": "b0cb04ba86468737",
+  "origen": "copilot-web"
 }

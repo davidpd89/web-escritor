@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que ya conocen el tema de Generación dopamina y quieren trabajar el equilibrio en la era del goce desenfrenado con una guía práctica. El cuaderno de Generación dopamina: Una guía práctica para encontrar equilibrio en la era del goce desenfrenado (Crecimiento personal), de Anna Lembke, no encaja con quien busque solo la exposición teórica, porque su planteamiento es de cuaderno de trabajo.",
+      "texto": "El cuaderno de Generación dopamina: Una guía práctica para encontrar equilibrio en la era del goce desenfrenado (Crecimiento personal) se orienta a adultos interesados en trabajar el equilibrio personal. Sus 192 páginas y su presentación como guía práctica lo diferencian de una novela o de una lectura centrada exclusivamente en el entretenimiento.",
       "evidencias": [
         "titulo",
-        "autores"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas se prestan a escribir, releer y volver a los ejercicios en distintos momentos. En Kindle se lleva entero en el móvil; en audiolibro se escucha la orientación, aunque para trabajar con el cuaderno el papel resulta más cómodo.",
+      "texto": "El cuaderno de Generación dopamina: Una guía práctica para encontrar equilibrio en la era del goce desenfrenado (Crecimiento personal) dispone de tapa blanda, Kindle y audiolibro. La edición impresa de 192 páginas permite trabajar sobre papel y consultar apartados; Kindle facilita la lectura digital y el audiolibro permite escuchar la guía sin mantener la vista en el texto.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Generación dopamina (Urano divulgacion): Cómo encontrar el equilibrio en la era del goce desenfrenado es la comparación más directa para El cuaderno de Generación dopamina: Una guía práctica para encontrar equilibrio en la era del goce desenfrenado (Crecimiento personal). Anna Lembke firma ambos títulos y trata el mismo problema del equilibrio, pero el cuaderno se identifica expresamente como guía práctica y tiene 192 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387662455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a22534727650c68",
-  "origen": "meta-web"
+  "fuente_hash": "699178fd7d9951df",
+  "origen": "copilot-web"
 }

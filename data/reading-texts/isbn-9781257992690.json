@@ -1,42 +1,41 @@
 {
   "id": "isbn-9781257992690",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Ceremonias y Caminos de Orí de Ernesto Valdés Jane y quiere religión y espiritualidad breve. Con 58 páginas, encaja menos con quien espera narrativa contemporánea o ensayo largo.",
+      "texto": "Orí cierra Ceremonias y Caminos de Orí y convierte ese nombre en el criterio para elegir este volumen de Ernesto Valdés Jane. Está clasificado en religión y espiritualidad y tiempo libre. Su planteamiento nominal es de ceremonias y caminos, no solo de ceremonias.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, sus 58 páginas de Lulu.com se consultan como guía corta. Al estar solo ese formato entre los formatos disponibles, la opción es papel.",
+      "texto": "58 páginas tiene Ceremonias y Caminos de Orí en tapa blanda. Lulu.com aparece como editorial.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Caminos de Ifá. Odi y Omolúos y con Caminos de Ifá. Ogunda y Omolúos, ambos de Ernesto Valdés Jane. Frente a ellos, Ceremonias y Caminos de Orí se centra en Orí mientras los otros tratan signos de Ifá.",
+      "texto": "Orí frente a Obatalá plantea la comparación con Ceremonias y Caminos de Obatalá, de Ernesto Valdés Jane. Ambos usan ceremonias y caminos, pero cada título se ordena por un nombre diferente.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074141",
-        "isbn-9781105074202"
+        "isbn-9781257987870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "401ce56fd900a6f9",
+  "fuente_hash": "310c53d7ba68b542",
   "origen": "meta-web"
 }

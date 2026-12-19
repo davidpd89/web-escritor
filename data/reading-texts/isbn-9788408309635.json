@@ -1,32 +1,33 @@
 {
   "id": "isbn-9788408309635",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos seguidores de Paulo Coelho que buscan una lectura espiritual breve, de 104 páginas. No encaja con quien espere una novela extensa con muchos personajes.",
+      "texto": "Los lectores habituales de Paulo Coelho dentro de Biblioteca Paulo Coelho tienen en El Don Supremo (Biblioteca Paulo Coelho) una entrega breve centrada en la espiritualidad. Su extensión reducida lo acerca a quienes prefieren lecturas puntuales antes que novelas largas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, en la edición de Editorial Planeta, un formato que da presencia a un volumen corto de 104 páginas y lo hace apto para regalo o para completar la colección de Paulo Coelho en estantería. Quien prefiera bolsillo para llevarlo encima o Kindle para el móvil tendrá que quedarse con el ejemplar rígido.",
+      "texto": "Ciento cuatro páginas en tapa dura componen la edición de Editorial Planeta de este título. No figura alternativa en rústica ni digital en los formatos disponibles de este ISBN 9788408309635.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "autores"
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Maktub (Biblioteca Paulo Coelho), de Paulo Coelho, por autor, colección y orientación espiritual. Se diferencia de El vencedor está solo (Biblioteca Paulo Coelho), de Paulo Coelho, presentado como narrativa contemporánea.",
+      "texto": "Respecto a Maktub (Biblioteca Paulo Coelho), de Paulo Coelho, este título comparte colección y autor, pero reduce el volumen a 104 páginas. Frente a El vencedor está solo (Biblioteca Paulo Coelho), de Paulo Coelho, se aleja del arco narrativo extenso para concentrarse en el registro espiritual.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788408289814",
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9df92352057c326",
-  "origen": "meta-web"
+  "fuente_hash": "24d77111845dc138",
+  "origen": "gemini-web"
 }

@@ -4,51 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes disfrutan de los clásicos del misterio y de la narrativa de Agatha Christie. Sus 256 páginas permiten abordar una obra de extensión moderada, aunque encaja menos con lectores que prefieren historias centradas en otros géneros.",
+      "texto": "El misterio clásico de Agatha Christie es el eje de Y no quedó ninguno (Edición especial cantos tintados) (Biblioteca Agatha Christie). La obra pertenece a la colección Biblioteca Agatha Christie y combina la narrativa de misterio con una presentación editorial especial, dos rasgos que permiten identificar tanto el tipo de lectura como esta versión concreta.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados y la encuadernación en tapa dura distinguen esta edición especial. Editorial Espasa publicó el volumen en castellano, con 256 páginas, dentro de la Biblioteca Agatha Christie.",
+      "texto": "Los cantos tintados distinguen esta versión de Y no quedó ninguno (Edición especial cantos tintados) (Biblioteca Agatha Christie). Editorial Espasa la publicó el 12 de noviembre de 2025 dentro de Biblioteca Agatha Christie, con encuadernación de tapa dura y texto en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar los cantos tintados y la presentación especial del ejemplar físico. Con 256 páginas, el volumen tiene una extensión moderada para la lectura habitual y puede incorporarse a una colección de obras de Agatha Christie.",
+      "texto": "Las 256 páginas de Y no quedó ninguno (Edición especial cantos tintados) (Biblioteca Agatha Christie) se ofrecen en formato de tapa dura. Esta presentación corresponde al ISBN 9788467079517 y mantiene los cantos tintados anunciados en el título de la edición.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, género y presentación con El asesinato de Roger Ackroyd (Edición especial con cantos tintados), cuya edición incorpora la solución del misterio en un sobre cerrado. El enigmático míster Quin ofrece una alternativa dentro de la producción de Agatha Christie para quienes prefieren leer relatos independientes.",
+      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) comparte autora, colección y orientación hacia el misterio con Y no quedó ninguno (Edición especial cantos tintados) (Biblioteca Agatha Christie). Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie) ofrece una diferencia de estructura: su título identifica expresamente doce relatos, mientras que esta ficha corresponde a una obra individual con edición especial de cantos tintados.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467083934",
-        "isbn-9788408331520"
+        "isbn-9788467083507",
+        "isbn-9788408325680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1620e9160c080381",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

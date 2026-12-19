@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del thriller rural y de la investigación en un pueblo cerrado, donde cada vecino puede ocultar algo. No encaja con quien busque una lectura ligera o sin muertes que resolver.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Hielo, de José Camacho, propone un thriller rural con atmósfera de noir nórdico. El relato se concentra en Villabismo, un pueblo aislado por la nieve, con dos cadáveres y treinta y nueve vecinos bajo sospecha.",
+      "texto": "Villabismo, un pueblo incomunicado por una nevada, concentra el misterio de Hielo, de José Camacho. La novela plantea una investigación criminal para lectores adultos interesados en los secretos de una comunidad pequeña, donde dos cadáveres y treinta y nueve vecinos delimitan el conflicto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,33 +13,42 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Espasa en rústica con solapas se ofrece en tapa blanda y tiene 288 páginas, un volumen que se termina en pocas sesiones y se lleva bien en un desplazamiento. El ejemplar en papel permite volver atrás para repasar las pistas sobre los dos cadáveres y los treinta y nueve vecinos de Villabismo. En Kindle, el mismo texto cabe en el móvil y permite retomar la investigación en el pueblo aislado por la nieve en cualquier momento.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos cadáveres aparecen en un pueblo de las montañas del norte que ha perdido la comunicación con el exterior. Hielo utiliza el aislamiento de Villabismo y los secretos de sus treinta y nueve habitantes para construir un thriller rural español con una atmósfera asociada al noir nórdico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Espasa publica Hielo en rústica con solapas y una extensión de 288 páginas. El título de José Camacho también figura en Kindle, por lo que puede elegirse entre la edición impresa de tapa blanda y el formato digital.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparte la investigación detectivesca y la resolución de un enigma, aunque su escenario y su detective pertenecen a otra tradición. El enigmático míster Quin se acerca por el misterio y los personajes singulares, pero lo hace en doce relatos en lugar de en una sola novela cerrada.",
+      "texto": "Los crímenes del sanatorio (Serie Comisario Reykdal 1) comparte con Hielo un misterio criminal desarrollado en un lugar concreto y alrededor de varios posibles sospechosos. Ragnar Jónasson sitúa su historia en un sanatorio con cinco sospechosos, mientras que José Camacho presenta dos cadáveres en Villabismo, un pueblo aislado por la nieve cuyos treinta y nueve vecinos ocultan secretos.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467083934",
-        "isbn-9788408331520"
+        "isbn-9788432251399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9bd4a5ede36ae1ff",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,34 +1,28 @@
 {
   "id": "isbn-9788414073469",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en edición de Patas. Sus 112 páginas hacen de esta edición un libro manejable para tener a mano en casa y un regalo fácil para quien vive con gatos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el tono de afición y de tiempo libre con 100 motivos para que te guste el rugby: 38 (Cien x 100), aunque este último gira en torno al rugby y no a los gatos. También se acerca a 100 historias de un Rayo centenario: 36 (Cien x 100), que celebra otra pasión, mientras que La vida es mejor con gatos se centra en la vida con gatos.",
+      "modulo": "para_quien",
+      "texto": "Quienes busquen lecturas breves centradas en los gatos encuentran en La vida es mejor con gatos, de Helen Redding, una propuesta de ocio directo. No encaja con lectores que esperen un manual técnico exhaustivo ni con quienes prefieran ficción extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
-      ],
-      "enlaces": [
-        "isbn-9788418735479",
-        "isbn-9788418735837"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 112 páginas en Tapa dura, esta entrega de Helen Redding resulta cómoda para hojear en casa o regalar con un acabado firme. No ofrece edición en tapa blanda, Kindle ni audiolibro dentro de las opciones listadas.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "567bd6d6afe0ebef",
-  "origen": "meta-web"
+  "fuente_hash": "30f42d694f81ff0d",
+  "origen": "gemini-web"
 }

@@ -1,43 +1,47 @@
 {
   "id": "isbn-9788416895823",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del tiempo libre al aire libre y quiere técnicas para encender fuego. El arte del fuego: El placer de encender una llama (Crecimiento personal), de Daniel Hume, con 224 páginas, no encaja con quien busque novela o ensayo académico.",
+      "texto": "Encender una llama y explorar el fuego como actividad constituyen el asunto de El arte del fuego: El placer de encender una llama (Crecimiento personal). Daniel Hume presenta esta materia dentro del ocio y las aficiones, con una orientación editorial que también la relaciona con la ciencia y el ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, que protege mejor las 224 páginas cuando se consulta junto al fuego o en el campo. La edición de Grijalbo en tapa dura aguanta el uso repetido y sirve como regalo duradero.",
+      "texto": "El arte del fuego: El placer de encender una llama (Crecimiento personal) tiene 224 páginas en una edición de tapa dura publicada por Grijalbo. El volumen de Daniel Hume está escrito en castellano y lleva fecha editorial del 2018-10-04.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, que trata dinámicas de grupo, El arte del fuego: El placer de encender una llama (Crecimiento personal) se centra en el fuego como práctica de ocio. Ambos están orientados a tiempo libre, pero uno trabaja colaboración y el otro técnica concreta.",
+      "texto": "Parkour. Cree en ti (Crecimiento personal), de Álex Segura, comparte con El arte del fuego: El placer de encender una llama (Crecimiento personal) su vinculación con las actividades prácticas y el crecimiento personal. El primero identifica el parkour como actividad central, mientras que Daniel Hume dedica su obra al fuego y al acto de encender una llama.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399267525"
+        "isbn-9788417752248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f19863191691135",
-  "origen": "meta-web"
+  "fuente_hash": "47e20d6c60b63a84",
+  "origen": "copilot-web"
 }

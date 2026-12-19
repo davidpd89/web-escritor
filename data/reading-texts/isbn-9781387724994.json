@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien busca Generales y doctores, de Carlos Loveira, dentro de narrativa contemporánea en castellano. No encaja con lectores que necesitan un texto breve, porque esta edición consta de 514 páginas.",
+      "texto": "Generales y doctores, de Carlos Loveira, anuncia dos grupos en el título y se clasifica como narrativa contemporánea. Lulu.com lo publica en castellano en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda y Kindle. Las 514 páginas en tapa blanda dan un volumen de fondo de armario; en Kindle el mismo contenido ocupa menos en la bolsa y permite búsqueda de términos.",
+      "texto": "514 páginas suma Generales y doctores en Lulu.com. Consta en tapa blanda y Kindle, sin audiolibro citado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte estante de narrativa contemporánea pero con enfoque de autor único clásico. A diferencia de 25 últimos veranos (Memorias), de Stephan Schäfer, no se encuadra como memorias.",
+      "texto": "Camino de vuelta (Historias de hoy), de Jero García, se sitúa en Historias de hoy y anuncia un regreso. Generales y doctores, de Carlos Loveira, nombra en cambio a generales y doctores como eje del título.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9791387869885"
       ]
     }
   ],

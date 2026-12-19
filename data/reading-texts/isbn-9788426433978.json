@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de las tiras de Mafalda y del humor de Quino en dosis breves. Quien busque una novela larga o una historia infantil al uso no lo encontrará aquí.",
+      "texto": "¡La sopa! (La pequeña filosofía de Mafalda) pone la sopa en el título de un Quino de 40 páginas. La pequeña filosofía de Mafalda marca la colección breve a la que pertenece.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 40 páginas se leen en una sentada y se guardan sin ocupar apenas sitio. El formato invita a releer una tira suelta cuando apetezca.",
+      "texto": "¡La sopa! (La pequeña filosofía de Mafalda) consta únicamente en tapa blanda de Lumen, con 40 páginas de Quino. Ese impreso breve en castellano es la sola presentación citada para esta entrega de La pequeña filosofía de Mafalda. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La vida según Mafalda, de Quino, este volumen se centra en un solo tema, la sopa. Frente a Lo mejor de Felipe, cambia el protagonista y el punto de vista dentro del mismo universo.",
+      "texto": "La injusticia (La pequeña filosofía de Mafalda), de Quino, comparte colección, pero anuncia injusticia frente a la sopa de este título. Un aire de familia (La pequeña filosofía de Mafalda) cambia el foco anunciado a la familia, con Quino y La pequeña filosofía de Mafalda en común.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788426428851",
-        "isbn-9788426433824"
+        "isbn-9788426432988",
+        "isbn-9788426432995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cbb658721320c37",
+  "fuente_hash": "c39a48dcf27038c7",
   "origen": "meta-web"
 }

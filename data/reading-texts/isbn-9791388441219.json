@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere probar novela gráfica en varios tonos y estilos sin comprometerse con una sola serie. No encaja con quien busca una única historia larga con los mismos protagonistas. Reúne relatos dibujados de autores y autoras de primera línea del panorama nacional e internacional.",
+      "texto": "Relatos dibujados variados en tono y estilo esperan a quien quiere probar autores distintos en un solo volumen. Quien busque una única historia larga y continuada no encontrará esa estructura.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de cómic y novela gráfica presentada como revista. Reúne historias cortas dibujadas con enfoques distintos y firmas reconocidas del panorama nacional e internacional, con variedad de tonos. El título lo identifica como el n.º 3.",
+      "texto": "256 páginas funcionan como revista-antología: piezas dibujadas breves, de autores nacionales e internacionales, con cambios de tono entre una y otra. La lectura no sigue una trama única, sino una selección de relatos gráficos.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo está en Tapa blanda. Con 256 páginas, resulta manejable para llevar y hojear por relatos sueltos. La tapa blanda facilita abrir el volumen y saltar entre historias sin añadir peso.",
+      "texto": "256 páginas de relatos dibujados variados piden un formato que se abra por cualquier historia: la tapa blanda de Plan B Publicaciones facilita ese hojeo y el transporte. No es un tomo rígido de colección, sino una revista gruesa para leer a ratos y cambiar de autor sin esfuerzo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a As Old as Time nº 01: 1 (Disney Manga), de Varios autores en que ambos son recopilaciones de varios autores bajo la etiqueta cómic y novela gráfica, pero Revista novela gráfica 3 no parte de una franquicia concreta y apuesta por la variedad de géneros. Frente a Creepy nº 09/29: 9 (Terror), de Varios autores, comparte el formato revista, aunque aquí el abanico incluye aventura y otras sensibilidades además del terror.",
+      "texto": "As Old as Time nº 01: 1 (Disney Manga) comparte el terreno del cómic, pero su título apunta a una serie concreta. Revista novela gráfica 3, en cambio, reúne selección variada de relatos dibujados.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387920753",
-        "isbn-9788411406116"
+        "isbn-9791387920753"
       ]
     }
   ],

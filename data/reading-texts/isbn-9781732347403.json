@@ -1,41 +1,45 @@
 {
   "id": "isbn-9781732347403",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el arte y por la figura de Alberto Alonso a partir del título citado. No encaja con quien busque ficción, porque se presenta como un trabajo de Yaima Redonet Sánchez de 148 páginas.",
+      "texto": "Un día en el solar, expresión de la cubanidad de Alberto Alonso, de Yaima Redonet Sánchez, se centra en la relación entre una obra artística y la identidad cubana. Su título identifica expresamente a Alberto Alonso y la cubanidad como elementos principales del estudio, dentro del ámbito del arte.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 148 páginas se consultan y se subrayan con comodidad durante el estudio. La edición de Argus-a Artes y Humanidades es breve, así que se lleva a clase o a la biblioteca junto a apuntes sin cargar un volumen grande. Para una lectura de consulta repetida, conviene guardarlo plano para cuidar el lomo flexible.",
+      "texto": "Un día en el solar, expresión de la cubanidad de Alberto Alonso tiene una edición de 148 páginas en tapa blanda, publicada por Argus-a Artes y Humanidades. El volumen de Yaima Redonet Sánchez está escrito en castellano y tiene fecha editorial del 2018-05-09.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 100 historias breves sobre diseño por moverse en el terreno del arte y el diseño. Se diferencia porque este título se centra en Alberto Alonso y en la cubanidad que anuncia su subtítulo.",
+      "texto": "Arte y oficio del director teatral en América Latina: México y Perú comparte con Un día en el solar, expresión de la cubanidad de Alberto Alonso el interés por las artes escénicas vinculadas a contextos culturales latinoamericanos. Gustavo Geirola centra su obra en la dirección teatral de México y Perú; Yaima Redonet Sánchez estudia la cubanidad asociada a Un día en el solar y a Alberto Alonso.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419555601"
+        "isbn-9780990444589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad7338a3f8fe83bb",
-  "origen": "meta-web"
+  "fuente_hash": "b9d7dbaa1892d561",
+  "origen": "copilot-web"
 }

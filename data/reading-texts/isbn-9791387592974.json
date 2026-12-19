@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera una historia de la Edad Media contada a través de las mujeres, escrita por Janina Ramirez. No encaja con quien busque una novela medieval o un repaso general centrado en reyes y batallas.",
+      "texto": "Fémina: Una nueva historia de la Edad Media a través de las mujeres: 45, de Janina Ramirez, revisa ese periodo en 456 páginas de historia. Encaja con quien quiere mirar la Edad Media desde las mujeres, no solo desde reyes y batallas. Quien busque una introducción muy breve encontrará un volumen extenso para leer por capítulos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 456 páginas y para leer por capítulos sin cargar con un volumen pesado. Quien lo lea en trayectos o en la cama lo manejará con más facilidad que una edición en tapa dura.",
+      "texto": "Janina Ramirez ocupa 456 páginas en tapa blanda de Atico de los Libros, un formato que permite subrayar nombres y volver a capítulos sin el peso de la tapa dura. Sirve para estudio y consulta en casa, aunque es grueso para llevar a diario. Es el único formato disponible.",
       "evidencias": [
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leyenda: Las verdaderas mujeres detrás de los mitos que forjaron Europa: 124, de Janina Ramirez, comparte autora y mujeres históricas. Fémina: Una nueva historia de la Edad Media a través de las mujeres: 45 se concentra en la Edad Media.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388324215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa1ebb5fb280c997",
+  "fuente_hash": "fa313b3f22aee7b8",
   "origen": "meta-web"
 }

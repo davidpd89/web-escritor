@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia del fútbol sevillano a través del Sevilla Fútbol Club y acepta un volumen de 536 páginas. Alberto del Campo Tejedor centra el título en los orígenes, así que sirve para consultar etapas concretas y leer con calma. No encaja con quien prefiere un repaso breve o una historia general sin foco en ese club.",
+      "texto": "Su público son los seguidores del Sevilla Fútbol Club y los lectores interesados en los orígenes del fútbol sevillano. La extensión de 536 páginas responde a un interés por la historia del deporte, distinto del que motiva la búsqueda de ejercicios de entrenamiento o consejos para jugadores.",
       "evidencias": [
-        "categorias",
         "titulo",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa blanda de El Paseo Editorial, con fecha de 18 de mayo de 2026 y 536 páginas. Conviene para lectura pausada y consulta en casa, con marcadores en los orígenes del fútbol sevillano. Para transportarla cada día resulta gruesa, y la tapa blanda exige cuidado si se consulta a menudo.",
+      "texto": "Las 536 páginas en tapa blanda conforman un volumen pensado para una lectura prolongada. El soporte físico permite conservar el libro junto a otras obras de historia deportiva, incorporar marcadores y consultar de nuevo determinados pasajes.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del Real Betis Balompié: Los orígenes del fútbol sevillano permite abordar el nacimiento del fútbol en la misma ciudad desde la historia de otro club y con el mismo autor. La ley del balón: El fútbol explicado a través de la ciencia: 26 cambia la perspectiva histórica por el estudio científico del deporte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410043671",
+        "isbn-9788419188878"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: repite otro bloque",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "ee310969ec4f9649",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

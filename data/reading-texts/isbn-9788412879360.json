@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788412879360",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Procesos de fabricación de alimentos, de Antonio Madrid Vicente, encaja con quien necesita conocer los procesos de fabricación de alimentos desde una mirada técnica. Sus 662 páginas lo hacen una referencia de consulta, así que quien busque un manual breve de un solo producto puede quedarse fuera.",
+      "texto": "Procesos de fabricación de alimentos, de Antonio Madrid Vicente, apunta a quien estudia cómo se fabrican los alimentos. Sus 662 páginas indican un tratamiento amplio, no una guía de un solo producto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Procesos de fabricación de alimentos, de Antonio Madrid Vicente, se ofrece en tapa blanda, práctica para la consulta en mesa de estudio o de trabajo. Sus 662 páginas hacen que convenga tenerlo a mano como referencia habitual.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Bioquímica de los alimentos (ALIMENTACION), de Antonio Madrid Vicente, Procesos de fabricación de alimentos comparte autor y tema de los alimentos. La diferencia está en el enfoque: aquí los procesos de fabricación, con 662 páginas, frente a la bioquímica de los alimentos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Julio de 2024 marca la edición de Procesos de fabricación de alimentos en Antonio Madrid Vicente, Editor. El volumen en castellano llega a 662 páginas en tapa blanda y lleva el ISBN 9788412879360. No aparece edición digital entre las presentaciones recogidas.",
       "evidencias": [
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bioquímica de los alimentos (ALIMENTACION) comparte autor y alimentos como objeto, pero se centra en su bioquímica y no en fabricarlos. Bromatología (GENERAL) nombra la disciplina general, frente a los procesos de fabricación que titulan este libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412374889"
+        "isbn-9788412374889",
+        "isbn-9788412309300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29b812d03ae90de4",
+  "fuente_hash": "e31f651269dba27d",
   "origen": "meta-web"
 }

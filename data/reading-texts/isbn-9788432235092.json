@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que siguen a Paola Peretti y buscan una historia en 224 páginas para leer en pocos días. No encaja con quien busca ensayo o reportaje, porque El árbol de las cerezas se presenta como ficción en tapa blanda.",
+      "texto": "El árbol de las cerezas (Biblioteca Formentor) es una obra de narrativa contemporánea de Paola Peretti integrada en Biblioteca Formentor. Su extensión de 224 páginas ofrece una lectura de longitud moderada dentro de esta colección literaria. La edición está publicada en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, en la edición de Editorial Planeta de 2019-05-14. Con 224 páginas resulta manejable para llevar y no exige la robustez de la tapa dura.",
+      "texto": "El árbol de las cerezas (Biblioteca Formentor) cuenta con 224 páginas en tapa blanda. Editorial Planeta publicó esta edición en castellano en mayo de 2019. El volumen de Paola Peretti pertenece a Biblioteca Formentor y mantiene esa identificación en su presentación editorial.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, ambos figuran como narrativa de personajes, pero (A)típicas es obra coral de dos autoras y no un título de Paola Peretti. Con 25 últimos veranos (Memorias), la diferencia es clara: uno es narrativa contemporánea y el otro se mueve en memorias, aunque coincidan en extensión media y tapa blanda.",
+      "texto": "La casa de las bellas durmientes (Biblioteca Formentor) comparte con El árbol de las cerezas (Biblioteca Formentor) su pertenencia a Biblioteca Formentor y una denominación centrada en elementos concretos. La obra de Yasunari Kawabata sitúa una casa y a sus durmientes en el título, mientras que la de Paola Peretti toma como referencia un árbol de cerezas y cuenta con 224 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9788432249655"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f1e7de7f52fdcfd4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

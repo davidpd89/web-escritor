@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y humor en 176 páginas, firmado por J. C. Bonache. Quien prefiera solo texto narrativo encontrará aquí un formato gráfico.",
+      "texto": "Una vez dicho esto... combina cómic y novela gráfica con humor en 176 páginas firmadas por J. C. Bonache. Norma Editorial lo publicó en castellano el 28 de octubre de 2011, con relatos como clasificación editorial añadida al cómic.",
       "evidencias": [
+        "titulo",
         "categorias",
         "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, una encuadernación firme para hojear y conservar el volumen. Sus 176 páginas se manejan bien sobre una mesa.",
+      "texto": "Tapa dura · Norma Editorial identifica la presentación con ISBN 9788467906806, fechada el 28 de octubre de 2011 y compuesta por 176 páginas. No consta tapa blanda, Kindle ni audiolibro, de modo que esa encuadernación impresa es la única opción registrada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "isbn13",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con A calzón quitado (La Volátil) dentro del humor gráfico de este catálogo. Se diferencia por la autoría de J. C. Bonache y por sus 176 páginas.",
+      "texto": "Investigacion en el paraiso, de Petillon, se coloca junto a Una vez dicho esto... en el terreno del cómic del catálogo. Petillon nombra una investigación en el paraíso; J. C. Bonache deja su título en una frase interrumpida con puntos suspensivos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788426403377"
+        "isbn-9788467902686"
       ]
     }
   ],

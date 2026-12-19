@@ -4,28 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan publicaciones culturales relacionadas con el arte, el diseño y el ocio. Su planteamiento como obra de consulta responde a intereses distintos de los de quien busca una novela con personajes y una trama argumental.",
+      "texto": "Encaja con lectores adultos interesados en arte y diseño y en una mirada de cultura y ocio firmada por RBA Revistas. No encaja con quien busque una novela o un ensayo de autor único con argumento continuo.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de RBA Libros reúne 304 páginas en castellano. El formato permite alternar la lectura continuada con consultas puntuales y conservar el volumen junto a otras publicaciones dedicadas a la cultura y el diseño.",
+      "texto": "La edición citada es en tapa blanda, con 304 páginas para hojear en casa y volver a secciones concretas. No consta versión digital, por lo que la consulta en móvil queda fuera de los formatos disponibles.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "titulo"
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "39f9f1307815a676",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

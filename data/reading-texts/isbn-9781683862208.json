@@ -4,11 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnado de Grade 5 que usa Eureka Math en castellano y necesita el libro de los Modules 5 & 6. Sus 338 páginas se trabajan en la segunda parte del curso. Quien busque un libro de lectura libre encontrará otro tipo de obra.",
+      "texto": "Modules 5 & 6 de Grade 5 forman Spanish - Eureka Math - Grade 5 Student Edition Book #3 (Modules 5 & 6), de Great Minds. Sus 338 páginas lo sitúan en ese tramo del curso en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math - Grade 1 Student Edition Book #4 (Modules 5 & 6), de Great Minds, comparte Modules 5 & 6, pero es Book #4 de Grade 1. Aquí esos módulos aparecen en Grade 5 como Book #3. La coincidencia está en el tramo, no en el curso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781683862017"
       ]
     },
     {
@@ -19,22 +32,12 @@
         "numero_paginas",
         "editorial"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte programa y editorial con Spanish - Eureka Math - Grade 1 Student Edition Book #1 (Module 1), de Great Minds, aunque aquel es de Grade 1 y este de Grade 5. Frente a Spanish - Eureka Math - Grade 1 Student Edition Book #2 (Module 2), de Great Minds, este volumen cubre los Modules 5 & 6 de un curso superior.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
-      ],
-      "enlaces": [
-        "isbn-9781683861980",
-        "isbn-9781683861997"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "a5e8d12304fabafe",
   "origen": "meta-web"

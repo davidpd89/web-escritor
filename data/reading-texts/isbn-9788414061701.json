@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras con misterio y terror dentro de una historia de fantasía. Warren XIII y la maldición de los trece años: III tiene 222 páginas, así que pide más constancia que un cuento breve. Quien prefiera relatos realistas o sin elementos inquietantes encontrará otro tipo de lectura en este título de Tania del Río.",
+      "texto": "Warren XIII y la maldición de los trece años: III, de Tania del Río, combina fantasía, misterio y aventuras dentro de la literatura infantil. Encaja con lectores que buscan conflictos fantásticos con elementos inquietantes; la presencia editorial del terror lo aleja de quienes prefieren historias infantiles sin amenazas ni suspense.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, un formato que protege mejor las 222 páginas en relecturas y traslados. Para regalar o conservar en una estantería infantil, esa cubierta rígida da más resistencia que una flexible. No hay otra opción entre los formatos disponibles.",
+      "texto": "Warren XIII y la maldición de los trece años: III cuenta con 222 páginas en tapa dura y está publicado en castellano por Editorial Luis Vives. Su cubierta rígida permite conservar el ejemplar para relecturas o como regalo; el título lo identifica como el n.º III, aunque esa numeración no determina por sí sola el orden narrativo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 2 - El amuleto perdido permite establecer una comparación con Warren XIII y la maldición de los trece años: III por la presencia de objetos o sucesos asociados al misterio. La obra de Juan Gómez-Jurado y Bárbara Montes anuncia un amuleto perdido, mientras que el libro de Tania del Río gira, según su título, alrededor de una maldición y combina fantasía, aventuras y elementos de terror.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418054327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2264b3bb5358648",
-  "origen": "meta-web"
+  "fuente_hash": "a823325b9bd46336",
+  "origen": "copilot-web"
 }

@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita consulta lingüística en castellano y busca Diccionario tarahumara de samachique, de K. Simon Hilton. No encaja con quien espera narrativa o ensayo divulgativo, porque es un diccionario incluido en guías y referencia.",
+      "texto": "Diccionario tarahumara de samachique, de K. Simon Hilton, sirve como diccionario tarahumara vinculado a samachique. K. Simon Hilton lo publica con Instituto de Lingüístico de Verano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, edición de Instituto de Lingüístico de Verano con 156 páginas. Ese formato permite tenerlo abierto sobre la mesa y consultar entradas sin depender de pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo), de Toni Llobet, Pere Aymerich, ambos son obras de referencia portátiles, pero Diccionario tarahumara de samachique se centra en lengua. Frente a 321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados), de Mathilda Masters, el segundo es divulgación histórica, mientras el primero es herramienta de consulta léxica.",
+      "modulo": "que_formato_elegir",
+      "texto": "156 páginas componen Diccionario tarahumara de samachique en tapa blanda de Instituto de Lingüístico de Verano. Instituto de Lingüístico de Verano publicó la edición en castellano el 2011-05-12, con ISBN 9786079164089. K. Simon Hilton firma este diccionario tarahumara de samachique.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vocabulario Mixteco de San Miguel el Grande comparte la función de vocabulario de una lengua nombrada en el título. Diccionario tarahumara de samachique se ocupa del tarahumara de samachique, frente al mixteco de San Miguel el Grande.",
+      "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418735967",
-        "isbn-9788408324775"
+        "isbn-9786079164072"
       ]
     }
   ],

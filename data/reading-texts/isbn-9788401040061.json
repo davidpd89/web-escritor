@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en la Dama de Elche, su traslado a París y las negociaciones para su regreso a España. Quien espere una trama situada en un solo momento encontrará, en cambio, Elche en 1897 y una investigación periodística más de cuarenta años después.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El regreso de la reina mora (Éxitos), de Alicia Vallina, combina el hallazgo de la escultura en unos trabajos agrícolas con la disputa entre los gobiernos de Francia y España. Carmen, una joven periodista, cubre el posible regreso y se topa con una conspiración para impedirlo.",
+      "texto": "La disputa entre España y Francia por la Dama de Elche centra El regreso de la reina mora (Éxitos). Alicia Vallina combina acontecimientos históricos relacionados con la escultura y una investigación periodística protagonizada por Carmen, que encuentra indicios de una conspiración destinada a impedir la recuperación de la pieza.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,27 +12,41 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 400 páginas en un volumen para leer en casa o llevar de viaje con algo de peso. El Kindle evita ese grosor y permite retomarlo en el móvil en trayectos cortos.",
+      "modulo": "encaje_documentado",
+      "texto": "Elche, 1897, marca el comienzo de una historia que enlaza el hallazgo de una escultura con su posterior adquisición por el Museo del Louvre. Décadas después, durante el Gobierno de Franco, las conversaciones diplomáticas para devolver la Dama de Elche a España se complican por una conspiración. Carmen, una periodista encargada de informar sobre el regreso de la pieza, investiga los intereses que amenazan la operación.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Plaza & Janés publica El regreso de la reina mora (Éxitos) en tapa blanda de 400 páginas y ofrece también una versión Kindle. La edición física está escrita en castellano y reúne en ese volumen la novela histórica de Alicia Vallina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 1898-El padre ausente, de Alfonso De Sas, por mirar también hacia el pasado desde su título fechado. Se diferencia en el asunto central: aquí manda una escultura, el Museo del Louvre y una negociación diplomática, con Carmen investigando el regreso.",
+      "texto": "Los ojos del Prado (Biblioteca Breve) y El regreso de la reina mora (Éxitos) relacionan el patrimonio artístico con la historia de España. Alejandro Molina Bravo utiliza el Museo del Prado como testigo de dos siglos de acontecimientos; Alicia Vallina concentra la intriga en la Dama de Elche, su traslado a Francia y las gestiones para recuperarla.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387643850"
+        "isbn-9788432251665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b8b5c049a8bf8a3d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

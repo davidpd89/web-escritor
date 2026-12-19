@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y humor que conviven con un perro, como sugiere el título de Araceli Paz sobre sacarlo a pasear un domingo por la noche. Con 160 páginas se lee en ratos cortos y se puede prestar a quien comparte esa rutina. No encaja con quien busca un manual de adiestramiento o una novela solo con texto.",
+      "texto": "Un perro y un paseo un domingo por la noche aparecen en el subtítulo de Konichi¡guau!: Quédate con quien saque a pasear al perro un domingo por la noche (Random Cómics). Araceli Paz firma este cómic de 160 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lleva bien en el bolso y se lee en ratos cortos, en casa o en transporte. En Kindle, sus 160 páginas quedan en el móvil o en un lector electrónico para leer sin cargar el tomo. El papel conviene para hojear el cómic; el digital, para llevarlo siempre encima.",
+      "texto": "ISBN 9788417247911 es la referencia del ejemplar de Random Cómic en tapa blanda, con 160 páginas y fecha 2021-03-04. Konichi¡guau!: Quédate con quien saque a pasear al perro un domingo por la noche (Random Cómics) también está en Kindle. Ambas opciones están en castellano y corresponden al cómic de Araceli Paz. No consta tapa dura.",
       "evidencias": [
+        "isbn13",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "titulo",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con A calzón quitado (La Volátil) por el humor gráfico en tomo breve. Frente a 7 Rebolling street (Súper Humor Mortadelo 48), este gira en torno a pasear al perro un domingo por la noche.",
+      "texto": "La Chica Bona: ¡Siempre se repite la misma historia! (Random Cómics), de Mercè Bona, comparte Random Cómics con Araceli Paz. Disfuncional (Random Cómics), de Galder Varas, también lleva ese sello, sin el perro del subtítulo de Konichi¡guau!.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402431790",
-        "isbn-9788426403377"
+        "isbn-9788418040283",
+        "isbn-9788418040924"
       ]
     }
   ],

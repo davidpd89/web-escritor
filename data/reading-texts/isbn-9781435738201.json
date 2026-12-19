@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El intruso, de Enrique Antonio Antonio Pedraza, encaja con lectores de poesía en castellano. Sus 44 páginas permiten una lectura breve y una relectura pausada. No encaja con quien busque una novela o un libro extenso.",
+      "texto": "El intruso pertenece a la poesía y está firmado por Enrique Antonio Antonio Pedraza. Sus 44 páginas conforman un volumen breve, centrado en la expresión poética. El título introduce la figura del intruso como referencia principal de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El intruso se ofrece en tapa blanda, con 44 páginas. La tapa blanda resulta ligera para llevar el poemario en el bolso. El formato breve también facilita regalarlo y leerlo en una tarde.",
+      "texto": "Las 44 páginas de El intruso se presentan en tapa blanda. Lulu.com publica esta edición en castellano de Enrique Antonio Antonio Pedraza, fechada el 2020-05-05. El formato corresponde a la encuadernación impresa de este volumen de poesía.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El intruso comparte con 100 poemas para matar el tiempo el formato de poesía en castellano. La primera es de Enrique Antonio Antonio Pedraza y la segunda de Manuel Vivanco. Se diferencian en la autoría y en la extensión: El intruso tiene 44 páginas.",
+      "texto": "Esporádicos Recuerdos de Inconcluso Amor comparte con El intruso su vinculación con la poesía y la autoría de Enrique Antonio Pedraza y Enrique Antonio Antonio Pedraza, respectivamente. El primer título anuncia recuerdos de un amor inconcluso, mientras que El intruso sitúa el foco de su denominación en una presencia ajena. Cambia el motivo expresado por cada título.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9781435738188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c40ad9094030c940",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,39 +1,43 @@
 {
   "id": "isbn-9791370274702",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para trabajadores y estudiantes de fabricación mecánica que necesitan adquirir conocimientos sobre prevención de riesgos profesionales. Su objeto de estudio es la seguridad laboral, no el aprendizaje de los procedimientos de fabricación.",
+      "texto": "Fabricación mecánica es el eje de este manual de prevención de riesgos laborales editado por IC Editorial, obra de Vicente García Segura y Roberto Pérez Huguet. Resulta pertinente para quienes buscan la referencia 1782 aplicada a procesos de fabricación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 156 páginas de la edición en tapa blanda pueden utilizarse como material de consulta y anotación durante las sesiones formativas. La versión Kindle permite acceder al contenido desde un dispositivo compatible sin llevar el manual impreso.",
+      "texto": "Kindle y tapa blanda figuran entre las opciones disponibles, con 156 páginas en la edición en castellano de IC Editorial. Elegir Kindle facilita llevar el manual en pantalla, y la tapa blanda ofrece el soporte físico de 156 páginas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene en común la formación preventiva y los autores con 1782. Prevención de riesgos laborales. Electricidad y electrónica, aunque se diferencia por su ámbito de aplicación profesional, centrado en la fabricación mecánica frente a las actividades eléctricas y electrónicas.",
+      "texto": "Respecto a 1782. Prevención de riesgos laborales. Instalación y mantenimiento, conserva el mismo código y autoría de Vicente García Segura y Roberto Pérez Huguet, pero cambia el enfoque hacia la fabricación mecánica. En contraste con 1782. Prevención de riesgos laborales. Administración y gestión, aborda un entorno industrial distinto al de oficina.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370275259"
+        "isbn-9791370272142",
+        "isbn-9791370274443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54d5f6cd0c71c81f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d52caf22377083cb",
+  "origen": "gemini-web"
 }

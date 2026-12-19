@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en las criaturas fantásticas y las aventuras protagonizadas por unicornios. Por su temática y sus 128 páginas, encaja menos con quienes buscan historias realistas o novelas de fantasía destinadas a lectores adultos.",
+      "texto": "Unicornios bebés y fantasía infantil marcan el arranque firmado por Vanesa Pérez-Sauquillo y Luisa Lovera. Quien busque aventuras sin magia o una novela juvenil encontrará un tono más infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 128 páginas en un volumen manejable para la lectura infantil en casa o fuera de ella. La edición Kindle permite ajustar el tamaño de letra y leer desde un dispositivo compatible sin transportar el ejemplar físico.",
+      "texto": "128 páginas en tapa blanda resultan ligeras para manos infantiles y para leer en casa. Kindle sirve si se prefiere llevarlo en una tableta o en el móvil de un adulto.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baby Unicorns 2 - Nora y Chispas: Unidas por la magia continúa el mundo de unicornios y magia con Vanesa Pérez-Sauquillo. Baby Unicorns 1 - Un mundo lleno de unicornios bebés es el punto de entrada, como indica el número del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419868756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65378c3e826fb5ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3895a2c1a4c31c78",
+  "origen": "meta-web"
 }

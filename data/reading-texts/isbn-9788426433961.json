@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya conoce a Mafalda y disfruta de su mirada irónica sobre el mundo. No encaja con quien busca una historia larga, porque ¿Cómo va el planeta?, de Quino, tiene 40 páginas de tiras breves.",
+      "texto": "¿Cómo va el planeta? (La pequeña filosofía de Mafalda) reúne a Quino en 40 páginas sobre el planeta según anuncia su título. La colección La pequeña filosofía de Mafalda marca el marco breve de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato adecuado para 40 páginas de viñetas que se hojean y se regalan. La edición de Lumen en castellano se lee en una sentada y se presta bien a la relectura.",
+      "texto": "40 páginas en tapa blanda de Lumen es el único formato citado para Quino en este título. No constan Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion",
+        "editorial",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guerra y paz (La pequeña filosofía de Mafalda), de Quino, comparte colección y brevedad, pero su título apunta a guerra y paz frente al planeta de este volumen. La injusticia (La pequeña filosofía de Mafalda) cambia el tema anunciado a la injusticia, manteniendo a Quino y La pequeña filosofía de Mafalda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426433954",
+        "isbn-9788426432988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6198a77f21804554",
+  "fuente_hash": "550d5866717b8343",
   "origen": "meta-web"
 }

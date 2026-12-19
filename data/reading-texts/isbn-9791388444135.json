@@ -1,44 +1,51 @@
 {
   "id": "isbn-9791388444135",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos atraídos por el adoctrinamiento, el control mental y el análisis de sectas desde una perspectiva psicológica y espiritual. No es la opción indicada para quien busque una novela de trama cerrada ni un manual técnico de consulta rápida. Álvaro Aparicio firma este trabajo publicado por Sekotia.",
+      "texto": "Álvaro Aparicio centra Sectas: mentes bajo control en la seducción y la destrucción asociadas al adoctrinamiento. Sus 224 páginas apuntan a una lectura de ensayo sobre control mental, no a una novela sobre una secta concreta.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La ingeniería del adoctrinamiento ordena el recorrido anunciado en el subtítulo, desde la seducción hasta la destrucción. La colección Mi expediente favorito enmarca ese enfoque en Sekotia.",
+      "evidencias": [
+        "titulo",
         "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 224 páginas en castellano bajo el sello Sekotia. Su extensión media facilita una lectura continuada en trayectos o en sofá y funciona bien como regalo temático. No dispone de alternativas en tapa dura, Kindle o audiolibro.",
+      "texto": "Sekotia publica esta edición en tapa blanda con 224 páginas. Es el único formato registrado para Sectas: mentes bajo control.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), Sectas: mentes bajo control: La ingeniería del adoctrinamiento. Desde la seducción hasta la destrucción (Mi expediente favorito) pone el foco en los mecanismos de captación y destrucción grupal. Frente a Gamelore: 18 (Endeavor), también de Álvaro Aparicio, abandona el registro fantástico para centrarse en dinámicas de coerción.",
+      "texto": "Frente a Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), de Julia Kristeva, este título de Álvaro Aparicio se anuncia desde el adoctrinamiento y no desde el psicoanálisis y la fe. Ambos comparten el cruce entre creencia y mente, pero el punto de partida es distinto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788412987027",
         "isbn-9788425454462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bed4955a91bdb836",
-  "origen": "gemini-web"
+  "fuente_hash": "7df37871e88daa0f",
+  "origen": "meta-web"
 }

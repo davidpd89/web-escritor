@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia económica y en las causas de las diferencias de riqueza entre países. Su planteamiento encaja menos con quienes buscan consejos sobre finanzas personales o gestión empresarial.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y marcar pasajes de sus 608 páginas durante la lectura. La edición Kindle evita transportar un volumen de esa extensión y facilita la búsqueda de términos dentro del texto.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la historia económica con 1929: La historia de la mayor crisis del capitalismo en el siglo XX, de Andrew Ross Sorkin. Mientras este último se centra en una crisis concreta del capitalismo, David S. Landes aborda las diferencias de prosperidad entre naciones.",
+      "texto": "Las diferencias de riqueza entre países son el eje de este libro de David S. Landes, pensado para lectores adultos interesados en economía e historia. Sus 608 páginas permiten abordar la cuestión con una extensión considerable. No responde a quien busca una introducción breve a las finanzas personales o consejos prácticos de inversión.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 608 páginas de La riqueza y la pobreza de las naciones: Por qué algunas son tan ricas y otras tan pobres (Serie Mayor) pueden leerse en tapa blanda o Kindle. El papel permite consultar físicamente distintos pasajes y dejar marcas durante la lectura; Kindle facilita llevar el texto completo en un dispositivo. Ambas opciones corresponden a una obra de historia y economía.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos caminos hacia la prosperidad: Cultura e instituciones en Europa y China entre los años 1000 y 2000 comparte con el libro de David S. Landes el interés por explicar las diferencias de prosperidad. El primero delimita su comparación a Europa y China y a un periodo histórico concreto; La riqueza y la pobreza de las naciones: Por qué algunas son tan ricas y otras tan pobres (Serie Mayor) plantea una pregunta más general sobre las desigualdades económicas entre países.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387904548"
+        "isbn-9788423440320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7679d2b554612d9c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "23ca2d0269a7102d",
+  "origen": "copilot-web"
 }

@@ -4,36 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - Pulgarcito está pensado para público infantil interesado en fantasía breve. Con Adaptación de Sara Torrico y 32 páginas, queda fuera de lo que busca quien quiera una novela extensa.",
+      "texto": "Susaeta - Pulgarcito presenta una adaptación infantil de fantasía centrada en Pulgarcito. Adaptación de Sara Torrico firma esta versión del cuento, que Susaeta Ediciones publica en una extensión de 32 páginas. Su clasificación corresponde a la literatura infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta - Pulgarcito consta solo en tapa dura, en edición de Susaeta Ediciones y en castellano. Las 32 páginas forman un volumen ligero para lectura compartida, con cubierta rígida que aguanta mejor el trajín infantil. Quien busque audiolibro o lectura digital no lo encuentra entre los formatos disponibles.",
+      "texto": "Susaeta - Pulgarcito figura en tapa dura, tapa blanda y audiolibro. La edición impresa de Susaeta Ediciones tiene 32 páginas en tapa dura y está publicada en castellano. La alternativa de tapa blanda cambia la encuadernación, mientras que el audiolibro presenta el cuento mediante audio.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "edicion",
         "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pinocho comparte Adaptación de Sara Torrico y un público infantil de fantasía. La diferencia visible está en el personaje del título, Pulgarcito frente a Pinocho, y en el cuento que cada lector reconozca. Este libro suma 32 páginas, así que se plantea como lectura corta.",
+      "texto": "Pinocho comparte con Susaeta - Pulgarcito su carácter de adaptación de un cuento infantil y la firma de Adaptación de Sara Torrico. La diferencia está en el protagonista identificado por cada título: Pinocho se centra en el personaje homónimo, mientras que Susaeta - Pulgarcito presenta la historia de Pulgarcito dentro de una obra de fantasía infantil.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788467729702"
@@ -42,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8f7e577a80e0398",
-  "origen": "meta-web"
+  "fuente_hash": "cbc871ef078ddd8f",
+  "origen": "copilot-web"
 }

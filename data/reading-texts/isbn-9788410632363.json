@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en estudios bíblicos sobre Cristo y la Biblia. Xabier Pikaza Ibarrondo firma un volumen de 288 páginas, así que no encaja con quien busca narrativa o un devocional breve.",
+      "texto": "El estudio de Cristo y la Biblia sitúa Verbo de Dios: Cristo y la Biblia (Estudios Bíblicos) entre las lecturas de contenido religioso. Sus 288 páginas, firmadas por Xabier Pikaza Ibarrondo, encajan con quien busca profundizar en cuestiones bíblicas, pero no con quien prefiere una novela de ficción o una lectura ajena a la espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 288 páginas de Verbo de Dios: Cristo y la Biblia (Estudios Bíblicos) se prestan a subrayar, poner marcas y volver a un pasaje concreto de Xabier Pikaza Ibarrondo sin depender de una pantalla. En Kindle, la edición de Editorial Verbo Divino se lleva en el móvil o el lector electrónico y permite localizar un término al momento, aunque anotar y comparar páginas resulta menos directo que en papel.",
+      "texto": "Las 288 páginas de Verbo de Dios: Cristo y la Biblia (Estudios Bíblicos) pueden leerse en tapa blanda o Kindle. El ejemplar impreso permite consultar y marcar físicamente los pasajes durante el estudio, mientras que Kindle facilita llevar el texto en un dispositivo compatible y retomar la lectura sin transportar el libro.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vía mística: Una autobiografía espiritual comparte autor con Verbo de Dios: Cristo y la Biblia (Estudios Bíblicos): ambos son de Xabier Pikaza Ibarrondo. La diferencia está en el enfoque anunciado por los títulos: el primero presenta una autobiografía espiritual y el segundo se centra en Cristo y la Biblia desde los estudios bíblicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399255300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "25ca6dbebbb69ce9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

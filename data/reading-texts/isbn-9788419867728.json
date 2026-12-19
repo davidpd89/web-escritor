@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de El arte de ser feliz, de Arthur Schopenhauer, que prefieren volumen corto de 130 páginas. No encaja con quien busque una antología amplia de Arthur Schopenhauer, porque se centra en el arte de la felicidad.",
+      "texto": "La felicidad entendida como cuestión filosófica es el eje de El arte de ser feliz, de Arthur Schopenhauer. Su planteamiento vincula la reflexión sobre la vida con la búsqueda de la felicidad, dentro de la tradición filosófica del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, Kindle y audiolibro. La tapa blanda de 130 páginas es de bolsillo; el Kindle lleva las 130 páginas en el móvil; el audiolibro permite escucharlo sin texto a la vista.",
+      "texto": "Editorial Letra Minúscula presenta El arte de ser feliz en una edición de 130 páginas en tapa blanda. La obra de Arthur Schopenhauer también figura en tapa dura, Kindle y audiolibro, de modo que puede elegirse entre encuadernaciones impresas, lectura digital y narración sonora.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer, este El arte de ser feliz mantiene autor y enfoque. Los dos son de Arthur Schopenhauer sobre la felicidad; esta edición añade audiolibro entre sus formatos disponibles.",
+      "texto": "Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección) comparte con El arte de ser feliz el asunto central y la autoría de Arthur Schopenhauer. La primera edición identificada en el título anuncia una organización en cincuenta reglas para la vida, mientras que El arte de ser feliz presenta ese mismo campo de reflexión sin incorporar dicha estructura a su título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "formatos_disponibles"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788425438929"
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a8dc58a60695593",
-  "origen": "meta-web"
+  "fuente_hash": "8b36584a0f13157a",
+  "origen": "copilot-web"
 }

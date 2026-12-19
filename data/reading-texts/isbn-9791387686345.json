@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de los relatos de Astrid Lindgren para leer en compañía o en voz alta. No encaja con lectores que busquen una novela larga, porque el libro tiene 40 páginas.",
+      "texto": "Sunnanang de la eterna primavera (Astrid Lindgren), de Astrid Lindgren y Lupe Estevez Cortizo, pertenece a la literatura infantil con elementos de fantasía. Sus 40 páginas encajan con quienes buscan una lectura infantil breve; no responde a las expectativas de quien prefiera una novela juvenil extensa o una obra de fantasía para adultos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,21 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura de Editorial Kókinos, sus 40 páginas en castellano resisten la lectura repetida y el manejo por manos pequeñas. Al ser el único formato disponible, el ejemplar se conserva como libro para leer en voz alta los textos de Astrid Lindgren y Lupe Estevez Cortizo.",
+      "texto": "Las 40 páginas de Sunnanang de la eterna primavera (Astrid Lindgren) se presentan en tapa dura, en una edición de Editorial Kókinos. El formato físico permite conservar el libro en una biblioteca infantil y utilizarlo en lecturas compartidas; su extensión facilita repartir la lectura en sesiones cortas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ronia.: La hija del bandolero (INFANTIL JUVENIL) comparte con Sunnanang de la eterna primavera (Astrid Lindgren) la autoría de Astrid Lindgren y su orientación hacia lectores infantiles. La diferencia está en la presentación: Sunnanang de la eterna primavera (Astrid Lindgren) cuenta con 40 páginas y también acredita a Lupe Estevez Cortizo, mientras que Ronia.: La hija del bandolero (INFANTIL JUVENIL) aparece vinculada únicamente a Astrid Lindgren.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
         "categorias",
-        "formatos_disponibles"
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417742744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1875605ef253bb39",
-  "origen": "meta-web"
+  "fuente_hash": "26b16322a2951171",
+  "origen": "copilot-web"
 }

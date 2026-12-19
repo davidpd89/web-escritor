@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía y romance que prefieren una novela de 196 páginas, de Ellen Klages y Victoria Irene Borrás Puche, frente a una saga extensa de muchos tomos. Su extensión breve permite leerla en pocos días y decidir sin comprometerse con una serie larga. No encaja con quien busca narrativa juvenil, una novela histórica extensa o un romance contemporáneo sin elemento fantástico.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible solo en tapa blanda, en la edición de Amor de Madre Editoras de 196 páginas. Es un volumen ligero para llevar en el bolso, leer en pocos días y prestar sin cargar una edición rígida. Quien lo quiera conservar debe proteger la cubierta flexible, porque no hay opción en tapa dura entre los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con A siete años de ti porque ambos se relacionan con el romance y un elemento temporal o fantástico sugerido por los títulos. Se diferencia porque Passing Strange es de Ellen Klages, mientras que el otro es de Ashley Poston.",
+      "texto": "Passing Strange combina fantasía y romance dentro de una obra también clasificada como romantasy. Ellen Klages y Victoria Irene Borrás Puche figuran en esta edición, que la editorial relaciona además con la ciencia ficción y la narrativa contemporánea. Su clasificación reúne elementos fantásticos y románticos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Passing Strange tiene 196 páginas en tapa blanda. Amor de Madre Editoras publicó esta edición en castellano en diciembre de 2019, con Ellen Klages y Victoria Irene Borrás Puche como responsables identificadas. El volumen corresponde a una obra de fantasía y romance.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Heartless Hunter. Crimson Moth Libro 1. Ella Salva Brujas. Él Las Caza, Juntos Arderán comparte con Passing Strange la combinación de fantasía y romance. Kristen Ciccarelli plantea un conflicto entre una persona que salva brujas y otra que las persigue, mientras que la obra de Ellen Klages y Victoria Irene Borrás Puche se presenta como una combinación de fantasía, romance y ciencia ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410391154",
-        "isbn-9789566402756"
+        "isbn-9788419501479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e76394d4e29e9ff",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

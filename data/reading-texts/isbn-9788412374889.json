@@ -1,40 +1,45 @@
 {
   "id": "isbn-9788412374889",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita base bioquímica aplicada a alimentos dentro de formación alimentaria. No es guía de dietas, sino Bioquímica de los alimentos (ALIMENTACION), de Antonio Madrid Vicente, con 162 páginas, de manuales y formación.",
+      "texto": "Bioquímica de los alimentos (ALIMENTACION) sitúa a Antonio Madrid Vicente en la base química de los alimentos. Son 162 páginas, un manual más breve que otros de industrias alimentarias del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 162 páginas. Al ser corto, sirve como módulo de repaso rápido dentro de formación alimentaria.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Agosto de 2021 fecha Bioquímica de los alimentos (ALIMENTACION) en Antonio Madrid Vicente, Editor. Son 162 páginas en castellano, encuadernadas en tapa blanda, con ISBN 9788412374889. Esa es la única presentación recogida para el título.",
+      "evidencias": [
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Va de la mano de Bromatología (GENERAL), de Antonio Madrid Vicente, que trata composición y clasificación de alimentos. Bioquímica incide en reacciones y metabolismo. Con Carnes, embutidos y jamones de España (ANTONIO MADRID VICENTE) comparte colección alimentaria, pero aquel es sector cárnico.",
+      "texto": "Bromatología (GENERAL) comparte autor y ámbito alimentario, pero su título no menciona la bioquímica. Procesos de fabricación de alimentos desplaza el interés desde la composición hacia la fabricación.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412309300",
-        "isbn-9788494285035"
+        "isbn-9788412879360",
+        "isbn-9788412309300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8240b2be935b8b4",
+  "fuente_hash": "58f4f45034f2064e",
   "origen": "meta-web"
 }

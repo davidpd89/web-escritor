@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance y narrativa contemporánea en una novela de 400 páginas. Quien prefiera historias alejadas del romance juvenil encontrará poco aquí.",
+      "texto": "Tú eres mi persona (Novela), de Sandra Miró, es romance en 400 páginas, una extensión para quien quiere seguir una relación durante varias sesiones de lectura. Quien prefiera un relato corto, misterio o fantasía encontrará aquí una novela centrada en el vínculo que anuncia el título, sin cambiar de género.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 400 páginas se prestan a la lectura tranquila en casa o en un viaje. En Kindle se lleva entero en el móvil y permite seguir la novela sin cargar con el libro.",
+      "texto": "Tú eres mi persona (Novela), de Sandra Miró, tiene 400 páginas en libro de bolsillo de Booket, un tamaño para llevar en bolso grande y leer en papel en el transporte o en la cama. En Kindle no ocupa sitio y permite aprovechar esperas cortas desde el móvil, retomando la novela justo donde se dejó.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Solo déjate llevar (Novela), también de Sandra Miró, comparte autora con Tú eres mi persona (Novela), aunque su trama gira en torno a una banda de rock, la Ruta 66 y un amor que va creciendo a escondidas. A cinco segundos de ti, de la misma autora, se centra en la exigencia de ser perfecta, un conflicto distinto al de esta novela de Sandra Miró.",
+      "texto": "Solo déjate llevar (Novela), de Sandra Miró, comparte autora y anuncia una banda de rock y un amor que crece a escondidas. Tú eres mi persona (Novela) se diferencia porque su título pone el acento en la persona elegida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408326960",
-        "isbn-9788427055735"
+        "isbn-9788408326960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8afeb3c07a9c1a87",
+  "fuente_hash": "476a60231c1ea8f7",
   "origen": "meta-web"
 }

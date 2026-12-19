@@ -1,19 +1,10 @@
 {
   "id": "isbn-9791388453274",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los orígenes del espiritismo y su organización como movimiento social y religioso. Su contenido documental, compuesto por discursos, instrucciones y propuestas de reglamentación, se aleja de las novelas de temática sobrenatural.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura documental sobre el desarrollo del movimiento espírita. Combina las impresiones de Allan Kardec con intervenciones en reuniones celebradas en Lyon y Burdeos, respuestas a consultas y una propuesta de reglamento para pequeñas agrupaciones.",
+      "texto": "El movimiento espírita de 1862 es el centro de este libro de Allan Kardec. Su contenido se dirige a lectores interesados en la organización de las sociedades espíritas, sus reuniones y las cuestiones que debatían sus integrantes. Incluye intervenciones pronunciadas en Lyon y Burdeos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,29 +13,41 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Ushuaia Ediciones incorpora un prólogo correspondiente a 2026. Publicada en castellano y encuadernada en tapa blanda, reúne en 148 páginas discursos, instrucciones dirigidas a grupos espíritas y una propuesta de organización interna.",
+      "texto": "Ushuaia Ediciones publica el 26 de octubre de 2026 esta versión en castellano de Viaje espírita en 1862: El nacimiento de un movimiento que quiso transformar la sociedad. El volumen incorpora un prólogo fechado en 2026 y reúne materiales relacionados con las reuniones y la organización del movimiento espírita.",
       "evidencias": [
         "editorial",
-        "edicion",
-        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
         "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y anotar los discursos y reglamentos a lo largo de sus 148 páginas. El formato Kindle facilita la lectura desde dispositivos compatibles y la búsqueda de términos concretos dentro del texto.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las reuniones espíritas de Lyon y Burdeos permiten conocer las preocupaciones del movimiento desde sus propios discursos y documentos organizativos. Allan Kardec incluye respuestas a preguntas planteadas en los grupos y un proyecto de reglamento para pequeñas sociedades espíritas. El enfoque combina intervenciones públicas e instrucciones destinadas a sus integrantes.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 148 páginas de Viaje espírita en 1862: El nacimiento de un movimiento que quiso transformar la sociedad se ofrecen en tapa blanda y Kindle. La edición impresa de Ushuaia Ediciones utiliza encuadernación flexible; Kindle es la alternativa digital para leer los discursos, las instrucciones y el proyecto de reglamento reunidos por Allan Kardec.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La oración: Colección de oraciones espíritas comparte con esta obra la autoría de Allan Kardec y su vinculación con el espiritismo. Mientras aquella reúne textos destinados a la oración, este volumen aborda las reuniones, las consultas doctrinales y la organización de las comunidades espíritas.",
+      "texto": "La oración: Colección de oraciones espíritas comparte con Viaje espírita en 1862: El nacimiento de un movimiento que quiso transformar la sociedad su vinculación con Allan Kardec y el espiritismo. La primera reúne oraciones, mientras que el segundo incorpora discursos de Lyon y Burdeos, respuestas a grupos y un proyecto de reglamento. La diferencia está entre la práctica de la oración y la organización del movimiento espírita.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ],
@@ -55,6 +58,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74c0233d99eb73d3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0066167d292c0857",
+  "origen": "copilot-web"
 }

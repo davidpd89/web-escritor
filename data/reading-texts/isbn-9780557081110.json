@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Juan Antonio Sonera Méndez, en formato breve para lectura pausada. No encaja con quien espera una novela o un ensayo, porque Evolución está incluido por su editorial en poesía.",
+      "texto": "Evolución reúne la poesía de Juan Antonio Sonera Méndez en 94 páginas. Quien busca un poemario breve en castellano, sin una historia continuada, encuentra aquí esa extensión contenida.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 94 páginas. Ese formato de Lulu.com facilita subrayar y llevarlo en la mochila, con el cuerpo del libro en un solo volumen manejable.",
+      "texto": "Lulu.com lo publicó en 2009 en tapa blanda, con 94 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles para Evolución.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Laberinto, del mismo Juan Antonio Sonera Méndez, comparte autoría y encuadre en poesía con Evolución, pero es otro título independiente. Frente a (B)andadas, de David Rejas Plazas, coincide en la forma breve y en la adscripción a poesía, con distinta voz autoral.",
+      "texto": "Laberinto comparte autor, Juan Antonio Sonera Méndez, con Evolución, así que permite seguir su poesía en otro título. Esporádicos Recuerdos de Inconcluso Amor, de Enrique Antonio Pedraza, cambia de autor y pone el amor inconcluso en el título.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9780557096114",
-        "isbn-9791388532122"
+        "isbn-9781435738188"
       ]
     }
   ],

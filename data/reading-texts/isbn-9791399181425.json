@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791399181425",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en jardines y laberintos desde las vanguardias hasta la actualidad. Sus 360 páginas piden una lectura con calma, por lo que no encaja con quien busque un manual breve de jardinería o un libro de pasatiempos.",
+      "texto": "Los jardines y laberintos, desde las vanguardias hasta la actualidad, delimitan el interés de esta obra de Luisa Roquero. Su enfoque histórico y artístico encaja con lectores adultos interesados en la evolución del jardín y sus formas de diseño. Quien busque instrucciones prácticas de jardinería o cultivo encontrará un enfoque distinto al que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 360 páginas en edición de Trama Editorial. Ese volumen de consulta se presta a leerlo por capítulos en casa y a tenerlo a mano para volver a las partes sobre jardines y laberintos.",
+      "texto": "Las 360 páginas de Jardines y Laberintos. De las vanguardias a la actualidad (El Jardín y el Laberinto a través de la Historia) están disponibles en tapa blanda. Este soporte permite consultar el recorrido histórico y regresar a periodos concretos sin depender de un dispositivo. La edición en castellano pertenece a Trama Editorial.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia y arte del jardín japonés es la comparación más directa por su atención al jardín como manifestación artística e histórica. Javier Vives delimita su obra al jardín japonés, mientras que Luisa Roquero plantea un recorrido desde las vanguardias hasta la actualidad. La elección depende de si interesa una tradición concreta o un marco temporal centrado en etapas más recientes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410404236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "234b7b755681a870",
-  "origen": "meta-web"
+  "fuente_hash": "708e406a2258bf2c",
+  "origen": "copilot-web"
 }

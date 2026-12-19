@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de narrativa contemporánea de Pedro Simón, de 360 páginas y publicada por Editorial Espasa. Quien busque un ensayo encontrará aquí una novela de narrativa contemporánea, con otro tipo de lectura.",
+      "texto": "Lo inesperado, de Pedro Simón, pertenece a la narrativa contemporánea y cuenta con 360 páginas. Su extensión y clasificación lo sitúan entre las lecturas de ficción para adultos que buscan una novela de recorrido medio. No es una elección equivalente a un ensayo práctico ni a una obra de consulta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 360 páginas aguantan mejor la relectura y el regalo. En Kindle se lleva entero en el móvil, y en audiolibro permite escucharlo sin tener el libro delante.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Peligro de derrumbe (Novela), de Pedro Simón, Lo inesperado (ESPASA NARRATIVA) comparte autor y terreno narrativo, pero es otra novela con su propio argumento. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, se diferencia por ser ficción y no un libro de memorias.",
+      "modulo": "que_formato_elegir",
+      "texto": "Lo inesperado ofrece tres opciones: tapa dura, Kindle y audiolibro. La tapa dura reúne sus 360 páginas en un volumen físico de Editorial Espasa; Kindle permite leerlo en formato digital y el audiolibro sustituye la lectura visual por la escucha. La elección depende de si se prefiere conservar el libro en papel, leer en una pantalla o escucharlo.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pedro Simón firma tanto Lo inesperado como Peligro de derrumbe (Novela), dos títulos relacionados por su autoría y su pertenencia a la narrativa contemporánea. Lo inesperado tiene 360 páginas y está disponible en tapa dura, Kindle y audiolibro. Peligro de derrumbe (Novela) permite continuar con el mismo escritor, aunque compartir autor no implica que ambas obras tengan el mismo argumento o los mismos personajes.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467081183",
-        "isbn-9791388136023"
+        "isbn-9788467081183"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecc6e6e8ad857919",
-  "origen": "meta-web"
+  "fuente_hash": "a80d0e8984660a7c",
+  "origen": "copilot-web"
 }

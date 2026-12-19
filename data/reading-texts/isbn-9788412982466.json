@@ -1,41 +1,49 @@
 {
   "id": "isbn-9788412982466",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arquitectura, arte y diseño, con el título presentado también como Architecture without borders. Quien busque narrativa de ficción o una lectura de otro tema encontrará un contenido centrado en arquitectura y de 120 páginas.",
+      "texto": "Architecture without borders anuncia en inglés el mismo tema que Arquitectura sin fronteras. Manuel Jose Rua Garcia firma Sa73 sintesis arquitectura para quien consulta arquitectura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, una opción más resistente para conservarlo y consultarlo en casa o en un estudio. Sus 120 páginas hacen que ese formato resulte práctico también como regalo para alguien interesado en arquitectura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Sa73 sintesis arquitectura pone la síntesis junto a Arquitectura sin fronteras en el título. La repetición en inglés, Architecture without borders, marca su planteamiento bilingüe en la cubierta.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Chanel (Divulgación) y Dior (Divulgación), comparte el terreno del arte y el diseño. Se diferencia en el asunto anunciado por el título: arquitectura sin fronteras, frente a dos títulos centrados en nombres propios del diseño.",
+      "modulo": "que_formato_elegir",
+      "texto": "120 páginas en tapa dura edita Rúa en castellano para Sa73 sintesis arquitectura. Manuel Jose Rua Garcia no consta en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "idioma",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "DISEÑO, INNOVACIÓN Y EMPRESA: La arquitectura del éxito empresarial usa arquitectura como metáfora empresarial. Aquí Arquitectura sin fronteras nombra directamente el asunto de Manuel Jose Rua Garcia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410989672",
-        "isbn-9788410989689"
+        "isbn-9788419555571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "514438ed99779dff",
+  "fuente_hash": "e3175c29f9219943",
   "origen": "meta-web"
 }

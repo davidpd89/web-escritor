@@ -4,39 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca cuentos con componente de misterio de Rafael Feria Añez. Doce Cuentos Anodinos y uno más, con 170 páginas, encaja con lectores de Relatos y de Misterio y thriller en castellano; no encaja con quien busca novela histórica o poesía.",
+      "texto": "Rafael Feria Añez estructura Doce Cuentos Anodinos y uno más como doce cuentos y uno más, trece piezas en total según el título. La editorial lo incluye en misterio y el volumen suma 170 páginas en castellano. Encaja con la lectura de relatos de misterio separados, no con una novela continua de un solo caso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. En Tapa blanda, Doce Cuentos Anodinos y uno más, de Rafael Feria Añez, ofrece 170 páginas de Lulu Press, Inc. en castellano, útil para leer cuento a cuento y dejar marcapáginas. En Kindle, los trece textos viajan en el móvil sin peso y permiten ajustar letra y buscar.",
-      "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
         "idioma"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "170 páginas tiene la tapa blanda de Lulu Press, Inc., y también hay Kindle. La elección queda entre ese impreso de 2011 y la versión electrónica de los mismos cuentos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Arsène Lupin, ladrón y caballero (Clásicos), de Maurice Leblanc, que articula sus relatos alrededor de un ladrón recurrente, Doce Cuentos Anodinos y uno más propone trece piezas independientes. Con Cuentos completos de Arsène Lupin: 16 (Clásicos) comparte la estructura en cuentos, pero difiere en autoría y época, al ser una obra de Rafael Feria Añez editada en 2011.",
+      "texto": "Esqueletos Confidentes y otros relatos de misterio comparte el relato de misterio con Doce Cuentos Anodinos y uno más. Uno destaca esqueletos en el título y el otro cuenta sus piezas, doce y una más, como rasgo estructural.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "fecha_publicacion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412633603",
-        "isbn-9791387624736"
+        "isbn-9781409232575"
       ]
     }
   ],

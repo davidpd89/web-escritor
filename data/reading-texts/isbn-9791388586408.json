@@ -1,30 +1,33 @@
 {
   "id": "isbn-9791388586408",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa Procedimientos generales sobre seguridad vial-TMVI0024, de Alejandro Téllez Aragón, dentro de Manuales y formación. No encaja con quien busca un ensayo de divulgación o un libro de autoayuda sin vínculo con el programa TMVI0024.",
+      "texto": "Alejandro Téllez Aragón firma un manual de formación titulado Procedimientos generales sobre seguridad vial-TMVI0024. El código TMVI0024 forma parte del título y distingue esta publicación de Ediciones Playa Blanca. Tiene 136 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 136 páginas en la edición de Ediciones Playa Blanca, es un manual corto pensado para consulta directa en el curso. La tapa blanda facilita subrayar procedimientos y llevarlo al centro formativo.",
+      "texto": "Ediciones Playa Blanca publica en castellano 136 páginas en tapa blanda. Procedimientos generales sobre seguridad vial-TMVI0024 tiene fecha editorial 2026-10-15. Es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "titulo",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9dc84e505bce092",
+  "fuente_hash": "81292fa871099018",
   "origen": "meta-web"
 }

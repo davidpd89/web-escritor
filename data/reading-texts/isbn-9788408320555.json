@@ -3,8 +3,18 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "El club de las indomables: Por la autora de Criadas y señoras encaja con lectores de novela histórica interesados en las relaciones familiares. Sus 896 páginas requieren una dedicación de lectura prolongada, distinta de la que busca quien prefiere novelas breves.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 896 páginas aguantan mejor la relectura y el regalo, y el volumen queda firme en la estantería. En Kindle se lleva entero en el móvil y evita cargar con un libro tan grueso en viajes o trayectos.",
+      "texto": "La edición en tapa dura reúne 896 páginas en un volumen con cubierta rígida, pensado para conservarse en papel o entregarse como regalo. Kindle evita transportar un ejemplar de esa extensión y permite adaptar el tamaño de letra durante sesiones prolongadas de lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -12,12 +22,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Criadas y señoras, de Kathryn Stockett, comparte autora y el interés por las relaciones entre mujeres en un contexto histórico. El club de las indomables es una obra distinta y mucho más extensa, por lo que conviene empezarla con tiempo, mientras que Criadas y señoras ofrece la referencia anterior de la misma autora.",
+      "texto": "El club de las indomables: Por la autora de Criadas y señoras comparte con Criadas y señoras la autoría de Kathryn Stockett. El primero pertenece a la novela histórica con temática familiar, mientras que Criadas y señoras presenta una historia centrada en las decisiones de tres mujeres.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388136382"
@@ -26,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d28fbd4abc7a47ad",
-  "origen": "meta-web"
+  "fuente_hash": "24a064defa32ee4f",
+  "origen": "chatgpt-web"
 }

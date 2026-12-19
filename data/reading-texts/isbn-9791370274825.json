@@ -1,43 +1,46 @@
 {
   "id": "isbn-9791370274825",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para profesionales que deben cumplimentar el certificado de servicio de biocidas en control de plagas, este título de Begoña Martínez Escudier ofrece 74 páginas muy concretas. Forma parte de la familia de manuales SEA_C_001_4B de IC Editorial. No es lectura para ocio narrativo, sino para certificación y trabajo.",
+      "texto": "Cumplimentar el certificado de servicio de biocidas es la tarea concreta de SEA_A_1697_03. Begoña Martínez Escudier lo integra en SEA_C_001_4B, para servicios de control de plagas. IC Editorial lo publica en 74 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 74 páginas, funciona como cuaderno de consulta rápida en campo o aula. Es la única opción listada, editada por IC Editorial en castellano. Su extensión corta permite llevarlo junto al resto de módulos de la misma serie.",
+      "texto": "Certificado de servicio de biocidas en SEA_A_1697_03 solo existe impreso en blando, con 74 páginas. Begoña Martínez Escudier firma para IC Editorial esta unidad SEA_C_001_4B, ISBN 9791370274825, fechada el 2026-10-19. Kindle y audiolibro quedan fuera de la oferta.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "autores",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa con SEA_A_1697_01. Preparación y mantenimiento de los equipos de aplicación. SEA_C_001_4B, de Begoña Martínez Escudier, que trata de equipos mientras este se centra en el certificado. Ambos pertenecen al mismo itinerario de control de plagas",
+      "texto": "SEA_A_1697_04. Identificación y gestión de los residuos generados. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos comparte serie SEA_C_001_4B y autora. Aquel gestiona residuos generados; este cumplimenta el certificado de servicio de biocidas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791370274290"
+        "isbn-9791370275655"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "059dde1ddcf598f9",
+  "fuente_hash": "7ebd5b93709a1955",
   "origen": "meta-web"
 }

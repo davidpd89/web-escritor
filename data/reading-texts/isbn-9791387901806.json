@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles que empiezan a leer solos una aventura de Pesadilla antes de Navidad, como indica el propio título. Con 32 páginas, no encaja con quien busque una novela larga o una historia desarrollada en muchos capítulos.",
+      "texto": "La lectura autónoma es la propuesta de Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo. Disney dirige este cuento al público infantil que se interesa por Pesadilla antes de Navidad y por los libros concebidos para leer individualmente.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo se abre y se cierra muchas veces sin que las esquinas de sus 32 páginas se resientan tanto como en una cubierta flexible. Ese acabado también lo hace más fácil de guardar en la estantería, llevar en la mochila y entregar como regalo, con la lectura siempre en papel y sin depender de una pantalla.",
+      "texto": "Las 32 páginas de Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo se presentan en tapa dura. Libros Disney publica esta edición en castellano y el catálogo recoge únicamente ese formato. El subtítulo identifica su propuesta como un cuento para leer solo.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "editorial",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Agente Stitch 4. Doble desafío: Narrativa la autoría de Disney y el público infantil, pero cambia el escenario de Pesadilla antes de Navidad por el de Stitch. También se diferencia de Aprendo a leer con cómics Disney - Toy Story 5: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), porque este se presenta como cuento para leer solo y no como cómic.",
+      "texto": "Pesadilla antes de Navidad. Cine en casa: Cuento y proyector permite comparar dos propuestas infantiles de Disney vinculadas a Pesadilla antes de Navidad. Ambas parten del mismo universo, pero Cine en casa añade un proyector y Voy a leer: Un cuento para leer solo pone el acento en la lectura individual.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387901493",
-        "isbn-9788419487889",
-        "isbn-9788419487704"
+        "isbn-9791387526986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43c02193e589468b",
-  "origen": "meta-web"
+  "fuente_hash": "e1c7df1918c099e1",
+  "origen": "copilot-web"
 }

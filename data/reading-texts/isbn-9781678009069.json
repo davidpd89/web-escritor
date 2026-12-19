@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Cuál es tu tesoro?, de Sharon Felicia Acheampong, encaja con quien busca poemas en formato breve. Sus 42 páginas reúnen verso en castellano; quien busca novela con capítulos y personajes no encaja con este libro.",
+      "texto": "¿Cuál es tu tesoro? es una obra poética de Sharon Felicia Acheampong cuyo título plantea una pregunta sobre aquello que se considera valioso. Sus 42 páginas la sitúan entre los volúmenes breves de poesía. El interés principal para el lector reside en su formato poético y en la cuestión expresada por el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con 42 páginas, se maneja con una mano, cabe en cualquier bolso y sirve para regalo sin añadir peso; es el formato que indica la edición de Lulu Press.",
+      "texto": "Las 42 páginas de ¿Cuál es tu tesoro? se presentan en tapa blanda. Lulu Press publica esta edición en castellano de Sharon Felicia Acheampong, fechada el 2020-03-12. El volumen corresponde al formato impreso recogido para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, comparte estante de poesía pero ¿Cuál es tu tesoro? es una obra unitaria de Sharon Felicia Acheampong, no una segunda edición. Con (B)andadas, de David Rejas Plazas, coincide en la brevedad poética y se diferencia en autoría y enfoque.",
+      "texto": "Cancionero Boricua, de Osvaldo Torres Santiago, permite comparar dos títulos vinculados a la expresión poética. ¿Cuál es tu tesoro?, de Sharon Felicia Acheampong, formula una pregunta sobre el valor personal, mientras que Cancionero Boricua remite desde su título a un cancionero de identidad boricua. Cambian la referencia temática anunciada y la autoría.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781716131264",
-        "isbn-9791388532122"
+        "isbn-9781105626098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "00cc437e14a39ab0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

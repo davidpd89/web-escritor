@@ -1,41 +1,45 @@
 {
   "id": "isbn-9788412309362",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un manual técnico amplio de industrias alimentarias. No es libro de recetas, sino Manual técnico de industrias alimentarias (GENERAL), de Antonio Madrid Vicente, con 740 páginas.",
+      "texto": "Manual técnico de industrias alimentarias (GENERAL) plantea un recorrido amplio por las industrias alimentarias, no por un solo producto. Antonio Madrid Vicente lo desarrolla en 740 páginas, extensión que lo sitúa como obra de consulta técnica extensa. Quien estudie ese sector en conjunto encuentra ahí el alcance general que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 740 páginas. Por su volumen, funciona como obra de referencia de consulta en mesa.",
+      "texto": "Marzo de 2021 es la fecha editorial de Manual técnico de industrias alimentarias (GENERAL) en Antonio Madrid Vicente, Editor. La edición en castellano suma 740 páginas en tapa blanda, con ISBN 9788412309362. No se recoge presentación digital de esa referencia.",
       "evidencias": [
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Bromatología (GENERAL), de Antonio Madrid Vicente, que cubre una parte de la materia. El manual técnico amplía a 740 páginas todo el sector. Con Bioquímica de los alimentos (ALIMENTACION) comparte enfoque científico, pero este es compendio industrial.",
+      "texto": "Bromatología (GENERAL) comparte autor y la marca (GENERAL), pero nombra una disciplina y no las industrias alimentarias. Granjas lecheras e industrias lácteas ecológicas acota el sector a lo lácteo y ecológico, frente al alcance general de este manual técnico.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412374889",
-        "isbn-9788412309300"
+        "isbn-9788412309300",
+        "isbn-9791399267846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d8a2abb79d6797b",
+  "fuente_hash": "ba412a27b73601d9",
   "origen": "meta-web"
 }

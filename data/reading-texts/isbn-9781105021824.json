@@ -1,46 +1,48 @@
 {
   "id": "isbn-9781105021824",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que estudian religión y espiritualidad y buscan un manual breve en castellano sobre Osun. No encaja con quien busca novela, porque Ceremonias y Caminos de Osun, de Ernesto Valdés Jane, se incluye en religión y espiritualidad y tiempo libre.",
+      "texto": "Ernesto Valdés Jane dedica Ceremonias y Caminos de Osun a Osun, con clasificación en Religión y espiritualidad y en Ocio y tiempo libre. Lulu.com lo publicó en castellano el 21 de noviembre de 2011. El ISBN 9781105021824 ayuda a pedir el volumen de Osun sin confundirlo con otro título de ceremonias y caminos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, edición Tapa blanda · Lulu.com, con 78 páginas en castellano. Ese volumen ligero se abre plano para consultar ceremonias de Osun y ocupa poco junto a otros títulos de Ernesto Valdés Jane. Por la extensión se lee en una tarde y se transporta sin peso.",
+      "texto": "78 páginas tiene Ceremonias y Caminos de Osun en tapa blanda de Lulu.com. No constan Kindle ni audiolibro entre sus formatos. Esta edición en castellano del 21 de noviembre de 2011 se identifica con ISBN 9781105021824.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "idioma",
         "titulo",
-        "autores"
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Caminos de Ifá. Odi y Omolúos, de Ernesto Valdés Jane, Ceremonias y Caminos de Osun mantiene autoría de Ernesto Valdés Jane y ámbito de Ifá, pero acota el foco a Osun. Frente a Ceremonia, Ritos y Ofrendas a las Posiciones, de Ernesto Valdés Jane, la diferencia está en la deidad tratada y en la extensión, 78 páginas frente a otro compendio ritual.",
+      "texto": "Ceremonias y Caminos de Eggun, de Ernesto Valdés Jane, mantiene ceremonias y caminos pero cambia Osun por Eggun. Ceremonias y Caminos de Inle hace ese mismo cambio hacia Inle. Los tres títulos se separan por el nombre propio, no por una estructura distinta anunciada en portada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074141",
-        "isbn-9781105021688"
+        "isbn-9781257990153",
+        "isbn-9781105061790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6697b1aa2b65950f",
+  "fuente_hash": "38fdc5c6538c9d47",
   "origen": "meta-web"
 }

@@ -4,26 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en biografías y memorias y en arte y diseño, en concreto en la trayectoria de Emilio García Riera y su relación con el cine. No encaja con quien busque ficción, porque el libro se presenta como relato biográfico y memorístico de 400 páginas.",
+      "texto": "Encaja con lectores interesados tanto en el cine como en la escritura autobiográfica. Queda fuera de las preferencias de quienes buscan exclusivamente un manual técnico de realización cinematográfica o una historia de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la tapa blanda de Athenaica Ediciones. Con 400 páginas, es una edición para leer con calma en casa y llevar en el bolso sin el peso de una edición cartoné.",
+      "texto": "La edición en tapa blanda reúne 400 páginas y permite alternar sesiones de lectura con consultas posteriores. El soporte físico facilita señalar pasajes relacionados con el cine y las memorias personales.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d2ba48ecf745c53",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

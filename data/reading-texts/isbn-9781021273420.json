@@ -1,38 +1,43 @@
 {
   "id": "isbn-9781021273420",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca lecciones de física sobre cuerpos en estado esferoidal del curso académico de 1855 á 1856. No encaja con quien busca una explicación actual de física, porque el planteamiento procede de aquellas lecciones.",
+      "texto": "Lecciones de física del curso académico de 1855 a 1856 sobre el estado esferoidal forman el núcleo de este texto breve firmado por Anónimo. Encaja con lectores interesados en fuentes históricas de ciencia y manuales antiguos en castellano.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 18 páginas. Ese formato basta para consultar el texto breve y guardarlo junto a otros materiales de estudio.",
+      "texto": "Tapa blanda de Legare Street Press con 18 páginas, único formato recogido para esta impresión fechada el 18 de julio de 2023. No se registran ediciones en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Curso Superior De Religion, también firmado por Anónimo. Ambos son textos antiguos reeditados, pero aquel trata de religión y este se centra en fenómenos físicos.",
+      "texto": "Frente a Farmacopea En Castellano O Colección De Las Fórmulas Más Usuales Y Acreditadas De La Matritense Y La Española: Con Un Breve Catálogo De Algunas ... Farmacéutico De Cadet De Gassicourt Y Otros, comparte autoría anónima y repertorio técnico decimonónico, pero se centra en física en vez de formularios farmacéuticos. Con Arte De Amansar I Domar Caballos I Mulos: De Quitarles Sus Vicios I Darles Gracias I Habilidades, Segun El Sistema Rarey coincide en el enfoque instructivo histórico, aunque trata el manejo animal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021250063"
+        "isbn-9781021287809",
+        "isbn-9781021243836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c891f097726d11e0",
-  "origen": "meta-web"
+  "fuente_hash": "7cff4832c4b40244",
+  "origen": "gemini-web"
 }

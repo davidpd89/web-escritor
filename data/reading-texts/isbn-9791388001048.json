@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores juveniles de fantasía y romance que quieren la trilogía Belladonna reunida en el Estuche Trilogía Belladonna B4P, de Adalyn Grace. suma 1367 páginas, así que es para quien ya sabe que quiere seguir la serie completa. no encaja con quien busca probar con un solo volumen breve o evitar el romance.",
+      "texto": "Adalyn Grace queda reunida en Estuche Trilogía Belladonna B4P, de Books4pocket, para leer la trilogía como conjunto. Sus 1367 páginas en libro de bolsillo lo diferencian de Holly, el spin-off posterior con Blythe y Aris.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "solo consta en tapa blanda, en libro de bolsillo de Books4pocket, con 1367 páginas en total. ese formato reúne la trilogía para conservarla junta, prestarla de una vez o regalarla como conjunto. a cambio, no es la opción más ligera para llevar a diario ni consta una alternativa en pantalla entre los formatos disponibles.",
+      "texto": "1367 páginas suma el estuche en libro de bolsillo y tapa blanda de Books4pocket. Adalyn Grace consta solo en ese impreso en castellano para Estuche Trilogía Belladonna B4P, fechado el 2025-11-25.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "se compara con Wisteria: La tercera entrega de la trilogía que comenzó con Belladonna, de Adalyn Grace, como parte de ese mismo conjunto. se diferencia de Holly: El esperado spin-off de Belladonna porque este estuche reúne la trilogía completa.",
+      "texto": "Holly: El esperado spin-off de Belladonna sigue a Blythe y Aris en su mansión mágica tras la trilogía. Wisteria: La tercera entrega de la trilogía que comenzó con Belladonna es solo la tercera entrega, no el estuche completo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387749392",
@@ -39,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8182e5d9948d39e4",
+  "fuente_hash": "9a45aadb9ddec7d1",
   "origen": "meta-web"
 }

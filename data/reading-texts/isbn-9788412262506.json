@@ -1,45 +1,48 @@
 {
   "id": "isbn-9788412262506",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de ensayo sobre poder y política que quieran el planteamiento de Jesús Rul Gargallo en 438 páginas. No encaja con quien busque novela o un manual breve, porque el título y la extensión apuntan a desarrollo argumental largo.",
+      "texto": "La Guerra De Secesión Contra La nación de Españoles (SIN COLECCION) examina una cuestión política relacionada con la secesión y la idea de nación española. Jesús Rul Gargallo firma esta obra, vinculada editorialmente al ensayo, la historia y el estudio del poder político.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda según los formatos disponibles; las 438 páginas quedan en un bloque manejable para subrayar y transportar. La edición de Editorial Amarante en castellano conserva el texto íntegro sin alternativa en tapa dura o digital indicada.",
+      "texto": "Las 438 páginas de La Guerra De Secesión Contra La nación de Españoles (SIN COLECCION) corresponden a una edición en tapa blanda. Editorial Amarante publicó el volumen de Jesús Rul Gargallo en castellano en enero de 2021. La obra aparece identificada como SIN COLECCION.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "edicion",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autor con Nacionalismo Catalán y Adoctrinamiento Escolar, de Jesús Rul Gargallo, y comparte materia con A la sombra del Estado, de Luis de la Corte Ibáñez. El primero mantiene la autoría de Jesús Rul Gargallo en tapa blanda y 438 páginas de ensayo; el segundo amplía el foco a espionaje y desinformación con otra autoría.",
+      "texto": "Nacionalismo Catalán y Adoctrinamiento Escolar comparte con La Guerra De Secesión Contra La nación de Españoles (SIN COLECCION) la autoría de Jesús Rul Gargallo y una temática relacionada con el nacionalismo y la organización política. Nacionalismo Catalán y Adoctrinamiento Escolar se centra en el ámbito educativo, mientras que La Guerra De Secesión Contra La nación de Españoles (SIN COLECCION) plantea la cuestión de la secesión desde una perspectiva política e histórica.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412062168",
-        "isbn-9788434441057"
+        "isbn-9788412062168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62e958ab9ab504f7",
-  "origen": "meta-web"
+  "fuente_hash": "fe4bdac87dbe46fa",
+  "origen": "copilot-web"
 }

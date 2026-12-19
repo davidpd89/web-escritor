@@ -1,63 +1,64 @@
 {
   "id": "isbn-9788408332398",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en testimonios sobre experiencias con el «Otro Lado» y en qué puede ocurrir tras la muerte. No encaja con quien busque una novela o una explicación científica, porque Sol Blanco-Soler compila relatos de personas vinculadas al Grupo Hepta.",
+      "texto": "Crónicas del más allá reúne relatos de personas que afirman haber tenido experiencias relacionadas con la vida después de la muerte. Sol Blanco-Soler, integrante del Grupo Hepta, presenta estos testimonios desde una perspectiva espiritual centrada en la conciencia y el tránsito entre la vida y la muerte.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La lectura se organiza como una compilación de testimonios reunidos por Sol Blanco-Soler desde el Grupo Hepta. El conjunto propone una descripción del «Otro Lado» ligada al ánimo con el que se muere y a un nivel evolutivo personal.",
-      "evidencias": [
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Zenith publica Crónicas del más allá: Testimonios de experiencias con el «Otro Lado» (Autoayuda y superación), de Sol Blanco-Soler, en castellano y en tapa blanda, con 320 páginas e ISBN 9788408332398. La fecha editorial es el 2027-02-24 e incluye extractos del prólogo de Javier Sierra, además de los testimonios compilados desde el Grupo Hepta.",
+      "texto": "Zenith publica Crónicas del más allá en castellano, con 320 páginas y encuadernación de tapa blanda. El volumen incluye un prólogo de Javier Sierra, del que proceden las reflexiones sobre la muerte y la conciencia reproducidas en la presentación de la obra.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La posibilidad de una existencia posterior a la muerte constituye el eje de Crónicas del más allá. Sol Blanco-Soler recopila testimonios conocidos a través del Grupo Hepta y plantea, a partir de ellos, una relación entre el estado de ánimo al morir, la conciencia y las experiencias que los participantes atribuyen al Otro Lado.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite subrayar y volver a los testimonios en papel durante una lectura pausada de 320 páginas. Kindle resulta más práctico para llevar el libro en el móvil y consultar pasajes fuera de casa.",
+      "texto": "Crónicas del más allá tiene dos formatos: tapa blanda y Kindle. La edición impresa de Zenith contiene 320 páginas, mientras que Kindle ofrece la lectura digital del libro de Sol Blanco-Soler sobre los testimonios relacionados con el Otro Lado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, también trata cuestiones espirituales, aunque se centra en la Iglesia y no en testimonios sobre el «Otro Lado». 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, se orienta a la práctica devocional, mientras que Sol Blanco-Soler compila experiencias ajenas.",
+      "texto": "Buscando la luz: Experiencias cercanas a la muerte y nostalgia de la eternidad: 32 (Panorama) comparte con Crónicas del más allá el interés por las experiencias relacionadas con la muerte y la posibilidad de una existencia posterior. La particularidad del libro de Sol Blanco-Soler es que reúne testimonios vinculados al trabajo del Grupo Hepta y los organiza alrededor de una interpretación espiritual de la conciencia.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413686349",
-        "isbn-9798190512571"
+        "isbn-9788429333312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bdfa8d18417645b",
-  "origen": "meta-web"
+  "fuente_hash": "6661bfffa4010cb4",
+  "origen": "copilot-web"
 }

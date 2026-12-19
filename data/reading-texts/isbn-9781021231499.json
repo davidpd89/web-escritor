@@ -4,54 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en los diccionarios, la gramática y los proyectos de lengua universal. Su organización como obra de consulta lo diferencia de los libros concebidos para aprender un idioma mediante ejercicios progresivos o seguir una narración.",
+      "texto": "El diccionario de Bonifacio Sotos Ochando está dedicado a una lengua universal e incorpora un resumen gramatical y varios apéndices. Su planteamiento reúne tres componentes de consulta lingüística en una misma obra, con una organización que va más allá de las entradas de un diccionario.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press presenta esta edición en castellano, con tapa blanda y 214 páginas, publicada el 18 de julio de 2023. El volumen reúne el diccionario anunciado en el título, un resumen gramatical previo y varios apéndices posteriores.",
+      "texto": "Legare Street Press publicó Diccionario De Lengua Universal: Precedido Del Resúmen De Su Gramátiea, Y Seguido De Varios Apéndices Muy Importantes... el 18 de julio de 2023. Esta publicación en castellano conserva en su título la referencia al resumen gramatical previo y a los apéndices posteriores.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "fecha_publicacion",
-        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El contenido se organiza alrededor de una propuesta de lengua universal y su descripción gramatical. El diccionario constituye el núcleo de la obra, acompañado por una introducción a sus reglas y materiales complementarios en forma de apéndices.",
+      "texto": "La lengua universal constituye el objeto de estudio de Bonifacio Sotos Ochando. El enfoque combina el vocabulario propio de un diccionario con una exposición gramatical introductoria y materiales complementarios, según la estructura anunciada en el título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita mantener el diccionario junto a otros materiales de estudio y abrirlo en distintas consultas. Para una obra que combina entradas léxicas, reglas gramaticales y apéndices, el papel permite alternar entre apartados sin cambiar de dispositivo.",
+      "texto": "El volumen de 214 páginas está encuadernado en tapa blanda y corresponde a la edición de Legare Street Press. Diccionario De Lengua Universal: Precedido Del Resúmen De Su Gramátiea, Y Seguido De Varios Apéndices Muy Importantes... figura en este formato con el ISBN 9781021231499.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "titulo",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados), de Mathilda Masters, también presenta contenidos de consulta, pero orientados a hechos históricos. Diccionario De Lengua Universal: Precedido Del Resúmen De Su Gramátiea, Y Seguido De Varios Apéndices Muy Importantes... se centra en el vocabulario y la estructura de una lengua universal, con una finalidad lingüística distinta.",
+      "texto": "Arte, Bocabulario, Tesoro Y Catecismo De La Lengua Guarani, Publicado Nuevamente Sin Alteracion Alguna: Arte De La Lengua Guarani, de Antonio Ruiz De Montoya, también reúne materiales lingüísticos de distinta naturaleza. La diferencia es su objeto: Antonio Ruiz De Montoya trata la lengua guaraní, mientras que Bonifacio Sotos Ochando dedica su diccionario a una lengua universal.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408324775"
+        "isbn-9781021178534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "30d4e512dc77da61",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

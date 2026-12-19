@@ -4,27 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien busca ¿Todos? ¡No todos! (Rosa y manzana), de Kathrin Schärer, publicado por Lóguez Ediciones en infantil. No encaja con quien necesita una novela larga, porque consta de 64 páginas en tapa dura pensada para lectura compartida.",
+      "texto": "Rosa y manzana acompaña el título de Kathrin Schärer en una propuesta infantil pensada para lectura compartida en familia o aula. Quien espere una novela extensa, un ensayo técnico o tramas complejas para adultos quedará fuera de su público.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa dura con 64 páginas, edición resistente para manos pequeñas y para biblioteca. Esas 64 páginas en tapa dura aguantan la relectura y el préstamo mejor que otros soportes.",
+      "texto": "Tapa dura es el formato de este ejemplar de 64 páginas editado por Lóguez Ediciones. La encuadernación resiste mejor el manoseo repetido y el regalo infantil, sin opción de Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ba989615d461155",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

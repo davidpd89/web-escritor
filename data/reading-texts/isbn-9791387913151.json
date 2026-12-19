@@ -1,34 +1,39 @@
 {
   "id": "isbn-9791387913151",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniel Sarmiento ordena un curso de derecho de la Unión Europea en 404 páginas de manual universitario. No encaja con quien busque actualidad periodística ni lectura sin base jurídica.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Curso de Derecho de la Unión Europea (Manuales Universitarios), de Daniel Sarmiento, tiene 404 páginas en tapa blanda de Marcial Pons Ediciones Jurídicas y Sociales. Funciona para estudiar por temas y subrayar en papel; al ser el único formato, no ofrece lectura en móvil para repasos fuera de casa.",
+      "texto": "El Derecho de la Unión Europea es la materia central de este manual universitario de Daniel Sarmiento. Sus 404 páginas en castellano lo sitúan entre los textos de formación jurídica dedicados específicamente al marco europeo.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Marcial Pons Ediciones Jurídicas y Sociales publica Curso de Derecho de la Unión Europea (Manuales Universitarios) en tapa blanda. El volumen tiene 404 páginas en castellano y su publicación está fechada en enero de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Derecho de la union europea 2026 comparte autor, Daniel Sarmiento, y materia europea. Curso de Derecho de la Unión Europea (Manuales Universitarios) se presenta como curso universitario, con esa función docente en el título.",
+      "texto": "Derecho de la union europea 2026 comparte con Curso de Derecho de la Unión Europea (Manuales Universitarios) la materia jurídica y la autoría de Daniel Sarmiento. La diferencia identificable está en la presentación: el segundo pertenece a Manuales Universitarios y tiene 404 páginas; el primero incorpora 2026 a su título.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387913830"
@@ -37,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "208684c823a2740f",
-  "origen": "meta-web"
+  "fuente_hash": "6fb244379c2d3640",
+  "origen": "copilot-web"
 }

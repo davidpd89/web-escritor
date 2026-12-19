@@ -1,39 +1,53 @@
 {
   "id": "isbn-9791370094515",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a Gwen Adshead y Eileen Horne y quiere entender supervivencia y transformación después del trauma. No encaja con quien espere novela o guía de ejercicios rápidos, porque es un texto de Psicología publicado en la colección Sendas.",
+      "texto": "La supervivencia y la transformación después del trauma constituyen el eje de Lo indecible: Supervivencia y transformación después del trauma (Sendas). Gwen Adshead y Eileen Horne firman una obra situada en el ámbito de la psicología y centrada en las consecuencias de las experiencias traumáticas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El trauma se aborda desde dos cuestiones relacionadas: sobrevivir a sus consecuencias y afrontar los procesos de transformación posteriores. Lo indecible: Supervivencia y transformación después del trauma (Sendas), de Gwen Adshead y Eileen Horne, pertenece al ámbito de la psicología y forma parte de Sendas.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 296 páginas dan espacio para leer con calma y marcar pasajes sobre trauma. En Kindle, permite llevar el texto en el móvil y volver a fragmentos concretos sin cargar el volumen físico.",
+      "texto": "Alianza Editorial ofrece Lo indecible: Supervivencia y transformación después del trauma (Sendas) en tapa blanda y Kindle. La edición impresa consta de 296 páginas en castellano y está firmada por Gwen Adshead y Eileen Horne.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), de Raúl Lizana Zamudio, comparte el foco en supervivientes y secuelas psicológicas, pero Lo indecible: Supervivencia y transformación después del trauma (Sendas) aborda el trauma de forma más amplia. Frente a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, difiere en tono: uno es divulgación sobre rutinas cerebrales diarias, el otro es un trabajo clínico sobre lo que cuesta poner en palabras.",
+      "texto": "Conversaciones con Giovanni Liotti sobre trauma y disociación: Volumen 2. El diálogo terapéutico y el trabajo relacionado con la alianza comparte con Lo indecible: Supervivencia y transformación después del trauma (Sendas) el interés por el trauma psicológico. El primero se centra en la disociación, el diálogo terapéutico y la alianza; Gwen Adshead y Eileen Horne sitúan el foco en la supervivencia y la transformación posteriores al trauma.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388038129",
-        "isbn-9788425455070"
+        "isbn-9791399267242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "252633c2be8896a5",
-  "origen": "meta-web"
+  "fuente_hash": "4d8886c9676c0c4a",
+  "origen": "copilot-web"
 }

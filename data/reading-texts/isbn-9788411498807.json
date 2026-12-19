@@ -1,39 +1,43 @@
 {
   "id": "isbn-9788411498807",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en videojuegos y en la saga Zelda que quieran un volumen de colección de RBA Coleccionables España. No encaja con quien busque una novela o una guía para jugar, porque se trata del segundo volumen de Videojuegos legendarios.",
+      "texto": "La saga más innovadora es la presentación de Zelda en esta entrega II. Quien quiere el volumen de la saga, y no uno centrado en un solo juego, tiene aquí ese II de Videojuegos legendarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que se ajusta a su carácter de volumen de colección. Sus 152 páginas lo hacen manejable para la consulta y la lectura por partes, sin el peso de un tomo extenso.",
+      "texto": "Zelda. La saga más innovadora: II (Videojuegos legendarios) tiene tapa dura como única opción entre los formatos disponibles. Son 152 páginas en castellano de RBA Coleccionables España, editadas por RBA Coleccionables. La entrega II se publicó el 2026-04-15.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y autoría con Dark Souls. La fantasía oscura más exigente: XVIII (Videojuegos legendarios), de RBA Coleccionables España. Ambos forman parte de Videojuegos legendarios, pero cada uno se centra en una saga distinta: aquí Zelda, allí Dark Souls.",
+      "texto": "Super Mario. Todo empezó con Mario: I (Videojuegos legendarios) abre la colección justo antes de este II de Zelda. Sonic. La revolución de la velocidad: V (Videojuegos legendarios) queda tres números después y cambia la innovación de la saga por la velocidad como subtítulo. Los tres comparten Videojuegos legendarios y autoría de RBA Coleccionables España.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410571310"
+        "isbn-9788411498821",
+        "isbn-9788411498791"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a328fcb75093b21a",
+  "fuente_hash": "141ba040511c05ee",
   "origen": "meta-web"
 }

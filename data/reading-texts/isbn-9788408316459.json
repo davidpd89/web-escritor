@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que aceptan una novela de 704 páginas. No encaja con quien busque una lectura breve o realista sin dragones, porque el título anuncia Sangre de dragón.",
+      "texto": "Sangre de dragón (Academia Bloodwing 1) Edición limitada con cantos tintados lleva en su título el n.º 1 de Academia Bloodwing. Esta obra de Briar Boleyn combina fantasía y romance y figura también como novela juvenil en su descripción editorial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es limitada y lleva cantos tintados, en tapa dura de Editorial Planeta. El título la identifica como Academia Bloodwing 1, dato útil para no confundirla con entregas posteriores.",
+      "texto": "La denominación de Sangre de dragón (Academia Bloodwing 1) Edición limitada con cantos tintados identifica una versión limitada con acabado de cantos tintados. Editorial Planeta la publica en castellano con el ISBN 9788408316459 y fecha editorial 2026-03-04.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 704 páginas quedan en un volumen pensado para conservar y regalar. Es el formato disponible aquí, así que quien lea en el móvil tendrá que valorar el peso de un libro extenso.",
+      "texto": "Las 704 páginas de Sangre de dragón (Academia Bloodwing 1) Edición limitada con cantos tintados forman un volumen encuadernado en tapa dura. Es la presentación recogida entre los formatos disponibles para este libro de Briar Boleyn.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Lazos de fuego (Academia Bloodwing 2) Edición especial con cantos tintados, también de Briar Boleyn. La diferencia es el lugar en la serie: Sangre de dragón abre la secuencia y el otro título la continúa.",
+      "texto": "Lazos de fuego (Academia Bloodwing 2) Edición especial con cantos tintados comparte con Sangre de dragón (Academia Bloodwing 1) Edición limitada con cantos tintados la serie Academia Bloodwing y la presencia de dragones. El título identifica a Sangre de dragón como el n.º 1 y a Lazos de fuego como el n.º 2; este último anuncia además un conflicto relacionado con el despertar de un dragón y la caída de una dinastía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -43,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81425d4ae6ac101d",
-  "origen": "meta-web"
+  "fuente_hash": "6d3d19823d4a8af2",
+  "origen": "copilot-web"
 }

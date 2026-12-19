@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788409927364",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales de las ventas, responsables comerciales y lectores interesados en la evolución de las competencias empresariales. Su objeto de estudio es el cambio del perfil comercial en España durante el periodo 2010–2035, por lo que responde a intereses profesionales antes que recreativos.",
+      "texto": "La evolución del perfil comercial en España entre 2010 y 2035 es el objeto de estudio de El nuevo adn comercial: Una investigación sobre la transformación del perfil comercial en España · 2010–2035. Qué cambia, qué permanece y qué necesitamos aprender para construir el futuro. Laura Cantizano plantea una investigación sobre los cambios y las continuidades del trabajo comercial, orientada a quienes estudian su transformación profesional.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El periodo 2010–2035 permite examinar la transformación comercial desde una perspectiva temporal que abarca pasado y futuro. El nuevo adn comercial distingue entre características que cambian, elementos que permanecen y aprendizajes necesarios para afrontar nuevas exigencias profesionales. Su enfoque es una investigación centrada específicamente en España.",
+      "evidencias": [
+        "titulo"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 346 páginas dedicadas al estudio del perfil comercial. El soporte físico permite subrayar conceptos, incorporar anotaciones y recuperar pasajes concretos durante las consultas profesionales.",
+      "texto": "Las 346 páginas de El nuevo adn comercial se presentan en tapa blanda. Laura Cantizano firma y edita esta publicación en castellano, fechada el 18 de noviembre de 2026. El volumen recoge su investigación sobre el perfil comercial español.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La investigación de Laura Cantizano comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital el interés por la evolución de las competencias profesionales. Mientras que María José Rivas aborda la gestión del talento y las metodologías digitales, Laura Cantizano centra su estudio en los cambios del perfil comercial en España entre 2010 y 2035.",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte con El nuevo adn comercial el interés por las capacidades profesionales ante procesos de cambio. María José Rivas centra su título en talento, metodologías y digitalización; Laura Cantizano estudia la evolución del perfil comercial en España durante el periodo 2010–2035.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388334726"
@@ -34,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06bfd19f603369a0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3cea7b759468b2e7",
+  "origen": "copilot-web"
 }

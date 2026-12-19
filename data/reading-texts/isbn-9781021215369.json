@@ -1,41 +1,45 @@
 {
   "id": "isbn-9781021215369",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Tauromaquia O Arte De Torear...... de Anónimo encaja con quien busca un manual corto de 62 páginas sobre tauromaquia incluido en ocio y aficiones. No encaja con quien quiere novela o ensayo contemporáneo extenso.",
+      "texto": "Quienes rastrean tratados antiguos sobre la lidia hallan en La Tauromaquia O Arte De Torear...... un manual atribuido a Anónimo de 62 páginas. Combina el interés técnico del oficio con el componente histórico de un impreso reeditado.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, con 62 páginas que se leen en una tarde y se guardan junto a otros títulos breves de ocio. No hay versión en tapa dura ni Kindle listada para esta edición de Legare Street Press.",
+      "texto": "Editado por Legare Street Press el 18 de julio de 2023, este ejemplar de 62 páginas llega únicamente en tapa blanda. En castellano, es la única opción registrada para quien busca el texto en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Arte De Amansar I Domar Caballos I Mulos: De Quitarles Sus Vicios I Darles Gracias I Habilidades, Segun El Sistema Rarey, La Tauromaquia O Arte De Torear...... comparte autor Anónimo y enfoque de manual práctico ecuestre-taurino. Uno se centra en torear, el otro en amansar caballos y mulos, ambos en formato breve de ocio.",
+      "texto": "Frente a Arte De Amansar I Domar Caballos I Mulos: De Quitarles Sus Vicios I Darles Gracias I Habilidades, Segun El Sistema Rarey, de Anónimo, comparte el trato con animales de Anónimo pero pasa del adiestramiento equino al arte taurino. Con 99 Sudoku (LIBROS SINGULARES), de Anónimo apenas coincide en la etiqueta de pasatiempo, ya que aquí predomina un tratado técnico de 62 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781021243836"
+        "isbn-9781021243836",
+        "isbn-9788411724425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6580b18c0dc5dd2b",
-  "origen": "meta-web"
+  "fuente_hash": "6cc29f0d30088375",
+  "origen": "gemini-web"
 }

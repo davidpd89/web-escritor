@@ -4,41 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un cuaderno de 144 páginas en tapa blanda de Boncahier vinculado a tiempo libre y de Varios autores. No encaja con quien espera una novela o un ensayo extenso, porque su planteamiento es de ocio y aficiones.",
+      "texto": "Frida khalo aparece en el título de Cuaderno frida khalo, publicado por Boncahier. Sus 144 páginas y su inclusión en tiempo libre lo definen como cuaderno temático de Varios autores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 144 páginas en castellano editadas por Boncahier. Ese volumen de Cuaderno frida khalo, de Varios autores, está pensado para escribir y llevar encima, con tapa que protege el interior en mochila o bolso. No hay versión Kindle ni audiolibro, así que no es para leer en móvil.",
+      "texto": "La edición de Boncahier para Cuaderno frida khalo es en tapa blanda y no consta otra. Reúne 144 páginas en castellano bajo esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
         "titulo",
-        "autores",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se parece a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) por ser de Varios autores y propuesta de ocio breve. Se diferencia de Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, que detalla letras con diagramas, mientras Cuaderno frida khalo es un cuaderno en tapa blanda.",
-      "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo",
-        "formato_edicion"
-      ],
-      "enlaces": [
-        "isbn-9788419982919",
-        "isbn-9788498748208"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
       ]
     }
   ],

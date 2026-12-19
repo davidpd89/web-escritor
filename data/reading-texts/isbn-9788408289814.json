@@ -1,40 +1,43 @@
 {
   "id": "isbn-9788408289814",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para adultos lectores de Paulo Coelho interesados en espiritualidad dentro de su biblioteca de autor. Quien busque una novela larga con trama continuada encontrará una propuesta de 200 páginas.",
+      "texto": "Quienes siguen la línea espiritual de Paulo Coelho hallan en Maktub (Biblioteca Paulo Coelho) una pieza de 200 páginas integrada en Biblioteca Paulo Coelho. Su extensión duplica a la de otras entregas breves del mismo sello sin abandonar el registro reflexivo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, adecuada para conservarlo y regalarlo con sus 200 páginas. No aparece versión en Kindle ni en tapa blanda en esta ficha.",
+      "texto": "Doscientas páginas encuadernadas en tapa dura definen la edición de Editorial Planeta de este título. Tapa dura es la única opción listada en formatos disponibles para el ISBN 9788408289814.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Como el río que fluye (Biblioteca Paulo Coelho), de Paulo Coelho, por autor y colección. Se diferencia de El vencedor está solo (Biblioteca Paulo Coelho), de Paulo Coelho, cuyo título apunta a una narración sobre un vencedor.",
+      "texto": "A diferencia de El Don Supremo (Biblioteca Paulo Coelho), de Paulo Coelho, esta edición alcanza las 200 páginas dentro de la misma colección. Con La bruja de Portobello (Biblioteca Paulo Coelho), de Paulo Coelho, comparte autor y enfoque espiritual, aunque prescinde del formato de novela coral.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408325574",
-        "isbn-9788408325581"
+        "isbn-9788408309635",
+        "isbn-9788408307808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f93c3bbf400fe799",
-  "origen": "meta-web"
+  "fuente_hash": "b8d876ea3fbf41ac",
+  "origen": "gemini-web"
 }

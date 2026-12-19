@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia el lunfardo rioplatense y quiere un repertorio léxico de José Gobello para consulta. No encaja con quien espera narrativa o ensayo argumentativo, porque es un diccionario.",
+      "texto": "Nuevo diccionario lunfardo es una obra de consulta dedicada al vocabulario lunfardo. José Gobello firma este diccionario, clasificado entre las obras de referencia y vinculado editorialmente al ensayo. Su planteamiento se centra en una variedad lingüística concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda reúne 288 páginas, formato clásico para diccionarios de consulta en mesa. Al no figurar edición digital aquí, se usa mejor como obra de referencia fija que como lectura en móvil.",
+      "texto": "Nuevo diccionario lunfardo se publica en tapa blanda, con 288 páginas en castellano. Ediciones Corregidor | Argentina editó este volumen de José Gobello en enero de 2020. La presentación corresponde a un diccionario especializado en lunfardo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados), ambos son obras de referencia divulgativa. Nuevo diccionario lunfardo se diferencia por ser un diccionario especializado de José Gobello sobre lunfardo, no una miscelánea histórica ilustrada.",
+      "texto": "Diccionario Báisco de Sinónimos, Antónimos y Parónimos: 13 comparte con Nuevo diccionario lunfardo el formato de obra de consulta lingüística. Michel Zoezis centra su diccionario en las relaciones entre palabras, como sinonimia, antonimia y paronimia, mientras que José Gobello delimita el suyo al vocabulario lunfardo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408324775"
+        "isbn-9788466231275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6a47f68e50d6895f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

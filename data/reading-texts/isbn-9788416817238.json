@@ -1,43 +1,46 @@
 {
   "id": "isbn-9788416817238",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen a Beatriz Martín Vidal en álbumes de Thule en tapa dura de 40 páginas. Convence a quien busca arte y diseño en formato breve ilustrado; no encaja con quien busque narrativa solo textual.",
+      "texto": "Pàjaro (Fuera de Órbita), de Beatriz Martín Vidal, pertenece al ámbito del arte y el diseño. Su extensión de 40 páginas y su inclusión en Fuera de Órbita permiten identificar una obra breve dentro de la producción editorial de Thule.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura como único formato, edición de Thule en castellano. Las 40 páginas en tapa dura resisten el uso frecuente y conservan bien la imagen.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "categorias",
         "numero_paginas",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Thule publicó Pàjaro (Fuera de Órbita) en tapa dura, con 40 páginas en castellano. El volumen pertenece a Fuera de Órbita, se publicó en noviembre de 2017 y lleva el ISBN 9788416817238.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El jardín (Baobab), de Beatriz Martín Vidal, que también está en el catálogo de afines y comparte autora y editorial. Pàjaro (Fuera de Órbita) pertenece a Fuera de Órbita, mientras El jardín (Baobab) pertenece a Baobab, diferencia útil para seguir colecciones.",
+      "texto": "Querida tía Agatha (Fuera de Órbita) es la comparación más directa para Pàjaro (Fuera de Órbita): ambas obras son de Beatriz Martín Vidal y llevan la identificación Fuera de Órbita. Los títulos señalan asuntos diferentes, una figura familiar en Querida tía Agatha y un pájaro en Pàjaro, sin establecer por sí mismos una continuidad narrativa entre las dos obras.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788408260127"
+        "isbn-9788416817139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c0a9e5f852b5587",
-  "origen": "meta-web"
+  "fuente_hash": "251e0234c890778e",
+  "origen": "copilot-web"
 }

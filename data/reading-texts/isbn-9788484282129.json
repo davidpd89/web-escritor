@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el teatro y en los escritos de Bertolt Brecht sobre ese ámbito. No encaja con quien busca una obra teatral para leer como ficción, porque el título lo presenta como escritos sobre teatro.",
+      "texto": "Escritos sobre teatro (Artes escénicas), de Bertolt Brecht, se ocupa del teatro desde la escritura ensayística. Su pertenencia a Artes escénicas y su clasificación como ensayo lo sitúan en el estudio y la reflexión sobre el hecho teatral, más que en la representación de una obra dramática concreta.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,27 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para consultar sus 352 páginas y subrayar durante la lectura. Esa extensión pide un ejemplar físico cómodo para volver a pasajes concretos.",
+      "texto": "Escritos sobre teatro (Artes escénicas) figura en tapa blanda y Kindle. Alba Editorial publicó la edición impresa de Bertolt Brecht con 352 páginas en castellano, fechada el 2004-04-01; Kindle constituye la alternativa digital para esta recopilación de escritos teatrales.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La ópera de los tres centavos porque ambos libros son de Bertolt Brecht. Se diferencian en el planteamiento: este reúne escritos sobre teatro y el otro se presenta con un título de obra concreta.",
+      "texto": "Teatro completo (Bibliotheca AVREA) comparte con Escritos sobre teatro (Artes escénicas) la autoría de Bertolt Brecht y el ámbito teatral, pero presenta una recopilación de teatro frente a unos escritos sobre esa disciplina. Vida de Galileo. Madre Coraje y sus hijos: (Teatro completo, 7) (El libro de bolsillo - Bibliotecas de autor - Biblioteca Brecht) identifica dos piezas dramáticas concretas, mientras que Escritos sobre teatro (Artes escénicas) se centra en la reflexión teatral.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399130072"
+        "isbn-9788437630434",
+        "isbn-9788420609645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51396ecf4bf0f28b",
-  "origen": "meta-web"
+  "fuente_hash": "96828257e10926f3",
+  "origen": "copilot-web"
 }

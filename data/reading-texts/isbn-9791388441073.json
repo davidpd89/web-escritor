@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al cómic de aventuras y lectores interesados en las ediciones conmemorativas de Manuel Gago. El título identifica el ejemplar como el vol. 04, por lo que responde menos a quienes buscan comenzar una colección por su volumen inicial.",
+      "texto": "La colección conmemorativa del 80º aniversario de El guerrero del antifaz reúne las aventuras de Manuel Gago en volúmenes identificados individualmente. El título de El guerrero del antifaz: Edición 80º aniversario vol. 04 lo identifica como el n.º 04, un dato relevante para seguir esta edición por entregas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de esta edición conmemorativa protege las 200 páginas del cómic durante su conservación y las sucesivas relecturas. Es un formato orientado tanto a incorporar el volumen a una colección física como a regalar un ejemplar de la serie.",
+      "texto": "El guerrero del antifaz: Edición 80º aniversario vol. 04 tiene 200 páginas y encuadernación de tapa dura. Plan B Publicaciones publicó esta versión en castellano el 2026-10-15, con el ISBN 9791388441073, dentro de la edición conmemorativa identificada en su título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El guerrero del antifaz: Edición 80º aniversario vol. 03 pertenece a la misma edición conmemorativa y comparte autoría con este volumen. El guerrero del antifaz Vol. 10 también lleva la firma de Manuel Gago, aunque corresponde a una numeración distinta y su título no lo identifica como parte de la edición de aniversario.",
+      "texto": "El guerrero del antifaz Vol. 10 permite continuar con el personaje de Manuel Gago mediante otra numeración editorial, distinta de la edición del 80º aniversario. El espadachín enmascarado Vol. 02, de Pedro Quesada, comparte la referencia a un protagonista enmascarado y la organización por volúmenes, pero pertenece a una obra diferente y tiene otro autor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +34,12 @@
       ],
       "enlaces": [
         "isbn-9791388074097",
-        "isbn-9791388074141"
+        "isbn-9791388074752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "671492dbe7141490",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

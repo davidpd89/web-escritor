@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan leer el Cantar De Los Nibelungos en la versión de Teresa Ballesteros y que disfrutan de la poesía narrativa de tradición épica. Quien espere una novela de fantasía con trama en prosa no encontrará aquí ese formato.",
+      "texto": "Dirigido a lectores atraídos por la tradición poética y los relatos de aire fantástico, Cantar De Los Nibelungos (Narrativa) se mueve en un registro clásico. Teresa Ballesteros reúne 296 páginas que pueden resultar menos afines a quienes buscan novela contemporánea breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 296 páginas en la edición de Calambur Editorial. Ese formato lo hace manejable para la lectura seguida y fácil de llevar, sin la rigidez de una edición de consulta.",
+      "texto": "Con 296 páginas en tapa blanda, esta edición de Calambur Editorial ofrece un formato manejable para lectura pausada en casa o desplazamientos. No dispone de variante en tapa dura ni edición electrónica dentro de las opciones listadas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga con El cantar de los nibelungos: El gran poema épico de la literatura germánica medieval (Clásicos), de Xavier Roca-Ferrer, en el mismo tronco legendario. A diferencia de Odisea: Ediciones icónicas, de Homero, aquí la autoría corresponde a Teresa Ballesteros en una propuesta de 296 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387833879",
+        "isbn-9788491058762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f144b3d320d78e04",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

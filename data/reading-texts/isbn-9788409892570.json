@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de cuentos de fantasía y aventuras con hormigas como protagonistas, en lecturas cortas y con apoyo visual. Sus 36 páginas lo hacen adecuado para leer en una sentada o antes de dormir. No encaja con quien busque una novela larga o una lectura sin ilustraciones.",
+      "texto": "Cuento breve de Angel Manuel Montero Anaya pensado para lectura infantil con elementos de fantasía y aventuras. Quienes busquen ensayo, historia o narrativa adulta no encontrarán aquí lo que piden.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para que los niños lo sostengan, pasen las páginas y vuelvan a mirar las ilustraciones. Sus 36 páginas lo hacen ligero para llevar en la mochila o dejar en la mesilla. Al ser un cuento breve, funciona bien para la lectura compartida en voz alta.",
+      "texto": "La edición en tapa blanda de 36 páginas, con fecha del 9 de julio de 2026 y sello de Angel Manuel Montero Anaya, facilita la lectura compartida en voz alta y cabe en una mochila infantil sin apenas peso. Al ser el único formato disponible en este catálogo, no sirve para quien busque lectura en pantalla o escucha en audio.",
       "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hormitrópolis: La ciudad de las hormigas, de Angel Manuel Montero Anaya, comparte mundo y autor con Hormitrópolis y la luz titilante: Un cuento de Hormitrópolis y sirve para conocer la ciudad antes de este cuento. Hormitrópolis y la gran tormenta de semillas, de Angel Manuel Montero Anaya, propone otra aventura dentro del mismo universo, con otros sucesos. Los tres mantienen el mismo escenario, pero cada cuento se centra en una situación distinta.",
+      "texto": "Comparte universo y autoría con Hormitrópolis: La ciudad de las hormigas, de Angel Manuel Montero Anaya, y con Cari y la nueva compañera de clase: Un cuento de Hormitrópolis, de Angel Manuel Montero Anaya. Se distingue por centrarse en el episodio de Hormitrópolis y la luz titilante: Un cuento de Hormitrópolis.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788409897506",
-        "isbn-9788409894680"
+        "isbn-9788409870127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "611771f818703b18",
-  "origen": "meta-web"
+  "fuente_hash": "87554dd3abdb6ec1",
+  "origen": "gemini-web"
 }

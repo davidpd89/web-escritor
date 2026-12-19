@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de novelas sobre cocina, memoria y búsqueda de un sabor perdido. No encaja con quien espere un recetario, porque Bruno Verjus cuenta la historia de Miki en París y su pista de una tarta olvidada.",
+      "texto": "La gastronomía francesa y su dimensión cultural constituyen los principales intereses del lector de La receta. La primera novela de Bruno Verjus utiliza la búsqueda de un sabor olvidado para explorar cuestiones relacionadas con el afecto y la felicidad compartida.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una primera novela donde una libreta firmada por Henry Cornil pone en marcha la búsqueda de la tarta de almendras garrapiñadas rosas. El recorrido pasa por bistrós parisinos y pueblecitos griegos mientras se pregunta qué significa comer bien.",
+      "texto": "Una libreta firmada por Henry Cornil proporciona el hilo conductor de esta novela de búsqueda. Las pesquisas de Miki conectan establecimientos gastronómicos de París con pequeñas localidades griegas, mediante una narración que concede especial importancia a las experiencias sensoriales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas forman un volumen ligero para leer seguido o llevar en el bolso. En Kindle se lleva entero en el móvil y conviene para leer en trayectos cortos sin cargar el libro.",
+      "texto": "La receta, primera novela de Bruno Verjus, cuenta con dos formatos: tapa blanda y Kindle. La versión impresa de Adn Editorial Grupo Anaya tiene 208 páginas en castellano y se identifica mediante el ISBN 9791387596798. Kindle ofrece la alternativa digital, mientras que las 208 páginas corresponden específicamente al volumen impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 25 últimos veranos (Memorias), de Stephan Schäfer, por el peso de la memoria en la experiencia contada. Se diferencia porque La receta es una novela de Bruno Verjus centrada en Miki y en la cocina francesa, no un libro de memorias.",
+      "texto": "Por la senda de Guermantes (Literaturas) comparte con La receta la exploración narrativa de la memoria y el paso del tiempo. Marcel Proust desarrolla estas cuestiones dentro de En busca del tiempo perdido, mientras que Bruno Verjus las concentra en una búsqueda gastronómica articulada alrededor de un postre.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388136023"
+        "isbn-9788420456355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a31281588fd512f",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia y biografías interesados en Rasputín y en los Románov. No encaja con quien prefiera ficción, porque Antony Beevor presenta el tema como historia en 400 páginas.",
+      "texto": "Rasputín y la caída de los Románov articulan el libro de Antony Beevor, editado por Editorial Crítica. Se clasifica entre biografías y memorias e historia, con una figura y una dinastía en el título. Sus 400 páginas se organizan en torno a ese doble eje, personal y dinástico.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un volumen de 400 páginas pensado para conservar o regalar. El Kindle resulta más ligero para leerlo en desplazamientos sin llevar el ejemplar impreso.",
+      "texto": "Editorial Crítica publica Rasputín: Y la caída de los Románov, de Antony Beevor, en tapa dura con 400 páginas en castellano. Kindle es la alternativa disponible, sin tapa blanda ni audiolibro, con fecha de publicación registrada de 2026-05-13. El impreso en tapa dura distingue esta edición histórica sobre Rasputín y los Románov dentro del catálogo de Beevor.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La guerra civil española, de Antony Beevor, por la autoría y el interés histórico. Se diferencia de El Día D (Biblioteca Antony Beevor) en que el título pone el foco en Rasputín y en los Románov.",
+      "texto": "La guerra civil española, de Antony Beevor, se centra en un conflicto nacional nombrado en el título. Rasputín: Y la caída de los Románov se organiza en cambio alrededor de Rasputín y los Románov.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408105947",
         "isbn-9788491998853"
       ]
     }

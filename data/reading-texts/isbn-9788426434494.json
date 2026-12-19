@@ -1,32 +1,32 @@
 {
   "id": "isbn-9788426434494",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Odisea (Lumen Gráfica) encaja con lectores interesados en las aventuras de fantasía narradas mediante el cómic. Su componente histórico amplía el interés hacia quienes buscan lecturas gráficas relacionadas con el pasado, frente a quienes prefieren novelas exclusivamente textuales.",
+      "texto": "Encaja con lectores adultos de cómic y novela gráfica interesados en aventuras y fantasía. Quien busque una novela solo en texto encontrará aquí 112 páginas en formato gráfico.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 112 páginas y proporciona una encuadernación rígida para conservar el volumen. Su extensión permite abordar la lectura gráfica sin dedicarle tantas sesiones como a una novela de varios cientos de páginas.",
+      "texto": "La edición de Lumen es en tapa dura, con 112 páginas, una presentación que protege mejor las ilustraciones y se sostiene bien como regalo o pieza de colección. Para llevarla encima es más rígida que una tapa blanda, pero su extensión corta hace que no resulte un volumen pesado.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colección milo manara 8. Odiseas iniciáticas (Comic europeo) permite continuar explorando la producción gráfica de Milo Manara mediante una entrega de su colección. Estuche El nombre de la rosa (novela gráfica, vols. 1 y 2) (Lumen Gráfica) comparte su autoría gráfica, pero incorpora a Umberto Eco y presenta una obra distribuida en varios volúmenes con una lámina firmada.",
+      "texto": "Se compara con Colección milo manara 8. Odiseas iniciáticas (Comic europeo) por compartir autor, Milo Manara, y la referencia a las odiseas. Frente a Estuche El nombre de la rosa (novela gráfica, vols. 1 y 2), Odisea es un solo volumen de 112 páginas.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788467937381",
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb8559057fbe6e61",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0b250aad073a54af",
+  "origen": "meta-web"
 }

@@ -4,57 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre el olor de las páginas, de Jesús Gordo Batuecas, se dirige a lectores que buscan narrativa contemporánea en castellano y prefieren las ediciones breves. Sus 192 páginas permiten incorporarlo a una lectura de extensión contenida, aunque el título por sí solo no permite identificar preferencias temáticas o argumentos concretos.",
+      "texto": "Entre el olor de las páginas se presenta como una lectura para el público de narrativa contemporánea. Su autor es Jesús Gordo Batuecas, cuya obra se incorpora al catálogo de Letrame.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Entre el olor de las páginas, de Jesús Gordo Batuecas, pertenece a la narrativa contemporánea y cuenta con una extensión de 192 páginas. La edición de Letrame Grupo Editorial se publica en castellano y presenta una obra de narrativa en formato físico, dentro de un catálogo que reúne títulos de distintos planteamientos literarios.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 192 páginas de Entre el olor de las páginas en un volumen físico de Letrame Grupo Editorial. Es la presentación disponible para esta edición y permite leer el libro en papel y transportarlo sin depender de una pantalla.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "1+1 Clásicos POP, de Varios autores, comparte con Entre el olor de las páginas su presencia en el catálogo de narrativa y lectura literaria. Frente al título de Jesús Gordo Batuecas, firmado por un único autor y publicado por Letrame Grupo Editorial, el otro volumen se presenta bajo una autoría colectiva y una denominación vinculada a los clásicos.",
+      "modulo": "encaje_documentado",
+      "texto": "Entre el olor de las páginas pertenece a la narrativa contemporánea en castellano. La obra de Jesús Gordo Batuecas, publicada el 26 de noviembre de 2026, presenta una extensión de 192 páginas dentro del catálogo narrativo de Letrame.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "afines_catalogo"
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Letrame Grupo Editorial comercializa Entre el olor de las páginas exclusivamente en tapa blanda, con 192 páginas de texto en castellano. El ISBN 9791370632595 identifica esta edición de la obra de Jesús Gordo Batuecas, publicada el 26 de noviembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo el agua, de Tara Menon, y Basura / Garbage, de Sylvia Aguilar Zéleny, ofrecen otras opciones dentro de la narrativa contemporánea. Entre el olor de las páginas incorpora a esta selección una obra de Jesús Gordo Batuecas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387788476"
+        "isbn-9791387596590",
+        "isbn-9798890987372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c161273da798623e",
+  "fuente_hash": "11cb51bc8bcbda61",
   "origen": "chatgpt-web"
 }

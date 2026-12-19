@@ -1,44 +1,43 @@
 {
   "id": "isbn-9791399088007",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee viajes en castellano y busca relatos de territorio. El libro tiene 252 páginas y está editado en tapa blanda por Grupo Editorial Traveler S.l. No encaja con quien busca un manual jurídico.",
+      "texto": "Los territorios que me nombran plantea los territorios como aquello que nombra a quien habla, dentro de una clasificación de viajes y con Varios autores. Su fecha editorial, 2026-03-02, lo sitúa entre las novedades de viajes de ese momento.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 252 páginas caben en mochila y aguantan lectura en tránsito. El formato de Grupo Editorial Traveler S.l. facilita llevarlo como libro de viaje y consulta ligera.",
+      "texto": "252 páginas en tapa blanda, bajo 9791399088007, componen la presentación de Grupo Editorial Traveler. No consta otro soporte, por lo que el recorrido por esos territorios se presenta únicamente en esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Maravillas secretas del mundo 2 (Ilustrados), de Varios autores, ambos exploran lugares, pero Los territorios que me nombran, de Varios autores, es un volumen de viajes de 252 páginas en primera persona coral. Con Guía Macarfi 2026 (Libros de práctica) comparte sello viajero, con enfoque guía frente a relato.",
+      "texto": "Cartas desde Sevilla comparte el terreno de los viajes y la autoría de Varios autores. Los territorios que me nombran se diferencia por hablar de territorios en plural, frente a las cartas desde Sevilla del otro título.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408321255",
-        "isbn-9788409805600"
+        "isbn-9791399142853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4857958306511070",
+  "fuente_hash": "c2693a50483e11ee",
   "origen": "meta-web"
 }

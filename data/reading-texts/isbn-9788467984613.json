@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a los seguidores del manga de fantasía que siguen la historia de Yuki Tabata. Está pensado para lectores juveniles interesados en este tipo de narrativa en formato cómic.",
+      "texto": "Black clover 09 (Nuevo pvp) se identifica por su título como el número 09 de Black clover. La obra de Yuki Tabata pertenece al cómic de fantasía juvenil, por lo que su numeración resulta relevante para quien sigue la colección y quiere localizar este volumen concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y universo con «Black Clover 19», de Yuki Tabata, mantener la coherencia de la serie. Además, se alinea con títulos de género fantástico como «Acero de sol y luna, vol. 10», de Daruma Matsuura.",
+      "texto": "Black Clover 19, de Yuki Tabata, es la comparación más directa con Black clover 09 (Nuevo pvp): ambos pertenecen a la misma serie y comparten autor. Sus títulos los identifican como los números 19 y 09, respectivamente, de modo que la diferencia relevante es su posición numérica dentro de Black Clover.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467944754",
-        "isbn-9791388495052"
+        "isbn-9788467944754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "82733d148b12bb8b",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "copilot-web"
 }

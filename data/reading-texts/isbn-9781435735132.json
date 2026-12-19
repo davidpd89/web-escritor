@@ -1,37 +1,42 @@
 {
   "id": "isbn-9781435735132",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Marilya PC en títulos de religión y espiritualidad y ocio y tiempo libre como El Código Bob Marley. No encaja con quien busca novela histórica o un ensayo académico extenso, porque son 134 páginas en tapa blanda.",
+      "texto": "El Código Bob Marley, de Marilya PC, se sitúa en el ámbito de la religión y la espiritualidad, con una segunda clasificación relacionada con el tiempo libre. Sus 134 páginas delimitan una obra breve dentro de estas materias, publicada por Lulu.com en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 134 páginas que hacen de El Código Bob Marley una lectura breve de una tarde. Ese acabado en tapa blanda de Lulu.com en castellano pesa poco y se guarda en cualquier estante de religión y espiritualidad. Para quien busca consulta rápida y transporte sencillo, resulta más práctico que un volumen grande.",
+      "texto": "El Código Bob Marley, de Marilya PC, tiene una edición en tapa blanda de 134 páginas, publicada por Lulu.com. El volumen está escrito en castellano y figura dentro de religión y espiritualidad y tiempo libre. Publicado el 2010-04-09, se identifica con el ISBN 9781435735132, que permite localizar esta edición concreta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "editorial",
-        "edicion",
         "idioma",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Emilios De El Morya - Libro II, de Marilya PC, comparte autora y el interés por lo espiritual, pero este pone el foco en El Código Bob Marley. Con Emilios De El Morya - Libro I, de Marilya PC, coincide en autoría y en un tono divulgativo breve, mientras cambia de referente central.",
+      "texto": "Emilios De El Morya - Libro I comparte autoría con El Código Bob Marley: ambos son títulos de Marilya PC. La diferencia identificable está en su presentación: Emilios De El Morya - Libro I incorpora una numeración en el título, mientras que El Código Bob Marley se identifica por su referencia a Bob Marley y su clasificación en religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9781435735156",
@@ -41,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfdf68dd55df58e7",
-  "origen": "meta-web"
+  "fuente_hash": "14c9e7132e9216eb",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el arte y el diseño que quieran un libro de 270 páginas sobre pintar. Quien busque una novela o un manual de técnica pictórica paso a paso no encontrará aquí ese planteamiento.",
+      "texto": "Prohibido pintar, de Luisa L. Lidenbrock, cruza arte y diseño con derecho en 270 páginas. Interesa a quien se pregunta por pintar desde normas, permisos y conflictos legales. Quien busque una novela sobre pintores encontrará un enfoque jurídico y artístico, no una trama.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Prohibido pintar, de Luisa L. Lidenbrock, solo se ofrece en tapa blanda, en la edición en castellano de Ediciones Fatcap. Con 270 páginas, el volumen tiene una extensión media para un libro de arte y diseño que se lee en casa y se guarda en la estantería. Quien busque leerlo en el móvil o escucharlo tendrá que optar por este único formato en papel, porque no hay edición Kindle ni audiolibro.",
+      "texto": "270 páginas en tapa blanda hacen manejable Prohibido pintar para consultar, subrayar y llevar fuera de casa. La cubierta flexible encaja con un uso de trabajo o estudio sobre arte y derecho. Para regalo formal, hay que asumir que no es tapa dura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La adquisición de bienes culturales en España: Tipologías, exportación, normativa y mercado, de Patricia Labrador Ballestero, comparte cultura y normativa. El Caso Sloane. Una lobby story (Cine y Derecho), de Joan Ridao, traslada el derecho al cine.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370216177",
+        "isbn-9791388205576"
       ]
     }
   ],

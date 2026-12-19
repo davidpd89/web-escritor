@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que buscan poesía contemporánea breve, ya que reúne sus textos en 62 páginas. Quienes prefieran obras en prosa o narrativas extensas encontrarán una propuesta distinta de sus intereses habituales.",
+      "texto": "Marcelo Novoa publica LP: Códex final como poemario de 62 páginas. La referencia a LP y a códex en el título lo distingue de poemarios titulados por un tema amoroso o paisajístico.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se publica en tapa blanda, una encuadernación manejable y ligera para sus 62 páginas de extensión. Resulta adecuada para llevarla fuera de casa y leerla con comodidad en soporte físico.",
+      "texto": "62 páginas en tapa blanda forman LP: Códex final, de Marcelo Novoa, en la edición de Mago Editores de 2016. Al ser poesía en un volumen tan breve, el impreso es un poemario corto completo, sin edición en Kindle ni audiolibro entre las opciones. La compra se limita a ese ejemplar en castellano de Mago Editores.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en la temática lírica con 100 poemas para matar el tiempo, de Manuel Vivanco, y con (B)andadas, de David Rejas Plazas. Frente a estas otras obras poéticas, el libro de Marcelo Novoa se concreta en un volumen breve de 62 páginas.",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, anuncia cantidad de poemas en el título frente al códex de Marcelo Novoa. Al irse la luz (POESIA), de José Manuel García Gil, comparte el poemario breve como forma, con otro autor.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9789560116741",
+        "isbn-9788412885439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8d1a5c0fafd441ca",
-  "origen": "gemini-api:gemini-flash-latest"
+  "origen": "meta-web"
 }

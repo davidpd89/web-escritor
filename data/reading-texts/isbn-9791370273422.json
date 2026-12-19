@@ -1,41 +1,44 @@
 {
   "id": "isbn-9791370273422",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que cursan formación técnica o trabajan con la huella de carbono de producto y organización. Queda lejos de quien busca narrativa de ficción o una lectura de entretenimiento.",
+      "texto": "Huella de carbono de producto y organización, con código SEAG01, es el tema de Begoña Martínez Escudier. Sus 298 páginas apuntan a formación aplicada a producto y organización.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa blanda, la edición de IC Editorial reúne 298 páginas en castellano. Este formato permite subrayar, tomar notas y consultar con comodidad un volumen de extensión media.",
+      "texto": "298 páginas con tapa blanda componen la única edición SEAG01 de IC Editorial. Begoña Martínez Escudier firma el texto en castellano, fechado el 2026-09-01. No hay Kindle ni audiolibro para huella de carbono.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Huella de carbono de producto y organización. SEAG01 comparte autoría con Begoña Martínez Escudier en SEA_A_1697_04. Identificación y gestión de los residuos generados. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos y en SEA_A_1697_03. Cumplimentación del certificado de servicio de biocidas. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos. Se diferencian en el objeto técnico: medición de huella de carbono frente a gestión de residuos y certificados en servicios de biocidas.",
+      "texto": "SEA_A_1697_01. Preparación y mantenimiento de los equipos de aplicación. SEA_C_001_4B comparte autora, Begoña Martínez Escudier, y carácter de módulo. Aquel trata equipos de aplicación en control de plagas; este mide huella de carbono de producto y organización.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370274825",
-        "isbn-9791370275655"
+        "isbn-9791370274290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ea5843e709401f9",
-  "origen": "gemini-web"
+  "fuente_hash": "8228866fa8d67659",
+  "origen": "meta-web"
 }

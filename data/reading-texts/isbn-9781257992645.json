@@ -1,41 +1,46 @@
 {
   "id": "isbn-9781257992645",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya conoce Ifá y necesita un compendio específico sobre tableros. Tratado de los Tableros de Ifá, de Ernesto Valdés Jane, pertenece a religión y espiritualidad y es un texto instrumental, no divulgativo. No encaja con quien busca historias o una guía general sin contexto religioso.",
+      "texto": "Tableros de Ifá es el objeto nombrado en Tratado de los Tableros de Ifá, de Ernesto Valdés Jane. Quien busca un tratado, y no un título de Ceremonias o de Caminos de Ifá, encuentra aquí esa formulación concreta. Con 48 páginas, es una pieza breve para consultar ese asunto específico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda y consta de 48 páginas. Ese formato corto facilita llevarlo al ile o tenerlo a mano durante la ceremonia. Al ser breve, se consulta rápido y no ocupa espacio en la estantería.",
+      "texto": "48 páginas en tapa blanda publicó Lulu Press el 2012-01-19. Tratado de los Tableros de Ifá lleva el ISBN 9781257992645 en su edición en castellano. No aparece otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Caminos de Ifá. Eyiogbe y Omolúos y Caminos de Ifá. Ika y Omolúos, este tratado es mucho más acotado que los de caminos por signo. Mientras esos desarrollan cada signo, el de 48 páginas se centra solo en los tableros.",
+      "texto": "Ceremonias del Ebbó de Ifá comparte Ifá y autor, Ernesto Valdés Jane, con Tratado de los Tableros de Ifá. Se diferencia en el planteamiento del título: Ceremonias del Ebbó frente a Tratado de los Tableros. Ceremonias preliminares de Untefá cambia además el término final por Untefá.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781105074110",
-        "isbn-9781105074226"
+        "isbn-9781257990283",
+        "isbn-9781105061820"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ff7d8cd404b2bcb",
+  "fuente_hash": "5b04796f64302a4b",
   "origen": "meta-web"
 }

@@ -4,45 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela larga sobre libros, infancia y un secreto guardado durante años. No encaja con quien prefiera una lectura breve o una historia sin misterio del pasado.",
+      "texto": "Los lazos invisibles combina una investigación sobre el pasado con una historia vinculada a los libros y los recuerdos de infancia. Kate Morton sitúa a Bel Wilder ante Iris Archer, una escritora que guarda un secreto relacionado con un cuento de hadas y una casa abandonada en los Cotswolds.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Kate Morton plantea el viaje de una editora australiana a los Cotswolds para conseguir los derechos de un cuento de hadas olvidado. La negativa de Iris Archer abre el conflicto, ligado a una casita abandonada y a un acto violento.",
+      "texto": "Bel Wilder viaja a los Cotswolds para negociar con Iris Archer los derechos de un cuento de hadas antiguo. La negativa de la escritora conduce a un misterio relacionado con una casa abandonada y un episodio de violencia ocurrido en el bosque. Los lazos invisibles construye su conflicto alrededor de los secretos que Iris conserva sobre ese lugar y su relación con el cuento del mirlo.",
       "evidencias": [
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 580 páginas aguantan mejor la relectura y el regalo. En Kindle, ese mismo volumen se lleva en el móvil sin cargar el ejemplar impreso.",
+      "texto": "Suma de Letras publica Los lazos invisibles en tapa dura, con 580 páginas en castellano. También figura una versión Kindle de la novela de Kate Morton. La edición impresa está fechada el 1 de abril de 2027 y reúne en ese volumen la historia de Bel Wilder e Iris Archer.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, este libro es una novela con editora, escritora y secreto, no un texto presentado como memorias. También se distingue de (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, por la autoría única de Kate Morton y por sus 580 páginas.",
+      "texto": "Corazón tan blanco (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) comparte con Los lazos invisibles la importancia de los secretos y de una violencia que condiciona el relato. En la novela de Kate Morton, el misterio se vincula a un cuento de hadas y a una casa en los Cotswolds; en la de Javier Marías, el conflicto gira alrededor del matrimonio, el asesinato y el silencio.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9788466397131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "afe35e7ab6304286",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

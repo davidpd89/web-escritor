@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que empieza con libros breves, de 24 páginas, para mirar y manipular. Quien busque una historia larga para lectores autónomos encontrará aquí un formato mucho más corto.",
+      "texto": "Lectores en edad infantil y familias que buscan un libro breve de Lucie Albon encajan con esta obra de 24 páginas. Quienes esperen tramas extensas o textos complejos para adultos no encontrarán aquí ese desarrollo.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa dura y libro de cartón, con 24 páginas, pensado para manos pequeñas y uso repetido. Esa rigidez ayuda a que aguante mejor el manejo diario que un álbum de páginas finas.",
+      "texto": "El formato de tapa dura de Editorial Kókinos, presentado como libro de cartón de 24 páginas, resiste mejor el manejo frecuente y encaja como regalo infantil. No ofrece alternativa en ebook ni audiolibro en el catálogo actual.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "52aa60b05e3ac749",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

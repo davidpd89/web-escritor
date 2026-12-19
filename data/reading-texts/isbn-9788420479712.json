@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788420479712",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casiodoro de Reina aparece como autor de una edición adulta de religión y espiritualidad con 3592 páginas. Quien busque una lectura breve o un texto devocional corto encontrará aquí un volumen de consulta mucho más extenso.",
+      "texto": "Estudiosos de la historia de la lengua y lectores de textos bíblicos clásicos tienen aquí la traducción de Casiodoro de Reina. Sus 3592 páginas exigen un recorrido largo, pensado para consulta filológica, histórica o devocional continuada. El título remite a la edición de Basilea de 1569, lo que define su peso documental.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La Biblia del Oso (Libros históricos I | Libros históricos II | Libros proféticos y sapienciales | Nuevo testamento): Según la traducción de Casiodoro ... en Basilea en el año 1569 (Hispánica) es la edición de Alfaguara de 2021-11-11. Reúne libros históricos, libros proféticos y sapienciales y Nuevo testamento en tapa blanda.",
+      "texto": "Alfaguara publica el 2021-11-11 esta edición en tapa blanda de 3592 páginas en castellano. Agrupa libros históricos, proféticos, sapienciales y Nuevo Testamento a partir de la traducción de Casiodoro de Reina. Su ISBN 9788420479712 la identifica como entrega de la línea Hispánica.",
       "evidencias": [
-        "titulo",
         "editorial",
         "fecha_publicacion",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El corpus bíblico se presenta aquí como testimonio histórico de la traducción renacentista en español. Reúne libros históricos, proféticos, sapienciales y Nuevo Testamento con el marco de la edición de Basilea de 1569. En el catálogo figura bajo religión y espiritualidad sin comentarios modernos extensos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para las 3592 páginas de la edición de Alfaguara. El grosor resultante lo hace más adecuado para consultarlo apoyado en una mesa que para sostenerlo durante una lectura larga. También conviene reservarle un hueco amplio en la estantería y evitar llevarlo a diario en la bolsa.",
+      "texto": "Tapa blanda es la única opción recogida para este volumen de 3592 páginas de Alfaguara. No hay alternativa en tapa dura, lectura digital ni audio en esta ficha. La dimensión del tomo convierte la manipulación sobre mesa en el escenario habitual de consulta.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -32,19 +44,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, comparte el ámbito religioso, pero plantea perspectivas para la Iglesia. 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer, se orienta en cambio a la evangelizacion.",
+      "texto": "Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización) ofrece una guía de uso, mientras que este volumen entrega el texto completo de 1569. Por su parte, Apocalipsis Del Apostol S. Juan Traducido Al Castellano Según La Vulgata, Con Anotaciones Historicas, Dogmáticas Y Morales De D. Antonio Pereira De Figueiredo se centra en un solo libro con aparato anotado.",
       "evidencias": [
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9798988975045",
-        "isbn-9788413686349"
+        "isbn-9781021289759",
+        "isbn-9788497156899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a62825a34aa595b",
-  "origen": "meta-web"
+  "fuente_hash": "91467f32c289fda4",
+  "origen": "gemini-web"
 }

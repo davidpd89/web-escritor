@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y clásicos que quieren acercarse a Ana de las tejas verdes: Novela Gráfica, con 240 páginas de Mariah Marsden y Brenna Thummler. No encaja con quien busque la novela original sin versión gráfica, porque esta edición es novela gráfica en tapa blanda.",
+      "texto": "Ana de las tejas verdes: Novela Gráfica presenta una obra clásica en formato de cómic, dentro del ámbito infantil y juvenil. Mariah Marsden y Brenna Thummler firman este volumen de 240 páginas, cuya propuesta narrativa se identifica expresamente como novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda con 240 páginas y también en Kindle. La tapa blanda facilita la lectura visual a doble página, el Kindle lleva las 240 páginas en la tableta para leer en desplazamientos.",
+      "texto": "Las 240 páginas de Ana de las tejas verdes: Novela Gráfica corresponden a la edición en tapa blanda de Maeva Ediciones. El título también figura en formato Kindle, de modo que existen una opción impresa y otra digital para esta obra de Mariah Marsden y Brenna Thummler.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Sábanas, de Brenna Thummler, esta Ana de las tejas verdes: Novela Gráfica comparte ilustradora pero parte de un clásico previo. Sábanas es obra propia de la autora, mientras que esta reinterpreta un texto anterior en formato de novela gráfica.",
+      "texto": "Frágiles comparte con Ana de las tejas verdes: Novela Gráfica la participación de Brenna Thummler, aunque el segundo título adapta un clásico literario. También puede compararse con El club de las canguro 16: Kristy y el desastre con patas (Novela gráfica), de Ellen T. Crenshaw, por su presentación gráfica; la diferencia identificable es que Ana de las tejas verdes: Novela Gráfica pertenece además al ámbito de los clásicos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418809415"
+        "isbn-9788418809835",
+        "isbn-9791388136375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b65c03182307aadf",
-  "origen": "meta-web"
+  "fuente_hash": "4aee698694bcf4bd",
+  "origen": "copilot-web"
 }

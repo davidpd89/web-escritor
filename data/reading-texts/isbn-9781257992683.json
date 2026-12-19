@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781257992683",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Religión y espiritualidad interesados en las ceremonias y los caminos de Ogún. Ceremonias y Caminos de Ogún, de Ernesto Valdés Jane, no encaja con quien busca novela o un manual de historia general.",
+      "texto": "Ogún da nombre al volumen Ceremonias y Caminos de Ogún, de Ernesto Valdés Jane, clasificado en religión y espiritualidad. La decisión pasa por buscar ceremonias y caminos vinculados nominalmente a Ogún. No lleva indicación de tomo ni una segunda parte tras punto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ceremonias y Caminos de Ogún aparece únicamente en Tapa blanda, edición de Lulu.com en castellano. Con 72 páginas, es un volumen breve que cabe en cualquier bolsa y se consulta en ratos cortos, con buen manejo para notas. No figura en Kindle ni en audiolibro, así que no ofrece lectura en el móvil ni escucha.",
+      "texto": "72 páginas alcanza el libro de Ogún en tapa blanda. La editorial indicada para esta edición es Lulu.com.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminos de Ifá. Eyiogbe y Omolúos es del mismo Ernesto Valdés Jane y comparte ámbito de religión y espiritualidad con Ceremonias y Caminos de Ogún. La diferencia está en que uno se centra en Ogún y el otro en Eyiogbe.",
+      "texto": "Ogún frente a Eggun marca la diferencia con Ceremonias y Caminos de Eggun, aunque la estructura ceremonias y caminos se repite. Ceremonias y Caminos de Inle ofrece la misma fórmula con Inle como nombre central. Ernesto Valdés Jane firma los tres títulos.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781257990153",
+        "isbn-9781105061790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "539fee47936163d6",
+  "fuente_hash": "7a573ce59469519e",
   "origen": "meta-web"
 }

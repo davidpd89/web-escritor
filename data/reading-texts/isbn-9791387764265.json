@@ -1,39 +1,51 @@
 {
   "id": "isbn-9791387764265",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnado de ciclos formativos que necesita técnicas de higiene, movilización, alimentación y cuidados de personas mayores y dependientes. No encaja como lectura general de autoayuda: son 370 páginas de manual.",
+      "texto": "Personas mayores y dependientes son el centro del Manual para el cuidado de personas mayores y dependientes, de Beatriz Coronado García. Quien cursa CICLOS FORMATIVOS y necesita higiene, movilización y alimentación encuentra esos tres frentes en el subtítulo.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Higiene, movilización, alimentación y cuidados organizan el manual de Beatriz Coronado García para CICLOS FORMATIVOS. Ra-ma S.a. Editorial y Publicaciones lo edita en 370 páginas en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda y suma 370 páginas. Es práctica para tenerla abierta mientras se repasan técnicas de higiene, movilización y alimentación.",
+      "texto": "370 páginas alcanza este manual de Beatriz Coronado García en tapa blanda, publicado por Ra-ma S.a. Editorial y Publicaciones. Kindle no figura entre los formatos disponibles para el volumen de CICLOS FORMATIVOS.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con (IFCD0099) Inteligencia artificial generativa y mejora de la productividad (CERTIFICADOS DE PROFESIONALIDAD) por la autoría de Beatriz Coronado García y el carácter formativo. Se diferencia en el campo: cuidados de personas mayores frente a productividad.",
+      "texto": "Cuidados cognitivos y apoyo emocional a personas mayores y dependientes (CICLOS FORMATIVOS), de Beatriz Coronado García, comparte público y colección formativa con este manual. Aquel se centra en lo cognitivo y emocional; este, en higiene, movilización y alimentación.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788410360860"
+        "isbn-9791387764289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f69794463351cb8",
+  "fuente_hash": "e8874eea927341bb",
   "origen": "meta-web"
 }

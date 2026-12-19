@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida imposible (Novela contemporánea), de Matt Haig, encaja con quien busca narrativa contemporánea con elementos de fantasía. Sus 416 páginas piden una lectura seguida, así que no encaja con quien prefiera relatos breves o lecturas infantiles.",
+      "texto": "Encaja con lectores adultos de fantasía que buscan novela contemporánea de Matt Haig. No encaja con quien prefiera libros breves, porque llega a 416 páginas.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que aguanta bien la relectura de sus 416 páginas y el regalo. Al ser la única opción de los formatos disponibles, la decisión es entre comprarlo así o esperar a otra edición.",
+      "texto": "Solo consta en tapa dura, la opción más resistente para conservar La vida imposible (Novela contemporánea), de Matt Haig, y para regalarla sin que se doble en el bolso. El inconveniente es el peso de sus 416 páginas: se lee mejor en casa, en un sillón o con mochila. Quien lea sobre todo en transporte echará en falta una edición flexible o digital.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El Tren de la Medianoche, de Matt Haig, por compartir autoría y el terreno de la fantasía. Se diferencia de La Biblioteca de la Medianoche: La novela gráfica, de Matt Haig, porque La vida imposible (Novela contemporánea) se presenta como novela contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387596491",
+        "isbn-9791387596521"
       ]
     }
   ],

@@ -1,46 +1,45 @@
 {
   "id": "isbn-9781387385072",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una introducción a la economía internacional firmada por Gabriel Boragina en castellano, con 272 páginas en tapa blanda. No encaja si busca narrativa o un manual centrado solo en gestión del talento.",
+      "texto": "La economía internacional constituye el asunto central de Elementos de economía internacional, de Gabriel Boragina. Su enfoque temático se distingue del de los libros dedicados a la gestión de una empresa concreta: el título sitúa el análisis en el ámbito económico internacional. El volumen tiene 272 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Lulu Press, con 272 páginas. Ese formato permite subrayar y llevarlo en la mochila para consulta, y la edición de 2017-11-25 es la que figura en la ficha.",
+      "texto": "Elementos de economía internacional tiene una edición de 272 páginas en tapa blanda publicada por Lulu Press. El libro está en castellano, lleva el ISBN 9781387385072 y apareció el 25 de noviembre de 2017.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "idioma",
+        "isbn13",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que aborda el sistema fiscal español, este libro de Gabriel Boragina trata economía internacional. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte la etiqueta de economía y empresa, pero uno es comercio exterior y el otro gestión y transformación digital.",
+      "texto": "Elementos de economía internacional y Análisis del comercio internacional de bienes culturales en España coinciden en situar el ámbito internacional dentro del estudio económico. Gabriel Boragina aborda en su título los elementos de la economía internacional, mientras que Andrea Pérez Alonso delimita su análisis al comercio de bienes culturales en España.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9791388535505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "768552ada83d6e32",
-  "origen": "meta-web"
+  "fuente_hash": "36bc1279b140c4b7",
+  "origen": "copilot-web"
 }

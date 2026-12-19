@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788411723695",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca los libros de Enoc dentro del esoterismo y la religión y espiritualidad. No encaja con quien busca una novela o una explicación científica, porque se presenta como texto religioso.",
+      "texto": "El interés por los escritos religiosos vinculados a Enoc y su dimensión esotérica define el perfil de lector de este volumen. Su planteamiento editorial sitúa estos textos dentro del estudio de la espiritualidad y el esoterismo.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,19 +12,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 240 páginas. Ese formato facilita subrayar y volver a pasajes concretos sin cargar un volumen pesado.",
+      "texto": "Los libros de Enoc (Esoterismo) cuenta con una presentación impresa de 240 páginas en castellano, publicada por Ediciones Obelisco el 13 de abril de 2026. Su encuadernación es de tapa blanda y constituye el único formato comercial de este volumen de temática religiosa y esotérica, sin variantes en tapa dura, Kindle o audiolibro.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es El libro de Enoc, también atribuido a Anónimo. Frente a Curso Superior De Religion, comparte el terreno religioso, pero este se identifica expresamente con Enoc y el esoterismo.",
+      "texto": "El libro de Enoc comparte directamente la materia religiosa anunciada en el título de este volumen. La denominación en plural de Los libros de Enoc (Esoterismo) y su adscripción esotérica distinguen su presentación editorial de la otra obra. Curso Superior De Religion ofrece una aproximación de carácter formativo a la materia religiosa, frente al interés específico por los escritos enóquicos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781021250063",
@@ -34,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdfa3c0137ecd91a",
-  "origen": "meta-web"
+  "fuente_hash": "85dd9e5a644ed958",
+  "origen": "chatgpt-web"
 }

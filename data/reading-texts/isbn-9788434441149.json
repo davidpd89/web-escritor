@@ -4,46 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta la novela histórica de intriga, con un viaje real por España entre 1668 y 1669 como base. Quien busque fantasía o una trama actual no encontrará ese planteamiento en la misión secreta de Cosimo III.",
+      "texto": "El viaje de Cosimo de' Medici por España entre 1668 y 1669 sirve de base a una novela histórica centrada en intrigas políticas y conflictos personales. El príncipe espía: Cosimo III en la España de la Regencia sigue a un heredero del Gran Ducado de Toscana que debe investigar en secreto la situación de la monarquía hispánica mientras afronta sus propias obligaciones familiares.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una novela de época construida alrededor del desplazamiento de Cosimo III por territorio español. Bajo la apariencia de peregrinaje, el protagonista observa la corte y cumple un encargo confidencial de su padre.",
-      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Editorial Ariel, adecuada para leer en casa, conservarla en la estantería o regalarla sin que las cubiertas se doblen con facilidad. Con 336 páginas tiene presencia de novela histórica de fondo de biblioteca, pero resulta menos práctica para llevar a diario en un bolso pequeño que una edición flexible.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con La leyenda de la Peregrina (Novela), de Carmen Posadas, por su condición de novela vinculada a un pasado histórico. Frente a Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, centrada en la prehistoria, El príncipe espía: Cosimo III en la España de la Regencia se sitúa en 1668.",
+      "modulo": "encaje_documentado",
+      "texto": "La misión encomendada por el padre de Cosimo de' Medici introduce una trama de espionaje dentro de una biografía novelada. Lorenzo De Medici combina el recorrido del heredero por la Península Ibérica con las tensiones de la España de la Regencia. El conflicto enfrenta las obligaciones dinásticas del protagonista con sus convicciones religiosas y sus sentimientos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El príncipe espía: Cosimo III en la España de la Regencia se presenta en tapa dura, con 336 páginas en castellano. Editorial Ariel publica esta edición de la novela de Lorenzo De Medici, identificada con el ISBN 9788434441149. La fecha de publicación editorial es el 13 de enero de 2027.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La leyenda de la Peregrina (Novela) y El príncipe espía: Cosimo III en la España de la Regencia permiten comparar dos novelas vinculadas a la recreación histórica. La segunda sitúa su conflicto en el viaje de Cosimo de' Medici por España entre 1668 y 1669, con una misión secreta relacionada con la monarquía hispánica. Bajo las cenizas de Pompeya ofrece otro punto de comparación por la presencia de un secreto, aunque la intriga de Lorenzo De Medici gira alrededor de un encargo político y familiar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788467067132",
-        "isbn-9788423370849"
+        "isbn-9788467084870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb49b615a352aeb8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,38 +1,39 @@
 {
   "id": "isbn-9788417898694",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan textos cortos de Alba Ramírez Guijarro vinculados a Arte y diseño. Son 82 páginas en castellano, en tapa blanda, publicadas el 15 de noviembre de 2019. No encaja con quien busque novela extensa o relato en verso largo.",
+      "texto": "Markos Pe (FONDO) pertenece al ámbito del arte y el diseño y está firmado por Alba Ramírez Guijarro. Su identificación con FONDO y su extensión de 82 páginas lo sitúan como una obra breve dentro de esta clasificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ápeiron Ediciones cuenta con 82 páginas en castellano y fecha de 15 de noviembre de 2019. Pesa poco, se subraya sin miedo y cabe en una carpeta para clase o taller de arte. Como libro breve, se presta al regalo y a la lectura en una sentada.",
+      "texto": "Markos Pe (FONDO) tiene una edición de 82 páginas en tapa blanda. Ápeiron Ediciones publicó este volumen de Alba Ramírez Guijarro en castellano en noviembre de 2019. La presentación editorial conserva la identificación FONDO.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "autores",
         "idioma",
         "fecha_publicacion",
-        "editorial",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Secuestrados (Máscaras) comparte autora y editorial, Ápeiron Ediciones, y la condición de título corto en castellano. Ambos aparecen como de Alba Ramírez Guijarro. Cambia la obra en sí, manteniendo el mismo entorno de edición.",
+      "texto": "Secuestrados (Máscaras) comparte con Markos Pe (FONDO) la autoría de Alba Ramírez Guijarro y una presentación mediante títulos breves acompañados de una identificación editorial. La diferencia está en esas denominaciones: Secuestrados (Máscaras) aparece asociado a Máscaras, mientras que Markos Pe (FONDO) se identifica con FONDO y está clasificado como arte y diseño.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "editorial",
-        "idioma"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788494546242"
@@ -41,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0af8f923dd19bf0c",
-  "origen": "meta-web"
+  "fuente_hash": "5996c9fb9facb9ac",
+  "origen": "copilot-web"
 }

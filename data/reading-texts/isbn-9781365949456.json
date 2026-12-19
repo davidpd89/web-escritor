@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee poesía breve en castellano y busca un poemario de 70 páginas. Edmundo Farolán Romero firma Soledades desde Lulu.com en tapa blanda. No encaja con quien busque novela o manual extenso.",
+      "texto": "Edmundo Farolán Romero firma Soledades, un conjunto de poemas donde el título anuncia la soledad como motivo central. Con 70 páginas y salida en Lulu.com en 2017, queda como lectura breve frente a poemarios más extensos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Lulu.com, con 70 páginas. Es un volumen muy ligero para llevar y leer en intervalos cortos. La encuadernación blanda es habitual en poemarios de este tamaño.",
+      "texto": "Soledades, de Edmundo Farolán Romero, consta como Tapa blanda · Lulu.com desde el 8 de mayo de 2017. El ISBN 9781365949456 corresponde a 70 páginas en castellano. Esa encuadernación blanda es la única variante recogida, sin versión digital asociada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "fecha_publicacion",
+        "isbn13",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 100 poemas para matar el tiempo, de Manuel Vivanco, por compartir género de poesía en castellano y edición breve. Frente a (B)andadas, de David Rejas Plazas, ambos son poemarios en tapa blanda, cambiando de autor y de tono personal de cada autor.",
+      "texto": "Flores de cristal comparte con Soledades un título de imagen breve y simbólica. Se diferencia porque Flores de cristal lleva dos firmas, Eduardo Benítez Romero y Lola Deán Guelbenzu, frente a la autoría única de Edmundo Farolán Romero.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9791387719920"
       ]
     }
   ],

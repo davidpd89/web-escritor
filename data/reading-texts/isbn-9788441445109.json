@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el pensamiento clásico sobre la república y en la filosofía política de Cicerón. No encaja con quien busque un ensayo sobre la política actual o una narración histórica con trama y personajes.",
+      "texto": "Cicerón reflexiona sobre la república en 160 páginas para quien se interesa por la política y el pensamiento clásico. Quien espere una novela histórica o un manual de actualidad encontrará un texto de otro tipo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 160 páginas se leen con calma en pocas sesiones y se consultan con facilidad para volver a un pasaje concreto. Es la única opción disponible y se adapta bien a una lectura atenta de un texto clásico breve.",
+      "texto": "Sobre la República, de Cicerón, llega en tapa blanda con 160 páginas, un tamaño cómodo para llevarlo a clase o leerlo en trayectos cortos. El papel permite anotar al margen y comparar pasajes sin depender de una pantalla. No hay Kindle ni audiolibro entre los formatos disponibles, así que la elección es el ejemplar físico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Catolicismo romano y forma política: Römischer katholizismus und politische form (Clásicos - Clásicos del Pensamiento), de Carl Schmitt, también aborda la forma política desde el pensamiento. Sobre la República se diferencia por la autoría de Cicerón y por poner la república en el centro del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430952045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e138f7390b8dbe1",
+  "fuente_hash": "ec8e14e97149bf79",
   "origen": "meta-web"
 }

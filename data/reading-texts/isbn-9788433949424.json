@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen la serie de Solvej Balle y buscan una novela breve sobre un tiempo detenido, con Tara atrapada en un bucle iniciado un 18 de noviembre. Quien prefiera una historia cerrada en un solo tomo encontrará aquí una entrega intermedia, identificada en el título como III.",
+      "texto": "El volumen del tiempo III (Panorama de narrativas) pertenece a la ciencia ficción y se relaciona con una historia de tiempo detenido y repetición temporal. Solvej Balle plantea una lectura para adultos interesados en narraciones que alteran la experiencia del tiempo. Su enfoque resulta menos afín a quienes buscan realismo cotidiano sin elementos especulativos o una novela independiente de otras entregas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 208 páginas manejables para leer y subrayar en papel sin cargar un volumen grueso. En Kindle, esa misma extensión se lleva en el móvil y permite retomar la lectura en trayectos cortos.",
+      "texto": "Las 208 páginas de El volumen del tiempo III (Panorama de narrativas) pueden leerse en tapa blanda o Kindle. La tapa blanda ofrece un ejemplar físico manejable para leer y conservar; Kindle permite llevar el texto en formato digital y continuar la lectura desde dispositivos compatibles. La edición en papel está publicada por Editorial Anagrama.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El volumen del tiempo IV es la lectura más directamente relacionada con El volumen del tiempo III (Panorama de narrativas), ya que ambas obras son de Solvej Balle. En el primero, Tara continúa atrapada en un bucle temporal iniciado un 18 de noviembre y aparecen otros personajes en esa situación. Los títulos identifican las entregas como IV y III, respectivamente, dentro de una misma propuesta de ciencia ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788433951250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c100c19ca15d8ec",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

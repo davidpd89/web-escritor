@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que siguen a Alan Parks y la Serie Harry McCoy. El título lo identifica como el n.º 6, así que quien empiece por aquí se encontrará con una trama que presupone entregas anteriores.",
+      "texto": "Cualquiera puede morir en junio (Serie Harry McCoy, 6), de Alan Parks, suma 352 páginas de misterio y el título lo identifica como el n.º 6. Encaja con quien ya sigue a Harry McCoy o acepta entrar en una serie avanzada. Quien quiera empezar por el principio tendrá que buscar entregas anteriores.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en libro de bolsillo de Maxi-tusquets, con 352 páginas. Ese formato compacto se lleva bien de viaje y permite seguir la serie sin ocupar demasiado espacio en la estantería.",
+      "texto": "Alan Parks llega en libro de bolsillo y tapa blanda, con 352 páginas para transporte diario. Cualquiera puede morir en junio (Serie Harry McCoy, 6) se lleva en mochila o bolso y se lee en trayectos. En estantería ocupará menos que un volumen grande de misterio.",
       "evidencias": [
+        "autores",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enero sangriento: 1 (MAXI) es el primer volumen de la misma serie de Alan Parks y permite empezar por el orden de la historia. Muerte en abril: 4 (MAXI) también pertenece a la Serie Harry McCoy, pero queda dos entregas antes de esta y no sustituye a las anteriores.",
+      "texto": "Enero sangriento: 1, de Alan Parks, permite empezar la serie antes del n.º 6 que anuncia Cualquiera puede morir en junio (Serie Harry McCoy, 6). Muerte en abril: 4, de Alan Parks, queda más cerca en numeración y mantiene autor y meses en el título. Elegir uno u otro depende de si se quiere orden completo o avance rápido.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -36,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2395d1e2ada07ebc",
+  "fuente_hash": "414710bd4ecc3b73",
   "origen": "meta-web"
 }

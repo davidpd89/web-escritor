@@ -1,47 +1,51 @@
 {
   "id": "isbn-9791388074226",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere revisar Star Wars: El Imperio contraataca escena por escena, de Hoth a Dagobah y la Ciudad de las Nubes. No encaja con quien busque una novela nueva, porque Alberto López Calvo analiza la película de 1980.",
+      "texto": "Alberto López Calvo analiza cada fotograma de Star Wars: El Imperio contraataca, estrenada en 1980. Quien quiera ese nivel de detalle sobre Hoth, Dagobah y la Ciudad de las Nubes tiene aquí su libro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de análisis minucioso de cada fotograma del Episodio V, con intrahistorias de producción y anécdotas de rodaje. El recorrido sigue la batalla de Hoth, el entrenamiento en Dagobah y la revelación en la Ciudad de las Nubes.",
-      "evidencias": [
-        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, con 288 páginas para consultar el análisis en papel y volver a escenas concretas. Es el único formato recogido para esta edición de Plan B Publicaciones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Hoth, Dagobah y la Ciudad de las Nubes ordenan el análisis escena por escena del Episodio V. Intrahistorias de producción y anécdotas de rodaje completan el enfoque de Alberto López Calvo.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Alberto López Calvo analiza el Episodio V en 288 páginas en tapa dura de Plan B Publicaciones. Hoth, Dagobah y la Ciudad de las Nubes se recorren en ese único volumen impreso. No constan Kindle ni audiolibro.",
+      "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 100 años de Pulgarcito: La revista donde empezó todo, también centrado en una obra de cultura popular con historia propia. Se diferencia porque este se limita al Episodio V y a su rodaje, no a una revista.",
+      "texto": "The Crow: La historia definitiva, de Jeff Bond, también reconstruye un rodaje, el de El cuervo, película de 1994. Star Wars: Escena por escena: Episodio V se limita a una sola película, El Imperio contraataca, fotograma a fotograma.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788402425171"
+        "isbn-9788467986228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e162d774df53862",
+  "fuente_hash": "952ee478ebf7b525",
   "origen": "meta-web"
 }

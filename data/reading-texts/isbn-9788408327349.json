@@ -4,51 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina en casa y quiere un recetario amplio de Karlos Arguiñano con trucos y consejos para usar a diario. No encaja con quien busque un libro de cocina breve o centrado en una sola técnica.",
+      "texto": "Las recetas, los trucos y los consejos culinarios de Karlos Arguiñano constituyen el contenido de El gran libro de Karlos Arguiñano. El recetario está planteado para todos los públicos y reúne preparaciones con las explicaciones prácticas del cocinero.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El gran libro de Karlos Arguiñano, de Karlos Arguiñano, reúne recetas junto con trucos y consejos del autor. Con 704 páginas, funciona como obra de consulta para preparar platos y resolver dudas en la cocina.",
+      "texto": "El gran libro de Karlos Arguiñano reúne recetas junto con trucos y consejos para cocinar. Sus 704 páginas permiten consultar tanto las preparaciones como las indicaciones prácticas de Karlos Arguiñano. Editorial Planeta presenta el conjunto como una obra de referencia dentro de su producción culinaria.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 704 páginas aguantan mejor el uso frecuente en la cocina y el regalo. En Kindle se consulta en el móvil y permite buscar una receta sin ocupar espacio en la encimera.",
+      "texto": "El gran libro de Karlos Arguiñano cuenta con una edición de tapa dura con sobrecubierta y una versión Kindle. El volumen físico publicado por Editorial Planeta tiene 704 páginas y está escrito en castellano. Su fecha de publicación editorial es el 18 de noviembre de 2026.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 101 platos de pescado y marisco (SABORES), de Jeni Wright, que se centra en pescado y marisco, este libro de Karlos Arguiñano abarca un repertorio más amplio con trucos y consejos. Frente a 20 minutos ¡y listo!, de Jamie Oliver, coincide en la cocina práctica para el día a día, pero se diferencia por su extensión y su función de recetario de referencia.",
+      "texto": "España a mi manera: Comer, beber y cocinar (Grandes chefs) comparte con El gran libro de Karlos Arguiñano el protagonismo de las recetas de un cocinero reconocido. José Andrés selecciona y versiona platos tradicionales españoles, acompañándolos de historias y lugares. Karlos Arguiñano reúne una propuesta más general de recetas, trucos y consejos culinarios.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425342295",
-        "isbn-9788425374074"
+        "isbn-9788408329473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a223c43ee3ba74ca",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

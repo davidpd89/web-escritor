@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere relatos de Bohumil Hrabal en castellano y disfruta de las colecciones breves de narrativa contemporánea. No es para quien busque una novela unitaria, porque Señor Kafka: y otros cuentos (Otras Latitudes) reúne cuentos en 160 páginas.",
+      "texto": "Señor Kafka: y otros cuentos (Otras Latitudes) anuncia cuentos de Bohumil Hrabal y se clasifica como relatos. Son 160 páginas en castellano para quien quiera piezas breves reunidas, con el señor Kafka del título como primera referencia.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Señor Kafka: y otros cuentos (Otras Latitudes) está registrado solo en tapa blanda en castellano, con 160 páginas editadas por Nórdica Libros. Las 160 páginas permiten dosificar un cuento por noche sin que el tomo pese. La ficha no lista tapa dura ni Kindle, así que el formato disponible es ese rústica.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "editorial",
         "idioma"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Dentro de Otras Latitudes, Nórdica Libros lo ofrece en tapa blanda y en Kindle. La fecha de publicación citada para esta edición es 2023-09-18, con esas dos opciones de lectura.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Mi gato Autícko (Narrativa) también es de Bohumil Hrabal y breve, pero es una narrativa centrada en un animal, mientras este es Señor Kafka: y otros cuentos (Otras Latitudes) como colección. Con Evangelio esquizofrénico (Escalones) comparte autor y tapa blanda, aunque aquel no es antología de cuentos.",
+      "texto": "Evangelio esquizofrénico (Escalones) comparte autor, Bohumil Hrabal, con Señor Kafka: y otros cuentos (Otras Latitudes). Se diferencian en la forma anunciada: otros cuentos en un caso y un evangelio esquizofrénico en el otro.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788494888113",
-        "isbn-9788416734092"
+        "isbn-9788494888113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4718197e87841208",
+  "fuente_hash": "0e114ccbb8cf9959",
   "origen": "meta-web"
 }

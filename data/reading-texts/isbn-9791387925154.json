@@ -1,40 +1,47 @@
 {
   "id": "isbn-9791387925154",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para profesionales o estudiantes de Derecho que consultan materia procesal en un manual de referencia. Sus 2164 páginas lo descartan para una lectura general o para quien busque una introducción breve.",
+      "texto": "Procesal en 2026 resume el campo de este Memento de Lefebvre-El Derecho, en derecho y manuales y formación. Quien consulta cuestiones procesales de ese año tiene un volumen de 2164 páginas publicado el 2026-03-30.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, pese a sus 2164 páginas, por lo que su uso natural es la consulta en mesa o despacho. No consta Kindle para buscar y transportar ese volumen en un dispositivo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Código Civil Comentado 13ª EDICIÓN: Colección Tribunal Supremo, también de Lefebvre-El Derecho, por su uso jurídico de consulta. Memento Procesal 2026 se diferencia por centrarse en lo procesal y por alcanzar 2164 páginas.",
+      "texto": "2164 páginas en tapa blanda forman Memento Procesal 2026, en castellano y con ISBN 9791387925154. No consta tapa dura entre los formatos de esta edición de Lefebvre-El Derecho, fechada el 2026-03-30 e incluida en derecho y en manuales y formación, así que el dato decisivo es que corresponde a la materia procesal de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ley General Tributaria Comentada 10ª edición: Colección Tribunal Supremo es una ley comentada tributaria, distinta de un memento procesal. Ambos son de Lefebvre-El Derecho, pero cambian materia y tipo de obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388366000"
+        "isbn-9791387925000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a257e07aef540a23",
+  "fuente_hash": "6113624a16481fc8",
   "origen": "meta-web"
 }

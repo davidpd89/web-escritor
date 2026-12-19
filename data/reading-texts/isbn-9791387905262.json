@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en la trayectoria de Miguel Costas y Renato Landeira y en el grupo Siniestro Total. Quien busque novela o un ensayo general sobre música encontrará aquí un relato de vida.",
+      "texto": "Se dirige a lectores interesados en Siniestro Total y en los recuerdos personales vinculados a su trayectoria. Su naturaleza memorialística y la autoría compartida entre Miguel Costas y Renato Landeira lo sitúan fuera de las preferencias de quienes buscan una historia de ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, ¡Esas palmas, coño!: Memorias supervivientes de un Siniestro Total (No ficción) se lee con comodidad y se lleva fuera con sus 352 páginas. Al ser el único formato disponible, la decisión se centra en esta edición de Roca Editorial.",
+      "texto": "La edición en tapa blanda de Roca Editorial reúne 352 páginas de contenido memorialístico. Su encuadernación flexible facilita llevar el libro durante los desplazamientos y permite incorporarlo a una colección personal de biografías y memorias sin recurrir a un volumen de tapa dura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción) comparte el interés por las trayectorias personales vinculadas a grupos musicales. Frente al relato firmado por Fernando Navarro, las memorias de Siniestro Total llevan la firma conjunta de Miguel Costas y Renato Landeira.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9fc83f6b26f9de11",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

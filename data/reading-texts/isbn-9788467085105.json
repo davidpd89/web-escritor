@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas policiacas que disfrutan examinando las coartadas y los secretos de un grupo reducido de sospechosos. El aislamiento provocado por una tormenta y la investigación de Miss Marple sitúan el interés en la deducción, más que en la persecución criminal.",
+      "texto": "Lucy Foley recupera a Miss Marple en los Alpes suizos en 1950, dentro de un hotel de lujo aislado por la nieve. Políticos, aristócratas y estrellas de cine comparten espacio con la anciana detective.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un misterio de recinto cerrado ambientado en 1950, con un hotel de montaña convertido en escenario de una investigación criminal. La muerte de un pasajero durante un trayecto en teleférico introduce un enigma que obliga a examinar las relaciones y los intereses de los huéspedes.",
+      "texto": "Un hombre sube vivo a un teleférico y aparece muerto en la cima del Grand Alpine Hotel. La tormenta corta la huida y convierte a los huéspedes en sospechosos mientras afloran secretos y traiciones.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 416 páginas y permite consultar pasajes anteriores mientras se reconstruyen las pistas del asesinato. La edición Kindle facilita transportar la novela completa en un dispositivo electrónico y ajustar el tamaño de la letra durante sesiones prolongadas de lectura.",
+      "texto": "416 páginas en tapa blanda publica Editorial Espasa, con Kindle como alternativa. El impreso pertenece a Biblioteca Agatha Christie, dato visible en el título completo.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 días hasta Navidad el planteamiento de suspense vinculado a una ambientación invernal o festiva. Mientras Per Jacobsen utiliza el concepto del thriller de adviento, Lucy Foley recupera una detective clásica y concentra el misterio en un establecimiento aislado por la nieve.",
+      "texto": "Noche eterna (Biblioteca Agatha Christie) comparte colección y universo de Agatha Christie, mientras Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie) está escrito por Lucy Foley. El enigma de Navidad sitúa su acción en Nochebuena de 1943, siete años antes del hotel alpino de 1950.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055063"
+        "isbn-9788467085099",
+        "isbn-9788419722263"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec1d098157be1135",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

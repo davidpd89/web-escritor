@@ -4,30 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El París de los sueños dormidos (Grijalbo Narrativa), de Noemí Quesada, encaja con quien busca narrativa contemporánea en castellano y una lectura de 304 páginas. No encaja con quien busca un manual o un libro de no ficción, porque la editorial lo sitúa en narrativa.",
+      "texto": "El París de los sueños dormidos encaja con lectores de narrativa contemporánea interesados en el misterio y las historias románticas. Su combinación de géneros se ajusta menos a quienes buscan exclusivamente una investigación criminal o una lectura de fantasía.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, El París de los sueños dormidos, de Noemí Quesada, tiene una sola autora en lugar de dos. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, se distingue por su autoría y su título, aunque ambos figuran en este mismo catálogo.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 304 páginas en un ejemplar físico que puede conservarse o prestarse después de la lectura. Kindle permite leer la obra en el móvil o en un lector electrónico sin cargar con el libro y ajustar el tamaño del texto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b13f99eac4d9912",
-  "origen": "meta-web"
+  "fuente_hash": "49fb4cba770f5feb",
+  "origen": "chatgpt-web"
 }

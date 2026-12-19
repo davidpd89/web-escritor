@@ -1,47 +1,48 @@
 {
   "id": "isbn-9781257632657",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Tuimm Sanat, de . Cyndarion, dentro de religión y espiritualidad. No encaja con quien espera novela o ensayo general, porque la editorial lo incluye en religión y espiritualidad.",
+      "texto": "Tuimm Sanat, de . Cyndarion, se inscribe en religión y espiritualidad. . Cyndarion firma este título publicado por Lulu.com.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tuimm Sanat, de . Cyndarion, consta solo en Tapa blanda, edición de Lulu.com en castellano con 239 páginas y publicación de 18 de abril de 2011. Al ser tapa blanda, permite subrayar, llevarlo en la mochila y manejarlo como libro de consulta sin depender de batería.",
+      "texto": "239 páginas suma Tuimm Sanat en tapa blanda de Lulu.com. Lulu.com la publicó en castellano el 2011-04-18, con ISBN 9781257632657. . Cyndarion aparece en un volumen extenso de religión y espiritualidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, ambos tratan creencias cristianas, pero el de William Jones es guía de estudio de obras de otro autor y Tuimm Sanat figura como obra de . Cyndarion. Frente a 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer, comparten lector interesado en vida de fe y tono expositivo, aunque el segundo se centra en obstáculos para evangelizar.",
+      "texto": "Camino del calvario comparte el ámbito de religión y espiritualidad de Tuimm Sanat. Tuimm Sanat lleva la firma de . Cyndarion, mientras Camino del calvario anuncia un calvario en su título.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781955761604",
-        "isbn-9798988975045"
+        "isbn-9781471095931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "276b6f2965abe81d",
+  "fuente_hash": "780d2bb69e7ce954",
   "origen": "meta-web"
 }

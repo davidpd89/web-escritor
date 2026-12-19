@@ -4,36 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Jane Austen en español en una edición de 448 páginas, con tono de clásicos y humor. No encaja con quien busca romance actual muy explícito o una lectura muy breve para un trayecto corto.",
+      "texto": "Jane Austen firma una novela de 448 páginas en tapa blanda, pensada para quien lee ficción clásica de relaciones y enredos sentimentales. Quien busque fantasía, thriller actual o una lectura muy breve encontrará otro tono y otra extensión.",
       "evidencias": [
         "autores",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Emma: 3 (Nueva) figura en Tapa blanda con 448 páginas, edición en castellano de Rinoceronte Editora publicada el 2026-11-18. Con esa extensión, el papel ayuda a seguir los diálogos largos, los malentendidos y el reparto, y a volver atrás para cotejar escenas. Al ser tapa blanda, se maneja bien para lectura continuada y para anotar a lápiz.",
+      "texto": "Solo consta tapa blanda, con 448 páginas que se transportan mejor que un volumen rígido equivalente. Sin Kindle ni audiolibro registrados, la lectura en móvil o de oído queda fuera de esta edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Emma, de Jane Austen, comparte autora y la historia de enredos amorosos contada con ironía, para el mismo público que disfruta del humor social. Con Emma (Biblioteca Jane Austen), de Jane Austen, también es de Jane Austen y mantiene tono y protagonistas, y cambia de colección para quien busca otra presentación del mismo clásico.",
+      "texto": "Emma (Pocket) presenta el mismo título de Jane Austen en otra edición señalada entre paréntesis. Persuasión, también de Jane Austen, cambia de novela manteniendo autora y condición clásica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399290813",
-        "isbn-9788408304982"
+        "isbn-9791387752606",
+        "isbn-9781387858644"
       ]
     }
   ],

@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de ciencia ficción que quieran 320 páginas de George Orwell en una edición en tapa dura. Quien busque imágenes o una lectura muy breve no encaja con esta propuesta.",
+      "texto": "Los aficionados a los clásicos de ciencia ficción son el público natural de esta novela de George Orwell. Sus 320 páginas corresponden a una lectura de extensión media, distinta de las propuestas infantiles breves o los relatos independientes.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Newton Compton Editores lo ofrece en tapa dura, con 320 páginas protegidas para conservar el ejemplar y releerlo. La cubierta rígida también ayuda si se quiere regalar una edición con presencia. Solo consta este formato en papel, sin lectura en pantalla.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con 1984. La novela gráfica: La Novela Gráfica/ Graphic Novel (Best Seller | Ficción) porque comparten base y autor, con diferencia de formato anunciada en el título. Frente a Lo mejor de George Orwell: 10 (UNIVERSO), aquí el título corresponde a una obra concreta.",
+      "modulo": "que_formato_elegir",
+      "texto": "Newton Compton Editores presenta este clásico en un volumen de 320 páginas con cubierta rígida. La encuadernación favorece su conservación en una biblioteca personal y protege el ejemplar durante las sucesivas relecturas.",
       "evidencias": [
-        "afines_catalogo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una alternativa ilustrada a la lectura convencional es 1984. La novela gráfica: La Novela Gráfica/ Graphic Novel (Best Seller | Ficción). Ambas versiones remiten a la misma obra de George Orwell, pero ofrecen experiencias diferentes: narración en prosa frente a narración mediante viñetas.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466352062",
-        "isbn-9788416827381"
+        "isbn-9788466352062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b56b62c8e48dd247",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

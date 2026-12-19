@@ -1,39 +1,45 @@
 {
   "id": "isbn-9791399267846",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual sobre granjas lecheras e industrias lácteas ecológicas y trabaja con producción o transformación. No encaja con quien busca una novela o una lectura de divulgación ligera, porque el contenido es técnico y está encuadrado en Manuales y formación.",
+      "texto": "Granjas lecheras e industrias lácteas ecológicas delimita el manual de Antonio Madrid Vicente al sector lácteo ecológico. Con 286 páginas, se orienta a quien trabaje ese ámbito y no la industria alimentaria entera.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 286 páginas se llevan fácil al campo, a la planta o al aula y permiten anotar al margen. Al ser el único formato, es la opción para consulta durante el trabajo.",
+      "texto": "Octubre de 2026 fecha Granjas lecheras e industrias lácteas ecológicas en Antonio Madrid Vicente, Editor. Son 286 páginas en castellano, en tapa blanda, identificadas por el ISBN 9791399267846. No se recoge otra presentación para ese título.",
       "evidencias": [
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autor y en carácter práctico con Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION), aunque aquel trata aceituna de mesa y este se centra en leche ecológica. Con Bioquímica de los alimentos (ALIMENTACION) comparte base de ciencia alimentaria, pero este aplica los conceptos a granjas e industrias lácteas concretas.",
+      "texto": "Viticultura y enología ecológicas comparte autor y el calificativo ecológicas, pero su sector es la viña y el vino. Manual técnico de industrias alimentarias (GENERAL) amplía el foco a las industrias alimentarias, sin limitarse a granjas lecheras.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412447453",
-        "isbn-9788412374889"
+        "isbn-9788412309362",
+        "isbn-9791399267822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c38acc4ee37c83ca",
+  "fuente_hash": "f72784cb75ca0c7c",
   "origen": "meta-web"
 }

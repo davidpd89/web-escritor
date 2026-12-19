@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la producción literaria de Mario Benedetti y en las obras vinculadas con la poesía y el relato. Responde a una búsqueda distinta de la de quienes prefieren novelas extensas articuladas alrededor de una trama de aventuras.",
+      "texto": "La poesía de Mario Benedetti marca el público de El porvenir de mi pasado / The Future of My Past: lectores adultos interesados en este género y en la obra del autor. Sus 200 páginas ofrecen una extensión concreta para quien busca poesía en castellano. No responde a la búsqueda de una novela de aventuras o de una narración centrada en una trama continuada.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen de Debolsillo contiene 200 páginas en tapa blanda y está publicado en castellano. El formato físico permite señalar fragmentos, incorporar anotaciones al margen y volver a determinados textos durante sucesivas sesiones de lectura.",
+      "texto": "Las 200 páginas de El porvenir de mi pasado / The Future of My Past se publican en tapa blanda bajo el sello Debolsillo. Es una edición física en castellano que permite consultar los textos y volver a ellos sin depender de un dispositivo electrónico. Por su extensión, también puede transportarse como libro de lectura habitual.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El amor, las mujeres y la vida (edición especial) (Best Seller | Ediciones Conmemorativas) comparte autoría con El porvenir de mi pasado / The Future of My Past: ambos son títulos de Mario Benedetti. También puede compararse con Poemas de amor. Antología: Selección y prólogo de Elvira Sastre (Hispánica), centrado expresamente en poemas amorosos. El segundo delimita su tema desde el título, mientras que El porvenir de mi pasado / The Future of My Past se presenta como una edición de poesía de 200 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466389341",
+        "isbn-9788420478043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "172e4d16e979290f",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

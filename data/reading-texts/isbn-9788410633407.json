@@ -1,42 +1,53 @@
 {
   "id": "isbn-9788410633407",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la colección de Equipo Eucaristía centrada en religión y espiritualidad y prepara la Cuaresma y Semana Santa del 10 febrero al 28 marzo 2027. No encaja con quien busca narrativa histórica o ensayo general, porque el volumen es de 208 páginas de uso litúrgico en tapa blanda.",
+      "texto": "Cuaresma y Semana Santa, entre el 10 febrero y el 28 marzo 2027, marcan el uso de este volumen de Equipo Eucaristía. Quien prepare celebraciones en esas fechas tiene aquí el material acotado a ese tramo.",
       "evidencias": [
         "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Equipo Eucaristía organiza Discípulos del crucificado para Cuaresma y Semana Santa, del 10 febrero al 28 marzo 2027. La colección Eucaristía y ese calendario concreto definen un material litúrgico acotado a esas semanas, en 208 páginas.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda y son 208 páginas, formato manejable para llevar a la celebración o para el trabajo semanal. En tapa blanda facilita subrayar y guardar entre libros litúrgicos, con la edición de Editorial Verbo Divino.",
+      "texto": "208 páginas tiene el volumen de Equipo Eucaristía para el 10 febrero al 28 marzo 2027, publicado por Editorial Verbo Divino el 22 de enero de 2027. Va en tapa blanda y castellano, como único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Jesús, el mesías anunciado: Adviento, Navidad y tiempo ordinario (29 noviembre 2026 a 7 febrero 2027) (Eucaristía), de Equipo Eucaristía, comparte autoría y colección Eucaristía. Uno cubre Adviento y Navidad del 29 noviembre 2026 al 7 febrero 2027 y el otro cubre Cuaresma y Semana Santa del 10 febrero al 28 marzo 2027.",
+      "texto": "Jesús, el mesías anunciado: Adviento, Navidad y tiempo ordinario (29 noviembre 2026 a 7 febrero 2027) (Eucaristía) comparte equipo y colección, pero cubre el periodo anterior. La Buena Noticia de cada día 2027 - Letra grande: Edición España (365 días con la Biblia) amplía el marco a todo 2027.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410632981"
+        "isbn-9788410632981",
+        "isbn-9788410632509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "878d974e5a0c92a8",
+  "fuente_hash": "99afbff36637f5c2",
   "origen": "meta-web"
 }

@@ -1,43 +1,44 @@
 {
   "id": "isbn-9788495839510",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Albert Espinosa y Antonio Mercero firman Planta 4 en 133 páginas, para lectores adultos interesados en textos vinculados a la escena; no encaja con quien busca un tratado de arte y diseño. Su extensión breve permite leerlo de una vez.",
+      "texto": "Albert Espinosa y Antonio Mercero firman Planta 4 en una edición clasificada en arte y diseño y ensayo. Quien busca un texto breve de ambos autores, de 133 páginas, encuentra aquí esa referencia concreta.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para sus 133 páginas y facilita llevarlo a una lectura o ensayo; no consta edición digital entre los formatos disponibles. Albert Espinosa y Antonio Mercero quedan en una edición física ligera.",
+      "texto": "Ediciones Ocho y Medio publicó Planta 4 en tapa blanda con 133 páginas. Esa es la presentación citada para esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El caso de las japonesas muertas (Best Seller), de Antonio Mercero, comparte uno de los autores, pero se anuncia como caso frente a Planta 4; Cree en los sueños y ellos te crearán (edición especial firmada por el autor) (Campaña | Libros firmados), de Albert Espinosa, comparte el otro autor. Albert Espinosa y Antonio Mercero firman juntos el título comparado.",
+      "texto": "Todo lo que podríamos haber sido tu y yo si no fuéramos tu y yo comparte a Albert Espinosa, mientras Planta 4 suma también a Antonio Mercero. El caso de las japonesas muertas (Best Seller) aporta el otro nombre de la portada, con un título centrado en un caso.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466380799",
-        "isbn-9788466390378",
-        "isbn-9788466357401"
+        "isbn-9788466357401",
+        "isbn-9788425344138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eed8ee40b7817149",
+  "fuente_hash": "fe58b68cf8fdd81e",
   "origen": "meta-web"
 }

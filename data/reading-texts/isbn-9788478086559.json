@@ -1,40 +1,44 @@
 {
   "id": "isbn-9788478086559",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere empezar por el volumen que el título identifica como Tomo I del tratado de Alice Bailey. No encaja con quien busca una lectura corta, porque tiene 464 páginas.",
+      "texto": "Los siete rayos son el eje de este tratado de Alice Bailey, dirigido a lectores adultos interesados en el pensamiento esotérico. Tratado sobre los 7 Rayos Tomo I (2009) identifica expresamente el tomo I, por lo que permite localizar esta entrega dentro de la obra dedicada a los rayos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, más ligera para manejar sus 464 páginas en sesiones largas. Para conservarlo junto a otros volúmenes de la autora, conviene guardarlo en vertical sin forzarlo.",
+      "texto": "Editorial Sirio publicó Tratado sobre los 7 Rayos Tomo I (2009) en tapa blanda, con 464 páginas en castellano. La edición corresponde al 7 de mayo de 2009 y tiene el ISBN 9788478086559. Es el formato de compra recogido para este volumen.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Espejismo (Glamour) (Escuela arcana), de Alice Bailey, por compartir autora y marco. Se diferencia de De belen al calvario (2009) porque este se presenta expresamente como tratado.",
+      "texto": "Psicología esotérica II: Tratado sobre los siete rayos. Tomo II (Escuela arcana) comparte con Tratado sobre los 7 Rayos Tomo I (2009) el estudio de los siete rayos dentro de la obra de Alice Bailey. La diferencia identificable es el tomo: el primero figura como I y el segundo como II, además de incorporar la referencia a la psicología esotérica.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788478086535",
-        "isbn-9788494673443"
+        "isbn-9788494851728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "580412cc20c0bd81",
-  "origen": "meta-web"
+  "fuente_hash": "72bf1fc1de48d47f",
+  "origen": "copilot-web"
 }

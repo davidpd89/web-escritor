@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias interesados en Alejandro Jodorowsky. No encaja con quien busque un texto breve, porque esta edición de bolsillo tiene 440 páginas.",
+      "texto": "Alejandro Jodorowsky aparece en biografías y memorias con La danza de la realidad (Best Seller | Ficción). Quien sigue su obra encuentra un volumen de 440 páginas.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "edicion",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo facilita llevar las 440 páginas y leer por partes. No constan opciones para pantalla ni para escucha entre los formatos disponibles.",
+      "texto": "Penguin Bolsillo lo edita como libro de bolsillo de 440 páginas. La referencia en castellano corresponde a Alejandro Jodorowsky.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cabaret místico (Best Seller | Ficción), de Alejandro Jodorowsky, por compartir autoría. Se diferencia de Antes del Incal en que aquel título aparece firmado también por Zoran Janjetov.",
+      "texto": "Cabaret místico (Best Seller | Ficción) comparte autor y la misma indicación entre paréntesis. La vida es un cuento (Best Seller | Ficción) también es de Alejandro Jodorowsky, pero presenta la vida como cuento en su título.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418052613",
         "isbn-9788483463062",
-        "isbn-9788416709298"
+        "isbn-9788466341646"
       ]
     }
   ],

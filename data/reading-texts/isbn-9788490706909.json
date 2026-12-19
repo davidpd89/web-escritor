@@ -1,46 +1,49 @@
 {
   "id": "isbn-9788490706909",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El camino más corto (Best Seller | No Ficción), de Manuel Leguineche, como libro de Viajes extenso y de no ficción. Con 720 páginas, no es lectura ligera de una tarde ni novela breve para quien necesita algo rápido.",
+      "texto": "El camino más corto (Best Seller | No Ficción), de Manuel Leguineche, pertenece a la literatura de viajes y también se relaciona editorialmente con las memorias y el ensayo. Su extensión de 720 páginas corresponde a una obra de largo recorrido, vinculada a la experiencia viajera y su narración.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 720 páginas en la edición de Penguin Bolsillo. La tapa blanda aguanta mejor la relectura larga de El camino más corto (Best Seller | No Ficción); en Kindle se lleva entero en el móvil y se busca texto.",
+      "texto": "Las 720 páginas de El camino más corto (Best Seller | No Ficción) se presentan en una edición de bolsillo con tapa blanda publicada por Penguin Bolsillo. El título de Manuel Leguineche también figura en Kindle, además de la edición impresa en castellano fechada el 2018-10-04.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, comparte la etiqueta de Viajes, pero El camino más corto (Best Seller | No Ficción) es narración de no ficción de 720 páginas y no repertorio urbano. Frente a 33 islas: Un periplo mediterráneo. De Marettimo a Venecia., de Lucio Bellomo, ambos hablan de desplazamientos, aunque uno es periplo mediterráneo insular y el otro es relato largo de Manuel Leguineche.",
+      "texto": "Curando el mundo: Diario de un cirujano nómada (Best Seller | Ficción) comparte con El camino más corto (Best Seller | No Ficción) el interés por los desplazamientos y las experiencias personales vinculadas a ellos. El título de Diego González Rivas y María Ferreira incorpora la actividad de un cirujano nómada y la forma de diario, mientras que Manuel Leguineche presenta una obra de viajes relacionada también con las memorias.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388015946",
-        "isbn-9791387873127",
-        "isbn-9791387873103"
+        "isbn-9788466389839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd77d843e1bc2fa0",
-  "origen": "meta-web"
+  "fuente_hash": "1ef0eef237baf81f",
+  "origen": "copilot-web"
 }

@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un volumen breve, de 112 páginas, de Josep Marian de Déu y con la ciudad anunciada en el título La ciutat: The city - La ciudad. Se lee por piezas y admite relecturas sueltas sin exigir una sesión larga. Quien prefiera narrativa, una trama continuada o un libro extenso encontrará aquí otra clase de lectura.",
+      "texto": "La ciutat: The city - La ciudad pone la ciudad en el centro ya desde sus tres formas del título. Josep Marian de Déu firma 112 páginas de poesía publicadas por Ed. Xavier Mollà i Revert el 2018-04-17. El texto consta en castellano, pese a que el título combina otras lenguas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene sus 112 páginas de poesía en un volumen ligero para llevar y abrir por cualquier poema. Sirve para leer en trayectos cortos, marcar versos y volver a ellos sin cargar un libro voluminoso. Para conservarlo, la cubierta flexible conviene protegerla si va a ir a diario en el bolso.",
+      "texto": "Ed. Xavier Mollà i Revert fecha el 2018-04-17 esta única presentación en tapa blanda. Reúne 112 páginas en castellano, sin Kindle ni audiolibro citados.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el terreno poético con otra autoría. (B)andadas, de David Rejas Plazas, es otra alternativa del catálogo frente a Josep Marian de Déu.",
+      "texto": "Ciudad de amores, de Alejandro Ordorica Saavedra, comparte la ciudad en el título y añade amores. Caminos inciertos, de Zuleika Merced, cambia la ciudad por caminos como imagen central.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9781365945250",
+        "isbn-9786078738809"
       ]
     }
   ],

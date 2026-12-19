@@ -1,38 +1,51 @@
 {
   "id": "isbn-9791370274740",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se forma en servicios de control de plagas/organismos nocivos y debe reconocer técnicas de muestreo, monitorización e inspección. No es para lectura de ocio: el título incluye SEA_A_1698_06 y SEA_C_001_4B.",
+      "texto": "Beatriz Coronado García dedica SEA_A_1698_06 a muestreo, monitorización e inspección dentro de Servicios de control de plagas/organismos nocivos. Quien se forma en ese servicio SEA_C_001_4B tiene aquí la unidad de reconocimiento de técnicas.",
       "evidencias": [
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Muestreo, monitorización e inspección son las tres técnicas que nombra el título SEA_A_1698_06. IC Editorial lo publica como parte de SEA_C_001_4B, Servicios de control de plagas/organismos nocivos, en 152 páginas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de IC Editorial con 152 páginas. La unidad SEA_A_1698_06 se centra en reconocimiento de técnicas de muestreo, monitorización e inspección dentro de servicios de control de plagas/organismos nocivos, así que su brevedad facilita llevarla a clase y estudiarla por apartados. En papel se pueden comparar métodos y anotar dudas en el margen. Al no constar Kindle, la consulta depende de tener el ejemplar físico a mano.",
+      "texto": "152 páginas en castellano publica IC Editorial en tapa blanda para SEA_A_1698_06, de Beatriz Coronado García, con fecha del 2026-12-04. No hay Kindle ni audiolibro para esta unidad de muestreo, monitorización e inspección de SEA_C_001_4B.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con SEA_A_1698_05. Incorporación de las diferentes metodologías de control de plagas. SEA_C_001_4B, de la misma serie codificada. Este título se distingue por centrarse en muestreo, monitorización e inspección.",
+      "texto": "SEA_A_1698_04. Identificación de roedores y otros invertebrados. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos comparte serie con SEA_A_1698_06. Aquel identifica roedores e invertebrados; este reconoce técnicas de muestreo, monitorización e inspección.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791370274986"
+        "isbn-9791370274788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "999c7101a75e58f5",
+  "fuente_hash": "c89e0c0847973a65",
   "origen": "meta-web"
 }

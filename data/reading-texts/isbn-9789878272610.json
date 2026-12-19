@@ -4,26 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en la obra de Douglas Crimp en castellano. No encaja con quien busca una novela o una biografía narrativa al uso, porque su encuadre es artístico.",
+      "texto": "Antes de pictures, de Douglas Crimp, figura entre las obras de biografías y memorias vinculadas al arte y el diseño. Esa combinación temática permite situarlo entre las lecturas sobre trayectorias personales relacionadas con el ámbito artístico, con una edición en castellano publicada por Caja Negra.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad) por el interés cultural y artístico. Se diferencia en la autoría y el foco, porque este libro es de Douglas Crimp y el otro se centra en Adela Medrano.",
+      "texto": "ARTURO BALTAR: El caminante que deshoja paisajes y Antes de pictures coinciden en la relación entre una figura personal y el ámbito artístico. El primero identifica expresamente a ARTURO BALTAR como protagonista, mientras que el segundo lleva la firma de Douglas Crimp y se clasifica entre las biografías y memorias relacionadas con el arte y el diseño.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466939782"
+        "isbn-9788494706295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d1f5f397fda45f19",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

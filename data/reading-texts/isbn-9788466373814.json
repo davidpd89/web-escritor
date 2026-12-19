@@ -1,33 +1,37 @@
 {
   "id": "isbn-9788466373814",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en economía, poder y política en un libro de Robert T. Kiyosaki de 584 páginas. No encaja con quien busque ficción ni una lectura breve sobre dinero.",
+      "texto": "Robert T. Kiyosaki firma un volumen de 584 páginas clasificado en economía y en poder y política. Su extensión lo sitúa como lectura adulta extensa sobre capitalismo.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en edición Libro de bolsillo · Penguin Bolsillo. Sus 584 páginas en papel facilitan marcar pasajes y consultarlo por capítulos.",
+      "texto": "584 páginas en libro de bolsillo de Penguin Bolsillo, fechadas el 2024-07-18, son la única presentación listada de Manifiesto capitalista. Ni Kindle ni audiolibro constan, así que Robert T. Kiyosaki queda aquí solo en impreso en castellano. El ISBN 9788466373814 identifica esa edición.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Familia rica, familia lista: Aumenta el coeficiente financiero de tu familia y toma el control de tu futuro (Best Seller | No Ficción), de Robert T. Kiyosaki, comparte autor y terreno financiero. Manifiesto capitalista (Best Seller | No Ficción) pone el acento en el capitalismo desde el título.",
+      "texto": "Familia rica, familia lista: Aumenta el coeficiente financiero de tu familia y toma el control de tu futuro (Best Seller | No Ficción) comparte autoría con Robert T. Kiyosaki y se presenta como manual para aplicar en familia lecciones sobre dinero. Manifiesto capitalista se aparta de ese uso doméstico y pone el capitalismo en el centro desde su propio título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466393874"
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e6708d2c3d14bd9",
+  "fuente_hash": "52ebc5ca1d81e58e",
   "origen": "meta-web"
 }

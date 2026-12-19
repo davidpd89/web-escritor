@@ -4,25 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica con misterio, escrita por Serguéi Lébedev y publicada por Random House. No encaja con quien prefiera un ensayo sobre historia, porque la obra se presenta como narración.",
+      "texto": "Serguéi Lébedev combina misterio y novela histórica en 232 páginas bajo el título Indetectable. Quien evite el misterio o busque una novela muy extensa encontrará una propuesta contenida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 232 páginas resultan una lectura de extensión media, cómoda para llevar y para leer en casa. En Kindle, el mismo texto se lleva entero en el móvil sin cargar con el ejemplar.",
+      "texto": "Random House edita en castellano 232 páginas de Serguéi Lébedev en tapa blanda o Kindle, una extensión media que no abulta en el bolso. El papel se presta, se subraya y se deja en la mesilla sin depender de batería. En Kindle, Indetectable cabe en el móvil para leer en desplazamientos y retomar justo donde se dejó, con búsqueda de un nombre si hace falta.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e4c1fa044f7d490",
+  "fuente_hash": "bbe2ad35b83130e9",
   "origen": "meta-web"
 }

@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un testimonio breve firmado por Diego Torres dentro de Biografías y memorias. No encaja con quien espera una novela larga, porque De este lado del muro consta de 96 páginas y se centra en experiencia personal.",
+      "texto": "Diego Torres firma De este lado del muro, un texto breve de 96 páginas. Su lectura encaja con quien busca biografías y memorias en formato corto, sin una extensión de novela larga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, De este lado del muro ofrece 96 páginas fáciles de llevar y prestar; es la edición de Lulu.com en castellano. En Kindle, ese mismo texto de 96 páginas se lee entero en el móvil y permite buscar fragmentos sin cargar el ejemplar.",
+      "texto": "Lulu.com ofrece De este lado del muro en tapa blanda y en Kindle. La versión impresa suma 96 páginas; la digital mantiene el mismo título de Diego Torres sin volumen físico.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 1 de 700. Mi historia, de Rocío Ortega López, por compartir enfoque autobiográfico en primera persona, aunque De este lado del muro es de Diego Torres y tiene 96 páginas frente a otro recorrido vital. Respecto a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, coincide en el marco de Biografías y memorias, pero se diferencia por ámbito geográfico y por autoría.",
+      "texto": "Crónicas de un Estudiante de Medicina comparte con De este lado del muro el relato personal en primera persona sugerido por ambos títulos. La diferencia está en el foco: uno nombra a un estudiante de medicina y el otro se presenta desde un lado del muro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9782315023707",
-        "isbn-9791388202933"
+        "isbn-9791370606954"
       ]
     }
   ],

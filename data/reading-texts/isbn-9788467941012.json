@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen Rick y Morty y disfrutan de la ciencia ficción con humor en cómic. No encaja con quien busque una novela sin dibujos, porque esta edición de Norma Editorial es un cómic en tapa blanda.",
+      "texto": "Rick y Morty protagonizan Hazte con muchos, un cómic USA firmado por Tini Howard, Marc Ellerby y Katy Farina. Quien sigue a esos dos personajes en viñetas tiene aquí un volumen de 128 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 128 páginas, un formato ligero y fácil de hojear para un cómic. Su extensión breve lo hace adecuado para una lectura en una sentada y para coleccionarlo junto a otros volúmenes.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Dai Dark 02: 2 comparte el formato de cómic y la mezcla de acción, oscuridad y humor, pero cambia de autores y de universo. Astrosniks también es un cómic, aunque pertenece a otros autores y a otro tipo de personajes.",
+      "modulo": "que_formato_elegir",
+      "texto": "Norma Editorial lo publica en tapa blanda con 128 páginas. No constan tapa dura ni Kindle entre las opciones.",
       "evidencias": [
-        "afines_catalogo"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gintama nº 09/26: 9 (Manga Shonen), de Hideaki Sorachi, también es cómic seriado, pero se identifica como manga shonen y como entrega numerada. Rick y Morty: Hazte con muchos (COMIC USA) se presenta como cómic USA con Rick y Morty en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388441189",
-        "isbn-9788467981148"
+        "isbn-9791387919177"
       ]
     }
   ],

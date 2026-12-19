@@ -1,47 +1,40 @@
 {
   "id": "isbn-9791370623395",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Auxiliar cuidador temario parte especifica 2 comunidad auton, de Varios autores, encaja con quien prepara temario específico de auxiliar cuidador. No encaja con quien busca novela o ensayo divulgativo, porque la editorial lo incluye en ensayo y es un manual de 530 páginas.",
+      "texto": "Auxiliar cuidador centra Auxiliar cuidador temario parte especifica 2 comunidad auton, de Varios autores. Su parte especifica 2 lo sitúa como una pieza concreta dentro de la preparación de esa plaza.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Auxiliar cuidador temario parte especifica 2 comunidad auton, de Varios autores, consta en Tapa blanda con 530 páginas de Editorial MAD en castellano. Ese volumen en papel aguanta el estudio por temas con marcas y post-its, y es la única presentación registrada, sin tapa dura, Kindle o audiolibro en esta ficha.",
+      "texto": "530 páginas en tapa blanda forman la edición de Editorial MAD en castellano. Auxiliar cuidador temario parte especifica 2 comunidad auton no consta en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "formato_edicion",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores y con Administrativo/a seguridad social 2027 temario especifico 1, de Varios autores, coincide en ser temario de Varios autores en tapa blanda. Se diferencia en que este es de auxiliar cuidador, mientras aquellos son de fiscal y de seguridad social.",
+      "texto": "Temario auxiliar administrativo/a comparte la condición de temario para auxiliar, pero cambia cuidador por administrativo/a. Temario parte especifica subalterno de la xunta también es parte especifica, aunque dirigida a subalterno.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791370623111"
+        "isbn-9791370623203",
+        "isbn-9791370623500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17dc7f59f98ca0cd",
+  "fuente_hash": "a748972dbe7d9443",
   "origen": "meta-web"
 }

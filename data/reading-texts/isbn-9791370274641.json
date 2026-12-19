@@ -1,40 +1,42 @@
 {
   "id": "isbn-9791370274641",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita el contenido de identificación de diferentes grupos de invertebrados dentro de servicios de control de plagas. No encaja con quien busca una guía de campo divulgativa sin vinculación a SEA_C_001_4B.",
+      "texto": "Grupos de invertebrados identifica SEA_A_1698_03, de Beatriz Coronado García, dentro de Servicios de control de plagas/organismos nocivos. Quien cursa SEA_C_001_4B tiene aquí la unidad 03 de identificación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 124 páginas de IC Editorial se manejan como material de aula y permiten anotaciones sobre grupos de invertebrados. En Kindle, el mismo título de Beatriz Coronado García se consulta en campo sin cargar peso.",
+      "texto": "124 páginas en castellano publica IC Editorial en tapa blanda para SEA_A_1698_03, de Beatriz Coronado García, fechado el 2026-10-19. Kindle también figura, de modo que esta identificación de grupos de invertebrados de SEA_C_001_4B puede leerse en papel o en digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Boletines derivados de una instalación-IMAI0010, de Beatriz Coronado García comparte autora con este título, pero cambia de ámbito a instalación frente a identificación de invertebrados. AGA_A_0409_03. Determinación de los agentes beneficiosos y los que provocan enfermedades y daños que afectan a las plantas. AGA_C_008_4B mantiene el formato formativo con foco en plantas.",
+      "texto": "SEA_A_1698_04. Identificación de roedores y otros invertebrados. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos sigue a SEA_A_1698_03 en la serie. Ambos identifican, pero uno grupos de invertebrados y el otro roedores y otros invertebrados.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370273101",
-        "isbn-9788411354790"
+        "isbn-9791370274788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c3b5102061d9793",
+  "fuente_hash": "514b050c5a3b1e56",
   "origen": "meta-web"
 }

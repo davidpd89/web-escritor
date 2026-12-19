@@ -1,31 +1,33 @@
 {
   "id": "isbn-9781304565808",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien usa la cámara SLT Sony Alpha 99 y quiere una guía completa en castellano. No encaja con quien busca narrativa o poesía ni con quien necesita un manual de otro modelo.",
+      "texto": "La cámara SLT Sony Alpha 99 es el objeto único de esta guía completa de Gary L. Friedman. Sirve a quien maneja ese modelo y busca un manual dedicado a él.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda de Lulu Press con 646 páginas en edición en B&N. El formato en rústica soporta consulta con marcadores y notas al margen durante el uso de la cámara.",
+      "texto": "Lulu Press publicó el 25 de octubre de 2013 esta versión en blanco y negro de 646 páginas. La encuadernación es en tapa blanda y el idioma, castellano. Para la SLT Sony Alpha 99, esa es la presentación disponible en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Guía Completa para las Cámaras A7 y A7R (B&N Edición) es del mismo autor, Gary L. Friedman, y cubre el mismo tipo de obra, guía de cámara, pero para modelos A7 y A7R. Se diferencia en el cuerpo de cámara tratado, no en el planteamiento didáctico.",
+      "texto": "La Guía Completa para las Cámaras A7 y A7R (B&N Edición) traslada el mismo planteamiento de Gary L. Friedman a otros modelos Sony. La elección entre ambas depende de la cámara que se tenga, Alpha 99 frente a A7 y A7R.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c1050ca7a27eaf6",
+  "fuente_hash": "fa4f1bbc8c0058fa",
   "origen": "meta-web"
 }

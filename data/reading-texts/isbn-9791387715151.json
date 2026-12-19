@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una biografía vinculada a la filosofía y a la religión y espiritualidad, a partir de Geneviève Lanfranchi y la escritura de Teresa Guardans. No es la opción para quien quiera una novela o una lectura breve de evasión.",
+      "texto": "Teresa Guardans sigue a Geneviève Lanfranchi en una búsqueda de existencia esencial durante 318 páginas. Quien lea biografías de espiritualidad tiene ese recorrido; quien busque ficción o un manual práctico encontrará otro planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 318 páginas se leen como libro físico para subrayar y volver a pasajes concretos. En Kindle, el mismo texto se lleva en el móvil o en un lector electrónico y ocupa menos espacio en viajes.",
+      "texto": "Geneviève Lanfranchi: En busca de la existencia esencial, de Teresa Guardans, tiene 318 páginas y se puede elegir en tapa blanda o Kindle. El papel conviene si se quieren subrayar pasajes de esta biografía espiritual y volver a ellos con marcas visibles. Kindle resulta más práctico para leer en trayectos o llevarlo junto a otros libros sin añadir peso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR) también parte de una vida y de notas biográficas. Geneviève Lanfranchi: En busca de la existencia esencial se distingue por la autoría de Teresa Guardans y por la búsqueda que anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788422022046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb7e4284dfcf06c8",
+  "fuente_hash": "1318b19b93c47e47",
   "origen": "meta-web"
 }

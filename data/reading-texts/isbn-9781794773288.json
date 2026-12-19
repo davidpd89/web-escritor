@@ -4,48 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a F. Vozmediano y una introducción en castellano a complejidad, caos y autoorganización, en formato de divulgación científica de 216 páginas en tapa blanda de Lulu Press. No encaja con quien espera ficción, cómic y novela gráfica o manual de recetas, porque el libro se encuadra en ciencia y su extensión y formato apuntan a lectura de fondo.",
+      "texto": "Complejidad, Caos y Autoorganización está orientado al estudio de tres conceptos relacionados con el comportamiento de los sistemas complejos. F. Vozmediano firma esta obra de divulgación científica, cuyo título reúne la complejidad, el caos y la autoorganización como materias de interés.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion",
-        "idioma",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 216 páginas permiten subrayar y llevar el volumen a clase o trabajo. Al figurar solo Tapa blanda entre los soportes, la edición de Lulu Press de 2019-11-28 se maneja como libro de consulta ligera.",
+      "texto": "Complejidad, Caos y Autoorganización tiene 216 páginas en tapa blanda. Lulu Press publicó esta edición de F. Vozmediano en castellano en noviembre de 2019. El volumen corresponde a una obra de temática científica presentada en formato impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
+        "autores",
+        "idioma",
         "fecha_publicacion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, y a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, por tratar ciencia para público general. Este título de F. Vozmediano se centra en complejidad y autoorganización, mientras los afines abordan estadística aplicada y neurociencia cotidiana.",
+      "texto": "Caos y Orden comparte con Complejidad, Caos y Autoorganización el interés por el caos y su relación con otros principios de organización. Antonio Escohotado plantea la oposición entre caos y orden, mientras que F. Vozmediano incorpora expresamente la complejidad y la autoorganización a su enfoque científico.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788466368216",
-        "isbn-9791388038129"
+        "isbn-9781730958878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4dc1c16b14569aa",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

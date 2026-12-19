@@ -1,44 +1,48 @@
 {
   "id": "isbn-9788425223815",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan arte y diseño e historia urbana en castellano. No encaja con quien espera narrativa juvenil o poesía, porque Una ciudad llamada España (MONOGRAFIAS), de Manuel Blanco, está incluida en historia, arte y diseño y consta de 361 páginas.",
+      "texto": "Una ciudad llamada España (MONOGRAFIAS), de Manuel Blanco, pertenece al ámbito del arte y el diseño, con una clasificación editorial que también lo relaciona con la historia. Sus 361 páginas corresponden a una monografía en castellano centrada, desde su título, en la relación entre ciudad y España.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 361 páginas de Editorial GG. Ese volumen se consulta mejor en mesa, con espacio para ver planos y abrir el libro sin forzar el lomo.",
+      "texto": "Las 361 páginas de Una ciudad llamada España (MONOGRAFIAS) corresponden a una edición en tapa blanda de Editorial GG. El volumen de Manuel Blanco está publicado en castellano y lleva la fecha editorial 2010-07-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a 100 historias breves sobre diseño, de Cristóbal Páez, coincide en el área de arte y diseño. Se diferencia en enfoque, porque Una ciudad llamada España (MONOGRAFIAS), de Manuel Blanco, aborda la ciudad como monografía de 361 páginas, no como relatos breves.",
+      "texto": "La historia de la televisión en España (fuera de colección), de Manuel Palacio, comparte con Una ciudad llamada España (MONOGRAFIAS) la referencia explícita a España. La diferencia está en el objeto anunciado: Manuel Palacio se centra en la historia de la televisión, mientras que Manuel Blanco presenta una monografía vinculada al arte y el diseño cuyo título toma la ciudad como referencia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419555601"
+        "isbn-9788425453717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79df6230effef8c4",
-  "origen": "meta-web"
+  "fuente_hash": "2da1a5a821bf3b8e",
+  "origen": "copilot-web"
 }

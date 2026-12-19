@@ -1,41 +1,42 @@
 {
   "id": "isbn-9788425233029",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que se acercan al diseño como actitud, como anuncia el título de Alice Rawsthorn. Con 200 páginas no encaja con quien busca ficción o instrucciones técnicas cerradas.",
+      "texto": "Alice Rawsthorn plantea el diseño como actitud en 200 páginas de arte y diseño. Quien busca una reflexión sobre qué es diseñar, más que un manual de técnica, encuentra ese enfoque en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita llevarlo y abrirlo para consultar. Es el único formato indicado para sus 200 páginas.",
+      "texto": "Editorial Gustavo Gili. S.l. lo publica en tapa blanda con 200 páginas. No consta edición en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 100 historias breves sobre diseño por compartir el tema del diseño en un formato accesible para empezar. Frente a 100 fotografías que remueven la conciencia, este se centra en el diseño como actitud y no en fotografía. Con 200 páginas, pide más lectura seguida que un libro de historias breves.",
+      "texto": "Anatomía artística 6: Manos y pies (SIN COLECCION), de Michel Lauricella, también es de arte, pero su título anuncia un estudio de manos y pies. El diseño como actitud (SIN COLECCION) aborda el diseño desde la actitud, según Alice Rawsthorn.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9788425232619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e3d4884025d65a5",
+  "fuente_hash": "7ea726d1f0cd7883",
   "origen": "meta-web"
 }

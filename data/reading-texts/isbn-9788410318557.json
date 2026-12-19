@@ -4,59 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños de 0 a 3 años que comienzan a explorar libros mediante imágenes, rimas y elementos que sobresalen de las páginas. Su temática navideña y sus mecanismos tridimensionales requieren una lectura manipulativa, por lo que encaja menos con quienes buscan cuentos extensos para leer de manera autónoma.",
+      "texto": "De 0 a 3 años, decorar el árbol y esperar a Papá Noel encaja con una primera lectura navideña. No encaja con niños que ya busquen cuentos largos sin pop-up.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Un pop-up en cada una de las 8 páginas se despliega para mirar figuras navideñas en 3D y tocarlas con cuidado. El texto rimado se lee en voz alta, se repite y acompaña decorar el árbol o esperar a Papá Noel.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "Se lee el texto rimado mientras se despliegan las figuras pop-up que aparecen en cada página. Las ilustraciones y los elementos tridimensionales permiten señalar, tocar y reconocer escenas navideñas, como la decoración del árbol y la llegada de los regalos.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "edad_y_formato",
-      "texto": "¡Ya es Navidad! (Pop-up de cuento) está catalogado para niños de 0 a 3 años y contiene 8 páginas en castellano. Penguin Kids lo presenta en tapa dura, con ilustraciones a todo color y figuras desplegables que convierten cada página en una escena tridimensional.",
+      "texto": "8 páginas en tapa dura y gran tamaño se ajustan a manos pequeñas y lectura compartida en familia. La edad recomendada es De 0 a 3 años, con ilustraciones a todo color.",
       "evidencias": [
-        "titulo",
-        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible y permite utilizar los mecanismos pop-up de sus 8 páginas durante la lectura compartida. Las figuras tridimensionales y las ilustraciones a color forman parte de la experiencia física del libro, que también puede utilizarse como regalo navideño.",
+      "texto": "Tapa dura grande protege los pop-ups al abrir, cerrar y volver a desplegar cada página. Al constar solo ese formato, también se entrega como libro regalo navideño.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atrápame si puedes (Libro interactivo) comparte con este álbum la autoría colectiva y el carácter participativo de la lectura. El cuento navideño se distingue por combinar figuras desplegables, ilustraciones a color y textos rimados en una propuesta sensorial para niños de 0 a 3 años.",
+      "texto": "Mi primer busca y encuentra. La magia de la Navidad (Varios), de Varios autores, comparte tema navideño con ¡Ya es Navidad! (Pop-up de cuento). Aquí la actividad es desplegar pop-ups con texto rimado, no buscar elementos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388220500"
+        "isbn-9788408314936",
+        "isbn-9788410333963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b545ff7e6bb1a97",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

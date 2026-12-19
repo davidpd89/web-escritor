@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca filosofía de Aristóteles sobre la amistad en solo 96 páginas. Queda fuera para quien quiera un tratado político extenso o narrativa.",
+      "texto": "Sobre la amistad: 125 está orientado al estudio filosófico de la amistad a través de Aristóteles. Su título delimita una cuestión concreta de las relaciones humanas, dentro de una obra de 96 páginas vinculada también al ensayo y la historia de la filosofía.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja un ejemplar breve de 96 páginas, fácil de llevar y prestar. Es el formato que consta para leerlo en papel.",
+      "texto": "Sobre la amistad: 125 se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Acantilado tiene 96 páginas en castellano y se publicó en enero de 2025. Kindle constituye la alternativa electrónica de este texto de Aristóteles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Metafísica porque ambos son de Aristóteles y se sitúan en filosofía. Se diferencia por el tema de la amistad y por la brevedad de 96 páginas en tapa blanda.",
+      "texto": "Poética. Magna Moralia: 017 comparte con Sobre la amistad: 125 la autoría de Aristóteles y el tratamiento de cuestiones filosóficas. La primera reúne la poética y la reflexión moral, mientras que Sobre la amistad: 125 concentra su atención en la amistad. Ambas se presentan como volúmenes numerados, aunque pertenecen a ediciones diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387896652",
-        "isbn-9791387896294"
+        "isbn-9788424939151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f17f1fa3befeaf80",
-  "origen": "meta-web"
+  "fuente_hash": "385ac0b6446a8b7a",
+  "origen": "copilot-web"
 }

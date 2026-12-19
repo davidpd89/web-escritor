@@ -1,43 +1,46 @@
 {
   "id": "isbn-9781257990290",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oluwo Ewé: Maferefún Osain. Tomo I, de Ernesto Valdés Jane, encaja con quien inicia la serie Oluwo Ewé sobre Osain. Con 86 páginas, no es para quien busca una novela extensa o un estudio ajeno a religión y espiritualidad.",
+      "texto": "Tomo I abre la numeración de Oluwo Ewé: Maferefún Osain. Tomo I, de Ernesto Valdés Jane. Quien quiere empezar por la primera entrega antes del Tomo II, el Tomo III y el Tomo IV encuentra aquí ese punto de partida nominal. Solo tiene 86 páginas, una extensión corta para esa secuencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oluwo Ewé: Maferefún Osain. Tomo I figura solo en Tapa blanda en los formatos disponibles. Esa edición en tapa blanda con 86 páginas publicada el 18 de enero de 2012 resulta cómoda para llevar el tomo I como introducción breve.",
+      "texto": "86 páginas en tapa blanda forman la edición de Lulu.com fechada el 2012-01-18. Oluwo Ewé: Maferefún Osain. Tomo I lleva el ISBN 9781257990290 en castellano. No consta otro formato para esta primera entrega.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oluwo Ewé: Maferefún Osain. Tomo I, de Ernesto Valdés Jane, inicia la serie Oluwo Ewé sobre Osain. Frente a Caminos de Ifá. Eyiogbe y Omolúos, de Ernesto Valdés Jane, comparte autor y área de Ifá y santería y pertenece a otra serie.",
+      "texto": "Oluwo Ewé: Maferefún Osain. Tomo II continúa la numeración de Oluwo Ewé: Maferefún Osain. Tomo I y mantiene a Ernesto Valdés Jane como autor. La diferencia inmediata es el paso del Tomo I al Tomo II. Oluwo Ewé: Maferefún Osain. Tomo III prolonga esa misma secuencia un número más.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781257992669",
+        "isbn-9781257990252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c279236778a04e0f",
+  "fuente_hash": "3485c1e10a0998ae",
   "origen": "meta-web"
 }

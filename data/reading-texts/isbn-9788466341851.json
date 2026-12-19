@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de tiras breves de humor y cómic y novela gráfica que disfrutan del trazo de Liniers en formato corto. No encaja con quien busca novela larga o reportaje, porque Para gustos, colores (Best Seller | Cómic) consta de 80 páginas en libro de bolsillo.",
+      "texto": "El humor dibujado de Liniers protagoniza Para gustos, colores (Best Seller | Cómic). Son 80 páginas de Debolsillo pensadas como lectura breve de viñetas, entre el arte gráfico y el ocio.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 80 páginas pesan poco y se abren bien para releer tiras sueltas de Para gustos, colores (Best Seller | Cómic). La edición en libro de bolsillo de Debolsillo cabe en bolso o mochila y se lleva a cualquier sitio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "edicion",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Debolsillo lo presenta como libro de bolsillo en tapa blanda, con 80 páginas. Para gustos, colores (Best Seller | Cómic) no aparece en tapa dura ni en formato digital en esta ficha.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con La imaginación al poder (Best Seller | Cómic), de Liniers, comparte autor y formato de bolsillo con tiras breves, aunque cambia la selección de viñetas. Con Diario de una ansiosa: Historias de mi supuesta vida adulta (Random Cómics), de Beth Evans, coincide en humor cotidiano contado en cómic, con otra autoría y otro tono.",
+      "texto": "La imaginación al poder (Best Seller | Cómic), de Liniers, comparte autor y la mención Best Seller | Cómic en el título. Para gustos, colores (Best Seller | Cómic) se distingue por su título centrado en gustos y colores y por sus 80 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788466342254",
-        "isbn-9788417247010"
+        "isbn-9788466342254"
       ]
     }
   ],

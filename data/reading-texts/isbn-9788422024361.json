@@ -1,42 +1,42 @@
 {
   "id": "isbn-9788422024361",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren centrarse en un evangelio concreto, el indicado en el título, en una edición de 864 páginas en castellano. Esa extensión apunta a estudio y consulta repetida, no a una lectura rápida del texto. Quien busque ficción, una visión general breve o un libro devocional corto encontrará un volumen especializado y largo.",
+      "texto": "San Mateo centra Evangelio según san Mateo (Comprender la palabra), de Varios autores. La mención Comprender la palabra en el título lo distingue de una edición del evangelio sin ese acompañamiento.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, lo que aligera un volumen de 864 páginas frente a una cubierta rígida. Aun así, por grosor encaja mejor apoyado en casa para consultar y volver atrás que llevándolo a diario. La tapa flexible ayuda al peso, pero no convierte un libro de estudio extenso en un ejemplar de bolsillo.",
+      "texto": "864 páginas de tapa blanda sostienen Evangelio según san Mateo (Comprender la palabra) en BAC - Biblioteca de Autores Cristianos. La edición, en castellano y fechada en 2026-03-01, no añade Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con El Corán por tratarse de textos religiosos de referencia de Varios autores. La diferencia es el foco: este se centra en un evangelio concreto y alcanza 864 páginas, con vocación de estudio. Frente a Escuchar, de título temático y breve en apariencia, aquí la decisión es profundizar en un solo texto bíblico.",
+      "texto": "Nuevo testamento versión oficial confer.episcopal 2ª ed abarca el Nuevo testamento, mientras este libro se queda en Evangelio según san Mateo (Comprender la palabra). La biblia. Escrutad las Escrituras (Al cromo) amplía todavía más el alcance a la biblia.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491050728",
-        "isbn-9788419797568"
+        "isbn-9788422023951",
+        "isbn-9788422024170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f2edb27167b8399",
+  "fuente_hash": "dccc4a4a8ac38117",
   "origen": "meta-web"
 }

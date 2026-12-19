@@ -4,39 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa actual que buscan una obra de extensión media, de 184 páginas, como Trenviajeros: 52 (Menoscuarto), de Javier Sáez de Ibarra. No encaja con quien busca poesía o ensayo, porque se trata de una obra narrativa contemporánea.",
+      "texto": "Javier Sáez de Ibarra publica Trenviajeros: 52 en Menoscuarto Ediciones, en castellano, con 184 páginas y publicación editorial el 2026-04-06. La editorial la incluye en narrativa contemporánea y novela juvenil, no en fantasía, misterio ni novela histórica. Quien busque una novela larga de género o una saga con varios tomos encontrará aquí una extensión de 184 páginas y otro encuadre. Tampoco es un ensayo ni un libro de poesía.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Menoscuarto Ediciones. Con 184 páginas, se lleva bien en transporte público y se lee en papel sin el volumen de una edición en tapa dura.",
+      "texto": "184 páginas en tapa blanda de Menoscuarto Ediciones, en castellano, forman el único formato disponible de Trenviajeros: 52. Al no constar Kindle ni audiolibro, quien lo lea fuera de casa llevará el ejemplar en papel en una bolsa o mochila. Su extensión permite acabarlo, marcar páginas y prestarlo sin cargar un tomo de novela extensa, y para regalarlo solo existe esta edición física.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, como lectura narrativa cercana en el catálogo. Se diferencia en la autoría, porque Trenviajeros: 52 (Menoscuarto) es de Javier Sáez de Ibarra y tiene 184 páginas.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ],
-      "enlaces": [
-        "isbn-9791399148749"
+        "idioma",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98ae56192489e3d2",
+  "fuente_hash": "e2b34c45b660b9ed",
   "origen": "meta-web"
 }

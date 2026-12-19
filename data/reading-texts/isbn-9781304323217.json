@@ -1,35 +1,37 @@
 {
   "id": "isbn-9781304323217",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un manual de Manuales y formación centrado en Evaluación de Proyectos de Construcción, de Jose Adolfo Herrera A. No encaja con quien espera ficción o un ensayo general, porque el enfoque es técnico y aplicado al sector construcción.",
+      "texto": "Evaluación de Proyectos de Construcción trata una materia técnica vinculada al análisis de proyectos constructivos. Jose Adolfo Herrera A presenta este asunto en un volumen de 200 páginas, dentro del ámbito de los manuales y la formación profesional.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, edición de Lulu.com en castellano con 200 páginas. Ese formato de Evaluación de Proyectos de Construcción, de Jose Adolfo Herrera A, permite subrayar, hacer anotaciones al margen y tenerlo abierto sobre la mesa de trabajo.",
+      "texto": "Las 200 páginas de Evaluación de Proyectos de Construcción están editadas en tapa blanda por Lulu.com. La publicación corresponde al 12 de agosto de 2013 y está escrita en castellano, con una encuadernación flexible para esta edición del manual.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "titulo",
-        "autores",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Administración de La Empresa Constructora, del mismo Jose Adolfo Herrera A, comparte autor y ámbito de la empresa constructora. Se diferencia en que Evaluación de Proyectos de Construcción se centra en evaluar proyectos, mientras el otro aborda la administración general.",
+      "texto": "Administración de La Empresa Constructora comparte con Evaluación de Proyectos de Construcción el ámbito profesional de la construcción y la autoría de Jose Adolfo Herrera A. El primero se ocupa de la gestión de la empresa constructora; el segundo delimita su materia a la evaluación de proyectos, una fase concreta de la actividad constructiva.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9781300341628"
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "717e658f2ede89a3",
-  "origen": "meta-web"
+  "fuente_hash": "abb65816722754c0",
+  "origen": "copilot-web"
 }

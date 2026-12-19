@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en una historia de amor y poder de Modesto Lobon. Tiene 209 páginas; quien busque un relato muy breve encontrará una novela de extensión media.",
+      "texto": "Amor y Poder es una obra de Modesto Lobon clasificada como romance y vinculada editorialmente a la narrativa contemporánea y juvenil. Su título sitúa el amor y el poder como fuerzas relacionadas, dentro de una narración de 209 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Mira Editores en castellano, sin alternativa digital entre los formatos disponibles. Con 209 páginas de amor y poder firmadas por Modesto Lobon, es un volumen manejable para la mochila, para leer en trayectos y para prestarlo sin el peso de una tapa dura.",
+      "texto": "Amor y Poder cuenta con 209 páginas en tapa blanda. Mira Editores publicó esta edición de Modesto Lobon en castellano en octubre de 2019. El volumen corresponde a una obra de romance presentada en formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 10 citas a ciegas (Ficción) por girar también en torno a citas y amor, según su título. Frente a 30 relatos de amor y 1 poema desesperado, este es una novela de 209 páginas y no una colección de relatos.",
+      "texto": "Las penas del joven Werther (Clasicos) comparte con Amor y Poder su relación con el amor como materia narrativa. Johann Wolfgang Goethe centra su título en las penas de Werther, mientras que Modesto Lobon plantea desde el suyo una relación entre amor y poder. La primera obra pertenece a Clasicos y la segunda está clasificada como romance contemporáneo.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9791388234095"
+        "isbn-9788412978278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f23c3e0746ca691",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

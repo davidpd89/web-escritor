@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan a Agustín Gómez Arcos y aceptan una novela de 336 páginas titulada Marruecos (NARRATIVA). La edición de Editorial Cabaret Voltaire se sitúa en ese terreno literario, no en el infantil ni en el fantástico. Quien busque género, lectura breve o un libro para niños quedará fuera de esta propuesta.",
+      "texto": "Marruecos (NARRATIVA) es una obra de Agustín Gómez Arcos vinculada a la narrativa contemporánea y cuyo título identifica Marruecos como referencia geográfica. La editorial también la relaciona con el cómic y la novela gráfica. Su extensión es de 336 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marruecos (NARRATIVA) se vende en tapa blanda de Cabaret Voltaire, con 336 páginas que se leen en papel y se transportan mejor que una edición rígida. Es la opción para subrayar, prestar o guardar junto a otros títulos de Agustín Gómez Arcos. La lectura en móvil o la escucha quedan fuera de los formatos disponibles.",
+      "texto": "Marruecos (NARRATIVA) figura en tapa blanda y Kindle. La edición impresa de Cabaret Voltaire tiene 336 páginas en castellano y se publicó en octubre de 2025. Kindle constituye la alternativa electrónica de esta obra de Agustín Gómez Arcos.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ana no (NARRATIVA), del mismo Agustín Gómez Arcos y con la misma indicación NARRATIVA. También comparte autoría con El cordero carnívoro (NARRATIVA), del que se diferencia por el título y el foco que anuncia Marruecos.",
+      "texto": "El niño pan (NARRATIVA) comparte con Marruecos (NARRATIVA) la autoría de Agustín Gómez Arcos y su pertenencia a la narrativa contemporánea. La diferencia está en las referencias de sus títulos: El niño pan (NARRATIVA) identifica a un niño mediante una asociación con el pan, mientras que Marruecos (NARRATIVA) utiliza directamente el nombre de un país.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788494035357",
-        "isbn-9788494218576"
+        "isbn-9788493868932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7e55c9a57716412",
-  "origen": "meta-web"
+  "fuente_hash": "70fbef478ccf1784",
+  "origen": "copilot-web"
 }

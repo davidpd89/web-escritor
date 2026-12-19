@@ -1,46 +1,44 @@
 {
   "id": "isbn-9788408197317",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien planea escapada y quiere Nueva Orleans De cerca 1 (Guías De cerca Lonely Planet) de Adam Karlin, Ray Bartlett, guía breve de 160 páginas en tapa blanda. No encaja con quien busca novela romántica o cómic de ciencia ficción.",
+      "texto": "Nueva Orleans De cerca 1 (Guías De cerca Lonely Planet) está orientada a quienes buscan una guía turística centrada en Nueva Orleans. Adam Karlin y Ray Bartlett firman esta entrega de Lonely Planet, cuyo título la identifica como el n.º 1 dentro de la presentación De cerca.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda de Editorial Planeta, con 160 páginas en castellano. Al ser De cerca, el formato blando y corto cabe en chaqueta y sirve para consulta callejera.",
+      "texto": "Nueva Orleans De cerca 1 (Guías De cerca Lonely Planet) tiene 160 páginas en tapa blanda. Editorial Planeta publicó esta edición en castellano el 2019-02-12, con el ISBN 9788408197317. El volumen corresponde a la presentación De cerca de Lonely Planet dedicada a Nueva Orleans.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion",
-        "idioma"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Cancún y la Riviera Maya De cerca 2 (Guías De cerca Lonely Planet), de Ray Bartlett, Ashley Harrell, John Hecht, comparte colección De cerca y autor Ray Bartlett, aunque cambia destino. Respecto a Costa este de EE UU 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet), también con Ray Bartlett, aquella es guía de región con más páginas, mientras esta es De cerca de 160.",
+      "texto": "Cancún y la Riviera Maya De cerca 2 (Guías De cerca Lonely Planet) comparte con Nueva Orleans De cerca 1 (Guías De cerca Lonely Planet) la colección y la participación de Ray Bartlett. La primera abarca Cancún y la Riviera Maya, mientras que la segunda se concentra en Nueva Orleans. Ambas mantienen el enfoque de guías De cerca, pero cambian el destino y la numeración de la entrega.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408214489",
-        "isbn-9788408222569"
+        "isbn-9788408214489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f985a705d04aafa1",
-  "origen": "meta-web"
+  "fuente_hash": "f9fb58891d4abf45",
+  "origen": "copilot-web"
 }

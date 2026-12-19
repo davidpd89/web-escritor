@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791387748838",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela contemporánea de Kurt Vonnegut en 256 páginas, con una historia cerrada y una voz reconocible. No encaja con quien busque un thriller centrado en una investigación, porque la editorial la sitúa en narrativa contemporánea y no en una trama de caso policial.",
+      "texto": "Madre Noche se dirige a lectores de narrativa contemporánea interesados también en la ficción de misterio. Con 256 páginas, encaja con quienes buscan una novela de extensión media, frente a quienes prefieren relatos independientes o lecturas de no ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 256 páginas se conservan bien y quedan bien como ejemplar para la estantería. En Kindle se lleva entero en el móvil y permite leerlo en trayectos sin cargar con el volumen.",
+      "texto": "La edición en tapa dura de 256 páginas ofrece una cubierta rígida para conservar el ejemplar en una biblioteca personal o entregarlo como regalo. Kindle permite leer la obra en dispositivos electrónicos sin transportar el volumen físico.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madre Noche y Cuna de Gato / Cat's Cradle comparten la autoría de Kurt Vonnegut. Madre Noche se presenta como una obra de narrativa contemporánea de 256 páginas en castellano, mientras que Cuna de Gato / Cat's Cradle se identifica mediante un título en español e inglés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387748906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ee12b0c0de4cc2a",
-  "origen": "meta-web"
+  "fuente_hash": "a8af67d9a4ac125b",
+  "origen": "chatgpt-web"
 }

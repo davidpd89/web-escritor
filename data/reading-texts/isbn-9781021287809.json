@@ -1,39 +1,42 @@
 {
   "id": "isbn-9781021287809",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una farmacopea en castellano con fórmulas de la Matritense y la Española. No encaja con quien busca indicaciones farmacéuticas actuales para preparar o tomar un medicamento.",
+      "texto": "Las fórmulas farmacéuticas de las farmacopeas Matritense y Española constituyen la materia de consulta para lectores interesados en la historia de la farmacia. El contenido permite acercarse a la tradición de preparación de fórmulas recogidas en castellano.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press es en tapa blanda y tiene 416 páginas. Con ese grosor, lo práctico es consultarla en mesa al buscar fórmulas de la Matritense y la Española, no llevarla encima a diario. No consta otro formato para leerla en pantalla o escucharla.",
+      "texto": "El repertorio farmacéutico ocupa 416 páginas en la publicación de Legare Street Press. Su presentación comercial se limita a un volumen encuadernado en tapa blanda, publicado en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Curso Superior De Religion en que ambos aparecen firmados por Anónimo y son reediciones de textos antiguos. Se diferencia en el asunto: aquí mandan las fórmulas farmacéuticas y allí la religión.",
+      "texto": "Breve Reseña De Los Fenómenos Que Presentan Los Cuerpos En El Estado Esferoidal: Según Las Lecciones Que De Esta Nueva Parte De La Física Ha Dado En ... En El Curso Académico De 1855 Á 1856 comparte el interés documental por el conocimiento científico especializado. La farmacopea organiza conocimientos mediante fórmulas farmacéuticas, mientras que la reseña recoge enseñanzas sobre fenómenos físicos procedentes de un curso académico.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021250063"
+        "isbn-9781021273420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d6c9a835ee39c24",
-  "origen": "meta-web"
+  "fuente_hash": "e93bb9188ee6df2c",
+  "origen": "chatgpt-web"
 }

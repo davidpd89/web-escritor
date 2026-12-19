@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca filosofía y ensayo de Aristóteles en un texto breve de 112 páginas, dentro de una edición de bolsillo. No encaja con quien quiera narrativa, poesía suelta o un tratado extenso para leer durante semanas.",
+      "texto": "Poética (El libro de bolsillo - Clásicos de Grecia y Roma) corresponde a una obra de Aristóteles vinculada a la reflexión sobre la creación poética y artística. La edición de Alianza Editorial tiene 112 páginas y pertenece a Clásicos de Grecia y Roma. Su materia la sitúa en el estudio de la poética desde la tradición filosófica clásica.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el libro de bolsillo de Alianza deja las 112 páginas en un ejemplar ligero para llevar, subrayar y releer en papel. No consta Kindle ni audiolibro, así que la lectura en pantalla no es una opción aquí.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Física porque ambos son de Aristóteles y permiten seguir al mismo autor en otro asunto. Se diferencia por el tema que anuncia el título y por la brevedad de este ejemplar, de 112 páginas en tapa blanda.",
+      "modulo": "que_formato_elegir",
+      "texto": "Las 112 páginas de Poética (El libro de bolsillo - Clásicos de Grecia y Roma) se presentan en una edición de bolsillo de tapa blanda. Alianza Editorial la publicó el 26 de noviembre de 2013 en castellano. El volumen forma parte de Clásicos de Grecia y Roma, denominación que permite identificar esta edición concreta.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Retórica (Colección Eterna - Aniversario 15 Años) y Poética (El libro de bolsillo - Clásicos de Grecia y Roma) son obras de Aristóteles relacionadas con el estudio de la expresión. La primera se ocupa de la retórica, mientras que Poética se centra en la creación poética y artística. Además, pertenecen a colecciones editoriales diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387896652"
+        "isbn-9791387692537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ca7873e76266dd0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

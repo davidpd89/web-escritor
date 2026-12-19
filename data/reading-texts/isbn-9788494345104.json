@@ -1,42 +1,42 @@
 {
   "id": "isbn-9788494345104",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue formación profesional en pinturas y revestimientos y necesita un manual de 284 páginas de Antonio Madrid Vicente, no una lectura de ocio. Su planteamiento formativo lo acerca a estudiantes y profesionales que buscan base técnica para el oficio. No encaja con quien quiere decorar una habitación en casa o resolver una reparación puntual con una guía breve de bricolaje.",
+      "texto": "Pinturas y revestimientos son la materia de Formación profesional en pinturas y revestimientos, de Antonio Madrid Vicente. Sus 284 páginas apuntan a formación profesional en ese oficio, no a decoración doméstica general.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda de sus 284 páginas resulta práctica para llevar el manual de Antonio Madrid Vicente a clase, al taller o a una sesión de estudio. Se abre con facilidad para consultar un tema de pinturas y revestimientos y admite el uso repetido propio de un texto de formación. Al no figurar otro formato, la decisión pasa por aceptar papel flexible frente a una edición rígida más pesada.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Carpintería de PVC: Con ejercicios prácticos resueltos (SIN COLECCION), de Antonio Madrid Vicente, por ser otro manual del mismo autor. La diferencia es la materia: pinturas y revestimientos frente a carpintería de PVC.",
+      "modulo": "que_formato_elegir",
+      "texto": "Antonio Madrid Vicente, Editor lo edita en tapa blanda, con 284 páginas. Formación profesional en pinturas y revestimientos no tiene versión Kindle ni audiolibro en los formatos recogidos.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de formación profesional de nutrición y dietética comparte autor y planteamiento de formación profesional, pero cambia pinturas y revestimientos por nutrición y dietética. Bromatología (GENERAL) se queda en el ámbito alimentario, lejos del oficio que titula este manual.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412643350"
+        "isbn-9788494516696",
+        "isbn-9788412309300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce8f7ea4bc48893f",
+  "fuente_hash": "27e8d86c2d888a02",
   "origen": "meta-web"
 }

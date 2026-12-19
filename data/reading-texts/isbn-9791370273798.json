@@ -1,41 +1,48 @@
 {
   "id": "isbn-9791370273798",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia el certificado HOT_C_002_3B y necesita el módulo HOT_A_3037_05 sobre postservicio. No encaja con quien busca narrativa, porque es un manual de Beatriz Coronado García incluido en economía y manuales.",
+      "texto": "HOT_A_3037_05 se centra en realizar las operaciones de postservicio dentro de HOT_C_002_3B. Beatriz Coronado García lo expone en 110 páginas en castellano. IC Editorial registra la fecha 2026-09-21.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, con 110 páginas en la edición de IC Editorial. La tapa blanda sirve para anotar en clase; el Kindle permite llevar las 110 páginas en el móvil y buscar términos del postservicio.",
+      "texto": "Postservicio es la materia de HOT_A_3037_05, disponible en tapa blanda y Kindle con IC Editorial. La extensión de referencia es de 110 páginas en castellano, dentro de HOT_C_002_3B. Beatriz Coronado García firma la edición fechada el 2026-09-21, ISBN 9791370273798.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Detección, prevención y gestión del fraude-ADGN132PO comparte autora, Beatriz Coronado García, y el enfoque de manual. Frente a Entorno publicitario-IMSV026PO, este título se centra en postservicio y no en publicidad.",
+      "texto": "Iniciación en mantenimiento eléctrico industrial-ELEE0012 pasa del postservicio al mantenimiento eléctrico industrial. Coincide la autoría de Beatriz Coronado García y el planteamiento por códigos, no el ámbito laboral.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388586521",
-        "isbn-9788411354691"
+        "isbn-9788411354783"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48ccb41a39705398",
+  "fuente_hash": "7fe1225a42957aa9",
   "origen": "meta-web"
 }

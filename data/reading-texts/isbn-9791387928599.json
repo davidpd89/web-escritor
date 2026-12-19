@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio ambientado en la Barcelona de comienzos de los años cincuenta. Quien prefiera un caso actual o sin peso del contexto de posguerra puede encontrar menos afinidad, porque la represión y el silencio de la época forman parte de la investigación.",
+      "texto": "El hombre que fue casi nadie plantea una intriga criminal para lectores interesados en los secretos de la posguerra barcelonesa. Laureano Castañeda investiga por encargo de Francisco Bruguera la muerte de un hombre cuya identidad resulta engañosa, en un caso relacionado con la represión franquista y las tensiones vecinales.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una investigación privada a partir de un hombre asesinado con números marcados en el pecho. Laureano Castañeda, antiguo comisario, sigue una identidad falsa que conecta el crimen con un barrio popular y con el mundo editorial de Francisco Bruguera.",
+      "texto": "Francisco Bruguera encarga a Laureano Castañeda investigar la muerte de un hombre encontrado en una cantera con números grabados en el pecho. El caso se desarrolla entre los barrios populares de Barcelona y el mundo editorial de la posguerra, donde el pasado de la víctima complica la investigación.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 272 páginas se leen como una novela breve para llevar y terminar en pocos días. En Kindle resulta más cómodo para leer fuera de casa o alternarlo con otros títulos sin cargar peso.",
+      "texto": "Salamandra publica El hombre que fue casi nadie en tapa blanda, con una extensión de 272 páginas. La novela de Victoria González Torralba también figura en Kindle, por lo que dispone de edición impresa y alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Alarcón y el caso protestante, de Adrián Fonseca, por el planteamiento de un caso que hay que resolver. Se diferencia en época y escenario, ya que Victoria González Torralba sitúa la trama en la Barcelona de posguerra y alrededor de la editorial Bruguera.",
+      "texto": "Lacrima: El agua no olvida (Literatura) y El hombre que fue casi nadie parten del hallazgo de un cadáver y sitúan el silencio de una comunidad alrededor del crimen. Lucien Arcan lleva ese conflicto al entorno del río Ebro y la muerte de un niño; Victoria González Torralba lo desarrolla en la Barcelona de posguerra, mediante una investigación privada relacionada con la editorial Bruguera.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388290671"
+        "isbn-9791388395147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d8331dc60d4aab8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

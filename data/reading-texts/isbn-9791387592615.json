@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y novela juvenil que buscan una historia de Tom Hindle de extensión media. Sus 360 páginas lo alejan de quien prefiere lecturas muy breves o relatos cortos.",
+      "texto": "Tom Hindle firma El juego de la muerte: 116, misterio de 360 páginas. Quien busque thriller extenso tiene ese planteamiento de juego y muerte; quien evite la tensión criminal preferirá otro género.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 25 días hasta Navidad, de Per Jacobsen, presentado como thriller de adviento. El juego de la muerte: 116 (Ático de los Libros) se diferencia por la autoría de Tom Hindle y por su encuadre en novela juvenil.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tom Hindle firma El juego de la muerte: 116 en tapa blanda, con 360 páginas. Para un misterio de esa extensión, la cubierta flexible reduce peso si se lee en transporte o se lleva de viaje. En casa, el ejemplar físico permite marcar sospechas y volver atrás para revisar pistas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788427055063"
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "895c3168206a7dd7",
+  "fuente_hash": "c7d47d07ae6b9106",
   "origen": "meta-web"
 }

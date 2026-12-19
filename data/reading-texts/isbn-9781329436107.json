@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien busca poemas breves en castellano reunidos en El Poeta y Su Luna, de Alonso Ayala. No encaja con quien quiere novela o ensayo argumentativo, porque la obra pertenece a poesía y consta de 168 páginas en formato breve.",
+      "texto": "El Poeta y Su Luna, de Alonso Ayala, es un libro de poesía en castellano publicado el 2015-08-05 por Lulu Press. Sus 168 páginas y la imagen de la luna junto al poeta lo sitúan en una lectura poética extensa, no en una plaquette breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "idioma",
+        "fecha_publicacion",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 168 páginas en castellano editadas por Lulu Press como El Poeta y Su Luna, de Alonso Ayala. El formato blando, propio de poesía, aligera el bloque para llevar en bolso y releer por poemas sueltos sin abrir un volumen rígido.",
+      "texto": "Lulu Press lo publica en tapa blanda con 168 páginas. Esa es la única opción entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, El Poeta y Su Luna comparte género poético y extensión contenida, pero difiere en autoría y voz: Alonso Ayala frente a Manuel Vivanco. El primero gira en torno a la figura del poeta y la luna, el segundo propone una antología para la espera.",
+      "texto": "Del amor y las lejanías, de Mario José Varela, nombra amor y distancia, mientras que El Poeta y Su Luna nombra al poeta y la luna. Tres Perlas Caribeñas, de Cecilia Calderon, usa perlas caribeñas como imagen frente a la luna de Alonso Ayala.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789560116741"
+        "isbn-9781304328601",
+        "isbn-9780557094257"
       ]
     }
   ],

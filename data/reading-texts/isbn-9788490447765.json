@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788490447765",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de teatro clásico y personas interesadas en el estudio de las comedias áureas. Su carácter de edición crítica responde a un interés literario y académico, distinto del de quienes buscan humor contemporáneo o una novela cómica.",
+      "texto": "Comedias áureas de varios ingenios. Tomo III: 35 (EDICIONES CRÍTICAS) se orienta a lectores adultos interesados en el teatro y en el estudio de textos dramáticos. Sus 863 páginas y su presentación como edición crítica apuntan a una lectura de consulta y análisis. No responde a la búsqueda de una novela breve ni de una obra de narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 863 páginas en tapa blanda conforman un volumen de consulta y lectura prolongada. La edición física permite marcar intervenciones de los personajes, localizar pasajes dramáticos y tomar notas durante el estudio de las comedias.",
+      "texto": "El volumen de 863 páginas se presenta únicamente en tapa blanda, con una encuadernación flexible. Comedias áureas de varios ingenios. Tomo III: 35 (EDICIONES CRÍTICAS) resulta más manejable sobre una mesa que durante desplazamientos, debido a su extensión. El formato impreso permite consultar y marcar fragmentos de las obras teatrales para su estudio.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
+        "formato_edicion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Francisco de Rojas Zorrilla. Obras completas. Volumen X. Comedias** es una referencia cercana a Comedias áureas de varios ingenios. Tomo III: 35 (EDICIONES CRÍTICAS) por su interés en las comedias teatrales. El primero identifica a Francisco de Rojas Zorrilla como figura central, mientras que el segundo anuncia obras de varios ingenios y reúne 863 páginas. Ambos permiten orientar la lectura hacia el estudio del teatro.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490447505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0da7a7e5b915114c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d9c56e54dbd34c47",
+  "origen": "copilot-web"
 }

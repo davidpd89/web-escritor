@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teatro. Obra completa, de Agustín Gómez Arcos, encaja con quien quiere teatro reunido en un solo volumen de 992 páginas. No encaja con quien busque una novela breve o lectura juvenil ligera, por su extensión y su naturaleza dramática.",
+      "texto": "Teatro. Obra completa reúne la producción teatral de Agustín Gómez Arcos en un volumen identificado como obra completa. Su clasificación como teatro y su extensión de 992 páginas la distinguen de las novelas del mismo autor. El contenido corresponde al ámbito de la escritura dramática.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 992 páginas. Ese grosor recoge la obra completa y pide lectura por piezas, no de un tirón. Editorial Cabaret Voltaire lo presenta en castellano en ese único acabado.",
+      "texto": "Teatro. Obra completa figura en tapa blanda y Kindle. La edición impresa de Editorial Cabaret Voltaire contiene 992 páginas en castellano y se publicó en septiembre de 2024. Kindle ofrece la alternativa electrónica de esta recopilación teatral de Agustín Gómez Arcos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Escena de caza (furtiva) (NARRATIVA), de Agustín Gómez Arcos, Teatro. Obra completa reúne textos pensados para escena y consta de 992 páginas, mientras el otro es novela. Uno exige lectura por actos y el otro sigue estructura narrativa, ambos del mismo autor.",
+      "texto": "El cordero carnívoro (NARRATIVA) comparte con Teatro. Obra completa la autoría de Agustín Gómez Arcos, pero ofrece una forma literaria diferente. El cordero carnívoro (NARRATIVA) pertenece a la narrativa contemporánea, mientras que Teatro. Obra completa reúne textos dramáticos y se presenta como una recopilación completa de la producción teatral del autor.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419047649"
+        "isbn-9788494218576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a18968915e11c7d",
-  "origen": "meta-web"
+  "fuente_hash": "202020b186415962",
+  "origen": "copilot-web"
 }

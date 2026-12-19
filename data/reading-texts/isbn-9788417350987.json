@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere explorar el arte abstracto con un soporte para intervenir, Cuaderno arte abstracto, de Varios autores, aporta 144 páginas de Ocio y tiempo libre. No encaja si buscas una novela o una monografía académica, porque es un cuaderno en tapa blanda.",
+      "texto": "Buscar un cuaderno de arte abstracto lleva a Cuaderno arte abstracto, firmado por Varios autores. Boncahier lo incluye en Ocio y tiempo libre y Ocio y aficiones, con publicación editorial 2026-10-01. Tiene 144 páginas en tapa blanda e idioma es. Su ISBN es 9788417350987.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuaderno arte abstracto está únicamente en Tapa blanda, con 144 páginas en castellano de Boncahier. Ese formato deja apoyar la mano, pasar páginas rápido y guardarlo usado sin cuidados especiales.",
-      "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "idioma",
-        "editorial"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, ambos son de Varios autores y de ocio creativo, pero Cuaderno arte abstracto se centra en el arte abstracto. Frente a Atrápame si puedes (Libro interactivo), comparte la interactividad en tapa blanda, aunque uno propone crear y el otro seguir pistas para atrapar al culpable.",
+      "texto": "Cuaderno cubismo comparte Cuaderno, pero nombra cubismo frente a arte abstracto y este suma 144 páginas. Cuaderno surrealismo se identifica por surrealismo. Cuaderno impresionismo cambia arte abstracto por impresionismo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788498748208",
-        "isbn-9791388220500"
+        "isbn-9788417350994",
+        "isbn-9791387947002",
+        "isbn-9788417350970"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "144 páginas forman la edición en tapa blanda de Cuaderno arte abstracto. Boncahier no ofrece otro formato.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "9a6180a41340befa",
   "origen": "meta-web"

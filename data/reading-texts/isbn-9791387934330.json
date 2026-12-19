@@ -1,47 +1,53 @@
 {
   "id": "isbn-9791387934330",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores interesados en las islas griegas, la fotografía de viajes y las costumbres mediterráneas. Su atención al paisaje y al patrimonio cultural responde a una búsqueda diferente de la de quien necesita instrucciones detalladas para organizar desplazamientos.",
+      "texto": "Quienes buscan un recorrido visual por las islas griegas del mar Egeo y el mar Mediterráneo encuentran en Cícladas (VIAJES) una propuesta centrada en calas, callejuelas y tradiciones artesanales. Maud Vidal-Naquet reúne más de 300 fotografías contemporáneas, material de archivo inédito y una lista de reproducción vinculada al destino.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una aproximación visual y cultural a las Cícladas mediante más de 300 fotografías actuales, imágenes históricas inéditas y una selección musical. La atención se reparte entre el entorno natural, las tradiciones artesanales y las referencias mitológicas de las islas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido gira en torno a la vida cotidiana de las Cícladas, desde los acantilados blancos y la mitología de Artemisa, Apolo, Dioniso y Ariadna hasta los oficios locales. Incluye una cita de Albert Camus extraída de Carnets y un enfoque fotográfico y sonoro antes que un itinerario práctico.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 290 páginas con abundante contenido fotográfico. Su encuadernación favorece la conservación de las imágenes y permite utilizar el volumen como libro de consulta visual en casa o como regalo relacionado con los viajes.",
+      "texto": "Cinco Tintas publica esta edición en tapa dura con 290 páginas en castellano. Es el único formato disponible en el catálogo, por lo que no hay alternativa digital ni de bolsillo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por conocer destinos con 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA). Frente a una selección de actividades centrada en una ciudad, Maud Vidal-Naquet presenta un archipiélago mediante fotografías, referencias culturales y una selección musical.",
+      "texto": "Frente a Costa Azul (VIAJES), de Maud Simon, aquí el foco se desplaza del litoral francés a un archipiélago griego con énfasis en archivos fotográficos y música. En comparación con Costa amalfitana (VIAJES), de Natasha Penot, el volumen de Cinco Tintas se apoya menos en el relieve costero continuo y más en el mosaico insular.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388015724"
+        "isbn-9791387934347",
+        "isbn-9791387934156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6336f8dc67385ec3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7e2bb10863057e51",
+  "origen": "gemini-web"
 }

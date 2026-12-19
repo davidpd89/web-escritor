@@ -1,41 +1,43 @@
 {
   "id": "isbn-9781021291233",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer una memoria sobre construir una carretera desde Lérida a Seo de Urgel y Puigcerdá. Quien busque una guía de viaje actual o una novela de carretera no encontrará aquí ese contenido.",
+      "texto": "Argumentos sobre la construcción de una carretera entre Lérida, Seo de Urgel y Puigcerdá articulan esta memoria firmada por Anónimo. Resulta pertinente para quienes estudian infraestructuras, economía e historia de la política territorial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe la tapa blanda de Legare Street Press, publicada el 2023-07-18, con 52 páginas en castellano. Esa extensión breve expone la memoria sobre la carretera desde Lérida a Seo de Urgel y Puigcerdá sin rodeos. El ejemplar ligero se lee en una sentada y se guarda sin ocupar sitio en la estantería.",
+      "texto": "Reimpresión en tapa blanda de Legare Street Press con 52 páginas, publicada el 18 de julio de 2023 como único formato disponible. Carece de variantes en tapa dura, e-book o audio en el catálogo.",
       "evidencias": [
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Arte De Amansar I Domar Caballos I Mulos: De Quitarles Sus Vicios I Darles Gracias I Habilidades, Segun El Sistema Rarey, de Anónimo, Memoria Sobre La Necesidad De Construir Una Carretera Desde Lérida A Seo De Urgel Y Puigcerdá... argumenta una obra pública. El arte de amansar trata de caballos y mulos, mientras este título trata de una carretera entre Lérida, Seo de Urgel y Puigcerdá.",
+      "texto": "Con Breve Reseña De Los Fenómenos Que Presentan Los Cuerpos En El Estado Esferoidal: Según Las Lecciones Que De Esta Nueva Parte De La Física Ha Dado En ... En El Curso Académico De 1855 Á 1856 comparte sello, autoría anónima y registro documental, pero cambia el objeto hacia la obra viaria. Frente a Cartas De Napoleón A Josefina Durante La Primera Campaña De Italia, El Consulado Y El Imperio, Y Cartas De Josefina A Napoleón Y A Su Hija..., sustituye la correspondencia por un informe sobre comunicaciones.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021243836"
+        "isbn-9781021273420",
+        "isbn-9781021184467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8f72d87b6faf7f0",
-  "origen": "meta-web"
+  "fuente_hash": "38acd7e31b263fe0",
+  "origen": "gemini-web"
 }

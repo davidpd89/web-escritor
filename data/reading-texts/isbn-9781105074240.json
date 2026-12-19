@@ -1,44 +1,46 @@
 {
   "id": "isbn-9781105074240",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Caminos de Ifá. Otura y Omolúos, de Ernesto Valdés Jane, y quiere material de religión y espiritualidad centrado en Otura. No encaja con quien espera novela, guía de ocio general o contenido sin vínculo con Ifá.",
+      "texto": "Otura nombra Caminos de Ifá. Otura y Omolúos, de Ernesto Valdés Jane, frente a Odi, Ogunda y Oyekun en sus títulos afines. Quien recorre esa serie por el término central encuentra aquí la entrega de Otura. Con 356 páginas, queda entre los volúmenes extensos de esa comparación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caminos de Ifá. Otura y Omolúos, de Ernesto Valdés Jane, figura solo en tapa blanda, con 356 páginas en castellano editadas por Lulu.com el 18 de enero de 2012. Ese formato en rústica permite tenerlo abierto junto a otros volúmenes de la serie durante el estudio.",
+      "texto": "356 páginas en tapa blanda forman la edición de Lulu.com fechada el 2012-01-18. Caminos de Ifá. Otura y Omolúos lleva el ISBN 9781105074240 en su versión en castellano. No aparece otro formato disponible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
+        "titulo",
+        "isbn13",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Caminos de Ifá. Odi y Omolúos y con Caminos de Ifá. Ogunda y Omolúos, de Ernesto Valdés Jane. Los tres pertenecen a la misma serie Caminos de Ifá y cambian solo el odun tratado; este volumen se centra en Otura.",
+      "texto": "Caminos de Ifá. Ogunda y Omolúos mantiene la misma plantilla y la autoría de Ernesto Valdés Jane que Caminos de Ifá. Otura y Omolúos. Se apartan en Ogunda frente a Otura. Ceremonias y Caminos de Eggun se aleja más en el título, con Ceremonias al principio y Eggun al final.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9781105074141",
-        "isbn-9781105074202"
+        "isbn-9781105074202",
+        "isbn-9781257990153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0908092d2b832028",
+  "fuente_hash": "53b0d8a6d7ca1e17",
   "origen": "meta-web"
 }

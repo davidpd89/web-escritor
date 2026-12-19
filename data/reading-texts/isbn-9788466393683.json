@@ -4,37 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores juveniles que disfrutan de las sagas de fantasía y buscan continuar una historia de aventuras. El título lo identifica como el n.º 5, y sus 928 páginas lo alejan de las preferencias de quienes buscan una lectura corta o una obra independiente.",
+      "texto": "La Orden del Fénix suma 928 páginas de fantasía juvenil, una extensión para lectores habituados a tomos largos. Quien busque una primera toma de contacto breve tendrá aquí un punto avanzado, pues el título lo identifica como el n.º 5.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo incorpora una cubierta ilustrada por Jonny Duddle y un marcapáginas de regalo. Publicada el 16 de julio de 2026, reúne 928 páginas en castellano dentro de una presentación en formato de bolsillo.",
+      "texto": "Penguin Bolsillo publica esta versión con portada ilustrada por Jonny Duddle. Añade marcapáginas de regalo a un libro de bolsillo en castellano.",
       "evidencias": [
         "editorial",
         "titulo",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial",
         "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo combina una presentación compacta con una extensión de 928 páginas. El grosor derivado de esa cantidad de páginas es un aspecto que conviene tener presente cuando se busca un ejemplar para transportar o sostener durante sesiones prolongadas de lectura.",
+      "texto": "Transportar 928 páginas resulta más sencillo en tapa blanda que en un volumen rígido de igual grosor. No consta alternativa en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter Envío especial - Correo por Lechuza (estuche con la SAGA COMPLETA) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]) comparte autora y estilo de ilustración de cubierta con este ejemplar. La diferencia reside en la presentación: el estuche reúne la saga completa en un baúl, mientras este volumen corresponde a una novela individual cuyo título lo identifica como el n.º 5.",
+      "texto": "Harry Potter y el misterio del príncipe (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 6) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo continúa la misma línea editorial de J.K. Rowling. Se diferencia porque aborda el episodio siguiente al de la Orden del Fénix.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -42,12 +38,12 @@
       ],
       "enlaces": [
         "isbn-9788418796746",
-        "isbn-9788466393614"
+        "isbn-9788466393638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "adbc73e39cbe9fa1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

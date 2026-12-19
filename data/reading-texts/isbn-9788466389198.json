@@ -4,57 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica sobre Madrid en 1938 y Moscú en 1939, con un niño enviado a la Unión Soviética y dos mujeres marcadas por ideologías totalitarias. No encaja con quien busque un thriller contemporáneo o una historia sin trasfondo de Guerra Civil y estalinismo.",
+      "texto": "Madrid en 1938 y Moscú en 1939 marcan el comienzo de la historia de Pablo, un niño separado de su madre durante la Guerra Civil. El niño que perdió la guerra (edición especial firmada por la autora) (Campaña | Libros firmados) sigue las consecuencias familiares de esa decisión y la vida bajo el estalinismo. La represión política y la pérdida de libertad son elementos centrales de la lectura.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela sobre identidad y el poder de la cultura a través de Clotilde, artista gráfica republicana, su hijo Pablo de cinco años enviado a Moscú, y Anya, que lo acoge. Transcurre entre el final de la Guerra Civil y el terror estalinista, con el Gulag y la falta de libertad como trasfondo.",
+      "texto": "Clotilde intenta impedir que su marido envíe a Pablo a la Unión Soviética cuando la República está próxima a caer. Julia Navarro articula la novela entre la madre que permanece en España y Anya, que acoge al niño en Moscú. El crecimiento de Pablo conecta ambas experiencias con la Guerra Civil, el terror estalinista y las consecuencias de las ideologías totalitarias.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial firmada por la autora de El niño que perdió la guerra (edición especial firmada por la autora) (Campaña | Libros firmados), en tapa dura de Penguin Bolsillo. Publicación editorial el 2027-03-11, en castellano, dentro de historia y narrativa contemporánea.",
+      "texto": "La firma de Julia Navarro es el rasgo distintivo de El niño que perdió la guerra (edición especial firmada por la autora) (Campaña | Libros firmados). Penguin Bolsillo publica esta edición especial en castellano y tapa dura. Su ISBN es 9788466389198 y la fecha editorial indicada es el 11 de marzo de 2027.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "fecha_publicacion",
-        "idioma",
+        "autores",
         "editorial",
-        "categorias"
+        "edicion",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura se conserva mejor para regalo y lectura compartida en familia; en Kindle permite llevar el texto completo para consultar nombres y fechas. El audiolibro sirve para avanzar en la historia sin tener el libro delante.",
+      "texto": "El niño que perdió la guerra (edición especial firmada por la autora) (Campaña | Libros firmados) figura en tapa dura, tapa blanda, Kindle y audiolibro. La edición de Penguin Bolsillo con ISBN 9788466389198 corresponde a la tapa dura firmada por Julia Navarro. Las otras opciones permiten acceder a la novela en papel, formato digital o narración sonora.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "editorial",
+        "edicion",
+        "isbn13",
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El niño que perdió la guerra (Julia Navarro) es el mismo texto de Julia Navarro en otra edición, por lo que la historia coincide y solo cambia la presentación. Una historia compartida: Con ellos, sin ellos, por ellos, frente a ellos (Julia Navarro) comparte autora y reflexión sobre el siglo XX, pero como ensayo sobre convivencia frente a la novela de traslado a Moscú y vida bajo el estalinismo.",
+      "texto": "La isla de la mujer dormida (edición limitada) (Campaña | Ahora por menos), de Arturo Pérez-Reverte, comparte con El niño que perdió la guerra el contexto de la Guerra Civil española. La primera sitúa su historia de amor y aventuras en el Egeo, mientras que Julia Navarro sigue el traslado de Pablo desde Madrid hasta Moscú y las consecuencias de la represión estalinista.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466389167",
-        "isbn-9788466374897"
+        "isbn-9788466390408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "821aafc516aeaf08",
-  "origen": "meta-web"
+  "fuente_hash": "963ddff07a55bb16",
+  "origen": "copilot-web"
 }

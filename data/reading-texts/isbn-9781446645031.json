@@ -1,34 +1,35 @@
 {
   "id": "isbn-9781446645031",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara la asignatura y necesita una referencia de Programación didáctica de \"Economía\" de José María Pita Pita Gutiérrez. No es narrativa ni lectura recreativa, es un manual de 55 páginas encuadrado en Manuales y formación que no busca entretener sino programar.",
+      "texto": "Programación didáctica de \"Economía\" se dirige a quien prepara la enseñanza de Economía. José María Pita Pita Gutiérrez lo plantea como manual de formación, no como ensayo económico general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Programación didáctica de \"Economía\" se lleva fácil a clase y permite subrayar y anotar en sus 55 páginas. Es el único formato disponible en Lulu.com, así que toda la consulta se resuelve en esa edición ligera.",
+      "texto": "55 páginas en castellano tiene Programación didáctica de \"Economía\", de José María Pita Pita Gutiérrez, en Lulu.com desde el 2010-10-18. Se cita en tapa blanda, sin otro formato para esta programación de Economía.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte planteamiento con Programación didáctica de \"Economía de la Empresa\", de José María Pita Pita Gutiérrez, del mismo autor y con el mismo tipo de obra. Se diferencia en la materia: este volumen aborda Economía y el afín se centra en Economía de la Empresa, con contenidos distintos para cada programa.",
+      "texto": "Programación didáctica de \"Economía de la Empresa\", también de José María Pita Pita Gutiérrez, comparte estructura de programación didáctica. Este volumen se limita a Economía, sin el añadido de la Empresa en el título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781446645611"
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbff223be574bd2f",
+  "fuente_hash": "e00a4ee2510ce18d",
   "origen": "meta-web"
 }

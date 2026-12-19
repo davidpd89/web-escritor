@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la poesía, la historia y el ensayo, en un texto de Avicena de 240 páginas. No es una novela actual ni una guía práctica de medicina para uso cotidiano.",
+      "texto": "Avicena firma Poema de la medicina (Malentendido), un volumen de 240 páginas entre poesía e historia para lectores adultos. Quien busque un manual médico actual o una novela no encontrará eso en este título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Poema de la medicina (Malentendido), de Avicena, puede elegirse en tapa blanda o en Kindle, en castellano y con 240 páginas en la edición de El Desvelo. La tapa blanda conviene a quien quiera subrayar, poner marcas y volver a pasajes concretos sin depender de una pantalla. El Kindle conviene a quien lea en el móvil o en un lector, busque palabras dentro del texto y prefiera no cargar con el ejemplar en papel.",
+      "texto": "Poema de la medicina (Malentendido) se ofrece en Tapa blanda y en Kindle, con 240 páginas en ambos casos. El papel favorece la lectura pausada y Kindle permite llevarlo en el móvil.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres escritos esotéricos (Clásicos - Clásicos del Pensamiento) comparte autor, Avicena, con Poema de la medicina (Malentendido), aunque su título anuncia escritos esotéricos y no un poema. Romancero de mujeres poetas de la guerra de España: (1936-1939): 5 (España en Armas - Serie Mayor), de Serge Salaün, se acerca por la poesía y se separa por autoría y tema.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430949892",
+        "isbn-9788419877789"
       ]
     }
   ],

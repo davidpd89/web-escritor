@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que ya afrontan libros largos, porque esta obra de Maria Parr tiene 224 páginas. No encaja con niños muy pequeños que busquen un álbum breve o un libro de juegos.",
+      "texto": "Maria Parr firma una historia infantil de 224 páginas para lectores que ya sostienen una novela breve sin ilustraciones constantes. Quien busca un álbum corto o un libro de preguntas y respuestas encontrará aquí un formato distinto, más narrativo.",
       "evidencias": [
         "autores",
         "categorias",
@@ -12,20 +12,31 @@
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede poner junto a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, también dirigido a público infantil. Se diferencia en que aquel título anuncia hechos históricos y este lleva los nombres Oskar y yo en el título.",
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 224 páginas en tapa blanda se llevan bien en la mochila y se prestan sin miedo a estropear una cubierta rígida. En Kindle, Oskar y yo. Lo más importante ocupa poco y permite seguir leyendo en el móvil o en un lector electrónico.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 cuentos cortos, Oskar y yo. Lo más importante propone una sola historia de Maria Parr en 224 páginas, no una recopilación de piezas breves. Frente a 1.100 preguntas, respuestas y curiosidades, cambia el dato suelto por una lectura continuada.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788427218062"
+        "isbn-9791370342135",
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03f47030b7334db7",
+  "fuente_hash": "bbeae1c1b1820a86",
   "origen": "meta-web"
 }

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica de Yangsze Choo en castellano, con una historia amplia para leer con calma. No encaja con quien prefiera relatos breves o contemporáneos, porque esta edición tiene 448 páginas y la editorial la incluye en novela histórica.",
+      "texto": "Encaja con lectores adultos de novela histórica que aceptan fantasía y misterio en la misma historia y una extensión de 448 páginas de Yangsze Choo. Quien busque una novela contemporánea, una lectura de dos tardes o historia sin elementos fantásticos encontrará aquí un libro de época, largo y con varias capas de género.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 448 páginas resultan manejables para leer en casa o llevar en el bolso. En Kindle se lleva entero en el móvil y permite ajustar el tamaño de letra en una lectura larga.",
+      "texto": "En tapa blanda, las 448 páginas de Stefano Books se abren con más flexibilidad y pesan menos en la mano que un tomo rígido equivalente. En Kindle se evita cargar ese grosor y se puede retomar en el móvil en el punto exacto, útil en una novela larga que se lee por sesiones.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con El manuscrito de las almas (Novela) por compartir el cruce de historia, fantasía y misterio. Se diferencia de La vida de una pantera sevillana:: sus fortunas y adversidades porque La esposa del zorro (HISTÓRICA) se presenta expresamente como histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387629779",
+        "isbn-9791388411625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39acd7b765c15fea",
+  "fuente_hash": "e3e8310cb0134e18",
   "origen": "meta-web"
 }

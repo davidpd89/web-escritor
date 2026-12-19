@@ -1,45 +1,45 @@
 {
   "id": "isbn-9781365771637",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un texto devocional extenso de -D.E. Maria Guadalupe, con 500 páginas en tapa blanda. No es para quien quiere novela histórica, porque Lulu Press lo incluye en religión y espiritualidad.",
+      "texto": "La devoción mariana constituye el tema anunciado por Yo amo a maria, de -D.E. Maria Guadalupe. Sus 500 páginas y su clasificación en Religión y espiritualidad sitúan la obra entre las lecturas religiosas extensas centradas en esa figura devocional.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 500 páginas de Lulu Press permiten lectura por tramos y subrayado cómodo. Es la edición en castellano disponible para esta referencia, con cuerpo suficiente para consulta devota continuada.",
+      "texto": "Yo amo a maria reúne 500 páginas en tapa blanda, en una edición de Lulu Press publicada el 20 de febrero de 2017. El texto está en castellano y constituye el volumen más extenso de este lote.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte ámbito con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, centrado en devocional. Frente a A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014), de corte cofrade histórico, Yo amo a maria mantiene el enfoque en religión y espiritualidad.",
+      "texto": "Buena Muerte: Fervosas Suplicas, Y Tiernas Alabanzas A Maria Santisima Nuestra Dulce Madre, Implorando Su Patrocinio Para Alcanzar La Gracia De Una Buena Muerte, de Buenaventura (Santo), comparte con Yo amo a maria la temática de devoción mariana. La obra de Buenaventura (Santo) concreta su propósito en súplicas y alabanzas para alcanzar una buena muerte; Yo amo a maria presenta desde su título una declaración de amor religioso sin esa finalidad específica.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9798190512571",
-        "isbn-9788484654629"
+        "isbn-9781021290120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88a8597ed490bb73",
-  "origen": "meta-web"
+  "fuente_hash": "153792425fb4140f",
+  "origen": "copilot-web"
 }

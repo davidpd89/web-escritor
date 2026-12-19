@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que aceptan una novela de 304 páginas de Jean-Gabriel Causse. Quien prefiera relatos breves o temas sin componente fantástico encajará menos.",
+      "texto": "El día que amaneció sin colores, de Jean-Gabriel Causse, plantea una situación fantástica definida por la desaparición de los colores. Su clasificación como fantasía y su inclusión editorial en novela juvenil sitúan la obra entre las lecturas juveniles que parten de una alteración extraordinaria del entorno.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Grijalbo deja las 304 páginas en papel para casa, préstamo o lectura pausada con marcador. Kindle resulta más práctico en transporte y viajes, porque el texto completo va en el móvil.",
+      "texto": "El día que amaneció sin colores puede adquirirse en tapa blanda o Kindle. La edición impresa de Grijalbo tiene 304 páginas en castellano y se publicó el 2019-03-07, con el ISBN 9788425357251. Kindle constituye la alternativa digital de esta obra de Jean-Gabriel Causse.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con A bailar 6: Coppélia y el brujo dentro del mismo catálogo de lecturas afines. El día que amaneció sin colores es de Jean-Gabriel Causse y se agrupa en fantasía, con autoría distinta.",
+      "texto": "Cada seis meses, de Clara Duarte, comparte con El día que amaneció sin colores el uso de una referencia temporal en el título. La diferencia está en el elemento que identifica cada obra: Clara Duarte señala un intervalo de seis meses, mientras que Jean-Gabriel Causse sitúa la desaparición de los colores en un amanecer. El segundo pertenece a la fantasía y presenta esa alteración como punto de partida.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410558595"
+        "isbn-9788419478597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "822bda37b66bf6a5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

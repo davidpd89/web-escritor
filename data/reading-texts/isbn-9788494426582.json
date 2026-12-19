@@ -1,42 +1,44 @@
 {
   "id": "isbn-9788494426582",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia o enseña arte y arquitectura y quiere el enfoque bilingüe de Search vs. Re-Search, Teaching art and Architecture/ Educacion en Arte y Arquitectura.. No encaja con quien busca novela o poesía, porque son 299 páginas de manual y arte y diseño.",
+      "texto": "La enseñanza del arte y la arquitectura constituye el asunto central de Search vs. Re-Search, Teaching art and Architecture/ Educacion en Arte y Arquitectura., de Antonio Juarez Chicote. Su orientación educativa y sus 299 páginas lo sitúan en el ámbito de la formación artística y arquitectónica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 299 páginas, Search vs. Re-Search, Teaching art and Architecture/ Educacion en Arte y Arquitectura. ofrece espacio para planos y notas al margen. La edición de Mairea Libros en tapa blanda aguanta el uso en taller y aula.",
+      "texto": "Mairea Libros editó Search vs. Re-Search, Teaching art and Architecture/ Educacion en Arte y Arquitectura. en tapa blanda y castellano. El volumen tiene 299 páginas, fue publicado el 11 de abril de 2016 y presenta una única opción de formato en el catálogo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "editorial"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Conversaciones con Blanca Lleó: Educación, pedagía y arquitectura en la ETSAM: 3 (Conversaciones con profesores 3 (Cuadernos Cátedra Blanca)), comparte autor Antonio Juarez Chicote y tema de educación arquitectónica, pero este título plantea búsqueda frente a investigación. Con EXPLORACIONES GRÁFICAS: Tres décadas de obra plástica (ARTE), también del autor, uno es manual pedagógico y otro recorrido de obra plástica.",
+      "texto": "Conversaciones con Blanca Lleó: Educación, pedagía y arquitectura en la ETSAM: 3 (Conversaciones con profesores 3 (Cuadernos Cátedra Blanca)) comparte con Search vs. Re-Search, Teaching art and Architecture/ Educacion en Arte y Arquitectura. el interés por la educación arquitectónica. La primera identifica una conversación con Blanca Lleó vinculada a la ETSAM; la segunda plantea desde su título una relación entre búsqueda, investigación y enseñanza del arte y la arquitectura.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788412316995",
-        "isbn-9788410065321"
+        "isbn-9788412316995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cb6c89ab987309f",
-  "origen": "meta-web"
+  "fuente_hash": "5889c2744f30024f",
+  "origen": "copilot-web"
 }

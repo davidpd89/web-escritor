@@ -4,25 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan del terror en relatos breves, en el libro de Nadia Bulkin. Quien prefiera una novela larga con un solo argumento o evite las historias inquietantes encontrará aquí otra forma de leer.",
+      "texto": "Problemas con la autoridad se dirige a lectores de narrativa de terror que disfrutan del formato de relato y de su proximidad a la fantasía. Su planteamiento se aparta de las preferencias de quienes buscan una novela realista o una narración extensa centrada en una única trama.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas permiten leer un relato por sesión y retomar el libro sin perder el hilo. El formato se presta a la lectura en ratos cortos, en casa o fuera de ella.",
+      "texto": "La edición en tapa blanda contiene 256 páginas de narrativa breve. La estructura en relatos permite alternar su lectura con otros libros, interrumpirla entre historias y regresar a textos concretos sin necesidad de releer el volumen entero.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bad2855d7ffaff79",
-  "origen": "meta-web"
+  "fuente_hash": "594a371eff5fbb10",
+  "origen": "chatgpt-web"
 }

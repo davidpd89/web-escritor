@@ -3,32 +3,27 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de El Viejo Topo es en tapa blanda, con 350 páginas sobre capitalismo, democracia y socialismo. En un ensayo de esa extensión, la cubierta flexible facilita abrirlo sobre una mesa, subrayar pasajes y llevarlo a clase o a un grupo de lectura. Es el único formato disponible, sin opción de tapa dura para conservarlo con cubierta rígida.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte terreno político con 99 fraudes: Así nos engañan, de Rubén Sánchez, pero el libro de Paolo Botta pone el foco en qué es el estado y en capitalismo, democracia y socialismo. Frente a Algoritmos de resistencia (Ensayo), de Emiliano Treré, Tiziano Bonini, la diferencia está en ese objeto estatal frente a los algoritmos.",
+      "modulo": "para_quien",
+      "texto": "Capitalismo, democracia y socialismo del siglo XXI centran la pregunta de Paolo Botta sobre qué es el estado. Quien busca ensayo político contemporáneo encuentra aquí ese debate en 350 páginas; quien prefiera ficción, crónica de un caso concreto o una introducción escolar al tema quedará fuera de su planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788409929818",
-        "isbn-9788483813218"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 350 páginas se ofrecen en tapa blanda, formato manejable para subrayar, transportar y consultar por partes. Para leer en el móvil o escuchar durante desplazamientos no hay alternativa entre los formatos disponibles, así que la elección pasa por aceptar el ejemplar impreso de El Viejo Topo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83a0befea9ae69b2",
+  "fuente_hash": "099c8808aa111b20",
   "origen": "meta-web"
 }

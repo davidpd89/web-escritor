@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere un libro corto de cocina y nutrición con enfoque práctico, como Sin dieta para siempre (Best Seller | No Ficción) de Gabriela Uriarte. Con 120 páginas, no encaja si buscas un tratado extenso de dietética o cocina de autor elaborada.",
+      "texto": "Sin dieta para siempre (Best Seller | No Ficción) se centra en la alimentación y el bienestar desde una perspectiva que cuestiona la necesidad de mantener dietas. Gabriela Uriarte firma esta obra, vinculada editorialmente a la salud, la cocina y el tiempo libre. Su título plantea una relación con la comida al margen de las dietas continuadas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda y con 120 páginas, Sin dieta para siempre (Best Seller | No Ficción) se maneja bien en cocina y se lleva en bolso o mochila. Al contar solo con ese formato, concentra la consulta en papel sin alternativa digital que comparar aquí.",
+      "texto": "Sin dieta para siempre (Best Seller | No Ficción) tiene 120 páginas en formato de bolsillo con tapa blanda. Penguin Bolsillo publicó esta edición de Gabriela Uriarte en castellano en enero de 2020. El volumen pertenece a la línea Best Seller | No Ficción.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Chef sapiens: De los orígenes a la actualidad en 100 recetas saludables (Best Seller | No Ficción), coincide en recetas saludables pero este es de Gabriela Uriarte y en formato breve de 120 páginas. Frente a Cerebro de pan. Las recetas: Más de 150 recetas libres de gluten que transformarán tu salud y cambiarán tu vida para siempre (Best Seller | No Ficción), comparte salud y cocina, pero aquel se centra en recetas sin gluten.",
+      "texto": "La dieta del diabético y su cocina (fuera de colección) comparte con Sin dieta para siempre (Best Seller | No Ficción) el interés por la alimentación y su relación con las pautas dietéticas. Frances Calveti centra su obra en la alimentación de personas con diabetes, mientras que Gabriela Uriarte plantea una propuesta general relacionada con dejar atrás las dietas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466353694",
-        "isbn-9788466395939"
+        "isbn-9788425414398"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b6157957a4fec0ca",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

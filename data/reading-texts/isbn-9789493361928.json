@@ -1,46 +1,43 @@
 {
   "id": "isbn-9789493361928",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bloc de Crucigramas 20 encaja con aficionados a los juegos de palabras que prefieren resolverlos sobre papel. Sus 192 páginas lo sitúan entre las publicaciones de pasatiempos de extensión considerable. No responde a la búsqueda de una novela ni a la de un manual que explique sistemáticamente técnicas lingüísticas.",
+      "texto": "Bloc de Crucigramas 20, de Varios autores, apunta a quien busca crucigramas en bloc identificados por el 20 del título. Megastar Editorial lo incluye en tiempo libre, sin la palabra Desafío que llevan otros blocs cercanos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bloc de Crucigramas 20 se publica en tapa blanda, con 192 páginas en castellano. El soporte impreso permite resolver los crucigramas con lápiz o bolígrafo y transportar el bloc para utilizarlo en distintos momentos. La edición corresponde a Megastar Editorial y está concebida como una publicación física de pasatiempos.",
+      "texto": "192 páginas en tapa blanda componen la edición en castellano de Megastar Editorial. Bloc de Crucigramas 20 no consta en tapa dura ni en digital.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloc de Crucigramas 20 tiene como referencia directa Bloc de Crucigramas 12 (\"Desafío\"), también de Varios autores. Ambos son blocs de crucigramas de 192 páginas, aunque sus títulos identifican entregas diferentes y solo uno incorpora la palabra Desafío. Frente a Bloc de sopas desafio 07 (Tiempo de diversion. Desafio), la diferencia principal es el tipo de pasatiempo: crucigramas frente a sopas de letras.",
+      "texto": "Bloc de Crucigramas 12 (\"Desafío\") comparte crucigramas en bloc con Bloc de Crucigramas 20, pero cambia el 20 por el 12 y añade Desafío al título. Bloc de Sudokus 24 se aparta más: mantiene el formato bloc y cambia los crucigramas por sudokus.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9789493361850",
-        "isbn-9789493361423"
+        "isbn-9789493482111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c60d76457ac757ae",
-  "origen": "copilot-web"
+  "fuente_hash": "f92bc5e874c49377",
+  "origen": "meta-web"
 }

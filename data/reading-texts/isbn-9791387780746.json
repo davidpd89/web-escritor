@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores juveniles de manga que ya siguen la serie, porque el título lo identifica como el n.º 23. Quien empiece desde cero puede preferir un tomo inicial antes que este de 192 páginas.",
+      "texto": "Dragon Ball Super nº 23 (Manga Shonen) pertenece al manga juvenil de fantasía y aventuras; el título lo identifica como el n.º 23. Akira Toriyama y Toyotarô firman esta entrega de Dragon Ball Super. Su numeración permite localizarla dentro de una colección de volúmenes identificados individualmente.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda y Kindle: el papel sirve para coleccionar el tomo y el Kindle para leerlo en pantalla. Sus 192 páginas se recorren rápido en cualquiera de los dos formatos.",
+      "texto": "Dragon Ball Super nº 23 (Manga Shonen) cuenta con tapa blanda y Kindle. Planeta Cómic publica la edición impresa de Akira Toriyama y Toyotarô con 192 páginas en castellano. La fecha editorial es 2025-11-19 y Kindle figura como alternativa digital.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Super nº 01: 1 (Manga Shonen) es el punto de comparación para empezar la misma serie. Dragon Ball Super nº 23 (Manga Shonen) se diferencia por avanzar hasta el n.º 23 y contar con Akira Toriyama y Toyotarô.",
+      "texto": "Dragon Ball Super nº 21 (Manga Shonen) comparte con Dragon Ball Super nº 23 (Manga Shonen) el formato manga, la serie y la autoría de Akira Toriyama y Toyotarô. El título del primero lo identifica como el n.º 21, mientras que el segundo aparece como el n.º 23. Ambos pertenecen al ámbito de las aventuras, pero ocupan posiciones diferentes dentro de Dragon Ball Super.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491460008"
+        "isbn-9788411401548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0ae33a5fe2509307",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,46 +1,52 @@
 {
   "id": "isbn-9781571899064",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una introducción a la cábala aplicada a la vida cotidiana desde la mirada de Rav Berg. Navegando el Universo: Un mapa para entender las influencias cósmicas que moldean nuestra vida tiene 258 páginas y se inscribe en Religión y espiritualidad, no en novela de aventuras.",
+      "texto": "Las influencias cósmicas sobre la vida humana son el centro de Navegando el Universo: Un mapa para entender las influencias cósmicas que moldean nuestra vida. Rav Berg plantea este asunto desde una perspectiva vinculada a la espiritualidad, la filosofía y el ensayo, según su clasificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Navegando el Universo propone entender cómo las influencias cósmicas se relacionan con la vida de las personas. El subtítulo presenta la obra como un mapa explicativo, mientras que su adscripción editorial a filosofía, ensayo y religión y espiritualidad sitúa el tratamiento de esa cuestión en un marco interpretativo espiritual.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura como Tapa blanda · Kabbalah Centre International, en castellano, con 258 páginas. La tapa blanda permite subrayar y volver a capítulos de Navegando el Universo: Un mapa para entender las influencias cósmicas que moldean nuestra vida sin añadir peso. es la única presentación registrada.",
+      "texto": "Sus 258 páginas forman un volumen en tapa blanda publicado por Kabbalah Centre International. Navegando el Universo: Un mapa para entender las influencias cósmicas que moldean nuestra vida está editado en castellano y tiene el ISBN 9781571899064.",
       "evidencias": [
-        "formato_edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Días de Poder: Primera Parte es del mismo autor, Rav Berg, y continúa el mismo corpus kabbalístico, mientras que Navegando el Universo: Un mapa para entender las influencias cósmicas que moldean nuestra vida actúa como mapa general. Frente a La energia de las letras hebreas, comparte raíz pero este volumen pone el foco en influencias cósmicas y no solo en las letras.",
+      "texto": "La energia de las letras hebreas comparte con Navegando el Universo: Un mapa para entender las influencias cósmicas que moldean nuestra vida el interés espiritual de Rav Berg. La diferencia reside en el objeto de estudio anunciado: uno se centra en las letras hebreas y su energía, mientras que Navegando el Universo plantea una interpretación de las influencias cósmicas sobre la existencia humana.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781571896674",
-        "isbn-9781571896681",
         "isbn-9781571897404"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e98d96dfc1562a3e",
-  "origen": "meta-web"
+  "fuente_hash": "a5cf82db46ec90f9",
+  "origen": "copilot-web"
 }

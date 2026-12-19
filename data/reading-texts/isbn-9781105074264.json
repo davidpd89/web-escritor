@@ -1,43 +1,46 @@
 {
   "id": "isbn-9781105074264",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caminos de Ifá. Oshe y Omolúos, de Ernesto Valdés Jane, es para quien estudia religión y espiritualidad con foco en Oshe. Con 330 páginas, no resulta útil para quien busca ficción o un resumen muy corto de Ifá.",
+      "texto": "Oshe distingue Caminos de Ifá. Oshe y Omolúos de Eyiogbe, Ika, Irete, Iroso e Iwori en los títulos afines de Ernesto Valdés Jane. Quien busca Oshe dentro de Caminos de Ifá encuentra aquí su volumen nombrado. Sus 330 páginas dan una medida concreta frente a esas entregas vecinas.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caminos de Ifá. Oshe y Omolúos está disponible en Tapa blanda según los formatos disponibles. La edición en tapa blanda con 330 páginas y fecha de 18 de enero de 2012 mantiene el tomo en formato de consulta.",
+      "texto": "330 páginas en tapa blanda publicó Lulu.com el 2012-01-18 para Caminos de Ifá. Oshe y Omolúos. El ISBN 9781105074264 identifica esa edición en castellano. Es el único formato disponible registrado.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminos de Ifá. Oshe y Omolúos, de Ernesto Valdés Jane, aborda religión y espiritualidad con foco en Oshe. Frente a Caminos de Ifá. Eyiogbe y Omolúos, de Ernesto Valdés Jane, comparte colección y autor y cambia el signo a Oshe.",
+      "texto": "Caminos de Ifá. Ika y Omolúos y Caminos de Ifá. Oshe y Omolúos comparten autor, Ernesto Valdés Jane, arranque y cierre. La diferencia está en Ika frente a Oshe, el término que cada título pone en el centro. Caminos de Ifá. Eyiogbe y Omolúos añade otra opción con Eyiogbe en ese mismo lugar.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781105074110",
+        "isbn-9781105074226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11e597d43dc36c91",
+  "fuente_hash": "82d6c0ce12d10670",
   "origen": "meta-web"
 }

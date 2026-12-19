@@ -1,57 +1,62 @@
 {
   "id": "isbn-9791399091786",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan incorporar la oración y las devociones religiosas a su práctica espiritual. Su naturaleza recopilatoria encaja menos con lectores interesados en una exposición histórica de las religiones o en una narración de temática religiosa.",
+      "texto": "Quienes buscan un repertorio de oraciones y devociones revisadas encuentran en este volumen una compilación centrada en la práctica cristiana. Jaime Socías Piarnau y Pablo Cervera Barranco reúnen fórmulas de ayer y de hoy pensadas para el rezo cotidiano.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Plantea una lectura de consulta espiritual que permite acudir a diferentes oraciones según las necesidades del lector. La recopilación actualiza materiales devocionales anteriores para facilitar su utilización en la práctica religiosa.",
-      "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Nueva Eva incorpora el trabajo de revisión y actualización de Pablo Cervera Barranco sobre los materiales de Jaime Socías Piarnau. El resultado se presenta en un volumen de 400 páginas que reúne oraciones y devociones.",
+      "texto": "Publicada por Nueva Eva el 30 de octubre de 2026, esta edición en castellano reúne 400 páginas bajo el ISBN 9791399091786. Toma como base el trabajo previo de Jaime Socías Piarnau, conocido también como James Socias, con revisión y actualización de Pablo Cervera Barranco.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque parte de la continuidad entre el Handbook of Prayers, traducido como Oraciones y Devociones del Midwest Theological Forum, y esta actualización. El texto se centra en renovar y compilar prácticas devocionales sin entrar en debates doctrinales extensos.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 400 páginas en tapa blanda reúnen los materiales devocionales en un único ejemplar físico. Este soporte permite señalar las oraciones de uso frecuente y recuperarlas en sucesivas consultas.",
+      "texto": "Con 400 páginas en tapa blanda, el catálogo registra únicamente esta encuadernación para Devocionario: Oraciones de ayer, hoy y siempre. Nueva Eva presenta así un volumen único de mesa o de uso diario sin alternativa digital ni sonora.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Magnificat enero 2027: N°278 y Magnificat FEBRERO 2027: n°279 la participación de Pablo Cervera Barranco. Frente a esos títulos vinculados a meses concretos, el devocionario reúne materiales de oración concebidos para una consulta sin delimitación mensual.",
+      "texto": "Frente a Magnificat enero 2027: N°278, de MAGNIFICAT, Pablo Cervera Barranco, Pierre Marie Dumont, este devocionario ofrece un repertorio estable en lugar de una entrega mensual fechada. Con Comentario. Sagrada Biblia: Edición Tapa dura, de Facultad de Teología comparte el ámbito bíblico-devocional, aunque prioriza oraciones revisadas frente al comentario extenso.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418607820",
-        "isbn-9788418607837"
+        "isbn-9788431341800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a9d9b5fe2aabcdc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "121d67ecf93bb79b",
+  "origen": "gemini-web"
 }

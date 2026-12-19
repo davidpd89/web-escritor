@@ -1,27 +1,40 @@
 {
   "id": "isbn-9789689758464",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan de la fantasía con mundos inventados y tramas largas. No encaja con quien busque una novela realista contemporánea o una historia breve y cerrada en pocas páginas.",
+      "texto": "Paula Gallego propone fantasía juvenil en un volumen de 576 páginas para quien disfruta de mundos imaginados y lecturas largas. Quien busque una historia corta o realista tendrá aquí el planteamiento contrario.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 576 páginas aguantan bien la lectura en casa y el transporte en la mochila, aunque es un volumen grueso. En Kindle se lleva entero en el móvil y permite avanzar por una historia larga sin cargar con el peso del papel.",
+      "texto": "576 páginas se transportan mejor en Kindle si se lee en trayectos o en la cama con poca luz. La tapa blanda conviene a quien quiera tener el ejemplar físico para prestarlo o coleccionarlo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de Destructor (Crónicas de Lilium 3), también de Paula Gallego, comparte autoría y un mundo de criaturas mágicas. Imperio de luz y silencio no lleva en el título una indicación de tomo como ese otro libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419868992"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca7d33afd0cc28db",
+  "fuente_hash": "fb7a45783a028255",
   "origen": "meta-web"
 }

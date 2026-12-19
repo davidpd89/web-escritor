@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del humor gráfico de Maitena y de las historias sobre mujeres contadas en viñetas. No encaja con quien busque una novela sin dibujos ni un ensayo sobre el tema.",
+      "texto": "Las mujeres de mi vida pone a las mujeres en el centro de 304 páginas de humor y cómic de Maitena. Sirve para leer viñetas en ratos sueltos y volver a páginas concretas sin seguir una trama única. Quien busque una novela en prosa, con capítulos continuados, encontrará otro formato de lectura.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato que protege bien las 304 páginas de Lumen y se presta al regalo y a la relectura en casa. El tamaño y la encuadernación favorecen leerlo con calma y volver a las viñetas.",
+      "texto": "Maitena suma 304 páginas en tapa dura, un volumen pensado para quedarse en casa, prestarse y regalarse. La tapa dura protege mejor las viñetas en relecturas frecuentes que una cubierta flexible. Para llevarlo a diario hay que contar con ese grosor.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todas las mujeres alteradas, de Maitena, comparte autora y protagonismo femenino con Las mujeres de mi vida. A calzón quitado (La Volátil), de Agustina Guerrero, cambia de autora manteniendo el humor gráfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426434005",
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce072e474a517b25",
+  "fuente_hash": "1b9c4f23b735d35e",
   "origen": "meta-web"
 }

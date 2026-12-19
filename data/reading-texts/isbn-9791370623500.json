@@ -1,40 +1,46 @@
 {
   "id": "isbn-9791370623500",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a aspirantes adultos que preparan la parte específica del temario para puestos de subalterno. Su finalidad formativa lo diferencia de los materiales destinados a otras especialidades administrativas o a la lectura recreativa.",
+      "texto": "Subalterno de la xunta y parte especifica definen Temario parte especifica subalterno de la xunta, de Varios autores. Prepara esa parte concreta, no la general, con Editorial MAD y 608 páginas. Quien se presenta a subalterno en la xunta lo distingue así del temario general de auxiliar de cuidadores xunta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 608 páginas mediante subrayados, anotaciones y separadores. Por su extensión, resulta un formato orientado al estudio en escritorio y a las consultas repetidas durante la preparación.",
+      "texto": "608 páginas en tapa blanda componen la parte especifica para subalterno de la xunta, de Varios autores. Editorial MAD la publica en castellano el 2026-10-21, sin Kindle ni audiolibro registrados. Esa extensión corresponde a la parte especifica, no a un temario general.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte finalidad formativa con Administrativo/a seguridad social 2027 temario especifico 1 y Administrativo/a temario 1 acceso libre. La diferencia reside en el puesto al que se dirige cada material: subalterno en este volumen y personal administrativo en los otros títulos.",
+      "texto": "Temario parte general auxiliar de cuidadores xunta comparte xunta, pero es parte general y de auxiliar de cuidadores. Subalterno/a temario ayuntamiento de cadiz mantiene subalterno/a y cambia la xunta por el ayuntamiento de cadiz.",
       "evidencias": [
         "titulo",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370623111",
-        "isbn-9791370623234"
+        "isbn-9791370622527",
+        "isbn-9791370623371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5b565908664fa48",
-  "origen": "chatgpt-web"
+  "fuente_hash": "64744b2e6362dec7",
+  "origen": "meta-web"
 }

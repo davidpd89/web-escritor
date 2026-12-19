@@ -1,34 +1,38 @@
 {
   "id": "isbn-9781300486701",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores interesados en economía y empresa con foco local en Ciudad Juárez. El desarrollo económico y social en Ciudad Juárez, de Nemesio Castillo, con 154 páginas, no encaja con quien busca manual general de economía o ficción.",
+      "texto": "Ciudad Juárez es el territorio concreto que Nemesio Castillo examina desde el desarrollo económico y social. El libro suma 154 páginas y se incluye en economía, con ese doble foco económico y social en el título. Interesa a quien siga esa ciudad en concreto, no un panorama general sin lugar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 154 páginas de Lulu Press, adecuado para subrayar datos y llevar a clase. Ese formato soporta consulta repetida.",
+      "texto": "Nemesio Castillo publica con Lulu Press un volumen de 154 páginas en tapa blanda. El desarrollo económico y social en Ciudad Juárez salió en castellano el 30 de enero de 2013. No consta edición en Kindle para este estudio.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Una mirada multiagente a la educación en Ciudad Juárez, de Nemesio Castillo, Javier Armendáriz, Alberto Ochoa, comparte autor y territorio de estudio. El desarrollo económico y social en Ciudad Juárez se centra en economía, mientras el otro aborda educación desde enfoque multiagente.",
+      "texto": "Una mirada multiagente a la educación en Ciudad Juárez, comparte ciudad y a Nemesio Castillo, pero se ocupa de la educación. Este volumen se diferencia por poner el desarrollo económico y social en el centro.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781105157288"
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4be099944f27adfe",
+  "fuente_hash": "e8d8cf93c8eb47ef",
   "origen": "meta-web"
 }

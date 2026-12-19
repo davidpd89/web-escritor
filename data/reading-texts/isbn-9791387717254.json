@@ -1,32 +1,31 @@
 {
   "id": "isbn-9791387717254",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda de Universo de Letras conviene si vas a consultar las 100 razones de forma salteada, volver atrás y marcar páginas en un volumen de 440 páginas. El Kindle encaja mejor para leerlo seguido fuera de casa o en el móvil sin cargar ese grosor, y para retomarlo en trayectos cortos. Si lo quieres para subrayar y tenerlo a mano en una mesa de trabajo, el papel resulta más práctico; si prima llevarlo encima, elige el Kindle.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autora, Florencia María Sanabria, con El segundo cerebro del niño. La diferencia está en el asunto anunciado: No todo es autismo: 100 razones para mirar más allá se organiza en torno a esas 100 razones, mientras que el otro título pone el acento en el segundo cerebro del niño.",
+      "modulo": "para_quien",
+      "texto": "Interesa a quienes buscan lectura extensa en psicología y manuales o formación sobre el autismo, sin ajustarse a quienes prefieran una novela o un resumen de bolsillo. Florencia María Sanabria reúne 440 páginas en No todo es autismo: 100 razones para mirar más allá bajo el sello Universo de Letras. El volumen pide dedicación sostenida por su metraje.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388241468"
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda y Kindle cubren dos usos distintos para las 440 páginas de No todo es autismo: 100 razones para mirar más allá. La edición impresa de Universo de Letras facilita anotar y hojear, mientras que Kindle permite llevar el texto en dispositivos compatibles sin cargar el tomo. No se ofrecen tapa dura ni audiolibro.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2765318d1c61c98a",
-  "origen": "meta-web"
+  "fuente_hash": "c7bf09131b1195da",
+  "origen": "gemini-web"
 }

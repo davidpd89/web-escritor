@@ -1,41 +1,40 @@
 {
   "id": "isbn-9791370623944",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el Cuerpo técnico facultativo temario comun vol 1 y necesita el volumen 1 en castellano. No encaja con quien busca narrativa o ensayo divulgativo; es un manual de 720 páginas para estudio sistemático.",
+      "texto": "Cuerpo técnico facultativo y su temario comun vol 1 definen Cuerpo técnico facultativo temario comun vol 1, de Varios autores. El vol 1 indica una parte concreta de ese temario comun.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 720 páginas, formato manejable para subrayar, transportar y preparar la oposición por bloques. Al ser extenso, la tapa blanda facilita abrirlo en mesa de estudio y llevarlo a clase o biblioteca.",
+      "texto": "720 páginas en tapa blanda componen la edición de Editorial MAD en castellano. Cuerpo técnico facultativo temario comun vol 1 no consta en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), ambos son de Varios autores y de formación, pero aquel trata fiscalidad y este el temario común facultativo. Respecto a Administrativo/a temario 1 acceso libre, coincide en ser temario para administración, con distinto cuerpo y nivel.",
+      "texto": "Administrativo/a temario 1 acceso libre comparte la forma de temario numerado, pero apunta a Administrativo/a y no a Cuerpo técnico facultativo. Subalterno/a temario ayuntamiento de cadiz se diferencia por la plaza y por cadiz.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791370623234"
+        "isbn-9791370623234",
+        "isbn-9791370622527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a1df877decafae0",
+  "fuente_hash": "bd5129861572cfcb",
   "origen": "meta-web"
 }

@@ -4,39 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan rimas en un álbum ilustrado, como indica Humpty Dumpty y otras rimas (Albúm ilustrado). No encaja con quien prefiere una historia única y larga, porque el título anuncia varias rimas en 24 páginas.",
+      "texto": "Las rimas infantiles son el centro de Humpty Dumpty y otras rimas (Albúm ilustrado), de Susaeta Ediciones. Sus 24 páginas y su carácter ilustrado permiten plantear lecturas breves en torno a la poesía. Quien busque una narración extensa, con una trama continuada, encontrará aquí un planteamiento distinto.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa blanda, en la edición en castellano de Susaeta Ediciones. Al tener 24 páginas, es un formato breve para leer rimas en sesiones cortas y volver a ellas sin cargar un tomo grueso.",
+      "texto": "Con 24 páginas, Humpty Dumpty y otras rimas (Albúm ilustrado) se presenta en tapa blanda. Es una edición física en castellano, publicada por Susaeta Ediciones, que permite consultar las rimas y volver a ellas sin necesidad de dispositivos electrónicos. Su extensión facilita repartir la lectura en sesiones cortas.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "idioma",
         "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se acerca a Animales, de Susaeta Ediciones, por ser también una propuesta infantil ilustrada de la misma editorial. La diferencia está en el contenido anunciado: Animales reúne seis cuentos ilustrados y Humpty Dumpty y otras rimas (Albúm ilustrado) reúne rimas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370341589",
-        "isbn-9791370343064"
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c4c1c03fcea3f38",
-  "origen": "meta-web"
+  "fuente_hash": "95539a0cd61ff7bf",
+  "origen": "copilot-web"
 }

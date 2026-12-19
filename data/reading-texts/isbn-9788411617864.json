@@ -1,33 +1,33 @@
 {
   "id": "isbn-9788411617864",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nana 1st Illustrations (Manga Artbooks), de Ai Yazawa, encaja con quien ya conoce Nana y quiere detenerse en sus ilustraciones en 112 páginas. Quien busca una historia con trama puede preferir uno de los tomos narrativos.",
+      "texto": "Nana 1st Illustrations (Manga Artbooks) reúne ilustraciones de Ai Yazawa vinculadas a Nana. Quien busca dibujo y material gráfico, más que un tomo narrativo, tiene aquí un artbook de 112 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 112 páginas permiten hojear las ilustraciones con calma y guardar el volumen junto a la serie. El formato en papel favorece ver el dibujo a tamaño cómodo.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Nana nº 01/07: 1 (Manga Shojo), también de Ai Yazawa, cuenta la historia, mientras Nana 1st Illustrations (Manga Artbooks) se centra en las ilustraciones. Quien quiere trama debe empezar por el tomo narrativo; quien quiere el dibujo, por este artbook.",
+      "modulo": "que_formato_elegir",
+      "texto": "Planeta Cómic lo edita en tapa blanda y en castellano. Sus 112 páginas corresponden a Nana 1st Illustrations (Manga Artbooks), sin otra presentación recogida.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nana nº 01/07: 1 (Manga Shojo) ofrece el comienzo narrativo de Nana frente al carácter gráfico de Nana 1st Illustrations (Manga Artbooks). Ambos comparten a Ai Yazawa, pero uno cuenta la historia y el otro se centra en ilustraciones.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788411618250"
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1044db984e986b1d",
+  "fuente_hash": "40d138ebe82f6c9f",
   "origen": "meta-web"
 }

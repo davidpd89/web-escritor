@@ -1,39 +1,42 @@
 {
   "id": "isbn-9791388158902",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ceremonias de los santos I encaja con lectores interesados en las ceremonias religiosas y su dimensión espiritual. Su atención a las prácticas ceremoniales lo distingue de las lecturas centradas exclusivamente en reflexiones personales sobre la espiritualidad.",
+      "texto": "Las ceremonias de los santos centran este primer volumen de Federico Garcia Antonio y Antonio Rodríguez Valdés. Quien busque ese asunto concreto, dentro de religión y espiritualidad, encontrará aquí el título que lo nombra de forma directa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 120 páginas en tapa blanda, la edición permite abordar la temática ceremonial en un volumen de extensión reducida. El soporte en papel facilita señalar pasajes y volver a ellos durante posteriores consultas.",
+      "texto": "Ceiba World Music lo publica en tapa blanda, con 120 páginas en castellano. Es el único formato recogido para Ceremonias de los santos I, así que no hay alternativa en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ceremonias de los santos I e Historia de los santos africanos comparten autores: Federico Garcia Antonio y Antonio Rodríguez Valdés. La diferencia temática reside en el interés por las ceremonias del primero frente a la perspectiva histórica sobre los santos africanos del segundo.",
+      "texto": "Historia de los santos africanos comparte autores y el foco en los santos, aunque su título apunta a la historia y no a las ceremonias. Manual del oriate I cambia el centro hacia el oriate, con la misma firma de Federico Garcia Antonio y Antonio Rodríguez Valdés.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388158957"
+        "isbn-9791388158957",
+        "isbn-9791388158964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1917e44c1e12b950",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2cfa30d5104f2f6a",
+  "origen": "meta-web"
 }

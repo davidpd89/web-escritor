@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio con componente de ciencia ficción y terror, a partir de un incendio y veintiuna personas desaparecidas. Quien busque un caso policial realista, sin interfaz cerebro-máquina ni realidades paralelas, encontrará aquí otro tipo de enigma.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El título lo identifica como el n.º 1 de El Sanatorio, una serie prevista en tres partes. Balboa, Quiroga y Prado investigan un incendio con desaparecidos y unos experimentos que conectan cerebro y máquina cerca de la muerte.",
+      "texto": "Peces de fuego abre la serie El Sanatorio, concebida para lectores interesados en misterios que se desarrollan a lo largo de varias entregas. La zona fantasma y El tercer estado completan la trilogía centrada en los acontecimientos de Columbre.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda y tiene 200 páginas, por lo que funciona como primera entrega breve para probar la serie. En papel resulta fácil volver atrás para revisar nombres del Sanatorio de Columbre y pistas del incendio.",
+      "modulo": "encaje_documentado",
+      "texto": "Un experimento con una interfaz cerebro-máquina introduce la ciencia ficción en una investigación policial por incendio y desapariciones. El misterio combina las consecuencias del duelo con la exploración de realidades paralelas y los límites de la conciencia humana ante la muerte.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 200 páginas de El Sanatorio 1. Peces de fuego corresponden al volumen en tapa blanda publicado por Editorial Planeta. Esta primera entrega de la serie de M. G. Bonaque se publica en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Animales difíciles: La Humanidad está en juego: 4 (Novela), de Rosa Montero, por mezclar investigación y tecnología, aunque aquí el centro es una interfaz cerebro-máquina. Frente a Anna en la cueva: Anna Dédalus detective: 4, de Miguel Ángel Giner Bou, el misterio se desplaza a Columbre y a la frontera con el más allá.",
+      "texto": "El Sanatorio 1. Peces de fuego y Fate Rewinder nº 01 (Precio especial): 1 (Manga Shonen), de Fuuta Kimura, relacionan la investigación con fenómenos extraordinarios vinculados a la muerte. El manga recurre a los desplazamientos temporales para evitar tragedias, mientras que M. G. Bonaque introduce experimentos sobre la conciencia humana.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788432249280",
-        "isbn-9788419605528"
+        "isbn-9791388102622"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "111ea04917ea99b2",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

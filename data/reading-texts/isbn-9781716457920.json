@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan reunir la obra de Florentino Santos Barbero en un solo volumen, Obras completas (I), con 542 páginas. Es una elección para quien ya conoce al autor o quiere tener sus textos juntos para consultar. No encaja con quien quiera una lectura breve, un primer acercamiento corto o un libro infantil.",
+      "texto": "Florentino Santos Barbero firma Obras completas (I), un volumen de recopilación identificado con ese (I) en el título. Su ubicación editorial entre biografías y memorias orienta la búsqueda hacia ese terreno.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda de Lulu.com, aunque sus 542 páginas forman un volumen grueso para llevar a diario. Funciona mejor para consultar en casa y guardar junto a otros libros de Florentino Santos Barbero que para leer en trayectos. Al no haber Kindle, quien prefiera pantalla tendrá que asumir el peso del ejemplar físico.",
+      "texto": "542 páginas en tapa blanda forman Obras completas (I), de Florentino Santos Barbero, editado por Lulu.com. La fecha registrada es 2020-07-29 y el idioma es castellano. Esa extensión en un solo volumen en papel es el dato que condiciona la elección.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con 1 de 700. Mi historia por el interés en una trayectoria personal que sugiere su título. Se diferencia porque Obras completas (I) se presenta como reunión de obra de Florentino Santos Barbero.",
+      "texto": "Cancer, Amor y Fe, de Magda Lorenzo Kruse, nombra enfermedad, amor y fe ya en su título. Obras completas (I) se presenta en cambio como recopilación de Florentino Santos Barbero, con un alcance distinto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388202933"
+        "isbn-9781312375789"
       ]
     }
   ],

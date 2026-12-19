@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere recorrer Japón en cómic, con mirada de cuaderno de viaje y de arte. No encaja si buscas una guía práctica con rutas o una novela al uso, porque es un COMIC EUROPEO de 192 páginas.",
+      "texto": "Japón es el centro de Otro Japón (COMIC EUROPEO), de Jorge Arranz, una obra que combina cómic, viajes y arte. Su planteamiento interesa a lectores que buscan una aproximación gráfica a Japón, con el país como asunto principal y la expresión visual como parte de la lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura de Norma Editorial. Con 192 páginas, ese soporte mantiene el dibujo a página completa y resiste el transporte en la mochila.",
+      "texto": "Otro Japón (COMIC EUROPEO) cuenta con 192 páginas en tapa dura, en una edición de Norma Editorial publicada el 29 de octubre de 2020. El volumen está en castellano y reúne las vertientes de cómic, viajes y arte asociadas a la obra de Jorge Arranz. Su ISBN es 9788467941449.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "categorias",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "China: El Reino del Dragón (Arte Milenario) [Idioma Inglés] comparte el enfoque en cultura asiática desde lo visual, pero cambia país y autor. Egipto (GUIARAMA COMPACT) coincide en el interés por viajar, aunque es una guía compacta y no un cómic de Jorge Arranz.",
+      "texto": "La vuelta al mundo en 30 poemas (Literatura ilustrada) comparte con Otro Japón (COMIC EUROPEO) el interés por representar lugares mediante una propuesta artística. Alicia Aradilla utiliza la poesía ilustrada y un recorrido mundial, mientras que Jorge Arranz concentra su obra gráfica en Japón. La diferencia para el lector está entre una mirada poética a distintos lugares y un cómic centrado en un país.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466217989",
-        "isbn-9791387915094"
+        "isbn-9791387761882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f132c6013175bd9e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

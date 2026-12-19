@@ -4,63 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere releer el clásico de Jane Austen en una edición cuidada y con ilustraciones. Quien busque una novela actual de romance contemporáneo encontrará aquí una obra de otra época.",
+      "texto": "Jane Austen llega aquí ilustrada por Nuria Riaza en una edición especial con cantos tintados. Quien busca Orgullo y prejuicio en un objeto ilustrado encuentra 336 páginas en cartoné.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Orgullo y prejuicio, de Jane Austen, Nuria Riaza, se presenta como el clásico más importante de Jane Austen. Esta edición celebra ese universo con las ilustraciones de Nuria Riaza.",
+      "texto": "Netflix y su serie de 2026 enmarcan esta celebración del universo de Orgullo y prejuicio. Las ilustraciones de Nuria Riaza recrean ese universo en la edición de Lunwerg Editores.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Lunwerg Editores se presenta en tapa dura sin s/cub. (cartoné) y consta de 336 páginas. Se distingue por sus cantos tintados y por las ilustraciones de Nuria Riaza.",
+      "texto": "Cantos tintados, ilustraciones de Nuria Riaza y tapa dura sin s/cub. (cartoné) distinguen la propuesta de Lunwerg Editores. La fecha editorial es 2026-10-07 y la extensión, 336 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Lunwerg Editores viene en tapa dura sin s/cub. (cartoné), con 336 páginas, cantos tintados e ilustraciones de Nuria Riaza, así que aguanta la relectura y el regalo. En Kindle, el mismo texto se lleva entero en el móvil para leerlo fuera de casa. Quien quiera la parte visual de esta edición encontrará más en el papel.",
+      "texto": "336 páginas ilustradas por Nuria Riaza constan en tapa dura, Kindle y audiolibro. Lunwerg Editores reserva cantos tintados y cartoné a la tapa dura; Kindle y audiolibro no reproducen esa presentación física.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma, de Jane Austen, comparte autora y época, aunque con otra protagonista y otra trama. Frente a ese título, Orgullo y prejuicio, de Jane Austen, Nuria Riaza, se ofrece en esta edición con ilustraciones de Nuria Riaza y cantos tintados.",
+      "texto": "Sentido y sensibilidad (edición especial con cantos pintados) (Campaña edición con cantos tintados), de Jane Austen, comparte el atractivo de los cantos tratados. Orgullo y prejuicio se separa por las ilustraciones de Nuria Riaza y el vínculo con la serie de Netflix de 2026.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399290813"
+        "isbn-9788491057345",
+        "isbn-9788466246187",
+        "isbn-9788491058311"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8c6d0676c525f5a",
+  "fuente_hash": "b27ff414fd40bdff",
   "origen": "meta-web"
 }

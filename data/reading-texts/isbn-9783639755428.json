@@ -1,45 +1,42 @@
 {
   "id": "isbn-9783639755428",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Modelo de salud:: Factores de protección para personas con Diabetes Mellitus, de María Refugio Patiño Moreno, Guadalupe Izquierdo C., encaja con quien consulta Manuales y formación sobre salud y necesita 68 páginas centradas en diabetes. No encaja con quien busca una obra general de divulgación sin foco en protección para personas con Diabetes Mellitus.",
+      "texto": "Diabetes Mellitus es el centro de Modelo de salud:: Factores de protección para personas con Diabetes Mellitus, de María Refugio Patiño Moreno y Guadalupe Izquierdo C. Editorial Académica Española lo publica con 68 páginas en manuales y formación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Modelo de salud:: Factores de protección para personas con Diabetes Mellitus se publica en Tapa blanda con 68 páginas dentro de Editorial Académica Española. Esa extensión cabe en una carpeta de consulta y se subraya sin miedo al tomo grueso.",
+      "texto": "Editorial Académica Española lo presenta en tapa blanda con 68 páginas. Los formatos disponibles no incluyen Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo aparece junto a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores y (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, ambos de Manuales y formación y empresa. Modelo de salud:: Factores de protección para personas con Diabetes Mellitus comparte el carácter formativo, pero se distingue por tratar salud y diabetes frente a fiscalidad o talento.",
+      "texto": "Selenio: Un enfoque interdisciplinario desde la química hasta la salud, de Maria Carolina Talio, comparte el campo de la salud con Modelo de salud:: Factores de protección para personas con Diabetes Mellitus. Se diferencia porque su título se centra en el selenio y no en la Diabetes Mellitus.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9786630235371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60f452f0b231b613",
+  "fuente_hash": "c39e709bde42956e",
   "origen": "meta-web"
 }

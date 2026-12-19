@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica de Antonio Pérez Henares en castellano de 544 páginas con componente de aventuras. Con edición en tapa blanda de Almuzara, no encaja con quien quiera un relato breve o un ensayo.",
+      "texto": "La tierra de Álvar Fáñez (Novela histórica) combina ficción histórica y aventuras alrededor de la figura de Álvar Fáñez. Antonio Pérez Henares firma esta novela de 544 páginas, que la editorial también relaciona con la narrativa juvenil. Su extensión permite identificarla como una obra larga dentro de la ficción histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, La tierra de Álvar Fáñez (Novela histórica) presenta 544 páginas de Almuzara para lectura prolongada. No aparece en Kindle ni audiolibro entre los formatos disponibles, así que la opción es el papel.",
+      "texto": "La tierra de Álvar Fáñez (Novela histórica) se ofrece en tapa blanda, Kindle y audiolibro. La edición impresa de Almuzara contiene 544 páginas en castellano y se publicó en marzo de 2015. Kindle proporciona la versión electrónica y el audiolibro añade una modalidad de escucha para esta obra de Antonio Pérez Henares.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Hijo De La Garza (B4P), de Antonio Pérez Henares, también novela histórica en castellano. La tierra de Álvar Fáñez (Novela histórica), de Antonio Pérez Henares, con 544 páginas en tapa blanda de Almuzara, se centra en la figura de Álvar Fáñez.",
+      "texto": "Hijo De La Garza (B4P) comparte con La tierra de Álvar Fáñez (Novela histórica) la autoría de Antonio Pérez Henares y su relación con la novela histórica. La diferencia está en el referente anunciado: La tierra de Álvar Fáñez (Novela histórica) identifica a Álvar Fáñez y combina historia con aventuras, mientras que Hijo De La Garza (B4P) presenta su argumento bajo una denominación distinta.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788415139188"
@@ -41,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ef2a56ac6faf32a",
-  "origen": "meta-web"
+  "fuente_hash": "38b7bbaca2e26b51",
+  "origen": "copilot-web"
 }

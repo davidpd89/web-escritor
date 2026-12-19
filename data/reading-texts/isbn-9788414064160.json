@@ -1,39 +1,41 @@
 {
   "id": "isbn-9788414064160",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ojalá fueras tú (Shh!), de Elle McNicoll, encaja con lectores juveniles que disfrutan del romance y de las novelas juveniles centradas en los sentimientos. No encaja con quien busque una novela para adultos ni con quien prefiera historias sin trama romántica.",
+      "texto": "Elle McNicoll firma una novela juvenil de romance en 335 páginas, pensada para quien busca una historia amorosa sin fantasía ni misterio como eje. Quien prefiera aventuras, terror o una lectura adulta encontrará aquí un planteamiento distinto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 335 páginas en la mochila o en el bolso. Sirve para leerlo en el transporte y para prestarlo sin preocuparse tanto por el ejemplar.",
+      "texto": "335 páginas en tapa blanda hacen un volumen manejable para llevar a diario y prestar. Es el único formato disponible, así que la elección pasa por querer el ejemplar físico en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, este libro comparte el romance juvenil pero con otra autora y otra historia. Frente a 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, aquí la trama no se organiza alrededor de una carta diaria.",
+      "texto": "10 citas a ciegas (Ficción), de Ashley Elston, comparte el terreno amoroso juvenil, aunque su título anuncia una sucesión de citas. Ojalá fueras tú, de Elle McNicoll, se presenta sin esa estructura numerada en el título y con otra autoría.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9788408312604"
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ffa08963d923416",
+  "fuente_hash": "980915c807f1d91f",
   "origen": "meta-web"
 }

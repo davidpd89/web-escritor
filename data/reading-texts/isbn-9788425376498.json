@@ -4,41 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierra de fantasmas está dirigida a lectores adultos de romance que buscan una relación amorosa atravesada por elementos sobrenaturales y por el duelo. La presencia de un personaje que solo puede ver la protagonista introduce una incertidumbre que la aleja del romance estrictamente realista.",
+      "texto": "Londres, el tío Dylan y un sentimiento de pérdida compartido sitúan a la narradora de E.L. James. La edad recomendada es Adultos y el conflicto es enamorarse de alguien a quien solo ella puede ver.",
       "evidencias": [
-        "titulo",
-        "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela romántica con un componente sobrenatural: la protagonista desarrolla sentimientos por alguien cuya existencia física resulta incierta. La historia sitúa esa relación en Londres, después de una pérdida familiar, y plantea la imposibilidad del contacto como parte del conflicto amoroso.",
+      "texto": "En Londres, la narradora convive con su tío Dylan y con una pérdida que ambos comparten. Otra presencia, visible solo para ella, se vuelve centro de sus pensamientos y sueños. Tierra de fantasmas plantea si ese vínculo con un fantasma puede volverse contacto físico.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas de Grijalbo reúne 448 páginas y permite conservar la novela en papel. Kindle ofrece la misma obra en formato digital, apropiado para leer en el móvil o en un dispositivo electrónico sin transportar el volumen físico.",
+      "texto": "Grijalbo lo edita en tapa blanda con solapas y 448 páginas. Además constan Kindle y Audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cincuenta sombras de Grey (Cincuenta sombras 1) (Best Seller | Ficción) comparte con Tierra de fantasmas la autoría de E.L. James y el género romántico. La diferencia está en el conflicto central: Tierra de fantasmas incorpora una presencia de naturaleza incierta y una relación condicionada por la imposibilidad de tocar al otro.",
+      "texto": "Cincuenta sombras de Grey (Cincuenta sombras 1) (Best Seller | Ficción) abre la trilogía de E.L. James citada en el catálogo. Tierra de fantasmas cambia ese marco por Londres, el tío Dylan y un fantasma visible solo para la narradora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466395038"
@@ -47,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91fcea07cd334f19",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7616879293fe4217",
+  "origen": "meta-web"
 }

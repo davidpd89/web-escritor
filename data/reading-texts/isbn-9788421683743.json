@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores desde 6 años que siguen la serie de Barbara Park y les gustan los diarios de clase, como en Junie B. Jones y el diario de clase. Quien busque tramas sin escuela no encajará.",
+      "texto": "El diario de clase sitúa esta entrega de Junie B. Jones en un contexto escolar reconocible para lectores a partir de los 6 años. Barbara Park firma una historia de la serie Junie B. Jones que la editorial relaciona con las aventuras infantiles y que el catálogo incluye también dentro del humor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura. Con 96 páginas en tapa dura, aguanta el uso frecuente y se guarda fácil. Es edición de Editorial Bruño en castellano.",
+      "texto": "Las 96 páginas de Junie B. Jones y el diario de clase corresponden a una edición en tapa dura de Editorial Bruño. El volumen está publicado en castellano y pertenece a la serie infantil de Barbara Park. La tapa dura es el formato recogido para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede contrastar con Junie B. Jones de vacaciones (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones), de Barbara Park, misma autora y misma extensión. Ambos pertenecen a la misma serie, pero uno gira en torno al diario de clase y el otro a las vacaciones.",
+      "texto": "Junie B. Jones y el Día del Pavo (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones) pertenece a la misma serie de Barbara Park. Mientras el título de ese libro señala una celebración concreta, Junie B. Jones y el diario de clase remite a la actividad escolar. Ambos mantienen a Junie B. Jones como personaje central de la colección.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788421689707"
+        "isbn-9788469604502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0ea563a44388ba60",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

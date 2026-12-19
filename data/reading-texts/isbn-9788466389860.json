@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788466389860",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan textos de crecimiento espiritual y conversaciones sobre la naturaleza de Dios. El libro, escrito por Neale Donald Walsch, llega en formato tapa blanda, lo que permite leerlo cómodamente en cualquier lugar.",
+      "texto": "Cuatro títulos de Neale Donald Walsch reunidos en un mismo pack orientan esta lectura hacia quienes buscan textos de religión y espiritualidad en formato continuo. Resulta adecuado para quien prefiere acceder de una vez a Un diálogo singular, El diálogo continúa, El diálogo excepcional y Despertar a la humanidad.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Diálogos espirituales agrupados en cuatro entregas —Un diálogo singular, El diálogo continúa, El diálogo excepcional y Despertar a la humanidad— vertebran este volumen. El enfoque se sitúa en la religión y la espiritualidad bajo el sello Penguin Bolsillo, publicado en castellano el 2026-01-22.",
+      "evidencias": [
+        "titulo",
         "categorias",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se asemeja a El diálogo continúa (Conversaciones con Dios 2) (Crecimiento personal) y a La solución de Dios: El poder del amor puro (Crecimiento personal), ambos de Neale Donald Walsch y centrados en la espiritualidad. Mientras el primero profundiza en preguntas continuas, el segundo enfatiza el amor puro y ofrece ejercicios, lo que diferencia su tono y enfoque.",
+      "texto": "El diálogo continúa (Conversaciones con Dios 2) (Crecimiento personal), de Neale Donald Walsch, comparte autor y el marco de Conversaciones con Dios, pero aquí forma parte de un pack de cuatro títulos. El profeta (Best Seller | Ficción), de Khalil Gibran, se aproxima por su tono contemplativo, aunque se presenta como una obra unitaria y no como un conjunto de diálogos numerados.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788425375262",
-        "isbn-9788425375064"
+        "isbn-9791388147357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6662875e8a1186c2",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "fuente_hash": "6ebef82cb4679a75",
+  "origen": "gemini-web"
 }

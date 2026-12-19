@@ -4,48 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta entrega de Harry Potter se dirige a lectores juveniles de fantasía que quieren continuar la serie en una edición ilustrada. Su planteamiento como volumen identificado con el número 6 la aleja de quienes buscan una historia independiente o una primera aproximación a la saga.",
+      "texto": "Dirigida a público juvenil interesado en fantasía y clásicos, esta propuesta de J.K. Rowling se sitúa en la serie Harry Potter y el Misterio del Príncipe (Harry Potter [edición ilustrada] 6): Edición de lujo totalmente ilustrada a color. El título la identifica como el n.º 6 dentro de esa línea ilustrada de Salamandra.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Salamandra publica esta edición de lujo en castellano, con ilustraciones a todo color y encuadernación en tapa dura. Sus 432 páginas corresponden al volumen que el título identifica como el n.º 6 de la edición ilustrada de Harry Potter.",
+      "texto": "Se presenta como edición de lujo totalmente ilustrada a color en castellano bajo el sello Salamandra, con 432 páginas. Su fecha de publicación registrada es 2026-10-08 y se identifica con el ISBN 9788419868848.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite consultar las ilustraciones y volver a páginas concretas sin depender de una pantalla. Por su extensión, conviene tener en cuenta el espacio que ocupará al transportarlo o guardarlo en una estantería.",
+      "texto": "La edición ilustrada a color de Salamandra solo figura en Tapa dura, con 432 páginas en castellano y fecha de publicación 2026-10-08. Corresponde al ISBN 9788419868848 y no incorpora variantes en Kindle ni en audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
         "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Harry Potter Envío especial - Correo por Lechuza (estuche con la SAGA COMPLETA) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]) reúne la serie completa de J.K. Rowling, mientras que este volumen se centra en una entrega ilustrada a color. Ambos pertenecen al universo de Harry Potter, pero responden a necesidades distintas: reunir las novelas o disponer de una edición individual de lujo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788418796746",
-        "isbn-9788466393614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "90be2c83ad1676d3",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

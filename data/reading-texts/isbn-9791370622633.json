@@ -1,39 +1,41 @@
 {
   "id": "isbn-9791370622633",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a opositores que preparan las pruebas de policía local en Galicia y buscan practicar mediante preguntas tipo test. Su finalidad es formativa, por lo que responde a necesidades distintas de las de quien busca una lectura recreativa o una introducción general al trabajo policial.",
+      "texto": "Galicia delimita estos test de Policia local test del temario comunidad autonoma de Galicia. Sirve a quien practica preguntas de policía local en esa comunidad autónoma, con Editorial MAD.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite trabajar directamente sobre sus 216 páginas durante las sesiones de estudio. El soporte físico facilita marcar preguntas, anotar errores y regresar a los ejercicios pendientes de repaso.",
+      "texto": "216 páginas de test en tapa blanda componen la edición de Editorial MAD en castellano. Es el único formato registrado para Policia local test del temario comunidad autonoma de Galicia.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la finalidad de preparación profesional con Administrativo/a seguridad social 2027 temario especifico 1 y Administrativo/a temario 1 acceso libre. La diferencia está en el ámbito de las pruebas: este volumen se centra en los test para policía local de Galicia, mientras que los otros abordan temarios administrativos.",
+      "texto": "Test subalternos comunidad autonoma de Galicia comparte Galicia y el formato test, pero cambia policía local por subalternos. Administrativo/a temario 1 acceso libre es temario de administrativo/a, no una batería de test policial.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370623111",
+        "isbn-9791370623517",
         "isbn-9791370623234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bc9d11d9d239434",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2051618560951f30",
+  "origen": "meta-web"
 }

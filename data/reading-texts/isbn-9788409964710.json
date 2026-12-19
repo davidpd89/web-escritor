@@ -1,40 +1,51 @@
 {
   "id": "isbn-9788409964710",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas interesadas en rutas, técnica, seguridad, planificación y equipo de esquí de travesía en España. Quienes busquen ficción narrativa o salidas urbanas sin montaña no encontrarán aquí su tema. Es una obra publicada el 16 de diciembre de 2026 con 656 páginas.",
+      "texto": "Luis Marcelo Martínez reúne rutas, técnica, seguridad, planificación y equipo para el esquí de travesía en España. Esos cinco frentes, anunciados en el título, marcan su uso como guía completa.",
       "evidencias": [
         "titulo",
-        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "The Ultimate Series enmarca un volumen de 656 páginas sobre rutas en España y preparación de la salida. Técnica, seguridad y equipo comparten espacio con la planificación, no solo con recorridos.",
+      "evidencias": [
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción pensada para consultar sus 656 páginas en casa o antes de salir a preparar rutas. No ofrece edición en tapa dura, Kindle ni audiolibro para llevarlo en el móvil o escucharlo.",
+      "texto": "656 páginas en tapa blanda forman la guía de Luis Marcelo Martínez sobre esquí de travesía en España, dentro de The Ultimate Series. Sale en castellano el 16 de diciembre de 2026 con ISBN 9788409964710 y reúne rutas, técnica, seguridad, planificación y equipo.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos), de Gorka Lopez Calleja, comparte el interés por la montaña, aunque Esquí de Travesía en España: Rutas, técnica, seguridad, planificación y equipo (The Ultimate Series) abarca rutas, técnica, seguridad, planificación y equipo en toda España. Con 50 viajes en bicicleta por españa, de ConAlforjas, coincide en el enfoque de itinerarios por España, pero cambia el medio y la autoría de Luis Marcelo Martínez.",
+      "texto": "España en moto: 13 676 km en rutas de un día + Camino de Santiago (Nómadas) también recorre España por rutas, pero en moto y no con esquís de travesía. 50 viajes en bicicleta por españa cambia la nieve por la bicicleta, frente a técnica, seguridad y equipo de Luis Marcelo Martínez.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788482169699",
+        "isbn-9788408324812",
         "isbn-9788409893836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "601df9426bc9414a",
-  "origen": "gemini-web"
+  "fuente_hash": "55355df8d26c20a2",
+  "origen": "meta-web"
 }

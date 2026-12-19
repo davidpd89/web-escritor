@@ -1,42 +1,47 @@
 {
   "id": "isbn-9791370273101",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia AGA_A_0409_03. Determinación de los agentes beneficiosos y los que provocan enfermedades y daños que afectan a las plantas. AGA_C_008_4B, de Beatriz Coronado García. No encaja con quien busca ensayo extenso, porque es un manual de 70 páginas.",
+      "texto": "AGA_A_0409_03 determina agentes beneficiosos y agentes que provocan enfermedades y daños en plantas. Pertenece a AGA_C_008_4B y Beatriz Coronado García lo firma en 70 páginas. IC Editorial lo fecha el 2026-09-01 en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 70 páginas de AGA_A_0409_03. Determinación de los agentes beneficiosos y los que provocan enfermedades y daños que afectan a las plantas. AGA_C_008_4B se leen en una sesión y se anotan. En Kindle, la misma edición de IC Editorial se consulta en el invernadero desde el móvil.",
+      "texto": "AGA_A_0409_03 se ofrece en tapa blanda o Kindle, sin tapa dura registrada en IC Editorial. La referencia es de 70 páginas en castellano sobre agentes que afectan a las plantas, en AGA_C_008_4B. Consta el 2026-09-01 con ISBN 9791370273101.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte código y autora con AGA_A_0479_04. Preparación de productos químicos fitosanitarios. AGA_C_008_4B, de Beatriz Coronado García, mientras este de 70 páginas identifica agentes beneficiosos y daños en plantas y el otro se centra en preparar productos.",
+      "texto": "Boletines derivados de una instalación-IMAI0010 deja las plantas por los boletines de una instalación. Frente a AGA_A_0409_03, comparte autora, Beatriz Coronado García, y código formativo, pero no materia.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370273323"
+        "isbn-9788411354790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3322729c330c24d8",
+  "fuente_hash": "55a0c72fc7adb45a",
   "origen": "meta-web"
 }

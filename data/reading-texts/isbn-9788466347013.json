@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El círculo se ha cerrado (Contemporánea | Narrativa), de Knut Hamsun, encaja con lectores de narrativa contemporánea que siguen a Knut Hamsun. No encaja con quien busque ensayo, poesía o narrativa juvenil ligera.",
+      "texto": "El círculo se ha cerrado (Contemporánea | Narrativa) es una obra de ficción de Knut Hamsun integrada en la colección Contemporánea | Narrativa. Su clasificación editorial la sitúa dentro de la narrativa contemporánea, en una edición en castellano destinada a la lectura de ficción literaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El círculo se ha cerrado (Contemporánea | Narrativa) solo consta en Tapa blanda, como Libro de bolsillo de Penguin Bolsillo en castellano. Con 368 páginas, el bolsillo reduce lomo y peso en estantería y en mano para lecturas largas. La edición de 2019-04-11 mantiene el texto completo sin encarecer el formato.",
+      "texto": "El círculo se ha cerrado (Contemporánea | Narrativa) se publica como libro de bolsillo de Penguin Bolsillo, con 368 páginas en tapa blanda. La edición está escrita en castellano y lleva fecha de abril de 2019. Esta presentación pertenece a la colección Contemporánea | Narrativa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por senderos que la maleza oculta (Letras Nórdicas), de Knut Hamsun comparte autoría con El círculo se ha cerrado (Contemporánea | Narrativa) y mantiene el mismo ámbito de narrativa, con otro título del mismo escritor. (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez se separa por autoría y por propuesta dentro del catálogo, fuera del corpus de Knut Hamsun.",
+      "texto": "Por senderos que la maleza oculta (Letras Nórdicas) comparte autor con El círculo se ha cerrado (Contemporánea | Narrativa), pues ambas obras están firmadas por Knut Hamsun. La diferencia identificable está en su presentación editorial: la primera pertenece a Letras Nórdicas, mientras que la segunda forma parte de Contemporánea | Narrativa y cuenta con una edición de bolsillo de 368 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "edicion",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387922511",
-        "isbn-9791399148749"
+        "isbn-9791387922511"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b1944db81d56869",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

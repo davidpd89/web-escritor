@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía breve en castellano que quieren un volumen de 62 páginas de Pedro Juan Rivera. No encaja con quien busca una novela larga o un manual con desarrollo extenso.",
+      "texto": "Colindancias es un libro de poesía en castellano de Pedro Juan Rivera. Con 62 páginas, se presenta como una publicación poética breve, dirigida a lectores interesados en este género y en la obra del autor.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "idioma"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, con 62 páginas que hacen de Colindancias un cuaderno ligero, fácil de llevar y de releer marcando versos. Al no haber otras presentaciones, la decisión se reduce a ese formato en papel.",
+      "texto": "Colindancias reúne 62 páginas en una edición de tapa blanda publicada por Lulu Press. El libro de Pedro Juan Rivera está escrito en castellano y tiene como fecha de publicación el 22 de junio de 2010.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el género de poesía con Colindancias, pero con otra autoría y otro recuento de poemas. (B)andadas, de David Rejas Plazas, también es poesía en castellano, y se diferencia por autor y por ser un título distinto de las 62 páginas de Pedro Juan Rivera.",
+      "texto": "Cartas de un Loco Enamorado, de Juan Carlos Sanchez Mondragón, permite comparar Colindancias con otro título del catálogo relacionado con la poesía. El primero anuncia desde su título una referencia amorosa, mientras que Colindancias utiliza una imagen de límites y proximidad; el libro de Pedro Juan Rivera tiene 62 páginas.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9781304171597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "497d6187893c7f7d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

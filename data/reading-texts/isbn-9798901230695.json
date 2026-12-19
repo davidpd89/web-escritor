@@ -4,53 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público juvenil interesado en las aventuras de fantasía y en las novelas acompañadas de ilustraciones. Por su extensión de 576 páginas, encaja menos con quienes buscan una primera lectura autónoma breve o un cuento ilustrado.",
+      "texto": "Harry Potter y el misterio del príncipe centra esta entrega juvenil de J.K. Rowling, con ilustraciones de Xavier Bonet. Quien siga la serie y quiera esa historia ilustrada tiene aquí una edición en castellano de Salamandra.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición incorpora ilustraciones de Xavier Bonet al texto de J.K. Rowling. Salamandra publica el volumen en castellano, con encuadernación en tapa blanda y una extensión de 576 páginas.",
+      "texto": "Xavier Bonet firma las ilustraciones que distinguen esta edición de Salamandra. El título incluye también Harry Potter and the Half-Blood Prince, aunque la edición es en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "idioma",
-        "formato_edicion",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disfrutar de las ilustraciones de Xavier Bonet sobre papel y conservar el volumen en una colección. Kindle facilita la lectura desde dispositivos electrónicos sin transportar las 576 páginas de la edición impresa.",
+      "texto": "J.K. Rowling y las ilustraciones de Xavier Bonet se presentan en 576 páginas de Salamandra, con fecha del 2027-01-26. Hay tapa blanda en castellano y también Kindle, así que la elección es entre el tomo impreso ilustrado y su versión digital.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte autora y universo fantástico con esta novela. La diferencia está en el tipo de lectura: aquel volumen funciona como compendio de criaturas mágicas, mientras que este presenta una aventura narrativa con ilustraciones.",
+      "texto": "Pocket Potters - Dobby: 7 (Harry Potter) reduce el foco a Dobby frente a la novela completa del príncipe. Pocket Potters - Hagrid: 6 (Harry Potter) hace lo mismo con Hagrid, también con J.K. Rowling como autora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466395687",
-        "isbn-9788418796746"
+        "isbn-9788419868855",
+        "isbn-9788419868862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4476195304ad8f49",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

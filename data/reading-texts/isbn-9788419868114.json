@@ -4,51 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que conocen el universo de Harry Potter y buscan actividad visual sin capítulos de novela. No encaja con quien quiere trama larga, porque son 40 páginas de busca y encuentra.",
+      "texto": "40 páginas de busca y encuentra orientan Harry Potter. Un libro de busca y encuentra (Harry Potter) a público infantil. Quien busque una novela seguida encontrará una actividad visual breve.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "numero_paginas",
-        "autores"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa buscando personajes y objetos escondidos en escenas del mundo de J.K. Rowling. La edición de Salamandra en tapa dura y con 40 páginas invita a abrirlo sobre mesa y señalar con el dedo, no a lectura corrida.",
+      "texto": "Buscar y encontrar es la actividad que anuncia el título en 40 páginas. Se usa mirando cada página y localizando elementos, en solitario o compartiendo la búsqueda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura entre los formatos disponibles, en edición de Salamandra en castellano. Con 40 páginas, la tapa dura resiste el uso repetido y mantiene las ilustraciones planas para buscar.",
+      "texto": "Salamandra lo publica en tapa dura con 40 páginas de actividad visual. La cubierta rígida protege un libro que se abre, se mira y se repite sobre una mesa; no es un formato de lectura seguida para llevar en el bolsillo.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
-        "edicion",
         "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Duelo con varitas (Harry Potter): Guía oficial de hechizos para aprendices de magia, de J.K. Rowling, comparte autoría y ocio, pero este libro propone buscar objetos en 40 páginas y el otro guía de hechizos. Frente a Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, ambos son de Salamandra en el mismo universo, aunque uno es juego visual y el otro compendio.",
+      "texto": "Duelo con varitas (Harry Potter): Guía oficial de hechizos para aprendices de magia, de J.K. Rowling, incluye dos varitas interactivas. Harry Potter. Un libro de busca y encuentra (Harry Potter) se limita a buscar en sus páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788419868800",
-        "isbn-9788466395687",
-        "isbn-9788418796746"
+        "isbn-9788419868800"
       ]
     }
   ],

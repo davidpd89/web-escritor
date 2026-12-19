@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Insepulto de Jean C. Quiros encaja con quien busca terror muy breve, de 38 páginas, en castellano y en tapa blanda. Quien quiera desarrollo largo de personajes o ambientación extensa no encaja, porque el recuento de páginas limita la extensión.",
+      "texto": "Insepulto, de Jean C. Quiros, pertenece al terror y utiliza un título relacionado con la muerte y la ausencia de sepultura. Sus 38 páginas sitúan la obra entre las lecturas breves del género, para quienes buscan una extensión reducida y una temática vinculada a lo funerario.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, y con 38 páginas se lee en una pausa corta y se guarda sin ocupar sitio. No hay versión Kindle ni audiolibro para este título en los formatos disponibles.",
+      "texto": "Insepulto se presenta en tapa blanda, con 38 páginas en castellano. Lulu Press publicó esta edición de Jean C. Quiros el 2019-03-09, con el ISBN 9780359494361. La extensión corresponde a un volumen breve dentro del género de terror.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "titulo"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con 4 dormitorios con piscina, de Inés Galiano, comparte un tono de intriga doméstica y un público que busca tensión en pocas páginas. Con A ciegas: 51 (Noches Negras), de Josh Malerman, coincide en el tema de amenaza y encierro, pero Insepulto es de 38 páginas de Jean C. Quiros y Lulu Press con estructura de relato corto.",
+      "texto": "Anda de día, que la noche es mía: Historias sobre la muerte y el más allá, de María del Roxo, comparte con Insepulto el interés por la muerte y sus representaciones en la literatura de terror. El primero anuncia varias historias y amplía su asunto al más allá, mientras que Jean C. Quiros concentra la referencia funeraria en la palabra Insepulto. La diferencia está en la estructura plural anunciada por un título y el motivo concreto del otro.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412958409",
-        "isbn-9791387690458"
+        "isbn-9788412386684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97fdeb86a18982e0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

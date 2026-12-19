@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien quiere leer a Baltasar Gracián en español actual y con guía temática. no encaja con quien busca ficción o prefiere enfrentarse al texto sin una guía que ordene los temas.",
+      "texto": "Adaptada al español actual y con guía temática: así se presenta este Oráculo manual y arte de prudencia de Baltasar Gracián. Quien quiere esa ayuda de lectura en 156 páginas tiene aquí la edición de Independently Published.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "está en tapa blanda, Kindle y audiolibro. la tapa blanda sirve para consultar la guía temática; el Kindle facilita llevarlo encima y el audiolibro permite escucharlo sin leer en pantalla.",
+      "texto": "Cuatro opciones reúne esta edición de Baltasar Gracián: tapa dura, tapa blanda, Kindle y audiolibro. El impreso en tapa blanda suma 156 páginas con guía temática y texto en español actual; la tapa dura cambia la encuadernación y el audiolibro cambia la lectura por la escucha.",
       "evidencias": [
         "formatos_disponibles",
+        "autores",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "frente a El arte de la prudencia, esta edición se presenta adaptada al español actual y con guía temática. también se relaciona con El Criticón: sabiduría práctica (Quintaesencia), del mismo autor, Baltasar Gracián, pero con otro título y planteamiento.",
+      "texto": "El arte de la prudencia nombra solo la prudencia, sin guía temática ni mención al español actual en el título, a diferencia de Oráculo manual y arte de prudencia: Edición adaptada al español actual con guía temática. El Criticón: sabiduría práctica (Quintaesencia) es otra obra de Baltasar Gracián, presentada desde la sabiduría práctica y en la colección Quintaesencia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798846891456",
-        "isbn-9788434400962",
+        "isbn-9788437613499",
         "isbn-9788434436770"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "489e536c8a1bb164",
+  "fuente_hash": "b5c8a9c5b78b7307",
   "origen": "meta-web"
 }

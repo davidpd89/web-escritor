@@ -1,35 +1,40 @@
 {
   "id": "isbn-9788412062168",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Política y actualidad enmarca Nacionalismo Catalán y Adoctrinamiento Escolar, de Jesús Rul Gargallo. Nacionalismo y escuela son sus temas declarados en el título, por lo que no encaja con quien busca ficción ni un manual escolar neutro.",
+      "texto": "Nacionalismo Catalán y Adoctrinamiento Escolar está orientado a lectores interesados en la relación entre nacionalismo catalán y educación. Jesús Rul Gargallo aborda una cuestión de poder y política centrada en el ámbito escolar, dentro de una obra de 260 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato de Nacionalismo Catalán y Adoctrinamiento Escolar, de Jesús Rul Gargallo, con 260 páginas de Editorial Amarante. Tapa blanda facilita subrayar, anotar y consultar un libro de política y actualidad, además de prestarlo o llevarlo a un debate o a clase. Editorial Amarante lo ofrece en papel, así que quien busca buscar términos en pantalla tendrá que trabajar sobre el ejemplar físico.",
+      "texto": "Nacionalismo Catalán y Adoctrinamiento Escolar tiene 260 páginas en tapa blanda. La edición de Amarante está publicada en castellano y fechada en noviembre de 2019. El volumen de Jesús Rul Gargallo corresponde a una obra de temática política editada por Editorial Amarante.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jesús Rul Gargallo firma también La Guerra De Secesión Contra La nación de Españoles (SIN COLECCION). Nacionalismo Catalán y Adoctrinamiento Escolar se centra en nacionalismo y escuela, mientras aquel título remite a una guerra de secesión.",
+      "texto": "La Guerra De Secesión Contra La nación de Españoles (SIN COLECCION) comparte con Nacionalismo Catalán y Adoctrinamiento Escolar la autoría de Jesús Rul Gargallo y el interés por los conflictos políticos relacionados con la nación. La primera plantea la secesión como cuestión central, mientras que la segunda delimita su atención al nacionalismo catalán y al adoctrinamiento escolar.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788412262506"
@@ -38,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6ef2b6624bd0468",
-  "origen": "meta-web"
+  "fuente_hash": "81b0242a84878980",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,44 @@
 {
   "id": "isbn-9791387925024",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ley de Enjuiciamiento Civil Comentada 15ª Edición: Colección Tribunal Supremo, de Lefebvre-El Derecho, encaja con profesionales y estudiantes adultos que consultan derecho civil procesal. No es para lectura ocasional: suma 1626 páginas.",
+      "texto": "Enjuiciamiento Civil Comentada en 15ª Edición, en Colección Tribunal Supremo, acota la consulta al proceso civil con comentario. Lefebvre-El Derecho consta como autoría de una edición de 1626 páginas publicada el 2026-02-20.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la única opción y ayuda a sostener un volumen de 1626 páginas en uso repetido de consulta. Su peso lo hace más propio de mesa de trabajo que de lectura en transporte.",
+      "texto": "1626 páginas en tapa dura forman Ley de Enjuiciamiento Civil Comentada 15ª Edición: Colección Tribunal Supremo, en castellano. Es el único formato disponible para esta edición de Lefebvre-El Derecho fechada el 2026-02-20.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Código Civil Comentado 13ª EDICIÓN: Colección Tribunal Supremo, de Lefebvre-El Derecho, este título se anuncia como ley de enjuiciamiento civil comentada. Claves Prácticas Herencias sin fronteras. Jurisprudencia europea sobre el Reglamento de Sucesiones, de Lefebvre-El Derecho, se orienta a herencias según su título.",
+      "texto": "Código Civil Comentado 13ª EDICIÓN: Colección Tribunal Supremo comparte colección y comentario, pero comenta un código civil. Esta obra comenta la ley de enjuiciamiento civil en 15ª Edición.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388366277",
         "isbn-9791388366000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4695dd6600a74be4",
+  "fuente_hash": "8154ab925060166c",
   "origen": "meta-web"
 }

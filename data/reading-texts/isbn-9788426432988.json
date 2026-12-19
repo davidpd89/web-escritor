@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que quieran una entrega breve de 40 páginas de Quino centrada en La injusticia. Quien busque humor en un volumen largo o una colección completa encontrará una propuesta mucho más corta.",
+      "texto": "La injusticia centra este volumen de La pequeña filosofía de Mafalda, de Quino. Son 40 páginas de cómic en castellano, con ese tema como eje del título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para La injusticia (La pequeña filosofía de Mafalda), de Quino, porque solo tiene 40 páginas. Se transporta sin esfuerzo, se lee en una sentada breve y se guarda junto a otros libritos de la serie. Su brevedad hace innecesaria una cubierta rígida, salvo que se quiera protegerlo como pieza de colección.",
+      "texto": "Lumen lo publica en tapa blanda, con 40 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles para La injusticia.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Guerra y paz (La pequeña filosofía de Mafalda), de Quino, porque ambos títulos pertenecen a esa misma serie nombrada. La vida según Mafalda, de Quino, se presenta sin ese subtítulo de serie.",
+      "texto": "Guerra y paz (La pequeña filosofía de Mafalda) comparte serie, autor Quino y planteamiento temático por volumen. Aquí el asunto anunciado es la injusticia; allí, la guerra y la paz.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788426433954",
-        "isbn-9788426428851"
+        "isbn-9788426433954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa1d273c161eabec",
+  "fuente_hash": "a5b398b7b1886de9",
   "origen": "meta-web"
 }

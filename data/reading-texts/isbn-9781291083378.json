@@ -1,41 +1,45 @@
 {
   "id": "isbn-9781291083378",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personal o estudiantes de enfermería que consultan cuidados en úlceras por presión, como indica Cuidados en ulceras por presion parte I, de Victor Manuel Ayala Milla. Sus 33 páginas lo plantean como material breve de estudio o repaso, no como tratado amplio. No encaja con lectores sin relación con cuidados sanitarios ni con quien busca consejo para un caso personal.",
+      "texto": "Los cuidados de las úlceras por presión constituyen el asunto específico de Cuidados en ulceras por presion parte I, de Victor Manuel Ayala Milla. Es una publicación de formación sanitaria de 33 páginas cuyo título identifica una primera parte, sin establecer el contenido de posibles continuaciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y tiene 33 páginas, en edición de Lulu.com. Su tamaño breve facilita llevarlo a prácticas, tenerlo a mano durante el estudio o guardarlo con apuntes de enfermería. Al ser papel, permite señalar apartados y volver a ellos sin depender de un dispositivo.",
+      "texto": "Cuidados en ulceras por presion parte I tiene una edición de 33 páginas en tapa blanda publicada por Lulu.com. Apareció el 19 de septiembre de 2012 en castellano, con el ISBN 9781291083378.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Compendio de enfermeria nefrologica tomo I, de Victor Manuel Ayala Milla, por autoría y uso formativo. Cuidados en ulceras por presion parte I se centra en úlceras por presión, no en nefrología.",
+      "texto": "Cuidados en el recien nacido sano comparte con Cuidados en ulceras por presion parte I el autor, Victor Manuel Ayala Milla, y el enfoque sobre cuidados sanitarios. La diferencia está en el objeto de atención: uno se centra en el recién nacido sano y el otro en las úlceras por presión, cuyo título identifica además como parte I.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781291062717"
+        "isbn-9781291083354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a769f059c671e7e",
-  "origen": "meta-web"
+  "fuente_hash": "0cf82dcc08ea3acc",
+  "origen": "copilot-web"
 }

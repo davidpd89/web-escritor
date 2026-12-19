@@ -1,23 +1,41 @@
 {
   "id": "isbn-9788410290891",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca selección de obras de la colección del Centre Pompidou y un panorama de movimientos artísticos a través de artistas mayores. No encaja con quien espera ficción o ensayo sin imágenes y sin vínculo con exposición.",
+      "texto": "Obras emblemáticas del Centre Pompidou dan título y contenido a Las formas de la energía. Obras emblemáticas del Centre Pompidou. Firman (INBAL), Instituto Nacional de Bellas Artes y Literatura, Fundación Jenkins y Museo del Palacio de Bellas Artes.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Centre Pompidou y sus obras emblemáticas articulan un volumen de arte y diseño de RM. La autoría institucional reúne a Fundación Jenkins y Museo del Palacio de Bellas Artes.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "176 páginas en tapa dura de RM forman la única opción entre los formatos disponibles. No constan tapa blanda ni Kindle para Las formas de la energía. Obras emblemáticas del Centre Pompidou.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Kati Horna: Lo insolito es lo cotidiano por acompañar exposición en el Museo del Palacio de Bellas Artes y venir de Fundación Jenkins. Se diferencia porque Las formas de la energía. Obras emblemáticas del Centre Pompidou recorre energía, percepción y vanguardias con piezas del Centre Pompidou.",
+      "texto": "Kati Horna: Lo insolito es lo cotidiano nace de una exposición retrospectiva en el Museo del Palacio de Bellas Artes de la Ciudad de México, 2026. Las formas de la energía. Obras emblemáticas del Centre Pompidou se centra en cambio en obras del Centre Pompidou.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410290792"
@@ -26,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c964d2a70c368b71",
+  "fuente_hash": "37ce690d7610b00a",
   "origen": "meta-web"
 }

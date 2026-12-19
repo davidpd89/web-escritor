@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad que busquen un texto breve en castellano. No encaja con quien espera una novela o un ensayo de historia general, porque consta de 128 páginas y la editorial lo sitúa en religión y espiritualidad.",
+      "texto": "Una Cicatriz Muy Profunda es una obra de Howard Morgan vinculada a la religión y la espiritualidad. Su título utiliza la imagen de una cicatriz profunda, mientras que su clasificación combina el interés histórico con la temática religiosa. El volumen tiene una extensión de 128 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 128 páginas en edición de Lulu Press. Ese formato sirve para lectura de sobremesa y para llevarlo en mochila sin peso extra.",
+      "texto": "Una Cicatriz Muy Profunda se publica en tapa blanda, con 128 páginas en castellano. Lulu Press editó esta obra de Howard Morgan en agosto de 2019. La edición corresponde a un volumen impreso clasificado dentro de la temática religiosa y espiritual.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014), de Federico Pradas Ibáñez, ambos se mueven en el ámbito religioso, pero aquel se centra en una cofradía concreta y Una Cicatriz Muy Profunda de Howard Morgan es un título independiente. Comparado con Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, el segundo explora una tradición esotérica mientras este se mantiene en religión y espiritualidad.",
+      "texto": "El Polo: Historia de la cofradía sufí Alawiyya (1894-1952) comparte con Una Cicatriz Muy Profunda su vinculación con la historia y la espiritualidad. Manuel Chabry delimita su estudio a la cofradía sufí Alawiyya y al periodo 1894-1952, mientras que Howard Morgan presenta una obra religiosa cuyo título utiliza la cicatriz como imagen central.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788484654629",
-        "isbn-9791388032585"
+        "isbn-9781326258207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "088747b3ec1fbde2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue antologías de Varios autores en cómic y novela gráfica y busca Planeta Manga nº 06: 6 (Universo Planeta Manga) con 144 páginas. Quien espere novela solo en texto o un volumen monográfico de un único autor no encaja aquí.",
+      "texto": "El público juvenil aficionado al manga y a las publicaciones de autoría colectiva constituye el destinatario principal de este volumen. Su pertenencia a una colección de narrativa gráfica lo distingue de las novelas juveniles escritas exclusivamente en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 144 páginas se leen en ratos cortos y pesan poco en mochila. Es el formato recogido para la edición de Planeta Cómic.",
+      "texto": "Planeta Manga nº 06: 6 (Universo Planeta Manga) reúne 144 páginas en tapa blanda. El formato físico permite incorporarlo a una colección de manga, consultar sus viñetas directamente sobre el papel y transportarlo para leer fuera de casa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a As Old as Time nº 01: 1 (Disney Manga), comparte autoría de Varios autores y la etiqueta manga, pero uno es Planeta Manga nº 06: 6 (Universo Planeta Manga) y el otro pertenece a otra serie numerada. Con Belles Ruelles nº 01 (Manga Josei) coincide en autoría de Varios autores y en formato de antología, con distinto título de cabecera y distinta numeración dentro de su colección.",
+      "texto": "Planeta Manga nº 05: 5 (Universo Planeta Manga) pertenece al mismo universo editorial y comparte la autoría colectiva. Los títulos identifican los volúmenes como el n.º 05 y el n.º 06, respectivamente, una distinción útil para quienes reúnen las entregas numeradas de la colección.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387920753",
-        "isbn-9791387919627"
+        "isbn-9791387919061"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "59342373ce217d99",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

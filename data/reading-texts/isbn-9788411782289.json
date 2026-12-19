@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren escribir ficción y buscan apuntes de escritores contemporáneos. No encaja con quien busca una novela para leer, porque el título lo presenta como guía del escritor.",
+      "texto": "Quien escribe ficción y busca apuntes de escritores contemporáneos encuentra aquí un texto de referencia de la colección Guías del escritor. Varios autores firman un volumen pensado para trabajar el oficio, no para leer una novela.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Alba Editorial, práctica para consultar sus 208 páginas mientras se escribe y se toman notas. El formato flexible se deja abierto junto al cuaderno o al ordenador y se transporta a talleres o clases sin mucho peso. Al no constar en pantalla, subrayados y marcas quedan en el papel.",
+      "texto": "208 páginas componen la versión impresa en tapa blanda de Alba Editorial. Kindle aparece como alternativa digital para El arte de escribir ficción: Apuntes de escritores contemporáneos (Guías del escritor/Textos de referencia).",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Aplicaciones informáticas de tratamiento de textos: 1 (CERTIFICADOS DE PROFESIONALIDAD) porque ambos figuran como obras de Varios autores con orientación práctica. Se diferencian en el tema: escritura de ficción frente a tratamiento de textos.",
+      "texto": "Revista investigacion teatral 14 la censura teatral franqui trata la censura teatral, mientras El arte de escribir ficción se ocupa de apuntes para escribir ficción. Administrativo/a temario 1 acceso libre se aleja más, al ser un temario de acceso administrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788416745173"
+        "isbn-9788490415535",
+        "isbn-9791370623234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b53b0f80aeac80bc",
+  "fuente_hash": "0703ea504453cdaf",
   "origen": "meta-web"
 }

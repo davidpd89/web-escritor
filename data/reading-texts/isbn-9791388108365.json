@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores atraídos por la fantasía y el romance con un desarrollo extenso de 432 páginas. Quienes busquen no ficción o relatos breves sin componente romántico tienen aquí una propuesta distinta.",
+      "texto": "Tamara Molina abre con Saciar a la bestia - libro 1 una línea clasificada en Fantasía y Romance. El título lo identifica como el libro 1, dato clave antes de empezar.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una opción física manejable para sus 432 páginas, y Kindle permite llevar la novela entera en el móvil o lector digital. El audiolibro añade una alternativa de escucha continua para quienes prefieren avanzar sin pantalla.",
+      "texto": "Faeris lo edita en castellano en tapa blanda con 432 páginas, además de Kindle y audiolibro, con fecha editorial del 2026-10-22 e ISBN 9791388108365. Saciar a la bestia - libro 1, de Tamara Molina, reúne tres formatos y no consta en tapa dura. La elección se reparte entre el impreso de 432 páginas, la descarga Kindle y la escucha en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Cuando te atrevas a sentir (Novela romántica), de Tamara Molina, Saciar a la bestia - libro 1 comparte autora y presencia romántica, pero suma el componente fantástico y el arranque de 432 páginas. Frente a A una traición de perdernos, de Lidia Castillo, cambia la firma y el punto de partida de esta entrega.",
+      "texto": "Cuando te atrevas a sentir (Novela romántica), también de Tamara Molina, se presenta solo como novela romántica, mientras Donde no puedas encontrarme (Novela) comparte autora sin marca de serie en el título. Saciar a la bestia - libro 1 se clasifica además en Fantasía y Romantasy, junto a Romance. El título lo identifica como el libro 1, frente a esos dos títulos afines sin numeración de serie.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387739614",
-        "isbn-9791387864293"
+        "isbn-9788408326915",
+        "isbn-9791387739614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0417e4e36dcffd5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

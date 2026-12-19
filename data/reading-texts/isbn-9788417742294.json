@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Conoces a Pippi Calzaslargas? (INFANTIL JUVENIL), de Astrid Lindgren, encaja con los más pequeños que aún no conocen a Pippi. Sus 32 páginas se leen en una sola sesión y funcionan bien como primer contacto. No es el libro para quien busque una novela larga de Pippi.",
+      "texto": "Pippi Calzaslargas es la protagonista de ¿Conoces a Pippi Calzaslargas? (INFANTIL JUVENIL), un libro infantil de Astrid Lindgren. La pregunta del título plantea una aproximación al personaje dentro de los clásicos infantiles, con una extensión de 32 páginas que delimita el volumen.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,23 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege un libro corto de 32 páginas que se hojea muchas veces. Resulta práctico para la lectura en voz alta y para dejarlo al alcance de los niños. Es un formato pensado para durar y para regalar.",
+      "texto": "¿Conoces a Pippi Calzaslargas? (INFANTIL JUVENIL) tiene 32 páginas en tapa dura, en una edición de Editorial Kókinos publicada el 11 de noviembre de 2020. El volumen está en castellano y pertenece a la obra infantil de Astrid Lindgren. Su ISBN es 9788417742294.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pippi Calzaslargas, de Astrid Lindgren, cuenta la historia completa de la protagonista, mientras que ¿Conoces a Pippi Calzaslargas? (INFANTIL JUVENIL), de Astrid Lindgren, la presenta en 32 páginas. Quien empiece por la presentación puede seguir con el libro largo. Otra opción breve de la autora es Lotta alborota (Astrid Lindgren), de Astrid Lindgren, con otra protagonista infantil.",
+      "texto": "Pippi la niña más fuerte del mundo (PIPPI CALZASLARGAS) comparte con ¿Conoces a Pippi Calzaslargas? (INFANTIL JUVENIL) la protagonista creada por Astrid Lindgren. El primero destaca expresamente la fuerza de Pippi y acredita también a Ulla Ulla Ljungström, mientras que el segundo plantea desde su título una presentación general del personaje. Ambos pertenecen al ámbito de la literatura infantil.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387686000",
+        "isbn-9788417742362",
         "isbn-9788417742096"
       ]
     }
@@ -38,5 +43,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b76af17db4faa6b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

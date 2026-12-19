@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un clásico breve en castellano de B. Traven, de 80 páginas. No encaja con quien busque una novela larga o una lectura actual de narrativa contemporánea extensa.",
+      "texto": "Macario ofrece una lectura narrativa breve de B. Traven, con 80 páginas en esta edición. Su clasificación editorial entre los clásicos y la narrativa contemporánea permite situarlo entre las obras literarias para lectores adultos, con una extensión considerablemente menor que la de una novela larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, manejable para llevar y leer en sesiones cortas por sus 80 páginas. Sirve tanto para una primera lectura como para regalar un clásico sin un volumen pesado.",
+      "texto": "Las 80 páginas de Macario corresponden a una edición en tapa blanda de Penguin Random House Grupo Editorial. El volumen está publicado en castellano y lleva fecha editorial del 23 de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canasta de cuentos mexicanos / Basket of Mexican Short Stories, de B. Traven: Canasta de cuentos mexicanos / Basket of Mexican Short Stories, de B. comparte autor con Macario, pero anuncia expresamente una recopilación de cuentos mexicanos. Macario, en cambio, se presenta bajo un único título personal y dentro de la narrativa contemporánea y los clásicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073869072",
+        "isbn-9798623860002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14170e4fdce02d1c",
-  "origen": "meta-web"
+  "fuente_hash": "20ed46406fe8408f",
+  "origen": "copilot-web"
 }

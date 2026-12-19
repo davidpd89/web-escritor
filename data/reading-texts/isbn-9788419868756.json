@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los unicornios, la magia y las aventuras fantásticas. Sus 128 páginas se ajustan a quienes ya pueden abordar lecturas más extensas, mientras que su temática se aleja de las historias estrictamente realistas.",
+      "texto": "Orientado a lectores infantiles inclinados hacia la fantasía y las aventuras, Baby Unicorns 2 - Nora y Chispas: Unidas por la magia abarca 128 páginas. Vanesa Pérez-Sauquillo ofrece una extensión contenida que encaja menos con quienes prefieren narrativa realista para adultos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 128 páginas, la edición en tapa blanda resulta manejable para transportarla y leer fuera de casa. El formato Kindle permite ajustar el tamaño de la letra y llevar el libro en un dispositivo electrónico.",
+      "texto": "La tapa blanda de 128 páginas funciona bien para biblioteca personal o regalo físico, mientras que Kindle permite llevarlo en pantalla sin sumar peso. No figura edición en tapa dura ni versión en audio entre las opciones disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se emparenta de forma directa con Baby Unicorns 1 - Un mundo lleno de unicornios bebés, de Vanesa Pérez-Sauquillo, Luisa Lovera, por compartir universo y autora principal. Frente a Ranuja, la NO bruja, de Vanesa Pérez-Sauquillo, conserva la misma firma con un título distinto dentro del catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419868718",
+        "isbn-9788491226406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54f4a662b4dd9e7a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a4144bedef0289a",
+  "origen": "gemini-web"
 }

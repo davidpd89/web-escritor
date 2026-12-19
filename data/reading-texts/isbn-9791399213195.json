@@ -1,44 +1,50 @@
 {
   "id": "isbn-9791399213195",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elaboración de quesos: Con ejercicios prácticos resueltos y con la ayuda de la Inteligencia Artificial, de Antonio Madrid Vicente, encaja con quien quiere aprender el proceso quesero con ejercicios resueltos y con apoyo de la Inteligencia Artificial. No encaja con quien busca recetas rápidas sin base técnica, porque es un manual de 312 páginas que la editorial incluye en ciencia.",
+      "texto": "Inteligencia Artificial como ayuda para elaborar quesos distingue a Antonio Madrid Vicente en este manual. También anuncia ejercicios prácticos resueltos para trabajar el aprendizaje. La fecha editorial indicada es el 29 de agosto de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda en la edición de Antonio Madrid Vicente, Editor, con 312 páginas. Ese formato permite tenerlo abierto en el obrador, anotar y consultar tablas mientras se trabaja, sin depender de pantalla.",
+      "modulo": "contenido_y_uso",
+      "texto": "Elaboración de quesos, ejercicios prácticos resueltos y ayuda de la Inteligencia Artificial componen el planteamiento. El texto está en castellano y lo firma Antonio Madrid Vicente. Su publicación editorial corresponde al 29 de agosto de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formato_edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "312 páginas en tapa blanda edita Antonio Madrid Vicente, Editor. Elaboración de quesos: Con ejercicios prácticos resueltos y con la ayuda de la Inteligencia Artificial data del 29 de agosto de 2026. No aparece en Kindle ni audiolibro.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la misma autoría, se complementa con Bioquímica de los alimentos (ALIMENTACION), de Antonio Madrid Vicente, que aporta la base química, mientras Elaboración de quesos: Con ejercicios prácticos resueltos y con la ayuda de la Inteligencia Artificial se centra en el procedimiento. Frente a Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION), de Antonio Madrid Vicente, cambia la materia prima, pero mantiene el formato de curso con ejercicios resueltos.",
+      "texto": "Elaboración artesanal de quesos: Con ejercicios prácticos resueltos (SIN COLECCION) comparte quesos y ejercicios resueltos. La diferencia visible está entre artesanal y la ayuda de la Inteligencia Artificial anunciada aquí.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412447453",
-        "isbn-9788412374889"
+        "isbn-9788412643329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9d6a7d875f65e90",
+  "fuente_hash": "63cab9141a13233d",
   "origen": "meta-web"
 }

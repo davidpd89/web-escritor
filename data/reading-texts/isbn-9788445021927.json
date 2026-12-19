@@ -4,27 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romantasy que buscan combinar el componente sentimental con las aventuras y los elementos fantásticos. Sus 440 páginas ofrecen una lectura de extensión considerable, menos ajustada a quienes prefieren romances realistas sin fantasía o narraciones breves.",
+      "texto": "Encaja con quien lee fantasía con romance y acepta una novela larga de 440 páginas de Kalie Reid. El espacio entre nosotros (Romantasy) se sitúa también en aventuras, así que combina relación y mundo fantástico. No encaja con quien evite el componente romántico o prefiera fantasía sin pareja en el centro.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 440 páginas de esta edición de Minotauro se presentan en tapa dura y en castellano. La encuadernación rígida favorece la conservación del ejemplar durante una lectura prolongada y las posteriores relecturas, aunque resulta menos flexible para llevarlo habitualmente fuera de casa.",
+      "texto": "Minotauro lo edita en tapa dura, con 440 páginas en castellano. La cubierta rígida protege mejor un volumen extenso que se va a conservar, prestar o regalar. A cambio, pesa más para llevarlo a diario, así que encaja mejor con lectura en casa que con transporte continuo.",
       "evidencias": [
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "73b0bd508cc16e17",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

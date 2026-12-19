@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere preparar smoothies, zumos verdes y snacks con pulpa, como indica el título de Carla Zaplana. No encaja con quien busca recetas de platos principales ni una lectura narrativa.",
+      "texto": "Batidos verdes, de Carla Zaplana, reúne smoothies, zumos verdes y snacks con pulpa en 128 páginas de Urano. Ese contenido concreto lo orienta a quien cocina bebidas verdes en casa y quiere recetas centradas en esos preparados.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda de Urano conviene en la cocina: sus 128 páginas se pueden dejar abiertas mientras se preparan smoothies, zumos verdes o snacks con pulpa y se marcan las recetas que se repiten. El Kindle conviene fuera de casa, para consultar ingredientes en el móvil al hacer la compra sin llevar el libro encima. Si el uso principal va a ser cocinar, manda el papel; si va a ser planificar compras, manda la pantalla.",
+      "texto": "Batidos verdes, de Carla Zaplana, es el ISBN 9788479539825 de Urano, publicado el 20 de febrero de 2017. La edición impresa en castellano suma 128 páginas en tapa blanda, con smoothies y zumos verdes en el subtítulo. También consta en Kindle, sin tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Superfoods: Recetas y alimentos del futuro para vivir mejor hoy, también de Carla Zaplana, porque ambos títulos giran en torno a recetas y alimentos. Se diferencia porque este se centra en batidos verdes y aquel anuncia un alcance más amplio.",
+      "texto": "Superfoods: Recetas y alimentos del futuro para vivir mejor hoy, de Carla Zaplana, comparte autora con Batidos verdes. Se diferencia porque su título habla de recetas y alimentos del futuro, mientras Batidos verdes se centra en smoothies, zumos verdes y snacks con pulpa.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408149507"
@@ -35,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1632bb6483a6bd48",
+  "fuente_hash": "7759d103077a50bd",
   "origen": "meta-web"
 }

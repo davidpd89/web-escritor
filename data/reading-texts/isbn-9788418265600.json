@@ -1,41 +1,42 @@
 {
   "id": "isbn-9788418265600",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Machado y Baeza a través de la crítica encaja con lectores interesados en los estudios literarios y la relación entre el escritor y ese lugar. Sus 768 páginas lo alejan de las introducciones breves y de las lecturas destinadas exclusivamente al disfrute de la poesía.",
+      "texto": "Baeza y Antonio Machado articulan este volumen de Antonio Chicharro Chamorro a través de la crítica recibida. Sus 768 páginas y su inclusión editorial en ensayo indican una consulta extensa. Instituto de Estudios Giennenses lo publica en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 768 páginas de ensayo literario. El soporte físico permite incorporar anotaciones al margen y señalar pasajes para recuperarlos durante posteriores consultas.",
+      "texto": "Instituto de Estudios Giennenses concentra las 768 páginas en tapa blanda y castellano. Antonio Machado y Baeza a través de la crítica no consta en Kindle ni audiolibro. Tampoco figura una versión en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antonio Machado y Baeza a través de la crítica comparte autor y objeto de estudio con Antonio Machado y Andalucía (SIN COLECCION). Ambos pertenecen a Antonio Chicharro Chamorro, aunque el primero delimita su interés geográfico a Baeza y el segundo abarca el ámbito andaluz.",
+      "texto": "Antonio Machado y Andalucía (SIN COLECCION), de Antonio Chicharro Chamorro, comparte autor y figura machadiana. Antonio Machado y Baeza a través de la crítica acota el foco a Baeza y a la recepción crítica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788479932442",
-        "isbn-9788433816382"
+        "isbn-9788479932442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a48664dba3c0aea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "56f9f379b54cfed6",
+  "origen": "meta-web"
 }

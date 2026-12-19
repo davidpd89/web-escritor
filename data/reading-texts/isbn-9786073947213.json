@@ -1,40 +1,58 @@
 {
   "id": "isbn-9786073947213",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en el tarot y su relación con la orientación personal. Su planteamiento se aleja de las lecturas centradas en la historia de las religiones o el estudio de sus doctrinas.",
+      "texto": "Patricio Ramírez plantea el tarot como recorrido acompañado, con tono de guía cercana y título también en inglés. Son 244 páginas en castellano, ISBN 9786073947213, fechadas el 2026-12-03, con Kindle además del impreso. Apunta a quien empieza a orientarse con el tarot y busca ese acompañamiento declarado.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 244 páginas y permite señalar pasajes para volver a consultarlos durante la lectura. El formato Kindle facilita llevar el libro en un dispositivo electrónico y ajustar el tamaño de la letra.",
-      "evidencias": [
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la espiritualidad con 2027: Cielo y Tierra: Anuario de Ciclos. Mientras este último se presenta como un anuario organizado alrededor de los ciclos, Patricio Ramírez sitúa el tarot en el centro de una propuesta de orientación personal.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Guía, aventura y camino se cruzan en el planteamiento de Patricio Ramírez para el tarot. El título en inglés, The Tarot Adventure: Find Your Path, refuerza la idea de encontrar una ruta propia. La edición en castellano suma 244 páginas y está fechada el 2026-12-03.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Kindle o papel blando de 244 páginas son las dos vías para el tarot de Patricio Ramírez. La edición en castellano lleva ISBN 9786073947213 y fecha 2026-12-03. El audiolibro queda fuera de los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tarot de los gatos místicos comparte el tarot como centro, con Michelle Romo como autora. Patricio Ramírez lo plantea como guía de un amigo; el otro título lo vincula a gatos místicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399255539"
+        "isbn-9788414074190"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85bbcc19807f9e3b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5aaa1ca1b7077657",
+  "origen": "meta-web"
 }

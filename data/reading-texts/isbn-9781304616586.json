@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía en castellano de Walter Mucher que buscan un libro de 204 páginas, publicado por Lulu.com en 2013-11-11. Encaja con quien quiere poemario en tapa blanda y no con quien espera narrativa lineal o manuales de fotografía.",
+      "texto": "Walter Mucher reúne poesía en Cançó nocturne, un volumen de 204 páginas. Lulu.com lo publicó en 2013 en castellano, en tapa blanda. Su isbn es 9781304616586. La referencia nocturna del título orienta el poemario hacia la noche.",
       "evidencias": [
         "autores",
         "categorias",
+        "titulo",
         "numero_paginas",
         "editorial",
         "fecha_publicacion",
-        "titulo",
-        "idioma"
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se edita en Tapa blanda de Lulu.com con 204 páginas, edición de 2013-11-11. La rústica aligera el volumen de Cançó nocturne y permite lectura fragmentada por poemas sin forzar el lomo.",
+      "texto": "204 páginas componen la edición en tapa blanda de Lulu.com, fechada en 2013-11-11. Cançó nocturne no consta en tapa dura, Kindle ni audiolibro. El isbn registrado es 9781304616586.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
         "titulo",
-        "formato_edicion"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De nihil comparte autoría, Walter Mucher, y mantiene el mismo tono poético y el mismo público lector de poesía en castellano, con continuidad de voz. (B)andadas difiere en autoría, al ser de David Rejas Plazas, y propone otra mirada dentro de la misma tradición de poemarios breves.",
+      "texto": "De nihil comparte autor, Walter Mucher, y se adentra en la filosofía. Cançó nocturne se presenta como poesía, con la noche en el título y 204 páginas. Los dos salieron en Lulu.com.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9781300861836",
-        "isbn-9791388532122"
+        "isbn-9781300861836"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una visión condensada de la historia de las drogas por Antonio Escohotado. Con 208 páginas, se lee como introducción. No es para quien espera el desarrollo completo en varios tomos.",
+      "texto": "Historia elemental de las drogas, de Antonio Escohotado, se centra en el estudio histórico de las drogas. Su planteamiento combina historia y ensayo, con una extensión de 208 páginas que delimita el alcance de esta obra dedicada a las sustancias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,27 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en Tapa blanda y Kindle. En tapa blanda son 208 páginas fáciles de transportar; en Kindle permite llevarlo en el móvil y hacer anotaciones rápidas.",
+      "texto": "Historia elemental de las drogas figura en tapa dura, tapa blanda y Kindle. La edición de Independently Published publicada el 27 de diciembre de 2018 tiene 208 páginas en tapa blanda; las otras opciones permiten escoger una encuadernación rígida o el formato digital.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se entiende mejor junto a Historia general de las drogas. Tomo I: 1, del mismo Antonio Escohotado y misma editorial. Frente a ese primer tomo planteado como obra extensa, Historia elemental de las drogas se presenta como síntesis según su propio título.",
+      "texto": "Historia general de las drogas. Tomo I: 1 comparte con Historia elemental de las drogas el objeto de estudio, pero su título presenta una investigación general organizada en tomos, frente al tratamiento elemental de esta obra. Historia general de las drogas. Tomo 2 continúa esa identificación por tomos, mientras que Historia elemental de las drogas se presenta como un título independiente.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781731448699"
+        "isbn-9781731448699",
+        "isbn-9798387152580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea4585811d32e947",
-  "origen": "meta-web"
+  "fuente_hash": "0e53f8227fd75b8c",
+  "origen": "copilot-web"
 }

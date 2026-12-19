@@ -1,43 +1,41 @@
 {
   "id": "isbn-9788410779402",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara en castellano Temario 1 Escala Auxiliar Administrativa Universidad Carlos III, de Varios autores, un volumen de 554 páginas de Manuales y formación. No encaja con quien busca narrativa o ensayo general, porque su contenido responde a economía, poder y política para una oposición concreta.",
+      "texto": "Preparar la Escala Auxiliar Administrativa de la Universidad Carlos III es el objeto de Temario 1 Escala Auxiliar Administrativa Universidad Carlos III. El título lo identifica como Temario 1 de esa escala.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura como Tapa blanda, con 554 páginas. Ese tamaño en rústica permite subrayar, añadir pestañas y abrirlo plano en mesa durante sesiones largas de estudio. Al no existir aquí tapa dura ni versión digital en esta ficha, el uso es de manual de consulta para llevar a clase.",
+      "texto": "554 páginas en tapa blanda forman este volumen de Adams para la Universidad Carlos III. Corresponde al temario 1 de la escala auxiliar administrativa. Su publicación editorial es 2026-09-18 y el idioma indicado es es.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Temario 3 Administrativos de la Comunidad de Madrid, de Varios autores, comparte autoría colectiva y carácter de temario para administración, pero Temario 1 Escala Auxiliar Administrativa Universidad Carlos III se centra en la Universidad Carlos III. Frente a Aplicaciones informáticas de tratamiento de textos: 1 (CERTIFICADOS DE PROFESIONALIDAD), de Varios autores, coincide en ser material formativo, con distinto destino: oposición frente a certificado profesional.",
+      "texto": "Temario 3 Administrativos de la Comunidad de Madrid también es un temario administrativo, pero para la Comunidad de Madrid y con el número 3 en el título. Cuestionarios Subalternos de la Xunta de Galicia cambia a cuestionarios y a Subalternos de la Xunta de Galicia.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788416745173",
-        "isbn-9788410779945"
+        "isbn-9788410779945",
+        "isbn-9788410776623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23249d735bd68ae4",
+  "fuente_hash": "84913b104ee3e96e",
   "origen": "meta-web"
 }

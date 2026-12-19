@@ -1,41 +1,46 @@
 {
   "id": "isbn-9781291062717",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia enfermería nefrológica y busca un compendio breve de 32 páginas, identificado en el título como tomo I. Puede servir como pieza inicial o de repaso junto a otros tomos de Victor Manuel Ayala Milla. No encaja con quien necesita un tratado completo en un solo volumen o una guía para pacientes.",
+      "texto": "El arranque del compendio de Victor Manuel Ayala Milla es este tomo I de enfermería nefrológica. Después vienen los tomos II y III, así que este volumen marca el inicio de la secuencia.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 32 páginas, un cuadernillo fácil de transportar entre clases, prácticas o sesiones de estudio. Sirve como consulta rápida junto a otros tomos de la serie, sin ocupar el espacio de un manual completo. Para quien lo use a menudo, conviene guardarlo con el resto de compendios para no separar la secuencia.",
+      "texto": "32 páginas en tapa blanda de Lulu.com forman Compendio de enfermeria nefrologica tomo I, de Victor Manuel Ayala Milla. El ISBN de esta primera entrega es 9781291062717 y el texto está en castellano. Se publicó el 5 de septiembre de 2012, el mismo día que el tomo II.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La continuación natural es Compendio de enfermeria nefrologica tomo II, de Victor Manuel Ayala Milla. Compendio de enfermeria nefrologica tomo I abre esa secuencia, como indica su propio título.",
+      "texto": "Compendio de enfermeria nefrologica tomo II sigue a este tomo I con el mismo autor, Victor Manuel Ayala Milla. Compendio de enfermeria nefrologica tomo III mantiene la serie, ya dos números por delante.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781291063257"
+        "isbn-9781291063257",
+        "isbn-9781291064124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "403adf02b0bc0ff2",
+  "fuente_hash": "0ad82142a0aef8c2",
   "origen": "meta-web"
 }

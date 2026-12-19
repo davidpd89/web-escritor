@@ -4,19 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños que empiezan a interesarse por la música y los instrumentos musicales. Sus 12 páginas y su enfoque infantil corresponden a una primera aproximación al xilófono, antes que a la búsqueda de formación musical especializada.",
+      "texto": "Un búho que enseña a tocar el xilófono protagoniza este infantil de ¡Música para todos!. Susaeta Ediciones lo presenta en 12 páginas de libro de cartón.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad gira en torno al aprendizaje del xilófono con un búho como figura que enseña a tocarlo. La lectura puede compartirse con un adulto y complementarse con la práctica musical en un xilófono.",
+      "texto": "Seguir al búho mientras enseña el xilófono, dentro de ¡Música para todos!, ocupa las 12 páginas. El instrumento nombrado en el título marca el juego musical.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - El panda aprende a tocar el xilófono (¡Música para todos!) comparte instrumento y serie, con un panda que aprende. Aquí el búho enseña, como dice Susaeta - El búho enseña a tocar el xilófono (¡Música para todos!).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370345969"
       ]
     },
     {
@@ -29,25 +41,13 @@
         "titulo",
         "categorias"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "A rodar y Animales son otras publicaciones infantiles de Susaeta Ediciones. La primera propone actividades con interruptores y luces, mientras que la segunda reúne cuentos protagonizados por animales; este libro utiliza la figura de un búho para acercar al niño a la práctica musical.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370344283",
-        "isbn-9791370341589",
-        "isbn-9791370343064"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "b1a2508a7c510358",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

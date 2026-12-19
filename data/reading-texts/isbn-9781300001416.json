@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que busquen La Femme Fatale, de Sárah Bruelle, en formato muy breve de 74 páginas. Quien necesite una novela con capítulos o un ensayo histórico no encontrará esa estructura.",
+      "texto": "La Femme Fatale pone a esa figura femenina en el centro del título de Sárah Bruelle. Es poesía en 74 páginas, una extensión breve frente a poemarios más largos. El título en francés marca también su presentación frente a otros libros de poesía en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, sus 74 páginas se leen de una sentada y se pueden subrayar sin dispositivo. Al ser edición de Lulu.com en castellano, conserva el objeto físico para biblioteca personal.",
+      "texto": "Sárah Bruelle aparece en Lulu.com con 74 páginas en tapa blanda para La Femme Fatale. La edición en castellano lleva fecha de 14 de enero de 2013. No se recoge Kindle como alternativa impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a (B)andadas, de David Rejas Plazas, comparte la condición de poesía y la edición breve, con distinta autoría y voz. Con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en la brevedad y el uso del poema como unidad, pero cada uno parte de un proyecto propio de Sárah Bruelle o de Manuel Vivanco.",
+      "texto": "La mujer que no soy, de Sárah Bruelle, comparte autora y vuelve sobre la identidad femenina desde la negación. La Femme Fatale nombra en cambio una figura concreta, la mujer fatal del título.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9781329667525"
       ]
     }
   ],

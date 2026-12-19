@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de lectores que buscan combinar fantasía y aventuras con elementos de ficción histórica. El título identifica la obra como el volumen inicial de una saga, una característica relevante para quienes prefieren comenzar una serie antes que incorporarse a una entrega posterior.",
+      "texto": "Lori Holmes abre una saga de fantasía y aventuras en 304 páginas, y el título lo identifica como el Libro 1. Quien no quiera comprometerse con una serie o evite lo fantástico no encajará igual.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 304 páginas en castellano y constituye el primer volumen según indica su título. Las cubiertas flexibles facilitan su transporte, mientras que el formato físico permite conservar la entrega junto a otros volúmenes de la saga.",
+      "texto": "304 páginas en tapa blanda de Editorial Berenice hacen manejable el arranque de la saga que anuncia el título como Libro 1. Ese tamaño permite probar si apetece seguir la serie sin cargar un tomo rígido y voluminoso. Es el único formato disponible, sin versión en pantalla para continuar en el móvil.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Que las montañas sean mi tumba, de Francesca Tacchi, comparte un título grave y evocador, pero no anuncia saga en su nombre. Lo Prohibido: Libro 1 de la Saga de los Ancestros, de Lori Holmes, se presenta en cambio como inicio de serie dentro de la fantasía y las aventuras. La diferencia práctica está en el compromiso: tomo suelto frente a primer volumen de 304 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412661767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b26a25ce597b2607",
-  "origen": "chatgpt-web"
+  "fuente_hash": "06a13801c6efa87d",
+  "origen": "meta-web"
 }

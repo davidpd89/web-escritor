@@ -1,39 +1,44 @@
 {
   "id": "isbn-9788494673405",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Alice Bailey y se interesa por una paráfrasis de aforismos del yoga. No encaja con quien busca ejercicios físicos, porque el título anuncia paráfrasis y estudio, no práctica corporal.",
+      "texto": "Los Aforismos del Yoga de PATANJALI son el texto de referencia de esta paráfrasis de Alice Bailey. La luz del alma: Paráfrasis de Los Aforismos del Yoga de PATANJALI (ESCUELA ARCANA) se dirige a adultos interesados en una aproximación espiritual al yoga a través de la interpretación de esos aforismos.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja como libro de estudio de 480 páginas, con espacio para subrayar y volver a pasajes concretos. En Kindle se lleva entero en el móvil o el lector electrónico y se puede consultar sin cargar ese volumen. Para lectura continuada en casa manda el papel; para consultas fuera, el formato digital evita el peso.",
+      "texto": "La luz del alma: Paráfrasis de Los Aforismos del Yoga de PATANJALI (ESCUELA ARCANA) se ofrece en tapa blanda y Kindle. Editorial Nous publica la edición impresa en castellano, con 480 páginas y fecha de publicación del 2026-01-02. Kindle es la alternativa digital al volumen en papel.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Iniciación humana y solar (Escuela arcana), también de Alice Bailey, por la misma autoría. Se diferencia de De belen al calvario (2009) porque este se centra en aforismos del yoga según su título.",
+      "texto": "Iniciación humana y solar (Escuela arcana) comparte con La luz del alma: Paráfrasis de Los Aforismos del Yoga de PATANJALI (ESCUELA ARCANA) la autoría de Alice Bailey y el marco espiritual de Escuela arcana. La diferencia temática está en el punto de partida: uno trata la iniciación humana y solar; el otro presenta una paráfrasis de los aforismos de PATANJALI.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788478086535",
         "isbn-9788412776508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "987f3c5f42dbcbde",
-  "origen": "meta-web"
+  "fuente_hash": "aba6ad4bedbf3222",
+  "origen": "copilot-web"
 }

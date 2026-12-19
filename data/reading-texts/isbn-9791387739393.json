@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Embrujada: Hechizada Libro Dos (Romantasy), de Laura Thalassa, encaja con quien lee fantasía con romance en castellano y sigue una serie. El título lo identifica como el Libro Dos, así que quien no haya leído el primero entrará a mitad de la historia.",
+      "texto": "Laura Thalassa continúa Hechizada con el Libro Dos, según el título, en 528 páginas de fantasía y romance. Quien empiece sin el anterior o evite el romance en la fantasía no encaja igual.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 528 páginas. Con esa extensión, la tapa dura aguanta mejor la lectura prolongada y la conservación del segundo volumen junto al primero.",
+      "texto": "Embrujada: Hechizada Libro Dos (Romantasy) suma 528 páginas en tapa dura de Tubolsillo, un formato que se conserva mejor junto al resto de la serie. Es el único formato disponible, así que ese grosor se lee sobre todo en casa, apoyado en mesa o sillón. Para regalar o coleccionar la serie, la tapa dura da más presencia que un volumen flexible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Endemoniada, de Laura Thalassa, continúa la misma serie Hechizada tras Embrujada: Hechizada Libro Dos (Romantasy). La comparación es de continuidad, no solo de tono fantástico y romántico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388108303"
       ]
     }
   ],

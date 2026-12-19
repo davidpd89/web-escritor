@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras que buscan Northumbria, el £ltimo reino (I) de Bernard Cornwell en edición Pocket de 446 páginas. No encaja con quien espera poesía o manual, porque es narrativa histórica ambientada en Northumbria.",
+      "texto": "Northumbria, el £ltimo reino (I): 350 (Pocket), de Bernard Cornwell, pertenece a la novela histórica de aventuras y sitúa Northumbria como referencia territorial. El título lo identifica como el n.º I, una indicación relevante para seguir el orden de las novelas relacionadas con sajones, vikingos y normandos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Northumbria, el £ltimo reino (I): 350 (Pocket) circula en tapa blanda con 446 páginas, formato bolsillo para llevar y alternar. Al figurar solo Tapa blanda, no hay versión Kindle ni audiolibro.",
+      "texto": "Northumbria, el £ltimo reino (I): 350 (Pocket) figura en tapa dura, tapa blanda y Kindle. Editora y Distribuidora Hispano Americana publicó una edición de 446 páginas en tapa blanda, fechada el 2010-04-04; las otras opciones corresponden a encuadernación rígida y lectura digital.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La canción de la espada (IV): 495 (Pocket Edhasa) comparte autor Bernard Cornwell y la misma saga sajona, con continuidad de personajes y tono bélico. El sitio de Calais: 3 (Narrativas Históricas) también es de Bernard Cornwell, pero sigue a Thomas de Hookton en Francia, otra ambientación.",
+      "texto": "Los Señores del Norte Sajones Vikingos y Normandos III comparte con Northumbria, el £ltimo reino (I): 350 (Pocket) la ambientación histórica vinculada al norte y a los pueblos sajones, vikingos y normandos. Los títulos identifican respectivamente los números III e I, mientras que Northumbria, el £ltimo reino (I): 350 (Pocket) destaca Northumbria como territorio central de su presentación.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788435065658",
-        "isbn-9788435019958"
+        "isbn-9788435019682"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c7448121e812232",
-  "origen": "meta-web"
+  "fuente_hash": "422b530ca9002f0d",
+  "origen": "copilot-web"
 }

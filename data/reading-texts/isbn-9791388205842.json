@@ -1,18 +1,18 @@
 {
   "id": "isbn-9791388205842",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en el western y en revisar qué títulos del siglo XXI les faltan por ver. Quien busque una novela o una historia de ficción no encontrará aquí ese tipo de relato, porque el libro comenta y analiza títulos de cine.",
+      "texto": "Los aficionados al western encontrarán aquí una selección de 21 títulos del cine del Oeste estrenados desde el año 2000. También aborda la presencia del género en las series de televisión y sus revisiones menos convencionales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "21 Westerns del siglo XXI funciona como guía comentada de veintiún títulos estrenados desde el año 2000. Eduardo Izquierdo Cabrera, Manuel López Poy y Eloy Pérez Ladaga relacionan ese resurgir con la decadencia anterior del género y con series televisivas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La recuperación del western durante el siglo XXI sirve de hilo conductor para examinar cómo conviven la tradición del género y sus transformaciones recientes. Eduardo Izquierdo Cabrera, Manuel López Poy y Eloy Pérez Ladaga comentan 21 títulos y analizan propuestas que incorporan elementos tan alejados de sus convenciones habituales como los enanos y los marcianos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,28 +21,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, práctica para consultar sus 276 páginas antes o después de ver un western. Ese formato facilita hojear apartados concretos sin cargar con un volumen rígido.",
+      "texto": "Las 276 páginas de 21 Westerns del siglo XXI se distribuyen en un volumen de tapa blanda publicado por Sílex Ediciones en castellano. Su contenido combina los comentarios dedicados a 21 títulos cinematográficos con apartados sobre la evolución histórica del western y su presencia en las series televisivas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 100 fotografías que remueven la conciencia, de Varios autores, este libro se centra en westerns y no en imágenes fijas. Frente a 100 historias breves sobre diseño, de Cristóbal Páez, comparte el interés visual, pero su materia es el cine del Oeste y su evolución reciente.",
+      "texto": "Chanel XXI (Divulgación) comparte con 21 Westerns del siglo XXI el estudio de una tradición artística que incorpora innovaciones durante el nuevo milenio. El primero examina la evolución de la moda mediante las colecciones de Chanel; el segundo analiza producciones cinematográficas representativas del Oeste.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788419555601"
+        "isbn-9788410989726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c13836de9de505e7",
-  "origen": "meta-web"
+  "fuente_hash": "f99ad9a6123d7752",
+  "origen": "chatgpt-web"
 }

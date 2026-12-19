@@ -4,44 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pop Quiz, de Varios autores, encaja con quien busca una propuesta breve de Ocio y tiempo libre y Ocio y aficiones para ratos cortos. Con 24 páginas en tapa blanda, no encaja con quien espera una novela o un tratado extenso.",
+      "texto": "Pop Quiz encaja con quien busca una publicación breve de ocio y tiempo libre, en lugar de una novela o un manual de estudio. Sus 24 páginas permiten abordar el contenido en sesiones cortas; por su clasificación editorial, queda fuera de las lecturas centradas en una historia de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pop Quiz está disponible en Tapa blanda, con 24 páginas que se manejan bien sobre mesa y se guardan en cualquier sitio. La edición de Megastar Editorial en ese soporte sirve para prestar, subrayar y llevar sin batería ni pantalla.",
+      "texto": "Las 24 páginas de Pop Quiz se presentan en tapa blanda, en una edición de Megastar Editorial. Su extensión permite manejarlo y transportarlo sin el volumen de un libro largo, tanto para consultarlo en casa como para llevarlo fuera. Es una publicación física en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) y a Bloc de Crucigramas 12 (\"Desafío\") por ser títulos de Varios autores centrados en el ocio. Pop Quiz se distingue por su formato de 24 páginas editado por Megastar Editorial, más breve y cerrado que los blocs de pasatiempos.",
+      "texto": "Pop Quiz comparte el ámbito del entretenimiento con Bloc de Crucigramas 20, también de Varios autores. La diferencia está en la actividad identificada: el título afín se centra expresamente en crucigramas, mientras que Pop Quiz se presenta como una publicación de tiempo libre sin esa especialización en su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419982919",
-        "isbn-9789493361850"
+        "isbn-9789493361928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "017e9de13c1bab52",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

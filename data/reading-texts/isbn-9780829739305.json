@@ -1,43 +1,40 @@
 {
   "id": "isbn-9780829739305",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que quieran organizar la lectura y comprensión de toda la Biblia a lo largo de un año. La Sinopsis de la Biblia: Guía de un año para leer y comprender toda la Biblia, de Tara-Leigh Cobble, se centra en el estudio religioso, por lo que no responde a quien busque una novela de ficción o una lectura narrativa independiente de los textos bíblicos.",
+      "texto": "Tara-Leigh Cobble propone una guía de un año para leer y comprender toda la Biblia. El recorrido anual es el rasgo que define La Sinopsis de la Biblia: Guía de un año para leer y comprender toda la Biblia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y marcar sobre papel las 754 páginas de esta guía anual, mientras que Kindle facilita llevar el contenido en un dispositivo electrónico. La edición física de Zondervan está publicada en castellano y resulta más adecuada para quien prefiera trabajar con un volumen impreso durante el seguimiento de la lectura bíblica.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La Sinopsis de la Biblia: Guía de un año para leer y comprender toda la Biblia comparte el interés por el estudio cristiano con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones. La diferencia está en el objeto de lectura: Tara-Leigh Cobble propone recorrer toda la Biblia durante un año, mientras que el libro de William Jones se centra en las obras de Wesley.",
+      "modulo": "que_formato_elegir",
+      "texto": "Zondervan ofrece 754 páginas en tapa blanda y una versión en Kindle. La extensión impresa corresponde a la guía anual de Tara-Leigh Cobble.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización) se centra en manejar la Biblia. La Sinopsis de la Biblia: Guía de un año para leer y comprender toda la Biblia ordena la lectura completa en un año.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781955761604"
+        "isbn-9788497156899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae58d2d0e8c5d60a",
-  "origen": "copilot-web"
+  "fuente_hash": "d4b443b89e9fe947",
+  "origen": "meta-web"
 }

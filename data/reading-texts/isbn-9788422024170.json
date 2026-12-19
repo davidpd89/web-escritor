@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788422024170",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan el nuevo testamento en la versión oficial que anuncia el título, en castellano y con 586 páginas. Es una edición para leer y consultar con cierta continuidad, no una selección de pasajes sueltos. Quien quiera una lectura devocional muy breve o un resumen encontrará un texto completo y extenso.",
+      "texto": "Versión oficial confer.episcopal 2ª ed identifica esta edición del Nuevo testamento de Varios autores. Biblioteca Autores Cristianos la presenta en castellano para quien busca esa versión concreta.",
       "evidencias": [
         "titulo",
-        "idioma",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, manejable para un texto de 586 páginas que se puede llevar y consultar sin cubierta rígida. Aun así, el grosor se nota si se sostiene mucho rato o se mete en una bolsa pequeña. Para uso en casa y salidas puntuales funciona; para llevarlo a diario, conviene asumir su tamaño.",
+      "texto": "Biblioteca Autores Cristianos concentra Nuevo testamento versión oficial confer.episcopal 2ª ed en 586 páginas de tapa blanda. Su fecha es 2025-11-01, el idioma es castellano y no hay otro formato disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El Corán por ser textos religiosos de referencia en ediciones extensas. Se diferencia de El camino de la corresponsabilidad, cuyo título apunta a un tema concreto y no a un texto bíblico.",
+      "texto": "La biblia. Escrutad las Escrituras (Al cromo) amplía el alcance a la biblia frente a este Nuevo testamento versión oficial confer.episcopal 2ª ed. Evangelio según san Mateo (Comprender la palabra), en cambio, se centra solo en san Mateo.",
       "evidencias": [
         "titulo",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419797513",
-        "isbn-9788491050728"
+        "isbn-9788422024361",
+        "isbn-9788422023951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9ec4a55b2af2037",
+  "fuente_hash": "e5377acea8fc6f44",
   "origen": "meta-web"
 }

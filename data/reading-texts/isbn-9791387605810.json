@@ -1,31 +1,29 @@
 {
   "id": "isbn-9791387605810",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayos sobre arte de Enrique Juncosa escritos entre 2011 y 2025. Quien espera una novela o un manual práctico encontrará aquí 480 páginas de reflexión ensayística.",
+      "texto": "480 páginas de ensayos sobre arte de 2011-2025, de Enrique Juncosa, se leen por textos y admiten entrar por una fecha concreta. Quien siga el arte y el ensayo tiene aquí un arco de años amplio en un solo tomo. Quien busque una novela seguida o una lectura de una tarde encontrará otra clase de libro.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de Galaxia Gutenberg de La música sabía lo que yo siento: Ensayos sobre arte 2011-2025, de Enrique Juncosa, se presta a la lectura pausada y a la consulta en casa, con 480 páginas que no conviene leer de una sentada. En Kindle se lleva entero en el móvil y permite seguir los ensayos sobre arte entre sesiones, sin cargar el volumen. Quien lo compre para tenerlo a mano y releer ensayos sueltos encontrará más cómodo el papel; quien lea fuera de casa, la versión digital.",
+      "texto": "Tapa dura o Kindle reparten las 480 páginas de Galaxia Gutenberg entre consulta en casa y lectura en pantalla. El papel rígido aguanta mejor un tomo grueso que se abre muchas veces; Kindle evita cargar ese peso. No hay audiolibro entre los formatos recogidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fee4f040a1f30dbf",
+  "fuente_hash": "832f1c2152b267c0",
   "origen": "meta-web"
 }

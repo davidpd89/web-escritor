@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y humor que prefieran 40 páginas de Quino en una entrega breve sobre la amistad según el título. Quien busque una colección extensa de Mafalda no la encontrará en este volumen corto.",
+      "texto": "¡Amigos para siempre! (La pequeña filosofía de Mafalda) anuncia la amistad en un Quino de 40 páginas. La pequeña filosofía de Mafalda sitúa el título en esa colección breve de Lumen.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja como un librito ligero de 40 páginas para leer por ratos. Conviene para llevarlo encima o regalarlo sin el volumen de una edición mayor.",
+      "texto": "40 páginas en tapa blanda de Lumen es el único formato citado para ¡Amigos para siempre! (La pequeña filosofía de Mafalda). Kindle y audiolibro no constan entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es La vida según Mafalda, de Quino, por compartir autor y personaje. Lo mejor de Felipe (Los amigos de Mafalda), de Quino, desplaza el nombre principal hacia Felipe.",
+      "texto": "Guerra y paz (La pequeña filosofía de Mafalda), de Quino, comparte colección, pero anuncia guerra y paz frente a la amistad de este título. ¡Bienvenidos al cole! (La pequeña filosofía de Mafalda) desplaza el foco anunciado al cole, manteniendo La pequeña filosofía de Mafalda.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788426428851",
-        "isbn-9788426433824"
+        "isbn-9788426433954",
+        "isbn-9788426433985"
       ]
     }
   ],

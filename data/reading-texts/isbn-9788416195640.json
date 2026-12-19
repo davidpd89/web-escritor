@@ -4,46 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea que mezcla duelo, ciencia y tecnología sin una trama lineal cerrada. Quien busque una historia realista y ordenada encontrará cuevas, radiación, bots e identidades artificiales entrelazados.",
+      "texto": "El duelo tras la pérdida del habla y la muerte de Ágata vertebra No descendáis, una propuesta para lectores de narrativa contemporánea atraídos por el cruce entre archivo íntimo y especulación. Raúl E. Asencio construye en 272 páginas una pesquisa entre grabaciones, cartas y rastros subterráneos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investigación mezcla lo forense y lo simbólico al enlazar cuevas, minas, experimentos nucleares y mitologías del inframundo con bots e identidades digitales. Funciona como ficción literaria híbrida donde la memoria y la tecnología tensionan el relato.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "No descendáis, de Raúl E. Asencio, parte de la muerte de Ágata y de las grabaciones, cartas y relatos que dejó. La búsqueda baja a minas y mitologías del inframundo y se cruza con internet, hasta confundir investigación y paranoia.",
+      "modulo": "que_formato_elegir",
+      "texto": "Reservoir Books publica No descendáis en tapa blanda, con 272 páginas, y también dispone de edición en Kindle. La edición impresa fija el objeto de lectura en 272 páginas, mientras que el formato digital facilita el acceso en pantalla.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 272 páginas, un volumen breve para leer en papel y releer pasajes marcados. En Kindle se lleva en el móvil si se prefiere leer por fragmentos sin cargar el ejemplar de Reservoir Books.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, este título no se presenta como memorias, sino como ficción sobre Ágata y sus huellas. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, la autoría es única, de Raúl E. Asencio, y el eje combina subsuelo y tecnología.",
+      "texto": "A diferencia de Largo das Almas: Premio Jaén de Novela 2026, anclado en la Lisboa de la dictadura y el aparato de delatores, la novela de Raúl E. Asencio lleva la pesquisa hacia el subsuelo radiactivo y lo digital. Con La bicicleta robada comparte la estructura de búsqueda obsesiva a partir de una ausencia, pero sustituye la desaparición familiar por la persistencia de una voz tras la muerte.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9791399130829",
+        "isbn-9791370205522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fab66d5afceb8e5f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

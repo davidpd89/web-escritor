@@ -1,48 +1,47 @@
 {
   "id": "isbn-9781447520887",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Síndrome X Frágil, de Candida Celeiro Montenegro, encaja con quien necesita una introducción muy breve a este síndrome. Con 32 páginas y encuadre en ensayo, no es para quien busca una guía clínica detallada o relato novelado.",
+      "texto": "Síndrome X Frágil, de Candida Celeiro Montenegro, se centra en una materia concreta identificada en su título: el síndrome X frágil. Se encuentra clasificado entre los manuales y obras de formación y tiene 32 páginas, por lo que constituye un volumen de extensión reducida sobre ese asunto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Síndrome X Frágil tiene 32 páginas en tapa blanda, publicadas en castellano por Lulu Press, Inc. La edición apareció el 16 de marzo de 2011 y está identificada con el ISBN 9781447520887.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Síndrome X Frágil y Aerodinámica para Pilotos pertenecen al ámbito de los textos formativos centrados en materias específicas. Candida Celeiro Montenegro dedica su volumen de 32 páginas al síndrome X frágil, mientras que Osvaldo Verdugo Casanova identifica la aerodinámica para pilotos como asunto de su libro. La diferencia principal está en la disciplina tratada.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Síndrome X Frágil, de Candida Celeiro Montenegro, consta solo en Tapa blanda, con 32 páginas en edición de Lulu Press, Inc. del 16 de marzo de 2011, en castellano. Con esa extensión cabe en una carpeta y se consulta en pocos minutos sin pantalla. Al ser tapa blanda, admite anotaciones rápidas para uso personal o de aula.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "A diferencia de (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, este título no trata de empresa sino de salud. Frente a (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, la diferencia está en público y uso: divulgación breve frente a manual formativo profesional.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726",
-        "isbn-9791388334702"
+        "isbn-9780557459766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69da07065e9726bf",
-  "origen": "meta-web"
+  "fuente_hash": "d507be2a0e2a0f63",
+  "origen": "copilot-web"
 }

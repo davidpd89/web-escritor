@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Meditacion, de Martin Ortega, y quiere poesía breve en castellano para lectura pausada. No encaja con quien busca novela histórica o guía práctica, porque son 66 páginas encuadradas en poesía y narrativa contemporánea.",
+      "texto": "Meditacion, de Martin Ortega, se presenta como una obra de poesía en castellano. Sus 66 páginas y su inclusión editorial también en narrativa contemporánea y ensayo permiten situarla entre las lecturas literarias breves, sin reducirla a una novela de argumento definido.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 66 páginas en formato tapa blanda. Ese soporte ligero facilita llevarlo encima y releer poemas sueltos, sin el volumen de una edición en tapa dura.",
+      "texto": "Las 66 páginas de Meditacion se publicaron en tapa blanda bajo el sello Lulu.com. Esta edición en castellano apareció el 31 de agosto de 2009 y se identifica mediante el ISBN 9780557097616.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría con Flor Secreta, de Martin Ortega, y con Noche Bella, de Martin Ortega, ambos de Martin Ortega, por lo que comparten voz y brevedad. Frente a (B)andadas, de David Rejas Plazas, que es otra propuesta poética de autor distinto, Meditacion mantiene la firma única y el recuento de 66 páginas.",
+      "texto": "Flor Secreta y Noche Bella son otras obras de Martin Ortega presentes en el catálogo. Meditacion comparte con ellas la autoría y utiliza un título centrado en una experiencia interior, mientras que Flor Secreta remite a una imagen natural y Noche Bella a una escena nocturna. La clasificación de Meditacion como poesía aporta una referencia adicional sobre su forma literaria.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9781365521942",
-        "isbn-9781257654987",
-        "isbn-9791388532122"
+        "isbn-9781257654987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7cb58e5d4349301c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

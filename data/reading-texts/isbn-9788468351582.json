@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de narrativa contemporánea que buscan una novela de 268 páginas. Quien quiera terror, fantasía épica o lectura infantil encontrará otro tono en Care Santos.",
+      "texto": "Ben: 106 (Periscopio) es una novela juvenil de Care Santos situada editorialmente dentro de la narrativa contemporánea. Su pertenencia a Periscopio y su clasificación como novela juvenil permiten identificar tanto la colección como el público al que se dirige.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ben: 106 (Periscopio) se ofrece en tapa blanda de Edebé, en castellano y con 268 páginas, un peso razonable para llevarlo a diario. En casa se lee bien apoyado en una mesa y permite anotar o poner pestañas para comentarlo después. Para que dure en relecturas y préstamos, conviene evitar forzar el lomo al abrirlo por la mitad.",
+      "texto": "Ben: 106 (Periscopio) cuenta con 268 páginas en tapa blanda. Edebé publicó esta edición en castellano en 2021, con ISBN 9788468351582. El volumen pertenece a la colección Periscopio y mantiene esa identificación en su título.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Mentira: 71, de Care Santos, por compartir autora, público juvenil y narrativa contemporánea. Ben: 106 (Periscopio) se diferencia porque su edición se presenta como novela juvenil contemporánea sin destacar el romance. Esa diferencia ayuda a elegir entre una lectura juvenil más centrada en lo contemporáneo y otra con componente romántico señalado.",
+      "texto": "Ben: 106 (Periscopio) comparte colección y autora con Miedo: 98 (PERISCOPIO). Los dos son títulos juveniles de Care Santos, aunque se identifican mediante números editoriales diferentes, 106 y 98. También aparece relacionado con Éric (Periscopio), otra referencia de la misma colección cuya descripción introduce una reflexión sobre el futuro.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
         "categorias",
-        "titulo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788468315775"
+        "isbn-9788468341132",
+        "isbn-9788468376950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f60638f4c76afc1d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

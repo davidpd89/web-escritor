@@ -1,27 +1,29 @@
 {
   "id": "isbn-9791387596453",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que buscan una novela de misterio de recorrido amplio. Sus 552 páginas encajan con quienes prefieren dedicar varias jornadas a una misma historia, frente a quienes buscan relatos breves de suspense.",
+      "texto": "Una fábula sueca exige reservar tiempo: 552 páginas de misterio de Nicolás Díez para quien disfruta siguiendo una intriga larga. Quien prefiera cerrar un libro en un fin de semana o evitar el género de misterio puede aplazarlo.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 552 páginas en papel, utilizar marcapáginas y conservar el ejemplar físico. La edición Kindle evita transportar un volumen de esa extensión y permite ajustar el tamaño de letra durante la lectura en dispositivos compatibles.",
+      "texto": "552 páginas pesan menos en Kindle, sobre todo si la lectura de misterio avanza en desplazamientos. La tapa blanda mantiene el placer del ejemplar físico y el préstamo, aunque ocupa más en la bolsa y se maneja peor con una mano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1c8deceb24c2dfd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bd05228062b12a90",
+  "origen": "meta-web"
 }

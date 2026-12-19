@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Persona normal (Ficción) encaja con lectores que siguen a Benito Taibo en narrativa juvenil y buscan una novela de 224 páginas. Con esa extensión resulta lectura ágil para jóvenes, no para quien espere un ensayo técnico o un poemario breve.",
+      "texto": "Benito Taibo escribe para público juvenil en Persona normal (Ficción), incluida en novela juvenil y también en fantasía según la clasificación editorial. Son 224 páginas en castellano, una extensión intermedia para quien ya lee novela juvenil completa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Persona normal (Ficción) está en tapa blanda de 224 páginas. Ese formato pesa poco para la mochila del instituto y aguanta el uso diario; al ser de 2016 no cuenta con edición en tapa dura en estos datos.",
+      "texto": "Crossbooks, el 2016-09-27, suma tres vías: tapa blanda, Kindle y audiolibro. Persona normal (Ficción) tiene 224 páginas en papel, mientras el audiolibro es la única opción que no exige leer el texto de Benito Taibo.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corazonadas (Ficción), de Benito Taibo, comparte autor y familia de narrativa juvenil con Persona normal (Ficción). Persona normal (Ficción) es una entrega independiente del mismo autor, mientras que Corazonadas (Ficción) propone otra historia con su propio conflicto, útil para comparar tono dentro del mismo catálogo.",
+      "texto": "Corazonadas (Ficción) comparte autor, Benito Taibo, y la etiqueta (Ficción) con Persona normal (Ficción). Se diferencian ya en el título: corazonadas frente a una persona normal como centro anunciado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408185369"
@@ -38,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec8930e07f76a304",
+  "fuente_hash": "ab532ae73847daec",
   "origen": "meta-web"
 }

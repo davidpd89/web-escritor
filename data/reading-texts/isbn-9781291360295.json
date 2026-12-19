@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Marisol Pita poesía en castellano en formato breve. No encaja con quien quiere novela extensa o ensayo, porque La mujer que besó una flor y se convirtió en mariposa consta de 67 páginas en tapa blanda.",
+      "texto": "Marisol Pita titula su poemario La mujer que besó una flor y se convirtió en mariposa. Son 67 páginas de poesía publicadas por Lulu.com en 2013. La edición en castellano lleva el isbn 9781291360295.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mujer que besó una flor y se convirtió en mariposa, de Marisol Pita, está en tapa blanda, con 67 páginas en la edición de Lulu.com en castellano. Con 67 páginas se lee en una sentada y se guarda en bolso para llevar a recital o clase. La edición de 2013-03-21 en tapa blanda deja margen para marcar versos sin depender del móvil.",
+      "texto": "Tapa blanda es el único formato registrado para la edición de Lulu.com de 2013, con 67 páginas. No figuran Kindle ni audiolibro junto a esa encuadernación. El isbn es 9781291360295.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "numero_paginas",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte la adscripción a poesía pero La mujer que besó una flor y se convirtió en mariposa, de Marisol Pita, mantiene autoría distinta. Se diferencia de (B)andadas, de David Rejas Plazas, por tono y por firma.",
+      "texto": "En la piel de la mujer, de Miguel Ariza, comparte la referencia a la mujer en el título. La mujer que besó una flor y se convirtió en mariposa añade la flor y la transformación en mariposa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9781365846663"
       ]
     }
   ],

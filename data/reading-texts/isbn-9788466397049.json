@@ -4,59 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía épica interesados en ampliar su conocimiento del Cosmere mediante historias de distinta extensión. Resulta menos adecuado para quienes buscan una novela independiente con una única trama y prefieren evitar las conexiones entre sagas.",
+      "texto": "Nueve relatos y novelas cortas repartidos por seis mundos del Cosmere hacen de Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados) una lectura para quienes buscan ampliar su conocimiento del universo de Brandon Sanderson. Su estructura fragmentada encaja menos con quien prefiere seguir una única trama continua.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura se organiza como una antología de nueve relatos y novelas cortas ambientados en seis mundos del Cosmere. Cada escenario permite explorar sistemas de magia diferentes, mientras que las ilustraciones y las notas complementan las historias y sus conexiones con otras obras de Brandon Sanderson.",
+      "texto": "La colección reúne nueve textos fantásticos ambientados en seis mundos del Cosmere, cada uno con sus propios sistemas de magia. Combina relatos y novelas cortas con materiales complementarios, como ilustraciones y notas, de modo que la lectura permite alternar entre escenarios y explorar conexiones dentro del universo creado por Brandon Sanderson.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Penguin Bolsillo presenta 784 páginas en castellano, encuadernadas en tapa dura y con los cantos pintados. Reúne narrativa breve, novelas cortas, ilustraciones y notas en un mismo volumen dedicado al Cosmere.",
+      "texto": "Los cantos pintados distinguen esta edición especial de Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados). Penguin Bolsillo la publica en castellano, en tapa dura y con 784 páginas. El volumen reúne nueve relatos y novelas cortas e incorpora ilustraciones y notas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
+        "edicion",
         "idioma",
-        "formato_edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para conservar y consultar una antología de 784 páginas. Los cantos pintados añaden un componente ornamental que distingue el ejemplar como objeto de colección, aunque su extensión favorece la lectura en casa frente al transporte diario.",
+      "texto": "La tapa dura con cantos pintados es el formato disponible de Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados). Sus 784 páginas forman un volumen físico extenso, pensado para conservar en una biblioteca o regalar; reúne nueve textos que pueden abordarse por separado dentro de la misma colección.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y universo fantástico con El camino de los reyes (El Archivo de las Tormentas 1) (Nova) y El Hombre Iluminado: Una novela del Cosmere (Nova). Frente a estas novelas, la antología distribuye la lectura entre historias de menor extensión que permiten conocer diferentes mundos y sistemas de magia.",
+      "texto": "El camino de los reyes (El Archivo de las Tormentas 1) comparte con Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados) el universo fantástico de Brandon Sanderson. La diferencia es estructural: el título del primero lo identifica como el n.º 1 de El Archivo de las Tormentas, mientras que Arcanum Ilimitado reúne nueve relatos y novelas cortas distribuidos por seis mundos.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788413149615",
-        "isbn-9788466657662",
-        "isbn-9788419260123"
+        "isbn-9788466657662"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fcbe7cd7fd844bf7",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

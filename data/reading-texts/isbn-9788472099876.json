@@ -1,46 +1,42 @@
 {
   "id": "isbn-9788472099876",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la teoría monetaria, el funcionamiento del dinero y los fundamentos económicos de los mercados. Su planteamiento teórico y el análisis del dinero fiduciario lo alejan de quienes buscan una guía práctica de finanzas personales o una introducción divulgativa breve.",
+      "texto": "Ludwig von Mises ataca el inflacionismo y el aumento de la cantidad de dinero asociado a los bancos centrales y al dinero fiduciario. Es su primera obra de importancia, publicada en alemán en 1912 como Die Theorie des Geldes und der Umlaufsmittel, antes de sus trabajos sobre el cálculo económico sin precios de mercado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La obra estudia el valor de cambio del dinero y cuestiona las políticas económicas basadas en aumentar su cantidad para afrontar conflictos. Ludwig von Mises relaciona la teoría monetaria con el cálculo económico y examina el papel de los precios de mercado frente a la planificación centralizada.",
-      "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Die Theorie des Geldes und der Umlaufsmittel es el título alemán original de 1912 que cita la edición. El análisis se centra en el valor objetivo de cambio de la moneda y en el dinero fiduciario.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 544 páginas de contenido económico y teórico en un volumen físico de consulta. Corresponde a la tercera edición rústica de Clásicos de la libertad, publicada por Unión Editorial en castellano.",
+      "texto": "544 páginas en tapa blanda de Unión Editorial componen La teoría del dinero y del crédito (3.ª ed. Rústica) (Clásicos de la libertad), de Ludwig von Mises. Esta edición en castellano, fechada el 2026-11-24, no consta en Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "titulo",
         "editorial",
-        "idioma"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El socialismo: Análisis económico y sociológico (9.ª edición rústica) (Clásicos de la libertad), de Ludwig von Mises, comparte autor y orientación hacia el análisis de los sistemas económicos. Mientras La teoría del dinero y del crédito examina el valor de cambio de la moneda y el dinero fiduciario, El socialismo aborda el análisis económico y sociológico de ese sistema.",
+      "texto": "El socialismo: Análisis económico y sociológico (9.ª edición rústica) (Clásicos de la libertad), también de Ludwig von Mises, comparte colección con este volumen. Aquí el objeto es el dinero y el crédito, no el análisis del socialismo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788472099869"
@@ -49,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11ad3e0efd989470",
-  "origen": "chatgpt-web"
+  "fuente_hash": "20e9656bf1be6e84",
+  "origen": "meta-web"
 }

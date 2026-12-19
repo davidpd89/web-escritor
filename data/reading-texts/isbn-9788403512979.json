@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina en casa y quiere centrarse en galletas, como propone Objetivo: Galleta perfecta (Gastronomía). Está incluido en cocina y tiempo libre, con 136 páginas de recetas. No encaja con quien busca novela o dieta médica.",
+      "texto": "Objetivo: Galleta perfecta (Gastronomía), de Alma Obregón, se centra en la elaboración de galletas dentro del ámbito de la cocina y la repostería. Su enfoque temático está delimitado por ese producto concreto, frente a los libros de la misma autora dedicados a otras preparaciones dulces.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 136 páginas en un volumen compacto para tener a mano en la cocina. El cartoné aguanta bien el uso en encimera y queda bien como regalo. No hay tapa blanda, Kindle o audiolibro en los formatos disponibles.",
+      "texto": "Aguilar Ocio editó Objetivo: Galleta perfecta (Gastronomía) en tapa dura, con 136 páginas en castellano. La publicación está fechada el 26 de marzo de 2014 y la encuadernación rígida corresponde al formato recogido para este volumen de Alma Obregón.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Galletas con Alma (Obregón) (Prácticos), de Alma Obregón, ambos tratan galletas de la misma autora, pero Objetivo: Galleta perfecta (Gastronomía) se presenta dentro de gastronomía. Comparado con Cupcake Revolution: Las recetas más guays y fáciles del mundo mundial (No ficción ilustrados), de Alma Obregón, cambia el foco de cupcakes a galleta y mantiene la repostería accesible.",
+      "texto": "Objetivo: Cheesecake perfecto (Cocina casera) comparte con Objetivo: Galleta perfecta (Gastronomía) la especialización en un dulce concreto y la autoría de Alma Obregón, pero cambia las galletas por el cheesecake. Cupcake Revolution: Las recetas más guays y fáciles del mundo mundial (No ficción ilustrados) también se ocupa de repostería, aunque centra sus recetas en cupcakes en lugar de galletas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420418681",
-        "isbn-9788408318781"
+        "isbn-9788416449200",
+        "isbn-9788420418681"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f62f5747ac542573",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

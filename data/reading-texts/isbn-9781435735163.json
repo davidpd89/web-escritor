@@ -1,40 +1,46 @@
 {
   "id": "isbn-9781435735163",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de religión y espiritualidad seguidores de Marilya PC que buscan el Libro I de Emilios De El Morya. No encaja con quien espera novela de aventuras o historia académica.",
+      "texto": "Emilios De El Morya - Libro I se presenta como una obra de religión y espiritualidad firmada por Marilya PC. El título lo identifica como el libro I y existe otro volumen denominado Emilios De El Morya - Libro II. Esta identificación permite distinguir ambos títulos dentro del catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 212 páginas en edición de Lulu.com. La tapa blanda sirve para anotar y guardar en estantería; en Kindle se lleva entero en el móvil.",
+      "texto": "Los formatos de Emilios De El Morya - Libro I son tapa blanda y Kindle. La edición impresa de Lulu.com tiene 212 páginas en castellano y lleva fecha de publicación 2008-07-01. Kindle constituye la alternativa digital del mismo título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Emilios De El Morya - Libro II, de Marilya PC, y con El Código Bob Marley, de Marilya PC. El primero continúa la misma serie del mismo autor; el segundo mantiene la autoría de Marilya PC pero cambia de materia dentro de religión y espiritualidad.",
+      "texto": "Emilios De El Morya - Libro II es la comparación más directa para Emilios De El Morya - Libro I: ambos pertenecen a los títulos Emilios De El Morya y están firmados por Marilya PC. La distinción explícita es la numeración de sus títulos, Libro I y Libro II, dentro de una temática catalogada como religión y espiritualidad.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781435735132",
         "isbn-9781435735156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c1880a7adb876b8",
-  "origen": "meta-web"
+  "fuente_hash": "2b1c9314f6bc8a13",
+  "origen": "copilot-web"
 }

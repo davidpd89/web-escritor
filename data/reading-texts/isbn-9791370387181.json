@@ -1,42 +1,51 @@
 {
   "id": "isbn-9791370387181",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las relaciones entre religión, poder y política desde una obra de autoría colectiva. Se aleja de los intereses de quien busca exclusivamente una lectura de devoción personal o una narración de entretenimiento.",
+      "texto": "Miguel Ayuso encabeza una lista amplia de autores en ¡Viva Cristo Rey! (Plural -Colombia-), junto a Rodrigo Ruiz Velasco Barba y Óscar Méndez Oceguera. Tirant Humanidades lo incluye en poder y política y religión y espiritualidad. Son 504 páginas de volumen colectivo.",
       "evidencias": [
-        "categorias",
         "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La obra propone una lectura temática en torno al poder político y la religión, con una referencia cristiana explícita en el título. Su autoría colectiva y sus 504 páginas ofrecen un marco de lectura diferente al de una reflexión breve firmada por un único autor.",
-      "evidencias": [
         "titulo",
-        "categorias",
-        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 504 páginas permite trabajar con el contenido mediante anotaciones, subrayados y marcadores. Por su extensión y autoría colectiva, admite una lectura repartida en varias sesiones de estudio o reflexión.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Plural -Colombia- enmarca un volumen colectivo de 504 páginas firmado por Miguel Ayuso, Fernán Altuve-Febres, Jaime del Arenal Fenochio y otros autores. Poder y política y religión y espiritualidad son las materias editoriales indicadas. Tirant Humanidades fecha la salida el 2026-11-19.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "504 páginas en tapa blanda componen la presentación de Tirant Humanidades, fechada el 2026-11-19. ¡Viva Cristo Rey! (Plural -Colombia-) se ofrece en castellano en ese formato impreso. Su tamaño corresponde a la autoría colectiva encabezada por Miguel Ayuso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "idioma",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la dimensión política de la religión con FE ARMADA, LA: Católicos y violencia política en el siglo XX (Estudios). El libro de Lucia Ceci delimita su materia mediante un periodo histórico y el fenómeno de la violencia política, mientras que esta obra reúne a distintos autores bajo una temática religiosa y política más amplia.",
+      "texto": "FE armada, la: Católicos y violencia política en el siglo XX (Estudios) une católicos y violencia política en su título. ¡Viva Cristo Rey! (Plural -Colombia-) reúne en cambio a Miguel Ayuso y otros autores en un volumen colectivo de Tirant Humanidades.",
       "evidencias": [
-        "categorias",
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788419892768"
@@ -45,6 +54,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f24968343e92ed7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "05f28f2bde07b5f3",
+  "origen": "meta-web"
 }

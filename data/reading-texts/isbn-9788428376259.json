@@ -1,31 +1,35 @@
 {
   "id": "isbn-9788428376259",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de informática y lectores interesados en ampliar sus conocimientos sobre el internet de las cosas. Su orientación técnica encaja menos con quienes buscan una lectura de entretenimiento o una obra ajena al estudio de la tecnología.",
+      "texto": "El internet de las cosas (IoT) es el asunto central de El mundo conectado: explorando el internet de las cosas (IoT) (Informática), de José Manuel Ortega Candel. Se orienta a lectores adultos interesados en esta rama de la informática y en el estudio de los sistemas conectados. Su planteamiento temático queda delimitado por el IoT.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 308 páginas dedicadas al ámbito del internet de las cosas. El soporte impreso permite marcar apartados, incorporar anotaciones y consultar el contenido durante sesiones de estudio sin depender de un dispositivo electrónico.",
+      "texto": "Ediciones Paraninfo publica El mundo conectado: explorando el internet de las cosas (IoT) (Informática) en tapa blanda. Son 308 páginas en castellano, correspondientes al ISBN 9788428376259. La publicación editorial está fechada el 22 de septiembre de 2026.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fundamentos de ciberseguridad en inteligencia artificial comparte autor y orientación tecnológica con este manual. José Manuel Ortega Candel aborda en aquella obra la protección de los sistemas de inteligencia artificial, mientras que aquí centra la atención en el internet de las cosas.",
+      "texto": "Fundamentos de ciberseguridad en inteligencia artificial y El mundo conectado: explorando el internet de las cosas (IoT) (Informática) comparten una orientación hacia el estudio de tecnologías informáticas. José Manuel Ortega Candel firma ambos títulos, pero sus materias son diferentes: el primero examina la seguridad de sistemas basados en inteligencia artificial, mientras que el segundo se centra en el internet de las cosas (IoT).",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d13bf52b854a028",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6daa1ce80ca37668",
+  "origen": "copilot-web"
 }

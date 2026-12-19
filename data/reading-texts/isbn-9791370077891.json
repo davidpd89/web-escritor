@@ -1,45 +1,43 @@
 {
   "id": "isbn-9791370077891",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la Colección Leyendas de la Moda y quiere un volumen monográfico sobre Missoni en castellano. No encaja con quien busque una novela o un manual técnico, porque Missoni | Colección Leyendas de la Moda | Libro LVIII es un título de arte y diseño de 128 páginas.",
+      "texto": "Missoni da nombre al Libro LVIII de Colección Leyendas de la Moda, una entrega centrada en esa firma dentro de la serie de RBA Coleccionables España. Está en castellano y se clasifica en arte y diseño y ensayo según la editorial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 128 páginas, dentro de la edición de RBA Coleccionables en tapa dura. Ese acabado protege mejor las páginas y funciona como libro de consulta visual y de colección.",
+      "texto": "128 páginas en tapa dura componen Missoni | Colección Leyendas de la Moda | Libro LVIII, editado por RBA Coleccionables en castellano. Es el único formato registrado para esta entrega firmada por RBA Coleccionables España.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y autoría con Alberta Ferretti | Colección Leyendas de la Moda | Libro LXII y con Donna Karan | Colección Leyendas de la Moda | Libro LX, todos de RBA Coleccionables España en tapa dura. Difiere en la firma retratada: Missoni | Colección Leyendas de la Moda | Libro LVIII se centra en Missoni, mientras los otros recorren trayectorias de elegancia delicada y de moda americana práctica.",
+      "texto": "Off-White | Colección Leyendas de la Moda | Libro LVI comparte colección y formato de volumen dedicado a una firma. Missoni | Colección Leyendas de la Moda | Libro LVIII se distingue por centrarse en Missoni frente a Off-White.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370079321",
-        "isbn-9791370077914"
+        "isbn-9791370486761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b41e050d9967559",
+  "fuente_hash": "b8664e1e4ca47294",
   "origen": "meta-web"
 }

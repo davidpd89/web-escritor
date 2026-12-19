@@ -1,54 +1,64 @@
 {
   "id": "isbn-9786316772053",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la espiritualidad, la oración y el pensamiento religioso de Abu Hamid Muhammad Al-Gazzali. Su enfoque temático se aleja de las lecturas de ficción y de los ensayos centrados exclusivamente en cuestiones ajenas a la religión.",
+      "texto": "Las invocaciones y las súplicas delimitan el contenido que encontrará quien busque profundizar en estas expresiones de la práctica religiosa. Abu Hamid Muhammad Al-Gazzali las sitúa en el libro n.º 9 del Ihya ulum ad-din, según identifica el propio título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Yerrahi presenta en castellano el libro 9 del Ihya ulum ad-din. Publicada en 2026, reúne el texto dedicado a las invocaciones y las súplicas en un volumen de 176 páginas.",
+      "texto": "Editorial Yerrahi publicó esta traducción castellana de Las invocaciones y las súplicas (traducción): Libro 9 del Ihya ulum ad-din el 1 de enero de 2026. El ISBN 9786316772053 identifica esta publicación de Abu Hamid Muhammad Al-Gazzali y permite distinguirla de otras ediciones.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Invocar y suplicar son las dos prácticas religiosas que articulan el tema de este libro. El título las reúne dentro del Ihya ulum ad-din de Abu Hamid Muhammad Al-Gazzali, y su clasificación editorial lo sitúa en el campo de la religión y la espiritualidad.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y transportar sus 176 páginas sin recurrir a un dispositivo electrónico. El formato físico también facilita marcar pasajes y añadir anotaciones durante la lectura de carácter espiritual.",
+      "texto": "Las invocaciones y las súplicas (traducción): Libro 9 del Ihya ulum ad-din tiene 176 páginas y se presenta en tapa blanda. Editorial Yerrahi publica el texto en castellano con esta encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El amor, el anhelo, la intimidad y la complacencia (traducción): Libro 36 del Ihya ulum ad-din comparte autor y obra de procedencia, pero aborda otros aspectos de la espiritualidad. El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din centra su atención en las emociones mencionadas en su título, frente al interés por la oración de este volumen.",
+      "texto": "La Unicidad divina y la confianza en Dios (traducción): Libro 35 del Ihya `ulum ad-din comparte con este volumen la autoría de Abu Hamid Muhammad Al-Gazzali y el marco religioso de la obra. El libro n.º 9 identifica las invocaciones y las súplicas como materia central; el n.º 35 se ocupa de la Unicidad divina y la confianza en Dios.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786316772145",
-        "isbn-9786316772060"
+        "isbn-9786316772169"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcfc75b738be9c91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4dc1ecfee18fee17",
+  "origen": "copilot-web"
 }

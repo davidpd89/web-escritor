@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Palabras: levanta la solapa, de Varios autores, en infantil y juvenil. Con formato levanta la solapa y edición en tapa dura, encaja con primeros lectores; no con quien busque un ensayo extenso.",
+      "texto": "Palabras: levanta la solapa convierte el aprendizaje de palabras en un gesto de levantar solapas. Yoyo lo edita en tapa dura con 20 páginas, dentro de infantil. Quien busca un primer libro manipulativo tiene aquí vocabulario, no un cuento con argumento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 20 páginas. En tapa dura de Yoyo resiste manipulación y levantar solapas repetidas veces.",
+      "texto": "Tapa dura y 20 páginas definen Palabras: levanta la solapa en Yoyo. La fecha editorial es 2016-10-11 y el mecanismo de solapa forma parte del propio título. No existe versión en tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Busca y encuentra: Monstruos, de Varios autores, White Star, ambos son libros interactivos infantiles de Varios autores. Palabras: levanta la solapa trabaja vocabulario con solapas y 20 páginas, el otro propone búsqueda visual en escenas.",
+      "texto": "Formas y colores: levanta la solapa comparte editorial de solapas y gesto manipulativo, pero enseña formas y colores. Palabras: levanta la solapa cambia ese contenido visual por palabras. La elección entre ambos depende del primer aprendizaje buscado, vocabulario frente a formas y colores.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410333963"
+        "isbn-9788408151463"
       ]
     }
   ],

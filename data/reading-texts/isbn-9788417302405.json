@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos atraídos por el comer y el beber que anuncia el título, y por una pieza firmada por Varios autores. Con solo 3 páginas, la decisión es si se busca un texto brevísimo sobre ese tema, no aprender a cocinar. Quien espere recetas, una guía de cocina o un ensayo desarrollado encontrará una extensión insuficiente.",
+      "texto": "Beber y comer, ligados a pensar bien, amar bien y dormir bien, dan título a esta propuesta de Varios autores. Su planteamiento se dirige a lectores adultos interesados en esa relación, recogida por Los Libros del Lince.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y consta de 3 páginas, así que en la práctica es un impreso muy breve, fácil de guardar entre otros papeles o de regalar como detalle. No funciona como libro de consulta para tener en la cocina ni como volumen para releer por capítulos. Su valor de uso está en leerlo de una vez y conservarlo como pieza corta.",
+      "texto": "3 páginas constan para A los que aman BEBER Y COMER: porque no se puede pensar bien, amar bien, ni dormir bien, s en tapa blanda. No aparece Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Dulces caseros (Gastronomía y cocina) por el interés por la comida. Se diferencia de Festival de tapas (Gastronomía y cocina) porque este título une beber y comer en una pieza de solo 3 páginas.",
+      "texto": "Dulces caseros (Gastronomía y cocina) se centra en dulces, frente al planteamiento amplio sobre beber y comer de este título. Festival de tapas (Gastronomía y cocina) acota su tema a las tapas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370310547",
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e610e7080cd696ab",
+  "fuente_hash": "f6cb7bbb7f12f7fc",
   "origen": "meta-web"
 }

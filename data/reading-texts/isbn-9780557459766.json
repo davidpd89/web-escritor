@@ -1,41 +1,48 @@
 {
   "id": "isbn-9780557459766",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un manual de formación sobre aerodinámica para pilotos y quiere un texto centrado en la materia, sin ficción. No encaja con quien espera una novela o una introducción general a la aviación fuera del enfoque de Aerodinámica para Pilotos.",
+      "texto": "La aerodinámica aplicada a pilotos es la materia de Aerodinámica para Pilotos, de Osvaldo Verdugo Casanova. Su clasificación como manual de formación y su enfoque explícito hacia pilotos lo sitúan en el ámbito del aprendizaje técnico aeronáutico. El volumen desarrolla esta materia en 156 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 156 páginas que hacen que Aerodinámica para Pilotos sea manejable para subrayar y llevar al aula o al aeródromo. Ese formato facilita tenerlo a mano durante el estudio sin depender de dispositivos.",
+      "texto": "Lulu Press publicó Aerodinámica para Pilotos en tapa blanda de 156 páginas, con fecha de publicación 2010-05-05. La edición en castellano de Osvaldo Verdugo Casanova lleva el ISBN 9780557459766. El volumen impreso reúne la materia técnica anunciada en el título dentro de esa extensión.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el carácter de manual, pero cambia la materia fiscal por la aerodinámica. Respecto a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, ambos son de formación, aunque uno aborda gestión y transformación digital y el otro el vuelo de Osvaldo Verdugo Casanova.",
+      "texto": "Aerodinámica para Pilotos y La actividad pericial del ingeniero: Manual práctico para España comparten una orientación hacia conocimientos técnicos vinculados a una actividad profesional. Osvaldo Verdugo Casanova centra su título en la aerodinámica para pilotos; Antonio Armero Martínez, en la actividad pericial del ingeniero en España. La diferencia está en la disciplina y en el ámbito profesional al que se dirige cada obra.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9791399307603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5309ab3a1385b7d",
-  "origen": "meta-web"
+  "fuente_hash": "c54a9b8c717c28f2",
+  "origen": "copilot-web"
 }

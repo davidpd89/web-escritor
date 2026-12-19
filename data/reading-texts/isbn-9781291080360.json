@@ -1,42 +1,46 @@
 {
   "id": "isbn-9781291080360",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita la segunda parte sobre accesos dentro de la línea de enfermería de Victor Manuel Ayala Milla. No encaja con lectores que busquen manuales extensos de otras especialidades, porque son 34 páginas centradas en accesos.",
+      "texto": "Conocimientos basicos en accesos parte II continúa el trabajo de Victor Manuel Ayala Milla sobre accesos. La parte I añade vasculares al título, detalle que desaparece en esta segunda entrega.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 34 páginas en castellano, un cuaderno breve para consulta rápida y para llevar en bolsillo. En el catálogo solo consta esa presentación, sin alternativa en tapa dura o digital para este título.",
+      "texto": "Conocimientos basicos en accesos parte II, de Victor Manuel Ayala Milla, viene en tapa blanda de Lulu.com con ISBN 9781291080360. Suma 34 páginas en castellano y se publicó el 17 de septiembre de 2012. Ese ISBN lo distingue de la parte I, dedicada a accesos vasculares.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su complemento natural es Conocimientos basicos en accesos vasculares parte I y Antropologia y cuidados enfermeros en hemodialisis, ambos de Victor Manuel Ayala Milla. Los tres comparten autor y enfoque de cuidados, pero este título es la parte II dedicada a accesos.",
+      "texto": "Conocimientos basicos en accesos vasculares parte I es la entrega anterior de Victor Manuel Ayala Milla y añade vasculares al título. Compendio de enfermeria nefrologica tomo I comparte autor, pero cambia accesos por enfermería nefrológica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781291083309"
+        "isbn-9781291080292",
+        "isbn-9781291062717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0aee5fdbd215ab4b",
+  "fuente_hash": "e449e652290bf26c",
   "origen": "meta-web"
 }

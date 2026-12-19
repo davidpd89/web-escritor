@@ -1,42 +1,43 @@
 {
   "id": "isbn-9788410989757",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Dior y en libros de arte y diseño firmados por Varios autores. Con 192 páginas, no es una novela ni una lectura infantil, sino una obra de divulgación sobre una casa de moda.",
+      "texto": "XXI distingue a Dior XXI (Divulgación) dentro de los títulos de RBA Libros sobre Dior. Varios autores firman un volumen que la editorial incluye en ensayo, historia y arte y diseño.",
       "evidencias": [
         "titulo",
+        "editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, adecuada para conservar y regalar un libro de 192 páginas de arte y diseño. Al no constar Kindle, la lectura queda ligada al ejemplar físico y a consultarlo en casa o sobre una mesa.",
+      "texto": "192 páginas en tapa dura forman la edición de RBA Libros. Es el único formato disponible para Dior XXI (Divulgación).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Chanel (Divulgación), de Varios autores, porque ambos títulos llevan la misma indicación entre paréntesis y se centran en una casa de moda. Frente a Banksy: I want to be what you saw in me (MISCELANEAS), también de Varios autores, aquí el foco es Dior y no un artista urbano.",
+      "texto": "Dior (Divulgación) comparte Dior y Varios autores con Dior XXI (Divulgación), pero carece del XXI que distingue este título. Gucci (Divulgación) mantiene Divulgación y traslada el centro a Gucci, frente al Dior XXI de este volumen.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789509509504",
-        "isbn-9788410989672"
+        "isbn-9788410989689",
+        "isbn-9788410989696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a84631144ff73c3",
+  "fuente_hash": "89cfb7f1e3730843",
   "origen": "meta-web"
 }

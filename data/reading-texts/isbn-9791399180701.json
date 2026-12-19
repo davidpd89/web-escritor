@@ -4,21 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica con componente de misterio, en una obra de Antonio de Rosa de 356 páginas. No encaja con quien busque un ensayo histórico documentado ni con quien prefiera una lectura infantil o juvenil breve.",
+      "texto": "El anillo de Boabdil, de Antonio de Rosa, combina la novela histórica con el misterio. Sus 356 páginas encajan con lectores que buscan una narración de ficción vinculada al pasado y con elementos de intriga. Por su planteamiento, no es una lectura orientada a quien prefiere estudios históricos documentales o novelas contemporáneas alejadas del misterio.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El anillo de Boabdil, de Antonio de Rosa, está disponible en tapa blanda en la edición de Editorial Fanes, con 356 páginas. Es la opción a valorar si se quiere leer esta novela histórica con misterio en trayectos o en la cama, porque la cubierta flexible se adapta mejor a sostener el libro con una mano que una tapa dura. A cambio, quien lo compre para regalar o para conservarlo con otros títulos históricos debe contar con una presentación menos rígida y más expuesta a dobleces en las esquinas.",
+      "texto": "Editorial Fanes publica El anillo de Boabdil en tapa blanda y castellano. Sus 356 páginas forman una novela de extensión media que puede leerse por sesiones y transportarse en formato físico. La encuadernación flexible facilita llevar el libro durante desplazamientos sin recurrir a un dispositivo electrónico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
         "categorias"
       ]
@@ -27,5 +28,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "688108bc7c19bd3d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

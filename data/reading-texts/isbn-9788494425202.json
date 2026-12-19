@@ -4,24 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Diarios: 1 (Eidos) de Ralph Waldo Emerson interesados en biografías y memorias y filosofía a partir de textos personales. No encaja con quien busca ficción o un manual práctico, porque son diarios encuadrados en ensayo.",
+      "texto": "Diarios: 1 (Eidos), de Ralph Waldo Emerson, se orienta a lectores adultos interesados en la escritura personal y la filosofía. Sus 280 páginas permiten abordar una lectura reflexiva de extensión media. No responde a quien busca una novela de ficción con una trama convencional ni a un público infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 280 páginas, en edición Tapa blanda · Ápeiron Ediciones de Ápeiron Ediciones del 2026-08-02. Diarios: 1 (Eidos), de Ralph Waldo Emerson, figura en biografías y memorias, filosofía y ensayo, y la tapa blanda facilita subrayar y transportar el volumen para lectura por entradas. Es un formato práctico para un diario que se lee de forma fragmentada.",
+      "texto": "Diarios: 1 (Eidos) se publica en tapa blanda, con 280 páginas en castellano. La edición de Ápeiron Ediciones ofrece un volumen físico que permite marcar pasajes, consultar fragmentos y retomar la lectura en distintas sesiones. Por su extensión, admite tanto una lectura continuada como una consulta pausada de sus páginas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "titulo",
-        "autores",
         "categorias"
       ]
     }
@@ -29,5 +29,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5bf892dee934137",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

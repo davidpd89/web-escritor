@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en la narrativa contemporánea y habituados a novelas de extensión media. Sus 288 páginas se ajustan menos a quienes buscan primeras lecturas infantiles o prefieren textos breves que puedan terminar en una sola sesión.",
+      "texto": "Encaja con lectores juveniles de narrativa contemporánea que aceptan una novela de 288 páginas de Alfonso Mateo-Sagasta. Circo de gallos: 227 se sitúa también como novela juvenil, no como lectura infantil. Quien busque un libro breve para primeros lectores encontrará aquí una extensión mayor.",
       "evidencias": [
         "categorias",
         "numero_paginas",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 288 páginas en castellano. Su encuadernación flexible y su extensión intermedia facilitan alternar la lectura en casa con los desplazamientos cotidianos, especialmente para quienes acostumbran a llevar una novela en la mochila.",
+      "texto": "Reino de Cordelia lo publica en tapa blanda, con 288 páginas en castellano. Es un formato manejable para leer en papel a diario, llevar en la mochila y avanzar por capítulos. La cubierta flexible reduce peso frente a una rígida en un volumen de este grosor.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación por autoría es El olor de las especias (Tezontle), de Alfonso Mateo-Sagasta, útil para quien ya conoce su escritura. Se diferencia porque Circo de gallos: 227 se sitúa en narrativa juvenil y contemporánea. Quien elija entre ambos debe decidir si busca lectura juvenil o la otra propuesta del mismo autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788437508603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08c90775ac4fe18b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3a8f97107d5a1fbe",
+  "origen": "meta-web"
 }

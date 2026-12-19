@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una historia romántica de Elsie Silver y siguen series numeradas, pues el título lo identifica como el n.º 1 de Rose Hill. No encaja con quien busque una lectura breve o fuera del romance, porque sus 456 páginas se dedican a ese género.",
+      "texto": "Elsie Silver abre Rose Hill con una novela romántica de 456 páginas, ya que el título lo identifica como el n.º 1. Quien busque romance breve o una historia cerrada sin continuidad de serie encontrará aquí una extensión mayor.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 456 páginas resultan manejables para leer en casa o llevar en el bolso. En Kindle se lleva entero en el móvil y permite retomar la lectura sin cargar con el volumen.",
+      "texto": "Elsie Silver abre Rose Hill con 456 páginas de romance: en Kindle se avanza en el móvil sin cargar un volumen grueso y se retoma en ratos cortos. La tapa blanda de Contraluz conviene si se quiere guardar el ejemplar junto a continuaciones de la serie y leerlo en papel en casa.",
       "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprender a ganar (Phoebe), de Elsie Silver, comparte autora con Wild Love: Amor salvaje: Rose Hill 1 (Contraluz) y el mismo terreno romántico. Powerless: Sin control: La saga Chestnut Springs: Libro 3 (Novela romántica), de Elsie Silver, también es de Elsie Silver, pero pertenece a otra serie y el título lo identifica como el n.º 3.",
+      "texto": "Powerless: Sin control: La saga Chestnut Springs: Libro 3 (Novela romántica), también de Elsie Silver, comparte autoría y romance. Wild Love: Amor salvaje: Rose Hill 1 se diferencia por pertenecer a Rose Hill y por el lugar que el título le da en esa serie.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387787837",
         "isbn-9791387739317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72c287f7ce3a3d27",
+  "fuente_hash": "e28b17887273f9c9",
   "origen": "meta-web"
 }

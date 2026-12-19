@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en cine y quiere entender la producción cinematográfica, la metodología del cineasta y la inteligencia artificial en el cine español. No encaja con quien busque una historia de ficción o una guía de iniciación ligera.",
+      "texto": "Se dirige a estudiantes y profesionales interesados en los oficios del cine español, la producción cinematográfica y la metodología de trabajo del cineasta. Su enfoque profesional, que también aborda la inteligencia artificial aplicada al cine, responde a intereses distintos de quienes buscan ficción literaria o lecturas de entretenimiento.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar sus 216 páginas durante el estudio o el trabajo. Permite subrayar y volver atrás con facilidad entre los apartados de producción y metodología.",
+      "texto": "La edición en tapa blanda reúne 216 páginas en castellano dedicadas al trabajo cinematográfico. El soporte físico permite subrayar conceptos de producción, señalar contenidos sobre metodología profesional y consultar cuestiones relacionadas con la inteligencia artificial durante sesiones de estudio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine español en línea (1982-2024): 236, también de Alfonso López Yepes, comparte el interés por el ámbito cinematográfico español. Mientras aquel título delimita su enfoque al cine en línea durante un periodo concreto, esta obra centra la atención en los oficios cinematográficos, los procedimientos de producción y la aplicación de la inteligencia artificial al sector.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412969863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "666511ea8552e0ad",
-  "origen": "meta-web"
+  "fuente_hash": "c52ad70c9208c6b7",
+  "origen": "chatgpt-web"
 }

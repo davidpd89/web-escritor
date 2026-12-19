@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan humor en una novela de 286 páginas de Luis Eduardo Reyes. No encaja con quien busca chistes breves para niños, porque El Gran Simpático tiene extensión de novela.",
+      "texto": "El Gran Simpático, de Luis Eduardo Reyes, se encuentra en la sección de humor del catálogo. Sus 286 páginas y su clasificación editorial como narrativa contemporánea lo sitúan entre las obras narrativas con una orientación humorística.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 286 páginas de Luis Eduardo Reyes se prestan, se dejan en la mesilla y se retoman sin batería. En Kindle, el humor se lleva en el móvil para ratos muertos y viajes, sin sumar peso a la mochila. Papel para compartir en casa; pantalla para leer a trozos fuera.",
+      "texto": "El Gran Simpático cuenta con una edición en tapa blanda de 286 páginas y también figura en formato Kindle. La edición impresa de Lulu.com está fechada el 27 de junio de 2010 y se publica en castellano; ambos formatos corresponden al título de Luis Eduardo Reyes.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "autores",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 4 dormitorios con piscina porque ambos se presentan como narrativa con tono ligero en el catálogo afín. Se diferencia de 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados) porque ese anuncia chistes infantiles y este es una novela de 286 páginas.",
+      "texto": "El aguardiente bendito de Algot y Anna Stina, de Jonas Jonasson, aparece entre los títulos relacionados con El Gran Simpático. Ambos se agrupan en el entorno del humor del catálogo, aunque el libro de Luis Eduardo Reyes está clasificado editorialmente como narrativa contemporánea y cuenta con 286 páginas en su edición impresa.",
       "evidencias": [
-        "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412958409",
-        "isbn-9788419085665"
+        "isbn-9791387640958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f195ad2016a4ae82",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

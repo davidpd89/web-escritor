@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor en un libro largo, de 304 páginas, y con el salto temporal que anuncia Cien años después (2.092 Humortopía 1), de Juan Pedro Cuéllar Aza. Es para quien quiere una lectura continuada y no solo ocurrencias sueltas. No encaja con quien quiere chistes breves para ratos muy cortos o un libro infantil de humor gráfico.",
+      "texto": "El humor es el eje de Cien años después (2.092 Humortopía 1), de Juan Pedro Cuéllar Aza, una obra situada editorialmente entre el humor y el ocio. La referencia a Humortopía 1 aparece en el propio título, aunque no establece por sí sola la existencia de una continuación. Sus 304 páginas permiten distinguirla de los libros de chistes breves.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en edición de Lulu.com, con 304 páginas. Al ser más extenso, conviene para lectura continuada en casa, en vacaciones o en trayectos largos, más que para llevarlo siempre encima. La tapa blanda lo hace más manejable que un tomo rígido de igual extensión.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Cómo domesticar a un humano, de BABAS, dentro de una oferta de humor. Cien años después (2.092 Humortopía 1), de Juan Pedro Cuéllar Aza, se distingue por su planteamiento temporal y por su mayor extensión.",
+      "modulo": "que_formato_elegir",
+      "texto": "Las 304 páginas de Cien años después (2.092 Humortopía 1) se presentan en tapa blanda bajo el sello Lulu.com. El volumen de Juan Pedro Cuéllar Aza está publicado en castellano y corresponde a la edición identificada con el ISBN 9781326210083.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cien años después (2.092 Humortopía 1) comparte el terreno humorístico con 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua y Àlex López. La diferencia visible está en el planteamiento: el segundo anuncia chistes futbolísticos infantiles, mientras que el primero presenta Humortopía 1 como parte de su título y tiene 304 páginas. También puede contrastarse con Diez maneras de hacerse millonario a corto plazo, de Eugenio Maggio Gonzalez, cuyo título sitúa el humor alrededor del enriquecimiento.",
+      "evidencias": [
+        "titulo",
+        "categorias",
         "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426425553"
+        "isbn-9788419085665",
+        "isbn-9781291291599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a96049599a0df9e3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

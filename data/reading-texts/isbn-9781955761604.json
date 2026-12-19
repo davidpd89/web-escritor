@@ -1,42 +1,44 @@
 {
   "id": "isbn-9781955761604",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "William Jones ofrece una guía de estudio para las Obras de Wesley, pensada para quien quiere trabajar esas doctrinas con orden; no encaja con quien busca un devocional breve o una novela. Sus 182 páginas permiten avanzar por sesiones sin un volumen muy extenso.",
+      "texto": "William Jones prepara \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley en 182 páginas. Quien estudia las Obras de Wesley con una guía tiene el uso declarado en el subtítulo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible y facilita anotar junto a las 182 páginas durante el estudio en grupo o en solitario; no consta edición digital entre los formatos disponibles. William Jones se lee así en papel, con el libro abierto sobre la mesa.",
+      "texto": "The Wesley Heritage Foundation, Inc edita \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, solo en tapa blanda. Son 182 páginas en castellano de guía de estudio, sin Kindle, tapa dura ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, comparte el interés religioso, pero mira hacia la Iglesia y no funciona como guía de estudio de Wesley; 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion se orienta a la evangelizacion. William Jones se distingue por acompañar unas obras concretas.",
+      "texto": "Las Obras de Juan Wesley - Tomo XIV: 14, de Juan Wesley, es la obra estudiada, frente a la guía de William Jones para trabajarlas. Marcas de un Movimiento, de Winfield Bevins, plantea otro enfoque sin presentarse como guía de estudio de Wesley.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798988975045",
-        "isbn-9788413686349"
+        "isbn-9781955761581",
+        "isbn-9781955761437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "184965a8b5397e0e",
+  "fuente_hash": "fc4f9874dba31784",
   "origen": "meta-web"
 }

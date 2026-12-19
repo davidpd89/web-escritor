@@ -4,19 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que prefieren una novela corta, de 154 páginas. La estupidez real: 7 (Premio de Novela Corta Pedro Carbonell Castillero), de Carlos Mateos López, se lee en pocas sesiones. Quien busque una saga larga o un ensayo extenso encontrará otra extensión y otro género.",
+      "texto": "Quienes buscan ciencia ficción breve de Carlos Mateos López encuentran en La estupidez real: 7 (Premio de Novela Corta Pedro Carbonell Castillero) una lectura contenida de 154 páginas. No encaja con quien prefiera una novela extensa o un desarrollo centrado en la acción continua.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para sus 154 páginas y fácil de llevar en una mochila o bolso. Al no haber Kindle entre los formatos disponibles, la lectura queda ligada al ejemplar en papel. Para prestar o regalar, esa única edición simplifica la elección.",
+      "texto": "Solo se ofrece en tapa blanda dentro de Libros del Futuro, una opción ligera para llevar de un lado a otro. Con 154 páginas, resulta manejable en mochilas o trayectos diarios sin requerir lector electrónico.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     }
@@ -24,5 +25,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "b9e0b1d656d9b5c0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

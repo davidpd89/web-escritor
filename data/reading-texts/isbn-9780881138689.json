@@ -1,42 +1,53 @@
 {
   "id": "isbn-9780881138689",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en ventas o gestiona un negocio y quiere entender la psicología que hay detrás de vender más. No encaja con quien busca ficción o un manual técnico ajeno a Economía y empresa.",
+      "texto": "Vender más y con mayor rapidez es el asunto que anuncia el título de Brian Tracy en Harperenfoque. Sus 240 páginas en castellano se dirigen al trabajo comercial dentro de economía, no a una guía general de creencias personales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Psychology of Selling pone el foco en la psicología aplicada a vender, según su propio título en inglés y castellano. La edición de Harperenfoque lo clasifica en economía y lo presenta como un texto de Brian Tracy sobre aumentar ventas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 240 páginas de Psychology of Selling: Increase Your Sales Faster and Easier Than You Ever Thought Possible: C¿¿mo Vender M¿¿s, M¿¿s F¿¿cil Y R¿¿pidamente de Lo Que Alguna Vez Pensaste Que Fuese Posible se llevan en la mochila y se subrayan sin miedo. Es una edición manejable para consulta rápida en el trabajo.",
+      "texto": "Harperenfoque publica esta obra solo en tapa blanda, con 240 páginas. Es la edición en castellano de Brian Tracy fechada el 18 de octubre de 2005.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Domina el arte de los negocios comparte autor, Brian Tracy, y enfoque práctico de negocios, pero se centra en habilidades directivas generales, no solo en vender. El arte de ganar/ Victory! también es de Brian Tracy y gira en torno a ganar, mientras que Psychology of Selling se centra en la venta directa.",
+      "texto": "Emprende tu propio negocio: Antes de renunciar a tu empleo, aprende todo lo que puedas del mejor (Best Seller | No Ficción) comparte autor y terreno empresarial, pero su título apunta a crear un negocio. Psychology of Selling se concentra, en cambio, en vender más rápido y con mayor facilidad.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466390514",
-        "isbn-9786073874410",
-        "isbn-9791387513276"
+        "isbn-9788466372855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "021721ef6a9f13ec",
+  "fuente_hash": "f364595da8a7e6ae",
   "origen": "meta-web"
 }

@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic interesados en un santo en la época de los mosqueteros. Sus 80 páginas lo hacen breve; quien busque una biografía extensa en prosa encontrará un volumen gráfico corto.",
+      "texto": "Vincent, un santo en la época de los mosqueteros, es el centro de Vincent. Un santo En La Época De Los mosqueteros (SIN COLECCION). Dufaux y Jamar lo cuentan en cómic de 80 páginas, entre biografía e historia.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, de Norma Editorial. Con 80 páginas, la cubierta rígida protege mejor el volumen al guardarlo junto a otros cómics.",
+      "texto": "Norma Editorial edita Vincent. Un santo En La Época De Los mosqueteros (SIN COLECCION) en tapa dura. Son 80 páginas en castellano, sin otra opción registrada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte a Dufaux con Djinn. Integral 2, también en formato gráfico. Frente a Ikkyu Núm. 01: 1, presentado como biografía histórica, este se centra en un santo en la época de los mosqueteros.",
+      "texto": "Graphic Novel - Eric Liddell: Carrera a la Eternidad, de Cristian Blasco, Rich Dalt, comparte la novela gráfica centrada en una figura nombrada, Eric Liddell frente a Vincent. Djinn. Integral 2, de Dufaux, Miralles, comparte Dufaux y cambia el santo de los mosqueteros por Djinn.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467944365",
-        "isbn-9791370520427"
+        "isbn-9781648361494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22262139da492109",
+  "fuente_hash": "3727eced35257bbe",
   "origen": "meta-web"
 }

@@ -1,41 +1,42 @@
 {
   "id": "isbn-9791387925864",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ley de enjuiciamiento criminal 15ª edc.: Código Básico, de Lefebvre-El Derecho, es para lectores adultos que necesitan consultar derecho procesal penal en un código básico. No encaja como lectura general ni como novela: son 536 páginas de consulta jurídica.",
+      "texto": "Enjuiciamiento criminal en Código Básico, 15ª edc., define el uso de esta ley de Lefebvre-El Derecho. Es para consulta del procedimiento criminal, según indica su propio título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, más ligera que una edición rígida para llevarla a clase, despacho o juzgado. Sus 536 páginas siguen exigiendo espacio en la bolsa y un apoyo firme al consultar.",
+      "texto": "536 páginas en tapa blanda forman Ley de enjuiciamiento criminal 15ª edc.: Código Básico, en castellano. Esa encuadernación es la única disponible en la edición de Lefebvre-El Derecho publicada el 2026-09-03.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de Código Penal Comentado 13ª edición: Colección Tribunal Supremo, de Lefebvre-El Derecho, porque este título se centra en enjuiciamiento criminal y aquel anuncia un código penal comentado. Código Civil Comentado 13ª EDICIÓN: Colección Tribunal Supremo, de Lefebvre-El Derecho, cambia el ámbito al civil.",
+      "texto": "Ley organica del poder judicial 14ª EDC.: Código Básico comparte la colección Código Básico, pero regula el poder judicial. Aquí la ley es la de enjuiciamiento criminal, en 15ª edc.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388366000",
-        "isbn-9791387925437"
+        "isbn-9791387925888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d38cc055e6c5e41",
+  "fuente_hash": "30bbb52a9d261f06",
   "origen": "meta-web"
 }

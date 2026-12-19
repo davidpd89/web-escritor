@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores infantiles que disfruten del humor y el cómic de Francisco Ibáñez en formato amplio. Quien busque una lectura breve o un texto ajeno al ocio y la historieta encontrará menos afinidad en las 240 páginas de Mundiales del Humor (Súper Humor Mortadelo 69).",
+      "texto": "Francisco Ibáñez y el humor en cómic definen Mundiales del Humor (Súper Humor Mortadelo 69) para público infantil y juvenil. Quien busque novela de texto o una historia única y larga encontrará en cambio un volumen de historietas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mundiales del Humor (Súper Humor Mortadelo 69) está disponible únicamente en tapa dura. Sus 240 páginas ganan solidez en encuadernación rígida para uso repetido, sin edición en Kindle ni audiolibro.",
+      "texto": "240 páginas en tapa dura de Bruguera aguantan relecturas y se guardan como tomo de colección. La lectura es en papel, sin opción digital en la ficha, así que el tamaño cuenta para llevarlo fuera.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte universo cómico y autoría de Francisco Ibáñez con Mortadeluxe. Se distingue de 7 Rebolling street (Súper Humor Mortadelo 48) por el número de recopilación dentro de Súper Humor y por su enfoque temático.",
+      "texto": "Mortadeluxe, de Francisco Ibáñez, también gira en torno a Mortadelo y Filemón, en ese caso sin perderse una fiesta de Navidad. Mundiales del Humor (Súper Humor Mortadelo 69) se distingue por su lugar en Súper Humor Mortadelo y sus 240 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788402432063",
-        "isbn-9788402431790"
+        "isbn-9788402432063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b975bd0ea86fe129",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

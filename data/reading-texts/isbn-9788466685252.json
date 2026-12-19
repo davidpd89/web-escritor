@@ -4,18 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica interesados en Madrid a través de los siglos. Antonio Gómez Rufo lo plantea en 968 páginas, así que no encaja con quien busca una lectura breve o una historia de un solo periodo.",
+      "texto": "Adecuado para lectores de novela histórica dispuestos a sostener una obra de 968 páginas. Quien prefiera lecturas breves o tramas ajenas al pasado madrileño requerirá otro tipo de título.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 968 páginas forman un volumen grueso para leer en casa. En Kindle ese mismo recorrido se transporta sin peso y en Audiolibro se puede seguir mientras se hace otra cosa.",
+      "texto": "Ofrece Tapa blanda, Kindle y Audiolibro para Madrid (edición actualizada): Relato de una gran ciudad a través de los siglos (Histórica). Con 968 páginas, Kindle evita el peso en desplazamientos, Audiolibro permite la escucha y Tapa blanda conserva la presencia en estantería.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
@@ -24,5 +24,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b20405d82984f96",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

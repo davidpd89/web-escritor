@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apunta a lectores que buscan publicaciones académicas de la Universidad de Granada. No encaja con quienes prefieren ficción o guías prácticas, ya que es un volumen de varios autores sin temario específico de certificación.",
+      "texto": "Revista imago critica 11 responde a la búsqueda de una publicación de carácter crítico y ensayístico, más que a la de un temario de estudio. Está firmada por Varios autores y editada en castellano por Editorial Universidad de Granada. Su presentación como revista la diferencia de los manuales organizados expresamente para preparar pruebas o adquirir competencias profesionales.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "sinopsis_editorial"
+        "idioma",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la autoría colectiva con títulos como «#Sistema fiscal español II_2026: Impuesto sobre Sociedades» y «Administrativo/a seguridad social 2027 temario especifico 1». A diferencia de estos, que abordan normativa fiscal y laboral, este volumen se publica bajo el sello universitario de Granada.",
+      "texto": "Administrativo/a temario 1 acceso libre comparte con Revista imago critica 11 la autoría colectiva y su presencia entre las publicaciones formativas del catálogo. La diferencia está en la finalidad que anuncian sus títulos: uno se presenta como temario de acceso libre y el otro como revista crítica. Quien busque materiales organizados para estudiar encontrará una orientación distinta en el temario.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440845",
-        "isbn-9791370623111"
+        "isbn-9791370623234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f560dcb3c72cabe5",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "copilot-web"
 }

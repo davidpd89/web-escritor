@@ -1,44 +1,40 @@
 {
   "id": "isbn-9791387936457",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anatomía del oso: Lecciones de Wall Street para entender las grandes caídas de la bolsa y cómo sacarles partido se dirige a lectores interesados en los mercados financieros y las decisiones de inversión. Su enfoque requiere interés por la historia económica, las cotizaciones y el análisis de los mercados bajistas, más que por la ficción.",
+      "texto": "Los inversores interesados en reconocer cambios de tendencia bursátil encontrarán un estudio histórico de los mercados bajistas estadounidenses. Su atención a las cotizaciones, las noticias financieras y los indicadores de recuperación responde menos a quienes buscan una introducción general a la economía doméstica.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El análisis recorre cuatro episodios de fuertes descensos bursátiles y estudia qué circunstancias acompañaron los cambios posteriores. Russell Napier utiliza documentación periodística de distintas épocas para examinar las señales económicas que pueden ayudar a interpretar el final de una caída.",
+      "modulo": "esta_edicion",
+      "texto": "Tenos publica el volumen de Russell Napier en castellano, con 472 páginas y encuadernación flexible. Incluye un prólogo de Merryn Somerset Webb, periodista especializada en información financiera, y lleva fecha de publicación del 20 de enero de 2027.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El reconocimiento de los cambios de ciclo bursátil centra la investigación de Russell Napier. Mediante el examen de la prensa financiera estadounidense, el autor compara distintos periodos de fuertes pérdidas en bolsa. Su método relaciona las expectativas de los inversores con el comportamiento de las acciones y la evolución económica para comprender por qué resulta difícil detectar una recuperación incipiente.",
+      "evidencias": [
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "El volumen de Tenos tiene 472 páginas, está escrito en castellano y se presenta con encuadernación en tapa blanda. Cuenta además con una introducción firmada por Merryn Somerset Webb, vinculada a Bloomberg y MoneyWeek.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 472 páginas del análisis de Russell Napier en un volumen físico. Es el formato de esta edición de Tenos, que incluye el estudio de cuatro mínimos históricos de la bolsa estadounidense.",
+      "texto": "Un volumen de 472 páginas en tapa blanda permite estudiar los episodios bursátiles por separado y volver sobre ellos durante consultas posteriores. El soporte físico facilita subrayar las conclusiones y marcar los pasajes dedicados a los distintos mercados bajistas.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -46,20 +42,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte el ámbito económico, pero aborda la fiscalidad española en lugar de las caídas de los mercados bursátiles. Anatomía del oso se centra en la evolución histórica de la bolsa estadounidense y en las señales que permiten interpretar sus cambios.",
+      "texto": "El crack de 1929: La burbuja, el pánico y las lecciones que todo inversor y trader debería conocer. comparte con el libro de Russell Napier el estudio histórico de las crisis bursátiles, aunque se concentra en un episodio concreto. Buffett: La construcción de un capitalista (IMPULSA) aborda la inversión desde la trayectoria de Warren Buffett, frente al análisis comparativo de varios mercados bajistas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869"
+        "isbn-9788411005630",
+        "isbn-9791399268638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd4c920c1edc8428",
+  "fuente_hash": "01a3e550763fb5b0",
   "origen": "chatgpt-web"
 }

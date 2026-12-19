@@ -1,39 +1,45 @@
 {
   "id": "isbn-9788419797513",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El camino de la corresponsabilidad se dirige a lectores interesados en la responsabilidad compartida desde una perspectiva religiosa y espiritual. Su orientación temática se aparta de las preferencias de quienes buscan ficción de entretenimiento.",
+      "texto": "Reflexionar sobre la corresponsabilidad como camino es lo que plantea el título de Varios autores. Edice Ed. lo incluye en Religión y espiritualidad. Su publicación editorial es 2026-10-01.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 172 páginas en tapa blanda, el libro ofrece una extensión manejable para repartir la lectura en sesiones cortas. La cubierta flexible también facilita su transporte y consulta en encuentros de lectura.",
+      "texto": "172 páginas en tapa blanda forman El camino de la corresponsabilidad en Edice Ed. Su publicación editorial es 2026-10-01 y el idioma indicado es es. No hay otro formato disponible.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El camino de la corresponsabilidad comparte el ámbito religioso y la autoría colectiva con Corintios XIII - num.199 (julio-septiembre 2026). Mientras el primero sitúa la responsabilidad compartida en el centro de su título, el segundo es una entrega de una revista vinculada a unas jornadas de teología de la caridad.",
+      "texto": "Los santos compañeros de camino en la vida cotidiana comparte camino, pero lo une a los santos y la vida cotidiana frente a la corresponsabilidad. Al paso de leon xiv centra su título en leon xiv.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788484407874"
+        "isbn-9788419797520",
+        "isbn-9788419797506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "608c7621d9f48e22",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cfa6cc850e20346f",
+  "origen": "meta-web"
 }

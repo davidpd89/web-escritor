@@ -4,46 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una biografía organizada en 50 episodios, como indica el título de Andrew Paxman. No encaja con quien prefiera una lectura breve, porque esta edición suma 504 páginas.",
+      "texto": "Andrew Paxman organiza esta biografía en 50 episodios centrada en la trayectoria política de Andrés Manuel. Quienes siguen la actualidad pública y los perfiles biográficos de largo aliento disponen aquí de un recorrido segmentado por piezas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El enfoque es biográfico y episódico: el título presenta la vida de Andrés Manuel repartida en 50 episodios. Esa estructura permite avanzar por partes sin leer las 504 páginas de una sola vez.",
+      "texto": "Cincuenta episodios estructuran el retrato público de Andrés Manuel. El enfoque combina el registro biográfico con la lectura política, sin recurrir a un relato lineal continuo.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja mejor un volumen de 504 páginas para consultar y subrayar en papel. En Kindle se transporta entero en el móvil, y en audiolibro se escucha mientras se hace otra actividad.",
+      "texto": "Penguin Random House Grupo Editorial edita este título de 504 páginas en tapa blanda, además de ofrecerlo en Kindle y Audiolibro. El formato en audio permite escuchar los 50 episodios, frente a las 504 páginas impresas o la versión digital.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, porque ambos títulos se presentan como biografías. Se diferencia de Antes de irme, de Miguel Ángel Revilla, en que Andrew Paxman firma esta obra sobre Andrés Manuel y la ordena en 50 episodios.",
+      "texto": "Entre la pluma y la política / Between the Pen and Politics enlaza literatura y poder, mientras Andrés Manuel. Una biografía en 50 episodios / Andrés Manuel: A Biography in 50 Episodes se apoya en una estructura episódica de cincuenta entregas. Frente a Che Guevara y la revolución latinoamericana, el acercamiento aquí es biográfico-episódico en torno a un dirigente concreto.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430628537",
-        "isbn-9788467085044"
+        "isbn-9786073877015",
+        "isbn-9781920888855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9fe23c4c21ea2dd5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

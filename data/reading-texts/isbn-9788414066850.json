@@ -4,18 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores infantiles que prefieren cómic y humor en una lectura corta. Gato Pachorro: ¡Superpachorro!: 4 (Edelvives - Cómic), de Ronan Badel, tiene 46 páginas y el título lo identifica como el n.º 4. Quien busque una novela larga en prosa no encontrará aquí ese formato.",
+      "texto": "Pensado para lectores infantiles que buscan humor visual en formato cómic, con 46 páginas de extensión. Quien prefiera prosa extensa o tramas para adultos encontrará aquí una propuesta breve y centrada en el chiste.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, adecuada para manejar un cómic de 46 páginas en casa o llevarlo en la mochila. Su extensión breve hace que el peso no sea un problema. No figura edición en tapa dura ni en Kindle entre los formatos disponibles.",
+      "texto": "Tapa blanda es el único formato disponible para Gato Pachorro: ¡Superpachorro!: 4 (Edelvives - Cómic), de Ronan Badel. Sus 46 páginas lo hacen manejable para llevar en mochila y consultar sin peso extra.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas"
       ]
@@ -24,5 +25,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "8afe8bbfdd1d067f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

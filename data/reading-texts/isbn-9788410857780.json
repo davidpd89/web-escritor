@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita consultar la normativa tributaria en un volumen de Aranzadi en castellano. Quien busque un manual que explique los tributos desde cero encontrará un código, no una exposición didáctica de la materia.",
+      "texto": "Creado para consultas fiscales y normativas, su volumen de 1728 páginas atiende a quienes trabajan con tributación y derecho. Descarta a quien busque una lectura introductoria o recreativa.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 1728 páginas forman un volumen de consulta para tener en el despacho o en la mesa de estudio. Al ser el único formato disponible, la lectura cómoda pasa por consultarlo por materias en lugar de leerlo de principio a fin.",
+      "texto": "Ofrecido solo en tapa blanda por Aranzadi, reúne 1728 páginas pensadas para consulta de despacho más que para transporte diario. Sin opciones Kindle ni audiolibro, no permite búsquedas digitales nativas ni escucha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Código Civil(LeyItBe), de Aranzadi LA LEY, comparte la condición de código de consulta de Aranzadi LA LEY, aunque recoge otra rama del ordenamiento. Código Tributario se centra en la normativa tributaria, por lo que sirve como volumen de referencia específico de esa materia.",
+      "texto": "Comparte firma y función de consulta con Código Penal(LeyItBe), de Aranzadi LA LEY, pero se concentra en materia tributaria. Respecto a Cooperativas: régimen jurídico, laboral, contable y fiscal, de Aranzadi LA LEY, no se ciñe a una forma societaria concreta.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410857612"
+        "isbn-9788410857636",
+        "isbn-9788499549392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32958a09957dc324",
-  "origen": "meta-web"
+  "fuente_hash": "96f7dc9a4929cec2",
+  "origen": "gemini-web"
 }

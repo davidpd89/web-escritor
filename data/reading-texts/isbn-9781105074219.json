@@ -1,45 +1,45 @@
 {
   "id": "isbn-9781105074219",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien ya trabaja con Caminos de Ifá. Osa y Omolúos, de Ernesto Valdés Jane, y busca material de religión y espiritualidad sobre ese odun. No encaja con quien quiere novela, ensayo laico o contenido ajeno a Ifá.",
+      "texto": "Osa es el término que separa Caminos de Ifá. Osa y Omolúos de las demás entregas de Ernesto Valdés Jane con la misma fórmula. Quien busca ese nombre concreto, y no Irete, Iroso, Iwori, Obara u Odi, tiene aquí el volumen de Osa. Su extensión de 364 páginas también lo distingue al elegir entre esos títulos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caminos de Ifá. Osa y Omolúos, de Ernesto Valdés Jane, se ofrece únicamente en tapa blanda, con 364 páginas publicadas por Lulu.com el 18 de enero de 2012. El volumen en castellano pide lectura por bloques y admite marcadores y notas al margen.",
+      "texto": "364 páginas reúne Caminos de Ifá. Osa y Omolúos en la tapa blanda de Lulu.com, publicada el 2012-01-18. Esa edición en castellano lleva el ISBN 9781105074219. Es el único formato disponible para este título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autor y serie con Caminos de Ifá. Irete y Omolúos, de Ernesto Valdés Jane. Respecto a ese volumen y a Caminos de Ifá. Ika y Omolúos, cambia el odun a Osa y mantiene el bloque de Omolúos.",
+      "texto": "Frente a Caminos de Ifá. Iroso y Omolúos, este volumen cambia Iroso por Osa en el título. Ambos llevan la firma de Ernesto Valdés Jane y mantienen Caminos de Ifá como arranque común.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9781105074226",
-        "isbn-9781105074257"
+        "isbn-9781105074165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d76fef0d605e38cd",
+  "fuente_hash": "c97d20acf9ae252d",
   "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788411063159",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales interesados en aprender los criterios de clasificación diagnóstica mediante el estudio de casos. Su orientación formativa responde a necesidades académicas y profesionales, distintas de las de quienes buscan libros de autoayuda o divulgación psicológica general.",
+      "texto": "Los estudiantes y profesionales interesados en el diagnóstico psicológico mediante casos prácticos constituyen el público de este manual. Su planteamiento formativo responde al aprendizaje de criterios diagnósticos, no a la búsqueda de consejos de autoayuda o bienestar emocional cotidiano.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,29 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 568 páginas en castellano. La encuadernación rígida protege un volumen de considerable extensión durante las consultas repetidas, el estudio de casos y el trabajo de escritorio.",
+      "texto": "Con 568 páginas y encuadernación en tapa dura, el manual ofrece un soporte físico apropiado para revisar los estudios de casos en sucesivas sesiones de aprendizaje. La cubierta rígida protege el volumen durante las consultas habituales en un entorno académico o profesional.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprender dsm-5-tr a través de estudios de casos comparte con Diagnostico psicologico basado en la cie-11 el interés por la clasificación diagnóstica. La diferencia reside en el sistema de referencia empleado y en el planteamiento explícito del aprendizaje mediante casos del primero. Ambos volúmenes están firmados por Varios autores.",
+      "texto": "Diagnostico psicologico basado en la cie-11 comparte el interés por la clasificación diagnóstica, aunque trabaja con un sistema diferente del empleado en Aprender dsm-5-tr a través de estudios de casos. Libro anual de psicoanalisis 2026 pertenece también al ámbito psicológico, pero centra su temática en el psicoanálisis.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788411065801"
+        "isbn-9788411065801",
+        "isbn-9791399156171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e96170d33c0fa4d8",
+  "fuente_hash": "3a8f4c8950b57d52",
   "origen": "chatgpt-web"
 }

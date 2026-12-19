@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca un cuaderno de Ocio y aficiones sobre cubismo encuentra en Cuaderno cubismo, de Varios autores, 144 páginas en tapa blanda. No encaja para quien quiere ficción o ensayo histórico, porque está incluido en tiempo libre.",
+      "texto": "Elegir un cuaderno por el cubismo distingue Cuaderno cubismo, firmado por Varios autores. Boncahier lo incluye en Ocio y tiempo libre y Ocio y aficiones, con publicación editorial 2026-10-01. Tiene 144 páginas en tapa blanda e idioma es. Su ISBN es 9788417350994.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuaderno cubismo solo existe en Tapa blanda, con 144 páginas editadas por Boncahier. Al ser tapa blanda, se abre con comodidad para trabajar en mesa y se transporta sin peso extra.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "categorias",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Si lo pones al lado de Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, comparten autoría de Varios autores y perfil de ocio manual, pero Cuaderno cubismo se dedica al cubismo. Con Bloc de Crucigramas 20 comparte la condición de pasatiempo de 144 páginas en tapa blanda, aunque uno es artístico y otro es de crucigramas.",
+      "texto": "Cuaderno impresionismo también empieza por Cuaderno, pero su referencia es impresionismo y no cubismo, frente a las 144 páginas de este. Cuaderno arte abstracto cambia cubismo por arte abstracto. Cuaderno surrealismo se distingue por surrealismo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
+        "titulo",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788498748208",
-        "isbn-9789493361928"
+        "isbn-9788417350987",
+        "isbn-9791387947002",
+        "isbn-9788417350970"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Boncahier lo edita solo en tapa blanda, con 144 páginas. Cuaderno cubismo aparece en castellano en esa edición.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "idioma"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "b930805cff91b9bf",
   "origen": "meta-web"

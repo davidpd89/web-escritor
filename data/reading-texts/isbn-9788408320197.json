@@ -4,48 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance contemporáneo en castellano con trama centrada en relaciones adultas. Quien no quiera narrativa romántica actual puede no encontrar aquí misterio o fantasía.",
+      "texto": "Cuando despierten las flores: Edición limitada a precio especial (Colección Especial) pertenece a la narrativa romántica de Andrea Longarela. El despertar de las flores constituye la imagen que identifica esta obra. Su título utiliza esa referencia floral dentro de una propuesta de romance contemporáneo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Libro de bolsillo · Booket en castellano, con 416 páginas. Es la versión en tapa blanda de Cuando despierten las flores: Edición limitada a precio especial (Colección Especial) de Andrea Longarela dentro de la Colección Especial.",
+      "texto": "Cuando despierten las flores: Edición limitada a precio especial (Colección Especial) identifica esta publicación como una edición limitada de la Colección Especial. Booket la presenta en castellano como libro de bolsillo, con fecha editorial de 2026-05-06. Esta versión de Andrea Longarela reúne 416 páginas.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
         "titulo",
         "autores",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 416 páginas resultan manejables para llevar en bolso y leer en trayectos. Al ser el único formato disponible, concentra la lectura en papel de bolsillo para lectura continuada.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a El faro de los amores dormidos (Novela), comparte autora Andrea Longarela y romance contemporáneo, con tono similar. Respecto a April, Adam y la trayectoria de los planetas (Ficción), mantiene la misma autoría pero cambia de historia dentro del mismo género romántico.",
+      "modulo": "que_formato_elegir",
+      "texto": "Kindle y audiolibro son las alternativas a la tapa blanda de Cuando despierten las flores: Edición limitada a precio especial (Colección Especial). La opción Kindle permite leer la obra electrónicamente y el audiolibro ofrece su contenido mediante audio. La tapa blanda corresponde a la presentación impresa de Booket.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juliette y las canciones perdidas: Edición limitada a precio especial (Colección Especial) comparte con Cuando despierten las flores: Edición limitada a precio especial (Colección Especial) la autoría de Andrea Longarela y su identificación como edición limitada. Juliette y las canciones perdidas introduce una referencia musical, mientras que Cuando despierten las flores utiliza una imagen floral. Ambos títulos pertenecen al ámbito romántico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408201298",
-        "isbn-9788408287599"
+        "isbn-9788408307969"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8a5e39bc50b86e3",
-  "origen": "meta-web"
+  "fuente_hash": "f75382abfd010ebe",
+  "origen": "copilot-web"
 }

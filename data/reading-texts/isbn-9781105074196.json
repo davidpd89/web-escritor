@@ -1,41 +1,43 @@
 {
   "id": "isbn-9781105074196",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Caminos de Ifá. Okana y Omolúos de Ernesto Valdés Jane en religión y espiritualidad de Ifá. Con 262 páginas, encaja menos con quien busca una ceremonia suelta de pocas páginas.",
+      "texto": "Okana es la palabra que distingue Caminos de Ifá. Okana y Omolúos, de Ernesto Valdés Jane. Quien colecciona estos títulos por su término central tiene aquí el correspondiente a Okana.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, sus 262 páginas de Lulu.com permiten lectura de estudio y subrayado. Al figurar solo ese formato en formatos disponibles, no hay versión digital ligera.",
+      "texto": "Okana se lee en una edición de 262 páginas en tapa blanda, publicada por Lulu.com el 2012-01-18. El ISBN 9781105074196 identifica esa versión en castellano de Caminos de Ifá. Okana y Omolúos. No consta tapa dura, Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Caminos de Ifá. Eyiogbe y Omolúos de Ernesto Valdés Jane y coincide en religión y espiritualidad. Frente a ese, Caminos de Ifá. Okana y Omolúos aborda el signo Okana.",
+      "texto": "Caminos de Ifá. Iwori y Omolúos se le parece en la fórmula completa del título y en la autoría de Ernesto Valdés Jane. Se separa por Iwori, mientras este volumen se centra en Okana.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781105074110"
+        "isbn-9781105074134"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a45d830f87205e5",
+  "fuente_hash": "d19a1405d35306cd",
   "origen": "meta-web"
 }

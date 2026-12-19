@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788410856790",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la vertiente legal de la ciberseguridad, ya sea por trabajo jurídico o por estudio. Con 238 páginas, no es una guía técnica de informática ni una lectura pensada para público infantil o juvenil.",
+      "texto": "Ciberseguridad jurídica centra el interés de Laura Grande Perez e Irene Gonzalez Pulido para juristas y lectores interesados en el marco legal de la red. No encaja con quien busca ficción, divulgación ligera o un manual introductorio generalista ajeno al Derecho.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para sus 238 páginas y para consultar apartados concretos sobre papel. Quien prefiera leer en pantalla tendrá que tener en cuenta que no figura edición en Kindle entre los formatos disponibles.",
+      "texto": "Únicamente en tapa blanda se edita Aspectos legales de la ciberseguridad (Estudios), con 238 páginas publicadas por Aranzadi. Es un volumen manejable para consulta en despacho o estudio, sin edición en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fodertics 14.0, de Federico Bueno de Mata, Irene Gonzalez Pulido comparte autoría parcial con Irene Gonzalez Pulido y el enfoque en la regulación tecnológica. A diferencia de ese volumen, Aspectos legales de la ciberseguridad (Estudios) se concentra en el ámbito de la ciberseguridad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370331566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a780b2219cab8f44",
-  "origen": "meta-web"
+  "fuente_hash": "1fc3403b638764dc",
+  "origen": "gemini-web"
 }

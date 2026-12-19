@@ -1,41 +1,45 @@
 {
   "id": "isbn-9781291275124",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan textos breves de religión y espiritualidad desde una posición crítica con el progresismo. Artículos morales no aptos para progres, de Adrián Costa Trillo, no encaja con quien espera devocionario neutro o manual pastoral.",
+      "texto": "Artículos morales no aptos para progres anuncia desde el título una posición contraria a los progres, con Adrián Costa Trillo como autor. El volumen suma 97 páginas y se incluye en religión y espiritualidad. Su forma de artículos permite leer piezas separadas sobre cuestiones morales.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 97 páginas, un volumen ligero de llevar y de anotar. Al ser edición de Lulu.com, la tapa blanda es la opción para lectura directa y consulta.",
+      "texto": "97 páginas en tapa blanda recogen los artículos de Adrián Costa Trillo en Lulu.com. Artículos morales no aptos para progres salió en castellano el 5 de enero de 2013. No aparece Kindle entre los formatos de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
         "editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer, coincide en religión y espiritualidad. Artículos morales no aptos para progres, de Adrián Costa Trillo, plantea artículos morales, mientras el otro se centra en evangelización.",
+      "texto": "ARTÍCULOS Y MENSAJES que inspiran y edifican, de Giovanni Belgrave, también se presenta como reunión de artículos. Adrián Costa Trillo marca la diferencia con el calificativo morales y con la advertencia no aptos para progres.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9798988975045"
+        "isbn-9781387335800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "557f6f75b4c325b8",
+  "fuente_hash": "5f80941290c8524d",
   "origen": "meta-web"
 }

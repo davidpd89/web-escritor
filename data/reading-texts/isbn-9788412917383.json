@@ -1,29 +1,30 @@
 {
   "id": "isbn-9788412917383",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Black Mirror, el miedo y la distopía que quieran leer sobre la serie en un libro de 246 páginas de Javier Campelo Bermejo y Jorge González del Pozo. No encaja con quien espere una novela, porque el título lo plantea como un estudio sobre la nueva ciencia ficción.",
+      "texto": "Encaja con quien quiere leer sobre Black Mirror desde el miedo, la distopía y la nueva ciencia ficción, en 246 páginas. No encaja con quien busque ficción distópica en lugar de un texto sobre ese tema.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, publicada por Underdog Ventures el 24 de agosto de 2026. Sus 246 páginas forman un volumen manejable para leer en casa o llevarlo en la mochila.",
+      "texto": "Black Mirror: Miedo y distopía. La nueva ciencia ficción, de Javier Campelo Bermejo, Jorge González del Pozo, está solo en tapa blanda de Underdog Ventures, con 246 páginas que se pueden llevar y marcar sin el peso de un ensayo extenso. El papel ayuda si se quiere comentar el libro con notas o prestarlo tras la lectura. Quien lea ensayos en Kindle o en el móvil no tiene edición digital entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "645ec3197ef0c1d2",
+  "fuente_hash": "2a5226b294dffe7c",
   "origen": "meta-web"
 }

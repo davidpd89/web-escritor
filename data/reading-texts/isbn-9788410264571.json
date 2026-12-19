@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y novela gráfica que ya conocen la firma de Jiraiya. No encaja con quien busca una novela solo en texto, porque Trío de ases (Jiraiya) se presenta como cómic y suma 212 páginas.",
+      "texto": "Trío de ases (Jiraiya) reúne 212 páginas de cómic y novela gráfica con humor, firmadas por Jiraiya. Quien busca solo texto narrativo o un álbum infantil breve se encontrará con un formato visual y una extensión mayor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la lectura de sus 212 páginas se hace en el ejemplar impreso de Ediciones la Cúpula. Al no constar Kindle entre los formatos disponibles, no hay opción digital registrada para leerlo en el móvil.",
+      "texto": "Dibujo y humor se consultan en papel en esta edición en tapa blanda de 212 páginas. Es el único formato disponible, así que la elección pasa por leerlo en casa o llevarlo como volumen ligero de viñetas.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Fuegos artificiales (Jiraiya), también de Jiraiya, por compartir autoría y presentación entre paréntesis. Trío de ases (Jiraiya) se distingue por su título y por sus 212 páginas en tapa blanda.",
+      "texto": "Fuegos artificiales (Jiraiya), también de Jiraiya, es la comparación más directa por autoría y por pertenecer al cómic. Trío de ases (Jiraiya) se distingue por sus 212 páginas y por el humor que marca su clasificación frente a ese otro título del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410264557"
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c5192a9232ec17d",
+  "fuente_hash": "6be98ce35291d634",
   "origen": "meta-web"
 }

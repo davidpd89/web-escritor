@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue el periodismo chileno y quiere una selección del año 2023 reunida por Ediciones Universidad Alberto Hurtado. No es para quien busque ficción o un manual práctico, porque es ensayo de 288 páginas.",
+      "texto": "El periodismo chileno es el eje de El mejor periodismo chileno 2023, una obra de Varios autores destinada a lectores adultos interesados en la no ficción y el análisis periodístico. Sus 288 páginas ofrecen una extensión intermedia para abordar esta materia. No encaja con quien busque una novela de ficción o una lectura centrada en personajes inventados.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 288 páginas, es adecuado para subrayar y para uso académico. Ese formato facilita llevarlo a clase o a hemeroteca sin el peso extra de tapa dura.",
+      "texto": "El mejor periodismo chileno 2023 cuenta con 288 páginas en tapa blanda, publicadas por Ediciones Universidad Alberto Hurtado. Esta presentación permite consultar el volumen en papel, señalar pasajes y regresar a ellos durante una lectura de estudio. La edición está en castellano y puede utilizarse como libro físico de consulta.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Cartografía social de Chile 2025, ambos son de Varios autores sobre Chile, pero uno es ensayo periodístico de 2023 y el otro es cartografía social. Frente a ANDALUCÍA: PUEBLO, CULTURA Y CONCIENCIA: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI, aquel se centra en Andalucía y este en Chile.",
+      "texto": "Cartografía social de Chile 2025 comparte con El mejor periodismo chileno 2023 el interés por Chile y la autoría de Varios autores. La diferencia principal está en el enfoque anunciado por sus títulos: uno se centra en el periodismo chileno y el otro en la cartografía social del país. Ambos pertenecen al ámbito de la no ficción, pero plantean puntos de entrada distintos para estudiar la realidad chilena.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370201562",
         "isbn-9789563575385"
       ]
     }
@@ -38,5 +40,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "c1653cd409d4ebce",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

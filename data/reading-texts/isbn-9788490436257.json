@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan romance, como anuncia el subtítulo de Brie Spangler. No encaja con quien busca una historia sin componente amoroso ni con quien prefiere una lectura muy breve, porque tiene 352 páginas.",
+      "texto": "Brie Spangler titula El corazón de la bestia: Amor sin prejuicios una novela juvenil de romance publicada por Montena. Sus 352 páginas desarrollan ese amor sin prejuicios anunciado en el subtítulo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda de Montena sirve para leer sus 352 páginas en papel, prestarlo después y conservarlo en la estantería como novela juvenil de romance. El Kindle sirve para seguir la historia en el móvil fuera de casa sin cargar un volumen de ese tamaño en la mochila. Si la lectura va a ser sobre todo en trayectos, pesa más la comodidad digital; si va a circular entre varias lectoras o lectores, pesa más el papel.",
-      "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con 31 días para enamorarte: Cada día, una carta, de Sophie Jomain, porque ambos títulos ponen el amor en el centro. Se diferencia de A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, en autoría y en el planteamiento que anuncia cada título.",
+      "modulo": "que_formato_elegir",
+      "texto": "El corazón de la bestia: Amor sin prejuicios, de Brie Spangler, consta en Montena desde el 16 de febrero de 2017 con 352 páginas en tapa blanda. También está en Kindle, mientras que no aparecen tapa dura ni audiolibro.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi primer amor (Love Army 1) (Wattpad), de Elsa M.R., comparte el amor como eje con El corazón de la bestia: Amor sin prejuicios. Seguimos siendo tú y yo (Love Army 2) (Wattpad) se diferencia porque el título lo identifica como el n.º 2 de Love Army.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408312604",
-        "isbn-9791387871673"
+        "isbn-9788417671471",
+        "isbn-9788417671761"
       ]
     }
   ],

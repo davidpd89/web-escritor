@@ -1,43 +1,40 @@
 {
   "id": "isbn-9791370623234",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara la oposición de Administrativo/a y busca el temario 1 acceso libre en castellano. No encaja con quien espera novela o ensayo divulgativo, porque se encuadra en Manuales y formación y lo firman Varios autores.",
+      "texto": "Administrativo/a temario 1 acceso libre se orienta por su propio título a preparar el acceso libre a Administrativo/a. Varios autores firman este temario 1, pensado como material de estudio y no como lectura general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 636 páginas de Editorial MAD permiten subrayar, llevar a clase y consultar como manual de trabajo. Al estar disponible solo en Tapa blanda, concentra toda la materia en un único soporte físico para estudio continuado.",
+      "texto": "Editorial MAD publica 636 páginas en tapa blanda y en castellano. No consta otro formato para Administrativo/a temario 1 acceso libre, así que la elección se reduce a esa edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) y con Administrativo/a seguridad social 2027 temario especifico 1, ambos de Varios autores, comparte autoría colectiva y estructura de temario. El primero aborda fiscalidad y el segundo Seguridad Social, mientras que Administrativo/a temario 1 acceso libre se centra en el temario 1 del acceso libre a Administrativo/a.",
+      "texto": "Temario auxiliar administrativo/a se acerca por el ámbito administrativo, aunque su título apunta a auxiliar y no a Administrativo/a de acceso libre. Administrativo/a seguridad social 2027 temario especifico 1 se diferencia porque acota el estudio a seguridad social.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791370623111"
+        "isbn-9791370623111",
+        "isbn-9791370623203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63500dbb29cb63ad",
+  "fuente_hash": "d690eddba5929cff",
   "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788433030948",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en economía y empresa y necesita un manual de referencia como Manual De Economía Civil: 0 (Biblioteca de Gestión), de Leonardo Becchetti, Luigino Bruni, Massimo Cermelli, Stefano Zamagni. Con 680 páginas, no encaja si buscas divulgación breve o lectura narrativa.",
+      "texto": "Manual De Economía Civil: 0 (Biblioteca de Gestión) está orientado al estudio de la economía civil desde una perspectiva formativa. Leonardo Becchetti, Luigino Bruni, Massimo Cermelli y Stefano Zamagni firman este manual de 680 páginas, integrado en Biblioteca de Gestión. Su extensión corresponde a un tratamiento amplio de la materia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,30 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Manual De Economía Civil: 0 (Biblioteca de Gestión) soporta mejor las 680 páginas para consulta y subrayado en mesa. Al estar disponible solo en ese formato, mantiene la lectura de estudio en papel sin versiones alternativas aquí.",
+      "texto": "Manual De Economía Civil: 0 (Biblioteca de Gestión) tiene 680 páginas en tapa blanda. Desclée de Brouwer publicó esta edición en castellano en enero de 2020. El volumen pertenece a Biblioteca de Gestión y está firmado por Leonardo Becchetti, Luigino Bruni, Massimo Cermelli y Stefano Zamagni.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), ambos tratan economía y empresa, pero este es obra de cuatro autores con enfoque de economía civil. Comparado con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, comparte biblioteca de gestión y uso formativo, pero aquel se centra en talento y transformación digital.",
+      "texto": "Diseño De Organizaciones: 0 (Biblioteca de Gestión) comparte con Manual De Economía Civil: 0 (Biblioteca de Gestión) su carácter formativo y su pertenencia a Biblioteca de Gestión. Marta Álvarez Alday y Macarena Cuenca Amigo centran su obra en el diseño organizativo, mientras que Leonardo Becchetti, Luigino Bruni, Massimo Cermelli y Stefano Zamagni abordan la economía civil.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9788433030931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0d821e2e40db90c",
-  "origen": "meta-web"
+  "fuente_hash": "61bf237a42ab236a",
+  "origen": "copilot-web"
 }

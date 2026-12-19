@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la saga sajona de Bernard Cornwell y buscan La canción de la espada (IV) con 448 páginas de aventuras. No encaja con quien busca poesía o ensayo, porque es novela histórica con batallas.",
+      "texto": "La canción de la espada (IV): 495 (Pocket Edhasa), de Bernard Cornwell, pertenece a la novela histórica de aventuras. El título lo identifica como el n.º IV, por lo que su posición resulta relevante para quienes siguen las novelas relacionadas con sajones, vikingos y normandos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La canción de la espada (IV): 495 (Pocket Edhasa) se ofrece en tapa blanda con 448 páginas, formato bolsillo para lectura corrida. Al figurar solo Tapa blanda, no hay versión Kindle ni audiolibro listada para este tomo.",
+      "texto": "Editora y Distribuidora Hispano Americana publica La canción de la espada (IV): 495 (Pocket Edhasa) en una edición de 448 páginas en tapa blanda. También figura en tapa dura y Kindle, mientras que el volumen impreso en castellano está fechado el 2014-05-30.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El trono vacante (VIII) - (Bolsillo): Sajones, vinkingos y normandos: 514 (Pocket Edhasa) continúa la misma saga de Bernard Cornwell con 514 páginas, más avanzado que La canción de la espada (IV). La batalla del grial (II): 2 (Narrativas Históricas) es también de Bernard Cornwell, pero de la serie del Grial, distinta ambientación.",
+      "texto": "Los Señores del Norte Sajones Vikingos y Normandos III comparte con La canción de la espada (IV): 495 (Pocket Edhasa) el marco de novela histórica asociado a sajones, vikingos y normandos en la obra de Bernard Cornwell. El título del primero lo identifica con el número III, mientras que La canción de la espada (IV): 495 (Pocket Edhasa) aparece identificada con el IV y destaca la espada como elemento de su título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788435021685",
-        "isbn-9788435065603"
+        "isbn-9788435019682"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebf540eb4a63fb62",
-  "origen": "meta-web"
+  "fuente_hash": "1aa55357ecfbe0e1",
+  "origen": "copilot-web"
 }

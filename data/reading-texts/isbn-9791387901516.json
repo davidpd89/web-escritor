@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que prefiere cuentos sueltos de Lilo & Stitch para leer uno cada vez, sin seguir una única trama. Son 7 cuentos en 144 páginas; quien busque una sola historia larga encontrará aquí un recopilatorio.",
+      "texto": "Siete cuentos protagonizados por Lilo y Stitch forman la propuesta de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney. La recopilación pertenece a la literatura infantil y reúne relatos vinculados con las aventuras de estos personajes. Su estructura de cuentos permite distinguirla de una narración presentada como una única historia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 144 páginas quedan en un volumen físico pensado para guardar y regalar. En Kindle se lleva el recopilatorio entero en el móvil o en el lector, con la ventaja de cambiar de cuento sin cargar el libro.",
+      "texto": "Los 144 páginas de 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos corresponden a una edición en tapa dura de Libros Disney. El título también está disponible en Kindle, por lo que existen una opción impresa y otra digital. La publicación en castellano está fechada el 1 de abril de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 5 cuentos de Stitch para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), también de Disney y centrado en Stitch. La diferencia es el uso: aquel se orienta a ir a la cama y este reúne 7 cuentos de Lilo & Stitch.",
+      "texto": "5 cuentos de Stitch para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney) comparte con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos el personaje de Stitch y el formato de recopilación. La diferencia es su finalidad declarada: el primero incorpora consejos sobre el sueño infantil, mientras que el segundo reúne siete cuentos de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3c3c1f546e746ba",
-  "origen": "meta-web"
+  "fuente_hash": "788658e7373edfa3",
+  "origen": "copilot-web"
 }

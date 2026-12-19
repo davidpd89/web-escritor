@@ -1,41 +1,32 @@
 {
   "id": "isbn-9791388136320",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del misterio y quiere una lectura larga ambientada en El Algarve con Gil Ribeiro. No encaja con quien busque un solo caso breve, porque el pack reúne 688 páginas de crímenes.",
+      "texto": "Gil Ribeiro reúne en Pack Crímenes en El Algarve un conjunto de 688 páginas pensado para seguidores del misterio y el thriller; no encaja con quien prefiere relatos breves aislados ni con tramas ajenas a la investigación. Maeva Ediciones publica esta reunión en castellano. Conviene a quien busca un bloque largo de lectura continuada.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que reúne las 688 páginas del pack en un único volumen. Esa extensión lo hace más cómodo para leer en casa que para llevarlo a todas partes.",
+      "texto": "La tapa blanda concentra 688 páginas en un único tomo de Maeva Ediciones, adecuado para vacaciones o maratones en casa. Su grosor hace que convenga cuidarlo al transportarlo. No hay opciones en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, comparte el thriller, pero este pack se organiza en torno a crímenes en El Algarve y no a un calendario de adviento. Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, se diferencia por su marco de misterio y por reunir varios crímenes en un solo pack.",
-      "evidencias": [
-        "titulo",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388058615",
-        "isbn-9788427055063"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92c46a6e58f065ad",
-  "origen": "meta-web"
+  "fuente_hash": "cd9f26399540921e",
+  "origen": "gemini-web"
 }

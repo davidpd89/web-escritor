@@ -1,19 +1,18 @@
 {
   "id": "isbn-9791399129328",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el cine de Coppola y quiere recorrer su trayectoria desde American Zoetrope hasta su etapa independiente. No encaja con quien busque una novela ni una biografía centrada solo en su vida privada.",
+      "texto": "Quienes siguen el recorrido de Coppola y la historia de American Zoetrope hallan un repaso centrado en sus vaivenes productivos. El texto sigue el salto desde proyectos independientes hasta encargos de estudio como El padrino, Apocalypse Now, Corazonada y Drácula.",
       "evidencias": [
         "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Coppola propone una lectura sobre cine y producción a partir de la carrera del director. Recorre American Zoetrope, El padrino, Apocalypse Now, Corazonada y Drácula, de Bram Stoker, con sus quiebras y recuperaciones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La tensión entre independencia creativa y supervivencia financiera vertebra el recorrido por la carrera de Coppola. Se detiene en su sociedad con George Lucas, la quiebra tras Corazonada y el retorno posterior al cine personal.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -21,28 +20,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 380 páginas se manejan bien para una lectura seguida y para consultar los distintos periodos de Coppola. Al ser el único formato disponible, es también la opción para regalar.",
+      "texto": "Del Cuco, Ediciones publica Coppola en tapa blanda con 380 páginas y fecha del 27 de noviembre de 2026. Es la única encuadernación listada en el catálogo para esta edición en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS), de Varios autores, comparte el retrato de un creador contemporáneo desde su obra. Coppola se centra en la trayectoria de un cineasta y en sus películas, mientras el otro libro gira en torno a un artista visual.",
+      "texto": "Chanel XXI (Divulgación), de Varios autores comparte la etiqueta de arte y diseño, pero adopta un formato visual de pasarela en lugar de un estudio de dirección cinematográfica. Con 100 fotografías que remueven la conciencia, de Varios autores, la distancia reside en la pieza fotográfica aislada frente al arco de una filmografía.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789509509504"
+        "isbn-9791388023989",
+        "isbn-9788410989726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aaca191810007947",
-  "origen": "meta-web"
+  "fuente_hash": "bd321bb1b01eb753",
+  "origen": "gemini-web"
 }

@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía de Ana Rossetti que buscan un libro breve. No encaja con quien busca narrativa, porque el título lo identifica como Punto umbrío (Poesía) y tiene 80 páginas.",
+      "texto": "Punto umbrío (Poesía), de Ana Rossetti, pertenece a la poesía en castellano. Su título toma como referencia un punto umbrío y la edición de Huerga y Fierro Editores presenta esta obra dentro del género poético, con una extensión de 80 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Punto umbrío (Poesía), de Ana Rossetti, solo consta en tapa blanda de Huerga y Fierro Editores, edición de 2018 con 80 páginas. Ese papel ligero sirve para llevarlo en el bolso, abrirlo por un poema suelto, subrayar y releer sin pantalla. Como no constan Kindle ni audiolibro, quien quiera leerlo en el móvil o escucharlo tendrá que conformarse con el ejemplar físico.",
+      "texto": "Punto umbrío (Poesía) tiene una edición de 80 páginas en tapa blanda, publicada por Huerga y Fierro Editores. El volumen de Ana Rossetti está escrito en castellano y tiene fecha editorial del 2018-06-01.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
+        "idioma",
         "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Señales Y Muestras: Prólogo de Manuel Rico (POESIA), también de Ana Rossetti y centrado en poesía. Se diferencia de El libro de las ciudades: 312 (Las Tres Edades), de la misma autora, porque aquel título no se presenta como poesía.",
+      "texto": "Señales Y Muestras: Prólogo de Manuel Rico (POESIA) comparte con Punto umbrío (Poesía) la escritura poética de Ana Rossetti. La primera identifica expresamente un prólogo de Manuel Rico, mientras que Punto umbrío (Poesía) se presenta como una obra poética centrada en el título que le da nombre. Almenara: Antología contemporánea de la poesía andaluza y marroquí: 2 (Colección Azul Poéticas) amplía el marco hacia una antología colectiva de dos tradiciones poéticas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788492799039",
-        "isbn-9788418708602"
+        "isbn-9788410073951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "950940095d38c64a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

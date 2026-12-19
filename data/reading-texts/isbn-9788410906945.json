@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788410906945",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere trabajar como Wedding Planner y busca orientarse sobre cómo conseguir el éxito en ese oficio. Quien busque un libro sobre vida familiar o sobre organización de su propia boda encontrará otro enfoque.",
+      "texto": "Está dirigido a personas interesadas en desarrollar una actividad profesional relacionada con la organización de bodas. Su enfoque formativo y empresarial responde a intereses laborales, frente a quienes buscan una novela romántica o una lectura de ficción ambientada en celebraciones nupciales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 196 páginas resultan manejables para consultar y subrayar durante el trabajo. En Kindle se lleva entero en el móvil para revisarlo entre citas y desplazamientos.",
+      "texto": "La tapa blanda reúne 196 páginas y permite incorporar anotaciones durante la formación profesional. La edición Kindle facilita la consulta desde dispositivos compatibles, especialmente cuando se alterna la lectura con otras actividades de trabajo.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación empresarial con Cómo crear y consolidar tu propia marca de joyería, de Jose Luis Fettolini, y Cómo crear y gestionar tu proyecto craft. Guía de negocios para makers y artesanos (GGDIY), de Mònica Rodríguez Limia. La diferencia reside en el sector profesional: Yessi Morel aborda la organización de bodas, frente a la joyería y los negocios artesanales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410650534",
+        "isbn-9788425229626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55a6e583faafbb5c",
-  "origen": "meta-web"
+  "fuente_hash": "1dec2f10fa58d807",
+  "origen": "chatgpt-web"
 }

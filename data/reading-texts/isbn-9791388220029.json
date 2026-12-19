@@ -1,20 +1,18 @@
 {
   "id": "isbn-9791388220029",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las criaturas fantásticas japonesas y en los lugares donde aparecen. No encaja con quien busque una novela de terror, porque Monstruos Yokai, de Philippe Charlier, se centra en los yōkai y en su presencia en Japón.",
+      "texto": "Japón y los yōkai sitúan el interés de Philippe Charlier en criaturas fantásticas ligadas al miedo. Bosque, pozo, habitación, templo, cementerio y guarida aparecen como lugares donde habitan.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Monstruos Yokai propone una lectura sobre unas criaturas fantásticas que habitan donde el miedo sorprende. El bosque, el fondo de un pozo, la penumbra de una habitación, la trastienda de un templo, el silencio de un cementerio y la guarida más profunda marcan su recorrido.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Monstruos Yokai recorre espacios de Japón asociados al miedo, desde el corazón del bosque hasta la trastienda de un templo. Philippe Charlier coloca allí a los yōkai como criaturas fantásticas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,21 +21,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 192 páginas ofrecen un volumen sólido para consultar y releer sobre los yōkai. Al ser el único formato disponible, la edición de Lunwerg Editores es la opción para regalarlo o tenerlo en la estantería.",
+      "texto": "Philippe Charlier aparece en Lunwerg Editores con Monstruos Yokai en tapa dura sin s/cub. (cartoné) y 192 páginas en castellano. Publicado el 2026-11-18, no tiene versión Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El museo del crimen, de Manuel López, este libro de Philippe Charlier comparte el interés por un recorrido temático y visual. Se diferencia porque su tema son las criaturas fantásticas japonesas, no un museo ligado a la violencia y la muerte.",
+      "texto": "El museo del crimen, de Manuel López, también une belleza, violencia y muerte en un recorrido temático. Monstruos Yokai se diferencia por centrarse en los yōkai de Japón y en lugares como un pozo, un templo o un cementerio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388279287"
@@ -46,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce8921b6672965c3",
+  "fuente_hash": "a580dcce4e2cc2ce",
   "origen": "meta-web"
 }

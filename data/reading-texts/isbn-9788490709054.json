@@ -1,49 +1,45 @@
 {
   "id": "isbn-9788490709054",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Richard Bach y busca un relato de viajes en libro de bolsillo de 304 páginas. No encaja con quien quiere una guía práctica con mapas y horarios, porque Viajes con Puff se encuadra en viajes y no ficción reflexiva.",
+      "texto": "Richard Bach titula Viajes con Puff un libro de no ficción situado en viajes, con Puff nombrado como eje del recorrido. Sus 304 páginas le dan una extensión de relato viajero desarrollado, no de guía práctica breve. La edición de Penguin Bolsillo es de 2019-06-06.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Viajes con Puff (Best Seller | No Ficción), de Richard Bach, está solo en Tapa blanda, en libro de bolsillo de 304 páginas de Penguin Bolsillo. El formato de bolsillo en castellano aligera el transporte y deja el libro a mano en trayectos largos. Con 304 páginas, el blando resiste el uso en mochila y permite abrirlo en cualquier parada sin ocupar mucho.",
+      "texto": "304 páginas forman el libro de bolsillo de Penguin Bolsillo en tapa blanda. Viajes con Puff (Best Seller | No Ficción) aparece solo en esa edición impresa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
         "edicion",
         "editorial",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Biplano (Best Seller | No Ficción), ambos son de Richard Bach y de no ficción viajera, pero Biplano se centra en vuelo y Viajes con Puff en ruta por carretera con Puff. Con Vuela conmigo (Best Seller | No Ficción), comparte autor y colección Best Seller | No Ficción, aunque cada título explora un viaje distinto.",
+      "texto": "Biplano (Best Seller | No Ficción), también de Richard Bach, comparte la etiqueta de no ficción y el mundo del vuelo sugerido por su título. Viajes con Puff (Best Seller | No Ficción) se distingue por nombrar a Puff como compañero de viaje.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788498726220",
-        "isbn-9788498722031"
+        "isbn-9788498726220"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc324fe6935308ed",
+  "fuente_hash": "0b24ee97aa30207d",
   "origen": "meta-web"
 }

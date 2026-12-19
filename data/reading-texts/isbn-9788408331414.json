@@ -1,51 +1,54 @@
 {
   "id": "isbn-9788408331414",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la mitología clásica que quieren entender sus relatos sin conocimientos previos. No encaja con quien busca un libro de devoción o de doctrina, porque Historiones de la mitología recupera relatos del mundo clásico con humor y rigor.",
+      "texto": "Pasiones, venganzas, metamorfosis, héroes imperfectos y monstruos ordenan la mitología clásica para quien se pierde entre nombres. Irene González Cabrera, La Mitóloga, lo cuenta con humor y voz cercana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Historiones de la mitología propone una lectura divulgativa sobre los mitos clásicos, tratados como historias de pasiones, venganzas, cambios de forma, héroes con defectos y criaturas temibles. Irene González Cabrera los narra con un estilo próximo y documentado, pensado para quien se acerca por primera vez a ese mundo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Grandes relatos del mundo clásico forman el núcleo de Historiones de la mitología. El enfoque de Irene González Cabrera combina rigor y humor frente a la idea de nombres imposibles.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 248 páginas aguantan bien la consulta y la relectura, y resultan adecuadas como regalo. Al estar disponible solo en ese formato, la elección es sencilla: tapa dura para consultar y conservar el libro.",
+      "texto": "Irene González Cabrera, La Mitóloga, publica con Geoplaneta el 2027-01-20 en tapa dura sin s/cub. (cartoné): 248 páginas. Historiones de la mitología no consta en tapa blanda ni Kindle, así que héroes y monstruos clásicos quedan en cartoné.",
       "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Atlas de la mitología ilustrado, de Aude Goeminne y Anne-Laure Varoutsikos, que se presenta como atlas ilustrado, Historiones de la mitología es un relato narrado por Irene González Cabrera sobre los grandes relatos clásicos. Frente a Atlas de la Biblia ilustrado, de Sophie Caux-Lourié y Anne-Laure Varoutsikos, que mira a la cultura bíblica, el libro de González Cabrera se centra en el mundo clásico.",
+      "texto": "Atlas de la mitología ilustrado presenta la cultura desde atlas ilustrados, con Aude Goeminne y Anne-Laure Varoutsikos. Historiones de la mitología apuesta por relatos clásicos narrados por Irene González Cabrera con humor.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388220111",
         "isbn-9791388220104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70614ac57644be1c",
+  "fuente_hash": "bdd0f8bdab15a5ce",
   "origen": "meta-web"
 }

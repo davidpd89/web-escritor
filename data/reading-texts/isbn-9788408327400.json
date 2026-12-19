@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y narrativa contemporánea que siguen a Carmen Posadas y prefieren una novela de 320 páginas. No encaja con quien busca un manual o una novela infantil, porque Pequeñas infamias (Autores Españoles e Iberoamericanos) está catalogada en misterio.",
+      "texto": "Pequeñas infamias (Autores Españoles e Iberoamericanos), de Carmen Posadas, encaja con lectores adultos de misterio y thriller que siguen a Carmen Posadas o buscan narrativa contemporánea con crimen e infamias. Sus 320 páginas dan una novela de varios días, no un relato breve. No encaja con quien busque novela histórica, fantasía o una historia juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa dura. Con 320 páginas, la edición de Editorial Planeta aguanta bien la relectura y funciona como ejemplar de regalo dentro de Autores Españoles e Iberoamericanos.",
+      "texto": "Consta solo en tapa dura, resistente para estantería, relectura y regalo a lectores de Carmen Posadas. Sus 320 páginas pesan más en bolso que una edición flexible, así que se disfruta mejor en casa o con mochila. Quien lea sobre todo en transporte tendrá que asumir ese volumen o esperar otra edición.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Invitación a un asesinato, de Carmen Posadas, por compartir autoría y un título ligado al crimen. También se acerca a El testigo invisible (Novela), de Carmen Posadas, aunque Pequeñas infamias (Autores Españoles e Iberoamericanos) pone el acento en las infamias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467067293",
+        "isbn-9788408126379"
       ]
     }
   ],

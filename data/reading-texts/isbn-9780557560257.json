@@ -1,44 +1,48 @@
 {
   "id": "isbn-9780557560257",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Ernesto Valdés Jane y busca religión y espiritualidad centrada en Eshu Eleguara en castellano. No encaja con quien espera narrativa o novela gráfica, porque su catalogación es de religión y espiritualidad.",
+      "texto": "Ernesto Valdés Jane dedica Ceremonias y Caminos de Eshu Eleguara. Tomo II a Eshu Eleguara, y el título lo identifica como Tomo II. Lulu Press, Inc. lo publicó en castellano el 22 de julio de 2010 dentro de Religión y espiritualidad. Conviene buscarlo como segunda parte, no como volumen único sobre Eshu Eleguara.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 298 páginas permiten consultar ceremonias y caminos con el libro abierto sobre la mesa. Es el único formato recogido para esta edición de Lulu Press, Inc.",
+      "texto": "298 páginas componen Ceremonias y Caminos de Eshu Eleguara. Tomo II en tapa blanda de Lulu Press, Inc., publicado el 22 de julio de 2010. No constan Kindle ni audiolibro para este Tomo II de Ernesto Valdés Jane. El ISBN 9780557560257 identifica esta edición impresa en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Caminos de Ifá. Eyiogbe y Omolúos, de Ernesto Valdés Jane, ambos en religión y espiritualidad. Frente a Caminos de Ifá. Ika y Omolúos, de Ernesto Valdés Jane, este tomo II aborda Eshu Eleguara y no la serie general de Ifá.",
+      "texto": "Ceremonias de Eshu Ashikuelú, de Ernesto Valdés Jane, mantiene Eshu pero cambia Eleguara por Ashikuelú. Ceremonias del Ebbó de Ifá desplaza el foco al Ebbó de Ifá nombrado en el título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105074110",
-        "isbn-9781105074226"
+        "isbn-9781105068058",
+        "isbn-9781257990283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0242ae2db6614123",
+  "fuente_hash": "34ada12e5a696565",
   "origen": "meta-web"
 }

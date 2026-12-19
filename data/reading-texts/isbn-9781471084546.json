@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781471084546",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita revisar la afectación neurológica en cirugía cardiaca. Afectación cerebral en cirugía cardiaca, de Eladio Sánchez Domínguez, está en manuales y formación, así que no encaja si se busca narrativa o libro de divulgación general.",
+      "texto": "La afectación cerebral relacionada con la cirugía cardiaca es el asunto que delimita este trabajo de Eladio Sánchez Domínguez. Su temática corresponde a lectores adultos interesados en la formación médica y, específicamente, en la relación entre las intervenciones cardiacas y el cerebro.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Afectación cerebral en cirugía cardiaca, de Eladio Sánchez Domínguez, está en Tapa blanda de Lulu.com, en castellano y con 62 páginas. Monografía muy breve para consulta puntual en quirófano o despacho; con 62 páginas, se lee en una hora y se guarda junto a otros títulos del autor sin ocupar estante.",
+      "texto": "Afectación cerebral en cirugía cardiaca cuenta con 62 páginas en tapa blanda. La edición de Lulu.com se publicó el 29 de febrero de 2012 y está escrita en castellano. El ISBN 9781471084546 identifica este volumen.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
         "idioma",
-        "numero_paginas"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Controversias en cirugia coronaria, ambos son de Eladio Sánchez Domínguez y pertenecen a manuales, pero Afectación cerebral en cirugía cardiaca se centra en cerebro y el otro en coronarias. Comparado con Intervencionismo percutáneo y cirugía coronaria en mayores de 80 años, comparten autor y colección médica, aunque uno es complicación neurológica y el otro estratificación por edad.",
+      "texto": "La fibrilación auricular y la cirugía cardiaca comparte con Afectación cerebral en cirugía cardiaca el marco de las intervenciones cardiacas. La diferencia reside en el problema médico destacado: la fibrilación auricular en el primero y la afectación cerebral en el segundo. Ambos títulos pertenecen a la obra de Eladio Sánchez Domínguez.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781471647178",
-        "isbn-9781471057410"
+        "isbn-9781471084485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18cea431efa58793",
-  "origen": "meta-web"
+  "fuente_hash": "61c69afaccb5eb3d",
+  "origen": "copilot-web"
 }

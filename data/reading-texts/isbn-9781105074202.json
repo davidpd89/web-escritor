@@ -1,44 +1,46 @@
 {
   "id": "isbn-9781105074202",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caminos de Ifá. Ogunda y Omolúos, de Ernesto Valdés Jane, es para quien estudia religión y espiritualidad con foco en Ogunda y Omolúos. Con 398 páginas en castellano, no es la elección de quien busca ficción narrativa o un manual breve de consulta rápida.",
+      "texto": "Ogunda identifica Caminos de Ifá. Ogunda y Omolúos dentro de los títulos de Ernesto Valdés Jane. Quien busca Ogunda, y no Odi, Otura u Oyekun, encuentra aquí ese volumen concreto. Sus 398 páginas lo convierten en una entrega extensa para quien compara por tamaño además de por término.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caminos de Ifá. Ogunda y Omolúos está disponible en Tapa blanda según los formatos disponibles. Esa edición en tapa blanda de 398 páginas publicada el 18 de enero de 2012 mantiene el contenido en soporte físico manejable.",
+      "texto": "398 páginas en tapa blanda publicó Lulu.com el 2012-01-18 para Caminos de Ifá. Ogunda y Omolúos. El ISBN 9781105074202 corresponde a esa edición en castellano. Es el único formato disponible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caminos de Ifá. Ogunda y Omolúos, de Ernesto Valdés Jane, encaja en religión y espiritualidad sobre Ogunda y Omolúos. Frente a Ceremonia, Ritos y Ofrendas a las Posiciones, de Ernesto Valdés Jane, coincide en autor y ámbito y se diferencia por tratar un signo concreto de Ifá frente a posiciones.",
+      "texto": "Caminos de Ifá. Otura y Omolúos se parece a Caminos de Ifá. Ogunda y Omolúos en autor, Ernesto Valdés Jane, y en la plantilla del título. La diferencia decisiva es Otura frente a Ogunda. Ceremonias y Caminos de Eggun cambia más el enunciado, porque antepone Ceremonias y nombra Eggun.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781105021688"
+        "isbn-9781105074240",
+        "isbn-9781257990153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b54d2b8b1517979b",
+  "fuente_hash": "1c5cfe826d2a8250",
   "origen": "meta-web"
 }

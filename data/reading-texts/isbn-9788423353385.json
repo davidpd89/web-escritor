@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea ligada a un título muy conocido, en 384 páginas de Andrés Trapiello. No encaja con quien quiera un volumen extenso de más de mil páginas.",
+      "texto": "Don Quijote de la Mancha, de Andrés Trapiello, aparece en Austral Editorial en castellano. Es la versión firmada por Andrés Trapiello, dato central para distinguirla de otras ediciones del mismo título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Austral Editorial, las 384 páginas forman un ejemplar impreso manejable para leer en papel y prestar. Kindle sirve para llevarlo en el móvil y el audiolibro para escucharlo en desplazamientos sin abrir el libro.",
+      "texto": "384 páginas tiene Don Quijote de la Mancha en Austral Editorial. Consta en tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ayer no más (Contemporánea) porque ambos llevan la firma de Andrés Trapiello y se mueven en narrativa contemporánea. Se diferencia porque este ejemplar se titula Don Quijote de la Mancha y suma 384 páginas en tapa blanda de Austral Editorial.",
+      "texto": "Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello (Áncora & Delfín) explicita el castellano actual y la colección Áncora & Delfín. Ayer no más (Contemporánea), también de Andrés Trapiello, cambia de título y de colección.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423347148",
-        "isbn-9788423355235",
-        "isbn-9788423349647"
+        "isbn-9788423349647",
+        "isbn-9788423347148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e3e7f0f96c84009",
+  "fuente_hash": "9b1f417cd23b48c3",
   "origen": "meta-web"
 }

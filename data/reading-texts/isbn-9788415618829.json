@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere volver a Sherlock Holmes con ilustraciones, con Las aventuras de Sherlock Holmes (Clásicos ilustrados), de Arthur Conan Doyle. No encaja con quien busca una novela contemporánea inédita, porque su inclusión es en clásicos y misterio.",
+      "texto": "Sherlock Holmes protagoniza Las aventuras de Sherlock Holmes (Clásicos ilustrados), de Arthur Conan Doyle. Son 368 páginas en Editorial Alma para quien busca casos de misterio en forma de relatos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Kindle y audiolibro, con 368 páginas. La tapa dura luce las ilustraciones en estantería; el Kindle lleva esas 368 páginas en el móvil; el audiolibro permite escuchar los casos sin pasar páginas.",
+      "texto": "368 páginas tiene el volumen en tapa dura de Editorial Alma. También consta en tapa blanda, Kindle y audiolibro, cuatro opciones para el mismo título ilustrado.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las aventuras de Sherlock Holmes (Clasicos), de Arthur Conan Doyle, comparte título y autor, pero esta edición se presenta como clásicos ilustrados. Respecto a A Study in Scarlet: 1 (Universales), de Arthur Conan Doyle, cambia novela inaugural por recopilación de aventuras.",
+      "texto": "Escándalo en Bohemia (Clásicos de la literatura) nombra un caso concreto frente al conjunto de aventuras de este volumen. Estudio en escarlata (Biblioteca Sherlock Holmes) pertenece a Biblioteca Sherlock Holmes, mientras este se presenta como Clásicos ilustrados.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399119756",
-        "isbn-9791387752231",
-        "isbn-9791370198619"
+        "isbn-9791370310066",
+        "isbn-9788408255093"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7723261276a302c",
+  "fuente_hash": "990ee927e614e4ed",
   "origen": "meta-web"
 }

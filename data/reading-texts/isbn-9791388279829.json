@@ -1,47 +1,50 @@
 {
   "id": "isbn-9791388279829",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a la música que relacionan determinados discos con sus recuerdos y experiencias personales. Su perspectiva emocional se distancia de las lecturas centradas en la teoría musical o en el aprendizaje instrumental.",
+      "texto": "Setenta álbumes organizan este volumen de Arturo Paniagua para quienes leen música como memoria personal y biografía compartida. Desde los Beatles hasta Beyoncé, el recorrido apela a oyentes que asocian discos con etapas vitales concretas.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Ofrece una lectura de no ficción musical organizada alrededor de las distintas etapas de la vida. Los 70 álbumes anunciados en el título sirven para explorar experiencias personales y emociones, en lugar de establecer una clasificación por estilos musicales.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Arturo Paniagua plantea una tienda de discos imaginaria ordenada por hitos vitales en lugar de por géneros musicales. Nacer, rebelarse, enamorarse o madurar sirven de hilo conductor junto a nombres como Chavela Vargas, Radiohead y Los Planetas.",
       "evidencias": [
-        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 312 páginas y admite una lectura repartida en sesiones dedicadas a diferentes discos. El formato físico permite volver a los pasajes asociados a determinados recuerdos mientras se escucha música.",
+      "texto": "Temas de Hoy publica esta edición en tapa blanda con 312 páginas en castellano. El catálogo registra únicamente esa encuadernación para la obra con fecha de publicación del 17 de febrero de 2027.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 el interés por las obras musicales. El libro de Juan Antonio Prieto delimita su materia a un repertorio y un periodo histórico, mientras que Arturo Paniagua vincula álbumes de distintos artistas con experiencias vitales.",
+      "texto": "Frente a Siempre Así, a su manera (Memorias y biografías), de Guillermo María González Pérez, centrada en la trayectoria de un grupo, Todos los discos hablan de ti: La banda sonora de tu vida en 70 álbumes (Voces de hoy) reparte el foco en setenta referencias distintas. También difiere de Are you ready?: Una historia de rock a través de los grandes (y pequeños) conciertos, de Mariano Muniesa, al priorizar el álbum como detonante íntimo frente al directo.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399183030"
+        "isbn-9791370094003",
+        "isbn-9791370203733"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0a276e8daefa1c6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "da1ddc405759e917",
+  "origen": "gemini-web"
 }

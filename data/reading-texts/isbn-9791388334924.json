@@ -1,42 +1,46 @@
 {
   "id": "isbn-9791388334924",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Arquitectura directiva. Porque el problema no suelen ser las personas, sino el sistema que las dirige, de Germán Antelo Solozábal, una lectura sobre el sistema que dirige a las personas. La editorial lo incluye en economía y empresa, así que no encaja con quien espere novela o historias personales.",
+      "texto": "Germán Antelo Solozábal pone el foco en el sistema que dirige a las personas, no en las personas como problema. Esa tesis del título orienta la lectura hacia quien gestiona equipos y revisa cómo está organizada su dirección.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 188 páginas de Arquitectura directiva. Porque el problema no suelen ser las personas, sino el sistema que las dirige, manejables para subrayar y llevar a reuniones. Ese formato único sirve para consulta en mesa y para préstamo en equipo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Arquitectura directiva plantea la dirección como diseño de un sistema, según anuncia su subtítulo. El enfoque desplaza la explicación desde los individuos hacia la estructura que los dirige.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Ra-ma S.a. Editorial y Publicaciones lo publica en tapa blanda, con 188 páginas. los formatos disponibles no añade Kindle ni audiolibro a esta edición de Germán Antelo Solozábal.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, este título de Germán Antelo Solozábal trata de arquitectura directiva y no de normativa fiscal, aunque ambos están en economía y empresa. Respecto a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, se diferencia porque pone el foco en el sistema que dirige y no en habilidades de talento.",
+      "texto": "La pmo invisible: Gestión de proyectos holónica para despachos de arquitectura, ingeniería y consultoría de 15 a 50 personas se centra en despachos concretos y en gestión de proyectos. Arquitectura directiva, en cambio, formula su objeto en términos generales: el sistema que dirige a las personas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9788409935536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1468d3455ca4a8b3",
+  "fuente_hash": "f5c3ae5f51f4b616",
   "origen": "meta-web"
 }

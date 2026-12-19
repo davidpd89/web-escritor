@@ -4,24 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia, memoria y ensayo a partir de la galleta maria, según el título de Laura Sanz Corada. No encaja con quien busca una biografía centrada en una sola vida o una novela.",
+      "texto": "La otra memoria de la galleta maria es el asunto que anuncia Laura Sanz Corada en Galleteras. Quien busque ficción debe saber que el título habla de memoria.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato práctico para un libro de 204 páginas de lectura seguida o por capítulos. No figura edición digital entre los formatos disponibles para leer en pantalla.",
+      "texto": "204 páginas en tapa blanda de Caja Baja presentan Galleteras en un volumen manejable para leer y anotar. El papel facilita volver a pasajes de memoria e historia sin depender de una pantalla. Es la opción impresa disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73ddc1cf17e36c34",
+  "fuente_hash": "573ce969dd6907b4",
   "origen": "meta-web"
 }

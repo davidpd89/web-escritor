@@ -1,27 +1,31 @@
 {
   "id": "isbn-9791387745592",
-  "familia": "infantil",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la poesía en volúmenes breves. Sus 88 páginas lo alejan de las novelas largas y de la poesía para adultos, y lo acercan a una lectura compartida o autónoma según la edad.",
+      "texto": "Ana Blandina reúne poesía infantil en 88 páginas, y el título lo identifica como el n.º 2 de Las aventuras de Cebollito. No sirve igual a quien busque prosa narrativa o un libro sin continuidad con un volumen anterior.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege sus 88 páginas en la lectura infantil y en la estantería. Esa encuadernación también lo hace adecuado como ejemplar para regalar o para releer en casa.",
+      "texto": "88 páginas de poesía infantil de Ana Blandina en tapa dura aguantan mejor que un lomo flexible si el libro se abre muchas veces para leer en voz alta. Ese formato también funciona como regalo para quien ya tenga el volumen anterior que sugiere el título Las aventuras de Cebollito: 2.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "autores",
+        "formatos_disponibles",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be396bffac590f93",
+  "fuente_hash": "6a28dc8988b5d917",
   "origen": "meta-web"
 }

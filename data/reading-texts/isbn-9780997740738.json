@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien quiere divulgación breve sobre cerebro y neuronas en 112 páginas en castellano de Marcos Barraza Urquidi. Quien busque novela, poesía o guía de viajes no encajará, porque la edición se incluye en ciencia y divulgación.",
+      "texto": "Las neuronas son el asunto que identifica Esas Traviesas neuronas, una obra de Marcos Barraza Urquidi situada en el ámbito de la divulgación científica. Su clasificación editorial dentro de la ciencia la vincula con lectores interesados en esta materia, con una extensión de 112 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 112 páginas en castellano de Lulu Press en edición de tapa blanda; ligero para llevar, subrayar y prestar en clase. Publicado el 1 de julio de 2018 sin tapa dura ni digital, se lee entero en papel y ocupa poco en la estantería.",
+      "texto": "Esas Traviesas neuronas se presenta en tapa blanda, con 112 páginas en castellano. Esta edición de Lulu Press recoge la obra de Marcos Barraza Urquidi en formato impreso, con fecha de publicación del 2018-07-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion",
         "fecha_publicacion",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca por tema a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), que también explora el cerebro en clave práctica. Difiere de 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), centrado en números y no en neuronas.",
+      "texto": "Complejidad, Caos y Autoorganización, de F. Vozmediano, comparte con Esas Traviesas neuronas, de Marcos Barraza Urquidi, el interés por cuestiones científicas. La diferencia temática está en sus respectivos títulos: el primero identifica la complejidad, el caos y la autoorganización, mientras que el segundo sitúa las neuronas en el centro de su propuesta.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466368216",
-        "isbn-9791388038129"
+        "isbn-9781794773288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e59c9f3c9196d0f3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

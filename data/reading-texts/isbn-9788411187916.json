@@ -4,25 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo e historia en ediciones universitarias y busca un texto breve de 194 páginas de Cristina Vidal Lorenzo y M. Cruz Romeo Mateo. No encaja con quien busque una novela o una divulgación ligera de lectura rápida.",
+      "texto": "Historia y ensayo se cruzan en Pasajes 73, firmado por Cristina Vidal Lorenzo y M. Cruz Romeo Mateo para lectores adultos atraídos por el trabajo académico y documental. No resulta adecuado para quien busque entretenimiento rápido o ficción sin aparato crítico.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 194 páginas que se prestan a subrayar y a volver atrás para consultar un pasaje. Ese formato resulta manejable para leer en casa y para llevarlo en la bolsa.",
+      "texto": "En tapa blanda llega este volumen de 194 páginas de Publicacions de la Universitat de València. Es un tamaño cómodo para estantería universitaria y lectura pausada, sin versiones digitales ni de audio.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "31f4b0f2e11ea483",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

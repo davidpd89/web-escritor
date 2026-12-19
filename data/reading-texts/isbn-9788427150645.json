@@ -1,43 +1,46 @@
 {
   "id": "isbn-9788427150645",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan un calendario anual de temática religiosa en castellano. Sus 365 páginas y la denominación Gigante responden a un uso cotidiano, distinto del que busca quien prefiere una lectura espiritual desarrollada en capítulos.",
+      "texto": "Gigante separa esta variante del Taco Calendario del Corazón de Jesús - Gigante - 2027 de las versiones Clásico y Grande. Ediciones Mensajero lo ubica en Religión y espiritualidad, con Varios autores. La fecha editorial es 2026-07-01, previa al año del calendario.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
+        "afines_catalogo",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 365 páginas correspondientes al calendario de 2027. Su presentación física permite incorporarlo a una rutina de consulta diaria en casa sin depender de dispositivos electrónicos.",
+      "texto": "365 páginas en tapa blanda forman Taco Calendario del Corazón de Jesús - Gigante - 2027. Ediciones Mensajero lo publica en castellano en esa presentación.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 2027: Cielo y Tierra: Anuario de Ciclos la organización de su contenido alrededor de un mismo año. Ambos están firmados por Varios autores, pero el calendario se identifica expresamente con una temática religiosa, mientras que el anuario se centra en los ciclos.",
+      "texto": "Taco Calendario del Corazón de Jesús - Clásico - 2027 comparte advocación y año con Taco Calendario del Corazón de Jesús - Gigante - 2027. Taco Calendario del Corazón de Jesús - Grande con Imán - 2027 se diferencia por el imán que anuncia su título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399255539"
+        "isbn-9788427150553",
+        "isbn-9788427150591",
+        "isbn-9788427150607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bd5a1e15ea7f4a0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a34180bbea906abe",
+  "origen": "meta-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a Aristóteles en formato de cómic y novela gráfica, en una obra de Alecos Papadatos de 216 páginas. No encaja con quien busque un tratado filosófico en prosa ni una biografía extensa sin dibujos.",
+      "texto": "Aristóteles, de Alecos Papadatos, relaciona una figura de la filosofía con el lenguaje del cómic y la novela gráfica. Sus 216 páginas encajan con lectores interesados en personajes históricos y pensamiento filosófico mediante una obra gráfica. Por su clasificación, no responde a quien busca exclusivamente un tratado filosófico académico o una biografía convencional en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Elephant Books, con 216 páginas. Es un formato ligero para leer de una sentada o por capítulos y para prestar sin la rigidez de la tapa dura.",
+      "texto": "Las 216 páginas de Aristóteles se publican en tapa blanda por Elephant Books. Esta encuadernación permite manejar el volumen como un libro físico de extensión media y conservarlo para futuras consultas. La edición está en castellano y pertenece al ámbito del cómic y la novela gráfica.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Qué es una vida buena?: Sócrates y lo que de verdad importa comparte con Aristóteles el interés por figuras de la filosofía y las preguntas sobre la existencia humana. El libro de Barbara Stok plantea desde su título la cuestión de vivir bien, mientras que Alecos Papadatos centra su obra en Aristóteles. La diferencia para el lector está en el personaje filosófico que articula cada lectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419981448"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80b990590b6c33a9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

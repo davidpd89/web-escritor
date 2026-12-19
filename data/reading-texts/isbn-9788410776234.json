@@ -1,39 +1,44 @@
 {
   "id": "isbn-9788410776234",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que preparan la escala auxiliar administrativa nombrada en el título. No encaja con quien busca lectura general, porque se presenta como temario de estudio.",
+      "texto": "Temario 2 Escala Auxiliar Administrativa Universidad de Alcalá de Henares (Temarios 1 y 2 Escala Auxiliar Universidad de Alcalá de Henares (OC)) corresponde al Temario 2 de esa escala y universidad. Adams lo edita en castellano con 314 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Adams, práctica para estudiar sus 314 páginas con subrayados, pestañas y notas al margen. El formato flexible se transporta mejor a biblioteca o academia que un tomo rígido y se abre sobre la mesa durante sesiones largas. Al no constar en pantalla, el repaso depende del ejemplar en papel.",
+      "texto": "314 páginas en tapa blanda, registradas con 9788410776234, componen este Temario 2 de Adams fechado el 2026-01-28. No aparece otra presentación para la Escala Auxiliar Administrativa de la Universidad de Alcalá de Henares en este volumen.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "isbn13",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Temario 1 Escala Auxiliar Administrativa Universidad Carlos III porque ambos son temarios de escala auxiliar administrativa. Se diferencian en la universidad nombrada en cada título.",
+      "texto": "Cuestionarios Subalternos de la Xunta de Galicia comparte el terreno de oposiciones y la autoría de Varios autores. Este Temario 2 se diferencia por preparar la Escala Auxiliar Administrativa de la Universidad de Alcalá de Henares.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410779402"
+        "isbn-9788410776623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d75e1194d4517299",
+  "fuente_hash": "f8f77d5c6605d70c",
   "origen": "meta-web"
 }

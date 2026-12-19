@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía que siguen la obra de Miguel Ariza bajo el título En la piel de la mujer. Entra si interesa un poemario en tapa blanda de 132 páginas, no si se busca ensayo o novela.",
+      "texto": "Miguel Ariza titula su libro de poesía En la piel de la mujer. Quien busca un poemario breve en castellano encuentra 132 páginas con ese eje ya anunciado, publicado por Lulu.com el 24 de marzo de 2017. No es una novela: la ficha lo incluye en poesía.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición listada es tapa blanda de Lulu.com, con 132 páginas en castellano. Ese soporte permite lectura lineal y anotaciones en margen, sin alternativa Kindle entre los formatos disponibles para este título.",
+      "texto": "132 páginas en tapa blanda forman la edición de Lulu.com. En la piel de la mujer aparece solo en esa presentación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, comparte estante de poesía en español y se distingue por autoría, Miguel Ariza frente a Edmundo Llamas. Con (B)andadas, de David Rejas Plazas, coincide en libro breve de poesía y cambia la voz y el proyecto del autor.",
+      "texto": "La costumbre de ser alguien: 166, de Miguel Mas, comparte nombre de pila con Miguel Ariza pero cambia el tema anunciado. Algo más frágil: 238 (Otros títulos), de Teresa Garbí, pone el acento en lo frágil.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781716131264",
-        "isbn-9791388532122"
+        "isbn-9791387939649",
+        "isbn-9791387939656"
       ]
     }
   ],

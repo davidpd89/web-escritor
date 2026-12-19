@@ -4,39 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de Natsume Soseki y con quien disfruta de textos de viaje y memoria en torno a Londres. No encaja con quien busque una novela con trama cerrada o una guía turística al uso.",
+      "texto": "Londres es la referencia central de Noticias de Londres, de Natsume Soseki, una obra vinculada a los viajes y al ensayo. Sus 308 páginas la orientan hacia lectores adultos interesados en libros sobre lugares y en la escritura de este autor. Quien busque una novela de aventuras o una guía turística práctica encontrará un enfoque distinto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, en libro de tela, una edición pensada para conservar y regalar. Sus 308 páginas se leen bien en casa, con el volumen apoyado, más que en trayectos cortos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Soy un gato, de Natsume Soseki, y con Sanshiro (N.Ed.) (Los Aerolitos), de Natsume Soseki. La diferencia está en el foco: aquí manda Londres y el registro de viaje y memoria frente a la ficción de esos otros títulos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Noticias de Londres se presenta en tapa dura, con una encuadernación descrita como libro de tela. Sus 308 páginas forman un volumen físico publicado por Satori Ediciones. Es una opción para conservar en la biblioteca o regalar a quien reúna obras de Natsume Soseki, especialmente si se prefiere el libro impreso.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9791387641511",
-        "isbn-9791399290844"
+        "autores",
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b641e3a6ec324a1",
-  "origen": "meta-web"
+  "fuente_hash": "66f9b29d41b3d9b1",
+  "origen": "copilot-web"
 }

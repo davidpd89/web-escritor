@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere dos títulos de Borja Vilaseca juntos, de Desarrollo personal. No encaja con quien busca ficción, porque Pack Borja Vilaseca (contiene: Encantado de conocerme | Qué harías si no tuvieras miedo): 26200 (Best Seller | Ficción) es ensayo de autoayuda.",
+      "texto": "El autoconocimiento y la reinvención profesional son los asuntos de Pack Borja Vilaseca (contiene: Encantado de conocerme | Qué harías si no tuvieras miedo): 26200 (Best Seller | Ficción). Borja Vilaseca reúne en este pack una obra sobre la personalidad y otra sobre el miedo ante los cambios profesionales. La combinación permite abordar ambas cuestiones dentro del desarrollo personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda por Penguin Bolsillo, con 448 páginas. Ese volumen reúne dos títulos en un solo ejemplar manejable para consulta alterna.",
+      "texto": "Pack Borja Vilaseca (contiene: Encantado de conocerme | Qué harías si no tuvieras miedo): 26200 (Best Seller | Ficción) se ofrece en tapa blanda y Kindle. La edición impresa de Penguin Bolsillo reúne 448 páginas en castellano y está fechada el 2020-07-02. El formato Kindle constituye la otra opción para acceder a este pack de Borja Vilaseca.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 100 fábulas para despertar (Vergara), del mismo Borja Vilaseca, comparte autor y enfoque de desarrollo personal. Pack Borja Vilaseca (contiene: Encantado de conocerme | Qué harías si no tuvieras miedo): 26200 (Best Seller | Ficción) agrupa dos obras, mientras 100 fábulas para despertar (Vergara) se presenta como fábulas.",
+      "texto": "Encantado de conocerme: Comprende tu personalidad a través del Eneagrama (Best Seller | No Ficción) permite comparar el contenido individual con Pack Borja Vilaseca (contiene: Encantado de conocerme | Qué harías si no tuvieras miedo): 26200 (Best Seller | Ficción). Ambos incluyen el trabajo de Borja Vilaseca sobre la personalidad, pero el pack añade Qué harías si no tuvieras miedo, dedicado a la reinvención profesional. La diferencia es la combinación de asuntos dentro del mismo producto editorial.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388038556"
+        "isbn-9788466361026",
+        "isbn-9788466355162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87552e92fd517c94",
-  "origen": "meta-web"
+  "fuente_hash": "c8f101f6010d45cd",
+  "origen": "copilot-web"
 }

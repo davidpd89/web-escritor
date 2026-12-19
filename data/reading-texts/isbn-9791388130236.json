@@ -1,43 +1,46 @@
 {
   "id": "isbn-9791388130236",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Economía y empresa y Política y actualidad interesados en el ascenso económico de China. No encaja con quien busca ficción o manual práctico, porque Por que china esta ganando al resto del mundo es un análisis de Varios autores.",
+      "texto": "Por que china esta ganando al resto del mundo plantea una comparación global desde el título, con Varios autores en LID Editorial. La editorial lo incluye en economía y sus 294 páginas en castellano desarrollan esa pregunta sobre china frente al resto del mundo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 294 páginas que permiten subrayar y tomar notas sin el peso de un cartoné. Al ser una edición de LID Editorial de 2027, el mismo bloque de texto sirve tanto para lectura en mesa como para llevar en mochila.",
+      "texto": "294 páginas en tapa blanda forman Por que china esta ganando al resto del mundo en LID Editorial, en castellano y con fecha 2027-01-26. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), comparte la etiqueta de Economía y empresa y la autoría colectiva de Varios autores, pero uno mira fiscalidad española y el otro competencia internacional. Con El algoritmo es el mercado coincide en el enfoque económico actual, aunque aquel se centra en mercados y no en China.",
+      "texto": "El algoritmo es el mercado pone el algoritmo en el centro. Por que china esta ganando al resto del mundo compara a china con el resto del mundo, y Empoderar a las personas en las organizaciones se centra en las organizaciones.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
-        "autores"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388390418"
+        "isbn-9791388390418",
+        "isbn-9788497991872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "679c733a3f43d503",
+  "fuente_hash": "0c579e5e821eb150",
   "origen": "meta-web"
 }

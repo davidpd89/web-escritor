@@ -1,43 +1,47 @@
 {
   "id": "isbn-9781257990221",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oluwo Ewé Maferefún Osain. La Iniciación. Tomo IV, de Ernesto Valdés Jane, es para quien sigue la serie Oluwo Ewé hasta la fase de iniciación. Con 80 páginas, no encaja con quien espera ficción narrativa o un tratado general sin vínculo con Osain.",
+      "texto": "La Iniciación y Tomo IV distinguen Oluwo Ewé Maferefún Osain. La Iniciación. Tomo IV, de Ernesto Valdés Jane. Quien sigue la secuencia tras el Tomo I, el Tomo II y el Tomo III encuentra aquí la cuarta entrega con subtítulo propio. Sus 80 páginas lo hacen breve frente a esos tomos anteriores citados.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oluwo Ewé Maferefún Osain. La Iniciación. Tomo IV está en Tapa blanda según los formatos disponibles. Esa edición en tapa blanda con 80 páginas y fecha de 18 de enero de 2012 permite consultar el tomo IV como cuaderno breve.",
+      "texto": "80 páginas en tapa blanda componen la edición de Lulu.com con fecha 2012-01-18. Oluwo Ewé Maferefún Osain. La Iniciación. Tomo IV lleva el ISBN 9781257990221 en castellano. Es el único formato disponible registrado.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oluwo Ewé Maferefún Osain. La Iniciación. Tomo IV, de Ernesto Valdés Jane, frente a Caminos de Ifá. Ika y Omolúos, de Ernesto Valdés Jane, comparte autor y ámbito de religión y se diferencia por tratar la iniciación de Osain en la serie Oluwo Ewé.",
+      "texto": "Oluwo Ewé: Maferefún Osain. Tomo III precede por numeración a Oluwo Ewé Maferefún Osain. La Iniciación. Tomo IV y comparte autor, Ernesto Valdés Jane. Este título añade La Iniciación, elemento que no aparece en el Tomo III citado. Oluwo Ewé: Maferefún Osain. Tomo II queda dos números por detrás en la secuencia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781105074226"
+        "isbn-9781257990290",
+        "isbn-9781257992669",
+        "isbn-9781257990252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72baade221fb9dfc",
+  "fuente_hash": "ad730b47ebf50a38",
   "origen": "meta-web"
 }

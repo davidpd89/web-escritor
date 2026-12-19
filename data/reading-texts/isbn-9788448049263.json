@@ -1,45 +1,48 @@
 {
   "id": "isbn-9788448049263",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ocio y aficiones y quieren un proyecto de ganchillo ligado a Alas de Sangre en formato libro de cartón de 64 páginas. No encaja con quien espera una novela de Varios autores o un texto sin componente manual.",
+      "texto": "Hacer ganchillo con el motivo Alas de Sangre: Vuelo de dragones es lo que nombra este kit de Varios autores. Libros Cúpula lo incluye en Ocio y aficiones. Su publicación editorial es 2026-09-23.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kit de ganchillo Alas de Sangre: Vuelo de dragones (Cine) consta de 64 páginas en libro de cartón y circula en Tapa dura según los formatos disponibles. Ese soporte rígido protege las instrucciones y el material mientras se teje.",
+      "texto": "64 páginas como libro de cartón presenta Libros Cúpula para Kit de ganchillo Alas de Sangre: Vuelo de dragones (Cine). El formato disponible es tapa dura y la edición se describe como Libro de cartón · Libros Cúpula. Su publicación editorial es 2026-09-23, con idioma es e ISBN 9788448049263. Lo firman Varios autores.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), de Varios autores y Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, de Varios autores, comparte la autoría colectiva de Varios autores. Se diferencia en uso: aquí ganchillo temático de cine, allí casos para descifrar o letras bordadas.",
+      "texto": "Fútbol Trivial: 150 preguntas para futboleros propone preguntas de fútbol, frente al kit de ganchillo de Alas de Sangre. Calendario cachorritos 2027 (Calendarios y agendas) es un calendario de cachorritos, no un kit de Vuelo de dragones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419982919",
-        "isbn-9788498748208"
+        "isbn-9788448045623",
+        "isbn-9788448049317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8104ce00d2ae6b91",
+  "fuente_hash": "93e63720bbeff330",
   "origen": "meta-web"
 }

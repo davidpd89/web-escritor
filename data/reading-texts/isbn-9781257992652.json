@@ -1,40 +1,46 @@
 {
   "id": "isbn-9781257992652",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien recibe o imparte Awofakán e Ikofafún y necesita el detalle ceremonial. Ceremonias de Awofakán e Ikofafún ni Orunmila, de Ernesto Valdés Jane, es un manual de religión y espiritualidad para uso ritual. No encaja con lectores que buscan ensayo general o narrativa.",
+      "texto": "Awofakán, Ikofafún y Orunmila se nombran juntos en Ceremonias de Awofakán e Ikofafún ni Orunmila, de Ernesto Valdés Jane. Quien busca esa combinación exacta, distinta de Eshu Ashikuelú, Untefá o Inle en títulos afines, la encuentra aquí. Sus 60 páginas lo sitúan como un volumen corto y muy específico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda y tiene 60 páginas. El formato permite tenerlo abierto como pauta durante la ceremonia y guardarlo junto a otros tratados breves. Por su tamaño resulta fácil de transportar y consultar.",
-      "evidencias": [
-        "formatos_disponibles",
+        "afines_catalogo",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "60 páginas en tapa blanda componen la edición de Lulu.com con fecha 2012-01-19. Ceremonias de Awofakán e Ikofafún ni Orunmila lleva el ISBN 9781257992652 en castellano. No consta otro formato disponible.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Caminos de Ifá. Eyiogbe y Omolúos y Caminos de Ifá. Ika y Omolúos, este título es específico de una consagración. Mientras esos detallan signos, aquí el foco son Awofakán e Ikofafún.",
+      "texto": "Ceremonias preliminares de Untefá comparte Ceremonias y autor, Ernesto Valdés Jane, con Ceremonias de Awofakán e Ikofafún ni Orunmila. Se separa por preliminares de Untefá frente a Awofakán e Ikofafún ni Orunmila. Ceremonias y Caminos de Inle cambia el enunciado al añadir Caminos y nombrar Inle.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9781105074110",
-        "isbn-9781105074226"
+        "isbn-9781105061820",
+        "isbn-9781105061790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "158f0ef2194b754f",
+  "fuente_hash": "aeacb29be7aabc29",
   "origen": "meta-web"
 }

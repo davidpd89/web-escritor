@@ -4,36 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poesía en castellano de Jaime Giordano, con 152 páginas para lectura en ratos cortos. Antes de ser sombra figura en poesía y no en narrativa, por lo que no encaja con quien espera novela con trama seguida.",
+      "texto": "Jaime Giordano publica Antes de ser sombra como poesía en castellano, con fecha 2012-01-23. La sombra anticipada en el título da nombre a un poemario de 152 páginas, más extenso que un cuaderno breve. Quien lea poesía por libros completos, y no por antologías, encuentra aquí esa extensión.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antes de ser sombra está en Tapa blanda, con 152 páginas y edición de Lulu.com en castellano. Esa paginación permite leer poemas sueltos y volver a marcar versos en papel sin depender de pantalla.",
+      "texto": "9781105483356 identifica el ejemplar en tapa blanda de Lulu.com, de 152 páginas. Antes de ser sombra se presenta en esa encuadernación como única opción recogida. La compra se limita por tanto al impreso en castellano asociado a ese ISBN.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede poner al lado de El vuelo de las gaviotas, del mismo Jaime Giordano, y de (B)andadas, de David Rejas Plazas. Con el primero comparte voz y autoría poética; con el segundo, la forma breve en verso, aunque cada libro desarrolla imágenes distintas.",
+      "texto": "El vuelo de las gaviotas, de Jaime Giordano, comparte autor con Antes de ser sombra y cambia la sombra por las gaviotas. Acaso el grito, de María Barceló Chico, introduce en cambio otra voz poética y la imagen del grito.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781257940769",
-        "isbn-9791388532122"
+        "isbn-9791399121735"
       ]
     }
   ],

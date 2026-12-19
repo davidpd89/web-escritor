@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de Cómic y novela gráfica que siguen la serie Manga issho n? 07 (Universo planeta manga) de Varios autores. No encaja si busca novela solo en texto o una historia autoconclusiva sin continuidad de colección.",
+      "texto": "Manga issho n? 07 (Universo planeta manga) encaja con lectores juveniles interesados en el manga y en publicaciones de cómic de cierta extensión. Sus 336 páginas y su identificación como entrega numerada lo diferencian de una novela en prosa o de un cómic breve. Quien busque una lectura narrativa exclusivamente textual encontrará aquí un formato distinto.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 336 páginas, un tamaño habitual para leer y coleccionar en estantería el tomo 07. Al ser una antología de Varios autores en formato manga, el papel conserva mejor la lectura de viñetas que la pantalla pequeña.",
+      "texto": "Planeta Cómic publica Manga issho n? 07 (Universo planeta manga) en tapa blanda, con 336 páginas en castellano. Es una edición física que permite consultar las páginas directamente y conservar el volumen junto a otras entregas. Por su extensión, conviene tener en cuenta el tamaño de la lectura antes de elegirlo para desplazamientos.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte cabecera de manga colectivo con As Old as Time nº 01: 1 (Disney Manga), de Varios autores, aunque aquel adapta una franquicia Disney y Manga issho n? 07 (Universo planeta manga) reúne historias del Universo planeta manga. Con Belles Ruelles nº 01 (Manga Josei), de Kotteri, Hiromi Matsuo, Varios autores, coincide en sello y formato en tapa blanda, y se diferencia por público y tono josei frente a antología variada.",
+      "texto": "As Old as Time nº 01: 1 (Disney Manga) comparte con Manga issho n? 07 (Universo planeta manga) el formato de manga y la autoría atribuida a Varios autores. Ambos títulos identifican entregas numeradas, aunque pertenecen a colecciones diferentes. La distinción más clara para el lector está en la colección indicada en cada título, no en una equivalencia de argumentos o personajes.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387920753",
-        "isbn-9791387919627"
+        "isbn-9791387920753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "204fcbca86e979c2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

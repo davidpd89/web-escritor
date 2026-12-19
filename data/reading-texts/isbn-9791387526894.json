@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan cuentos de Halloween con un punto terrorífico y pueden sostener un volumen de 312 páginas. Quien evite historias de miedo o prefiera cuentos para dormir encontrará aquí un tono distinto, marcado por los 13 cuentos que anuncia el título.",
+      "texto": "Los 13 cuentos terroríficos de Disney. Ataúd de cuentos de Halloween se dirigen al público infantil interesado en historias de miedo relacionadas con Halloween. Su planteamiento reúne varios relatos bajo una misma temática, en lugar de presentar una única historia extensa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 312 páginas de Disney. Ataúd de cuentos de Halloween: Incluye 13 cuentos terroríficos quedan mejor protegidas para volver a un cuento concreto. Es el único formato disponible, sin alternativa Kindle para leerlo en pantalla.",
+      "texto": "Un volumen de 312 páginas en tapa dura reúne los 13 cuentos terroríficos de Disney. Ataúd de cuentos de Halloween. Libros Disney publica esta recopilación en castellano y el catálogo incluye una única presentación: la edición de cubierta rígida.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, reúne varias historias de Disney en un solo volumen, aunque aquí son 13 y de Halloween. Se aleja de 5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), orientado a ir a la cama frente al planteamiento terrorífico de este título.",
+      "texto": "7 cuentos de Lilo & Stitch: Recopilatorio de cuentos comparte con Disney. Ataúd de cuentos de Halloween la estructura de recopilación de relatos infantiles de Disney. El primero reúne historias de Lilo & Stitch, mientras que Ataúd de cuentos de Halloween agrupa 13 cuentos terroríficos alrededor de Halloween.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419487803",
         "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c079b8316ac55b27",
-  "origen": "meta-web"
+  "fuente_hash": "d8d10650b6e7c151",
+  "origen": "copilot-web"
 }

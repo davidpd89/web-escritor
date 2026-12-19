@@ -4,47 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Revista salvaje 31 se dirige a lectores adultos interesados en publicaciones de ensayo y ciencia. Es una obra colectiva de Varios autores, editada en castellano por Revista Salvaje, con 120 páginas. Por su clasificación temática, encaja menos con quienes buscan una novela de ficción o una lectura narrativa centrada en personajes.",
+      "texto": "Revista salvaje 31 es el número 31 de la revista, incluido en ciencia y firmado por Varios autores. Revista Salvaje es a la vez el nombre de la publicación y de la editorial. Su lector sigue la revista por entregas numeradas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Revista salvaje 31 está disponible en tapa blanda, con una extensión de 120 páginas. Esta edición física permite consultar los textos de Varios autores y volver a ellos sin depender de un dispositivo electrónico. La publica Revista Salvaje en castellano.",
+      "texto": "120 páginas tiene la tapa blanda en castellano de Revista Salvaje, fechada el 2026-11-26. Revista salvaje 31 consta únicamente en esa presentación. Su referencia numérica es 9781000001556.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Revista salvaje 31 puede compararse con Cartografía social de Chile 2025 por su autoría colectiva y su vinculación con textos de ensayo. Ambos figuran como obras de Varios autores, pero Revista salvaje 31 se presenta como una publicación periódica numerada de 120 páginas, mientras que Cartografía social de Chile 2025 identifica en su título un ámbito geográfico y temporal concreto.",
-      "evidencias": [
+        "fecha_publicacion",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9789563575385"
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "14268d8c83ecd736",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

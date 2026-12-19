@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788411724425",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a quienes disfrutan resolviendo sudokus como actividad de ocio individual. Su planteamiento se ajusta a lectores que buscan ejercitar el razonamiento lógico mediante pasatiempos, en lugar de seguir una historia o adquirir conocimientos sobre una materia.",
+      "texto": "Los aficionados a resolver cuadrículas mediante deducción numérica encuentran aquí una recopilación de sudokus. El título identifica una selección de 99 ejercicios centrados en esta modalidad de pasatiempo.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,19 +12,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda dispone de 120 páginas y permite resolver los sudokus directamente sobre el papel. La encuadernación flexible facilita llevar el volumen durante los desplazamientos y utilizarlo en ratos libres.",
+      "texto": "Con 120 páginas, este cuaderno de sudokus forma parte de LIBROS SINGULARES. Ediciones Obelisco lo comercializa exclusivamente en papel con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la autoría atribuida a Anónimo y la finalidad recreativa con Diccionario Curioso Y Divertido, Ó, Revista De Chistes, Dichos Agudos Y Sentenciosos, Cuentos, Anécdotas, Sucesos Raros Y Poco Conocidos De La ... Y Virtudes, Usos Extraños De Diversos Pueblos. La diferencia está en la actividad propuesta: resolver sudokus frente a leer chistes, cuentos y anécdotas.",
+      "texto": "Diccionario Curioso Y Divertido, Ó, Revista De Chistes, Dichos Agudos Y Sentenciosos, Cuentos, Anécdotas, Sucesos Raros Y Poco Conocidos De La ... Y Virtudes, Usos Extraños De Diversos Pueblos comparte la finalidad recreativa y la recopilación de contenidos independientes. La diferencia reside en la actividad del lector: resolver problemas numéricos en los sudokus o leer piezas humorísticas y curiosidades en el diccionario.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "afines_catalogo"
       ],
@@ -35,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42ea4900e0713549",
+  "fuente_hash": "0985ac1159f6fdf0",
   "origen": "chatgpt-web"
 }

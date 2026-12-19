@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ciencia ficción de extensión media, alrededor de 221 páginas, sin exigir el compromiso de un tomo enciclopédico; puede decepcionar a quienes prefieren la no ficción o el ensayo histórico. Firmada por José Gardener, se publica en castellano con fecha 2026-11-18. Funciona bien para quienes quieren cambiar de registro dentro del catálogo del autor.",
+      "texto": "Samara protagoniza Ya estoy aquí: La historia de Samara, de José Gardener, clasificada en ciencia ficción. Quien sigue relatos centrados en un personaje concreto tiene en Samara el eje anunciado desde el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "fecha_publicacion",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Ya estoy aquí: La historia de Samara ofrece una copia física de 221 páginas bajo el sello de Jose Alfonso Garre Contreras. En Kindle permite llevar la novela en el móvil o e-reader para leerla en desplazamientos cortos. No dispone de tapa dura ni audiolibro en los formatos indicados.",
+      "texto": "221 páginas en castellano tiene Ya estoy aquí: La historia de Samara en tapa blanda, con Jose Alfonso Garre Contreras como editorial y fecha del 2026-11-18. Kindle es la otra opción registrada para la historia de Samara de José Gardener, sin audiolibro entre los formatos.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con La escalera del Reino: Diálogos de un monje anciano con su discípulo, a la luz de los Padres del desierto, de José Gardener, y coincidencia de género con 1984, de George Orwell. La diferencia está en el registro: frente a la espiritualidad en diálogo de su obra hermana o el clásico distópico, se presenta como una propuesta breve de ciencia ficción.",
+      "texto": "2.350, ¡El año del contacto!, de Carlos García Barbé, sitúa su promesa en un año y un contacto, frente a la historia de Samara de José Gardener. Ambos títulos se mueven en ciencia ficción, pero uno anuncia fecha y contacto y el otro nombra a su protagonista.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788409963645",
-        "isbn-9788445021248"
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9bdedd194ecab23e",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

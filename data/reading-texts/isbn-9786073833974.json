@@ -4,36 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quino inédito / Quino unpublished: San Jorge Y El Dragon (Quino Inédito, 21) encaja con quien busque humor y cómic de Quino en 115 páginas. El título anuncia material inédito y un asunto concreto, útil para quien ya conozca su firma. Quien prefiera una novela solo en texto encontrará un formato gráfico distinto.",
+      "texto": "San Jorge Y El Dragon encabeza un Quino inédito de Quino identificado en el título como el n.º 21. Tiene 115 páginas en castellano y Lumen lo fecha el 2024-01-23. El número ayuda a situarlo dentro de Quino Inédito.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en edición de Lumen de 2024, con 115 páginas. Es un ejemplar físico manejable para leer, prestar o guardar junto a otros libros de Quino. Si se prefiere pantalla, la lista de formatos recoge solo esta edición en papel.",
+      "texto": "115 páginas en tapa blanda forman Quino inédito / Quino unpublished: San Jorge Y El Dragon (Quino Inédito, 21). Lumen lo fecha el 2024-01-23, en castellano, sin Kindle ni audiolibro disponibles. La referencia 9786073833974 corresponde a ese impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La vida según Mafalda y con Lo mejor de Felipe (Los amigos de Mafalda), de Quino. Comparten autoría; Quino inédito / Quino unpublished: San Jorge Y El Dragon (Quino Inédito, 21) anuncia otro asunto en el título.",
+      "texto": "Mundo Quino anuncia un panorama del mundo de Quino y comparte autor. Este volumen, en cambio, se presenta como Quino Inédito, 21 y lleva San Jorge Y El Dragon en el título. Uno se ordena por autor; el otro, por entrega numerada.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788426428851",
-        "isbn-9788426433824"
+        "isbn-9788426431158"
       ]
     }
   ],

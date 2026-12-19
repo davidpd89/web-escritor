@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan una actividad breve con Stitch en lugar de una historia larga. Sus 56 páginas y el título Stitch. Superstickers lo sitúan como libro de actividad, por lo que no encaja con quien espera un cuento narrado de principio a fin.",
+      "texto": "Stitch. Superstickers se dirige al público infantil interesado en Stitch y en las publicaciones de actividades con pegatinas. Disney presenta un título centrado en este personaje, dentro de una propuesta de ocio que se distingue de los cuentos narrativos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para llevar y manejar durante la actividad. Con 56 páginas, resulta manejable para usarlo en casa o fuera sin el peso de una edición en tapa dura.",
+      "texto": "Stitch. Superstickers cuenta con una edición de 56 páginas en tapa blanda. Libros Disney la publica en castellano y ese es el único formato recogido para el título. La presentación corresponde a un libro infantil de actividades asociado a Stitch.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, también de Disney y centrado en Stitch según su título. La diferencia está en el uso: aquel se presenta como recopilatorio de cuentos y Stitch. Superstickers como libro de actividad de 56 páginas.",
+      "texto": "Stitch. Destroza este libro es otra propuesta de Disney vinculada a Stitch y a los libros de ocio infantil. La diferencia aparece en la actividad anunciada por cada título: Superstickers se centra en pegatinas, mientras que Destroza este libro plantea una intervención directa sobre el propio volumen.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387901516"
+        "isbn-9791387901561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56119901887e8621",
-  "origen": "meta-web"
+  "fuente_hash": "d7ea0d228cf895bc",
+  "origen": "copilot-web"
 }

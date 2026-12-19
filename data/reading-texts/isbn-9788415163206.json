@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Informe Sobre Ciegos, de Ernesto Sabato, Alberto Breccia, encaja con quien busca terror en cómic y novela gráfica. Sus 64 páginas se leen en una sesión intensa. Quien prefiera una novela larga o un relato sin imágenes encontrará otro tipo de libro.",
+      "texto": "Informe Sobre Ciegos pertenece al cómic de terror y está firmado por Ernesto Sabato y Alberto Breccia. Su título identifica a los ciegos como asunto de la obra, presentada mediante narración gráfica. La combinación de terror y cómic determina el tipo de lectura al que pertenece.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 64 páginas de Informe Sobre Ciegos se conservan bien y se prestan a la relectura y al regalo. En Kindle, el mismo contenido se lleva en el móvil para leerlo fuera de casa. La elección depende de si se prefiere el álbum en papel o la lectura en pantalla.",
+      "texto": "Informe Sobre Ciegos figura en tapa dura, tapa blanda y Kindle. La edición de Astiberri Ediciones tiene 64 páginas en castellano y encuadernación de tapa dura, con fecha editorial de 2020-09-21. Las otras opciones corresponden a una encuadernación flexible y a lectura digital de la obra de Ernesto Sabato y Alberto Breccia.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El corazón delator y otros relatos extraordinarios de E. A. Poe (CMYK) comparte autor, Alberto Breccia, y cómic y novela gráfica con Informe Sobre Ciegos. El primero reúne relatos extraordinarios de Poe, mientras el segundo parte de Ernesto Sabato.",
+      "texto": "Mort Cinder (Sillón Orejero) comparte con Informe Sobre Ciegos la autoría gráfica de Alberto Breccia y su pertenencia al cómic. Informe Sobre Ciegos, firmado también por Ernesto Sabato, se sitúa en el terror y toma a los ciegos como referencia temática, mientras que Mort Cinder identifica a su personaje en el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417575953"
+        "isbn-9788416251469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e7e31d917211ac4",
-  "origen": "meta-web"
+  "fuente_hash": "edfc15becd4c2acd",
+  "origen": "copilot-web"
 }

@@ -4,62 +4,64 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela en castellano sobre San Juan, con sátira de la publicidad, el consumo y la desigualdad, y con personajes como el senador Vicente Reinosa, Graciela, China Hereje y Benny. No encaja con quien espera un libro de chistes breves para niños, porque aquí hay 424 páginas de narración coral y experimentación con la lengua popular.",
+      "texto": "Las voces fragmentadas y las escenas simultáneas definen la lectura de La guaracha del Macho Camacho (Ed. conmemorativa) (Ediciones conmemorativas). Luis Rafael Sánchez construye una sátira de San Juan a partir del tráfico, la publicidad, la radio y las relaciones entre personajes como Vicente Reinosa, Graciela y China Hereje.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de novela que transcurre durante una tarde marcada por una guaracha que suena por todas partes. La narración combina fragmentos y cruces de escenas para mostrar una sociedad atrapada entre deseo, dependencia cultural y ruido mediático.",
+      "texto": "Una canción popular organiza el retrato satírico de San Juan durante una tarde. La guaracha del Macho Camacho utiliza la repetición musical, el lenguaje oral y las perspectivas cruzadas para relacionar el consumo, la desigualdad y la dependencia cultural con las contradicciones de la sociedad puertorriqueña.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la conmemorativa en tapa dura de RAE, con 424 páginas y publicación editorial de 2026-11-05. La distingue el sello de edición conmemorativa de RAE y ASALE que consagra el clásico caribeño.",
+      "texto": "RAE y ASALE respaldan la edición conmemorativa de La guaracha del Macho Camacho (Ed. conmemorativa) (Ediciones conmemorativas). Publicada por RAE en 2026, esta presentación en castellano tiene 424 páginas, encuadernación en tapa dura e ISBN 9788420473468.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
         "fecha_publicacion",
+        "idioma",
+        "numero_paginas",
         "formato_edicion",
-        "sinopsis_editorial"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 424 páginas aguantan mejor la relectura y el regalo de una edición conmemorativa de RAE. En Kindle, también listado, se lleva entero en el móvil para lectura fragmentada.",
+      "texto": "Los 424 folios de la edición conmemorativa de La guaracha del Macho Camacho se presentan en tapa dura, con Kindle como alternativa digital. La publicación impresa corresponde a RAE y conserva en este formato la extensión indicada para la novela de Luis Rafael Sánchez.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 4 dormitorios con piscina, ambos son narrativa contemporánea en castellano, pero La guaracha del Macho Camacho (Ed. conmemorativa) (Ediciones conmemorativas) es sátira coral de una tarde con canción pegadiza y no historia doméstica. Comparado con 111 cosas que podrías hacer en lugar de depilarte (111 cosas) (No ficción juvenil), coincide en humor, pero el de Luis Rafael Sánchez presenta voces fragmentadas y personajes como Vicente Reinosa y China Hereje.",
+      "texto": "A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) permite establecer una comparación desde el humor, aunque su título remite a una serie de enseñanza mágica. La guaracha del Macho Camacho (Ed. conmemorativa) (Ediciones conmemorativas) utiliza, en cambio, una canción popular y varias voces narrativas para satirizar el consumo y la desigualdad en San Juan.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788427235144",
-        "isbn-9788412958409"
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b8a62199899ae60d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }
