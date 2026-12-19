@@ -38,7 +38,8 @@ from reading_amazon_market import precio_de_socio_audible  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
-from reading_titles import (basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, sin_basura_de_fuente,  # noqa: E402
+from reading_titles import (basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
+                            sin_basura_de_fuente,
                             sin_editorial_en_titulo, sin_etiqueta_de_edicion, etiqueta_de_edicion, tidy_title,
                             titulo_legible)
 
@@ -124,6 +125,16 @@ def detecta_etiqueta_edicion(book):
 
 def repara_etiqueta_edicion(book, ctx):
     return cambiar_titulo(book, sin_etiqueta_de_edicion(_titulo(book)))
+
+
+# --- minúscula tras el punto que cierra frase en el título («Dc premiere. amanecer de dc»), 19/12/2026 -------------
+def detecta_mayuscula_tras_punto(book):
+    titulo = _titulo(book)
+    return f'minúscula tras punto en el título: {titulo[:60]}' if mayuscula_tras_punto(titulo) != titulo else None
+
+
+def repara_mayuscula_tras_punto(book, ctx):
+    return cambiar_titulo(book, mayuscula_tras_punto(_titulo(book)))
 
 
 # --- basura de la fuente en título o autor («: null», «#¡REF!», «Bach NULL») -----------------------------------------
@@ -475,6 +486,7 @@ REGLAS = {
     'basura_fuente': Regla('basura_fuente', detecta_basura_fuente, repara_basura_fuente),
     'texto_nulo': Regla('texto_nulo', detecta_texto_nulo, repara_texto_nulo),
     'etiqueta_edicion': Regla('etiqueta_edicion', detecta_etiqueta_edicion, repara_etiqueta_edicion),
+    'mayuscula_tras_punto': Regla('mayuscula_tras_punto', detecta_mayuscula_tras_punto, repara_mayuscula_tras_punto),
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
@@ -514,6 +526,7 @@ CONTRATOS = {
     'test_ficha_lector_exploratorio.CatalogoRealTest': 'texto_nulo',
     'test_reading_title_editorial.EditorialEnElTitulo.test_tras_reparar_ningun_libro_del_catalogo_conserva_su_editorial_en_el_titulo': 'editorial_en_titulo',
     'test_reading_title_edition_label.EtiquetaDeEdicion.test_tras_reparar_ningun_titulo_publicado_lleva_etiqueta_de_idioma_o_formato': 'etiqueta_edicion',
+    'test_reading_title_sentence_case.MayusculaTrasPunto.test_tras_reparar_ningun_titulo_publicado_sigue_en_minuscula_tras_punto': 'mayuscula_tras_punto',
     'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',
     'test_reading_text_encoding': 'mojibake',
     'test_reading_sinopsis_cortada': 'sinopsis_cortada',

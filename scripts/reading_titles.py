@@ -219,8 +219,29 @@ def tidy_title(title, proper=None):
         if key(rest.split(' ')[0]) not in proper:
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
-    title = SUBTITULO_NULO.sub('', title).rstrip() or title
+    title = mayuscula_tras_punto(SUBTITULO_NULO.sub('', title).rstrip() or title)
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
+
+
+# Minúscula tras el punto que cierra una frase del título (19/12/2026, ~30 fichas publicadas): «Dc premiere. amanecer
+# de dc. titanes 04», «Solo. pisar sin levantar polvo». La fuente las trae ya en minúscula, así que la mayúscula tras
+# punto de los títulos gritados (SENTENCE_START) no las veía. Solo tras una palabra de 3+ letras que no sea abreviatura
+# («vol.», «ediz.», «núm.»; «ed.» y «vs.» ya quedan fuera por cortas) o de 2+ cifras («titanes 04. resentimientos»),
+# y ante otra de 2+ letras en minúscula.
+ABREVIATURAS = frozenset('vol vols ediz núm num cap caps pág pag págs pags trad ilus ilustr coord coords aprox etc dir '
+                         'col ref sra srta ver vid fig figs art arts ant lib tom tomo cía cia'.split())
+TRAS_PUNTO = re.compile(r'(?<!\w)(\d{2,}|[^\W\d_]{3,})\. ([a-záéíóúñü])(?=[a-záéíóúñü])')
+
+
+def mayuscula_tras_punto(titulo):
+    """El título con mayúscula tras cada punto que cierra frase; igual si no hay ninguno que corregir."""
+    if not isinstance(titulo, str):
+        return titulo
+    previo = None
+    while previo != titulo:  # «elseworlds. jsa. la»: la primera coincidencia se come la palabra de la segunda
+        previo, titulo = titulo, TRAS_PUNTO.sub(lambda m: m.group(0) if m.group(1).casefold() in ABREVIATURAS
+                                                else f'{m.group(1)}. {m.group(2).upper()}', titulo)
+    return titulo
 
 
 # La fuente a veces trae el subtítulo vacío como el texto «null»: «Sin Prestar Atención: null» (15/12/2026).
