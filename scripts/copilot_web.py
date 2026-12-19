@@ -52,11 +52,14 @@ PAUSA_CORTA_S = 90
 
 # 19/12: con dos carriles y turnos de corrección, Copilot contesta en el chat «No podemos responder temporalmente a
 # este volumen de solicitudes». Antes se tomaba por respuesta (o se agotaba el turno) y se seguía mandando, lo que
-# alargaba el bloqueo. Ahora pausa a los dos carriles (pause.json compartido) con espera creciente, siempre por
-# debajo de la ventana de cuelgue del supervisor (15 min), y entre mensajes de cualquier carril queda un hueco.
+# alargaba el bloqueo. Ahora pausa a los dos carriles (pause.json compartido) con espera creciente y entre mensajes
+# de cualquier carril queda un hueco. 19/12 22:00: con 5-10-12 min el aviso volvía en cada intento (la ventana de
+# Copilot es más larga): esperas de hasta 1 h, que el hijo cumple en tramos de TRAMO_PAUSA_S (cada tramo escribe
+# una línea, así el supervisor, que da por colgado al hijo tras 15 min sin salida, no lo reinicia).
 LIMITE = re.compile(r'volumen de solicitudes|volume of requests|too many requests', re.I)
-LIMITE_ESPERAS_S = (5 * 60, 10 * 60, 12 * 60)
-ESPACIO_ENVIOS_S = 30
+LIMITE_ESPERAS_S = (5 * 60, 15 * 60, 30 * 60, 60 * 60)
+ESPACIO_ENVIOS_S = 60
+TRAMO_PAUSA_S = 10 * 60
 
 
 def avisos_limite(page):
@@ -90,7 +93,7 @@ def comprobar_pausa(control, sleep=time.sleep):
         sleep(remaining)
         remaining = control.remaining()
     if remaining:
-        raise SinCupo(remaining)
+        raise SinCupo(min(remaining, TRAMO_PAUSA_S))
 
 
 def limpiar(text):
@@ -359,7 +362,7 @@ def make_send(puerto, aviso=None):
                             control.pause(espera_limite(estado['limites']))
                             print(f'Copilot: límite de solicitudes; pausa de {espera_limite(estado["limites"]) // 60} '
                                   'min para los dos carriles', flush=True)
-                            raise SinCupo(espera_limite(estado['limites']))
+                            raise SinCupo(min(espera_limite(estado['limites']), TRAMO_PAUSA_S))
 
                     try:
                         answer = esperar(page, previous, time.monotonic() + turn_seconds, control, vigilar=vigilar)
