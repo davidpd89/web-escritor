@@ -108,7 +108,7 @@
       pasos: [
         ['header.catalogue-hero', 'Los autores', 'Todos los autores con libros aquí. Cada uno tiene su página con sus libros y por dónde empezar.'],
         ['[data-filter="q"]', 'Busca un autor', 'Escribe el nombre o el apellido, en el orden que quieras.'],
-        ['[data-filter="estado"]', 'Con libros o por salir', '¿Solo los que tienen libro nuevo en camino? Elígelo aquí.'],
+        ['[data-catalogue-views]', 'Con libros o por salir', 'Los que ya tienen libros, los que tienen uno en camino o todos.'],
         ['[data-filter="orden"]', 'Ordena la lista', 'Por su libro más reciente, por orden alfabético o por edad.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos autores quedan con lo que has elegido.'],
       ],

@@ -88,6 +88,18 @@ APERTURAS_GASTADAS = (
     'Puede compararse con', 'El libro aborda', 'La obra aborda',
 )
 APERTURA_GASTADA = re.compile(r'(?:%s)\b' % '|'.join(map(re.escape, APERTURAS_GASTADAS)), re.I)
+# 19/12 (P10-13, auditoría SEO con GPT High): frases que valen para cualquier libro y descartes obvios. Medido en los
+# 20.076 textos publicados: «transportar» 2.450, «mochila» 1.518, «encaja menos con» 1.151. Muestreo P12 (87.247 bloques de
+# los carriles): «cubierta rígida protege» 619, «consulta repetida» 700, «biblioteca personal» 311, «sin añadir peso» 270,
+# «alejado de quien»/«intereses distintos»/«frente a quien busca» ~1.500 en para_quien. Se rechazan en lo que llega
+# nuevo (validate_text) y no en valid_blocks: retirarlas de lo publicado dejaba 807 libros sin texto.
+INTERCAMBIABLE = re.compile(
+    r'\btransport(?:ar|e|arlo|arla|arse)\b|\bmochila\b|conserv\w*\s+(?:el\s+(?:volumen|libro)\s+)?(?:en\s+papel|físicamente)|'
+    r'consultar\w*\s+(?:pasajes\s+)?(?:en\s+papel|físicamente)|encaja menos con|no responde a quien|\bquien prefiera\b|'
+    r'la elección depende de|(?:cubierta|tapa)\s+(?:rígida|dura)\s+protege|protege\s+(?:el|al)\s+(?:volumen|ejemplar|libro)|'
+    r'sin\s+(?:añadir|sumar)\s+peso|peso\s+(?:adicional|añadido)|durante\s+(?:los|sus)\s+desplazamientos|biblioteca\s+personal|'
+    r'consultas?\s+repetidas?|(?:facilita|permite)\s+su\s+conservación|intereses?\s+distint\w+\s+de|'
+    r'alejad[ao]s?\s+de\s+(?:las\s+preferencias\s+de\s+)?quien|frente\s+a\s+quienes?\s+busca', re.I)
 FAMILIES = (  # Precedencia: lo infantil y lo práctico se reconocen antes que la no ficción y la narrativa.
     ('infantil', {'infantil', 'edad-de-0-a-3-anos', 'edad-a-partir-de-4-anos', 'edad-a-partir-de-7-anos'}),
     ('practico', {'cocina', 'desarrollo-personal', 'familia-y-crianza', 'nutricion-y-bienestar'}),
@@ -861,6 +873,8 @@ def validate_text(p, t):
         problems = validate_block(p, x)
         if not problems and (gastada := APERTURA_GASTADA.match(x['texto'].strip())):
             problems = [f'empieza con una fórmula gastada («{gastada.group(0)}»): abre con el dato propio de este libro']
+        if not problems and (comodin := INTERCAMBIABLE.search(x['texto'])):
+            problems = [f'«{comodin.group(0)}» vale para cualquier libro o es un descarte obvio: usa un dato propio de este']
         if not problems and x['modulo'] in {y['modulo'] for y in accepted}:
             problems = ['módulo repetido']
         mine = set(words(x['texto'])) if not problems else set()

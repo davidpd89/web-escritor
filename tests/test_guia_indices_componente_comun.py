@@ -16,6 +16,8 @@ EMITE = {
     'header.catalogue-hero': 'catalogue-hero',
     '[data-filter="q"]': 'data-filter="q"',
     '[data-filter="estado"]': 'data-filter="estado"',
+    # desde #2526 el estado se elige con las pestañas visibles; el select queda oculto
+    '[data-catalogue-views]': 'data-catalogue-views',
     '[data-filter="orden"]': 'data-filter="orden"',
     '[data-catalogue-count]': 'data-catalogue-count',
     '.catalogue-grid': 'catalogue-grid',

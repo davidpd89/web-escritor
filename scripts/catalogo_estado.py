@@ -23,7 +23,7 @@ WORK = ROOT / '.local/catalogo'
 BRANCH = 'catalogo-estado'
 FILES = ('semillas.json', 'pendientes.json', 'sellos.json', 'rendimiento-sellos.json', 'recorrido-sellos.json',
          'pendientes-creacion.json', 'intentos-sellos.json', 'descartados.jsonl', 'salud.json',
-         'altas-por-dia.json')
+         'altas-por-dia.json', 'mas-vendidos.json')
 # Escritos por otros procesos en la misma rama: guardar() los conserva tal como están en el remoto.
 AJENOS = ('noche.json',)
 # Commit de la rama del que sale el estado local (restaurar o el último guardar). No viaja a la rama.

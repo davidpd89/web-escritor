@@ -102,7 +102,7 @@ def rule_allowed(kind: str, pattern: str, subject_text: str, own_text: str) -> b
     """Una regla vale si la respalda la materia/palabra clave o, salvo los temas, el título o la colección.
 
     Un tema por el título solo es una palabra suelta («Una conspiración de monstruos encantadores» no es un libro de
-    política). No hay temporadas: la web no las tiene y no deben volver (David, 08/11 y 23/11)."""
+    política). Las temporadas no pasan por aquí: solo el título o la colección (ver SEASONS)."""
     return bool(re.search(pattern, subject_text) or (kind != 'tematica' and re.search(pattern, own_text)))
 
 
@@ -229,7 +229,7 @@ def reference_work(title, assigned):
 
 def category_priority(category):
     """El tipo de obra no desaparece detrás de sus temas al resumir dos etiquetas."""
-    kind = {'genero':0,'tematica':2,'epoca':3,'contenido':4,'edad':5}
+    kind = {'genero':0,'temporada':1,'tematica':2,'epoca':3,'contenido':4,'edad':5}
     return (-1 if category['id'] == CHILD_ID else 0 if category['id'] in {'comic-y-novela-grafica', REFERENCE_ID} else 1,
             kind[category['tipo']], category['orden'], category['id'])
 
@@ -556,17 +556,75 @@ def repair_children_brands(catalogue: dict, by_book: dict) -> list:
     return repaired
 
 
-def drop_seasons(catalogue: dict, by_book: dict) -> list:
-    """No hay temporadas en la web (ni filtro ni etiqueta): se retiran las que quedaron en los datos y no vuelven."""
-    seasons = {c['id'] for c in catalogue['categorias'] if c.get('tipo') == 'temporada'}
-    if not seasons:
-        return []
-    touched = sorted({r['libro_id'] for r in catalogue['libro_categorias'] if r['categoria_id'] in seasons})
-    catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias'] if r['categoria_id'] not in seasons]
-    catalogue['categorias'] = [c for c in catalogue['categorias'] if c['id'] not in seasons]
+# Géneros de temporada (David 17/12, P10-11). En noviembre se quitaron porque salían por palabras clave de Amazon:
+# «Día de la Madre» en cualquier libro de crianza y San Valentín en cualquier romance (08/11 y 23/11). Ahora solo
+# cuentan el título y la colección, que nombran la fiesta a propósito («Cuento de Navidad», «Especial Halloween»).
+# Verano, vacaciones, Pascua y Día de la Madre/Padre se quedan fuera: «El último verano de Pompeya», la isla de Pascua
+# o un pack de Bluey no son libros de temporada. Nunca son filtro ni etiqueta (PUBLIC_TYPES): solo página propia.
+# (id, nombre, descripción, patrón sobre título + colección normalizados).
+SEASONS: tuple[tuple[str, str, str, str], ...] = (
+    ('navidad', 'Navidad', 'Libros de Navidad: cuentos, novelas y clásicos navideños para regalar y leer en diciembre.',
+     r'\bnavidad(?:es)?\b|\bnavidenos?\b|\bnavidenas?\b|\bpapa noel\b|\bsanta claus\b|\breyes magos\b|\bnochebuena\b'),
+    ('halloween', 'Halloween', 'Libros de Halloween y de la noche de difuntos: miedo, brujas y fantasmas para octubre.',
+     r'\bhalloween\b|\bnoche de difuntos\b|\bdia de (?:los )?muertos\b'),
+    ('san-valentin', 'San Valentín', 'Libros de San Valentín: historias de amor para regalar en febrero.',
+     r'\bsan valentin\b'),
+    ('semana-santa', 'Semana Santa', 'Libros de Semana Santa y Cuaresma: historia, arte, devoción y relatos.',
+     r'\bsemana santa\b|\bcuaresma\b'),
+)
+SEASON_IDS = {s[0] for s in SEASONS}
+
+
+def season_ids(book: dict) -> set[str]:
+    """Temporadas que nombran el título o la colección del libro."""
+    own = normalize_text(' , '.join([book.get('coleccion') or '', book.get('titulo') or '']))
+    return {ident for ident, _name, _desc, pattern in SEASONS if re.search(pattern, own)}
+
+
+def sync_seasons(catalogue: dict, by_book: dict) -> list:
+    """Temporadas solo por título o colección: añade las que falten, quita las demás (también las de reglas viejas).
+
+    Idempotente; respeta categorias_excluidas. Las categorías de temporada que ya no están en SEASONS desaparecen."""
+    want = {}
+    for book in catalogue['libros']:
+        hit = season_ids(book) - set(book.get('categorias_excluidas', []))
+        if hit:
+            want[book['id']] = hit
+    used = set().union(*want.values()) if want else set()
+    stale = {c['id'] for c in catalogue['categorias'] if c.get('tipo') == 'temporada' and c['id'] not in used}
+    catalogue['categorias'] = [c for c in catalogue['categorias'] if c['id'] not in stale]
+    known = {c['id'] for c in catalogue['categorias']}
+    # La definición de SEASONS manda también sobre las filas viejas (la hoja trae «halloween» con otro texto y
+    # orden 1): si no, la importación de la hoja no reproduce el catálogo (#2528, smoke de la hoja).
+    canon = {ident: (name, desc, 160 + order) for order, (ident, name, desc, _p) in enumerate(SEASONS)}
+    for c in catalogue['categorias']:
+        if c['id'] in canon and c['id'] in used:
+            name, desc, order = canon[c['id']]
+            c.update({'slug': c['id'], 'nombre': name, 'tipo': 'temporada', 'descripcion': desc, 'orden': order})
+    for order, (ident, name, desc, _pattern) in enumerate(SEASONS):
+        if ident in used and ident not in known:
+            catalogue['categorias'].append({'id': ident, 'slug': ident, 'nombre': name, 'tipo': 'temporada',
+                                            'descripcion': desc, 'orden': 160 + order, 'activa': True})
+    seasons = SEASON_IDS | stale
+    touched = set()
+    kept = []
+    for rel in catalogue['libro_categorias']:
+        if rel['categoria_id'] in seasons and rel['categoria_id'] not in want.get(rel['libro_id'], ()):
+            touched.add(rel['libro_id'])
+            continue
+        kept.append(rel)
+    have = {(r['libro_id'], r['categoria_id']) for r in kept}
+    for book_id, hit in want.items():
+        for ident in sorted(hit):
+            if (book_id, ident) not in have:
+                kept.append({'libro_id': book_id, 'categoria_id': ident})
+                touched.add(book_id)
+    catalogue['libro_categorias'] = kept
     for assigned in by_book.values():
         assigned -= seasons
-    return touched
+    for book_id, hit in want.items():
+        by_book.setdefault(book_id, set()).update(hit)
+    return sorted(touched)
 
 
 # Segunda opinión de ChatGPT (reading-texts.py la guarda al escribir cada ficha). Género de la lista cerrada de GPT → id.
@@ -1003,7 +1061,7 @@ def repair_classification(catalogue, today=None):
     fallback = GenreFallback(catalogue, by_book)
     # Género antes y después de quitar etiquetas: el tema de un nodo («tema-viajes») deja su género de respaldo
     # antes de irse, y un libro que pierde su género por nodo recibe otro. Una sola pasada basta (idempotente).
-    touched = set(drop_seasons(catalogue, by_book)) | set(apply_second_opinion(catalogue, by_book))
+    touched = set(sync_seasons(catalogue, by_book)) | set(apply_second_opinion(catalogue, by_book))
     touched |= set(repair_children_brands(catalogue, by_book)) | set(repair_children_genres(catalogue, by_book))
     touched |= set(repair_juvenile_audience(catalogue, by_book)) | set(ensure_genre(catalogue, by_book, fallback))
     touched |= set(repair_amazon_rules(catalogue, by_book, fallback))
