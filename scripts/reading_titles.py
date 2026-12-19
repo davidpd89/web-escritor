@@ -298,7 +298,11 @@ def sin_editorial_en_titulo(titulo, editorial):
 # ilustrada», «cantos tintados») se respetan. Un detector, dos usos: tidy_title al entrar y el reparador de entrada.
 ETIQUETA_EDICION = re.compile(
     r'\s*\((?:edici[oó]n en (?:español|castellano)|(?:spanish|español) edition|versi[oó]n (?:en )?(?:español|castellano)'
-    r'|(?:edici[oó]n )?(?:en )?tapa (?:blanda|dura)|bolsillo|r[uú]stica)\s?\)', re.I)
+    r'|(?:edici[oó]n )?(?:en )?tapa (?:blanda|dura)|bolsillo|r[uú]stica)\s?\)'
+    # «Spanish Edition» suelta, fuera de su paréntesis propio (19/12, 7 fichas): «Labyrinths Borne: Spanish Edition»,
+    # «Atlas de mitos (Myth Atlas - Spanish Edition)», «The Pairing (Menú para dos) Spanish Edition: Algunas cosas…».
+    # En inglés nunca es parte de un título en español; «Edición en español» sin paréntesis sí se respeta.
+    r'|\s*[-–,:]?\s*\bspanish edition\b', re.I)
 
 
 def etiqueta_de_edicion(titulo):
