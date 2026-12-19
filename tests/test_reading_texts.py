@@ -68,7 +68,7 @@ class ReadingTextsTest(unittest.TestCase):
                      'texto': 'Propone una historia con un conflicto central claro y personajes obligados a elegir qué están dispuestos a arriesgar.'}
         cls.others = [
             {'modulo': 'para_quien', 'evidencias': ['categorias'],
-             'texto': 'Pensado para lectores adultos que buscan un relato de género con conflicto claro; quien prefiera lecturas tranquilas tiene opciones más serenas en el catálogo.'},
+             'texto': 'Pensado para lectores adultos que buscan un relato de género con conflicto claro; el conflicto arranca en el primer capítulo y no se resuelve hasta el final.'},
             {'modulo': 'que_formato_elegir', 'evidencias': ['formatos_disponibles'],
              'texto': 'La edición impresa sirve para regalar y releer con calma, mientras que la versión digital cabe en el móvil y pesa menos en un viaje largo.'},
             {'modulo': 'lecturas_afines', 'evidencias': ['afines_catalogo'],
@@ -220,6 +220,19 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertEqual([x['modulo'] for x in blocks], ['encaje_documentado', 'para_quien', 'que_formato_elegir', 'lecturas_afines'])
         self.assertEqual(blocks[-1]['enlaces'], [self.payload['afines_ids'][self.affine]])
+
+    def test_formulas_intercambiables_se_rechazan_en_lo_nuevo_pero_no_retiran_lo_publicado(self):
+        """P10-13 (19/12): «transportar», «mochila», «encaja menos con»… valen para cualquier libro. El texto nuevo que las
+        usa se rechaza con su motivo; lo ya guardado sigue pasando valid_blocks (retirarlo dejaba 807 libros sin texto)."""
+        for frase in ('En Kindle se lee sin transportar el volumen de 600 páginas.', 'Cabe en una mochila y se regala bien.',
+                      'Encaja menos con quien busca una historia realista.', 'No responde a quien busque un manual técnico.'):
+            self.assertTrue(texts.INTERCAMBIABLE.search(frase), frase)
+        for frase in ('La edición de Suma de Letras tiene 352 páginas.', 'El transportista protagoniza el primer capítulo.'):
+            self.assertFalse(texts.INTERCAMBIABLE.search(frase), frase)
+        src = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
+        valid = src[src.index('def valid_blocks'):src.index('def title_forms')]
+        self.assertNotIn('INTERCAMBIABLE', valid)
+        self.assertIn('INTERCAMBIABLE.search', src[src.index('def validate_text'):src.index('def extract_json')])
 
     def test_accepted_prose_gets_accents_but_titles_stay(self):
         others = copy.deepcopy(self.others)

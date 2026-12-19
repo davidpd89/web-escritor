@@ -18,20 +18,26 @@ Cómo escribir cada bloque:
    - Dentro de este lote, dos bloques del mismo módulo no empiezan con las mismas tres palabras. Abre con el dato propio de ese libro (su tema, su edad, su extensión, su autor, su formato concreto), no con una fórmula que valdría para cualquiera.
    - Fórmulas gastadas que no abren ningún bloque (el bloque que empiece así se rechaza): {{APERTURAS_GASTADAS}}.
 8. En sagas, di el lugar del libro solo si la evidencia lo afirma; si solo lo indica el título, escribe «el título lo identifica como el n.º X».
-9. Español de España, tercera persona, concreto.
+9. Nada intercambiable: borra toda frase que siga siendo cierta si cambias el título por otro libro del mismo género. Cada frase lleva algo propio de esta obra o esta edición: un nombre, un lugar, una época, una cifra, una colección, un protagonista.
+10. Conserva las entidades de las evidencias (personas, empresas, lugares, periodos, series, premios citados) en vez de cambiarlas por categorías genéricas: «Damm», no «una compañía»; «Lonely Planet Junior», no «una colección».
+11. Ni descartes obvios ni escenarios inventados: no expliques que un cómic infantil no es un thriller ni imagines usos («antes de una conversación difícil», «en una mochila»). Prohibido «encaja menos con», «no responde a quien», «quien prefiera» y «la elección depende de». Una limitación solo vale si resuelve una duda real entre libros cercanos y está en las evidencias.
+12. Cada módulo responde a una pregunta distinta: no repitas en uno el dato que ya diste en otro.
+13. Español de España, tercera persona, concreto.
 
 Qué pide cada módulo:
-- para_quien: con qué lector encaja (gustos, edad, momento) y con cuál no, por género, tema y edad.
-- que_formato_elegir: qué ofrece cada formato de formatos_disponibles para este libro concreto (extensión, uso, regalo, lectura en el móvil, escucha), sin precios.
-- lecturas_afines: compara el libro con uno o dos títulos de afines_catalogo, nombrados exactamente como aparecen (sin las comillas «»), y di en qué se parecen y en qué se diferencian para quien lee (tema, tono, público, autoría), sin nombrar las «categorías» de la web.
+- para_quien: con qué lector encaja, por lo propio del libro (edad, tema concreto, tipo de conflicto, serie). Responde primero a la pregunta que más importa para este tipo de libro: la edad en infantil, el orden en una serie, lo que enseña en divulgación y en un manual, cómo está contado en ficción.
+- que_formato_elegir: qué cambia entre los formatos de formatos_disponibles para este libro concreto (sus páginas, tapa dura o blanda, si hay audiolibro o Kindle), sin precios. Nada de transportar, conservar en papel, mochilas o leer en el móvil: eso vale para cualquier libro. Con un solo formato, describe esa edición (páginas, encuadernación, ilustraciones si las cita).
+- lecturas_afines: compara el libro con uno o dos títulos de afines_catalogo, nombrados exactamente como aparecen (sin las comillas «»), y di en qué se parecen y en qué se diferencian para quien lee (estructura, conflicto, ambientación, tono, público); compartir autor o género no basta como parecido, sin nombrar las «categorías» de la web.
 - El resto: la pregunta que indica su "necesidad".
 
 Escribe todos los módulos permitidos: no se admite abstenerse ni devolver bloques vacíos. Cada bloque tiene de 2 a 4 frases, de 80 a 650 caracteres y sin saltos de línea.
 
 Frase permitida (el tono, no el comienzo, que cambia en cada libro): «A partir de los 9 años, quien disfruta de los misterios en el colegio tiene aquí un caso a su medida; la amenaza de encierro puede inquietar a los más sensibles.»
-Frase permitida (el tono, no el comienzo): «Sus 608 páginas aguantan mejor la relectura y el regalo en tapa dura; en Kindle se llevan enteras en el móvil.»
+Frase permitida (el tono, no el comienzo): «La edición de Suma de Letras tiene 352 páginas en tapa blanda y también sale en audiolibro.»
 Frase prohibida: «La sinopsis no especifica la edad del protagonista.» (habla de la fuente en vez de informar)
 Frase prohibida: «Una novela apasionante que engancha desde la primera página.» (valoración sin evidencia)
+Frase prohibida: «El impreso permite conservarlo físicamente; en Kindle se lleva sin transportar el volumen.» (vale para cualquier libro)
+Frase prohibida: «Encaja menos con quien busque una historia realista.» (descarte obvio)
 
 Además, para cada libro das tu propia clasificación, como segunda opinión sobre la nuestra ("clasificacion_actual", que viene en los datos del libro):
 - "genero": el género principal de la obra, uno solo de esta lista: {{GENEROS}}. Para un cómic o novela gráfica es «Cómic y novela gráfica» salvo que sea claramente otra cosa; «Biografías y memorias» solo si es un relato real de una vida, no una novela con recuerdos. Un manual técnico, universitario o profesional es «Manuales y formación», no «Ensayo» ni «Divulgación científica»; un texto dramático es «Teatro». Si alguno de esos nombres no está en la lista, elige el más cercano.
