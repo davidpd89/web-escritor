@@ -1788,23 +1788,32 @@ def regenerar_en_actions(gh, pr, rederivar=False, espera=REGENERAR_ESPERA, pausa
                          reloj=time.monotonic, dormir=time.sleep):
     """Despacha regenerar-pr.yml para la PR y espera a SU ejecución (no a la cabeza: sin cambios no empuja nada).
 
-    Fallo o plazo vencido lanzan RuntimeError: la publicación sale con error y los textos se conservan para la
-    siguiente (after_publish). Con veredictos, el catálogo se rederiva sobre main si el rebase choca en él."""
+    Una ejecución fallida se despacha una vez más (19/12: un checkout caído por red dejó la publicación del día
+    sin auto-merge 24 h, #2516); el segundo fallo o el plazo vencido lanzan RuntimeError: la publicación sale con
+    error y los textos se conservan para la siguiente (after_publish). Con veredictos, el catálogo se rederiva
+    sobre main si el rebase choca en él."""
     previas = {r['databaseId'] for r in _regeneraciones(gh, pr)}
-    gh('workflow', 'run', REGENERAR, '-f', f'pr={pr}', '-f', 'rederivar_catalogo=' + ('true' if rederivar else 'false'))
-    print(f'Regenerando la PR #{pr} en Actions ({REGENERAR})', flush=True)
     fin = reloj() + espera
-    while reloj() < fin:
-        dormir(pausa)
-        nuevas = [r for r in _regeneraciones(gh, pr) if r['databaseId'] not in previas]
-        if not nuevas or nuevas[0].get('status') != 'completed':
-            continue
-        run = nuevas[0]
+    for intento in (1, 2):
+        gh('workflow', 'run', REGENERAR, '-f', f'pr={pr}', '-f',
+           'rederivar_catalogo=' + ('true' if rederivar else 'false'))
+        print(f'Regenerando la PR #{pr} en Actions ({REGENERAR}, intento {intento})', flush=True)
+        run = None
+        while reloj() < fin:
+            dormir(pausa)
+            nuevas = [r for r in _regeneraciones(gh, pr) if r['databaseId'] not in previas]
+            if nuevas and nuevas[0].get('status') == 'completed':
+                run = nuevas[0]
+                break
+        if run is None:
+            raise RuntimeError(f'La regeneración de la PR #{pr} no terminó en {espera // 60} min')
         if run.get('conclusion') == 'success':
             print(f'Regeneración {run["databaseId"]} terminada', flush=True)
             return run['databaseId']
-        raise RuntimeError(f'La regeneración {run["databaseId"]} de la PR #{pr} terminó en {run.get("conclusion")}')
-    raise RuntimeError(f'La regeneración de la PR #{pr} no terminó en {espera // 60} min')
+        error = f'La regeneración {run["databaseId"]} de la PR #{pr} terminó en {run.get("conclusion")}'
+        print(error, flush=True)
+        previas.add(run['databaseId'])
+    raise RuntimeError(error)
 
 
 def publish(out=OUT):

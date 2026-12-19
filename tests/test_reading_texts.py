@@ -880,10 +880,14 @@ class RegenerarEnActionsTest(unittest.TestCase):
             llamadas.append(args)
             if args[:2] == ('workflow', 'run'):
                 return ''
-            despachado = any(a[:2] == ('workflow', 'run') for a in llamadas)
-            nueva = next(vistas, None) if despachado else None
-            runs = ([{'databaseId': 2, 'displayTitle': 'Regenerar PR #7', **nueva}] if nueva else []) + [otra, vieja]
-            return json.dumps(runs)
+            despachos = sum(a[:2] == ('workflow', 'run') for a in llamadas)
+            nueva = next(vistas, None) if despachos else None
+            # La del primer despacho es la 2; la del reintento, la 20 (encima de la fallida, más reciente primero).
+            ids = [2, 20][:despachos]
+            hechas = [{'databaseId': i, 'displayTitle': 'Regenerar PR #7', 'status': 'completed',
+                       'conclusion': 'failure'} for i in ids[:-1]]
+            ultima = [{'databaseId': ids[-1], 'displayTitle': 'Regenerar PR #7', **nueva}] if nueva else []
+            return json.dumps(ultima + hechas[::-1] + [otra, vieja])
         return gh, llamadas
 
     def esperar(self, gh, **kw):
@@ -895,10 +899,19 @@ class RegenerarEnActionsTest(unittest.TestCase):
         self.assertEqual(self.esperar(gh, rederivar=True), 2)
         self.assertIn(('workflow', 'run', 'regenerar-pr.yml', '-f', 'pr=7', '-f', 'rederivar_catalogo=true'), llamadas)
 
-    def test_una_regeneracion_fallida_no_publica(self):
-        gh, _ = self.gh_falso([{'status': 'completed', 'conclusion': 'failure'}])
-        with self.assertRaisesRegex(RuntimeError, 'failure'):
+    def test_dos_regeneraciones_fallidas_no_publican(self):
+        fallo = {'status': 'completed', 'conclusion': 'failure'}
+        gh, llamadas = self.gh_falso([fallo, fallo])
+        with self.assertRaisesRegex(RuntimeError, 'regeneración 20 .*failure'):
             self.esperar(gh)
+        self.assertEqual(sum(a[:2] == ('workflow', 'run') for a in llamadas), 2)
+
+    def test_un_fallo_transitorio_se_reintenta_una_vez(self):
+        """19/12: un checkout caído por red (run 50385599644) dejó la publicación #2516 sin auto-merge 24 h."""
+        gh, llamadas = self.gh_falso([{'status': 'completed', 'conclusion': 'failure'}, {'status': 'in_progress'},
+                                      {'status': 'completed', 'conclusion': 'success'}])
+        self.assertEqual(self.esperar(gh), 20)
+        self.assertEqual(sum(a[:2] == ('workflow', 'run') for a in llamadas), 2)
 
     def test_plazo_vencido_no_publica(self):
         gh, _ = self.gh_falso([{'status': 'queued'}] * 10)
