@@ -3944,6 +3944,13 @@ def season_hubs(data, books):
     return sorted(hubs, key=lambda h: (-len(h[1]), h[0]['nombre'].casefold(), h[0]['id']))
 
 
+def map_genres(data, books):
+    """Géneros y temporadas con página propia: el mapa del sitio tiene que enlazarlas todas (check-global-discoverability)."""
+    hubs = [c for c, _ in genre_hubs(data, books)]
+    slugs = {c['slug'] for c in hubs}
+    return hubs + [c for c, _ in season_hubs(data, books) if c['slug'] not in slugs]
+
+
 def genre_hub_ids(data, books):
     return cached(data, 'genre_hub_ids', lambda: {c['id'] for c, _ in genre_hubs(data, books)})
 
@@ -4913,7 +4920,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
-        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, [c for c, _ in genre_hubs(data, books)], publisher_index_pages)
+        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, map_genres(data, books), publisher_index_pages)
     fases.marca('créditos y mapa')
     active_publishers = [p for p in catalogue_publishers if any(book_publisher_slug(b) == p['slug'] for b in books)]
     publisher_pages = {p['slug']: publisher_page_count(p, books) for p in active_publishers}
