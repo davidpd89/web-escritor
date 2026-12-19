@@ -301,3 +301,50 @@ def test_puerta_dispara_el_controlador_con_dispatch_y_actions_write_solo_en_ese_
 def test_esperado_es_json_valido():
     d = json.loads((ROOT / 'config/ruleset-esperado.json').read_text(encoding='utf-8'))
     assert sorted(d['required_status_checks']) == d['required_status_checks']
+
+
+# ---------------------------------------------------------------- PR huérfanas (19/12, #2516)
+
+AHORA = dt.datetime(2026, 12, 19, 12, 0, tzinfo=dt.timezone.utc)
+ROJO = [dict(c, conclusion='FAILURE') if c['name'] == sorted(REQ)[0] else c for c in VERDE]
+
+
+def huerfana(n=1, **k):
+    base = pr(n, labels=[], headRefName='automation/reading-catalogue-textos-2026-12-18',
+              createdAt='2026-12-19T09:00:00Z', commitFecha='2026-12-19T10:00:00Z')
+    base.update(k)
+    return base
+
+
+def regen(creada, status='completed', conclusion='failure'):
+    return {'displayTitle': 'Regenerar PR #1', 'status': status, 'conclusion': conclusion, 'createdAt': creada}
+
+
+def test_huerfana_es_pr_del_bot_sin_auto_merge_ni_etiqueta_con_mas_de_una_hora():
+    assert mc.es_huerfana(huerfana(), AHORA)
+    assert not mc.es_huerfana(huerfana(createdAt='2026-12-19T11:30:00Z'), AHORA)
+    assert not mc.es_huerfana(huerfana(autoMergeRequest={'mergeMethod': 'SQUASH'}), AHORA)
+    assert not mc.es_huerfana(huerfana(labels=[{'name': 'ready-to-merge'}]), AHORA)
+    assert not mc.es_huerfana(huerfana(labels=[{'name': 'no-fusionar'}]), AHORA)
+    assert not mc.es_huerfana(huerfana(isDraft=True), AHORA)
+    assert not mc.es_huerfana(huerfana(headRefName='fix/algo'), AHORA)
+
+
+def test_huerfana_en_verde_se_adopta_con_auto_merge_de_su_cabeza():
+    a = mc.decidir_huerfana(huerfana(), REQ, [], avisada=False)
+    assert (a['accion'], a['sha']) == ('adoptar', 'sha1')
+
+
+def test_huerfana_en_rojo_se_regenera_una_vez_por_cabeza_y_despues_se_avisa_una_vez():
+    p = huerfana(statusCheckRollup=ROJO)
+    assert mc.decidir_huerfana(p, REQ, [], False)['accion'] == 'regenerar'
+    assert mc.decidir_huerfana(p, REQ, [regen('2026-12-19T09:30:00Z')], False)['accion'] == 'regenerar'
+    assert mc.decidir_huerfana(p, REQ, [regen('2026-12-19T10:30:00Z')], False)['accion'] == 'avisar'
+    assert mc.decidir_huerfana(p, REQ, [regen('2026-12-19T10:30:00Z')], True)['accion'] == 'esperar'
+
+
+def test_huerfana_espera_regeneracion_en_curso_o_checks_pendientes():
+    assert mc.decidir_huerfana(huerfana(statusCheckRollup=ROJO), REQ,
+                               [regen('2026-12-19T11:00:00Z', status='in_progress', conclusion='')],
+                               False)['accion'] == 'esperar'
+    assert mc.decidir_huerfana(huerfana(statusCheckRollup=VERDE[1:]), REQ, [], False)['accion'] == 'esperar'
