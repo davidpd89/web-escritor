@@ -594,6 +594,13 @@ def sync_seasons(catalogue: dict, by_book: dict) -> list:
     stale = {c['id'] for c in catalogue['categorias'] if c.get('tipo') == 'temporada' and c['id'] not in used}
     catalogue['categorias'] = [c for c in catalogue['categorias'] if c['id'] not in stale]
     known = {c['id'] for c in catalogue['categorias']}
+    # La definición de SEASONS manda también sobre las filas viejas (la hoja trae «halloween» con otro texto y
+    # orden 1): si no, la importación de la hoja no reproduce el catálogo (#2528, smoke de la hoja).
+    canon = {ident: (name, desc, 160 + order) for order, (ident, name, desc, _p) in enumerate(SEASONS)}
+    for c in catalogue['categorias']:
+        if c['id'] in canon and c['id'] in used:
+            name, desc, order = canon[c['id']]
+            c.update({'slug': c['id'], 'nombre': name, 'tipo': 'temporada', 'descripcion': desc, 'orden': order})
     for order, (ident, name, desc, _pattern) in enumerate(SEASONS):
         if ident in used and ident not in known:
             catalogue['categorias'].append({'id': ident, 'slug': ident, 'nombre': name, 'tipo': 'temporada',
